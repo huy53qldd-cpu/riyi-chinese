@@ -26,8 +26,10 @@ PDF = Path("tai-lieu/新版HSK考试大纲（词汇、汉字、语法）.pdf")
 RA_JSON = Path("src/du-lieu/hsk-goc")
 RA_KYTU = Path("cong-cu/bo-ky-tu.txt")
 
-# Chỉ lấy cấp 1, 2, 3 theo phạm vi dự án
-CAC_CAP = (1, 2, 3)
+# Từ vựng và chữ Hán: cấp 1–4 (cấp 4 thêm theo quyết định 18.75, chỉ để tra cứu
+# trong tab Chữ Hán / Từ vựng). Ngữ pháp vẫn chỉ cấp 1–3.
+CAC_CAP = (1, 2, 3, 4)
+CAC_CAP_NGU_PHAP = (1, 2, 3)
 
 SO_TRUNG = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7}
 
@@ -78,11 +80,11 @@ def rut_tu_vung(reader):
     ket_qua = []
     da_thay = set()
 
-    for _, chu in doc_trang(reader, 2, 40):
+    for _, chu in doc_trang(reader, 2, 80):
         for khop in MAU_TU_VUNG.finditer(chu):
             so_tt, cap, cap_phu_tho, tu, pinyin, tu_loai = khop.groups()
 
-            if cap not in ("1", "2", "3"):
+            if cap not in {str(c) for c in CAC_CAP}:
                 continue
             so_tt = int(so_tt)
             if so_tt in da_thay:
@@ -163,14 +165,14 @@ MAU_TIEU_DE_NP = re.compile(r"HSK[（(]([一二三四五六七])[^）)]*[)）]\s
 
 
 def rut_ngu_phap(reader):
-    theo_cap = {c: [] for c in CAC_CAP}
+    theo_cap = {c: [] for c in CAC_CAP_NGU_PHAP}
     cap_hien_tai = None
 
     for _, chu in doc_trang(reader, 295, 306):
         tieu_de = MAU_TIEU_DE_NP.search(chu)
         if tieu_de:
             cap_hien_tai = SO_TRUNG.get(tieu_de.group(1))
-        if cap_hien_tai not in CAC_CAP:
+        if cap_hien_tai not in CAC_CAP_NGU_PHAP:
             continue
         # Bỏ dòng đóng dấu bản quyền lặp đi lặp lại trong PDF
         sach = [
@@ -292,12 +294,12 @@ def main():
     for c in CAC_CAP:
         n = sum(1 for m in tu_vung if m["cap"] == c)
         print("  Tu vung cap {}          : {:>5} tu".format(c, n))
-    print("  Tong tu vung cap 1-3   : {:>5} tu".format(len(tu_vung)))
+    print("  Tong tu vung cap 1-4   : {:>5} tu".format(len(tu_vung)))
     print()
     for c in CAC_CAP:
         print("  Chu Han (认读字) cap {} : {:>5} chu".format(c, len(chu_han[c])))
     tong_chu = len(set().union(*chu_han.values()))
-    print("  Tong chu Han cap 1-3   : {:>5} chu".format(tong_chu))
+    print("  Tong chu Han cap 1-4   : {:>5} chu".format(tong_chu))
     print()
     so_han = sum(1 for c in bo if LA_HAN.match(c))
     print("  Bo ky tu de cat font   : {:>5} ky tu ({} chu Han)".format(len(bo), so_han))

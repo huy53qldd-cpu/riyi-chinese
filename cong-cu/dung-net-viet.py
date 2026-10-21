@@ -22,6 +22,8 @@ KẾT QUẢ:
 
 import json
 import re
+import shutil
+import subprocess
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -80,11 +82,21 @@ def tu_kanjivg(chu):
     return {"strokes": strokes, "medians": medians, "radStrokes": []}
 
 
+def tai_ve(url):
+    """Tải một URL. Mạng có proxy chặn chứng chỉ SSL của Python thì dùng curl."""
+    try:
+        return urllib.request.urlopen(url, timeout=30).read()
+    except Exception:
+        if not shutil.which("curl"):
+            raise
+        return subprocess.run(["curl", "-sfL", "-m", "30", url], capture_output=True, check=True).stdout
+
+
 def tu_hanzi_writer(chu):
     """Tải dữ liệu nét của chữ giản thể từ hanzi-writer-data, giữ nguyên."""
     url = URL_HANZI + urllib.parse.quote(chu) + ".json"
     try:
-        return json.load(urllib.request.urlopen(url, timeout=30))
+        return json.loads(tai_ve(url))
     except Exception:
         return None
 
@@ -116,7 +128,7 @@ def dung():
             print(f"{thu_muc:5} {chu}  {len(du_lieu['strokes'])} nét")
 
     # Tệp giấy phép đi kèm dữ liệu nét
-    giay_phep = urllib.request.urlopen(URL_HANZI + "ARPHICPL.TXT", timeout=30).read().decode("utf-8", "replace")
+    giay_phep = tai_ve(URL_HANZI + "ARPHICPL.TXT").decode("utf-8", "replace")
     (RA / "GIAY-PHEP.txt").write_text(
         "DỮ LIỆU NÉT VIẾT — NGUỒN VÀ GIẤY PHÉP\n\n"
         "- trung/ : hanzi-writer-data (Make Me a Hanzi), dùng theo Arphic Public License. Nội dung giấy phép ở dưới.\n"

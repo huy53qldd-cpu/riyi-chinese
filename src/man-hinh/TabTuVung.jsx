@@ -26,6 +26,8 @@ import { tachThanh } from "../am-thanh/dauThanh.js";
 import { CAC_PHAN } from "../luyen-tap/cacBuoc.js";
 import {
   KhungNhiemVu,
+  CAP_LO_TRINH,
+  CAP_TRA_CUU,
   NutCapHsk,
   tinhTienDoCap,
   useBaiHomNay,
@@ -82,6 +84,8 @@ export default function TabTuVung() {
   const [tuDangMo, setTuDangMo] = useState(null);
   const [timKiem, setTimKiem] = useState("");
   const [capMuonDoi, setCapMuonDoi] = useState(null);
+  // Cấp chỉ tra cứu đang xem (HSK 4, quyết định 18.75); null = xem cấp mục tiêu
+  const [capTraCuu, setCapTraCuu] = useState(null);
 
   const danhSach = useMemo(() => du?.tuVung.danhSach ?? [], [du]);
   const tienDoCap = useMemo(() => tinhTienDoCap(danhSach, nd.daHoc), [danhSach, nd.daHoc]);
@@ -103,7 +107,9 @@ export default function TabTuVung() {
   }
 
   const capHienTai = bai?.capHsk ?? 1;
-  const cuaCap = danhSach.filter((t) => t.capHsk === capHienTai);
+  // Cấp đang hiện danh sách: cấp tra cứu (nếu đang xem) hoặc cấp mục tiêu
+  const capDangXem = capTraCuu ?? capHienTai;
+  const cuaCap = danhSach.filter((t) => t.capHsk === capDangXem);
   // Chỉ liệt kê những chủ đề thật sự có từ ở cấp này, sắp theo nhãn tiếng Việt
   const cacChuDe = du
     ? [...new Set(cuaCap.map((t) => t.chuDe))].sort((a, b) =>
@@ -117,8 +123,26 @@ export default function TabTuVung() {
   const hienNutBatDau = Boolean(du && buocKeTiep && tuHomNay.length > 0);
 
   function chonCap(c) {
+    // HSK 4 chỉ tra cứu: mở danh sách, KHÔNG đổi mục tiêu
+    if (CAP_TRA_CUU.includes(c)) {
+      if (capTraCuu === c) {
+        setMoToanBo((m) => !m);
+      } else {
+        setCapTraCuu(c);
+        setMoToanBo(true);
+        setChuDe("tat-ca");
+        setSoHien(SO_THE_MOI_LAN);
+      }
+      return;
+    }
     if (c === capHienTai) {
-      setMoToanBo((m) => !m);
+      if (capTraCuu) {
+        setCapTraCuu(null);
+        setChuDe("tat-ca");
+        setSoHien(SO_THE_MOI_LAN);
+      } else {
+        setMoToanBo((m) => !m);
+      }
       return;
     }
     if (!nd.daDangNhap) {
@@ -133,6 +157,7 @@ export default function TabTuVung() {
     setCapMuonDoi(null);
     const ok = nd.datMucTieu(cap);
     if (ok) {
+      setCapTraCuu(null);
       setMoToanBo(false);
       setChuDe("tat-ca");
       setSoHien(SO_THE_MOI_LAN);
@@ -238,13 +263,19 @@ export default function TabTuVung() {
             >
               <BieuTuong ten={moToanBo ? "thu-gon" : "xem-them"} co={16} />
               {moToanBo
-                ? `Thu gọn danh sách HSK ${capHienTai}`
-                : `Xem toàn bộ từ vựng HSK ${capHienTai} (${cuaCap.length} từ)`}
+                ? `Thu gọn danh sách HSK ${capDangXem}`
+                : `Xem toàn bộ từ vựng HSK ${capDangXem} (${cuaCap.length} từ)`}
             </button>
           )}
 
           {moToanBo && (
             <div>
+              {capTraCuu && (
+                <p className="text-chu-mo m-0 mb-3 text-[length:var(--co-chu-latin-nho)] leading-relaxed">
+                  HSK {capTraCuu} chỉ để tra cứu và luyện thêm, chưa có trong bài học hằng ngày. Nội
+                  dung là bản nháp, chưa có người kiểm tra.
+                </p>
+              )}
               {/* Lọc chủ đề: danh sách thả xuống vì có nhiều chủ đề */}
               <label className="mb-3 flex items-center gap-2 text-[length:var(--co-chu-latin-nho)]">
                 <span className="text-chu-mo font-semibold">Chủ đề</span>
@@ -287,8 +318,14 @@ export default function TabTuVung() {
             </div>
           )}
 
-          {/* --- Ba nút cấp HSK: đặt ở CUỐI trang --- */}
-          <NutCapHsk capChon={capHienTai} chon={chonCap} tienDo={tienDoCap} donVi="từ" />
+          {/* --- Nút cấp HSK: đặt ở CUỐI trang (HSK 4 chỉ tra cứu) --- */}
+          <NutCapHsk
+            capChon={capDangXem}
+            chon={chonCap}
+            tienDo={tienDoCap}
+            donVi="từ"
+            cacCap={[...CAP_LO_TRINH, ...CAP_TRA_CUU]}
+          />
         </>
       )}
 

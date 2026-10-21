@@ -33,7 +33,7 @@ THU_MUC_RA = Path("public/du-lieu")
 NGAY = "2026-09-21"
 # Phiên bản từng file. Sửa nội dung file nào thì tăng số của file đó, và nhớ sửa
 # cả public/du-lieu/manifest.json cho khớp.
-PHIEN_BAN = {1: 2, 2: 1, 3: 1}
+PHIEN_BAN = {1: 2, 2: 1, 3: 1, 4: 1}
 
 URL_KANJIDIC = "https://www.edrdg.org/kanjidic/kanjidic2.xml.gz"
 URL_UNIHAN = "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip"

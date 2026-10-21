@@ -34,6 +34,8 @@ import { tenBoThu } from "../du-lieu/tenBoThu.js";
 import { CAC_PHAN } from "../luyen-tap/cacBuoc.js";
 import {
   KhungNhiemVu,
+  CAP_LO_TRINH,
+  CAP_TRA_CUU,
   NutCapHsk,
   tinhTienDoCap,
   useBaiHomNay,
@@ -123,6 +125,8 @@ export default function TabChuHan() {
   const [timKiem, setTimKiem] = useState("");
   // Đang chờ xác nhận đổi mục tiêu sang cấp này (null = không hỏi gì)
   const [capMuonDoi, setCapMuonDoi] = useState(null);
+  // Cấp chỉ tra cứu đang xem (HSK 4, quyết định 18.75); null = xem cấp mục tiêu
+  const [capTraCuu, setCapTraCuu] = useState(null);
 
   const danhSach = useMemo(() => du?.danhSachChu ?? [], [du]);
   const tienDoCap = useMemo(() => tinhTienDoCap(danhSach, nd.daHoc), [danhSach, nd.daHoc]);
@@ -160,7 +164,9 @@ export default function TabChuHan() {
   // Cấp đang là MỤC TIÊU hiện tại (theo bài đang học trong lộ trình), không
   // còn tách riêng "cấp đang lọc xem" như trước (quyết định 18.42)
   const capHienTai = bai?.capHsk ?? 1;
-  const hienThi = danhSach.filter((m) => m.capHsk === capHienTai);
+  // Cấp đang hiện danh sách: cấp tra cứu (nếu đang xem) hoặc cấp mục tiêu
+  const capDangXem = capTraCuu ?? capHienTai;
+  const hienThi = danhSach.filter((m) => m.capHsk === capDangXem);
   const ketQuaTim = timKiem.trim() ? danhSach.filter((m) => khopTimKiem(m, timKiem)) : null;
 
   // Bước "chu" chưa xong hôm nay, để nút "Bắt đầu học ngay" biết mở bước nào
@@ -168,8 +174,24 @@ export default function TabChuHan() {
   const hienNutBatDau = Boolean(du && buocKeTiep && chuHomNay.length > 0);
 
   function chonCap(c) {
+    // HSK 4 chỉ tra cứu: mở danh sách, KHÔNG đổi mục tiêu
+    if (CAP_TRA_CUU.includes(c)) {
+      if (capTraCuu === c) {
+        setMoToanBo((m) => !m);
+      } else {
+        setCapTraCuu(c);
+        setMoToanBo(true);
+        setSoHien(SO_THE_MOI_LAN);
+      }
+      return;
+    }
     if (c === capHienTai) {
-      setMoToanBo((m) => !m);
+      if (capTraCuu) {
+        setCapTraCuu(null);
+        setSoHien(SO_THE_MOI_LAN);
+      } else {
+        setMoToanBo((m) => !m);
+      }
       return;
     }
     if (!nd.daDangNhap) {
@@ -184,6 +206,7 @@ export default function TabChuHan() {
     setCapMuonDoi(null);
     const ok = nd.datMucTieu(cap);
     if (ok) {
+      setCapTraCuu(null);
       setMoToanBo(false);
       setSoHien(SO_THE_MOI_LAN);
       hienThongBao(`Đã đổi mục tiêu sang HSK ${cap}.`);
@@ -296,13 +319,19 @@ export default function TabChuHan() {
             >
               <BieuTuong ten={moToanBo ? "thu-gon" : "xem-them"} co={16} />
               {moToanBo
-                ? `Thu gọn danh sách HSK ${capHienTai}`
-                : `Xem toàn bộ chữ Hán HSK ${capHienTai} (${hienThi.length} chữ)`}
+                ? `Thu gọn danh sách HSK ${capDangXem}`
+                : `Xem toàn bộ chữ Hán HSK ${capDangXem} (${hienThi.length} chữ)`}
             </button>
           )}
 
           {moToanBo && (
             <div>
+              {capTraCuu && (
+                <p className="text-chu-mo m-0 mb-3 text-[length:var(--co-chu-latin-nho)] leading-relaxed">
+                  HSK {capTraCuu} chỉ để tra cứu và luyện thêm, chưa có trong bài học hằng ngày. Nội
+                  dung là bản nháp, chưa có người kiểm tra.
+                </p>
+              )}
               <p className="text-chu-mo m-0 mb-3 text-[length:var(--co-chu-latin-nho)] leading-relaxed">
                 Bấm vào một chữ để xem chi tiết.
               </p>
@@ -334,7 +363,13 @@ export default function TabChuHan() {
           {/* --- Ba nút cấp HSK: đặt ở CUỐI trang (quyết định 18.42). Bấm cấp
               đang là mục tiêu thì chỉ mở/đóng "Xem toàn bộ"; bấm cấp khác thì
               hỏi lại rồi đổi mục tiêu (nhảy lộ trình sang cấp đó). --- */}
-          <NutCapHsk capChon={capHienTai} chon={chonCap} tienDo={tienDoCap} donVi="chữ" />
+          <NutCapHsk
+            capChon={capDangXem}
+            chon={chonCap}
+            tienDo={tienDoCap}
+            donVi="chữ"
+            cacCap={[...CAP_LO_TRINH, ...CAP_TRA_CUU]}
+          />
         </>
       )}
 
@@ -588,6 +623,7 @@ function ChiTietChuHan({ muc, quayLai, chuaXongHomNay = [], conChuSau = false, c
 
         {/* VIỆT và thông tin chung */}
         <div className="border-vien flex flex-col gap-3 border-t pt-3">
+          {amDoc.amHanViet.length > 0 && (
           <div>
             <p className={nhanTieuDe}>Âm Hán Việt</p>
             <p className="m-0 flex flex-wrap items-baseline gap-x-3 gap-y-1">
@@ -605,6 +641,7 @@ function ChiTietChuHan({ muc, quayLai, chuaXongHomNay = [], conChuSau = false, c
               ))}
             </p>
           </div>
+          )}
           {/* Nghĩa: Nhật → Việt. Nghĩa tiếng Việt tô màu cam (quyết định 18.42).
               Nghĩa tiếng Trung có trong dữ liệu nhưng CHƯA hiện, vì chưa có
               pinyin từng chữ cho câu giải nghĩa. */}
