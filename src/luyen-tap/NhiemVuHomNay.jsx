@@ -195,11 +195,12 @@ export function KhungNhiemVu({ maPhan, batDau, ghiChu, sanSang = true, idsHomNay
 /** Cấp nằm trong lộ trình bài học (đổi mục tiêu được). */
 export const CAP_LO_TRINH = [1, 2, 3];
 /** Cấp CHỈ để tra cứu và luyện trong tab, không vào lộ trình (HSK 4: quyết
- * định 18.75, HSK 5: quyết định 18.76). */
-export const CAP_TRA_CUU = [4, 5];
+ * định 18.75, HSK 5: 18.76, HSK 6: 18.77). */
+export const CAP_TRA_CUU = [4, 5, 6];
 
-/** Số cột của hàng nút cấp HSK (viết đủ tên lớp để Tailwind nhận ra) */
-const LOP_SO_COT = { 3: "grid-cols-3", 4: "grid-cols-4", 5: "grid-cols-5" };
+/** Số cột của hàng nút cấp HSK (viết đủ tên lớp để Tailwind nhận ra).
+ * 6 nút thì xếp 2 hàng × 3 cột cho vừa màn hình điện thoại. */
+const LOP_SO_COT = { 3: "grid-cols-3", 4: "grid-cols-4", 5: "grid-cols-5", 6: "grid-cols-3" };
 
 /**
  * Các nút HSK 1 / HSK 2 / HSK 3 (+ HSK 4, 5 tra cứu), mỗi nút có thanh % đã học
@@ -208,7 +209,7 @@ const LOP_SO_COT = { 3: "grid-cols-3", 4: "grid-cols-4", 5: "grid-cols-5" };
  */
 export function NutCapHsk({ capChon, chon, tienDo, donVi, cacCap = CAP_LO_TRINH }) {
   // 5 nút trên điện thoại hẹp: thu lề trong và khoảng cách để chữ không bị tràn
-  const hep = cacCap.length > 4;
+  const hep = cacCap.length === 5;
   return (
     <div
       className={`mt-5 grid ${hep ? "gap-1.5" : "gap-2"} ${LOP_SO_COT[cacCap.length] ?? "grid-cols-3"}`}
