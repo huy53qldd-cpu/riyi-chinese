@@ -33,7 +33,9 @@ THU_MUC_RA = Path("public/du-lieu")
 NGAY = "2026-09-21"
 # Phiên bản từng file. Sửa nội dung file nào thì tăng số của file đó, và nhớ sửa
 # cả public/du-lieu/manifest.json cho khớp.
-PHIEN_BAN = {1: 2, 2: 1, 3: 1, 4: 1}
+PHIEN_BAN = {1: 2, 2: 1, 3: 1, 4: 1, 5: 1}
+# Cấp nào dựng sau thì có ngày riêng (HSK 5: quyết định 18.76)
+NGAY_CAP = {5: "2026-11-27"}
 
 URL_KANJIDIC = "https://www.edrdg.org/kanjidic/kanjidic2.xml.gz"
 URL_UNIHAN = "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip"
@@ -207,7 +209,7 @@ def dung():
                 "loai": "chu-han",
                 "cap": cap,
                 "phienBan": PHIEN_BAN[cap],
-                "capNhatLuc": NGAY,
+                "capNhatLuc": NGAY_CAP.get(cap, NGAY),
                 "nguon": "Chữ Hán lấy từ đại cương HSK 2025-11. Âm On/Kun/Hán Việt: KANJIDIC2 (EDRDG, CC BY-SA 4.0). Pinyin, phồn thể, số nét, bộ thủ: Unihan (Unicode). Từ ví dụ tiếng Nhật (từ chữ thứ 11): JMdict (EDRDG, CC BY-SA 4.0). Nghĩa Việt (từ chữ thứ 11): CVDICT (CC BY-SA 4.0), rút gọn.",
                 "danhSach": ds,
             }, ensure_ascii=False, indent=2) + "\n",

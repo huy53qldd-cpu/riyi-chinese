@@ -84,7 +84,7 @@ export default function TabTuVung() {
   const [tuDangMo, setTuDangMo] = useState(null);
   const [timKiem, setTimKiem] = useState("");
   const [capMuonDoi, setCapMuonDoi] = useState(null);
-  // Cấp chỉ tra cứu đang xem (HSK 4, quyết định 18.75); null = xem cấp mục tiêu
+  // Cấp chỉ tra cứu đang xem (HSK 4, 5: quyết định 18.75, 18.76); null = xem cấp mục tiêu
   const [capTraCuu, setCapTraCuu] = useState(null);
 
   const danhSach = useMemo(() => du?.tuVung.danhSach ?? [], [du]);
@@ -123,7 +123,7 @@ export default function TabTuVung() {
   const hienNutBatDau = Boolean(du && buocKeTiep && tuHomNay.length > 0);
 
   function chonCap(c) {
-    // HSK 4 chỉ tra cứu: mở danh sách, KHÔNG đổi mục tiêu
+    // HSK 4, 5 chỉ tra cứu: mở danh sách, KHÔNG đổi mục tiêu
     if (CAP_TRA_CUU.includes(c)) {
       if (capTraCuu === c) {
         setMoToanBo((m) => !m);
@@ -318,7 +318,7 @@ export default function TabTuVung() {
             </div>
           )}
 
-          {/* --- Nút cấp HSK: đặt ở CUỐI trang (HSK 4 chỉ tra cứu) --- */}
+          {/* --- Nút cấp HSK: đặt ở CUỐI trang (HSK 4, 5 chỉ tra cứu) --- */}
           <NutCapHsk
             capChon={capDangXem}
             chon={chonCap}

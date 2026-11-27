@@ -125,7 +125,7 @@ export default function TabChuHan() {
   const [timKiem, setTimKiem] = useState("");
   // Đang chờ xác nhận đổi mục tiêu sang cấp này (null = không hỏi gì)
   const [capMuonDoi, setCapMuonDoi] = useState(null);
-  // Cấp chỉ tra cứu đang xem (HSK 4, quyết định 18.75); null = xem cấp mục tiêu
+  // Cấp chỉ tra cứu đang xem (HSK 4, 5: quyết định 18.75, 18.76); null = xem cấp mục tiêu
   const [capTraCuu, setCapTraCuu] = useState(null);
 
   const danhSach = useMemo(() => du?.danhSachChu ?? [], [du]);
@@ -174,7 +174,7 @@ export default function TabChuHan() {
   const hienNutBatDau = Boolean(du && buocKeTiep && chuHomNay.length > 0);
 
   function chonCap(c) {
-    // HSK 4 chỉ tra cứu: mở danh sách, KHÔNG đổi mục tiêu
+    // HSK 4, 5 chỉ tra cứu: mở danh sách, KHÔNG đổi mục tiêu
     if (CAP_TRA_CUU.includes(c)) {
       if (capTraCuu === c) {
         setMoToanBo((m) => !m);

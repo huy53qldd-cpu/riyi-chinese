@@ -194,18 +194,24 @@ export function KhungNhiemVu({ maPhan, batDau, ghiChu, sanSang = true, idsHomNay
 
 /** Cấp nằm trong lộ trình bài học (đổi mục tiêu được). */
 export const CAP_LO_TRINH = [1, 2, 3];
-/** Cấp CHỈ để tra cứu và luyện trong tab, không vào lộ trình (quyết định 18.75). */
-export const CAP_TRA_CUU = [4];
+/** Cấp CHỈ để tra cứu và luyện trong tab, không vào lộ trình (HSK 4: quyết
+ * định 18.75, HSK 5: quyết định 18.76). */
+export const CAP_TRA_CUU = [4, 5];
+
+/** Số cột của hàng nút cấp HSK (viết đủ tên lớp để Tailwind nhận ra) */
+const LOP_SO_COT = { 3: "grid-cols-3", 4: "grid-cols-4", 5: "grid-cols-5" };
 
 /**
- * Các nút HSK 1 / HSK 2 / HSK 3 (+ HSK 4 tra cứu), mỗi nút có thanh % đã học
+ * Các nút HSK 1 / HSK 2 / HSK 3 (+ HSK 4, 5 tra cứu), mỗi nút có thanh % đã học
  * (dùng chung cho tab Chữ Hán, Từ vựng, Ngữ pháp). `tienDo[cap] = {tong, da,
- * phanTram}`. `cacCap`: tab nào có HSK 4 thì truyền [1, 2, 3, 4].
+ * phanTram}`. `cacCap`: tab nào có HSK 4, 5 thì truyền [1, 2, 3, 4, 5].
  */
 export function NutCapHsk({ capChon, chon, tienDo, donVi, cacCap = CAP_LO_TRINH }) {
+  // 5 nút trên điện thoại hẹp: thu lề trong và khoảng cách để chữ không bị tràn
+  const hep = cacCap.length > 4;
   return (
     <div
-      className={`mt-5 grid gap-2 ${cacCap.length > 3 ? "grid-cols-4" : "grid-cols-3"}`}
+      className={`mt-5 grid ${hep ? "gap-1.5" : "gap-2"} ${LOP_SO_COT[cacCap.length] ?? "grid-cols-3"}`}
       role="group"
       aria-label="Chọn cấp HSK"
     >
@@ -220,11 +226,11 @@ export function NutCapHsk({ capChon, chon, tienDo, donVi, cacCap = CAP_LO_TRINH 
             onClick={() => chon(c)}
             aria-pressed={chon1}
             aria-label={`HSK ${c}${traCuu ? " (chỉ tra cứu)" : ""}, đã học ${td.da} trên ${td.tong} ${donVi}, ${td.phanTram} phần trăm`}
-            className={`flex flex-col items-stretch gap-1.5 rounded-[var(--bo-goc)] border-2 px-2.5 pt-2 pb-2.5 text-center transition-colors ${
+            className={`flex min-w-0 flex-col items-stretch gap-1.5 rounded-[var(--bo-goc)] border-2 ${hep ? "px-1" : "px-2.5"} pt-2 pb-2.5 text-center transition-colors ${
               chon1 ? "border-nhan bg-nhan-nhat" : "border-vien bg-nen-noi"
             }`}
           >
-            <span className="text-[length:var(--co-chu-latin)] font-bold">HSK {c}</span>
+            <span className="text-[length:var(--co-chu-latin)] font-bold whitespace-nowrap">HSK {c}</span>
             {traCuu && (
               <span className="text-chu-mo -mt-1 text-[length:0.6875rem] leading-none font-semibold">
                 Tra cứu

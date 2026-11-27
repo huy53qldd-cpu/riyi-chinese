@@ -26,9 +26,9 @@ PDF = Path("tai-lieu/新版HSK考试大纲（词汇、汉字、语法）.pdf")
 RA_JSON = Path("src/du-lieu/hsk-goc")
 RA_KYTU = Path("cong-cu/bo-ky-tu.txt")
 
-# Từ vựng và chữ Hán: cấp 1–4 (cấp 4 thêm theo quyết định 18.75, chỉ để tra cứu
-# trong tab Chữ Hán / Từ vựng). Ngữ pháp vẫn chỉ cấp 1–3.
-CAC_CAP = (1, 2, 3, 4)
+# Từ vựng và chữ Hán: cấp 1–5 (cấp 4 thêm theo quyết định 18.75, cấp 5 theo
+# 18.76, cả hai chỉ để tra cứu trong tab Chữ Hán / Từ vựng). Ngữ pháp vẫn chỉ cấp 1–3.
+CAC_CAP = (1, 2, 3, 4, 5)
 CAC_CAP_NGU_PHAP = (1, 2, 3)
 
 SO_TRUNG = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7}
@@ -80,7 +80,8 @@ def rut_tu_vung(reader):
     ket_qua = []
     da_thay = set()
 
-    for _, chu in doc_trang(reader, 2, 80):
+    # Cấp 5 kết thúc khoảng trang PDF 84; quét tới 100 cho dư (cấp 6 bị lọc ra)
+    for _, chu in doc_trang(reader, 2, 100):
         for khop in MAU_TU_VUNG.finditer(chu):
             so_tt, cap, cap_phu_tho, tu, pinyin, tu_loai = khop.groups()
 
@@ -294,12 +295,12 @@ def main():
     for c in CAC_CAP:
         n = sum(1 for m in tu_vung if m["cap"] == c)
         print("  Tu vung cap {}          : {:>5} tu".format(c, n))
-    print("  Tong tu vung cap 1-4   : {:>5} tu".format(len(tu_vung)))
+    print("  Tong tu vung cap 1-5   : {:>5} tu".format(len(tu_vung)))
     print()
     for c in CAC_CAP:
         print("  Chu Han (认读字) cap {} : {:>5} chu".format(c, len(chu_han[c])))
     tong_chu = len(set().union(*chu_han.values()))
-    print("  Tong chu Han cap 1-4   : {:>5} chu".format(tong_chu))
+    print("  Tong chu Han cap 1-5   : {:>5} chu".format(tong_chu))
     print()
     so_han = sum(1 for c in bo if LA_HAN.match(c))
     print("  Bo ky tu de cat font   : {:>5} ky tu ({} chu Han)".format(len(bo), so_han))
