@@ -3,10 +3,10 @@
 Công cụ DỰNG FILE DỮ LIỆU TỪ VỰNG (Tab C, giai đoạn 4, mở rộng ở giai đoạn 9).
 
 CÁCH LÀM:
-  Ghép các nguồn thành public/du-lieu/tu-vung-hsk1.json ... -hsk4.json
+  Ghép các nguồn thành public/du-lieu/tu-vung-hsk1.json ... -hsk6.json
   (mỗi cấp HSK một file). Chỉ dựng những từ đã có phần nhập tay.
-  HSK 4 (từ số 1001-2000, quyết định 18.75) chỉ để tra cứu và luyện trong tab,
-  không nằm trong lộ trình bài học.
+  HSK 4 (từ số 1001-2000, quyết định 18.75) và HSK 5 (từ số 2001-3600, quyết
+  định 18.92), HSK 6 (3601-5400, 18.93) chỉ để tra cứu và luyện trong tab, không nằm trong lộ trình bài học.
 
     TỰ ĐỘNG:
       - PDF đại cương HSK: từ, pinyin, cấp, từ loại (词性), cấp phụ, dạng rút gọn
@@ -49,10 +49,10 @@ PDF_JSON = Path("src/du-lieu/hsk-goc/tu-vung-goc.json")
 THU_MUC_RA = Path("public/du-lieu")
 NGAY = "2026-09-21"
 # Cấp nào dựng sau thì có ngày riêng, để không đổi file của cấp cũ
-NGAY_CAP = {4: "2026-10-12"}
+NGAY_CAP = {4: "2026-10-12", 5: "2026-11-27", 6: "2026-11-28"}
 # Phiên bản từng file. Sửa nội dung file nào thì tăng số của file đó, và nhớ sửa
 # cả public/du-lieu/manifest.json cho khớp.
-PHIEN_BAN = {1: 2, 2: 1, 3: 1, 4: 1}
+PHIEN_BAN = {1: 2, 2: 1, 3: 1, 4: 1, 5: 1, 6: 1}
 
 # Từ loại trong PDF (词性) -> tiếng Việt
 TU_LOAI = {
@@ -198,7 +198,11 @@ def dung():
         tay = nhap["danhSach"][so]
         tu = m["dangRutGon"] or m["tu"]
         cang = ["Từ Nhật tương đương, nghĩa Việt, chủ đề là bản nháp, chưa có người xác minh."]
-        if m["soThuTu"] > 1000:
+        if m["soThuTu"] > 3600:
+            cang[0] = "Từ HSK 6 (quyết định 18.93): từ Nhật tương đương, nghĩa Việt, chủ đề là bản nháp Claude soạn (tham khảo CVDICT, CC-CEDICT); máy đã kiểm tra từ Nhật có trong JMdict (cụm từ thì không kiểm được). Chưa có người xác minh."
+        elif m["soThuTu"] > 2000:
+            cang[0] = "Từ HSK 5 (quyết định 18.92): từ Nhật tương đương, nghĩa Việt, chủ đề là bản nháp Claude soạn (tham khảo CVDICT, CC-CEDICT); máy đã kiểm tra từ Nhật có trong JMdict (cụm từ thì không kiểm được). Chưa có người xác minh."
+        elif m["soThuTu"] > 1000:
             cang[0] = "Từ HSK 4 (quyết định 18.75): từ Nhật tương đương, nghĩa Việt, chủ đề là bản nháp Claude soạn (tham khảo CVDICT, CC-CEDICT); máy đã kiểm tra từ Nhật có trong JMdict. Chưa có người xác minh."
         elif m["soThuTu"] > 100:
             cang[0] = "Từ Nhật tương đương và chủ đề là bản nháp Claude soạn; nghĩa Việt rút gọn từ CVDICT (bản dịch máy). Chưa có người xác minh."
