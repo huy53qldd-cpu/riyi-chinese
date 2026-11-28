@@ -235,6 +235,14 @@ export function BuoiTuVungCap4({ bai, hanViet }) {
           <DanhSachTu ds={tenRieng} />
         </Muc>
       )}
+      {bai.tuPhu?.length > 0 && (
+        <Muc
+          tieuDe={`Từ khác trong bài (${bai.tuPhu.length})`}
+          phu="Những từ ngoài danh sách HSK 1–3 có trong câu của bài. Chỉ cần hiểu khi đọc, không bắt buộc nhớ."
+        >
+          <DanhSachTu ds={bai.tuPhu} hanViet={hanViet} nhanCap />
+        </Muc>
+      )}
       {bai.tuBoSung2025?.length > 0 && (
         <Muc
           tieuDe={`Từ bổ sung HSK ${cap} bản 2025 (${bai.tuBoSung2025.length})`}

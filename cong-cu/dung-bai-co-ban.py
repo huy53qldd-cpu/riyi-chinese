@@ -717,6 +717,21 @@ def dung_bai_cap4(nguon, tu_vung, am_co, cap=4):
     if "cumTu" in nguon:
         ra["cumTu"] = [cau(c, py, f"{noi} cụm từ", viet=v) for c, py, v in nguon["cumTu"]]
 
+    # Từ ngoài HSK 1–3 có trong câu của bài (máy soát, quyết định 18.94): hsk<cấp>-tu-phu.json
+    f_tp = NGUON / f"hsk{cap}-tu-phu.json"
+    if f_tp.exists():
+        tp = json.loads(f_tp.read_text(encoding="utf-8")).get(str(b), [])
+        if tp:
+            ra["tuPhu"] = []
+            for x in tp:  # [từ, pinyin, nghĩa, (cấp HSK 2025)]
+                m = cau(x[0], x[1], f"{noi} từ khác trong bài", viet=x[2])
+                w = tu_vung.get(x[0])
+                if w:
+                    m["idTuVung"] = w["id"]
+                if len(x) > 3:
+                    m["capHsk"] = x[3]
+                ra["tuPhu"].append(m)
+
     # Từ HSK bản 2025 sách không dạy, gắn vào bài có chủ đề khớp (hsk4-tu-bo-sung.json, nếu đã có)
     f_bs = NGUON / f"hsk{cap}-tu-bo-sung.json"
     bo_sung = json.loads(f_bs.read_text(encoding="utf-8")).get(str(b), []) if f_bs.exists() else []
