@@ -217,7 +217,8 @@ export function BuoiBaiKhoaCap4({ bai, tu, den }) {
 export function BuoiTuVungCap4({ bai, hanViet }) {
   const cap = useCap();
   const tong = bai.hoiThoai.reduce((t, h) => t + h.tuMoi.length, 0);
-  const tenRieng = bai.hoiThoai.flatMap((h) => h.tenRieng ?? []);
+  // Tên riêng gộp từ mọi bài khoá, bỏ tên lặp (một nhân vật có thể xuất hiện ở nhiều bài khoá)
+  const tenRieng = [...new Map(bai.hoiThoai.flatMap((h) => h.tenRieng ?? []).map((t) => [t.trung, t])).values()];
   return (
     <div className="flex flex-col gap-4">
       <p className={`text-chu-mo m-0 leading-relaxed ${CHU_NHO}`}>

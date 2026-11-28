@@ -328,8 +328,7 @@ export default function TabChuHan() {
             <div>
               {capTraCuu && (
                 <p className="text-chu-mo m-0 mb-3 text-[length:var(--co-chu-latin-nho)] leading-relaxed">
-                  HSK {capTraCuu} chỉ để tra cứu và luyện thêm, chưa có trong bài học hằng ngày. Nội
-                  dung là bản nháp, chưa có người kiểm tra.
+                  HSK {capTraCuu} chỉ để tra cứu và luyện thêm, chưa có trong bài học hằng ngày.
                 </p>
               )}
               <p className="text-chu-mo m-0 mb-3 text-[length:var(--co-chu-latin-nho)] leading-relaxed">
