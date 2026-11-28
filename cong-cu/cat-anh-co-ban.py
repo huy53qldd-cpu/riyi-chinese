@@ -22,7 +22,9 @@ Cách chạy:  python cong-cu/cat-anh-co-ban.py
 """
 
 import io
+import json
 import os
+import sys
 from pathlib import Path
 
 import pymupdf
@@ -260,7 +262,122 @@ def anh_trang(d, so, bo_dem):
     return bo_dem[so]
 
 
-def main():
+# ---------------------------------------------------------------------------
+# CẤP 4 (HSK标准教程 4, quyết định 18.76)
+# Khung cắt ghi ngay trong file nguồn, theo TỈ LỆ 0–1 của trang PDF:
+#   hsk4-bai-XX.json: khoiDong.trang + khoiDong.khung {"A": [x0, y0, x1, y1]}
+#   hsk4-bt-XX.json:  anhCat {"bt-p12-1": [trangPdf, x0, y0, x1, y1]}  (sách bài tập)
+# Bài 1–10 nằm ở quyển 上, bài 11–20 ở quyển 下.
+# ---------------------------------------------------------------------------
+RA4 = GOC / "public" / "du-lieu" / "co-ban" / "hsk4" / "hinh"
+NGUON = GOC / "cong-cu" / "co-ban" / "nguon"
+DO_PHAN_GIAI = 4  # render trang PDF gấp 4 lần (khoảng 2400 px rộng, ngang bản scan)
+
+
+def tim_pdf_cap4(loai, quyen):
+    """loai: 'sach' (giáo khoa) hoặc 'bt' (sách bài tập); quyen: '上' hoặc '下'."""
+    for r, _, fs in os.walk(GOC / "Giao_trinh" / "HSK4"):
+        for x in fs:
+            if not x.endswith(".pdf"):
+                continue
+            if loai == "sach" and x.endswith("课本.pdf") and f"（{quyen}）" in x:
+                return Path(r) / x
+            if loai == "bt" and x.endswith(f"练习册{quyen}.pdf"):
+                return Path(r) / x
+    raise FileNotFoundError(f"không thấy PDF {loai} quyển {quyen} trong Giao_trinh/HSK4")
+
+
+def cat_theo_ti_le(d, bo_dem, trang, khung, ten, thu_muc):
+    """Cắt một khung (tỉ lệ 0–1) của trang PDF, thu nhỏ, lưu WebP. Trả về số byte."""
+    if trang not in bo_dem:
+        pix = d[trang - 1].get_pixmap(matrix=pymupdf.Matrix(DO_PHAN_GIAI, DO_PHAN_GIAI))
+        bo_dem[trang] = Image.open(io.BytesIO(pix.tobytes("png"))).convert("RGB")
+    trang_anh = bo_dem[trang]
+    r, c = trang_anh.size
+    x0, y0, x1, y1 = khung
+    anh = trang_anh.crop((round(x0 * r), round(y0 * c), round(x1 * r), round(y1 * c)))
+    if anh.width > RONG_TOI_DA:
+        anh = anh.resize((RONG_TOI_DA, round(anh.height * RONG_TOI_DA / anh.width)), Image.LANCZOS)
+    ra = thu_muc / f"{ten}.webp"
+    anh.save(ra, "WEBP", quality=60, method=6)
+    return ra.stat().st_size
+
+
+def main_cap4():
+    """Cắt ảnh mọi bài cấp 4 đã có nguồn (khởi động của sách giáo khoa, ảnh sách bài tập)."""
+    tong = dem = 0
+    mo = {}  # (loại, quyển) -> (tài liệu PDF, bộ nhớ đệm trang)
+    for f in sorted(NGUON.glob("hsk4-bai-*.json")):
+        nguon = json.loads(f.read_text(encoding="utf-8"))
+        bai = nguon["bai"]
+        quyen = nguon.get("quyen") or ("上" if bai <= 10 else "下")
+        thu_muc = RA4 / f"bai-{bai:02d}"
+        thu_muc.mkdir(parents=True, exist_ok=True)
+        kd = nguon.get("khoiDong")
+        if kd and kd.get("khung"):
+            if ("sach", quyen) not in mo:
+                mo["sach", quyen] = (pymupdf.open(tim_pdf_cap4("sach", quyen)), {})
+            d, bo_dem = mo["sach", quyen]
+            for ma, khung in kd["khung"].items():
+                tong += cat_theo_ti_le(d, bo_dem, kd["trang"], khung, f"khoi-dong-{ma}", thu_muc)
+                dem += 1
+        f_bt = NGUON / f"hsk4-bt-{bai:02d}.json"
+        if f_bt.exists():
+            anh_cat = json.loads(f_bt.read_text(encoding="utf-8")).get("anhCat", {})
+            if anh_cat and ("bt", quyen) not in mo:
+                mo["bt", quyen] = (pymupdf.open(tim_pdf_cap4("bt", quyen)), {})
+            for ten, (trang, *khung) in anh_cat.items():
+                d, bo_dem = mo["bt", quyen]
+                tong += cat_theo_ti_le(d, bo_dem, trang, khung, ten, thu_muc)
+                dem += 1
+    print(f"HSK 4: {dem} ảnh, {tong / 1e6:.2f} MB")
+
+
+# ---------------------------------------------------------------------------
+# CẤP 2 (新HSK教程2, quyết định 18.83): ảnh khởi động + ảnh tả tranh của phần luyện tập.
+# Khung ghi trong file nguồn, theo TỈ LỆ 0–1 của trang PDF (số trang PDF, từ 1):
+#   hsk2-bai-XX.json: khoiDong.trang + khoiDong.khung {"A": [x0, y0, x1, y1]}
+#                     anhCat {"ta-tranh-1": [trangPdf, x0, y0, x1, y1]}
+# PDF sách nằm ở Giao_trinh/HSK2/sach-3.0/ (bản scan, không lên GitHub).
+# ---------------------------------------------------------------------------
+RA2 = GOC / "public" / "du-lieu" / "co-ban" / "hsk2" / "hinh"
+PDF_CAP2 = GOC / "Giao_trinh" / "HSK2" / "sach-3.0" / "xin-hsk-2.pdf"
+PDF_BT_CAP2 = GOC / "Giao_trinh" / "HSK2" / "sach-3.0" / "xin-hsk-2-bt.pdf"  # 学练手册 (ảnh quét)
+
+
+def main_cap2():
+    """Cắt ảnh mọi bài cấp 2 đã có nguồn."""
+    if not PDF_CAP2.exists():
+        print(f"HSK 2: không thấy {PDF_CAP2}")
+        return
+    tong = dem = 0
+    d, bo_dem = pymupdf.open(PDF_CAP2), {}
+    for f in sorted(NGUON.glob("hsk2-bai-*.json")):
+        nguon = json.loads(f.read_text(encoding="utf-8"))
+        thu_muc = RA2 / f"bai-{nguon['bai']:02d}"
+        thu_muc.mkdir(parents=True, exist_ok=True)
+        kd = nguon.get("khoiDong")
+        if kd and kd.get("khung"):
+            for ma, khung in kd["khung"].items():
+                tong += cat_theo_ti_le(d, bo_dem, kd["trang"], khung, f"khoi-dong-{ma}", thu_muc)
+                dem += 1
+        for ten, (trang, *khung) in nguon.get("anhCat", {}).items():
+            tong += cat_theo_ti_le(d, bo_dem, trang, khung, ten, thu_muc)
+            dem += 1
+    # Ảnh sách bài tập 学练手册 (18.87): khung ghi trong nguon/hsk2-sach-bai-tap/bai-XX.json
+    if PDF_BT_CAP2.exists():
+        d2, bo_dem2 = pymupdf.open(PDF_BT_CAP2), {}
+        for f in sorted((NGUON / "hsk2-sach-bai-tap").glob("bai-*.json")):
+            nguon = json.loads(f.read_text(encoding="utf-8"))
+            thu_muc = RA2 / f"bai-{nguon['bai']:02d}"
+            thu_muc.mkdir(parents=True, exist_ok=True)
+            for ten, (trang, *khung) in nguon.get("anhCat", {}).items():
+                tong += cat_theo_ti_le(d2, bo_dem2, trang, khung, ten, thu_muc)
+                dem += 1
+    print(f"HSK 2: {dem} ảnh, {tong / 1e6:.2f} MB")
+
+
+def main_cap1():
     f = next(Path(r) / x for r, _, fs in os.walk(GOC / "Giao_trinh" / "HSK1") for x in fs if x.endswith("HSK标准教程1.pdf"))
     d = pymupdf.open(f)
     bo_dem, tong, dem = {}, 0, 0
@@ -278,6 +395,59 @@ def main():
             dem += 1
     print(f"Sách giáo khoa: {dem} ảnh, {tong / 1e6:.2f} MB")
     cat_bai_tap()
+
+
+# ---------------------------------------------------------------------------
+# CẤP 3 (khung 新HSK教程3, quyết định 18.89). Nội dung tự soạn nên thường không cắt ảnh sách;
+# vẫn hỗ trợ khoiDong/anhCat nếu sau này cần.
+#   hsk3-bai-XX.json: khoiDong.trang + khoiDong.khung; anhCat (nếu có) [trangPdf, x0, y0, x1, y1]
+#   hsk3-bt-XX.json:  anhCat [trangPdf sách bài tập, x0, y0, x1, y1]
+# ---------------------------------------------------------------------------
+RA3 = GOC / "public" / "du-lieu" / "co-ban" / "hsk3" / "hinh"
+PDF_CAP3 = GOC / "Giao_trinh" / "HSK3" / "xin-hsk-3.pdf"
+PDF_BT_CAP3 = GOC / "Giao_trinh" / "HSK3" / "xin-hsk-3-bt.pdf"
+
+
+def main_cap3():
+    """Cắt ảnh mọi bài cấp 3 đã có nguồn (khởi động, ảnh tự chọn của sách giáo khoa, ảnh sách bài tập)."""
+    if not PDF_CAP3.exists():
+        print(f"HSK 3: không thấy {PDF_CAP3}")
+        return
+    tong = dem = 0
+    d, bo_dem = pymupdf.open(PDF_CAP3), {}
+    d2, bo_dem2 = (pymupdf.open(PDF_BT_CAP3), {}) if PDF_BT_CAP3.exists() else (None, {})
+    for f in sorted(NGUON.glob("hsk3-bai-*.json")):
+        nguon = json.loads(f.read_text(encoding="utf-8"))
+        bai = nguon["bai"]
+        thu_muc = RA3 / f"bai-{bai:02d}"
+        thu_muc.mkdir(parents=True, exist_ok=True)
+        kd = nguon.get("khoiDong")
+        if kd and kd.get("khung"):
+            for ma, khung in kd["khung"].items():
+                tong += cat_theo_ti_le(d, bo_dem, kd["trang"], khung, f"khoi-dong-{ma}", thu_muc)
+                dem += 1
+        for ten, (trang, *khung) in nguon.get("anhCat", {}).items():
+            tong += cat_theo_ti_le(d, bo_dem, trang, khung, ten, thu_muc)
+            dem += 1
+        f_bt = NGUON / f"hsk3-bt-{bai:02d}.json"
+        if f_bt.exists() and d2 is not None:
+            for ten, (trang, *khung) in json.loads(f_bt.read_text(encoding="utf-8")).get("anhCat", {}).items():
+                tong += cat_theo_ti_le(d2, bo_dem2, trang, khung, ten, thu_muc)
+                dem += 1
+    print(f"HSK 3: {dem} ảnh, {tong / 1e6:.2f} MB")
+
+
+def main():
+    """Không có đối số: cắt cả hai cấp. 'python cat-anh-co-ban.py 4' chỉ cắt cấp 4."""
+    cap = sys.argv[1:] or ["1", "2", "3", "4"]
+    if "1" in cap:
+        main_cap1()
+    if "2" in cap:
+        main_cap2()
+    if "3" in cap:
+        main_cap3()
+    if "4" in cap:
+        main_cap4()
 
 
 if __name__ == "__main__":

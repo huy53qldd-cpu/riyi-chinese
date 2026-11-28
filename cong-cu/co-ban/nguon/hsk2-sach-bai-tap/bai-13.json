@@ -1,0 +1,305 @@
+{
+ "_ghiChu": "Sách bài tập 《新HSK教程2》学练手册 (外研社 2026), chủ dự án cung cấp; quyết định 18.87. Mỗi bài lấy: 字词拓展 (câu hoàn thành), 阅读 Part I–IV, 书写 Part I–II. KHÔNG lấy 听力 (không có file nghe của sách bài tập, sách không in lời nghe) và phần tập viết chữ (app đã có Tab chữ Hán). Sách không có đáp án: Claude tự giải. Dịch Việt do Claude làm. Pinyin sinh bằng cong-cu/sinh-pinyin-luyen-them.py. anhCat: [trang PDF sách bài tập (từ 1), x0, y0, x1, y1] theo tỉ lệ trang.",
+ "bai": 13,
+ "trang": [
+  123,
+  132
+ ],
+ "anhCat": {
+  "bt-13-d1-A": [
+   128,
+   0.238,
+   0.255,
+   0.454,
+   0.343
+  ],
+  "bt-13-d1-B": [
+   128,
+   0.647,
+   0.253,
+   0.864,
+   0.342
+  ],
+  "bt-13-d1-C": [
+   128,
+   0.239,
+   0.376,
+   0.455,
+   0.464
+  ],
+  "bt-13-d1-D": [
+   128,
+   0.728,
+   0.371,
+   0.807,
+   0.466
+  ]
+ },
+ "nhom": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Mở rộng từ: 上网 + 名字 → 网名, 红色 + 花 → 红花, 大 + 楼 → 大楼. Điền từ mới vào câu",
+   "tu": [
+    "网名",
+    "红花",
+    "大楼"
+   ],
+   "cau": [
+    [
+     "这些___真漂亮，你想不想买一些？",
+     "红花",
+     "Những bông hoa đỏ này đẹp thật, bạn có muốn mua một ít không?"
+    ],
+    [
+     "你的___叫什么？是“小月”吗？",
+     "网名",
+     "Tên trên mạng của bạn là gì? Là “Tiểu Nguyệt” à?"
+    ],
+    [
+     "旁边那个___里可能有洗手间，你去那里找找吧。",
+     "大楼",
+     "Trong tòa nhà lớn bên cạnh có lẽ có nhà vệ sinh, bạn đến đó tìm thử đi."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+   "hinh": [
+    "bt-13-d1-A",
+    "bt-13-d1-B",
+    "bt-13-d1-C",
+    "bt-13-d1-D"
+   ],
+   "cau": [
+    [
+     "学生们都在教室里面坐着。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "C",
+     "Học sinh đều đang ngồi trong lớp học. (tranh lớp học có cô giáo đứng trước bảng)"
+    ],
+    [
+     "左边是男洗手间，右边是女洗手间。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "A",
+     "Bên trái là nhà vệ sinh nam, bên phải là nhà vệ sinh nữ. (tranh hành lang có biển nam/nữ)"
+    ],
+    [
+     "桌子上的花好漂亮，是谁送的？",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "B",
+     "Hoa trên bàn đẹp quá, ai tặng vậy? (tranh lẵng hoa hướng dương)"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+   "tu": [
+    "教",
+    "那样",
+    "上面",
+    "新年",
+    "完"
+   ],
+   "cau": [
+    [
+     "我送你一个本子，___你就可以写字了。",
+     "那样",
+     "Mình tặng bạn một cuốn vở, như vậy bạn có thể viết chữ rồi."
+    ],
+    [
+     "桌子___的咖啡和奶茶都是我点的。",
+     "上面",
+     "Cà phê và trà sữa trên bàn đều là tôi gọi."
+    ],
+    [
+     "女：你们喜欢上谁的课？男：我们都喜欢上王老师的课，因为她___得很好。",
+     "教",
+     "Nữ: Các bạn thích học tiết của ai? Nam: Bọn mình đều thích học tiết của cô Vương, vì cô dạy rất hay."
+    ],
+    [
+     "男：你下午要去商场吗？女：对，___快要到了，我想给奶奶准备一个礼物。",
+     "新年",
+     "Nam: Chiều nay bạn đi trung tâm thương mại à? Nữ: Ừ, sắp đến năm mới rồi, mình muốn chuẩn bị một món quà cho bà."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+   "chung": [
+    "但是我没有女朋友，找谁一起去看电影呢？",
+    "可能会下雨。",
+    "没有，我还比他高一点儿呢。",
+    "我就是想告诉你，我要去上海旅游了。",
+    "他出去了，一会儿就回来。"
+   ],
+   "cau": [
+    [
+     "你找我有什么事情吗？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "D",
+     "Bạn tìm tôi có việc gì không? — Tôi chỉ muốn nói với bạn là tôi sắp đi Thượng Hải du lịch."
+    ],
+    [
+     "明天天气怎么样？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "B",
+     "Thời tiết ngày mai thế nào? — Có thể sẽ mưa."
+    ],
+    [
+     "你儿子现在比你高了吧？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "C",
+     "Con trai bạn giờ cao hơn bạn rồi nhỉ? — Chưa đâu, tôi còn cao hơn nó một chút đấy."
+    ],
+    [
+     "家月送了我两张电影票。",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "A",
+     "Gia Nguyệt tặng tôi hai vé xem phim. — Nhưng tôi không có bạn gái, rủ ai đi xem phim cùng đây?"
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+   "cau": [
+    [
+     "我教会奶奶上网买东西了，她很高兴。她说：“在家就能买东西，还比去商场买便宜一些，真不错！”奶奶为什么很高兴？",
+     [
+      "买的东西好",
+      "能去商场了",
+      "会上网买东西了"
+     ],
+     "C",
+     "Tôi dạy bà cách mua đồ trên mạng, bà rất vui; bà nói ở nhà cũng mua được, lại rẻ hơn mua ở trung tâm thương mại. Vì sao bà vui? — Vì bà đã biết mua đồ trên mạng."
+    ],
+    [
+     "过完新年，我们就要开学了。陈天中告诉我，李老师要回国了，我们班会有一个新老师。他说新老师比李老师小两岁，个子高高的，还很爱笑。新老师：",
+     [
+      "回国了",
+      "个子高",
+      "比我们大两岁"
+     ],
+     "B",
+     "Qua năm mới là chúng tôi khai giảng; Trần Thiên Trung bảo thầy Lý sắp về nước, lớp sẽ có giáo viên mới, kém thầy Lý hai tuổi, dáng cao, rất hay cười. — Giáo viên mới dáng cao."
+    ],
+    [
+     "今天下班回到家，我一开门，丈夫就送给我一个礼物。没想到，他记得我的生日，早早地回来做了生日面，还给我准备了生日礼物。丈夫：",
+     [
+      "没有去上班",
+      "没有准备礼物",
+      "记得妻子生日"
+     ],
+     "C",
+     "Hôm nay tan làm về nhà, vừa mở cửa chồng đã tặng tôi một món quà; không ngờ anh nhớ sinh nhật tôi, về sớm nấu mì sinh nhật và chuẩn bị quà. — Người chồng nhớ sinh nhật vợ."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+   "luaChonThuong": true,
+   "cau": [
+    [
+     "写一笔：笔 = ？ + 毛",
+     [
+      "A 讠",
+      "B 阝",
+      "C ⺮",
+      "D 十"
+     ],
+     "C",
+     "笔 = ⺮ + 毛"
+    ],
+    [
+     "那样：那 = …… + ？",
+     [
+      "A 讠",
+      "B 阝",
+      "C ⺮",
+      "D 十"
+     ],
+     "B",
+     "那 = phần bên trái + 阝"
+    ],
+    [
+     "告诉：诉 = ？ + 斥",
+     [
+      "A 讠",
+      "B 阝",
+      "C ⺮",
+      "D 十"
+     ],
+     "A",
+     "诉 = 讠 + 斥"
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+   "cau": [
+    [
+     "（___）望能再见到你。",
+     "希望能再见到你。",
+     "Mong là có thể gặp lại bạn.",
+     "Chữ cần viết đọc là xī"
+    ],
+    [
+     "朋友送给我一个新（___）礼物。",
+     "朋友送给我一个新年礼物。",
+     "Bạn tặng tôi một món quà năm mới.",
+     "Chữ cần viết đọc là nián"
+    ],
+    [
+     "我还不舒服，（___）能下周再去上班。",
+     "我还不舒服，可能下周再去上班。",
+     "Tôi vẫn chưa khỏe, có lẽ tuần sau mới đi làm lại.",
+     "Chữ cần viết đọc là kě"
+    ]
+   ]
+  }
+ ]
+}

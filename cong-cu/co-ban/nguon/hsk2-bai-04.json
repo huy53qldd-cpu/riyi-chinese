@@ -1,0 +1,213 @@
+{
+ "_ghiChu": "Chép tay từ 新HSK教程2 (外研社 2026), bài 4, trang sách 29–36 (trang PDF 44–51). Bài này sách không có phần 小语的彩蛋. Pinyin thanh GỐC (sách in 不太 bú tài, 不错 búcuò → ghi bù). Dịch Việt, đáp án mẫu, đáp án khởi động do Claude làm.",
+ "bai": 4,
+ "ten": ["你穿红色的很好看", "nǐ chuān hóng sè de hěn hǎo kàn", "Bạn mặc màu đỏ rất đẹp"],
+ "khoiDong": {
+  "tieuDe": "Chọn ảnh tương ứng với từ",
+  "trang": 44,
+  "anh": ["A", "B", "C", "D"],
+  "khung": {"A": [0.152, 0.517, 0.324, 0.630], "B": [0.341, 0.517, 0.514, 0.630], "C": [0.531, 0.517, 0.705, 0.630], "D": [0.721, 0.517, 0.896, 0.630]},
+  "tu": [["裤子", "kù zi", "A"], ["书包", "shū bāo", "D"], ["过去", "guò qù", "B"], ["颜色", "yán sè", "C"]]
+ },
+ "hoiThoai": [
+  {
+   "am": "04-1",
+   "boiCanh": ["在商场门口，王一雪和刘小雪在聊天儿。", "zài shāng chǎng mén kǒu Wáng Yī xuě hé Liú Xiǎo xuě zài liáo tiānr _", "Ở cửa trung tâm thương mại, Vương Nhất Tuyết và Lưu Tiểu Tuyết đang trò chuyện."],
+   "cauHoi": [
+    ["王一雪和刘小雪要去哪儿看看？", "Wáng Yī xuě hé Liú Xiǎo xuě yào qù nǎr _ kàn kan", [["商场", "shāng chǎng"], ["超市", "chāo shì"], ["学校", "xué xiào"]], "A"],
+    ["刘小雪为什么要进去看看？", "Liú Xiǎo xuě wèi shén me yào jìn qù kàn kan", [["想买条裤子", "xiǎng mǎi tiáo kù zi"], ["妈妈让她进去", "mā ma ràng tā jìn qù"], ["想给妈妈买衣服", "xiǎng gěi mā ma mǎi yī fu"]], "A"]
+   ],
+   "cau": [
+    ["刘小雪", "妈妈，我们来过这家商场吗？", "mā ma wǒ men lái guo zhè jiā shāng chǎng ma", "Mẹ ơi, mình đến trung tâm thương mại này bao giờ chưa?"],
+    ["王一雪", "没来过，这是新开的。", "méi lái guo zhè shì xīn kāi de", "Chưa đến, chỗ này mới mở."],
+    ["刘小雪", "我们进去看看吧。", "wǒ men jìn qù kàn kan ba", "Mình vào xem thử đi."],
+    ["王一雪", "好啊！你想买点儿什么？", "hǎo a nǐ xiǎng mǎi diǎnr _ shén me", "Được! Con muốn mua gì nào?"],
+    ["刘小雪", "我想买条裤子。", "wǒ xiǎng mǎi tiáo kù zi", "Con muốn mua một cái quần."],
+    ["王一雪", "没问题。", "méi wèn tí", "Không vấn đề gì."]
+   ],
+   "tuMoi": [
+    ["过", "guo", "trợ từ", "đã từng (đặt sau động từ)"],
+    ["商场", "shāng chǎng", "danh từ", "trung tâm thương mại, cửa hàng bách hoá"],
+    ["进去", "jìn qù", "động từ", "đi vào (rời chỗ người nói)"],
+    ["条", "tiáo", "lượng từ", "cái, con, chiếc (vật dài, hẹp, mỏng)"],
+    ["裤子", "kù zi", "danh từ", "quần"]
+   ],
+   "tenRieng": [
+    ["刘小雪", "Liú Xiǎo xuě", "Lưu Tiểu Tuyết (con gái của Lưu Minh và Vương Nhất Tuyết)"]
+   ]
+  },
+  {
+   "am": "04-3",
+   "boiCanh": ["在商场，王一雪和刘小雪在看衣服。", "zài shāng chǎng Wáng Yī xuě hé Liú Xiǎo xuě zài kàn yī fu", "Ở trung tâm thương mại, hai mẹ con đang xem quần áo."],
+   "cauHoi": [
+    ["刘小雪想买什么？", "Liú Xiǎo xuě xiǎng mǎi shén me", [["白色的衣服", "bái sè de yī fu"], ["红色的衣服", "hóng sè de yī fu"], ["白色的裤子", "bái sè de kù zi"]], "C"],
+    ["王一雪让刘小雪试试什么？", "Wáng Yī xuě ràng Liú Xiǎo xuě shì shi shén me", [["白色的衣服", "bái sè de yī fu"], ["红色的衣服", "hóng sè de yī fu"], ["红色的裤子", "hóng sè de kù zi"]], "C"]
+   ],
+   "cau": [
+    ["刘小雪", "妈妈，我想买这条白色的裤子。", "mā ma wǒ xiǎng mǎi zhè tiáo bái sè de kù zi", "Mẹ ơi, con muốn mua cái quần trắng này."],
+    ["王一雪", "你有很多白色的衣服，为什么还买白色的？", "nǐ yǒu hěn duō bái sè de yī fu wèi shén me hái mǎi bái sè de", "Con có nhiều đồ trắng rồi, sao còn mua màu trắng nữa?"],
+    ["刘小雪", "因为我喜欢白色啊！", "yīn wèi wǒ xǐ huan bái sè a", "Vì con thích màu trắng mà!"],
+    ["王一雪", "我觉得这条白色的不太好看，你试试那条红色的吧。", "wǒ jué de zhè tiáo bái sè de bù tài hǎo kàn nǐ shì shi nà tiáo hóng sè de ba", "Mẹ thấy cái trắng này không đẹp lắm, con thử cái màu đỏ kia xem."],
+    ["刘小雪", "我没穿过红色的，红色的好看吗？", "wǒ méi chuān guo hóng sè de hóng sè de hǎo kàn ma", "Con chưa mặc màu đỏ bao giờ, màu đỏ có đẹp không ạ?"],
+    ["王一雪", "就是因为没穿过，所以要试试啊！", "jiù shì yīn wèi méi chuān guo suǒ yǐ yào shì shi a", "Chính vì chưa mặc bao giờ nên mới phải thử chứ!"]
+   ],
+   "tuMoi": [
+    ["白色", "bái sè", "danh từ", "màu trắng"],
+    ["因为", "yīn wèi", "liên từ", "vì, bởi vì"],
+    ["试", "shì", "động từ", "thử"],
+    ["红色", "hóng sè", "danh từ", "màu đỏ"],
+    ["所以", "suǒ yǐ", "liên từ", "cho nên, vì vậy"]
+   ]
+  },
+  {
+   "am": "04-5",
+   "boiCanh": ["在商场，王一雪和刘小雪在看书包。", "zài shāng chǎng Wáng Yī xuě hé Liú Xiǎo xuě zài kàn shū bāo", "Ở trung tâm thương mại, hai mẹ con đang xem cặp sách."],
+   "cauHoi": [
+    ["刘小雪想买什么？", "Liú Xiǎo xuě xiǎng mǎi shén me", [["新书", "xīn shū"], ["书包", "shū bāo"], ["衣服", "yī fu"]], "B"],
+    ["王一雪和刘小雪觉得哪个好看？", "Wáng Yī xuě hé Liú Xiǎo xuě jué de nǎ ge hǎo kàn", [["红色的", "hóng sè de"], ["绿色的", "lǜ sè de"], ["黑色的", "hēi sè de"]], "B"]
+   ],
+   "cau": [
+    ["刘小雪", "妈妈，我想买个新书包。", "mā ma wǒ xiǎng mǎi ge xīn shū bāo", "Mẹ ơi, con muốn mua một cái cặp sách mới."],
+    ["王一雪", "好，那边卖书包，我们过去看看吧。", "hǎo nà biān mài shū bāo wǒ men guò qù kàn kan ba", "Được, đằng kia bán cặp sách, mình qua đó xem đi."],
+    ["刘小雪", "这么多漂亮的书包！", "zhè me duō piào liang de shū bāo", "Nhiều cặp đẹp quá!"],
+    ["王一雪", "红色的、绿色的、黑色的，你想买哪个？", "hóng sè de lǜ sè de hēi sè de nǐ xiǎng mǎi nǎ ge", "Cái đỏ, cái xanh lá, cái đen, con muốn mua cái nào?"],
+    ["刘小雪", "绿色的吧。", "lǜ sè de ba", "Cái xanh lá ạ."],
+    ["王一雪", "不错，我也觉得绿色的更好看。", "bù cuò wǒ yě jué de lǜ sè de gèng hǎo kàn", "Được đấy, mẹ cũng thấy cái xanh lá đẹp hơn."]
+   ],
+   "tuMoi": [
+    ["书包", "shū bāo", "danh từ", "cặp sách"],
+    ["过去", "guò qù", "động từ", "qua đó, đi qua (rời chỗ người nói)"],
+    ["绿色", "lǜ sè", "danh từ", "màu xanh lá"],
+    ["黑色", "hēi sè", "danh từ", "màu đen"],
+    ["更", "gèng", "phó từ", "hơn, càng"]
+   ]
+  },
+  {
+   "am": "04-7",
+   "doanVan": true,
+   "dauDoan": [0],
+   "boiCanh": ["在房间，刘小雪在写日记。", "zài fáng jiān Liú Xiǎo xuě zài xiě rì jì", "Trong phòng, Lưu Tiểu Tuyết đang viết nhật ký."],
+   "cauHoi": [
+    ["商场里的东西不便宜。", "shāng chǎng li de dōng xi bù pián yi", [["对", "duì"], ["错", "cuò"]], "B"],
+    ["刘小雪穿红色的裤子很好看。", "Liú Xiǎo xuě chuān hóng sè de kù zi hěn hǎo kàn", [["对", "duì"], ["错", "cuò"]], "A"],
+    ["刘小雪和妈妈去了哪里？", "Liú Xiǎo xuě hé mā ma qù le nǎ lǐ", [["商场", "shāng chǎng"], ["超市", "chāo shì"], ["饭店", "fàn diàn"]], "A"],
+    ["商场里衣服的颜色怎么样？", "shāng chǎng li yī fu de yán sè zěn me yàng", [["很少", "hěn shǎo"], ["很多", "hěn duō"], ["不漂亮", "bù piào liang"]], "B"]
+   ],
+   "cau": [
+    ["", "我和妈妈去了一家商场。", "wǒ hé mā ma qù le yī jiā shāng chǎng", "Hôm nay mình với mẹ đi một trung tâm thương mại."],
+    ["", "因为是新开的，所以这几天东西很便宜。", "yīn wèi shì xīn kāi de suǒ yǐ zhè jǐ tiān dōng xi hěn pián yi", "Vì mới mở nên mấy hôm nay đồ rất rẻ."],
+    ["", "商场里的衣服颜色很多。", "shāng chǎng li de yī fu yán sè hěn duō", "Quần áo trong đó có rất nhiều màu."],
+    ["", "我没穿过红色的裤子，妈妈让我试了试，我觉得我穿红色的也很好看。", "wǒ méi chuān guo hóng sè de kù zi mā ma ràng wǒ shì le shì wǒ jué de wǒ chuān hóng sè de yě hěn hǎo kàn", "Mình chưa mặc quần đỏ bao giờ, mẹ bảo mình thử, mình thấy mình mặc màu đỏ cũng rất đẹp."]
+   ],
+   "tuMoi": [
+    ["颜色", "yán sè", "danh từ", "màu sắc"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["动态助词“过”", "Trợ từ động thái 过: đã từng"],
+   "mau": "Chủ ngữ + động từ + 过 + tân ngữ; phủ định: 没(有) + động từ + 过",
+   "giaiThich": "过 đặt sau động từ, cho biết hành động đã từng xảy ra trong quá khứ nhưng không kéo dài đến bây giờ (trải nghiệm). Phủ định: thêm 没(有) trước động từ, vẫn giữ 过. Câu hỏi có ba kiểu: thêm 吗 cuối câu; thêm 没有 cuối câu; hoặc động từ + 没 + động từ + 过.",
+   "viDu": [
+    ["她去过中国。", "tā qù guo Zhōng guó", "Cô ấy đã từng đến Trung Quốc."],
+    ["我吃过饺子，很好吃。", "wǒ chī guo jiǎo zi hěn hǎo chī", "Tôi đã từng ăn sủi cảo, ngon lắm."],
+    ["她没去过中国。", "tā méi qù guo Zhōng guó", "Cô ấy chưa từng đến Trung Quốc."],
+    ["陈天中吃过饺子没有？", "Chén Tiān zhōng chī guo jiǎo zi méi yǒu", "Trần Thiên Trung ăn sủi cảo bao giờ chưa?"],
+    ["你看没看过那个电影？", "nǐ kàn méi kàn guo nà ge diàn yǐng", "Bạn đã xem bộ phim đó chưa?"]
+   ],
+   "luyen": [
+    ["A：今天晚上我想看个电影。B：这个电影不错，___，你也看看吧。", "jīn tiān wǎn shang wǒ xiǎng kàn ge diàn yǐng zhè ge diàn yǐng bù cuò _ nǐ yě kàn kan ba", "Mình đã xem rồi", "A：今天晚上我想看个电影。B：这个电影不错，我看过，你也看看吧。", "jīn tiān wǎn shang wǒ xiǎng kàn ge diàn yǐng zhè ge diàn yǐng bù cuò wǒ kàn guo nǐ yě kàn kan ba", "A: Tối nay tôi muốn xem phim. B: Phim này hay đấy, tôi xem rồi, bạn cũng xem đi."],
+    ["A：这家超市的苹果好吃吗？B：___，我也不知道。", "zhè jiā chāo shì de píng guǒ hǎo chī ma _ wǒ yě bù zhī dào", "Chưa từng ăn", "A：这家超市的苹果好吃吗？B：我没吃过，我也不知道。", "zhè jiā chāo shì de píng guǒ hǎo chī ma wǒ méi chī guo wǒ yě bù zhī dào", "A: Táo của siêu thị này có ngon không? B: Tôi chưa ăn bao giờ, tôi cũng không biết."],
+    ["A：___北京没有？B：___。", "_ Běi jīng méi yǒu _", "Hỏi và trả lời về trải nghiệm", "A：你去过北京没有？B：我去过北京。", "nǐ qù guo Běi jīng méi yǒu wǒ qù guo Běi jīng", "A: Bạn đến Bắc Kinh bao giờ chưa? B: Tôi đến Bắc Kinh rồi."]
+   ]
+  },
+  {
+   "ten": ["因果复句“因为……，所以……”", "Câu ghép nhân quả 因为……，所以……"],
+   "mau": "因为 + nguyên nhân，所以 + kết quả",
+   "giaiThich": "因为 nêu nguyên nhân, 所以 nêu kết quả. Có thể dùng cả cặp, hoặc chỉ dùng một trong hai từ.",
+   "viDu": [
+    ["就是因为没穿过，所以要试试啊！", "jiù shì yīn wèi méi chuān guo suǒ yǐ yào shì shi a", "Chính vì chưa mặc bao giờ nên mới phải thử chứ!"],
+    ["因为我生病了，今天没去上班。", "yīn wèi wǒ shēng bìng le jīn tiān méi qù shàng bān", "Vì tôi bị ốm nên hôm nay không đi làm."],
+    ["我没去过他家，所以让他来车站接我。", "wǒ méi qù guo tā jiā suǒ yǐ ràng tā lái chē zhàn jiē wǒ", "Tôi chưa đến nhà anh ấy bao giờ, nên nhờ anh ấy ra bến xe đón."]
+   ],
+   "luyen": [
+    ["A：你今天回来这么早啊！B：___。", "nǐ jīn tiān huí lái zhè me zǎo a _", "Giải thích vì sao về sớm", "A：你今天回来这么早啊！B：因为今天工作不多，所以下班早。", "nǐ jīn tiān huí lái zhè me zǎo a yīn wèi jīn tiān gōng zuò bù duō suǒ yǐ xià bān zǎo", "A: Hôm nay bạn về sớm thế! B: Vì hôm nay việc không nhiều nên tan làm sớm."],
+    ["A：你为什么想去西安旅游？B：___。", "nǐ wèi shén me xiǎng qù Xī ān lǚ yóu _", "Nêu lý do", "A：你为什么想去西安旅游？B：因为我看了网上的介绍，觉得西安很不错。", "nǐ wèi shén me xiǎng qù Xī ān lǚ yóu yīn wèi wǒ kàn le wǎng shang de jiè shào jué de Xī ān hěn bù cuò", "A: Sao bạn muốn đi du lịch Tây An? B: Vì tôi xem giới thiệu trên mạng, thấy Tây An rất tuyệt."],
+    ["A：天气这么好，你为什么不去外边玩玩？B：___。", "tiān qì zhè me hǎo nǐ wèi shén me bù qù wài bian wán wan _", "Nêu lý do ở nhà", "A：天气这么好，你为什么不去外边玩玩？B：因为我有点儿累，所以想在家休息休息。", "tiān qì zhè me hǎo nǐ wèi shén me bù qù wài bian wán wan yīn wèi wǒ yǒu diǎnr _ lèi suǒ yǐ xiǎng zài jiā xiū xi xiū xi", "A: Trời đẹp thế, sao bạn không ra ngoài chơi? B: Vì tôi hơi mệt nên muốn ở nhà nghỉ ngơi."]
+   ]
+  },
+  {
+   "ten": ["“的”字短语", "Cụm chữ 的: cái … (thay cho danh từ)"],
+   "mau": "Danh từ / đại từ / động từ / tính từ + 的 (= cái/người … đó)",
+   "giaiThich": "的 đặt sau danh từ, đại từ, động từ, tính từ… tạo thành cụm từ có chức năng như một danh từ, khi người nghe đã biết đang nói về vật gì: 红色的 = cái màu đỏ, 妈妈买的 = cái mẹ mua.",
+   "viDu": [
+    ["红色的、绿色的、黑色的，你想买哪个？", "hóng sè de lǜ sè de hēi sè de nǐ xiǎng mǎi nǎ ge", "Cái đỏ, cái xanh lá, cái đen, con muốn mua cái nào? (= cặp đỏ, cặp xanh, cặp đen)"],
+    ["这个面包是爸爸买的，妈妈买的在那儿。", "zhè ge miàn bāo shì bà ba mǎi de mā ma mǎi de zài nàr _", "Cái bánh mì này bố mua, cái mẹ mua ở đằng kia."],
+    ["这件衣服太贵了，还是买那件便宜的吧。", "zhè jiàn yī fu tài guì le hái shi mǎi nà jiàn pián yi de ba", "Cái áo này đắt quá, hay là mua cái rẻ kia đi."]
+   ],
+   "luyen": [
+    ["A：你看见我的书了吗？B：桌子上那本是___吗？", "nǐ kàn jiàn wǒ de shū le ma zhuō zi shang nà běn shì _ ma", "Của bạn", "A：你看见我的书了吗？B：桌子上那本是你的吗？", "nǐ kàn jiàn wǒ de shū le ma zhuō zi shang nà běn shì nǐ de ma", "A: Bạn có thấy sách của tôi không? B: Quyển trên bàn kia có phải của bạn không?"],
+    ["A：小明，来吃个苹果吧。你吃哪个？B：我要这个___。", "Xiǎo míng lái chī ge píng guǒ ba nǐ chī nǎ ge wǒ yào zhè ge _", "Quả to", "A：小明，来吃个苹果吧。你吃哪个？B：我要这个大的。", "Xiǎo míng lái chī ge píng guǒ ba nǐ chī nǎ ge wǒ yào zhè ge dà de", "A: Tiểu Minh, ăn táo đi. Con ăn quả nào? B: Con lấy quả to này."],
+    ["A：今天的饭菜是爸爸做的，好吃吗？B：好吃，但我更喜欢吃妈妈___。", "jīn tiān de fàn cài shì bà ba zuò de hǎo chī ma hǎo chī dàn wǒ gèng xǐ huan chī mā ma _", "Món mẹ nấu", "A：今天的饭菜是爸爸做的，好吃吗？B：好吃，但我更喜欢吃妈妈做的。", "jīn tiān de fàn cài shì bà ba zuò de hǎo chī ma hǎo chī dàn wǒ gèng xǐ huan chī mā ma zuò de", "A: Cơm hôm nay bố nấu, có ngon không? B: Ngon ạ, nhưng con thích ăn món mẹ nấu hơn."]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [["进去", "jìn qù"], ["书包", "shū bāo"], ["颜色", "yán sè"], ["条", "tiáo"], ["商场", "shāng chǎng"]],
+     "cau": [
+      ["我看见老师在教室里，你___找她吧。", "wǒ kàn jiàn lǎo shī zài jiào shì li nǐ _ zhǎo tā ba", "进去", "Tôi thấy cô giáo ở trong lớp, bạn vào tìm cô đi."],
+      ["你已经有一___黑色的裤子了，别买了。", "nǐ yǐ jīng yǒu yī _ hēi sè de kù zi le bié mǎi le", "条", "Bạn có một cái quần đen rồi, đừng mua nữa."],
+      ["我来过这家___，它是今年一月新开的。", "wǒ lái guo zhè jiā _ tā shì jīn nián yī yuè xīn kāi de", "商场", "Tôi từng đến trung tâm thương mại này, nó mới mở hồi tháng một năm nay."],
+      ["A：妈妈，你看见我的___了吗？B：没看见，你再找找吧。", "mā ma nǐ kàn jiàn wǒ de _ le ma méi kàn jiàn nǐ zài zhǎo zhao ba", "书包", "A: Mẹ ơi, mẹ có thấy cặp sách của con không? B: Mẹ không thấy, con tìm lại xem."],
+      ["A：你想买件什么___的衣服？B：我喜欢绿色，买绿色的吧。", "nǐ xiǎng mǎi jiàn shén me _ de yī fu wǒ xǐ huan lǜ sè mǎi lǜ sè de ba", "颜色", "A: Bạn muốn mua áo màu gì? B: Tôi thích màu xanh lá, mua cái xanh lá đi."]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    ["这家商场是新开的吗？", "zhè jiā shāng chǎng shì xīn kāi de ma", "是，这家商场是新开的。", "shì zhè jiā shāng chǎng shì xīn kāi de", "Đúng, trung tâm thương mại này mới mở."],
+    ["王一雪和刘小雪来过这家商场吗？", "Wáng Yī xuě hé Liú Xiǎo xuě lái guo zhè jiā shāng chǎng ma", "她们没来过。", "tā men méi lái guo", "Hai mẹ con chưa từng đến."],
+    ["王一雪觉得白色的裤子好看吗？", "Wáng Yī xuě jué de bái sè de kù zi hǎo kàn ma", "她觉得白色的裤子不太好看。", "tā jué de bái sè de kù zi bù tài hǎo kàn", "Chị ấy thấy quần trắng không đẹp lắm."],
+    ["刘小雪穿过红色的裤子吗？", "Liú Xiǎo xuě chuān guo hóng sè de kù zi ma", "她没穿过红色的裤子。", "tā méi chuān guo hóng sè de kù zi", "Tiểu Tuyết chưa từng mặc quần đỏ."],
+    ["商场里的书包怎么样？", "shāng chǎng li de shū bāo zěn me yàng", "商场里的书包很多，也很漂亮。", "shāng chǎng li de shū bāo hěn duō yě hěn piào liang", "Cặp sách trong trung tâm thương mại rất nhiều, lại đẹp."],
+    ["刘小雪想买哪个书包？", "Liú Xiǎo xuě xiǎng mǎi nǎ ge shū bāo", "她想买绿色的。", "tā xiǎng mǎi lǜ sè de", "Tiểu Tuyết muốn mua cái màu xanh lá."]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ và ngữ pháp mới của bài để tả tranh",
+   "cau": [
+    ["她们___北京。", "tā men _ Běi jīng", "她们来过北京。", "tā men lái guo Běi jīng", "Họ đã từng đến Bắc Kinh.", "ta-tranh-1"],
+    ["这两个书包，我喜欢___，你呢？", "zhè liǎng ge shū bāo wǒ xǐ huan _ nǐ ne", "这两个书包，我喜欢红色的，你呢？", "zhè liǎng ge shū bāo wǒ xǐ huan hóng sè de nǐ ne", "Hai cái cặp này, tôi thích cái màu đỏ, còn bạn?", "ta-tranh-2"],
+    ["___，所以她没去上班。", "_ suǒ yǐ tā méi qù shàng bān", "因为她生病了，所以她没去上班。", "yīn wèi tā shēng bìng le suǒ yǐ tā méi qù shàng bān", "Vì cô ấy bị ốm nên không đi làm.", "ta-tranh-3"],
+    ["你看，学校就在那儿，___吧。", "nǐ kàn xué xiào jiù zài nàr _ _ ba", "你看，学校就在那儿，我们过去吧。", "nǐ kàn xué xiào jiù zài nàr _ wǒ men guò qù ba", "Bạn xem, trường ở ngay đằng kia, chúng mình qua đó đi.", "ta-tranh-4"]
+   ]
+  }
+ ],
+ "anhCat": {
+  "ta-tranh-1": [51, 0.141, 0.214, 0.420, 0.354],
+  "ta-tranh-2": [51, 0.457, 0.214, 0.832, 0.354],
+  "ta-tranh-3": [51, 0.141, 0.412, 0.420, 0.551],
+  "ta-tranh-4": [51, 0.457, 0.412, 0.832, 0.551]
+ },
+ "vanDung": {
+  "tieuDe": "Đóng vai: mua quần ở cửa hàng",
+  "viDu": [
+   ["A", "请问，你们有白色的裤子吗？", "qǐng wèn nǐ men yǒu bái sè de kù zi ma", "Xin hỏi, ở đây có quần màu trắng không?"],
+   ["B", "有，您看看。", "yǒu nín kàn kan", "Có, mời anh/chị xem."],
+   ["A", "我能试试吗？", "wǒ néng shì shi ma", "Tôi thử được không?"],
+   ["B", "可以。", "kě yǐ", "Được ạ."],
+   ["A", "这条裤子多少钱？", "zhè tiáo kù zi duō shao qián", "Cái quần này bao nhiêu tiền?"],
+   ["B", "两百多块。", "liǎng bǎi duō kuài", "Hơn hai trăm tệ."]
+  ]
+ }
+}

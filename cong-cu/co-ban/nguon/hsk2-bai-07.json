@@ -1,0 +1,208 @@
+{
+ "_ghiChu": "Chép tay từ 新HSK教程2 (外研社 2026), bài 7, trang sách 56–63 (trang PDF 71–78). Bài này sách không có phần 小语的彩蛋. Pinyin thanh GỐC (不快 bú kuài, 不太 bú tài → bù). Dịch Việt, đáp án mẫu, đáp án khởi động do Claude làm.",
+ "bai": 7,
+ "ten": ["他篮球打得很好", "tā lán qiú dǎ de hěn hǎo", "Anh ấy chơi bóng rổ rất giỏi"],
+ "khoiDong": {
+  "tieuDe": "Chọn ảnh tương ứng với từ",
+  "trang": 71,
+  "anh": ["A", "B", "C", "D"],
+  "khung": {"A": [0.104, 0.539, 0.279, 0.655], "B": [0.293, 0.539, 0.467, 0.655], "C": [0.483, 0.539, 0.657, 0.655], "D": [0.673, 0.539, 0.847, 0.655]},
+  "tu": [["跑步", "pǎo bù", "B"], ["篮球", "lán qiú", "A"], ["游泳", "yóu yǒng", "C"], ["足球", "zú qiú", "D"]]
+ },
+ "hoiThoai": [
+  {
+   "am": "07-1",
+   "boiCanh": ["在教室，安妮和陈天中在聊天儿。", "zài jiào shì Ān nī hé Chén Tiān zhōng zài liáo tiānr _", "Trong lớp học, Annie và Trần Thiên Trung đang trò chuyện."],
+   "cauHoi": [
+    ["安妮是什么时候回来的？", "Ān nī shì shén me shí hou huí lái de", [["昨天早上", "zuó tiān zǎo shang"], ["昨天上午", "zuó tiān shàng wǔ"], ["昨天下午", "zuó tiān xià wǔ"]], "C"],
+    ["安妮想跟陈天中去做什么？", "Ān nī xiǎng gēn Chén Tiān zhōng qù zuò shén me", [["去教室", "qù jiào shì"], ["打篮球", "dǎ lán qiú"], ["去北京", "qù Běi jīng"]], "B"]
+   ],
+   "cau": [
+    ["陈天中", "安妮，你是什么时候从北京回来的？", "Ān nī nǐ shì shén me shí hou cóng Běi jīng huí lái de", "Annie, cậu từ Bắc Kinh về lúc nào thế?"],
+    ["安妮", "昨天下午。天中，你怎么一下课就往外跑？", "zuó tiān xià wǔ Tiān zhōng nǐ zěn me yī xià kè jiù wǎng wài pǎo", "Chiều hôm qua. Thiên Trung, sao vừa tan học cậu đã chạy ra ngoài vậy?"],
+    ["陈天中", "我跟同学说好了，一起去打篮球。", "wǒ gēn tóng xué shuō hǎo le yī qǐ qù dǎ lán qiú", "Mình hẹn với bạn cùng lớp rồi, cùng đi chơi bóng rổ."],
+    ["安妮", "我也想跟你们一起玩。", "wǒ yě xiǎng gēn nǐ men yī qǐ wán", "Mình cũng muốn chơi cùng các cậu."],
+    ["陈天中", "没问题，走吧。", "méi wèn tí zǒu ba", "Không vấn đề gì, đi thôi."]
+   ],
+   "tuMoi": [
+    ["从", "cóng", "giới từ", "từ"],
+    ["往", "wǎng", "giới từ / động từ", "về phía, hướng về; đi về"],
+    ["跑", "pǎo", "động từ", "chạy"],
+    ["打", "dǎ", "động từ", "chơi (bóng); đánh"],
+    ["篮球", "lán qiú", "danh từ", "bóng rổ"]
+   ]
+  },
+  {
+   "am": "07-3",
+   "boiCanh": ["在校园，安妮和陈天中边走边聊。", "zài xiào yuán Ān nī hé Chén Tiān zhōng biān zǒu biān liáo", "Trong sân trường, Annie và Trần Thiên Trung vừa đi vừa trò chuyện."],
+   "cauHoi": [
+    ["星期天陈天中做什么？", "Xīng qī tiān Chén Tiān zhōng zuò shén me", [["学中文", "xué Zhōng wén"], ["踢足球", "tī zú qiú"], ["打篮球", "dǎ lán qiú"]], "B"],
+    ["星期天陈天中跟谁去玩？", "Xīng qī tiān Chén Tiān zhōng gēn shéi qù wán", [["李文", "Lǐ Wén"], ["同学们", "tóng xué men"], ["朋友们", "péng you men"]], "C"]
+   ],
+   "cau": [
+    ["安妮", "天中，你是不是很喜欢打篮球？", "Tiān zhōng nǐ shì bu shì hěn xǐ huan dǎ lán qiú", "Thiên Trung, có phải cậu rất thích chơi bóng rổ không?"],
+    ["陈天中", "没错。", "méi cuò", "Đúng vậy."],
+    ["安妮", "你还喜欢什么运动？", "nǐ hái xǐ huan shén me yùn dòng", "Cậu còn thích môn thể thao nào nữa?"],
+    ["陈天中", "我还喜欢踢足球，一到星期天就跟朋友们去踢球。", "wǒ hái xǐ huan tī zú qiú yī dào Xīng qī tiān jiù gēn péng you men qù tī qiú", "Mình còn thích đá bóng, cứ đến Chủ nhật là đi đá bóng với các bạn."],
+    ["安妮", "你踢得怎么样？", "nǐ tī de zěn me yàng", "Cậu đá có giỏi không?"],
+    ["陈天中", "我踢得还可以。", "wǒ tī de hái kě yǐ", "Mình đá cũng tạm được."]
+   ],
+   "tuMoi": [
+    ["运动", "yùn dòng", "danh từ / động từ", "thể thao; vận động, tập thể thao"],
+    ["踢", "tī", "động từ", "đá"],
+    ["足球", "zú qiú", "danh từ", "bóng đá"],
+    ["球", "qiú", "danh từ", "quả bóng"],
+    ["得", "de", "trợ từ", "(nối động từ / tính từ với bổ ngữ chỉ mức độ, kết quả)"]
+   ]
+  },
+  {
+   "am": "07-5",
+   "boiCanh": ["在校园，安妮和陈天中边走边聊。", "zài xiào yuán Ān nī hé Chén Tiān zhōng biān zǒu biān liáo", "Trong sân trường, Annie và Trần Thiên Trung vừa đi vừa trò chuyện."],
+   "cauHoi": [
+    ["安妮打篮球打得怎么样？", "Ān nī dǎ lán qiú dǎ de zěn me yàng", [["很好", "hěn hǎo"], ["不好", "bù hǎo"], ["还可以", "hái kě yǐ"]], "C"],
+    ["安妮喜欢做什么？", "Ān nī xǐ huan zuò shén me", [["游泳", "yóu yǒng"], ["跑步", "pǎo bù"], ["踢球", "tī qiú"]], "A"]
+   ],
+   "cau": [
+    ["陈天中", "你篮球打得怎么样？", "nǐ lán qiú dǎ de zěn me yàng", "Cậu chơi bóng rổ thế nào?"],
+    ["安妮", "打得还可以。", "dǎ de hái kě yǐ", "Cũng tạm được."],
+    ["陈天中", "跑步呢？你跑得快不快？", "pǎo bù ne nǐ pǎo de kuài bu kuài", "Còn chạy bộ? Cậu chạy có nhanh không?"],
+    ["安妮", "我跑得不快，也不太喜欢跑步。", "wǒ pǎo de bù kuài yě bù tài xǐ huan pǎo bù", "Mình chạy không nhanh, cũng không thích chạy bộ lắm."],
+    ["陈天中", "那你喜欢游泳吗？", "nà nǐ xǐ huan yóu yǒng ma", "Thế cậu có thích bơi không?"],
+    ["安妮", "喜欢，但我游泳游得不快。", "xǐ huan dàn wǒ yóu yǒng yóu de bù kuài", "Thích, nhưng mình bơi không nhanh."]
+   ],
+   "tuMoi": [
+    ["跑步", "pǎo bù", "động từ", "chạy bộ"],
+    ["游泳", "yóu yǒng", "động từ", "bơi"],
+    ["游", "yóu", "động từ", "bơi"]
+   ]
+  },
+  {
+   "am": "07-7",
+   "doanVan": true,
+   "dauDoan": [0],
+   "boiCanh": ["在房间，陈天中在写日记。", "zài fáng jiān Chén Tiān zhōng zài xiě rì jì", "Trong phòng, Trần Thiên Trung đang viết nhật ký."],
+   "cauHoi": [
+    ["陈天中非常喜欢运动。", "Chén Tiān zhōng fēi cháng xǐ huan yùn dòng", [["对", "duì"], ["错", "cuò"]], "A"],
+    ["陈天中游泳游得不快。", "Chén Tiān zhōng yóu yǒng yóu de bù kuài", [["对", "duì"], ["错", "cuò"]], "B"],
+    ["陈天中篮球打得怎么样？", "Chén Tiān zhōng lán qiú dǎ de zěn me yàng", [["很好", "hěn hǎo"], ["不好", "bù hǎo"], ["还可以", "hái kě yǐ"]], "A"],
+    ["陈天中一有时间就做什么？", "Chén Tiān zhōng yī yǒu shí jiān jiù zuò shén me", [["运动", "yùn dòng"], ["休息", "xiū xi"], ["跟爸爸出去", "gēn bà ba chū qù"]], "A"]
+   ],
+   "cau": [
+    ["", "我的爱好是运动。", "wǒ de ài hào shì yùn dòng", "Sở thích của tôi là chơi thể thao."],
+    ["", "从上小学开始，我每天都跟爸爸去运动。", "cóng shàng xiǎo xué kāi shǐ wǒ měi tiān dōu gēn bà ba qù yùn dòng", "Từ khi học tiểu học, ngày nào tôi cũng đi tập thể thao cùng bố."],
+    ["", "现在我篮球打得很好，足球踢得不错，游泳游得也很快。", "xiàn zài wǒ lán qiú dǎ de hěn hǎo zú qiú tī de bù cuò yóu yǒng yóu de yě hěn kuài", "Bây giờ tôi chơi bóng rổ rất giỏi, đá bóng khá tốt, bơi cũng rất nhanh."],
+    ["", "我一有时间就去运动。", "wǒ yī yǒu shí jiān jiù qù yùn dòng", "Hễ có thời gian là tôi đi chơi thể thao."]
+   ],
+   "tuMoi": [
+    ["爱好", "ài hào", "danh từ / động từ", "sở thích; yêu thích"],
+    ["开始", "kāi shǐ", "động từ / danh từ", "bắt đầu; lúc bắt đầu"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["紧缩复句“一……就……”", "Câu ghép rút gọn 一……就……: hễ / vừa … là …"],
+   "mau": "Chủ ngữ + 一 + hành động 1 + 就 + hành động 2; hai chủ ngữ khác nhau: CN1 + 一 … CN2 + 就 …",
+   "giaiThich": "Hành động sau xảy ra ngay sau hành động trước; cũng có thể là hành động trước là điều kiện, nguyên nhân, hành động sau là kết quả (\"hễ … là …\"). Cùng chủ ngữ thì chủ ngữ đặt trước 一 hoặc trước 就; khác chủ ngữ thì mỗi chủ ngữ đặt trước 一 và trước 就.",
+   "viDu": [
+    ["你怎么一下课就往外跑？", "nǐ zěn me yī xià kè jiù wǎng wài pǎo", "Sao vừa tan học cậu đã chạy ra ngoài?"],
+    ["我一到家，妈妈就打来电话了。", "wǒ yī dào jiā mā ma jiù dǎ lái diàn huà le", "Tôi vừa về đến nhà thì mẹ gọi điện tới."],
+    ["一到星期六，陈天中就跟同学去打篮球。", "yī dào Xīng qī liù Chén Tiān zhōng jiù gēn tóng xué qù dǎ lán qiú", "Cứ đến thứ Bảy là Trần Thiên Trung đi chơi bóng rổ với bạn."]
+   ],
+   "luyen": [
+    ["A：你今天早点儿回来。B：好的，我___就回来。", "nǐ jīn tiān zǎo diǎnr _ huí lái hǎo de wǒ _ jiù huí lái", "Vừa tan làm", "A：你今天早点儿回来。B：好的，我一下班就回来。", "nǐ jīn tiān zǎo diǎnr _ huí lái hǎo de wǒ yī xià bān jiù huí lái", "A: Hôm nay anh về sớm một chút nhé. B: Được, tan làm là anh về ngay."],
+    ["A：我一下飞机，___。B：因为我给她打电话了，让她去接你。", "wǒ yī xià fēi jī _ yīn wèi wǒ gěi tā dǎ diàn huà le ràng tā qù jiē nǐ", "Có người đến đón ngay", "A：我一下飞机，你姐姐就来接我了。B：因为我给她打电话了，让她去接你。", "wǒ yī xià fēi jī nǐ jiě jie jiù lái jiē wǒ le yīn wèi wǒ gěi tā dǎ diàn huà le ràng tā qù jiē nǐ", "A: Tôi vừa xuống máy bay là chị bạn đã đến đón rồi. B: Vì tôi gọi điện nhờ chị ấy đi đón bạn."],
+    ["A：你看，小猫___就过来了。B：是啊，因为它爱吃鱼。", "nǐ kàn xiǎo māo _ jiù guò lái le shì a yīn wèi tā ài chī yú", "Vừa thấy cá", "A：你看，小猫一看见鱼就过来了。B：是啊，因为它爱吃鱼。", "nǐ kàn xiǎo māo yī kàn jiàn yú jiù guò lái le shì a yīn wèi tā ài chī yú", "A: Bạn xem, con mèo vừa thấy cá là chạy tới ngay. B: Đúng thế, vì nó thích ăn cá."]
+   ]
+  },
+  {
+   "ten": ["状态补语（1）", "Bổ ngữ trạng thái (1): động từ + 得 + tính từ"],
+   "mau": "Động từ + 得 + (很 / 不 / 还) tính từ",
+   "giaiThich": "Bổ ngữ trạng thái đứng sau động từ để nói hành động diễn ra thế nào (nhanh, chậm, tốt, vui…). Phủ định: thêm 不 trước tính từ (跑得不快), không đặt 不 trước động từ. Câu hỏi có ba kiểu: thêm 吗; động từ + 得 + tính từ + 不 + tính từ; động từ + 得 + 怎么样.",
+   "viDu": [
+    ["我踢得还可以。", "wǒ tī de hái kě yǐ", "Tôi đá cũng tạm được."],
+    ["他们玩得很高兴。", "tā men wán de hěn gāo xìng", "Họ chơi rất vui."],
+    ["白家月跑得不快。", "Bái Jiā yuè pǎo de bù kuài", "Bạch Gia Nguyệt chạy không nhanh."],
+    ["他来得早不早？", "tā lái de zǎo bu zǎo", "Anh ấy đến có sớm không?"],
+    ["他们玩得怎么样？", "tā men wán de zěn me yàng", "Họ chơi thế nào?"]
+   ],
+   "luyen": [
+    ["A：你听，她唱得怎么样？B：___。", "nǐ tīng tā chàng de zěn me yàng _", "Nhận xét giọng hát", "A：你听，她唱得怎么样？B：她唱得很好听。", "nǐ tīng tā chàng de zěn me yàng tā chàng de hěn hǎo tīng", "A: Bạn nghe xem, cô ấy hát thế nào? B: Cô ấy hát rất hay."],
+    ["A：妹妹喜欢吃这个菜吗？B：不太喜欢，她___。", "mèi mei xǐ huan chī zhè ge cài ma bù tài xǐ huan tā _", "Ăn ít", "A：妹妹喜欢吃这个菜吗？B：不太喜欢，她吃得不多。", "mèi mei xǐ huan chī zhè ge cài ma bù tài xǐ huan tā chī de bù duō", "A: Em gái có thích món này không? B: Không thích lắm, em ăn không nhiều."],
+    ["A：你昨天晚上___？B：___。", "nǐ zuó tiān wǎn shang _ _", "Dùng 睡", "A：你昨天晚上睡得好吗？B：睡得很好。", "nǐ zuó tiān wǎn shang shuì de hǎo ma shuì de hěn hǎo", "A: Tối qua bạn ngủ có ngon không? B: Ngủ rất ngon."]
+   ]
+  },
+  {
+   "ten": ["状态补语（2）", "Bổ ngữ trạng thái (2): động từ có tân ngữ"],
+   "mau": "(Động từ +) tân ngữ + động từ + 得 + tính từ: 游泳游得不快, 篮球打得怎么样",
+   "giaiThich": "Nếu động từ là từ li hợp (游泳, 唱歌…) thì phải lặp lại phần động từ: 游泳游得不快. Nếu động từ có tân ngữ, có thể đưa tân ngữ lên trước (篮球打得…) hoặc lặp lại động từ (写汉字写得…).",
+   "viDu": [
+    ["我游泳游得不快。", "wǒ yóu yǒng yóu de bù kuài", "Tôi bơi không nhanh."],
+    ["你篮球打得怎么样？", "nǐ lán qiú dǎ de zěn me yàng", "Bạn chơi bóng rổ thế nào?"],
+    ["白家月写汉字写得很好看。", "Bái Jiā yuè xiě Hàn zì xiě de hěn hǎo kàn", "Bạch Gia Nguyệt viết chữ Hán rất đẹp."]
+   ],
+   "luyen": [
+    ["A：安妮唱歌唱得好听吗？B：___。", "Ān nī chàng gē chàng de hǎo tīng ma _", "Trả lời", "A：安妮唱歌唱得好听吗？B：她唱歌唱得很好听。", "Ān nī chàng gē chàng de hǎo tīng ma tā chàng gē chàng de hěn hǎo tīng", "A: Annie hát có hay không? B: Cô ấy hát rất hay."],
+    ["A：你足球踢得___？B：___。", "nǐ zú qiú tī de _ _", "Hỏi và trả lời", "A：你足球踢得怎么样？B：我足球踢得还可以。", "nǐ zú qiú tī de zěn me yàng wǒ zú qiú tī de hái kě yǐ", "A: Bạn đá bóng thế nào? B: Tôi đá bóng cũng tạm được."],
+    ["A：家月中文说得___？B：___。", "Jiā yuè Zhōng wén shuō de _ _", "Hỏi và trả lời", "A：家月中文说得好不好？B：她中文说得很好。", "Jiā yuè Zhōng wén shuō de hǎo bu hǎo tā Zhōng wén shuō de hěn hǎo", "A: Gia Nguyệt nói tiếng Trung có giỏi không? B: Cô ấy nói tiếng Trung rất giỏi."]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [["跑步", "pǎo bù"], ["运动", "yùn dòng"], ["从", "cóng"], ["开始", "kāi shǐ"], ["游泳", "yóu yǒng"]],
+     "cau": [
+      ["你看过她___吗？游得怎么样？", "nǐ kàn guo tā _ ma yóu de zěn me yàng", "游泳", "Bạn đã xem cô ấy bơi chưa? Cô ấy bơi thế nào?"],
+      ["我们9点___上课，你别来晚了。", "wǒ men jiǔ diǎn _ shàng kè nǐ bié lái wǎn le", "开始", "9 giờ chúng ta bắt đầu học, bạn đừng đến muộn nhé."],
+      ["你___跑得快不快？我想跟你一起去运动。", "nǐ _ pǎo de kuài bu kuài wǒ xiǎng gēn nǐ yī qǐ qù yùn dòng", "跑步", "Bạn chạy bộ có nhanh không? Tôi muốn cùng bạn đi tập."],
+      ["A：你喜欢什么___？B：足球、篮球什么的都喜欢。", "nǐ xǐ huan shén me _ zú qiú lán qiú shén me de dōu xǐ huan", "运动", "A: Bạn thích môn thể thao nào? B: Bóng đá, bóng rổ, mấy môn đó đều thích."],
+      ["A：你喜欢学中文吗？B：喜欢，我___8岁就开始学中文了。", "nǐ xǐ huan xué Zhōng wén ma xǐ huan wǒ _ bā suì jiù kāi shǐ xué Zhōng wén le", "从", "A: Bạn có thích học tiếng Trung không? B: Thích, tôi bắt đầu học tiếng Trung từ năm 8 tuổi."]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    ["陈天中为什么一下课就往外跑？", "Chén Tiān zhōng wèi shén me yī xià kè jiù wǎng wài pǎo", "因为他跟同学说好了，一起去打篮球。", "yīn wèi tā gēn tóng xué shuō hǎo le yī qǐ qù dǎ lán qiú", "Vì cậu ấy đã hẹn bạn cùng lớp đi chơi bóng rổ."],
+    ["安妮想去做什么？", "Ān nī xiǎng qù zuò shén me", "她想跟他们一起去打篮球。", "tā xiǎng gēn tā men yī qǐ qù dǎ lán qiú", "Annie muốn cùng họ đi chơi bóng rổ."],
+    ["陈天中喜欢什么运动？", "Chén Tiān zhōng xǐ huan shén me yùn dòng", "他喜欢打篮球，还喜欢踢足球。", "tā xǐ huan dǎ lán qiú hái xǐ huan tī zú qiú", "Cậu ấy thích bóng rổ, còn thích đá bóng."],
+    ["陈天中踢球踢得怎么样？", "Chén Tiān zhōng tī qiú tī de zěn me yàng", "他踢得还可以。", "tā tī de hái kě yǐ", "Cậu ấy đá cũng tạm được."],
+    ["安妮跑步跑得怎么样？", "Ān nī pǎo bù pǎo de zěn me yàng", "她跑得不快。", "tā pǎo de bù kuài", "Cô ấy chạy không nhanh."],
+    ["安妮游泳游得怎么样？", "Ān nī yóu yǒng yóu de zěn me yàng", "她游得也不快。", "tā yóu de yě bù kuài", "Cô ấy bơi cũng không nhanh."]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ và ngữ pháp mới của bài để tả tranh",
+   "cau": [
+    ["她喜欢画画，___。", "tā xǐ huan huà huà _", "她喜欢画画，她画画画得很好。", "tā xǐ huan huà huà tā huà huà huà de hěn hǎo", "Cô ấy thích vẽ tranh, cô ấy vẽ rất đẹp.", "ta-tranh-1"],
+    ["她___有时间就___。", "tā _ yǒu shí jiān jiù _", "她一有时间就去游泳。", "tā yī yǒu shí jiān jiù qù yóu yǒng", "Hễ có thời gian là cô bé đi bơi.", "ta-tranh-2"],
+    ["我的___是唱歌，一有时间我就去唱歌。", "wǒ de _ shì chàng gē yī yǒu shí jiān wǒ jiù qù chàng gē", "我的爱好是唱歌，一有时间我就去唱歌。", "wǒ de ài hào shì chàng gē yī yǒu shí jiān wǒ jiù qù chàng gē", "Sở thích của tôi là hát, hễ có thời gian là tôi đi hát.", "ta-tranh-3"],
+    ["你们___这里___前走，那边更漂亮。", "nǐ men _ zhè lǐ _ qián zǒu nà biān gèng piào liang", "你们从这里往前走，那边更漂亮。", "nǐ men cóng zhè lǐ wǎng qián zǒu nà biān gèng piào liang", "Các bạn đi thẳng về phía trước từ chỗ này, đằng kia còn đẹp hơn.", "ta-tranh-4"]
+   ]
+  }
+ ],
+ "anhCat": {
+  "ta-tranh-1": [78, 0.190, 0.124, 0.517, 0.245],
+  "ta-tranh-2": [78, 0.556, 0.124, 0.883, 0.245],
+  "ta-tranh-3": [78, 0.190, 0.303, 0.517, 0.425],
+  "ta-tranh-4": [78, 0.556, 0.303, 0.883, 0.425]
+ },
+ "vanDung": {
+  "tieuDe": "Hỏi nhau về môn thể thao yêu thích",
+  "viDu": [
+   ["A", "天中，你有什么爱好？", "Tiān zhōng nǐ yǒu shén me ài hào", "Thiên Trung, cậu có sở thích gì?"],
+   ["B", "我喜欢打篮球。", "wǒ xǐ huan dǎ lán qiú", "Mình thích chơi bóng rổ."],
+   ["A", "星期天你做什么？", "Xīng qī tiān nǐ zuò shén me", "Chủ nhật cậu làm gì?"],
+   ["B", "一到星期天我就去踢足球。", "yī dào Xīng qī tiān wǒ jiù qù tī zú qiú", "Cứ đến Chủ nhật là mình đi đá bóng."],
+   ["A", "你踢得怎么样？", "nǐ tī de zěn me yàng", "Cậu đá thế nào?"],
+   ["B", "踢得还可以。", "tī de hái kě yǐ", "Cũng tạm được."]
+  ]
+ }
+}

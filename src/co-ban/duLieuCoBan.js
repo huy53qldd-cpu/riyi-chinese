@@ -7,6 +7,7 @@
      du-lieu/co-ban/hsk1/bai-XX.json      nội dung một bài (6 buổi)
      du-lieu/co-ban/hsk1/am/<mã>.mp3      âm thanh sách (chỉ ở máy chủ dự án, 18.68)
      du-lieu/co-ban/hsk1/hinh/bai-XX/     ảnh minh hoạ
+     du-lieu/co-ban/hsk4/...              cùng cấu trúc cho HSK 4: 20 bài, 4 chặng (18.76)
      du-lieu/han-viet.json                âm Hán Việt (CC BY 4.0, 18.66)
 
    Tiến độ: buổi nào đã xong của bài nào.
@@ -16,10 +17,40 @@
 
 import { layDichVu } from "../firebase/khoiTao.js";
 
-const GOC = `${import.meta.env.BASE_URL}du-lieu/co-ban/hsk1/`;
+const GOC_CHUNG = `${import.meta.env.BASE_URL}du-lieu/co-ban/`;
 const KHOA_MAY = "riyi-co-ban-tien-do";
+const KHOA_CAP = "riyi-co-ban-cap";
 
-/** 6 buổi của mỗi bài (quyết định 18.65). */
+/** Thư mục dữ liệu của một cấp: du-lieu/co-ban/hsk1/, hsk4/ (quyết định 18.76). */
+const goc = (cap) => `${GOC_CHUNG}hsk${cap}/`;
+
+/** Các cấp hiện trên nút chọn cấp. daCo = đã có dữ liệu; chưa có thì nút mờ, ghi "Sắp có". */
+export const CAC_CAP = [
+  { cap: 1, daCo: true },
+  { cap: 2, daCo: true },
+  { cap: 3, daCo: true },
+  { cap: 4, daCo: true },
+];
+
+/** Cấp đang chọn nhớ trên máy (mặc định HSK 1). Trình duyệt chặn lưu thì vẫn chạy bình thường. */
+export function docCapDaChon() {
+  try {
+    const cap = Number(localStorage.getItem(KHOA_CAP));
+    return CAC_CAP.some((c) => c.cap === cap && c.daCo) ? cap : 1;
+  } catch {
+    return 1;
+  }
+}
+
+export function ghiCapDaChon(cap) {
+  try {
+    localStorage.setItem(KHOA_CAP, String(cap));
+  } catch {
+    /* bỏ qua */
+  }
+}
+
+/** 6 buổi của mỗi bài HSK 1 (quyết định 18.65). */
 export const CAC_BUOI = [
   { so: 1, ten: "Hội thoại", moTa: "Nghe và đọc hội thoại của bài" },
   { so: 2, ten: "Phát âm", moTa: "Pinyin, thanh điệu, đọc theo" },
@@ -29,11 +60,40 @@ export const CAC_BUOI = [
   { so: 6, ten: "Ôn tập", moTa: "Kiểm tra nhanh, vận dụng, văn hoá" },
 ];
 
-export const duongDanCoBan = (tep) => `${GOC}${tep}`;
-export const duongDanAm = (ma) => `${GOC}am/${ma}.mp3`;
-export const duongDanHinh = (bai, ten) => `${GOC}hinh/bai-${String(bai).padStart(2, "0")}/${ten}.webp`;
+/** 6 buổi của bài HSK 4 và HSK 2: học từng phần kiểu Riyi Nihongo (quyết định 18.88; mỗi bài cũng
+    ghi lại trong trường "buoi" của file bài, app ưu tiên trường đó). */
+export const CAC_BUOI_CAP4 = [
+  { so: 1, ten: "Từ vựng", moTa: "Từ mới của bài, nghĩa theo ngữ cảnh, nhãn HSK 2025, câu kiểm tra" },
+  { so: 2, ten: "Ngữ pháp", moTa: "Các điểm ngữ pháp, câu tự luyện, so sánh từ gần nghĩa, câu kiểm tra" },
+  { so: 3, ten: "Chữ Hán", moTa: "Chữ HSK 4 mới của bài, tập viết, câu kiểm tra" },
+  { so: 4, ten: "Bài khoá", moTa: "Khởi động, nghe và đọc năm bài khoá" },
+  { so: 5, ten: "Luyện tập", moTa: "Bài tập sách bài tập, chọn từ điền, trả lời, kể lại" },
+  { so: 6, ten: "Ôn tập", moTa: "Kiểm tra nhanh nghĩa, mở rộng từ, vận dụng, văn hoá" },
+];
+/** HSK 3 (khung 新HSK教程3, quyết định 18.89): cùng thứ tự. */
+export const CAC_BUOI_CAP3 = [
+  { so: 1, ten: "Từ vựng", moTa: "Từ mới của bài, nghĩa theo ngữ cảnh, nhãn HSK 2025, câu kiểm tra" },
+  { so: 2, ten: "Ngữ pháp", moTa: "Các điểm ngữ pháp, câu tự luyện, câu kiểm tra" },
+  { so: 3, ten: "Chữ Hán", moTa: "Chữ HSK 3 mới của bài, chữ dễ nhầm, chữ đa âm, tập viết, câu kiểm tra" },
+  { so: 4, ten: "Bài khoá", moTa: "Đọc bốn bài khoá, câu hỏi đọc hiểu" },
+  { so: 5, ten: "Luyện tập", moTa: "Chọn từ điền, nối câu, đọc hiểu, trả lời câu hỏi dạng đề HSK 3" },
+  { so: 6, ten: "Ôn tập", moTa: "Kiểm tra nhanh nghĩa, từ hay đi cùng nhau, đóng vai, văn hoá" },
+];
+export const CAC_BUOI_CAP2 = [
+  { so: 1, ten: "Từ vựng", moTa: "Từ mới của bài, nghĩa theo ngữ cảnh, nhãn HSK 2025, câu kiểm tra" },
+  { so: 2, ten: "Ngữ pháp", moTa: "Điểm ngữ pháp của bài, ví dụ, hoàn thành hội thoại, câu kiểm tra" },
+  { so: 3, ten: "Chữ Hán", moTa: "Chữ HSK 2 mới của bài, tập viết, câu kiểm tra" },
+  { so: 4, ten: "Bài khoá", moTa: "Khởi động, nghe và đọc bốn bài khoá, câu hỏi nghe hiểu" },
+  { so: 5, ten: "Luyện tập", moTa: "Sách bài tập, chọn từ điền, trả lời câu hỏi, tả tranh" },
+  { so: 6, ten: "Ôn tập", moTa: "Kiểm tra nhanh nghĩa, đóng vai, văn hoá" },
+];
+export const cacBuoiCuaCap = (cap) => (cap === 4 ? CAC_BUOI_CAP4 : cap === 2 ? CAC_BUOI_CAP2 : cap === 3 ? CAC_BUOI_CAP3 : CAC_BUOI);
+
+export const duongDanCoBan = (cap, tep) => `${goc(cap)}${tep}`;
+export const duongDanAm = (cap, ma) => `${goc(cap)}am/${ma}.mp3`;
+export const duongDanHinh = (cap, bai, ten) => `${goc(cap)}hinh/bai-${String(bai).padStart(2, "0")}/${ten}.webp`;
 /** Tiền tố thư mục cho phần hiển thị câu hỏi của Thi thử (xem duLieuThiThu.duongDan). */
-export const THU_MUC_BAI_TAP = GOC;
+export const thuMucBaiTap = (cap) => goc(cap);
 
 const boDem = new Map();
 async function taiJson(duong) {
@@ -54,8 +114,8 @@ async function taiJson(duong) {
   }
 }
 
-export const taiMucLuc = () => taiJson(duongDanCoBan("muc-luc.json"));
-export const taiBai = (so) => taiJson(duongDanCoBan(`bai-${String(so).padStart(2, "0")}.json`));
+export const taiMucLuc = (cap = 1) => taiJson(duongDanCoBan(cap, "muc-luc.json"));
+export const taiBai = (cap, so) => taiJson(duongDanCoBan(cap, `bai-${String(so).padStart(2, "0")}.json`));
 
 /** Âm Hán Việt: { "学": { am: "học", canKiemTra: true, meoNho } }. Lỗi thì trả rỗng. */
 export async function taiHanViet() {
@@ -75,7 +135,8 @@ export function hanVietCuaTu(tu, bang) {
 /* ---------------------------------------------------------------------------
    TIẾN ĐỘ
    --------------------------------------------------------------------------- */
-export const maBai = (so) => `hsk1-${String(so).padStart(2, "0")}`;
+/** Mã tiến độ: hsk1-01 (giữ nguyên mã cũ), hsk4-01. */
+export const maBai = (so, cap = 1) => `hsk${cap}-${String(so).padStart(2, "0")}`;
 
 function docMay() {
   try {
@@ -100,8 +161,8 @@ export async function docTienDo(uid) {
  * Đánh dấu một buổi đã xong. Trả về tiến độ mới (luôn cập nhật được trên màn
  * hình; lưu lên tài khoản lỗi thì thôi, lần sau làm lại buổi đó sẽ lưu tiếp).
  */
-export async function ghiXongBuoi(uid, tienDo, soBai, soBuoi) {
-  const ma = maBai(soBai);
+export async function ghiXongBuoi(uid, tienDo, soBai, soBuoi, cap = 1) {
+  const ma = maBai(soBai, cap);
   const cu = tienDo[ma] ?? [];
   if (cu.includes(soBuoi)) return tienDo;
   const moi = { ...tienDo, [ma]: [...cu, soBuoi].sort((a, b) => a - b) };

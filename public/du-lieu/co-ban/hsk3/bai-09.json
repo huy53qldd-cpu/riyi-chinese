@@ -1,0 +1,5090 @@
+{
+ "loai": "bai-co-ban",
+ "version": 1,
+ "cap": 3,
+ "bai": 9,
+ "quyen": null,
+ "capNhatLuc": "2026-11-28",
+ "nguon": "Theo khung 新HSK教程 3 (New HSK Course 3), bài 9: chủ đề, từ mới, điểm ngữ pháp. Bài khoá, ví dụ, bài tập do Riyi soạn.",
+ "ten": {
+  "trung": "打不好没关系",
+  "pinyin": [
+   "dǎ",
+   "bù",
+   "hǎo",
+   "méi",
+   "guān",
+   "xi"
+  ],
+  "viet": "Chơi không giỏi cũng không sao"
+ },
+ "buoi": [
+  {
+   "so": 1,
+   "ten": "Từ vựng",
+   "moTa": "Từ mới của bài, nghĩa theo ngữ cảnh, nhãn HSK 2025, câu kiểm tra"
+  },
+  {
+   "so": 2,
+   "ten": "Ngữ pháp",
+   "moTa": "Các điểm ngữ pháp, câu tự luyện, câu kiểm tra"
+  },
+  {
+   "so": 3,
+   "ten": "Chữ Hán",
+   "moTa": "Chữ HSK 3 mới của bài, chữ dễ nhầm, chữ đa âm, tập viết, câu kiểm tra"
+  },
+  {
+   "so": 4,
+   "ten": "Bài khoá",
+   "moTa": "Đọc bốn bài khoá, câu hỏi đọc hiểu"
+  },
+  {
+   "so": 5,
+   "ten": "Luyện tập",
+   "moTa": "Chọn từ điền, nối câu, đọc hiểu, trả lời câu hỏi dạng đề HSK 3"
+  },
+  {
+   "so": 6,
+   "ten": "Ôn tập",
+   "moTa": "Kiểm tra nhanh nghĩa, từ hay đi cùng nhau, đóng vai, văn hoá"
+  }
+ ],
+ "hoiThoai": [
+  {
+   "so": 1,
+   "am": null,
+   "boiCanh": {
+    "trung": "在食堂门口，白家月叫住了李文。",
+    "pinyin": [
+     "zài",
+     "shí",
+     "táng",
+     "mén",
+     "kǒu",
+     "",
+     "Bái",
+     "Jiā",
+     "yuè",
+     "jiào",
+     "zhù",
+     "le",
+     "Lǐ",
+     "Wén",
+     ""
+    ],
+    "viet": "Ở cửa nhà ăn, Bạch Gia Nguyệt gọi Lý Văn lại."
+   },
+   "cau": [
+    {
+     "trung": "李文，等一下！这是你的校园卡吧？",
+     "pinyin": [
+      "Lǐ",
+      "Wén",
+      "",
+      "děng",
+      "yī",
+      "xià",
+      "",
+      "zhè",
+      "shì",
+      "nǐ",
+      "de",
+      "xiào",
+      "yuán",
+      "kǎ",
+      "ba",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (下).",
+     "nguoi": "白家月",
+     "viet": "Lý Văn, đợi chút! Đây là thẻ sinh viên của cậu phải không?",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "是我的！我找了一个上午，你在哪儿看见的？",
+     "pinyin": [
+      "shì",
+      "wǒ",
+      "de",
+      "",
+      "wǒ",
+      "zhǎo",
+      "le",
+      "yī",
+      "ge",
+      "shàng",
+      "wǔ",
+      "",
+      "nǐ",
+      "zài",
+      "nǎr",
+      "",
+      "kàn",
+      "jiàn",
+      "de",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (找).",
+     "nguoi": "李文",
+     "viet": "Của mình đấy! Mình tìm cả buổi sáng, cậu thấy ở đâu vậy?",
+     "nguoiPinyin": [
+      "Lǐ",
+      "Wén"
+     ]
+    },
+    {
+     "trung": "在网球场旁边的椅子上。你上午去球场了？",
+     "pinyin": [
+      "zài",
+      "wǎng",
+      "qiú",
+      "chǎng",
+      "páng",
+      "biān",
+      "de",
+      "yǐ",
+      "zi",
+      "shang",
+      "",
+      "nǐ",
+      "shàng",
+      "wǔ",
+      "qù",
+      "qiú",
+      "chǎng",
+      "le",
+      ""
+     ],
+     "nguoi": "白家月",
+     "viet": "Trên cái ghế cạnh sân quần vợt. Sáng nay cậu ra sân à?",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "对。下个月学校有运动会，为了参加网球比赛，我和班里的两个男生每天上午都去练球。",
+     "pinyin": [
+      "duì",
+      "",
+      "xià",
+      "ge",
+      "yuè",
+      "xué",
+      "xiào",
+      "yǒu",
+      "yùn",
+      "dòng",
+      "huì",
+      "",
+      "wèi",
+      "le",
+      "cān",
+      "jiā",
+      "wǎng",
+      "qiú",
+      "bǐ",
+      "sài",
+      "",
+      "wǒ",
+      "hé",
+      "bān",
+      "li",
+      "de",
+      "liǎng",
+      "ge",
+      "nán",
+      "shēng",
+      "měi",
+      "tiān",
+      "shàng",
+      "wǔ",
+      "dōu",
+      "qù",
+      "liàn",
+      "qiú",
+      ""
+     ],
+     "nguoi": "李文",
+     "viet": "Ừ. Tháng sau trường có hội thao, để thi quần vợt, mình với hai bạn nam trong lớp sáng nào cũng ra tập bóng.",
+     "nguoiPinyin": [
+      "Lǐ",
+      "Wén"
+     ]
+    },
+    {
+     "trung": "你们练得真认真！比赛的时候我去给你们加油。",
+     "pinyin": [
+      "nǐ",
+      "men",
+      "liàn",
+      "de",
+      "zhēn",
+      "rèn",
+      "zhēn",
+      "",
+      "bǐ",
+      "sài",
+      "de",
+      "shí",
+      "hou",
+      "wǒ",
+      "qù",
+      "gěi",
+      "nǐ",
+      "men",
+      "jiā",
+      "yóu",
+      ""
+     ],
+     "ghiChuBienDieu": "给 đọc thành thanh 2 khi đứng trước thanh 3 (你).",
+     "nguoi": "白家月",
+     "viet": "Các cậu tập chăm thật! Lúc thi đấu mình sẽ đến cổ vũ các cậu.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "谢谢！你也参加吧？你网球打得不错啊。",
+     "pinyin": [
+      "xiè",
+      "xie",
+      "",
+      "nǐ",
+      "yě",
+      "cān",
+      "jiā",
+      "ba",
+      "",
+      "nǐ",
+      "wǎng",
+      "qiú",
+      "dǎ",
+      "de",
+      "bù",
+      "cuò",
+      "a",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (错). 你 đọc thành thanh 2 khi đứng trước thanh 3 (也). 你 đọc thành thanh 2 khi đứng trước thanh 3 (网).",
+     "nguoi": "李文",
+     "viet": "Cảm ơn! Cậu cũng tham gia đi chứ? Cậu chơi quần vợt khá mà.",
+     "nguoiPinyin": [
+      "Lǐ",
+      "Wén"
+     ]
+    },
+    {
+     "trung": "我很想参加，可是好久没打了，现在每天晚上自己练习一会儿。",
+     "pinyin": [
+      "wǒ",
+      "hěn",
+      "xiǎng",
+      "cān",
+      "jiā",
+      "",
+      "kě",
+      "shì",
+      "hǎo",
+      "jiǔ",
+      "méi",
+      "dǎ",
+      "le",
+      "",
+      "xiàn",
+      "zài",
+      "měi",
+      "tiān",
+      "wǎn",
+      "shang",
+      "zì",
+      "jǐ",
+      "liàn",
+      "xí",
+      "yī",
+      "huìr",
+      "",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (会). 我很想: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu. 好 đọc thành thanh 2 khi đứng trước thanh 3 (久).",
+     "nguoi": "白家月",
+     "viet": "Mình rất muốn tham gia, nhưng lâu lắm rồi không chơi, giờ tối nào mình cũng tự tập một lúc.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "那我们一起练习吧，两个人练比一个人练好。",
+     "pinyin": [
+      "nà",
+      "wǒ",
+      "men",
+      "yī",
+      "qǐ",
+      "liàn",
+      "xí",
+      "ba",
+      "",
+      "liǎng",
+      "ge",
+      "rén",
+      "liàn",
+      "bǐ",
+      "yī",
+      "ge",
+      "rén",
+      "liàn",
+      "hǎo",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (起).",
+     "nguoi": "李文",
+     "viet": "Vậy mình cùng tập đi, hai người tập thì tốt hơn một người tập.",
+     "nguoiPinyin": [
+      "Lǐ",
+      "Wén"
+     ]
+    },
+    {
+     "trung": "好啊！明天上午我也去球场。",
+     "pinyin": [
+      "hǎo",
+      "a",
+      "",
+      "míng",
+      "tiān",
+      "shàng",
+      "wǔ",
+      "wǒ",
+      "yě",
+      "qù",
+      "qiú",
+      "chǎng",
+      ""
+     ],
+     "ghiChuBienDieu": "午我也: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "nguoi": "白家月",
+     "viet": "Được đấy! Sáng mai mình cũng ra sân.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "校园",
+     "pinyin": [
+      "xiào",
+      "yuán"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "khuôn viên trường (校园卡: thẻ sinh viên, thẻ trường)",
+     "idTuVung": "tu-0891",
+     "capHsk": 3
+    },
+    {
+     "trung": "卡",
+     "pinyin": [
+      "kǎ"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "thẻ",
+     "idTuVung": "tu-0725",
+     "capHsk": 3
+    },
+    {
+     "trung": "球场",
+     "pinyin": [
+      "qiú",
+      "chǎng"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "sân bóng, sân (chơi bóng)",
+     "idTuVung": "tu-0810",
+     "capHsk": 3
+    },
+    {
+     "trung": "为了",
+     "pinyin": [
+      "wèi",
+      "le"
+     ],
+     "tuLoai": "giới từ",
+     "viet": "để, vì (mục đích)",
+     "idTuVung": "tu-0876",
+     "capHsk": 3
+    },
+    {
+     "trung": "运动会",
+     "pinyin": [
+      "yùn",
+      "dòng",
+      "huì"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "hội thao, đại hội thể thao",
+     "idTuVung": "tu-0958",
+     "capHsk": 3
+    },
+    {
+     "trung": "男生",
+     "pinyin": [
+      "nán",
+      "shēng"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "nam sinh, bạn nam",
+     "idTuVung": "tu-0780",
+     "capHsk": 3
+    },
+    {
+     "trung": "练",
+     "pinyin": [
+      "liàn"
+     ],
+     "tuLoai": "động từ",
+     "viet": "tập, luyện",
+     "idTuVung": "tu-0747",
+     "capHsk": 3
+    },
+    {
+     "trung": "参加",
+     "pinyin": [
+      "cān",
+      "jiā"
+     ],
+     "tuLoai": "động từ",
+     "viet": "tham gia, tham dự",
+     "idTuVung": "tu-0546",
+     "capHsk": 3
+    },
+    {
+     "trung": "网球",
+     "pinyin": [
+      "wǎng",
+      "qiú"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "quần vợt, tennis",
+     "idTuVung": "tu-0872",
+     "capHsk": 3
+    },
+    {
+     "trung": "比赛",
+     "pinyin": [
+      "bǐ",
+      "sài"
+     ],
+     "tuLoai": "danh từ / động từ",
+     "viet": "trận đấu, cuộc thi; thi đấu",
+     "idTuVung": "tu-0536",
+     "capHsk": 3
+    },
+    {
+     "trung": "练习",
+     "pinyin": [
+      "liàn",
+      "xí"
+     ],
+     "tuLoai": "động từ / danh từ",
+     "viet": "luyện tập; bài tập",
+     "idTuVung": "tu-0751",
+     "capHsk": 3
+    }
+   ],
+   "tenRieng": [
+    {
+     "trung": "李文",
+     "pinyin": [
+      "Lǐ",
+      "Wén"
+     ],
+     "viet": "Lý Văn"
+    },
+    {
+     "trung": "白家月",
+     "pinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ],
+     "viet": "Bạch Gia Nguyệt"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": {
+      "trung": "白家月在哪儿看见了李文的校园卡？",
+      "pinyin": [
+       "Bái",
+       "Jiā",
+       "yuè",
+       "zài",
+       "nǎr",
+       "",
+       "kàn",
+       "jiàn",
+       "le",
+       "Lǐ",
+       "Wén",
+       "de",
+       "xiào",
+       "yuán",
+       "kǎ",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "在教室里",
+       "pinyin": [
+        "zài",
+        "jiào",
+        "shì",
+        "li"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "在网球场旁边",
+       "pinyin": [
+        "zài",
+        "wǎng",
+        "qiú",
+        "chǎng",
+        "páng",
+        "biān"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "在食堂里",
+       "pinyin": [
+        "zài",
+        "shí",
+        "táng",
+        "li"
+       ]
+      }
+     ],
+     "dapAn": "B"
+    },
+    {
+     "hoi": {
+      "trung": "李文为什么每天上午都去球场？",
+      "pinyin": [
+       "Lǐ",
+       "Wén",
+       "wèi",
+       "shén",
+       "me",
+       "měi",
+       "tiān",
+       "shàng",
+       "wǔ",
+       "dōu",
+       "qù",
+       "qiú",
+       "chǎng",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "为了找校园卡",
+       "pinyin": [
+        "wèi",
+        "le",
+        "zhǎo",
+        "xiào",
+        "yuán",
+        "kǎ"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "为了给白家月加油",
+       "pinyin": [
+        "wèi",
+        "le",
+        "gěi",
+        "Bái",
+        "Jiā",
+        "yuè",
+        "jiā",
+        "yóu"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "为了参加网球比赛",
+       "pinyin": [
+        "wèi",
+        "le",
+        "cān",
+        "jiā",
+        "wǎng",
+        "qiú",
+        "bǐ",
+        "sài"
+       ]
+      }
+     ],
+     "dapAn": "C"
+    }
+   ]
+  },
+  {
+   "so": 2,
+   "am": null,
+   "boiCanh": {
+    "trung": "下课以后，李文请白家月一起去打羽毛球。",
+    "pinyin": [
+     "xià",
+     "kè",
+     "yǐ",
+     "hòu",
+     "",
+     "Lǐ",
+     "Wén",
+     "qǐng",
+     "Bái",
+     "Jiā",
+     "yuè",
+     "yī",
+     "qǐ",
+     "qù",
+     "dǎ",
+     "yǔ",
+     "máo",
+     "qiú",
+     ""
+    ],
+    "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (起). 打 đọc thành thanh 2 khi đứng trước thanh 3 (羽).",
+    "viet": "Tan học, Lý Văn rủ Bạch Gia Nguyệt cùng đi đánh cầu lông."
+   },
+   "cau": [
+    {
+     "trung": "家月，下午班里的同学在体育馆打羽毛球，你也来吧！",
+     "pinyin": [
+      "Jiā",
+      "yuè",
+      "",
+      "xià",
+      "wǔ",
+      "bān",
+      "li",
+      "de",
+      "tóng",
+      "xué",
+      "zài",
+      "tǐ",
+      "yù",
+      "guǎn",
+      "dǎ",
+      "yǔ",
+      "máo",
+      "qiú",
+      "",
+      "nǐ",
+      "yě",
+      "lái",
+      "ba",
+      ""
+     ],
+     "ghiChuBienDieu": "馆打羽: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu. 你 đọc thành thanh 2 khi đứng trước thanh 3 (也).",
+     "nguoi": "李文",
+     "viet": "Gia Nguyệt, chiều nay các bạn trong lớp đánh cầu lông ở nhà thi đấu, cậu cũng đến nhé!",
+     "nguoiPinyin": [
+      "Lǐ",
+      "Wén"
+     ]
+    },
+    {
+     "trung": "羽毛球？我上中学的时候常打，后来好多年都没打过。",
+     "pinyin": [
+      "yǔ",
+      "máo",
+      "qiú",
+      "",
+      "wǒ",
+      "shàng",
+      "zhōng",
+      "xué",
+      "de",
+      "shí",
+      "hou",
+      "cháng",
+      "dǎ",
+      "",
+      "hòu",
+      "lái",
+      "hǎo",
+      "duō",
+      "nián",
+      "dōu",
+      "méi",
+      "dǎ",
+      "guo",
+      ""
+     ],
+     "nguoi": "白家月",
+     "viet": "Cầu lông á? Hồi học trung học mình hay chơi, sau đó bao nhiêu năm chẳng chơi lần nào.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "没关系，大家只是玩儿玩儿，打不好也没关系。",
+     "pinyin": [
+      "méi",
+      "guān",
+      "xi",
+      "",
+      "dà",
+      "jiā",
+      "zhǐ",
+      "shì",
+      "wánr",
+      "",
+      "wánr",
+      "",
+      "",
+      "dǎ",
+      "bù",
+      "hǎo",
+      "yě",
+      "méi",
+      "guān",
+      "xi",
+      ""
+     ],
+     "ghiChuBienDieu": "好 đọc thành thanh 2 khi đứng trước thanh 3 (也).",
+     "nguoi": "李文",
+     "viet": "Không sao, mọi người chỉ chơi cho vui thôi, đánh không giỏi cũng không sao.",
+     "nguoiPinyin": [
+      "Lǐ",
+      "Wén"
+     ]
+    },
+    {
+     "trung": "可是我跑得慢，球太快了我接不住，同学们会笑我的。",
+     "pinyin": [
+      "kě",
+      "shì",
+      "wǒ",
+      "pǎo",
+      "de",
+      "màn",
+      "",
+      "qiú",
+      "tài",
+      "kuài",
+      "le",
+      "wǒ",
+      "jiē",
+      "bù",
+      "zhù",
+      "",
+      "tóng",
+      "xué",
+      "men",
+      "huì",
+      "xiào",
+      "wǒ",
+      "de",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (住). 我 đọc thành thanh 2 khi đứng trước thanh 3 (跑).",
+     "nguoi": "白家月",
+     "viet": "Nhưng mình chạy chậm, cầu nhanh quá mình đỡ không được, các bạn sẽ cười mình mất.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "不会的。上次我几乎一个球都没接住，大家都说没事儿。",
+     "pinyin": [
+      "bù",
+      "huì",
+      "de",
+      "",
+      "shàng",
+      "cì",
+      "wǒ",
+      "jī",
+      "hū",
+      "yī",
+      "ge",
+      "qiú",
+      "dōu",
+      "méi",
+      "jiē",
+      "zhù",
+      "",
+      "dà",
+      "jiā",
+      "dōu",
+      "shuō",
+      "méi",
+      "shìr",
+      "",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (会).",
+     "nguoi": "李文",
+     "viet": "Không đâu. Lần trước mình gần như chẳng đỡ được quả nào, mọi người đều bảo không sao.",
+     "nguoiPinyin": [
+      "Lǐ",
+      "Wén"
+     ]
+    },
+    {
+     "trung": "那好吧。体育馆在哪儿？我一个人找得到吗？",
+     "pinyin": [
+      "nà",
+      "hǎo",
+      "ba",
+      "",
+      "tǐ",
+      "yù",
+      "guǎn",
+      "zài",
+      "nǎr",
+      "",
+      "",
+      "wǒ",
+      "yī",
+      "ge",
+      "rén",
+      "zhǎo",
+      "de",
+      "dào",
+      "ma",
+      ""
+     ],
+     "nguoi": "白家月",
+     "viet": "Thế thì được. Nhà thi đấu ở đâu? Mình đi một mình có tìm được không?",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "就在图书馆后面，很好找。你四点下课，来得及吗？",
+     "pinyin": [
+      "jiù",
+      "zài",
+      "tú",
+      "shū",
+      "guǎn",
+      "hòu",
+      "miàn",
+      "",
+      "hěn",
+      "hǎo",
+      "zhǎo",
+      "",
+      "nǐ",
+      "sì",
+      "diǎn",
+      "xià",
+      "kè",
+      "",
+      "lái",
+      "de",
+      "jí",
+      "ma",
+      ""
+     ],
+     "ghiChuBienDieu": "很好找: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "nguoi": "李文",
+     "viet": "Ngay sau thư viện, dễ tìm lắm. Bốn giờ cậu tan học, có kịp không?",
+     "nguoiPinyin": [
+      "Lǐ",
+      "Wén"
+     ]
+    },
+    {
+     "trung": "来得及，下了课我就过去。",
+     "pinyin": [
+      "lái",
+      "de",
+      "jí",
+      "",
+      "xià",
+      "le",
+      "kè",
+      "wǒ",
+      "jiù",
+      "guò",
+      "qù",
+      ""
+     ],
+     "nguoi": "白家月",
+     "viet": "Kịp, tan học là mình qua ngay.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "好，我在门口等你。",
+     "pinyin": [
+      "hǎo",
+      "",
+      "wǒ",
+      "zài",
+      "mén",
+      "kǒu",
+      "děng",
+      "nǐ",
+      ""
+     ],
+     "ghiChuBienDieu": "口等你: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "nguoi": "李文",
+     "viet": "Ừ, mình đợi cậu ở cửa.",
+     "nguoiPinyin": [
+      "Lǐ",
+      "Wén"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "好多",
+     "pinyin": [
+      "hǎo",
+      "duō"
+     ],
+     "tuLoai": "số từ",
+     "viet": "rất nhiều, bao nhiêu là",
+     "idTuVung": "tu-0663",
+     "capHsk": 3
+    },
+    {
+     "trung": "几乎",
+     "pinyin": [
+      "jī",
+      "hū"
+     ],
+     "tuLoai": "phó từ",
+     "viet": "gần như, hầu như",
+     "idTuVung": "tu-0713",
+     "capHsk": 3
+    },
+    {
+     "trung": "只是",
+     "pinyin": [
+      "zhǐ",
+      "shì"
+     ],
+     "tuLoai": "phó từ / liên từ",
+     "viet": "chỉ là; có điều là",
+     "idTuVung": "tu-0978",
+     "capHsk": 3
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": {
+      "trung": "白家月为什么不太想去？",
+      "pinyin": [
+       "Bái",
+       "Jiā",
+       "yuè",
+       "wèi",
+       "shén",
+       "me",
+       "bù",
+       "tài",
+       "xiǎng",
+       "qù",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (太)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "她下午有课",
+       "pinyin": [
+        "tā",
+        "xià",
+        "wǔ",
+        "yǒu",
+        "kè"
+       ],
+       "ghiChuBienDieu": "午 đọc thành thanh 2 khi đứng trước thanh 3 (有)."
+      },
+      {
+       "ma": "B",
+       "trung": "她不喜欢运动",
+       "pinyin": [
+        "tā",
+        "bù",
+        "xǐ",
+        "huan",
+        "yùn",
+        "dòng"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "她好多年没打羽毛球了",
+       "pinyin": [
+        "tā",
+        "hǎo",
+        "duō",
+        "nián",
+        "méi",
+        "dǎ",
+        "yǔ",
+        "máo",
+        "qiú",
+        "le"
+       ],
+       "ghiChuBienDieu": "打 đọc thành thanh 2 khi đứng trước thanh 3 (羽)."
+      }
+     ],
+     "dapAn": "C"
+    },
+    {
+     "hoi": {
+      "trung": "体育馆在哪儿？",
+      "pinyin": [
+       "tǐ",
+       "yù",
+       "guǎn",
+       "zài",
+       "nǎr",
+       "",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "图书馆后面",
+       "pinyin": [
+        "tú",
+        "shū",
+        "guǎn",
+        "hòu",
+        "miàn"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "食堂旁边",
+       "pinyin": [
+        "shí",
+        "táng",
+        "páng",
+        "biān"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "教室楼上",
+       "pinyin": [
+        "jiào",
+        "shì",
+        "lóu",
+        "shàng"
+       ]
+      }
+     ],
+     "dapAn": "A"
+    }
+   ]
+  },
+  {
+   "so": 3,
+   "am": null,
+   "boiCanh": {
+    "trung": "周末晚上，李文、白家月和陈天中在李文家看篮球比赛。",
+    "pinyin": [
+     "zhōu",
+     "mò",
+     "wǎn",
+     "shang",
+     "",
+     "Lǐ",
+     "Wén",
+     "",
+     "Bái",
+     "Jiā",
+     "yuè",
+     "hé",
+     "Chén",
+     "Tiān",
+     "zhōng",
+     "zài",
+     "Lǐ",
+     "Wén",
+     "jiā",
+     "kàn",
+     "lán",
+     "qiú",
+     "bǐ",
+     "sài",
+     ""
+    ],
+    "viet": "Tối cuối tuần, Lý Văn, Bạch Gia Nguyệt và Trần Thiên Trung xem bóng rổ ở nhà Lý Văn."
+   },
+   "cau": [
+    {
+     "trung": "快来，比赛开始了！",
+     "pinyin": [
+      "kuài",
+      "lái",
+      "",
+      "bǐ",
+      "sài",
+      "kāi",
+      "shǐ",
+      "le",
+      ""
+     ],
+     "nguoi": "陈天中",
+     "viet": "Nhanh lên, trận đấu bắt đầu rồi!",
+     "nguoiPinyin": [
+      "Chén",
+      "Tiān",
+      "zhōng"
+     ]
+    },
+    {
+     "trung": "来了来了。我拿了几瓶啤酒，家月，你喝吗？",
+     "pinyin": [
+      "lái",
+      "le",
+      "lái",
+      "le",
+      "",
+      "wǒ",
+      "ná",
+      "le",
+      "jǐ",
+      "píng",
+      "pí",
+      "jiǔ",
+      "",
+      "Jiā",
+      "yuè",
+      "",
+      "nǐ",
+      "hē",
+      "ma",
+      ""
+     ],
+     "nguoi": "李文",
+     "viet": "Đến đây đến đây. Mình lấy mấy chai bia, Gia Nguyệt, cậu uống không?",
+     "nguoiPinyin": [
+      "Lǐ",
+      "Wén"
+     ]
+    },
+    {
+     "trung": "我不喝啤酒，喝杯茶就行。",
+     "pinyin": [
+      "wǒ",
+      "bù",
+      "hē",
+      "pí",
+      "jiǔ",
+      "",
+      "hē",
+      "bēi",
+      "chá",
+      "jiù",
+      "xíng",
+      ""
+     ],
+     "nguoi": "白家月",
+     "viet": "Mình không uống bia, uống cốc trà là được.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "怎么回事？都十分钟了，才得了六分！",
+     "pinyin": [
+      "zěn",
+      "me",
+      "huí",
+      "shì",
+      "",
+      "dōu",
+      "shí",
+      "fēn",
+      "zhōng",
+      "le",
+      "",
+      "cái",
+      "dé",
+      "le",
+      "liù",
+      "fēn",
+      ""
+     ],
+     "nguoi": "陈天中",
+     "viet": "Sao thế nhỉ? Mười phút rồi mà mới được sáu điểm!",
+     "nguoiPinyin": [
+      "Chén",
+      "Tiān",
+      "zhōng"
+     ]
+    },
+    {
+     "trung": "你看那个高个子球员，他好像很紧张，好几个球都没进。",
+     "pinyin": [
+      "nǐ",
+      "kàn",
+      "nà",
+      "ge",
+      "gāo",
+      "gè",
+      "zi",
+      "qiú",
+      "yuán",
+      "",
+      "tā",
+      "hǎo",
+      "xiàng",
+      "hěn",
+      "jǐn",
+      "zhāng",
+      "",
+      "hǎo",
+      "jǐ",
+      "ge",
+      "qiú",
+      "dōu",
+      "méi",
+      "jìn",
+      ""
+     ],
+     "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (紧). 好 đọc thành thanh 2 khi đứng trước thanh 3 (几).",
+     "nguoi": "白家月",
+     "viet": "Cậu nhìn cầu thủ cao kia kìa, anh ấy hình như rất căng thẳng, mấy quả liền đều không vào.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "他是队里最主要的球员，可是上个星期生病了，身体受到了影响。",
+     "pinyin": [
+      "tā",
+      "shì",
+      "duì",
+      "li",
+      "zuì",
+      "zhǔ",
+      "yào",
+      "de",
+      "qiú",
+      "yuán",
+      "",
+      "kě",
+      "shì",
+      "shàng",
+      "ge",
+      "xīng",
+      "qī",
+      "shēng",
+      "bìng",
+      "le",
+      "",
+      "shēn",
+      "tǐ",
+      "shòu",
+      "dào",
+      "le",
+      "yǐng",
+      "xiǎng",
+      ""
+     ],
+     "ghiChuBienDieu": "影 đọc thành thanh 2 khi đứng trước thanh 3 (响).",
+     "nguoi": "李文",
+     "viet": "Anh ấy là cầu thủ chủ chốt nhất của đội, nhưng tuần trước bị ốm, sức khoẻ bị ảnh hưởng.",
+     "nguoiPinyin": [
+      "Lǐ",
+      "Wén"
+     ]
+    },
+    {
+     "trung": "他打不好，别的球员也跟着着急。",
+     "pinyin": [
+      "tā",
+      "dǎ",
+      "bù",
+      "hǎo",
+      "",
+      "bié",
+      "de",
+      "qiú",
+      "yuán",
+      "yě",
+      "gēn",
+      "zhe",
+      "zháo",
+      "jí",
+      ""
+     ],
+     "nguoi": "陈天中",
+     "viet": "Anh ấy chơi không tốt, các cầu thủ khác cũng sốt ruột theo.",
+     "nguoiPinyin": [
+      "Chén",
+      "Tiān",
+      "zhōng"
+     ]
+    },
+    {
+     "trung": "我越看越紧张，我还是去厨房做点儿吃的吧。",
+     "pinyin": [
+      "wǒ",
+      "yuè",
+      "kàn",
+      "yuè",
+      "jǐn",
+      "zhāng",
+      "",
+      "wǒ",
+      "hái",
+      "shi",
+      "qù",
+      "chú",
+      "fáng",
+      "zuò",
+      "diǎnr",
+      "",
+      "chī",
+      "de",
+      "ba",
+      ""
+     ],
+     "nguoi": "白家月",
+     "viet": "Mình càng xem càng hồi hộp, thôi mình vào bếp làm chút gì ăn vậy.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "别走！快看，他得分了！",
+     "pinyin": [
+      "bié",
+      "zǒu",
+      "",
+      "kuài",
+      "kàn",
+      "",
+      "tā",
+      "dé",
+      "fēn",
+      "le",
+      ""
+     ],
+     "nguoi": "陈天中",
+     "viet": "Đừng đi! Nhìn kìa, anh ấy ghi điểm rồi!",
+     "nguoiPinyin": [
+      "Chén",
+      "Tiān",
+      "zhōng"
+     ]
+    },
+    {
+     "trung": "太好了！他越打越好了！",
+     "pinyin": [
+      "tài",
+      "hǎo",
+      "le",
+      "",
+      "tā",
+      "yuè",
+      "dǎ",
+      "yuè",
+      "hǎo",
+      "le",
+      ""
+     ],
+     "nguoi": "李文",
+     "viet": "Tuyệt quá! Anh ấy càng chơi càng hay rồi!",
+     "nguoiPinyin": [
+      "Lǐ",
+      "Wén"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "啤酒",
+     "pinyin": [
+      "pí",
+      "jiǔ"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "bia",
+     "idTuVung": "tu-0794",
+     "capHsk": 3
+    },
+    {
+     "trung": "回",
+     "pinyin": [
+      "huí"
+     ],
+     "tuLoai": "lượng từ",
+     "viet": "lần, chuyện (dùng cho sự việc: 怎么回事 là chuyện gì vậy)",
+     "idTuVung": "tu-0081",
+     "capHsk": 1
+    },
+    {
+     "trung": "紧张",
+     "pinyin": [
+      "jǐn",
+      "zhāng"
+     ],
+     "tuLoai": "tính từ",
+     "viet": "căng thẳng, hồi hộp",
+     "idTuVung": "tu-1399",
+     "capHsk": 4
+    },
+    {
+     "trung": "主要",
+     "pinyin": [
+      "zhǔ",
+      "yào"
+     ],
+     "tuLoai": "tính từ",
+     "viet": "chủ yếu, chính, chủ chốt",
+     "idTuVung": "tu-0987",
+     "capHsk": 3
+    },
+    {
+     "trung": "受到",
+     "pinyin": [
+      "shòu",
+      "dào"
+     ],
+     "tuLoai": "động từ",
+     "viet": "bị, chịu, nhận được (ảnh hưởng, sự quan tâm…)",
+     "idTuVung": "tu-0839",
+     "capHsk": 3
+    },
+    {
+     "trung": "影响",
+     "pinyin": [
+      "yǐng",
+      "xiǎng"
+     ],
+     "ghiChuBienDieu": "影 đọc thành thanh 2 khi đứng trước thanh 3 (响).",
+     "tuLoai": "danh từ / động từ",
+     "viet": "ảnh hưởng; làm ảnh hưởng",
+     "idTuVung": "tu-0929",
+     "capHsk": 3
+    },
+    {
+     "trung": "得分",
+     "pinyin": [
+      "dé",
+      "fēn"
+     ],
+     "tuLoai": "động từ / danh từ",
+     "viet": "ghi điểm; điểm số",
+     "idTuVung": "tu-0585",
+     "capHsk": 3
+    }
+   ],
+   "tenRieng": [
+    {
+     "trung": "陈天中",
+     "pinyin": [
+      "Chén",
+      "Tiān",
+      "zhōng"
+     ],
+     "viet": "Trần Thiên Trung"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": {
+      "trung": "他们在看什么比赛？",
+      "pinyin": [
+       "tā",
+       "men",
+       "zài",
+       "kàn",
+       "shén",
+       "me",
+       "bǐ",
+       "sài",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "足球比赛",
+       "pinyin": [
+        "zú",
+        "qiú",
+        "bǐ",
+        "sài"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "篮球比赛",
+       "pinyin": [
+        "lán",
+        "qiú",
+        "bǐ",
+        "sài"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "网球比赛",
+       "pinyin": [
+        "wǎng",
+        "qiú",
+        "bǐ",
+        "sài"
+       ]
+      }
+     ],
+     "dapAn": "B"
+    },
+    {
+     "hoi": {
+      "trung": "那个高个子球员为什么打得不好？",
+      "pinyin": [
+       "nà",
+       "ge",
+       "gāo",
+       "gè",
+       "zi",
+       "qiú",
+       "yuán",
+       "wèi",
+       "shén",
+       "me",
+       "dǎ",
+       "de",
+       "bù",
+       "hǎo",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "他上个星期生病了",
+       "pinyin": [
+        "tā",
+        "shàng",
+        "ge",
+        "xīng",
+        "qī",
+        "shēng",
+        "bìng",
+        "le"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "他没吃饭",
+       "pinyin": [
+        "tā",
+        "méi",
+        "chī",
+        "fàn"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "他不喜欢打球",
+       "pinyin": [
+        "tā",
+        "bù",
+        "xǐ",
+        "huan",
+        "dǎ",
+        "qiú"
+       ]
+      }
+     ],
+     "dapAn": "A"
+    }
+   ]
+  },
+  {
+   "so": 4,
+   "am": null,
+   "boiCanh": {
+    "trung": "学校运动会以前，李文要给同学们介绍奥运会，这是他准备的话。",
+    "pinyin": [
+     "xué",
+     "xiào",
+     "yùn",
+     "dòng",
+     "huì",
+     "yǐ",
+     "qián",
+     "",
+     "Lǐ",
+     "Wén",
+     "yào",
+     "gěi",
+     "tóng",
+     "xué",
+     "men",
+     "jiè",
+     "shào",
+     "Ào",
+     "yùn",
+     "huì",
+     "",
+     "zhè",
+     "shì",
+     "tā",
+     "zhǔn",
+     "bèi",
+     "de",
+     "huà",
+     ""
+    ],
+    "viet": "Trước hội thao của trường, Lý Văn sẽ giới thiệu Thế vận hội cho các bạn, đây là bài nói cậu chuẩn bị."
+   },
+   "doanVan": true,
+   "dauDoan": [
+    0,
+    3,
+    6
+   ],
+   "cau": [
+    {
+     "trung": "大家好！在所有的体育比赛里，我最喜欢看奥运会。",
+     "pinyin": [
+      "dà",
+      "jiā",
+      "hǎo",
+      "",
+      "zài",
+      "suǒ",
+      "yǒu",
+      "de",
+      "tǐ",
+      "yù",
+      "bǐ",
+      "sài",
+      "li",
+      "",
+      "wǒ",
+      "zuì",
+      "xǐ",
+      "huan",
+      "kàn",
+      "Ào",
+      "yùn",
+      "huì",
+      ""
+     ],
+     "ghiChuBienDieu": "所 đọc thành thanh 2 khi đứng trước thanh 3 (有).",
+     "viet": "Chào các bạn! Trong tất cả các cuộc thi thể thao, mình thích xem Thế vận hội nhất."
+    },
+    {
+     "trung": "奥运会每四年有一次，世界上很多国家的运动员都会来参加。",
+     "pinyin": [
+      "Ào",
+      "yùn",
+      "huì",
+      "měi",
+      "sì",
+      "nián",
+      "yǒu",
+      "yī",
+      "cì",
+      "",
+      "shì",
+      "jiè",
+      "shang",
+      "hěn",
+      "duō",
+      "guó",
+      "jiā",
+      "de",
+      "yùn",
+      "dòng",
+      "yuán",
+      "dōu",
+      "huì",
+      "lái",
+      "cān",
+      "jiā",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (次).",
+     "viet": "Thế vận hội bốn năm tổ chức một lần, vận động viên của rất nhiều nước trên thế giới đều đến tham gia."
+    },
+    {
+     "trung": "为了在奥运会上得到好成绩，运动员们每天都要练习好几个小时。",
+     "pinyin": [
+      "wèi",
+      "le",
+      "zài",
+      "Ào",
+      "yùn",
+      "huì",
+      "shang",
+      "dé",
+      "dào",
+      "hǎo",
+      "chéng",
+      "jì",
+      "",
+      "yùn",
+      "dòng",
+      "yuán",
+      "men",
+      "měi",
+      "tiān",
+      "dōu",
+      "yào",
+      "liàn",
+      "xí",
+      "hǎo",
+      "jǐ",
+      "ge",
+      "xiǎo",
+      "shí",
+      ""
+     ],
+     "ghiChuBienDieu": "好 đọc thành thanh 2 khi đứng trước thanh 3 (几).",
+     "viet": "Để đạt thành tích tốt ở Thế vận hội, các vận động viên ngày nào cũng phải tập mấy tiếng liền."
+    },
+    {
+     "trung": "中国运动员第一次参加奥运会是在一九三二年。",
+     "pinyin": [
+      "Zhōng",
+      "guó",
+      "yùn",
+      "dòng",
+      "yuán",
+      "dì",
+      "yī",
+      "cì",
+      "cān",
+      "jiā",
+      "Ào",
+      "yùn",
+      "huì",
+      "shì",
+      "zài",
+      "yī",
+      "jiǔ",
+      "sān",
+      "èr",
+      "nián",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (次). 一 đọc thành yì vì đứng trước thanh 3 (九).",
+     "viet": "Lần đầu tiên vận động viên Trung Quốc tham gia Thế vận hội là năm 1932."
+    },
+    {
+     "trung": "那一次中国只去了一位运动员，他叫刘长春，参加的是跑步比赛。",
+     "pinyin": [
+      "nà",
+      "yī",
+      "cì",
+      "Zhōng",
+      "guó",
+      "zhǐ",
+      "qù",
+      "le",
+      "yī",
+      "wèi",
+      "yùn",
+      "dòng",
+      "yuán",
+      "",
+      "tā",
+      "jiào",
+      "Liú",
+      "Cháng",
+      "chūn",
+      "",
+      "cān",
+      "jiā",
+      "de",
+      "shì",
+      "pǎo",
+      "bù",
+      "bǐ",
+      "sài",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (次). 一 đọc thành yí vì đứng trước thanh 4 (位).",
+     "viet": "Lần đó Trung Quốc chỉ có một vận động viên đi thi, tên là Lưu Trường Xuân, thi môn chạy."
+    },
+    {
+     "trung": "那次比赛他没有跑进前几名，但是大家都记住了他的名字。",
+     "pinyin": [
+      "nà",
+      "cì",
+      "bǐ",
+      "sài",
+      "tā",
+      "méi",
+      "yǒu",
+      "pǎo",
+      "jìn",
+      "qián",
+      "jǐ",
+      "míng",
+      "",
+      "dàn",
+      "shì",
+      "dà",
+      "jiā",
+      "dōu",
+      "jì",
+      "zhù",
+      "le",
+      "tā",
+      "de",
+      "míng",
+      "zi",
+      ""
+     ],
+     "ghiChuBienDieu": "有 đọc thành thanh 2 khi đứng trước thanh 3 (跑).",
+     "viet": "Lần thi đó anh ấy không chạy vào được nhóm dẫn đầu, nhưng mọi người đều nhớ tên anh ấy."
+    },
+    {
+     "trung": "现在，参加奥运会的中国运动员越来越多，成绩也越来越好。",
+     "pinyin": [
+      "xiàn",
+      "zài",
+      "",
+      "cān",
+      "jiā",
+      "Ào",
+      "yùn",
+      "huì",
+      "de",
+      "Zhōng",
+      "guó",
+      "yùn",
+      "dòng",
+      "yuán",
+      "yuè",
+      "lái",
+      "yuè",
+      "duō",
+      "",
+      "chéng",
+      "jì",
+      "yě",
+      "yuè",
+      "lái",
+      "yuè",
+      "hǎo",
+      ""
+     ],
+     "viet": "Bây giờ, vận động viên Trung Quốc tham gia Thế vận hội ngày càng nhiều, thành tích cũng ngày càng tốt."
+    },
+    {
+     "trung": "我觉得，得第一当然很好，可是参加比赛、锻炼身体也很重要。",
+     "pinyin": [
+      "wǒ",
+      "jué",
+      "de",
+      "",
+      "dé",
+      "dì",
+      "yī",
+      "dāng",
+      "rán",
+      "hěn",
+      "hǎo",
+      "",
+      "kě",
+      "shì",
+      "cān",
+      "jiā",
+      "bǐ",
+      "sài",
+      "",
+      "duàn",
+      "liàn",
+      "shēn",
+      "tǐ",
+      "yě",
+      "hěn",
+      "zhòng",
+      "yào",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (当). 很 đọc thành thanh 2 khi đứng trước thanh 3 (好). 体也很: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "viet": "Mình nghĩ, giành giải nhất tất nhiên rất tốt, nhưng tham gia thi đấu, rèn luyện thân thể cũng rất quan trọng."
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "体育",
+     "pinyin": [
+      "tǐ",
+      "yù"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "thể dục, thể thao",
+     "idTuVung": "tu-0857",
+     "capHsk": 3
+    },
+    {
+     "trung": "世界",
+     "pinyin": [
+      "shì",
+      "jiè"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "thế giới",
+     "idTuVung": "tu-0835",
+     "capHsk": 3
+    },
+    {
+     "trung": "运动员",
+     "pinyin": [
+      "yùn",
+      "dòng",
+      "yuán"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "vận động viên",
+     "idTuVung": "tu-0959",
+     "capHsk": 3
+    },
+    {
+     "trung": "得到",
+     "pinyin": [
+      "dé",
+      "dào"
+     ],
+     "tuLoai": "động từ",
+     "viet": "đạt được, có được, nhận được",
+     "idTuVung": "tu-0584",
+     "capHsk": 3
+    },
+    {
+     "trung": "成绩",
+     "pinyin": [
+      "chéng",
+      "jì"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "thành tích, kết quả (thi, học)",
+     "idTuVung": "tu-0558",
+     "capHsk": 3
+    }
+   ],
+   "tenRieng": [
+    {
+     "trung": "奥运会",
+     "pinyin": [
+      "Ào",
+      "yùn",
+      "huì"
+     ],
+     "viet": "Thế vận hội (Olympic)"
+    },
+    {
+     "trung": "刘长春",
+     "pinyin": [
+      "Liú",
+      "Cháng",
+      "chūn"
+     ],
+     "viet": "Lưu Trường Xuân"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": {
+      "trung": "奥运会几年有一次？",
+      "pinyin": [
+       "Ào",
+       "yùn",
+       "huì",
+       "jǐ",
+       "nián",
+       "yǒu",
+       "yī",
+       "cì",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (次)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "一年",
+       "pinyin": [
+        "yī",
+        "nián"
+       ],
+       "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (年)."
+      },
+      {
+       "ma": "B",
+       "trung": "两年",
+       "pinyin": [
+        "liǎng",
+        "nián"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "四年",
+       "pinyin": [
+        "sì",
+        "nián"
+       ]
+      }
+     ],
+     "dapAn": "C"
+    },
+    {
+     "hoi": {
+      "trung": "刘长春是第一位参加奥运会的中国运动员。",
+      "pinyin": [
+       "Liú",
+       "Cháng",
+       "chūn",
+       "shì",
+       "dì",
+       "yī",
+       "wèi",
+       "cān",
+       "jiā",
+       "Ào",
+       "yùn",
+       "huì",
+       "de",
+       "Zhōng",
+       "guó",
+       "yùn",
+       "dòng",
+       "yuán",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (位)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "对",
+       "pinyin": [
+        "duì"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "错",
+       "pinyin": [
+        "cuò"
+       ]
+      }
+     ],
+     "dapAn": "A"
+    },
+    {
+     "hoi": {
+      "trung": "刘长春在那次比赛中得到了第一名。",
+      "pinyin": [
+       "Liú",
+       "Cháng",
+       "chūn",
+       "zài",
+       "nà",
+       "cì",
+       "bǐ",
+       "sài",
+       "zhōng",
+       "dé",
+       "dào",
+       "le",
+       "dì",
+       "yī",
+       "míng",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (名)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "对",
+       "pinyin": [
+        "duì"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "错",
+       "pinyin": [
+        "cuò"
+       ]
+      }
+     ],
+     "dapAn": "B"
+    },
+    {
+     "hoi": {
+      "trung": "李文觉得什么也很重要？",
+      "pinyin": [
+       "Lǐ",
+       "Wén",
+       "jué",
+       "de",
+       "shén",
+       "me",
+       "yě",
+       "hěn",
+       "zhòng",
+       "yào",
+       ""
+      ],
+      "ghiChuBienDieu": "也 đọc thành thanh 2 khi đứng trước thanh 3 (很)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "参加比赛、锻炼身体",
+       "pinyin": [
+        "cān",
+        "jiā",
+        "bǐ",
+        "sài",
+        "",
+        "duàn",
+        "liàn",
+        "shēn",
+        "tǐ"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "多看比赛",
+       "pinyin": [
+        "duō",
+        "kàn",
+        "bǐ",
+        "sài"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "多喝啤酒",
+       "pinyin": [
+        "duō",
+        "hē",
+        "pí",
+        "jiǔ"
+       ]
+      }
+     ],
+     "dapAn": "A"
+    }
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": {
+    "trung": "目的复句“为了……，……”",
+    "viet": "Câu chỉ mục đích 为了……，……: để …, (thì) …"
+   },
+   "mau": "为了 + mục đích，(chủ ngữ) + việc làm để đạt mục đích",
+   "giaiThich": "Vế có 为了 nêu mục đích, vế còn lại nêu việc làm để đạt mục đích đó, giống \"để …\" trong tiếng Việt. Khác ở trật tự: tiếng Việt hay nói việc làm trước rồi mới nói mục đích (\"Tôi dậy sớm để kịp tàu\"), còn tiếng Trung thường đặt vế 为了 lên ĐẦU câu (为了不迟到，我很早就起床了). Muốn nói mục đích ở sau thì dùng \"… 是为了 …\" (大家打球只是为了锻炼身体).",
+   "viDu": [
+    {
+     "trung": "为了参加网球比赛，我每天上午都去练球。",
+     "pinyin": [
+      "wèi",
+      "le",
+      "cān",
+      "jiā",
+      "wǎng",
+      "qiú",
+      "bǐ",
+      "sài",
+      "",
+      "wǒ",
+      "měi",
+      "tiān",
+      "shàng",
+      "wǔ",
+      "dōu",
+      "qù",
+      "liàn",
+      "qiú",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (每).",
+     "viet": "Để thi quần vợt, sáng nào tôi cũng ra tập bóng."
+    },
+    {
+     "trung": "为了早点儿到学校，他六点就起床了。",
+     "pinyin": [
+      "wèi",
+      "le",
+      "zǎo",
+      "diǎnr",
+      "",
+      "dào",
+      "xué",
+      "xiào",
+      "",
+      "tā",
+      "liù",
+      "diǎn",
+      "jiù",
+      "qǐ",
+      "chuáng",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "早 đọc thành thanh 2 khi đứng trước thanh 3 (点).",
+     "viet": "Để đến trường sớm một chút, sáu giờ cậu ấy đã dậy rồi."
+    },
+    {
+     "trung": "为了学好中文，她每天看一个小时中文书。",
+     "pinyin": [
+      "wèi",
+      "le",
+      "xué",
+      "hǎo",
+      "Zhōng",
+      "wén",
+      "",
+      "tā",
+      "měi",
+      "tiān",
+      "kàn",
+      "yī",
+      "ge",
+      "xiǎo",
+      "shí",
+      "Zhōng",
+      "wén",
+      "shū",
+      ""
+     ],
+     "viet": "Để học giỏi tiếng Trung, mỗi ngày cô ấy đọc sách tiếng Trung một tiếng."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "A：你为什么每天都去跑步？B：___，我每天都去跑步。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "wèi",
+       "shén",
+       "me",
+       "měi",
+       "tiān",
+       "dōu",
+       "qù",
+       "pǎo",
+       "bù",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "wǒ",
+       "měi",
+       "tiān",
+       "dōu",
+       "qù",
+       "pǎo",
+       "bù",
+       ""
+      ],
+      "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (每)."
+     },
+     "goiY": "Nêu mục đích",
+     "mau": {
+      "trung": "A：你为什么每天都去跑步？B：为了锻炼身体，我每天都去跑步。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "wèi",
+       "shén",
+       "me",
+       "měi",
+       "tiān",
+       "dōu",
+       "qù",
+       "pǎo",
+       "bù",
+       "",
+       "",
+       "",
+       "wèi",
+       "le",
+       "duàn",
+       "liàn",
+       "shēn",
+       "tǐ",
+       "",
+       "wǒ",
+       "měi",
+       "tiān",
+       "dōu",
+       "qù",
+       "pǎo",
+       "bù",
+       ""
+      ],
+      "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (每).",
+      "viet": "A: Sao ngày nào bạn cũng đi chạy bộ? B: Để rèn luyện thân thể, ngày nào mình cũng đi chạy bộ."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：你怎么这么早就去车站？B：___，我要早点儿出门。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "zěn",
+       "me",
+       "zhè",
+       "me",
+       "zǎo",
+       "jiù",
+       "qù",
+       "chē",
+       "zhàn",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "wǒ",
+       "yào",
+       "zǎo",
+       "diǎnr",
+       "",
+       "chū",
+       "mén",
+       ""
+      ],
+      "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (怎). 早 đọc thành thanh 2 khi đứng trước thanh 3 (点)."
+     },
+     "goiY": "Để không bị muộn",
+     "mau": {
+      "trung": "A：你怎么这么早就去车站？B：为了不迟到，我要早点儿出门。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "zěn",
+       "me",
+       "zhè",
+       "me",
+       "zǎo",
+       "jiù",
+       "qù",
+       "chē",
+       "zhàn",
+       "",
+       "",
+       "",
+       "wèi",
+       "le",
+       "bù",
+       "chí",
+       "dào",
+       "",
+       "wǒ",
+       "yào",
+       "zǎo",
+       "diǎnr",
+       "",
+       "chū",
+       "mén",
+       ""
+      ],
+      "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (怎). 早 đọc thành thanh 2 khi đứng trước thanh 3 (点).",
+      "viet": "A: Sao bạn ra ga sớm thế? B: Để không bị muộn, mình phải ra khỏi nhà sớm một chút."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：___，你打算怎么做？B：我打算每天跟中国朋友说中文。",
+      "pinyin": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "nǐ",
+       "dǎ",
+       "suàn",
+       "zěn",
+       "me",
+       "zuò",
+       "",
+       "",
+       "",
+       "wǒ",
+       "dǎ",
+       "suàn",
+       "měi",
+       "tiān",
+       "gēn",
+       "Zhōng",
+       "guó",
+       "péng",
+       "you",
+       "shuō",
+       "Zhōng",
+       "wén",
+       ""
+      ],
+      "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (打). 我 đọc thành thanh 2 khi đứng trước thanh 3 (打)."
+     },
+     "goiY": "Hỏi về mục đích",
+     "mau": {
+      "trung": "A：为了说好中文，你打算怎么做？B：我打算每天跟中国朋友说中文。",
+      "pinyin": [
+       "",
+       "",
+       "wèi",
+       "le",
+       "shuō",
+       "hǎo",
+       "Zhōng",
+       "wén",
+       "",
+       "nǐ",
+       "dǎ",
+       "suàn",
+       "zěn",
+       "me",
+       "zuò",
+       "",
+       "",
+       "",
+       "wǒ",
+       "dǎ",
+       "suàn",
+       "měi",
+       "tiān",
+       "gēn",
+       "Zhōng",
+       "guó",
+       "péng",
+       "you",
+       "shuō",
+       "Zhōng",
+       "wén",
+       ""
+      ],
+      "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (打). 我 đọc thành thanh 2 khi đứng trước thanh 3 (打).",
+      "viet": "A: Để nói giỏi tiếng Trung, bạn định làm gì? B: Mình định ngày nào cũng nói tiếng Trung với bạn Trung Quốc."
+     }
+    }
+   ]
+  },
+  {
+   "ten": {
+    "trung": "可能补语",
+    "viet": "Bổ ngữ khả năng: làm được / không làm được đến kết quả đó"
+   },
+   "mau": "Động từ + 得 / 不 + bổ ngữ kết quả hoặc bổ ngữ xu hướng",
+   "giaiThich": "Chen 得 (khẳng định) hoặc 不 (phủ định) vào giữa động từ và bổ ngữ kết quả / bổ ngữ xu hướng để nói điều kiện có cho phép đạt kết quả đó hay không: 看见 (nhìn thấy) → 看得见 (nhìn thấy được), 看不见 (không nhìn thấy được); 接住 (đỡ được) → 接不住 (đỡ không được); 打好 → 打不好 (đánh không giỏi được). Câu hỏi: 看得见看不见？ hoặc 看得见吗？ Tiếng Việt thường thêm chữ \"được\" (nhìn thấy được, không tìm được). Chữ 得 ở đây đọc nhẹ là de.",
+   "viDu": [
+    {
+     "trung": "球太快了，我接不住。",
+     "pinyin": [
+      "qiú",
+      "tài",
+      "kuài",
+      "le",
+      "",
+      "wǒ",
+      "jiē",
+      "bù",
+      "zhù",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (住).",
+     "viet": "Bóng nhanh quá, tôi đỡ không được."
+    },
+    {
+     "trung": "体育馆在图书馆后面，你一个人找得到吗？",
+     "pinyin": [
+      "tǐ",
+      "yù",
+      "guǎn",
+      "zài",
+      "tú",
+      "shū",
+      "guǎn",
+      "hòu",
+      "miàn",
+      "",
+      "nǐ",
+      "yī",
+      "ge",
+      "rén",
+      "zhǎo",
+      "de",
+      "dào",
+      "ma",
+      ""
+     ],
+     "viet": "Nhà thi đấu ở sau thư viện, một mình bạn có tìm được không?"
+    },
+    {
+     "trung": "黑板上的字太小了，后面的同学看不清楚。",
+     "pinyin": [
+      "hēi",
+      "bǎn",
+      "shang",
+      "de",
+      "zì",
+      "tài",
+      "xiǎo",
+      "le",
+      "",
+      "hòu",
+      "miàn",
+      "de",
+      "tóng",
+      "xué",
+      "kàn",
+      "bù",
+      "qīng",
+      "chu",
+      ""
+     ],
+     "viet": "Chữ trên bảng nhỏ quá, các bạn ngồi phía sau nhìn không rõ."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "A：这些菜你一个人吃得完吗？B：太多了，___。",
+      "pinyin": [
+       "",
+       "",
+       "zhè",
+       "xiē",
+       "cài",
+       "nǐ",
+       "yī",
+       "ge",
+       "rén",
+       "chī",
+       "de",
+       "wán",
+       "ma",
+       "",
+       "",
+       "",
+       "tài",
+       "duō",
+       "le",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "Không ăn hết được",
+     "mau": {
+      "trung": "A：这些菜你一个人吃得完吗？B：太多了，我一个人吃不完。",
+      "pinyin": [
+       "",
+       "",
+       "zhè",
+       "xiē",
+       "cài",
+       "nǐ",
+       "yī",
+       "ge",
+       "rén",
+       "chī",
+       "de",
+       "wán",
+       "ma",
+       "",
+       "",
+       "",
+       "tài",
+       "duō",
+       "le",
+       "",
+       "wǒ",
+       "yī",
+       "ge",
+       "rén",
+       "chī",
+       "bù",
+       "wán",
+       ""
+      ],
+      "viet": "A: Chỗ thức ăn này một mình bạn ăn hết được không? B: Nhiều quá, một mình mình ăn không hết."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：老师说的话你___？B：听得懂，老师说得很慢。",
+      "pinyin": [
+       "",
+       "",
+       "lǎo",
+       "shī",
+       "shuō",
+       "de",
+       "huà",
+       "nǐ",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "tīng",
+       "de",
+       "dǒng",
+       "",
+       "lǎo",
+       "shī",
+       "shuō",
+       "de",
+       "hěn",
+       "màn",
+       ""
+      ]
+     },
+     "goiY": "Hỏi có nghe hiểu được không",
+     "mau": {
+      "trung": "A：老师说的话你听得懂听不懂？B：听得懂，老师说得很慢。",
+      "pinyin": [
+       "",
+       "",
+       "lǎo",
+       "shī",
+       "shuō",
+       "de",
+       "huà",
+       "nǐ",
+       "tīng",
+       "de",
+       "dǒng",
+       "tīng",
+       "bù",
+       "dǒng",
+       "",
+       "",
+       "",
+       "tīng",
+       "de",
+       "dǒng",
+       "",
+       "lǎo",
+       "shī",
+       "shuō",
+       "de",
+       "hěn",
+       "màn",
+       ""
+      ],
+      "viet": "A: Lời thầy nói bạn nghe có hiểu không? B: Hiểu được, thầy nói rất chậm."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：今天晚上十点以前你___？B：回得来，我九点就下班了。",
+      "pinyin": [
+       "",
+       "",
+       "jīn",
+       "tiān",
+       "wǎn",
+       "shang",
+       "shí",
+       "diǎn",
+       "yǐ",
+       "qián",
+       "nǐ",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "huí",
+       "de",
+       "lái",
+       "",
+       "wǒ",
+       "jiǔ",
+       "diǎn",
+       "jiù",
+       "xià",
+       "bān",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "点 đọc thành thanh 2 khi đứng trước thanh 3 (以). 我九点: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu."
+     },
+     "goiY": "Hỏi có về kịp không",
+     "mau": {
+      "trung": "A：今天晚上十点以前你回得来吗？B：回得来，我九点就下班了。",
+      "pinyin": [
+       "",
+       "",
+       "jīn",
+       "tiān",
+       "wǎn",
+       "shang",
+       "shí",
+       "diǎn",
+       "yǐ",
+       "qián",
+       "nǐ",
+       "huí",
+       "de",
+       "lái",
+       "ma",
+       "",
+       "",
+       "",
+       "huí",
+       "de",
+       "lái",
+       "",
+       "wǒ",
+       "jiǔ",
+       "diǎn",
+       "jiù",
+       "xià",
+       "bān",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "点 đọc thành thanh 2 khi đứng trước thanh 3 (以). 我九点: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+      "viet": "A: Tối nay trước mười giờ anh về được không? B: Về được, chín giờ anh tan làm rồi."
+     }
+    }
+   ]
+  },
+  {
+   "ten": {
+    "trung": "固定格式“越A越B”",
+    "viet": "Mẫu cố định 越A越B: càng A càng B"
+   },
+   "mau": "(Chủ ngữ) + 越 + A，(chủ ngữ) + 越 + B (A, B là động từ hoặc tính từ)",
+   "giaiThich": "B thay đổi theo A, giống \"càng … càng …\" trong tiếng Việt. Hai vế có thể chung một chủ ngữ (我越看越紧张) hoặc có hai chủ ngữ khác nhau; khi đó mỗi chủ ngữ đứng TRƯỚC chữ 越 của vế mình (天越冷，来的人越少). Khác với 越来越 (bài 6): 越来越 chỉ nói sự thay đổi theo thời gian, còn 越A越B nói B thay đổi theo A. Không thêm 很, 非常 trước B: nói 越看越紧张, không nói 越看越很紧张.",
+   "viDu": [
+    {
+     "trung": "我越看越紧张。",
+     "pinyin": [
+      "wǒ",
+      "yuè",
+      "kàn",
+      "yuè",
+      "jǐn",
+      "zhāng",
+      ""
+     ],
+     "viet": "Tôi càng xem càng hồi hộp."
+    },
+    {
+     "trung": "这首歌我越听越喜欢。",
+     "pinyin": [
+      "zhè",
+      "shǒu",
+      "gē",
+      "wǒ",
+      "yuè",
+      "tīng",
+      "yuè",
+      "xǐ",
+      "huan",
+      ""
+     ],
+     "viet": "Bài hát này tôi càng nghe càng thích."
+    },
+    {
+     "trung": "天越冷，来公园跑步的人越少。",
+     "pinyin": [
+      "tiān",
+      "yuè",
+      "lěng",
+      "",
+      "lái",
+      "gōng",
+      "yuán",
+      "pǎo",
+      "bù",
+      "de",
+      "rén",
+      "yuè",
+      "shǎo",
+      ""
+     ],
+     "viet": "Trời càng lạnh, người đến công viên chạy bộ càng ít."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "A：外面的雨大吗？B：___，你带上伞吧。",
+      "pinyin": [
+       "",
+       "",
+       "wài",
+       "miàn",
+       "de",
+       "yǔ",
+       "dà",
+       "ma",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "nǐ",
+       "dài",
+       "shang",
+       "sǎn",
+       "ba",
+       ""
+      ]
+     },
+     "goiY": "Mưa càng lúc càng to",
+     "mau": {
+      "trung": "A：外面的雨大吗？B：雨越下越大，你带上伞吧。",
+      "pinyin": [
+       "",
+       "",
+       "wài",
+       "miàn",
+       "de",
+       "yǔ",
+       "dà",
+       "ma",
+       "",
+       "",
+       "",
+       "yǔ",
+       "yuè",
+       "xià",
+       "yuè",
+       "dà",
+       "",
+       "nǐ",
+       "dài",
+       "shang",
+       "sǎn",
+       "ba",
+       ""
+      ],
+      "viet": "A: Ngoài trời mưa to không? B: Mưa càng lúc càng to, bạn mang ô theo đi."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：你觉得中文难吗？B：开始觉得难，现在___。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "jué",
+       "de",
+       "Zhōng",
+       "wén",
+       "nán",
+       "ma",
+       "",
+       "",
+       "",
+       "kāi",
+       "shǐ",
+       "jué",
+       "de",
+       "nán",
+       "",
+       "xiàn",
+       "zài",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "Càng học càng thú vị",
+     "mau": {
+      "trung": "A：你觉得中文难吗？B：开始觉得难，现在越学越有意思。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "jué",
+       "de",
+       "Zhōng",
+       "wén",
+       "nán",
+       "ma",
+       "",
+       "",
+       "",
+       "kāi",
+       "shǐ",
+       "jué",
+       "de",
+       "nán",
+       "",
+       "xiàn",
+       "zài",
+       "yuè",
+       "xué",
+       "yuè",
+       "yǒu",
+       "yì",
+       "si",
+       ""
+      ],
+      "viet": "A: Bạn thấy tiếng Trung có khó không? B: Lúc đầu thấy khó, giờ thì càng học càng thấy thú vị."
+     }
+    }
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [
+      {
+       "trung": "参加",
+       "pinyin": [
+        "cān",
+        "jiā"
+       ]
+      },
+      {
+       "trung": "为了",
+       "pinyin": [
+        "wèi",
+        "le"
+       ]
+      },
+      {
+       "trung": "几乎",
+       "pinyin": [
+        "jī",
+        "hū"
+       ]
+      },
+      {
+       "trung": "紧张",
+       "pinyin": [
+        "jǐn",
+        "zhāng"
+       ]
+      },
+      {
+       "trung": "成绩",
+       "pinyin": [
+        "chéng",
+        "jì"
+       ]
+      }
+     ],
+     "cau": [
+      {
+       "trung": "这次运动会，我们班有二十个同学___。",
+       "pinyin": [
+        "zhè",
+        "cì",
+        "yùn",
+        "dòng",
+        "huì",
+        "",
+        "wǒ",
+        "men",
+        "bān",
+        "yǒu",
+        "èr",
+        "shí",
+        "ge",
+        "tóng",
+        "xué",
+        "",
+        "",
+        "",
+        ""
+       ],
+       "dapAn": "参加",
+       "viet": "Hội thao lần này, lớp chúng tôi có hai mươi bạn tham gia."
+      },
+      {
+       "trung": "___早点儿起床，他每天晚上十点就睡觉。",
+       "pinyin": [
+        "",
+        "",
+        "",
+        "zǎo",
+        "diǎnr",
+        "",
+        "qǐ",
+        "chuáng",
+        "",
+        "tā",
+        "měi",
+        "tiān",
+        "wǎn",
+        "shang",
+        "shí",
+        "diǎn",
+        "jiù",
+        "shuì",
+        "jiào",
+        ""
+       ],
+       "ghiChuBienDieu": "早 đọc thành thanh 2 khi đứng trước thanh 3 (点).",
+       "dapAn": "为了",
+       "viet": "Để dậy sớm một chút, tối nào cậu ấy cũng đi ngủ lúc mười giờ."
+      },
+      {
+       "trung": "这个问题太难了，班里___没有人会做。",
+       "pinyin": [
+        "zhè",
+        "ge",
+        "wèn",
+        "tí",
+        "tài",
+        "nán",
+        "le",
+        "",
+        "bān",
+        "li",
+        "",
+        "",
+        "",
+        "méi",
+        "yǒu",
+        "rén",
+        "huì",
+        "zuò",
+        ""
+       ],
+       "dapAn": "几乎",
+       "viet": "Câu này khó quá, trong lớp gần như không ai làm được."
+      },
+      {
+       "trung": "第一次在这么多人面前说话，我很___。",
+       "pinyin": [
+        "dì",
+        "yī",
+        "cì",
+        "zài",
+        "zhè",
+        "me",
+        "duō",
+        "rén",
+        "miàn",
+        "qián",
+        "shuō",
+        "huà",
+        "",
+        "wǒ",
+        "hěn",
+        "",
+        "",
+        "",
+        ""
+       ],
+       "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (次). 我 đọc thành thanh 2 khi đứng trước thanh 3 (很).",
+       "dapAn": "紧张",
+       "viet": "Lần đầu nói trước đông người như vậy, tôi rất hồi hộp."
+      },
+      {
+       "trung": "她每天都认真学习，这次考试___很好。",
+       "pinyin": [
+        "tā",
+        "měi",
+        "tiān",
+        "dōu",
+        "rèn",
+        "zhēn",
+        "xué",
+        "xí",
+        "",
+        "zhè",
+        "cì",
+        "kǎo",
+        "shì",
+        "",
+        "",
+        "",
+        "hěn",
+        "hǎo",
+        ""
+       ],
+       "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (好).",
+       "dapAn": "成绩",
+       "viet": "Ngày nào cô ấy cũng học chăm chỉ, kỳ thi này kết quả rất tốt."
+      }
+     ]
+    },
+    {
+     "tu": [
+      {
+       "trung": "影响",
+       "pinyin": [
+        "yǐng",
+        "xiǎng"
+       ]
+      },
+      {
+       "trung": "主要",
+       "pinyin": [
+        "zhǔ",
+        "yào"
+       ]
+      },
+      {
+       "trung": "只是",
+       "pinyin": [
+        "zhǐ",
+        "shì"
+       ]
+      },
+      {
+       "trung": "练习",
+       "pinyin": [
+        "liàn",
+        "xí"
+       ]
+      },
+      {
+       "trung": "世界",
+       "pinyin": [
+        "shì",
+        "jiè"
+       ]
+      }
+     ],
+     "cau": [
+      {
+       "trung": "下雨了，今天的比赛受到了___，要晚一个小时开始。",
+       "pinyin": [
+        "xià",
+        "yǔ",
+        "le",
+        "",
+        "jīn",
+        "tiān",
+        "de",
+        "bǐ",
+        "sài",
+        "shòu",
+        "dào",
+        "le",
+        "",
+        "",
+        "",
+        "",
+        "yào",
+        "wǎn",
+        "yī",
+        "ge",
+        "xiǎo",
+        "shí",
+        "kāi",
+        "shǐ",
+        ""
+       ],
+       "dapAn": "影响",
+       "viet": "Trời mưa, trận đấu hôm nay bị ảnh hưởng, phải bắt đầu muộn một tiếng."
+      },
+      {
+       "trung": "这个城市的___问题是路上的车太多了。",
+       "pinyin": [
+        "zhè",
+        "ge",
+        "chéng",
+        "shì",
+        "de",
+        "",
+        "",
+        "",
+        "wèn",
+        "tí",
+        "shì",
+        "lù",
+        "shang",
+        "de",
+        "chē",
+        "tài",
+        "duō",
+        "le",
+        ""
+       ],
+       "dapAn": "主要",
+       "viet": "Vấn đề chính của thành phố này là đường quá đông xe."
+      },
+      {
+       "trung": "我很想去，___今天太累了，下次吧。",
+       "pinyin": [
+        "wǒ",
+        "hěn",
+        "xiǎng",
+        "qù",
+        "",
+        "",
+        "",
+        "",
+        "jīn",
+        "tiān",
+        "tài",
+        "lèi",
+        "le",
+        "",
+        "xià",
+        "cì",
+        "ba",
+        ""
+       ],
+       "ghiChuBienDieu": "我很想: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+       "dapAn": "只是",
+       "viet": "Mình rất muốn đi, có điều hôm nay mệt quá, để lần sau nhé."
+      },
+      {
+       "trung": "他每天下午都在球场___打网球。",
+       "pinyin": [
+        "tā",
+        "měi",
+        "tiān",
+        "xià",
+        "wǔ",
+        "dōu",
+        "zài",
+        "qiú",
+        "chǎng",
+        "",
+        "",
+        "",
+        "dǎ",
+        "wǎng",
+        "qiú",
+        ""
+       ],
+       "ghiChuBienDieu": "打 đọc thành thanh 2 khi đứng trước thanh 3 (网).",
+       "dapAn": "练习",
+       "viet": "Chiều nào anh ấy cũng tập đánh quần vợt ở sân."
+      },
+      {
+       "trung": "长城很有名，___上很多人都知道它。",
+       "pinyin": [
+        "Cháng",
+        "chéng",
+        "hěn",
+        "yǒu",
+        "míng",
+        "",
+        "",
+        "",
+        "",
+        "shang",
+        "hěn",
+        "duō",
+        "rén",
+        "dōu",
+        "zhī",
+        "dào",
+        "tā",
+        ""
+       ],
+       "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (有).",
+       "dapAn": "世界",
+       "viet": "Vạn Lý Trường Thành rất nổi tiếng, rất nhiều người trên thế giới biết đến nó."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Chọn câu trả lời thích hợp (A–E)",
+   "chung": [
+    {
+     "trung": "没关系，大家只是玩儿玩儿。",
+     "pinyin": [
+      "méi",
+      "guān",
+      "xi",
+      "",
+      "dà",
+      "jiā",
+      "zhǐ",
+      "shì",
+      "wánr",
+      "",
+      "wánr",
+      "",
+      ""
+     ]
+    },
+    {
+     "trung": "为了参加运动会，我每天都来练。",
+     "pinyin": [
+      "wèi",
+      "le",
+      "cān",
+      "jiā",
+      "yùn",
+      "dòng",
+      "huì",
+      "",
+      "wǒ",
+      "měi",
+      "tiān",
+      "dōu",
+      "lái",
+      "liàn",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (每)."
+    },
+    {
+     "trung": "主要是因为大家太紧张了。",
+     "pinyin": [
+      "zhǔ",
+      "yào",
+      "shì",
+      "yīn",
+      "wèi",
+      "dà",
+      "jiā",
+      "tài",
+      "jǐn",
+      "zhāng",
+      "le",
+      ""
+     ]
+    },
+    {
+     "trung": "太远了，我看不见。",
+     "pinyin": [
+      "tài",
+      "yuǎn",
+      "le",
+      "",
+      "wǒ",
+      "kàn",
+      "bù",
+      "jiàn",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (见)."
+    },
+    {
+     "trung": "越看越喜欢。",
+     "pinyin": [
+      "yuè",
+      "kàn",
+      "yuè",
+      "xǐ",
+      "huan",
+      ""
+     ]
+    }
+   ],
+   "cau": [
+    {
+     "hoi": {
+      "trung": "你最近怎么每天都来球场？",
+      "pinyin": [
+       "nǐ",
+       "zuì",
+       "jìn",
+       "zěn",
+       "me",
+       "měi",
+       "tiān",
+       "dōu",
+       "lái",
+       "qiú",
+       "chǎng",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "B",
+     "viet": "Dạo này sao ngày nào bạn cũng ra sân? — Để tham gia hội thao, ngày nào mình cũng ra tập."
+    },
+    {
+     "hoi": {
+      "trung": "我好多年没打羽毛球了，打不好怎么办？",
+      "pinyin": [
+       "wǒ",
+       "hǎo",
+       "duō",
+       "nián",
+       "méi",
+       "dǎ",
+       "yǔ",
+       "máo",
+       "qiú",
+       "le",
+       "",
+       "dǎ",
+       "bù",
+       "hǎo",
+       "zěn",
+       "me",
+       "bàn",
+       ""
+      ],
+      "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (好). 打 đọc thành thanh 2 khi đứng trước thanh 3 (羽). 好 đọc thành thanh 2 khi đứng trước thanh 3 (怎)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "A",
+     "viet": "Bao nhiêu năm rồi mình không đánh cầu lông, đánh không giỏi thì làm sao? — Không sao, mọi người chỉ chơi cho vui thôi."
+    },
+    {
+     "hoi": {
+      "trung": "今天你们为什么打得这么不好？",
+      "pinyin": [
+       "jīn",
+       "tiān",
+       "nǐ",
+       "men",
+       "wèi",
+       "shén",
+       "me",
+       "dǎ",
+       "de",
+       "zhè",
+       "me",
+       "bù",
+       "hǎo",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "C",
+     "viet": "Sao hôm nay các bạn chơi kém thế? — Chủ yếu là vì mọi người căng thẳng quá."
+    },
+    {
+     "hoi": {
+      "trung": "你看得见黑板上的字吗？",
+      "pinyin": [
+       "nǐ",
+       "kàn",
+       "de",
+       "jiàn",
+       "hēi",
+       "bǎn",
+       "shang",
+       "de",
+       "zì",
+       "ma",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "D",
+     "viet": "Bạn có nhìn thấy chữ trên bảng không? — Xa quá, mình không nhìn thấy."
+    },
+    {
+     "hoi": {
+      "trung": "这个电影你觉得怎么样？",
+      "pinyin": [
+       "zhè",
+       "ge",
+       "diàn",
+       "yǐng",
+       "nǐ",
+       "jué",
+       "de",
+       "zěn",
+       "me",
+       "yàng",
+       ""
+      ],
+      "ghiChuBienDieu": "影 đọc thành thanh 2 khi đứng trước thanh 3 (你)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "E",
+     "viet": "Bạn thấy bộ phim này thế nào? — Càng xem càng thích."
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc đoạn văn, chọn đáp án đúng",
+   "cau": [
+    {
+     "hoi": {
+      "trung": "我以前不喜欢运动，后来为了锻炼身体，每天早上都去公园跑步。现在我的身体越来越好了。★他为什么去跑步？",
+      "pinyin": [
+       "wǒ",
+       "yǐ",
+       "qián",
+       "bù",
+       "xǐ",
+       "huan",
+       "yùn",
+       "dòng",
+       "",
+       "hòu",
+       "lái",
+       "wèi",
+       "le",
+       "duàn",
+       "liàn",
+       "shēn",
+       "tǐ",
+       "",
+       "měi",
+       "tiān",
+       "zǎo",
+       "shang",
+       "dōu",
+       "qù",
+       "gōng",
+       "yuán",
+       "pǎo",
+       "bù",
+       "",
+       "xiàn",
+       "zài",
+       "wǒ",
+       "de",
+       "shēn",
+       "tǐ",
+       "yuè",
+       "lái",
+       "yuè",
+       "hǎo",
+       "le",
+       "",
+       "",
+       "tā",
+       "wèi",
+       "shén",
+       "me",
+       "qù",
+       "pǎo",
+       "bù",
+       ""
+      ],
+      "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (以)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "为了参加比赛",
+       "pinyin": [
+        "wèi",
+        "le",
+        "cān",
+        "jiā",
+        "bǐ",
+        "sài"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "为了锻炼身体",
+       "pinyin": [
+        "wèi",
+        "le",
+        "duàn",
+        "liàn",
+        "shēn",
+        "tǐ"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "为了认识朋友",
+       "pinyin": [
+        "wèi",
+        "le",
+        "rèn",
+        "shi",
+        "péng",
+        "you"
+       ]
+      }
+     ],
+     "dapAn": "B",
+     "viet": "Trước đây tôi không thích vận động, sau này để rèn luyện thân thể, sáng nào tôi cũng ra công viên chạy bộ. Bây giờ sức khoẻ tôi ngày càng tốt. ★ Anh ấy chạy bộ để làm gì?"
+    },
+    {
+     "hoi": {
+      "trung": "今天的足球比赛的时候下大雨，球员们几乎看不清楚前面，所以两个队都没有得分。★今天的比赛怎么样？",
+      "pinyin": [
+       "jīn",
+       "tiān",
+       "de",
+       "zú",
+       "qiú",
+       "bǐ",
+       "sài",
+       "de",
+       "shí",
+       "hou",
+       "xià",
+       "dà",
+       "yǔ",
+       "",
+       "qiú",
+       "yuán",
+       "men",
+       "jī",
+       "hū",
+       "kàn",
+       "bù",
+       "qīng",
+       "chu",
+       "qián",
+       "miàn",
+       "",
+       "suǒ",
+       "yǐ",
+       "liǎng",
+       "ge",
+       "duì",
+       "dōu",
+       "méi",
+       "yǒu",
+       "dé",
+       "fēn",
+       "",
+       "",
+       "jīn",
+       "tiān",
+       "de",
+       "bǐ",
+       "sài",
+       "zěn",
+       "me",
+       "yàng",
+       ""
+      ],
+      "ghiChuBienDieu": "所以两: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "下雨了，没有比赛",
+       "pinyin": [
+        "xià",
+        "yǔ",
+        "le",
+        "",
+        "méi",
+        "yǒu",
+        "bǐ",
+        "sài"
+       ],
+       "ghiChuBienDieu": "有 đọc thành thanh 2 khi đứng trước thanh 3 (比)."
+      },
+      {
+       "ma": "B",
+       "trung": "一个队得了很多分",
+       "pinyin": [
+        "yī",
+        "ge",
+        "duì",
+        "dé",
+        "le",
+        "hěn",
+        "duō",
+        "fēn"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "两个队都没得分",
+       "pinyin": [
+        "liǎng",
+        "ge",
+        "duì",
+        "dōu",
+        "méi",
+        "dé",
+        "fēn"
+       ]
+      }
+     ],
+     "dapAn": "C",
+     "viet": "Trong trận bóng đá hôm nay trời mưa to, các cầu thủ gần như không nhìn rõ phía trước, vì vậy cả hai đội đều không ghi được điểm nào. ★ Trận đấu hôm nay thế nào?"
+    },
+    {
+     "hoi": {
+      "trung": "小王第一次参加网球比赛，他非常紧张，打得不太好。老师对他说：“打不好没关系，参加比赛只是为了多练习。”★老师觉得参加比赛是为了什么？",
+      "pinyin": [
+       "Xiǎo",
+       "Wáng",
+       "dì",
+       "yī",
+       "cì",
+       "cān",
+       "jiā",
+       "wǎng",
+       "qiú",
+       "bǐ",
+       "sài",
+       "",
+       "tā",
+       "fēi",
+       "cháng",
+       "jǐn",
+       "zhāng",
+       "",
+       "dǎ",
+       "de",
+       "bù",
+       "tài",
+       "hǎo",
+       "",
+       "lǎo",
+       "shī",
+       "duì",
+       "tā",
+       "shuō",
+       "",
+       "",
+       "dǎ",
+       "bù",
+       "hǎo",
+       "méi",
+       "guān",
+       "xi",
+       "",
+       "cān",
+       "jiā",
+       "bǐ",
+       "sài",
+       "zhǐ",
+       "shì",
+       "wèi",
+       "le",
+       "duō",
+       "liàn",
+       "xí",
+       "",
+       "",
+       "",
+       "lǎo",
+       "shī",
+       "jué",
+       "de",
+       "cān",
+       "jiā",
+       "bǐ",
+       "sài",
+       "shì",
+       "wèi",
+       "le",
+       "shén",
+       "me",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (次). 不 đọc thành bú vì đứng trước thanh 4 (太)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "多练习",
+       "pinyin": [
+        "duō",
+        "liàn",
+        "xí"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "得第一",
+       "pinyin": [
+        "dé",
+        "dì",
+        "yī"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "认识运动员",
+       "pinyin": [
+        "rèn",
+        "shi",
+        "yùn",
+        "dòng",
+        "yuán"
+       ]
+      }
+     ],
+     "dapAn": "A",
+     "viet": "Tiểu Vương lần đầu thi đấu quần vợt, cậu ấy rất căng thẳng, chơi không tốt lắm. Thầy nói với cậu: \"Chơi không tốt cũng không sao, tham gia thi đấu chỉ là để tập luyện nhiều hơn.\" ★ Thầy cho rằng tham gia thi đấu là để làm gì?"
+    },
+    {
+     "hoi": {
+      "trung": "我家旁边有一个球场，晚上很多人在那儿打篮球。他们越打越高兴，常常十点多才回家。★晚上球场上的人在做什么？",
+      "pinyin": [
+       "wǒ",
+       "jiā",
+       "páng",
+       "biān",
+       "yǒu",
+       "yī",
+       "ge",
+       "qiú",
+       "chǎng",
+       "",
+       "wǎn",
+       "shang",
+       "hěn",
+       "duō",
+       "rén",
+       "zài",
+       "nàr",
+       "",
+       "dǎ",
+       "lán",
+       "qiú",
+       "",
+       "tā",
+       "men",
+       "yuè",
+       "dǎ",
+       "yuè",
+       "gāo",
+       "xìng",
+       "",
+       "cháng",
+       "cháng",
+       "shí",
+       "diǎn",
+       "duō",
+       "cái",
+       "huí",
+       "jiā",
+       "",
+       "",
+       "wǎn",
+       "shang",
+       "qiú",
+       "chǎng",
+       "shang",
+       "de",
+       "rén",
+       "zài",
+       "zuò",
+       "shén",
+       "me",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "踢足球",
+       "pinyin": [
+        "tī",
+        "zú",
+        "qiú"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "打篮球",
+       "pinyin": [
+        "dǎ",
+        "lán",
+        "qiú"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "跑步",
+       "pinyin": [
+        "pǎo",
+        "bù"
+       ]
+      }
+     ],
+     "dapAn": "B",
+     "viet": "Cạnh nhà tôi có một sân bóng, buổi tối rất nhiều người chơi bóng rổ ở đó. Họ càng chơi càng vui, thường hơn mười giờ mới về nhà. ★ Buổi tối người ở sân bóng đang làm gì?"
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    {
+     "hoi": {
+      "trung": "李文的校园卡是谁找到的？",
+      "pinyin": [
+       "Lǐ",
+       "Wén",
+       "de",
+       "xiào",
+       "yuán",
+       "kǎ",
+       "shì",
+       "shéi",
+       "zhǎo",
+       "dào",
+       "de",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "是白家月找到的。",
+      "pinyin": [
+       "shì",
+       "Bái",
+       "Jiā",
+       "yuè",
+       "zhǎo",
+       "dào",
+       "de",
+       ""
+      ],
+      "viet": "Là Bạch Gia Nguyệt tìm thấy."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "李文为什么每天上午都去练球？",
+      "pinyin": [
+       "Lǐ",
+       "Wén",
+       "wèi",
+       "shén",
+       "me",
+       "měi",
+       "tiān",
+       "shàng",
+       "wǔ",
+       "dōu",
+       "qù",
+       "liàn",
+       "qiú",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "为了参加运动会的网球比赛。",
+      "pinyin": [
+       "wèi",
+       "le",
+       "cān",
+       "jiā",
+       "yùn",
+       "dòng",
+       "huì",
+       "de",
+       "wǎng",
+       "qiú",
+       "bǐ",
+       "sài",
+       ""
+      ],
+      "viet": "Để tham gia thi quần vợt ở hội thao."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "白家月为什么不太想去打羽毛球？",
+      "pinyin": [
+       "Bái",
+       "Jiā",
+       "yuè",
+       "wèi",
+       "shén",
+       "me",
+       "bù",
+       "tài",
+       "xiǎng",
+       "qù",
+       "dǎ",
+       "yǔ",
+       "máo",
+       "qiú",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (太). 打 đọc thành thanh 2 khi đứng trước thanh 3 (羽)."
+     },
+     "mau": {
+      "trung": "因为她好多年没打了，也怕接不住球。",
+      "pinyin": [
+       "yīn",
+       "wèi",
+       "tā",
+       "hǎo",
+       "duō",
+       "nián",
+       "méi",
+       "dǎ",
+       "le",
+       "",
+       "yě",
+       "pà",
+       "jiē",
+       "bù",
+       "zhù",
+       "qiú",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (住).",
+      "viet": "Vì bao nhiêu năm rồi cô ấy không chơi, lại sợ đỡ không được cầu."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "那个高个子球员为什么打得不好？",
+      "pinyin": [
+       "nà",
+       "ge",
+       "gāo",
+       "gè",
+       "zi",
+       "qiú",
+       "yuán",
+       "wèi",
+       "shén",
+       "me",
+       "dǎ",
+       "de",
+       "bù",
+       "hǎo",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "因为他上个星期生病了，身体受到了影响。",
+      "pinyin": [
+       "yīn",
+       "wèi",
+       "tā",
+       "shàng",
+       "ge",
+       "xīng",
+       "qī",
+       "shēng",
+       "bìng",
+       "le",
+       "",
+       "shēn",
+       "tǐ",
+       "shòu",
+       "dào",
+       "le",
+       "yǐng",
+       "xiǎng",
+       ""
+      ],
+      "ghiChuBienDieu": "影 đọc thành thanh 2 khi đứng trước thanh 3 (响).",
+      "viet": "Vì tuần trước anh ấy bị ốm, sức khoẻ bị ảnh hưởng."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "中国第一次参加奥运会是哪一年？去了几位运动员？",
+      "pinyin": [
+       "Zhōng",
+       "guó",
+       "dì",
+       "yī",
+       "cì",
+       "cān",
+       "jiā",
+       "Ào",
+       "yùn",
+       "huì",
+       "shì",
+       "nǎ",
+       "yī",
+       "nián",
+       "",
+       "qù",
+       "le",
+       "jǐ",
+       "wèi",
+       "yùn",
+       "dòng",
+       "yuán",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (次). 一 đọc thành yì vì đứng trước thanh 2 (年)."
+     },
+     "mau": {
+      "trung": "是一九三二年，只去了一位运动员。",
+      "pinyin": [
+       "shì",
+       "yī",
+       "jiǔ",
+       "sān",
+       "èr",
+       "nián",
+       "",
+       "zhǐ",
+       "qù",
+       "le",
+       "yī",
+       "wèi",
+       "yùn",
+       "dòng",
+       "yuán",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (九). 一 đọc thành yí vì đứng trước thanh 4 (位).",
+      "viet": "Là năm 1932, chỉ có một vận động viên."
+     }
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ cho sẵn đặt câu",
+   "cau": [
+    {
+     "hoi": {
+      "trung": "用“为了”说一说你为什么学中文。",
+      "pinyin": [
+       "yòng",
+       "",
+       "wèi",
+       "le",
+       "",
+       "shuō",
+       "yī",
+       "shuō",
+       "nǐ",
+       "wèi",
+       "shén",
+       "me",
+       "xué",
+       "Zhōng",
+       "wén",
+       ""
+      ],
+      "ghiChuBienDieu": "一 trong 说一说 đọc nhẹ (thanh nhẹ)."
+     },
+     "mau": {
+      "trung": "为了去中国旅游，我每天都学习中文。",
+      "pinyin": [
+       "wèi",
+       "le",
+       "qù",
+       "Zhōng",
+       "guó",
+       "lǚ",
+       "yóu",
+       "",
+       "wǒ",
+       "měi",
+       "tiān",
+       "dōu",
+       "xué",
+       "xí",
+       "Zhōng",
+       "wén",
+       ""
+      ],
+      "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (每).",
+      "viet": "Để đi du lịch Trung Quốc, ngày nào tôi cũng học tiếng Trung."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "用“越听越”说一句话。",
+      "pinyin": [
+       "yòng",
+       "",
+       "yuè",
+       "tīng",
+       "yuè",
+       "",
+       "shuō",
+       "yī",
+       "jù",
+       "huà",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (句)."
+     },
+     "mau": {
+      "trung": "这首歌我越听越喜欢。",
+      "pinyin": [
+       "zhè",
+       "shǒu",
+       "gē",
+       "wǒ",
+       "yuè",
+       "tīng",
+       "yuè",
+       "xǐ",
+       "huan",
+       ""
+      ],
+      "viet": "Bài hát này tôi càng nghe càng thích."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "用“看得懂”或者“看不懂”说一句话。",
+      "pinyin": [
+       "yòng",
+       "",
+       "kàn",
+       "de",
+       "dǒng",
+       "",
+       "huò",
+       "zhě",
+       "",
+       "kàn",
+       "bù",
+       "dǒng",
+       "",
+       "shuō",
+       "yī",
+       "jù",
+       "huà",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (句)."
+     },
+     "mau": {
+      "trung": "这本中文书不太难，我看得懂。",
+      "pinyin": [
+       "zhè",
+       "běn",
+       "Zhōng",
+       "wén",
+       "shū",
+       "bù",
+       "tài",
+       "nán",
+       "",
+       "wǒ",
+       "kàn",
+       "de",
+       "dǒng",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (太).",
+      "viet": "Cuốn sách tiếng Trung này không khó lắm, tôi đọc hiểu được."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "用“受到”和“影响”说一句话。",
+      "pinyin": [
+       "yòng",
+       "",
+       "shòu",
+       "dào",
+       "",
+       "hé",
+       "",
+       "yǐng",
+       "xiǎng",
+       "",
+       "shuō",
+       "yī",
+       "jù",
+       "huà",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (句). 影 đọc thành thanh 2 khi đứng trước thanh 3 (响)."
+     },
+     "mau": {
+      "trung": "因为下大雨，今天的比赛受到了影响。",
+      "pinyin": [
+       "yīn",
+       "wèi",
+       "xià",
+       "dà",
+       "yǔ",
+       "",
+       "jīn",
+       "tiān",
+       "de",
+       "bǐ",
+       "sài",
+       "shòu",
+       "dào",
+       "le",
+       "yǐng",
+       "xiǎng",
+       ""
+      ],
+      "ghiChuBienDieu": "影 đọc thành thanh 2 khi đứng trước thanh 3 (响).",
+      "viet": "Vì mưa to, trận đấu hôm nay bị ảnh hưởng."
+     }
+    }
+   ]
+  }
+ ],
+ "vanDung": {
+  "tieuDe": "Đóng vai: hỏi thăm bạn về kết quả cuộc thi",
+  "viDu": [
+   {
+    "trung": "听说你昨天参加网球比赛了，成绩怎么样？",
+    "pinyin": [
+     "tīng",
+     "shuō",
+     "nǐ",
+     "zuó",
+     "tiān",
+     "cān",
+     "jiā",
+     "wǎng",
+     "qiú",
+     "bǐ",
+     "sài",
+     "le",
+     "",
+     "chéng",
+     "jì",
+     "zěn",
+     "me",
+     "yàng",
+     ""
+    ],
+    "nguoi": "A",
+    "viet": "Nghe nói hôm qua cậu đi thi quần vợt, kết quả thế nào?"
+   },
+   {
+    "trung": "不太好，我只得了第五名。",
+    "pinyin": [
+     "bù",
+     "tài",
+     "hǎo",
+     "",
+     "wǒ",
+     "zhǐ",
+     "dé",
+     "le",
+     "dì",
+     "wǔ",
+     "míng",
+     ""
+    ],
+    "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (太). 我 đọc thành thanh 2 khi đứng trước thanh 3 (只).",
+    "nguoi": "B",
+    "viet": "Không tốt lắm, mình chỉ được hạng năm."
+   },
+   {
+    "trung": "第一次参加比赛，打不好没关系。",
+    "pinyin": [
+     "dì",
+     "yī",
+     "cì",
+     "cān",
+     "jiā",
+     "bǐ",
+     "sài",
+     "",
+     "dǎ",
+     "bù",
+     "hǎo",
+     "méi",
+     "guān",
+     "xi",
+     ""
+    ],
+    "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (次).",
+    "nguoi": "A",
+    "viet": "Lần đầu đi thi, chơi không tốt cũng không sao."
+   },
+   {
+    "trung": "我太紧张了，好几个球都接不住。",
+    "pinyin": [
+     "wǒ",
+     "tài",
+     "jǐn",
+     "zhāng",
+     "le",
+     "",
+     "hǎo",
+     "jǐ",
+     "ge",
+     "qiú",
+     "dōu",
+     "jiē",
+     "bù",
+     "zhù",
+     ""
+    ],
+    "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (住). 好 đọc thành thanh 2 khi đứng trước thanh 3 (几).",
+    "nguoi": "B",
+    "viet": "Mình căng thẳng quá, mấy quả liền đều đỡ không được."
+   },
+   {
+    "trung": "为了下次比赛，你打算怎么练习？",
+    "pinyin": [
+     "wèi",
+     "le",
+     "xià",
+     "cì",
+     "bǐ",
+     "sài",
+     "",
+     "nǐ",
+     "dǎ",
+     "suàn",
+     "zěn",
+     "me",
+     "liàn",
+     "xí",
+     ""
+    ],
+    "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (打).",
+    "nguoi": "A",
+    "viet": "Để chuẩn bị cho lần thi sau, cậu định tập thế nào?"
+   },
+   {
+    "trung": "我打算每天下午去球场练一个小时。",
+    "pinyin": [
+     "wǒ",
+     "dǎ",
+     "suàn",
+     "měi",
+     "tiān",
+     "xià",
+     "wǔ",
+     "qù",
+     "qiú",
+     "chǎng",
+     "liàn",
+     "yī",
+     "ge",
+     "xiǎo",
+     "shí",
+     ""
+    ],
+    "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (打).",
+    "nguoi": "B",
+    "viet": "Mình định chiều nào cũng ra sân tập một tiếng."
+   },
+   {
+    "trung": "好啊，我也想锻炼身体，跟你一起去吧！",
+    "pinyin": [
+     "hǎo",
+     "a",
+     "",
+     "wǒ",
+     "yě",
+     "xiǎng",
+     "duàn",
+     "liàn",
+     "shēn",
+     "tǐ",
+     "",
+     "gēn",
+     "nǐ",
+     "yī",
+     "qǐ",
+     "qù",
+     "ba",
+     ""
+    ],
+    "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (起). 我也想: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+    "nguoi": "A",
+    "viet": "Hay đấy, mình cũng muốn rèn luyện thân thể, đi cùng cậu nhé!"
+   },
+   {
+    "trung": "太好了，两个人一起练，越练越有意思。",
+    "pinyin": [
+     "tài",
+     "hǎo",
+     "le",
+     "",
+     "liǎng",
+     "ge",
+     "rén",
+     "yī",
+     "qǐ",
+     "liàn",
+     "",
+     "yuè",
+     "liàn",
+     "yuè",
+     "yǒu",
+     "yì",
+     "si",
+     ""
+    ],
+    "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (起).",
+    "nguoi": "B",
+    "viet": "Tuyệt quá, hai người cùng tập thì càng tập càng vui."
+   }
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": {
+   "trung": "乒乓球：中国的“国球”",
+   "viet": "Bóng bàn: \"môn bóng quốc gia\" của Trung Quốc"
+  },
+  "noiDung": "Ở Trung Quốc, bóng bàn (乒乓球) thường được gọi là 国球, nghĩa là \"môn bóng của cả nước\". Bàn bóng bàn có ở rất nhiều trường học, công viên và khu dân cư, người già, người trẻ đều có thể chơi. Đội tuyển bóng bàn Trung Quốc từ nhiều năm nay luôn thuộc nhóm mạnh nhất thế giới và đã giành rất nhiều huy chương vàng ở Thế vận hội. Vì vậy, khi nói chuyện thể thao với người Trung Quốc, hỏi về bóng bàn là một cách mở đầu dễ dàng.",
+  "cau": [
+   {
+    "trung": "乒乓球",
+    "pinyin": [
+     "pīng",
+     "pāng",
+     "qiú"
+    ]
+   },
+   {
+    "trung": "国球",
+    "pinyin": [
+     "guó",
+     "qiú"
+    ]
+   }
+  ]
+ },
+ "chuHanSach": {
+  "hinhGan": [
+   {
+    "chu": [
+     {
+      "trung": "爱",
+      "pinyin": [
+       "ài"
+      ],
+      "viet": "yêu, thích"
+     },
+     {
+      "trung": "受",
+      "pinyin": [
+       "shòu"
+      ],
+      "viet": "chịu, nhận, bị"
+     }
+    ],
+    "phanBiet": "Hai chữ có phần trên giống nhau (爫 và 冖). Khác ở phần dưới: 爱 bên dưới là 友 (bạn), 受 bên dưới là 又. Mẹo nhớ: \"yêu\" thì có bạn (友) ở trong.",
+    "viDu": [
+     {
+      "trung": "爱好",
+      "pinyin": [
+       "ài",
+       "hào"
+      ],
+      "viet": "sở thích"
+     },
+     {
+      "trung": "受到",
+      "pinyin": [
+       "shòu",
+       "dào"
+      ],
+      "viet": "chịu, bị (ảnh hưởng…)"
+     },
+     {
+      "trung": "我爱打网球。",
+      "pinyin": [
+       "wǒ",
+       "ài",
+       "dǎ",
+       "wǎng",
+       "qiú",
+       ""
+      ],
+      "ghiChuBienDieu": "打 đọc thành thanh 2 khi đứng trước thanh 3 (网).",
+      "viet": "Tôi thích chơi quần vợt."
+     },
+     {
+      "trung": "比赛受到了下雨的影响。",
+      "pinyin": [
+       "bǐ",
+       "sài",
+       "shòu",
+       "dào",
+       "le",
+       "xià",
+       "yǔ",
+       "de",
+       "yǐng",
+       "xiǎng",
+       ""
+      ],
+      "ghiChuBienDieu": "影 đọc thành thanh 2 khi đứng trước thanh 3 (响).",
+      "viet": "Trận đấu bị ảnh hưởng vì trời mưa."
+     }
+    ]
+   }
+  ],
+  "daAm": [
+   {
+    "chu": "几",
+    "am": [
+     {
+      "pinyin": "jǐ",
+      "viet": "mấy, vài",
+      "viDu": {
+       "trung": "几个",
+       "pinyin": [
+        "jǐ",
+        "ge"
+       ],
+       "viet": "mấy cái, vài cái"
+      }
+     },
+     {
+      "pinyin": "jī",
+      "viet": "gần như (trong 几乎)",
+      "viDu": {
+       "trung": "几乎",
+       "pinyin": [
+        "jī",
+        "hū"
+       ],
+       "viet": "gần như, hầu như"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "cumTu": [
+  {
+   "trung": "参加比赛",
+   "pinyin": [
+    "cān",
+    "jiā",
+    "bǐ",
+    "sài"
+   ],
+   "viet": "tham gia thi đấu"
+  },
+  {
+   "trung": "看奥运会",
+   "pinyin": [
+    "kàn",
+    "Ào",
+    "yùn",
+    "huì"
+   ],
+   "viet": "xem Thế vận hội"
+  },
+  {
+   "trung": "学校运动会",
+   "pinyin": [
+    "xué",
+    "xiào",
+    "yùn",
+    "dòng",
+    "huì"
+   ],
+   "viet": "hội thao của trường"
+  },
+  {
+   "trung": "一名运动员",
+   "pinyin": [
+    "yī",
+    "míng",
+    "yùn",
+    "dòng",
+    "yuán"
+   ],
+   "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (名).",
+   "viet": "một vận động viên"
+  },
+  {
+   "trung": "受到影响",
+   "pinyin": [
+    "shòu",
+    "dào",
+    "yǐng",
+    "xiǎng"
+   ],
+   "ghiChuBienDieu": "影 đọc thành thanh 2 khi đứng trước thanh 3 (响).",
+   "viet": "bị ảnh hưởng"
+  },
+  {
+   "trung": "得到好成绩",
+   "pinyin": [
+    "dé",
+    "dào",
+    "hǎo",
+    "chéng",
+    "jì"
+   ],
+   "viet": "đạt thành tích tốt"
+  },
+  {
+   "trung": "做运动",
+   "pinyin": [
+    "zuò",
+    "yùn",
+    "dòng"
+   ],
+   "viet": "vận động, tập thể thao"
+  },
+  {
+   "trung": "锻炼身体",
+   "pinyin": [
+    "duàn",
+    "liàn",
+    "shēn",
+    "tǐ"
+   ],
+   "viet": "rèn luyện thân thể"
+  },
+  {
+   "trung": "练球",
+   "pinyin": [
+    "liàn",
+    "qiú"
+   ],
+   "viet": "tập bóng"
+  },
+  {
+   "trung": "打网球",
+   "pinyin": [
+    "dǎ",
+    "wǎng",
+    "qiú"
+   ],
+   "ghiChuBienDieu": "打 đọc thành thanh 2 khi đứng trước thanh 3 (网).",
+   "viet": "chơi quần vợt"
+  },
+  {
+   "trung": "打羽毛球",
+   "pinyin": [
+    "dǎ",
+    "yǔ",
+    "máo",
+    "qiú"
+   ],
+   "ghiChuBienDieu": "打 đọc thành thanh 2 khi đứng trước thanh 3 (羽).",
+   "viet": "đánh cầu lông"
+  },
+  {
+   "trung": "踢足球",
+   "pinyin": [
+    "tī",
+    "zú",
+    "qiú"
+   ],
+   "viet": "đá bóng"
+  }
+ ],
+ "tuBoSung2025": [
+  {
+   "trung": "受",
+   "pinyin": [
+    "shòu"
+   ],
+   "idTuVung": "tu-0836",
+   "capHsk": 3,
+   "viet": "nhận; chịu, bị"
+  }
+ ],
+ "canKiemTra": [
+  "Bản dịch tiếng Việt, giải thích ngữ pháp, đáp án mẫu là bản nháp của Claude, chưa có người duyệt.",
+  "Pinyin chép tay từ sách (đã đối chiếu tự động với từ điển); ghi chú biến điệu do máy sinh theo quy tắc.",
+  "Nghĩa Việt của từ mới là nghĩa theo ngữ cảnh bài (sách in nghĩa tiếng Anh); sách theo đại cương HSK mới."
+ ],
+ "chuHanBai": [
+  {
+   "chu": "练",
+   "tu": {
+    "trung": "练",
+    "pinyin": [
+     "liàn"
+    ],
+    "viet": "tập, luyện"
+   }
+  },
+  {
+   "chu": "参",
+   "tu": {
+    "trung": "参加",
+    "pinyin": [
+     "cān",
+     "jiā"
+    ],
+    "viet": "tham gia, tham dự"
+   }
+  },
+  {
+   "chu": "加",
+   "tu": {
+    "trung": "参加",
+    "pinyin": [
+     "cān",
+     "jiā"
+    ],
+    "viet": "tham gia, tham dự"
+   }
+  },
+  {
+   "chu": "赛",
+   "tu": {
+    "trung": "比赛",
+    "pinyin": [
+     "bǐ",
+     "sài"
+    ],
+    "viet": "trận đấu, cuộc thi; thi đấu"
+   }
+  },
+  {
+   "chu": "乎",
+   "tu": {
+    "trung": "几乎",
+    "pinyin": [
+     "jī",
+     "hū"
+    ],
+    "viet": "gần như, hầu như"
+   }
+  },
+  {
+   "chu": "啤",
+   "tu": {
+    "trung": "啤酒",
+    "pinyin": [
+     "pí",
+     "jiǔ"
+    ],
+    "viet": "bia"
+   }
+  },
+  {
+   "chu": "受",
+   "tu": {
+    "trung": "受到",
+    "pinyin": [
+     "shòu",
+     "dào"
+    ],
+    "viet": "bị, chịu, nhận được (ảnh hưởng, sự quan tâm…)"
+   }
+  },
+  {
+   "chu": "响",
+   "tu": {
+    "trung": "影响",
+    "pinyin": [
+     "yǐng",
+     "xiǎng"
+    ],
+    "viet": "ảnh hưởng; làm ảnh hưởng"
+   }
+  },
+  {
+   "chu": "世",
+   "tu": {
+    "trung": "世界",
+    "pinyin": [
+     "shì",
+     "jiè"
+    ],
+    "viet": "thế giới"
+   }
+  },
+  {
+   "chu": "界",
+   "tu": {
+    "trung": "世界",
+    "pinyin": [
+     "shì",
+     "jiè"
+    ],
+    "viet": "thế giới"
+   }
+  },
+  {
+   "chu": "成",
+   "tu": {
+    "trung": "成绩",
+    "pinyin": [
+     "chéng",
+     "jì"
+    ],
+    "viet": "thành tích, kết quả (thi, học)"
+   }
+  },
+  {
+   "chu": "绩",
+   "tu": {
+    "trung": "成绩",
+    "pinyin": [
+     "chéng",
+     "jì"
+    ],
+    "viet": "thành tích, kết quả (thi, học)"
+   }
+  }
+ ]
+}

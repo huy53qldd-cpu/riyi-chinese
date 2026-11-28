@@ -1,0 +1,4983 @@
+{
+ "loai": "bai-co-ban",
+ "version": 1,
+ "cap": 3,
+ "bai": 6,
+ "quyen": null,
+ "capNhatLuc": "2026-11-28",
+ "nguon": "Theo khung 新HSK教程 3 (New HSK Course 3), bài 6: chủ đề, từ mới, điểm ngữ pháp. Bài khoá, ví dụ, bài tập do Riyi soạn.",
+ "ten": {
+  "trung": "高铁上还可以点外卖",
+  "pinyin": [
+   "gāo",
+   "tiě",
+   "shang",
+   "hái",
+   "kě",
+   "yǐ",
+   "diǎn",
+   "wài",
+   "mài"
+  ],
+  "ghiChuBienDieu": "可以点: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+  "viet": "Trên tàu cao tốc còn gọi được đồ ăn ngoài"
+ },
+ "buoi": [
+  {
+   "so": 1,
+   "ten": "Từ vựng",
+   "moTa": "Từ mới của bài, nghĩa theo ngữ cảnh, nhãn HSK 2025, câu kiểm tra"
+  },
+  {
+   "so": 2,
+   "ten": "Ngữ pháp",
+   "moTa": "Các điểm ngữ pháp, câu tự luyện, câu kiểm tra"
+  },
+  {
+   "so": 3,
+   "ten": "Chữ Hán",
+   "moTa": "Chữ HSK 3 mới của bài, chữ dễ nhầm, chữ đa âm, tập viết, câu kiểm tra"
+  },
+  {
+   "so": 4,
+   "ten": "Bài khoá",
+   "moTa": "Đọc bốn bài khoá, câu hỏi đọc hiểu"
+  },
+  {
+   "so": 5,
+   "ten": "Luyện tập",
+   "moTa": "Chọn từ điền, nối câu, đọc hiểu, trả lời câu hỏi dạng đề HSK 3"
+  },
+  {
+   "so": 6,
+   "ten": "Ôn tập",
+   "moTa": "Kiểm tra nhanh nghĩa, từ hay đi cùng nhau, đóng vai, văn hoá"
+  }
+ ],
+ "hoiThoai": [
+  {
+   "so": 1,
+   "am": null,
+   "boiCanh": {
+    "trung": "在咖啡馆，李文和白家月在说去上海的事。",
+    "pinyin": [
+     "zài",
+     "kā",
+     "fēi",
+     "guǎn",
+     "",
+     "Lǐ",
+     "Wén",
+     "hé",
+     "Bái",
+     "Jiā",
+     "yuè",
+     "zài",
+     "shuō",
+     "qù",
+     "Shàng",
+     "hǎi",
+     "de",
+     "shì",
+     ""
+    ],
+    "viet": "Ở quán cà phê, Lý Văn và Bạch Gia Nguyệt đang bàn chuyện đi Thượng Hải."
+   },
+   "cau": [
+    {
+     "trung": "家月，下星期一咱们就去上海了，该准备准备了。",
+     "pinyin": [
+      "Jiā",
+      "yuè",
+      "",
+      "xià",
+      "xīng",
+      "qī",
+      "yī",
+      "zán",
+      "men",
+      "jiù",
+      "qù",
+      "Shàng",
+      "hǎi",
+      "le",
+      "",
+      "gāi",
+      "zhǔn",
+      "bèi",
+      "zhǔn",
+      "bèi",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (咱).",
+     "nguoi": "李文",
+     "viet": "Gia Nguyệt, thứ hai tuần sau là mình đi Thượng Hải rồi, phải chuẩn bị thôi.",
+     "nguoiPinyin": [
+      "Lǐ",
+      "Wén"
+     ]
+    },
+    {
+     "trung": "对啊。你打算坐飞机去还是坐火车去？",
+     "pinyin": [
+      "duì",
+      "a",
+      "",
+      "nǐ",
+      "dǎ",
+      "suàn",
+      "zuò",
+      "fēi",
+      "jī",
+      "qù",
+      "hái",
+      "shi",
+      "zuò",
+      "huǒ",
+      "chē",
+      "qù",
+      ""
+     ],
+     "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (打).",
+     "nguoi": "白家月",
+     "viet": "Đúng rồi. Cậu định đi máy bay hay đi tàu hoả?",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "我想坐高铁。高铁站离学校不远，去机场就太远了。",
+     "pinyin": [
+      "wǒ",
+      "xiǎng",
+      "zuò",
+      "gāo",
+      "tiě",
+      "",
+      "gāo",
+      "tiě",
+      "zhàn",
+      "lí",
+      "xué",
+      "xiào",
+      "bù",
+      "yuǎn",
+      "",
+      "qù",
+      "jī",
+      "chǎng",
+      "jiù",
+      "tài",
+      "yuǎn",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (想).",
+     "nguoi": "李文",
+     "viet": "Mình muốn đi tàu cao tốc. Ga tàu cao tốc cách trường không xa, còn ra sân bay thì xa quá.",
+     "nguoiPinyin": [
+      "Lǐ",
+      "Wén"
+     ]
+    },
+    {
+     "trung": "坐高铁要多长时间？",
+     "pinyin": [
+      "zuò",
+      "gāo",
+      "tiě",
+      "yào",
+      "duō",
+      "cháng",
+      "shí",
+      "jiān",
+      ""
+     ],
+     "nguoi": "白家月",
+     "viet": "Đi tàu cao tốc mất bao lâu?",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "四个多小时。早上走，下午就到了。",
+     "pinyin": [
+      "sì",
+      "ge",
+      "duō",
+      "xiǎo",
+      "shí",
+      "",
+      "zǎo",
+      "shang",
+      "zǒu",
+      "",
+      "xià",
+      "wǔ",
+      "jiù",
+      "dào",
+      "le",
+      ""
+     ],
+     "nguoi": "李文",
+     "viet": "Hơn bốn tiếng. Sáng đi thì chiều đã đến rồi.",
+     "nguoiPinyin": [
+      "Lǐ",
+      "Wén"
+     ]
+    },
+    {
+     "trung": "行！我还没坐过高铁呢，这次可以坐一次了。",
+     "pinyin": [
+      "xíng",
+      "",
+      "wǒ",
+      "hái",
+      "méi",
+      "zuò",
+      "guo",
+      "gāo",
+      "tiě",
+      "ne",
+      "",
+      "zhè",
+      "cì",
+      "kě",
+      "yǐ",
+      "zuò",
+      "yī",
+      "cì",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (次). 可 đọc thành thanh 2 khi đứng trước thanh 3 (以).",
+     "nguoi": "白家月",
+     "viet": "Được! Mình chưa đi tàu cao tốc bao giờ, lần này được đi một lần rồi.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "那我现在就用手机买票吧。你的护照带了吗？",
+     "pinyin": [
+      "nà",
+      "wǒ",
+      "xiàn",
+      "zài",
+      "jiù",
+      "yòng",
+      "shǒu",
+      "jī",
+      "mǎi",
+      "piào",
+      "ba",
+      "",
+      "nǐ",
+      "de",
+      "hù",
+      "zhào",
+      "dài",
+      "le",
+      "ma",
+      ""
+     ],
+     "nguoi": "李文",
+     "viet": "Vậy mình mua vé bằng điện thoại luôn bây giờ nhé. Cậu có mang hộ chiếu không?",
+     "nguoiPinyin": [
+      "Lǐ",
+      "Wén"
+     ]
+    },
+    {
+     "trung": "带了，给你。时间不早了，我该回去上课了。",
+     "pinyin": [
+      "dài",
+      "le",
+      "",
+      "gěi",
+      "nǐ",
+      "",
+      "shí",
+      "jiān",
+      "bù",
+      "zǎo",
+      "le",
+      "",
+      "wǒ",
+      "gāi",
+      "huí",
+      "qù",
+      "shàng",
+      "kè",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "给 đọc thành thanh 2 khi đứng trước thanh 3 (你).",
+     "nguoi": "白家月",
+     "viet": "Có mang, đây. Muộn rồi, mình phải về học đây.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "好，票买好了我给你发信息。",
+     "pinyin": [
+      "hǎo",
+      "",
+      "piào",
+      "mǎi",
+      "hǎo",
+      "le",
+      "wǒ",
+      "gěi",
+      "nǐ",
+      "fā",
+      "xìn",
+      "xī",
+      ""
+     ],
+     "ghiChuBienDieu": "买 đọc thành thanh 2 khi đứng trước thanh 3 (好). 我给你: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "nguoi": "李文",
+     "viet": "Ừ, mua vé xong mình nhắn tin cho cậu.",
+     "nguoiPinyin": [
+      "Lǐ",
+      "Wén"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "该",
+     "pinyin": [
+      "gāi"
+     ],
+     "tuLoai": "động từ năng nguyện",
+     "viet": "nên, phải (đến lúc phải làm gì)",
+     "idTuVung": "tu-0635",
+     "capHsk": 3
+    },
+    {
+     "trung": "打算",
+     "pinyin": [
+      "dǎ",
+      "suàn"
+     ],
+     "tuLoai": "động từ / danh từ",
+     "viet": "định, dự định; dự định",
+     "idTuVung": "tu-0579",
+     "capHsk": 3
+    },
+    {
+     "trung": "高铁",
+     "pinyin": [
+      "gāo",
+      "tiě"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "tàu cao tốc, đường sắt cao tốc",
+     "idTuVung": "tu-0644",
+     "capHsk": 3
+    },
+    {
+     "trung": "行",
+     "pinyin": [
+      "xíng"
+     ],
+     "tuLoai": "động từ / tính từ",
+     "viet": "được, ổn; giỏi",
+     "idTuVung": "tu-0901",
+     "capHsk": 3
+    }
+   ],
+   "tenRieng": [
+    {
+     "trung": "李文",
+     "pinyin": [
+      "Lǐ",
+      "Wén"
+     ],
+     "viet": "Lý Văn"
+    },
+    {
+     "trung": "白家月",
+     "pinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ],
+     "viet": "Bạch Gia Nguyệt"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": {
+      "trung": "他们什么时候去上海？",
+      "pinyin": [
+       "tā",
+       "men",
+       "shén",
+       "me",
+       "shí",
+       "hou",
+       "qù",
+       "Shàng",
+       "hǎi",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "这个星期一",
+       "pinyin": [
+        "zhè",
+        "ge",
+        "xīng",
+        "qī",
+        "yī"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "下星期一",
+       "pinyin": [
+        "xià",
+        "xīng",
+        "qī",
+        "yī"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "下个月",
+       "pinyin": [
+        "xià",
+        "ge",
+        "yuè"
+       ]
+      }
+     ],
+     "dapAn": "B"
+    },
+    {
+     "hoi": {
+      "trung": "白家月为什么要回去？",
+      "pinyin": [
+       "Bái",
+       "Jiā",
+       "yuè",
+       "wèi",
+       "shén",
+       "me",
+       "yào",
+       "huí",
+       "qù",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "她该上课了",
+       "pinyin": [
+        "tā",
+        "gāi",
+        "shàng",
+        "kè",
+        "le"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "她要去买票",
+       "pinyin": [
+        "tā",
+        "yào",
+        "qù",
+        "mǎi",
+        "piào"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "她没带护照",
+       "pinyin": [
+        "tā",
+        "méi",
+        "dài",
+        "hù",
+        "zhào"
+       ]
+      }
+     ],
+     "dapAn": "A"
+    }
+   ]
+  },
+  {
+   "so": 2,
+   "am": null,
+   "boiCanh": {
+    "trung": "刘明开车送李文和白家月去高铁站，路上车很多。",
+    "pinyin": [
+     "Liú",
+     "Míng",
+     "kāi",
+     "chē",
+     "sòng",
+     "Lǐ",
+     "Wén",
+     "hé",
+     "Bái",
+     "Jiā",
+     "yuè",
+     "qù",
+     "gāo",
+     "tiě",
+     "zhàn",
+     "",
+     "lù",
+     "shang",
+     "chē",
+     "hěn",
+     "duō",
+     ""
+    ],
+    "viet": "Lưu Minh lái xe đưa Lý Văn và Bạch Gia Nguyệt ra ga tàu cao tốc, trên đường rất đông xe."
+   },
+   "cau": [
+    {
+     "trung": "今天路上车真多，到了前面的路口还要等红绿灯。",
+     "pinyin": [
+      "jīn",
+      "tiān",
+      "lù",
+      "shang",
+      "chē",
+      "zhēn",
+      "duō",
+      "",
+      "dào",
+      "le",
+      "qián",
+      "miàn",
+      "de",
+      "lù",
+      "kǒu",
+      "hái",
+      "yào",
+      "děng",
+      "hóng",
+      "lǜ",
+      "dēng",
+      ""
+     ],
+     "nguoi": "刘明",
+     "viet": "Hôm nay đường đông xe thật, đến ngã tư phía trước còn phải chờ đèn giao thông.",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "我们的高铁是十点的，会不会迟到啊？",
+     "pinyin": [
+      "wǒ",
+      "men",
+      "de",
+      "gāo",
+      "tiě",
+      "shì",
+      "shí",
+      "diǎn",
+      "de",
+      "",
+      "huì",
+      "bù",
+      "huì",
+      "chí",
+      "dào",
+      "a",
+      ""
+     ],
+     "ghiChuBienDieu": "不 trong 会不会 đọc nhẹ (thanh nhẹ).",
+     "nguoi": "白家月",
+     "viet": "Tàu của bọn em chạy lúc mười giờ, liệu có bị muộn không ạ?",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "别急，现在才八点半。如果路上车不太多，九点就能到。",
+     "pinyin": [
+      "bié",
+      "jí",
+      "",
+      "xiàn",
+      "zài",
+      "cái",
+      "bā",
+      "diǎn",
+      "bàn",
+      "",
+      "rú",
+      "guǒ",
+      "lù",
+      "shang",
+      "chē",
+      "bù",
+      "tài",
+      "duō",
+      "",
+      "jiǔ",
+      "diǎn",
+      "jiù",
+      "néng",
+      "dào",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (太). 九 đọc thành thanh 2 khi đứng trước thanh 3 (点).",
+     "nguoi": "刘明",
+     "viet": "Đừng vội, bây giờ mới tám rưỡi. Nếu đường không đông lắm thì chín giờ là đến.",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "以前我去高铁站都是坐地铁，坐地铁就不用等红绿灯。",
+     "pinyin": [
+      "yǐ",
+      "qián",
+      "wǒ",
+      "qù",
+      "gāo",
+      "tiě",
+      "zhàn",
+      "dōu",
+      "shì",
+      "zuò",
+      "dì",
+      "tiě",
+      "",
+      "zuò",
+      "dì",
+      "tiě",
+      "jiù",
+      "bù",
+      "yòng",
+      "děng",
+      "hóng",
+      "lǜ",
+      "dēng",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (用).",
+     "nguoi": "李文",
+     "viet": "Trước đây em ra ga tàu cao tốc toàn đi tàu điện ngầm, đi tàu điện ngầm thì không phải chờ đèn đỏ.",
+     "nguoiPinyin": [
+      "Lǐ",
+      "Wén"
+     ]
+    },
+    {
+     "trung": "我以前也常坐地铁，后来买了车，就不太坐了。",
+     "pinyin": [
+      "wǒ",
+      "yǐ",
+      "qián",
+      "yě",
+      "cháng",
+      "zuò",
+      "dì",
+      "tiě",
+      "",
+      "hòu",
+      "lái",
+      "mǎi",
+      "le",
+      "chē",
+      "",
+      "jiù",
+      "bù",
+      "tài",
+      "zuò",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (太). 我 đọc thành thanh 2 khi đứng trước thanh 3 (以).",
+     "nguoi": "刘明",
+     "viet": "Trước đây anh cũng hay đi tàu điện ngầm, sau này mua xe rồi thì ít đi.",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "您开车小心点儿，我们不急。",
+     "pinyin": [
+      "nín",
+      "kāi",
+      "chē",
+      "xiǎo",
+      "xīn",
+      "diǎnr",
+      "",
+      "",
+      "wǒ",
+      "men",
+      "bù",
+      "jí",
+      ""
+     ],
+     "nguoi": "白家月",
+     "viet": "Anh lái xe cẩn thận nhé, bọn em không vội đâu.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "好。你们看，那个白色的大楼就是高铁站。",
+     "pinyin": [
+      "hǎo",
+      "",
+      "nǐ",
+      "men",
+      "kàn",
+      "",
+      "nà",
+      "ge",
+      "bái",
+      "sè",
+      "de",
+      "dà",
+      "lóu",
+      "jiù",
+      "shì",
+      "gāo",
+      "tiě",
+      "zhàn",
+      ""
+     ],
+     "nguoi": "刘明",
+     "viet": "Được. Các em nhìn kìa, toà nhà lớn màu trắng kia chính là ga tàu cao tốc.",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "太好了！如果没有您送我们，我们就要早一个小时出门了。",
+     "pinyin": [
+      "tài",
+      "hǎo",
+      "le",
+      "",
+      "rú",
+      "guǒ",
+      "méi",
+      "yǒu",
+      "nín",
+      "sòng",
+      "wǒ",
+      "men",
+      "",
+      "wǒ",
+      "men",
+      "jiù",
+      "yào",
+      "zǎo",
+      "yī",
+      "ge",
+      "xiǎo",
+      "shí",
+      "chū",
+      "mén",
+      "le",
+      ""
+     ],
+     "nguoi": "李文",
+     "viet": "Tốt quá! Nếu không có anh đưa đi thì bọn em phải ra khỏi nhà sớm hơn một tiếng rồi.",
+     "nguoiPinyin": [
+      "Lǐ",
+      "Wén"
+     ]
+    },
+    {
+     "trung": "不客气。下车的时候别忘了东西。",
+     "pinyin": [
+      "bù",
+      "kè",
+      "qi",
+      "",
+      "xià",
+      "chē",
+      "de",
+      "shí",
+      "hou",
+      "bié",
+      "wàng",
+      "le",
+      "dōng",
+      "xi",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (客).",
+     "nguoi": "刘明",
+     "viet": "Không có gì. Lúc xuống xe đừng quên đồ nhé.",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "路口",
+     "pinyin": [
+      "lù",
+      "kǒu"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "ngã tư, giao lộ",
+     "idTuVung": "tu-0763",
+     "capHsk": 3
+    },
+    {
+     "trung": "小心",
+     "pinyin": [
+      "xiǎo",
+      "xīn"
+     ],
+     "tuLoai": "động từ / tính từ",
+     "viet": "cẩn thận",
+     "idTuVung": "tu-0890",
+     "capHsk": 3
+    },
+    {
+     "trung": "迟到",
+     "pinyin": [
+      "chí",
+      "dào"
+     ],
+     "tuLoai": "động từ",
+     "viet": "đến muộn, trễ",
+     "idTuVung": "tu-0561",
+     "capHsk": 3
+    },
+    {
+     "trung": "红绿灯",
+     "pinyin": [
+      "hóng",
+      "lǜ",
+      "dēng"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "đèn giao thông, đèn xanh đèn đỏ",
+     "idTuVung": "tu-0670",
+     "capHsk": 3
+    },
+    {
+     "trung": "后来",
+     "pinyin": [
+      "hòu",
+      "lái"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "sau đó, về sau",
+     "idTuVung": "tu-0671",
+     "capHsk": 3
+    },
+    {
+     "trung": "急",
+     "pinyin": [
+      "jí"
+     ],
+     "tuLoai": "tính từ / động từ",
+     "viet": "gấp, vội; sốt ruột",
+     "idTuVung": "tu-0688",
+     "capHsk": 3
+    },
+    {
+     "trung": "如果",
+     "pinyin": [
+      "rú",
+      "guǒ"
+     ],
+     "tuLoai": "liên từ",
+     "viet": "nếu",
+     "idTuVung": "tu-0819",
+     "capHsk": 3
+    },
+    {
+     "trung": "以前",
+     "pinyin": [
+      "yǐ",
+      "qián"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "trước đây, trước kia",
+     "idTuVung": "tu-0934",
+     "capHsk": 3
+    }
+   ],
+   "tenRieng": [
+    {
+     "trung": "刘明",
+     "pinyin": [
+      "Liú",
+      "Míng"
+     ],
+     "viet": "Lưu Minh (chồng của Vương Nhất Tuyết)"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": {
+      "trung": "他们的高铁是几点的？",
+      "pinyin": [
+       "tā",
+       "men",
+       "de",
+       "gāo",
+       "tiě",
+       "shì",
+       "jǐ",
+       "diǎn",
+       "de",
+       ""
+      ],
+      "ghiChuBienDieu": "几 đọc thành thanh 2 khi đứng trước thanh 3 (点)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "八点半",
+       "pinyin": [
+        "bā",
+        "diǎn",
+        "bàn"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "九点",
+       "pinyin": [
+        "jiǔ",
+        "diǎn"
+       ],
+       "ghiChuBienDieu": "九 đọc thành thanh 2 khi đứng trước thanh 3 (点)."
+      },
+      {
+       "ma": "C",
+       "trung": "十点",
+       "pinyin": [
+        "shí",
+        "diǎn"
+       ]
+      }
+     ],
+     "dapAn": "C"
+    },
+    {
+     "hoi": {
+      "trung": "刘明后来为什么不太坐地铁了？",
+      "pinyin": [
+       "Liú",
+       "Míng",
+       "hòu",
+       "lái",
+       "wèi",
+       "shén",
+       "me",
+       "bù",
+       "tài",
+       "zuò",
+       "dì",
+       "tiě",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (太)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "他买了车",
+       "pinyin": [
+        "tā",
+        "mǎi",
+        "le",
+        "chē"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "地铁太慢了",
+       "pinyin": [
+        "dì",
+        "tiě",
+        "tài",
+        "màn",
+        "le"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "地铁站太远了",
+       "pinyin": [
+        "dì",
+        "tiě",
+        "zhàn",
+        "tài",
+        "yuǎn",
+        "le"
+       ]
+      }
+     ],
+     "dapAn": "A"
+    }
+   ]
+  },
+  {
+   "so": 3,
+   "am": null,
+   "boiCanh": {
+    "trung": "在高铁站，李文和白家月准备进站。",
+    "pinyin": [
+     "zài",
+     "gāo",
+     "tiě",
+     "zhàn",
+     "",
+     "Lǐ",
+     "Wén",
+     "hé",
+     "Bái",
+     "Jiā",
+     "yuè",
+     "zhǔn",
+     "bèi",
+     "jìn",
+     "zhàn",
+     ""
+    ],
+    "viet": "Ở ga tàu cao tốc, Lý Văn và Bạch Gia Nguyệt chuẩn bị vào ga."
+   },
+   "cau": [
+    {
+     "trung": "车站里的人越来越多了。",
+     "pinyin": [
+      "chē",
+      "zhàn",
+      "li",
+      "de",
+      "rén",
+      "yuè",
+      "lái",
+      "yuè",
+      "duō",
+      "le",
+      ""
+     ],
+     "nguoi": "白家月",
+     "viet": "Người trong ga càng lúc càng đông.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "人这么多，咱们别分开了，你跟着我走。",
+     "pinyin": [
+      "rén",
+      "zhè",
+      "me",
+      "duō",
+      "",
+      "zán",
+      "men",
+      "bié",
+      "fēn",
+      "kāi",
+      "le",
+      "",
+      "nǐ",
+      "gēn",
+      "zhe",
+      "wǒ",
+      "zǒu",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (走).",
+     "nguoi": "李文",
+     "viet": "Đông người thế này, mình đừng tách nhau ra, cậu đi theo mình nhé.",
+     "nguoiPinyin": [
+      "Lǐ",
+      "Wén"
+     ]
+    },
+    {
+     "trung": "好。进站要检查什么？",
+     "pinyin": [
+      "hǎo",
+      "",
+      "jìn",
+      "zhàn",
+      "yào",
+      "jiǎn",
+      "chá",
+      "shén",
+      "me",
+      ""
+     ],
+     "nguoi": "白家月",
+     "viet": "Ừ. Vào ga phải kiểm tra những gì?",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "先检查包，再检票。检票的时候不用拿票，刷护照就行。",
+     "pinyin": [
+      "xiān",
+      "jiǎn",
+      "chá",
+      "bāo",
+      "",
+      "zài",
+      "jiǎn",
+      "piào",
+      "",
+      "jiǎn",
+      "piào",
+      "de",
+      "shí",
+      "hou",
+      "bù",
+      "yòng",
+      "ná",
+      "piào",
+      "",
+      "shuā",
+      "hù",
+      "zhào",
+      "jiù",
+      "xíng",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (用).",
+     "nguoi": "李文",
+     "viet": "Kiểm tra túi trước, rồi soát vé. Lúc soát vé không cần cầm vé, quẹt hộ chiếu là được.",
+     "nguoiPinyin": [
+      "Lǐ",
+      "Wén"
+     ]
+    },
+    {
+     "trung": "真方便！对了，我的手机快没电了，你带充电宝了吗？",
+     "pinyin": [
+      "zhēn",
+      "fāng",
+      "biàn",
+      "",
+      "duì",
+      "le",
+      "",
+      "wǒ",
+      "de",
+      "shǒu",
+      "jī",
+      "kuài",
+      "méi",
+      "diàn",
+      "le",
+      "",
+      "nǐ",
+      "dài",
+      "chōng",
+      "diàn",
+      "bǎo",
+      "le",
+      "ma",
+      ""
+     ],
+     "nguoi": "白家月",
+     "viet": "Tiện thật! À này, điện thoại mình sắp hết pin rồi, cậu có mang sạc dự phòng không?",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "带了。手机、耳机、充电宝这些常用的东西，我都放在这个小包里。",
+     "pinyin": [
+      "dài",
+      "le",
+      "",
+      "shǒu",
+      "jī",
+      "",
+      "ěr",
+      "jī",
+      "",
+      "chōng",
+      "diàn",
+      "bǎo",
+      "zhè",
+      "xiē",
+      "cháng",
+      "yòng",
+      "de",
+      "dōng",
+      "xi",
+      "",
+      "wǒ",
+      "dōu",
+      "fàng",
+      "zài",
+      "zhè",
+      "ge",
+      "xiǎo",
+      "bāo",
+      "li",
+      ""
+     ],
+     "nguoi": "李文",
+     "viet": "Có mang. Mấy thứ hay dùng như điện thoại, tai nghe, sạc dự phòng, mình đều để trong cái túi nhỏ này.",
+     "nguoiPinyin": [
+      "Lǐ",
+      "Wén"
+     ]
+    },
+    {
+     "trung": "你准备得真好！检票口在哪儿？",
+     "pinyin": [
+      "nǐ",
+      "zhǔn",
+      "bèi",
+      "de",
+      "zhēn",
+      "hǎo",
+      "",
+      "jiǎn",
+      "piào",
+      "kǒu",
+      "zài",
+      "nǎr",
+      "",
+      ""
+     ],
+     "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (准).",
+     "nguoi": "白家月",
+     "viet": "Cậu chuẩn bị chu đáo thật! Cửa soát vé ở đâu nhỉ?",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "在二层。那边有电梯，咱们坐电梯上去吧。",
+     "pinyin": [
+      "zài",
+      "èr",
+      "céng",
+      "",
+      "nà",
+      "bian",
+      "yǒu",
+      "diàn",
+      "tī",
+      "",
+      "zán",
+      "men",
+      "zuò",
+      "diàn",
+      "tī",
+      "shàng",
+      "qù",
+      "ba",
+      ""
+     ],
+     "nguoi": "李文",
+     "viet": "Ở tầng hai. Bên kia có thang máy, mình đi thang máy lên nhé.",
+     "nguoiPinyin": [
+      "Lǐ",
+      "Wén"
+     ]
+    },
+    {
+     "trung": "你看，坐电梯的人也越来越多了，咱们快走吧。",
+     "pinyin": [
+      "nǐ",
+      "kàn",
+      "",
+      "zuò",
+      "diàn",
+      "tī",
+      "de",
+      "rén",
+      "yě",
+      "yuè",
+      "lái",
+      "yuè",
+      "duō",
+      "le",
+      "",
+      "zán",
+      "men",
+      "kuài",
+      "zǒu",
+      "ba",
+      ""
+     ],
+     "nguoi": "白家月",
+     "viet": "Cậu xem, người đi thang máy cũng càng lúc càng đông, mình đi nhanh thôi.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "耳机",
+     "pinyin": [
+      "ěr",
+      "jī"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "tai nghe",
+     "idTuVung": "tu-0612",
+     "capHsk": 3
+    },
+    {
+     "trung": "充电宝",
+     "pinyin": [
+      "chōng",
+      "diàn",
+      "bǎo"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "sạc dự phòng, pin dự phòng"
+    },
+    {
+     "trung": "常用",
+     "pinyin": [
+      "cháng",
+      "yòng"
+     ],
+     "tuLoai": "tính từ",
+     "viet": "hay dùng, thường dùng",
+     "idTuVung": "tu-0556",
+     "capHsk": 3
+    },
+    {
+     "trung": "越",
+     "pinyin": [
+      "yuè"
+     ],
+     "tuLoai": "phó từ",
+     "viet": "càng (越来越: càng ngày càng)",
+     "idTuVung": "tu-0954",
+     "capHsk": 3
+    },
+    {
+     "trung": "分开",
+     "pinyin": [
+      "fēn",
+      "kāi"
+     ],
+     "tuLoai": "động từ",
+     "viet": "tách ra, chia ra",
+     "idTuVung": "tu-0630",
+     "capHsk": 3
+    },
+    {
+     "trung": "检查",
+     "pinyin": [
+      "jiǎn",
+      "chá"
+     ],
+     "tuLoai": "động từ",
+     "viet": "kiểm tra",
+     "idTuVung": "tu-0693",
+     "capHsk": 3
+    },
+    {
+     "trung": "刷",
+     "pinyin": [
+      "shuā"
+     ],
+     "tuLoai": "động từ",
+     "viet": "quẹt (thẻ, giấy tờ); chải",
+     "idTuVung": "tu-0842",
+     "capHsk": 3
+    },
+    {
+     "trung": "检票",
+     "pinyin": [
+      "jiǎn",
+      "piào"
+     ],
+     "tuLoai": "động từ",
+     "viet": "soát vé",
+     "idTuVung": "tu-0699",
+     "capHsk": 3
+    },
+    {
+     "trung": "电梯",
+     "pinyin": [
+      "diàn",
+      "tī"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "thang máy; thang cuốn",
+     "idTuVung": "tu-0591",
+     "capHsk": 3
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": {
+      "trung": "检票的时候要拿票吗？",
+      "pinyin": [
+       "jiǎn",
+       "piào",
+       "de",
+       "shí",
+       "hou",
+       "yào",
+       "ná",
+       "piào",
+       "ma",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "要拿票",
+       "pinyin": [
+        "yào",
+        "ná",
+        "piào"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "不用，刷护照就行",
+       "pinyin": [
+        "bù",
+        "yòng",
+        "",
+        "shuā",
+        "hù",
+        "zhào",
+        "jiù",
+        "xíng"
+       ],
+       "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (用)."
+      },
+      {
+       "ma": "C",
+       "trung": "不用检票",
+       "pinyin": [
+        "bù",
+        "yòng",
+        "jiǎn",
+        "piào"
+       ],
+       "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (用)."
+      }
+     ],
+     "dapAn": "B"
+    },
+    {
+     "hoi": {
+      "trung": "李文的充电宝放在哪儿？",
+      "pinyin": [
+       "Lǐ",
+       "Wén",
+       "de",
+       "chōng",
+       "diàn",
+       "bǎo",
+       "fàng",
+       "zài",
+       "nǎr",
+       "",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "大包里",
+       "pinyin": [
+        "dà",
+        "bāo",
+        "li"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "小包里",
+       "pinyin": [
+        "xiǎo",
+        "bāo",
+        "li"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "白家月那儿",
+       "pinyin": [
+        "Bái",
+        "Jiā",
+        "yuè",
+        "nàr",
+        ""
+       ]
+      }
+     ],
+     "dapAn": "B"
+    }
+   ]
+  },
+  {
+   "so": 4,
+   "am": null,
+   "boiCanh": {
+    "trung": "放假的时候，白家月给安妮发信息，说说自己坐高铁的事。",
+    "pinyin": [
+     "fàng",
+     "jià",
+     "de",
+     "shí",
+     "hou",
+     "",
+     "Bái",
+     "Jiā",
+     "yuè",
+     "gěi",
+     "Ān",
+     "nī",
+     "fā",
+     "xìn",
+     "xī",
+     "",
+     "shuō",
+     "shuo",
+     "zì",
+     "jǐ",
+     "zuò",
+     "gāo",
+     "tiě",
+     "de",
+     "shì",
+     ""
+    ],
+    "viet": "Trong kỳ nghỉ, Bạch Gia Nguyệt nhắn tin cho Annie, kể chuyện mình đi tàu cao tốc."
+   },
+   "doanVan": true,
+   "dauDoan": [
+    0,
+    5
+   ],
+   "cau": [
+    {
+     "trung": "安妮，这次放假，我和李文从北京南站坐高铁去了上海。",
+     "pinyin": [
+      "Ān",
+      "nī",
+      "",
+      "zhè",
+      "cì",
+      "fàng",
+      "jià",
+      "",
+      "wǒ",
+      "hé",
+      "Lǐ",
+      "Wén",
+      "cóng",
+      "Běi",
+      "jīng",
+      "Nán",
+      "zhàn",
+      "zuò",
+      "gāo",
+      "tiě",
+      "qù",
+      "le",
+      "Shàng",
+      "hǎi",
+      ""
+     ],
+     "viet": "Annie ơi, kỳ nghỉ này mình với Lý Văn đi tàu cao tốc từ ga Bắc Kinh Nam đến Thượng Hải."
+    },
+    {
+     "trung": "高铁上又安静又干净，椅子跟沙发一样舒服。",
+     "pinyin": [
+      "gāo",
+      "tiě",
+      "shang",
+      "yòu",
+      "ān",
+      "jìng",
+      "yòu",
+      "gān",
+      "jìng",
+      "",
+      "yǐ",
+      "zi",
+      "gēn",
+      "shā",
+      "fā",
+      "yī",
+      "yàng",
+      "shū",
+      "fu",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (样).",
+     "viet": "Trên tàu vừa yên tĩnh vừa sạch sẽ, ghế ngồi êm như ghế sô pha."
+    },
+    {
+     "trung": "中午我饿了，李文让我用手机点外卖。",
+     "pinyin": [
+      "zhōng",
+      "wǔ",
+      "wǒ",
+      "è",
+      "le",
+      "",
+      "Lǐ",
+      "Wén",
+      "ràng",
+      "wǒ",
+      "yòng",
+      "shǒu",
+      "jī",
+      "diǎn",
+      "wài",
+      "mài",
+      ""
+     ],
+     "ghiChuBienDieu": "午 đọc thành thanh 2 khi đứng trước thanh 3 (我).",
+     "viet": "Buổi trưa mình đói, Lý Văn bảo mình gọi đồ ăn bằng điện thoại."
+    },
+    {
+     "trung": "我选择了饺子和一杯茶，过了一会儿，服务员就给我送来了。",
+     "pinyin": [
+      "wǒ",
+      "xuǎn",
+      "zé",
+      "le",
+      "jiǎo",
+      "zi",
+      "hé",
+      "yī",
+      "bēi",
+      "chá",
+      "",
+      "guò",
+      "le",
+      "yī",
+      "huìr",
+      "",
+      "",
+      "fú",
+      "wù",
+      "yuán",
+      "jiù",
+      "gěi",
+      "wǒ",
+      "sòng",
+      "lái",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (杯). 一 đọc thành yí vì đứng trước thanh 4 (会). 我 đọc thành thanh 2 khi đứng trước thanh 3 (选). 给 đọc thành thanh 2 khi đứng trước thanh 3 (我).",
+     "viet": "Mình chọn sủi cảo và một cốc trà, một lúc sau nhân viên phục vụ đã mang đến cho mình."
+    },
+    {
+     "trung": "饺子还是热的，非常好吃！",
+     "pinyin": [
+      "jiǎo",
+      "zi",
+      "hái",
+      "shi",
+      "rè",
+      "de",
+      "",
+      "fēi",
+      "cháng",
+      "hǎo",
+      "chī",
+      ""
+     ],
+     "viet": "Sủi cảo vẫn còn nóng, ngon lắm!"
+    },
+    {
+     "trung": "以前我觉得坐火车很累，现在我越来越喜欢坐高铁了。",
+     "pinyin": [
+      "yǐ",
+      "qián",
+      "wǒ",
+      "jué",
+      "de",
+      "zuò",
+      "huǒ",
+      "chē",
+      "hěn",
+      "lèi",
+      "",
+      "xiàn",
+      "zài",
+      "wǒ",
+      "yuè",
+      "lái",
+      "yuè",
+      "xǐ",
+      "huan",
+      "zuò",
+      "gāo",
+      "tiě",
+      "le",
+      ""
+     ],
+     "viet": "Trước đây mình thấy đi tàu hoả rất mệt, bây giờ mình càng ngày càng thích đi tàu cao tốc."
+    },
+    {
+     "trung": "如果你明年来中国，我们就一起坐高铁去上海。",
+     "pinyin": [
+      "rú",
+      "guǒ",
+      "nǐ",
+      "míng",
+      "nián",
+      "lái",
+      "Zhōng",
+      "guó",
+      "",
+      "wǒ",
+      "men",
+      "jiù",
+      "yī",
+      "qǐ",
+      "zuò",
+      "gāo",
+      "tiě",
+      "qù",
+      "Shàng",
+      "hǎi",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (起). 果 đọc thành thanh 2 khi đứng trước thanh 3 (你).",
+     "viet": "Nếu sang năm cậu đến Trung Quốc, chúng mình sẽ cùng đi tàu cao tốc đến Thượng Hải."
+    },
+    {
+     "trung": "来中国旅游，必须坐一次高铁！",
+     "pinyin": [
+      "lái",
+      "Zhōng",
+      "guó",
+      "lǚ",
+      "yóu",
+      "",
+      "bì",
+      "xū",
+      "zuò",
+      "yī",
+      "cì",
+      "gāo",
+      "tiě",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (次).",
+     "viet": "Đến Trung Quốc du lịch thì nhất định phải đi tàu cao tốc một lần!"
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "放假",
+     "pinyin": [
+      "fàng",
+      "jià"
+     ],
+     "tuLoai": "động từ",
+     "viet": "được nghỉ (lễ, hè…)",
+     "idTuVung": "tu-0619",
+     "capHsk": 3
+    },
+    {
+     "trung": "沙发",
+     "pinyin": [
+      "shā",
+      "fā"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "ghế sô pha",
+     "idTuVung": "tu-0822",
+     "capHsk": 3
+    },
+    {
+     "trung": "安静",
+     "pinyin": [
+      "ān",
+      "jìng"
+     ],
+     "tuLoai": "tính từ",
+     "viet": "yên tĩnh",
+     "idTuVung": "tu-0503",
+     "capHsk": 3
+    },
+    {
+     "trung": "选择",
+     "pinyin": [
+      "xuǎn",
+      "zé"
+     ],
+     "tuLoai": "động từ",
+     "viet": "chọn, lựa chọn",
+     "idTuVung": "tu-0913",
+     "capHsk": 3
+    },
+    {
+     "trung": "必须",
+     "pinyin": [
+      "bì",
+      "xū"
+     ],
+     "tuLoai": "phó từ",
+     "viet": "nhất định phải, bắt buộc phải",
+     "idTuVung": "tu-0537",
+     "capHsk": 3
+    }
+   ],
+   "tenRieng": [
+    {
+     "trung": "北京南站",
+     "pinyin": [
+      "Běi",
+      "jīng",
+      "Nán",
+      "zhàn"
+     ],
+     "viet": "ga Bắc Kinh Nam"
+    },
+    {
+     "trung": "安妮",
+     "pinyin": [
+      "Ān",
+      "nī"
+     ],
+     "viet": "Annie"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": {
+      "trung": "白家月是坐飞机去上海的。",
+      "pinyin": [
+       "Bái",
+       "Jiā",
+       "yuè",
+       "shì",
+       "zuò",
+       "fēi",
+       "jī",
+       "qù",
+       "Shàng",
+       "hǎi",
+       "de",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "对",
+       "pinyin": [
+        "duì"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "错",
+       "pinyin": [
+        "cuò"
+       ]
+      }
+     ],
+     "dapAn": "B"
+    },
+    {
+     "hoi": {
+      "trung": "高铁上很安静。",
+      "pinyin": [
+       "gāo",
+       "tiě",
+       "shang",
+       "hěn",
+       "ān",
+       "jìng",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "对",
+       "pinyin": [
+        "duì"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "错",
+       "pinyin": [
+        "cuò"
+       ]
+      }
+     ],
+     "dapAn": "A"
+    },
+    {
+     "hoi": {
+      "trung": "白家月在高铁上吃了什么？",
+      "pinyin": [
+       "Bái",
+       "Jiā",
+       "yuè",
+       "zài",
+       "gāo",
+       "tiě",
+       "shang",
+       "chī",
+       "le",
+       "shén",
+       "me",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "面条",
+       "pinyin": [
+        "miàn",
+        "tiáo"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "饺子",
+       "pinyin": [
+        "jiǎo",
+        "zi"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "面包",
+       "pinyin": [
+        "miàn",
+        "bāo"
+       ]
+      }
+     ],
+     "dapAn": "B"
+    },
+    {
+     "hoi": {
+      "trung": "白家月现在觉得坐高铁怎么样？",
+      "pinyin": [
+       "Bái",
+       "Jiā",
+       "yuè",
+       "xiàn",
+       "zài",
+       "jué",
+       "de",
+       "zuò",
+       "gāo",
+       "tiě",
+       "zěn",
+       "me",
+       "yàng",
+       ""
+      ],
+      "ghiChuBienDieu": "铁 đọc thành thanh 2 khi đứng trước thanh 3 (怎)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "很累",
+       "pinyin": [
+        "hěn",
+        "lèi"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "越来越喜欢",
+       "pinyin": [
+        "yuè",
+        "lái",
+        "yuè",
+        "xǐ",
+        "huan"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "太贵了",
+       "pinyin": [
+        "tài",
+        "guì",
+        "le"
+       ]
+      }
+     ],
+     "dapAn": "B"
+    }
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": {
+    "trung": "固定格式“该……了”",
+    "viet": "Mẫu cố định 该……了: đến lúc phải làm gì rồi"
+   },
+   "mau": "(Chủ ngữ) + 该 + động từ + 了",
+   "giaiThich": "Diễn tả đã đến lúc cần làm một việc gì đó, giống \"đến lúc … rồi\", \"phải … thôi\" trong tiếng Việt. Hay dùng trong khẩu ngữ. Phía trước thường có một câu nói về thời gian hoặc tình huống (十点了, 天黑了…) làm lý do.",
+   "viDu": [
+    {
+     "trung": "下星期一咱们就去上海了，该准备准备了。",
+     "pinyin": [
+      "xià",
+      "xīng",
+      "qī",
+      "yī",
+      "zán",
+      "men",
+      "jiù",
+      "qù",
+      "Shàng",
+      "hǎi",
+      "le",
+      "",
+      "gāi",
+      "zhǔn",
+      "bèi",
+      "zhǔn",
+      "bèi",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (咱).",
+     "viet": "Thứ hai tuần sau là mình đi Thượng Hải rồi, phải chuẩn bị thôi."
+    },
+    {
+     "trung": "十二点了，该吃午饭了。",
+     "pinyin": [
+      "shí",
+      "èr",
+      "diǎn",
+      "le",
+      "",
+      "gāi",
+      "chī",
+      "wǔ",
+      "fàn",
+      "le",
+      ""
+     ],
+     "viet": "Mười hai giờ rồi, đến giờ ăn trưa rồi."
+    },
+    {
+     "trung": "孩子们，九点了，该睡觉了。",
+     "pinyin": [
+      "hái",
+      "zi",
+      "men",
+      "",
+      "jiǔ",
+      "diǎn",
+      "le",
+      "",
+      "gāi",
+      "shuì",
+      "jiào",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "九 đọc thành thanh 2 khi đứng trước thanh 3 (点).",
+     "viet": "Các con ơi, chín giờ rồi, đi ngủ thôi."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "A：都七点了，___。B：好，我马上起床。",
+      "pinyin": [
+       "",
+       "",
+       "dōu",
+       "qī",
+       "diǎn",
+       "le",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "hǎo",
+       "",
+       "wǒ",
+       "mǎ",
+       "shàng",
+       "qǐ",
+       "chuáng",
+       ""
+      ],
+      "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (马)."
+     },
+     "goiY": "Đến giờ dậy",
+     "mau": {
+      "trung": "A：都七点了，该起床了。B：好，我马上起床。",
+      "pinyin": [
+       "",
+       "",
+       "dōu",
+       "qī",
+       "diǎn",
+       "le",
+       "",
+       "gāi",
+       "qǐ",
+       "chuáng",
+       "le",
+       "",
+       "",
+       "",
+       "hǎo",
+       "",
+       "wǒ",
+       "mǎ",
+       "shàng",
+       "qǐ",
+       "chuáng",
+       ""
+      ],
+      "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (马).",
+      "viet": "A: Bảy giờ rồi, dậy thôi. B: Vâng, con dậy ngay."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：外面下雨了，天也黑了，___。B：好，我们一起走吧。",
+      "pinyin": [
+       "",
+       "",
+       "wài",
+       "miàn",
+       "xià",
+       "yǔ",
+       "le",
+       "",
+       "tiān",
+       "yě",
+       "hēi",
+       "le",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "hǎo",
+       "",
+       "wǒ",
+       "men",
+       "yī",
+       "qǐ",
+       "zǒu",
+       "ba",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (起). 起 đọc thành thanh 2 khi đứng trước thanh 3 (走)."
+     },
+     "goiY": "Đến lúc về nhà",
+     "mau": {
+      "trung": "A：外面下雨了，天也黑了，我们该回家了。B：好，我们一起走吧。",
+      "pinyin": [
+       "",
+       "",
+       "wài",
+       "miàn",
+       "xià",
+       "yǔ",
+       "le",
+       "",
+       "tiān",
+       "yě",
+       "hēi",
+       "le",
+       "",
+       "wǒ",
+       "men",
+       "gāi",
+       "huí",
+       "jiā",
+       "le",
+       "",
+       "",
+       "",
+       "hǎo",
+       "",
+       "wǒ",
+       "men",
+       "yī",
+       "qǐ",
+       "zǒu",
+       "ba",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (起). 起 đọc thành thanh 2 khi đứng trước thanh 3 (走).",
+      "viet": "A: Ngoài trời mưa rồi, trời cũng tối rồi, chúng ta phải về nhà thôi. B: Ừ, mình cùng đi nhé."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：明天就考试了，___。B：好的，我现在就去看书。",
+      "pinyin": [
+       "",
+       "",
+       "míng",
+       "tiān",
+       "jiù",
+       "kǎo",
+       "shì",
+       "le",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "hǎo",
+       "de",
+       "",
+       "wǒ",
+       "xiàn",
+       "zài",
+       "jiù",
+       "qù",
+       "kàn",
+       "shū",
+       ""
+      ]
+     },
+     "goiY": "Đến lúc học bài",
+     "mau": {
+      "trung": "A：明天就考试了，你该好好学习了。B：好的，我现在就去看书。",
+      "pinyin": [
+       "",
+       "",
+       "míng",
+       "tiān",
+       "jiù",
+       "kǎo",
+       "shì",
+       "le",
+       "",
+       "nǐ",
+       "gāi",
+       "hǎo",
+       "hǎo",
+       "xué",
+       "xí",
+       "le",
+       "",
+       "",
+       "",
+       "hǎo",
+       "de",
+       "",
+       "wǒ",
+       "xiàn",
+       "zài",
+       "jiù",
+       "qù",
+       "kàn",
+       "shū",
+       ""
+      ],
+      "ghiChuBienDieu": "好 đọc thành thanh 2 khi đứng trước thanh 3 (好).",
+      "viet": "A: Mai thi rồi, con phải học hành chăm chỉ đi. B: Vâng, con đi đọc sách ngay đây."
+     }
+    }
+   ]
+  },
+  {
+   "ten": {
+    "trung": "假设复句“如果……，就……”",
+    "viet": "Câu giả thiết 如果……，就……: nếu … thì …"
+   },
+   "mau": "如果 + giả thiết，(chủ ngữ) + 就 + kết quả",
+   "giaiThich": "Vế có 如果 nêu một giả thiết, vế có 就 nêu kết quả sẽ xảy ra nếu giả thiết đó đúng, giống \"nếu … thì …\" trong tiếng Việt. Lưu ý: chủ ngữ của vế thứ hai phải đặt TRƯỚC 就 (我们就去, không nói 就我们去), khác với tiếng Việt nói \"thì chúng tôi đi\".",
+   "viDu": [
+    {
+     "trung": "如果路上车不太多，九点就能到。",
+     "pinyin": [
+      "rú",
+      "guǒ",
+      "lù",
+      "shang",
+      "chē",
+      "bù",
+      "tài",
+      "duō",
+      "",
+      "jiǔ",
+      "diǎn",
+      "jiù",
+      "néng",
+      "dào",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (太). 九 đọc thành thanh 2 khi đứng trước thanh 3 (点).",
+     "viet": "Nếu đường không đông lắm thì chín giờ là đến."
+    },
+    {
+     "trung": "如果明天不下雨，我们就去公园。",
+     "pinyin": [
+      "rú",
+      "guǒ",
+      "míng",
+      "tiān",
+      "bù",
+      "xià",
+      "yǔ",
+      "",
+      "wǒ",
+      "men",
+      "jiù",
+      "qù",
+      "gōng",
+      "yuán",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (下).",
+     "viet": "Nếu mai không mưa thì chúng ta đi công viên."
+    },
+    {
+     "trung": "如果你有不懂的地方，就来问我。",
+     "pinyin": [
+      "rú",
+      "guǒ",
+      "nǐ",
+      "yǒu",
+      "bù",
+      "dǒng",
+      "de",
+      "dì",
+      "fang",
+      "",
+      "jiù",
+      "lái",
+      "wèn",
+      "wǒ",
+      ""
+     ],
+     "ghiChuBienDieu": "果你有: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "viet": "Nếu em có chỗ nào không hiểu thì đến hỏi tôi."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "A：我们周末去哪儿玩？B：如果天气好，___。",
+      "pinyin": [
+       "",
+       "",
+       "wǒ",
+       "men",
+       "zhōu",
+       "mò",
+       "qù",
+       "nǎr",
+       "",
+       "wán",
+       "",
+       "",
+       "",
+       "rú",
+       "guǒ",
+       "tiān",
+       "qì",
+       "hǎo",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "Nói kết quả",
+     "mau": {
+      "trung": "A：我们周末去哪儿玩？B：如果天气好，我们就去爬山。",
+      "pinyin": [
+       "",
+       "",
+       "wǒ",
+       "men",
+       "zhōu",
+       "mò",
+       "qù",
+       "nǎr",
+       "",
+       "wán",
+       "",
+       "",
+       "",
+       "rú",
+       "guǒ",
+       "tiān",
+       "qì",
+       "hǎo",
+       "",
+       "wǒ",
+       "men",
+       "jiù",
+       "qù",
+       "pá",
+       "shān",
+       ""
+      ],
+      "viet": "A: Cuối tuần mình đi đâu chơi? B: Nếu trời đẹp thì mình đi leo núi."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：___，就给我打电话。B：好的，一会儿见！",
+      "pinyin": [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "jiù",
+       "gěi",
+       "wǒ",
+       "dǎ",
+       "diàn",
+       "huà",
+       "",
+       "",
+       "",
+       "hǎo",
+       "de",
+       "",
+       "yī",
+       "huìr",
+       "",
+       "jiàn",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (会). 给我打: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu."
+     },
+     "goiY": "Nêu giả thiết",
+     "mau": {
+      "trung": "A：如果你到了车站，就给我打电话。B：好的，一会儿见！",
+      "pinyin": [
+       "",
+       "",
+       "rú",
+       "guǒ",
+       "nǐ",
+       "dào",
+       "le",
+       "chē",
+       "zhàn",
+       "",
+       "jiù",
+       "gěi",
+       "wǒ",
+       "dǎ",
+       "diàn",
+       "huà",
+       "",
+       "",
+       "",
+       "hǎo",
+       "de",
+       "",
+       "yī",
+       "huìr",
+       "",
+       "jiàn",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (会). 果 đọc thành thanh 2 khi đứng trước thanh 3 (你). 给我打: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+      "viet": "A: Nếu cậu đến ga rồi thì gọi điện cho mình nhé. B: Được, lát nữa gặp!"
+     }
+    },
+    {
+     "de": {
+      "trung": "A：这件衣服有点儿贵。B：如果你不喜欢，___。",
+      "pinyin": [
+       "",
+       "",
+       "zhè",
+       "jiàn",
+       "yī",
+       "fu",
+       "yǒu",
+       "diǎnr",
+       "",
+       "guì",
+       "",
+       "",
+       "",
+       "rú",
+       "guǒ",
+       "nǐ",
+       "bù",
+       "xǐ",
+       "huan",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "有 đọc thành thanh 2 khi đứng trước thanh 3 (点). 果 đọc thành thanh 2 khi đứng trước thanh 3 (你)."
+     },
+     "goiY": "Nói kết quả",
+     "mau": {
+      "trung": "A：这件衣服有点儿贵。B：如果你不喜欢，我们就去别的地方看看。",
+      "pinyin": [
+       "",
+       "",
+       "zhè",
+       "jiàn",
+       "yī",
+       "fu",
+       "yǒu",
+       "diǎnr",
+       "",
+       "guì",
+       "",
+       "",
+       "",
+       "rú",
+       "guǒ",
+       "nǐ",
+       "bù",
+       "xǐ",
+       "huan",
+       "",
+       "wǒ",
+       "men",
+       "jiù",
+       "qù",
+       "bié",
+       "de",
+       "dì",
+       "fang",
+       "kàn",
+       "kan",
+       ""
+      ],
+      "ghiChuBienDieu": "有 đọc thành thanh 2 khi đứng trước thanh 3 (点). 果 đọc thành thanh 2 khi đứng trước thanh 3 (你).",
+      "viet": "A: Cái áo này hơi đắt. B: Nếu cậu không thích thì mình đi chỗ khác xem."
+     }
+    }
+   ]
+  },
+  {
+   "ten": {
+    "trung": "固定短语“越来越”",
+    "viet": "Cụm cố định 越来越: càng ngày càng …"
+   },
+   "mau": "越来越 + tính từ / động từ tâm lý",
+   "giaiThich": "Diễn tả mức độ thay đổi dần theo thời gian, giống \"càng ngày càng …\", \"ngày càng …\" trong tiếng Việt. Sau 越来越 là tính từ (多, 冷, 好…) hoặc động từ chỉ tâm lý (喜欢, 想…). KHÔNG thêm phó từ chỉ mức độ như 很, 非常, 太 vào trước từ đó: nói 越来越多, không nói 越来越很多.",
+   "viDu": [
+    {
+     "trung": "车站里的人越来越多了。",
+     "pinyin": [
+      "chē",
+      "zhàn",
+      "li",
+      "de",
+      "rén",
+      "yuè",
+      "lái",
+      "yuè",
+      "duō",
+      "le",
+      ""
+     ],
+     "viet": "Người trong ga càng lúc càng đông."
+    },
+    {
+     "trung": "天气越来越冷了。",
+     "pinyin": [
+      "tiān",
+      "qì",
+      "yuè",
+      "lái",
+      "yuè",
+      "lěng",
+      "le",
+      ""
+     ],
+     "viet": "Trời càng ngày càng lạnh."
+    },
+    {
+     "trung": "我越来越喜欢坐高铁了。",
+     "pinyin": [
+      "wǒ",
+      "yuè",
+      "lái",
+      "yuè",
+      "xǐ",
+      "huan",
+      "zuò",
+      "gāo",
+      "tiě",
+      "le",
+      ""
+     ],
+     "viet": "Tôi càng ngày càng thích đi tàu cao tốc."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "A：你最近怎么样？B：我每天跑步，身体___。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "zuì",
+       "jìn",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "wǒ",
+       "měi",
+       "tiān",
+       "pǎo",
+       "bù",
+       "",
+       "shēn",
+       "tǐ",
+       "",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (每)."
+     },
+     "goiY": "Sức khoẻ tốt dần",
+     "mau": {
+      "trung": "A：你最近怎么样？B：我每天跑步，身体越来越好了。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "zuì",
+       "jìn",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "wǒ",
+       "měi",
+       "tiān",
+       "pǎo",
+       "bù",
+       "",
+       "shēn",
+       "tǐ",
+       "yuè",
+       "lái",
+       "yuè",
+       "hǎo",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (每).",
+      "viet": "A: Dạo này bạn thế nào? B: Ngày nào mình cũng chạy bộ, sức khoẻ càng ngày càng tốt."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：你觉得这个城市怎么样？B：刚来的时候不太喜欢，现在___。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "jué",
+       "de",
+       "zhè",
+       "ge",
+       "chéng",
+       "shì",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "gāng",
+       "lái",
+       "de",
+       "shí",
+       "hou",
+       "bù",
+       "tài",
+       "xǐ",
+       "huan",
+       "",
+       "xiàn",
+       "zài",
+       "",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (太)."
+     },
+     "goiY": "Dần dần thích",
+     "mau": {
+      "trung": "A：你觉得这个城市怎么样？B：刚来的时候不太喜欢，现在越来越喜欢了。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "jué",
+       "de",
+       "zhè",
+       "ge",
+       "chéng",
+       "shì",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "gāng",
+       "lái",
+       "de",
+       "shí",
+       "hou",
+       "bù",
+       "tài",
+       "xǐ",
+       "huan",
+       "",
+       "xiàn",
+       "zài",
+       "yuè",
+       "lái",
+       "yuè",
+       "xǐ",
+       "huan",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (太).",
+      "viet": "A: Bạn thấy thành phố này thế nào? B: Lúc mới đến không thích lắm, giờ thì càng ngày càng thích."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：外面雨大吗？B：雨___，你别出去了。",
+      "pinyin": [
+       "",
+       "",
+       "wài",
+       "miàn",
+       "yǔ",
+       "dà",
+       "ma",
+       "",
+       "",
+       "",
+       "yǔ",
+       "",
+       "",
+       "",
+       "",
+       "nǐ",
+       "bié",
+       "chū",
+       "qù",
+       "le",
+       ""
+      ]
+     },
+     "goiY": "Mưa to dần",
+     "mau": {
+      "trung": "A：外面雨大吗？B：雨越来越大了，你别出去了。",
+      "pinyin": [
+       "",
+       "",
+       "wài",
+       "miàn",
+       "yǔ",
+       "dà",
+       "ma",
+       "",
+       "",
+       "",
+       "yǔ",
+       "yuè",
+       "lái",
+       "yuè",
+       "dà",
+       "le",
+       "",
+       "nǐ",
+       "bié",
+       "chū",
+       "qù",
+       "le",
+       ""
+      ],
+      "viet": "A: Ngoài trời mưa to không? B: Mưa càng lúc càng to, bạn đừng ra ngoài nữa."
+     }
+    }
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [
+      {
+       "trung": "打算",
+       "pinyin": [
+        "dǎ",
+        "suàn"
+       ]
+      },
+      {
+       "trung": "小心",
+       "pinyin": [
+        "xiǎo",
+        "xīn"
+       ]
+      },
+      {
+       "trung": "迟到",
+       "pinyin": [
+        "chí",
+        "dào"
+       ]
+      },
+      {
+       "trung": "以前",
+       "pinyin": [
+        "yǐ",
+        "qián"
+       ]
+      },
+      {
+       "trung": "选择",
+       "pinyin": [
+        "xuǎn",
+        "zé"
+       ]
+      }
+     ],
+     "cau": [
+      {
+       "trung": "明天早上八点上课，你别___。",
+       "pinyin": [
+        "míng",
+        "tiān",
+        "zǎo",
+        "shang",
+        "bā",
+        "diǎn",
+        "shàng",
+        "kè",
+        "",
+        "nǐ",
+        "bié",
+        "",
+        "",
+        "",
+        ""
+       ],
+       "dapAn": "迟到",
+       "viet": "Tám giờ sáng mai vào học, em đừng đến muộn."
+      },
+      {
+       "trung": "放假你___去哪儿玩？",
+       "pinyin": [
+        "fàng",
+        "jià",
+        "nǐ",
+        "",
+        "",
+        "",
+        "qù",
+        "nǎr",
+        "",
+        "wán",
+        ""
+       ],
+       "dapAn": "打算",
+       "viet": "Được nghỉ bạn định đi đâu chơi?"
+      },
+      {
+       "trung": "菜单上的菜太多了，我不知道该___哪个。",
+       "pinyin": [
+        "cài",
+        "dān",
+        "shang",
+        "de",
+        "cài",
+        "tài",
+        "duō",
+        "le",
+        "",
+        "wǒ",
+        "bù",
+        "zhī",
+        "dào",
+        "gāi",
+        "",
+        "",
+        "",
+        "nǎ",
+        "ge",
+        ""
+       ],
+       "dapAn": "选择",
+       "viet": "Thực đơn nhiều món quá, tôi không biết nên chọn món nào."
+      },
+      {
+       "trung": "下雨了，路上车多，你开车___点儿。",
+       "pinyin": [
+        "xià",
+        "yǔ",
+        "le",
+        "",
+        "lù",
+        "shang",
+        "chē",
+        "duō",
+        "",
+        "nǐ",
+        "kāi",
+        "chē",
+        "",
+        "",
+        "",
+        "diǎnr",
+        "",
+        ""
+       ],
+       "dapAn": "小心",
+       "viet": "Trời mưa rồi, đường đông xe, anh lái xe cẩn thận nhé."
+      },
+      {
+       "trung": "我___没坐过高铁，这是第一次。",
+       "pinyin": [
+        "wǒ",
+        "",
+        "",
+        "",
+        "méi",
+        "zuò",
+        "guo",
+        "gāo",
+        "tiě",
+        "",
+        "zhè",
+        "shì",
+        "dì",
+        "yī",
+        "cì",
+        ""
+       ],
+       "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (次).",
+       "dapAn": "以前",
+       "viet": "Trước đây tôi chưa đi tàu cao tốc bao giờ, đây là lần đầu tiên."
+      }
+     ]
+    },
+    {
+     "tu": [
+      {
+       "trung": "检查",
+       "pinyin": [
+        "jiǎn",
+        "chá"
+       ]
+      },
+      {
+       "trung": "安静",
+       "pinyin": [
+        "ān",
+        "jìng"
+       ]
+      },
+      {
+       "trung": "必须",
+       "pinyin": [
+        "bì",
+        "xū"
+       ]
+      },
+      {
+       "trung": "后来",
+       "pinyin": [
+        "hòu",
+        "lái"
+       ]
+      },
+      {
+       "trung": "分开",
+       "pinyin": [
+        "fēn",
+        "kāi"
+       ]
+      }
+     ],
+     "cau": [
+      {
+       "trung": "图书馆里很___，大家都在看书。",
+       "pinyin": [
+        "tú",
+        "shū",
+        "guǎn",
+        "li",
+        "hěn",
+        "",
+        "",
+        "",
+        "",
+        "dà",
+        "jiā",
+        "dōu",
+        "zài",
+        "kàn",
+        "shū",
+        ""
+       ],
+       "dapAn": "安静",
+       "viet": "Trong thư viện rất yên tĩnh, mọi người đều đang đọc sách."
+      },
+      {
+       "trung": "作业写完了，你再___一下有没有错的地方。",
+       "pinyin": [
+        "zuò",
+        "yè",
+        "xiě",
+        "wán",
+        "le",
+        "",
+        "nǐ",
+        "zài",
+        "",
+        "",
+        "",
+        "yī",
+        "xià",
+        "yǒu",
+        "méi",
+        "yǒu",
+        "cuò",
+        "de",
+        "dì",
+        "fang",
+        ""
+       ],
+       "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (下).",
+       "dapAn": "检查",
+       "viet": "Làm xong bài tập rồi, em kiểm tra lại xem có chỗ nào sai không."
+      },
+      {
+       "trung": "我们刚认识的时候不太说话，___成了好朋友。",
+       "pinyin": [
+        "wǒ",
+        "men",
+        "gāng",
+        "rèn",
+        "shi",
+        "de",
+        "shí",
+        "hou",
+        "bù",
+        "tài",
+        "shuō",
+        "huà",
+        "",
+        "",
+        "",
+        "",
+        "chéng",
+        "le",
+        "hǎo",
+        "péng",
+        "you",
+        ""
+       ],
+       "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (太).",
+       "dapAn": "后来",
+       "viet": "Lúc mới quen chúng tôi ít nói chuyện, về sau thì thành bạn thân."
+      },
+      {
+       "trung": "坐飞机___带护照。",
+       "pinyin": [
+        "zuò",
+        "fēi",
+        "jī",
+        "",
+        "",
+        "",
+        "dài",
+        "hù",
+        "zhào",
+        ""
+       ],
+       "dapAn": "必须",
+       "viet": "Đi máy bay bắt buộc phải mang hộ chiếu."
+      },
+      {
+       "trung": "放学后，我们在学校门口___，他往东走，我往西走。",
+       "pinyin": [
+        "fàng",
+        "xué",
+        "hòu",
+        "",
+        "wǒ",
+        "men",
+        "zài",
+        "xué",
+        "xiào",
+        "mén",
+        "kǒu",
+        "",
+        "",
+        "",
+        "",
+        "tā",
+        "wǎng",
+        "dōng",
+        "zǒu",
+        "",
+        "wǒ",
+        "wǎng",
+        "xī",
+        "zǒu",
+        ""
+       ],
+       "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (往).",
+       "dapAn": "分开",
+       "viet": "Tan học, chúng tôi chia tay ở cổng trường, cậu ấy đi về phía đông, tôi đi về phía tây."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Chọn câu trả lời thích hợp (A–E)",
+   "chung": [
+    {
+     "trung": "别急，还有半个小时呢。",
+     "pinyin": [
+      "bié",
+      "jí",
+      "",
+      "hái",
+      "yǒu",
+      "bàn",
+      "ge",
+      "xiǎo",
+      "shí",
+      "ne",
+      ""
+     ]
+    },
+    {
+     "trung": "不用，刷护照就能进站。",
+     "pinyin": [
+      "bù",
+      "yòng",
+      "",
+      "shuā",
+      "hù",
+      "zhào",
+      "jiù",
+      "néng",
+      "jìn",
+      "zhàn",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (用)."
+    },
+    {
+     "trung": "在二层，我们坐电梯上去吧。",
+     "pinyin": [
+      "zài",
+      "èr",
+      "céng",
+      "",
+      "wǒ",
+      "men",
+      "zuò",
+      "diàn",
+      "tī",
+      "shàng",
+      "qù",
+      "ba",
+      ""
+     ]
+    },
+    {
+     "trung": "我打算坐高铁去，又快又舒服。",
+     "pinyin": [
+      "wǒ",
+      "dǎ",
+      "suàn",
+      "zuò",
+      "gāo",
+      "tiě",
+      "qù",
+      "",
+      "yòu",
+      "kuài",
+      "yòu",
+      "shū",
+      "fu",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (打)."
+    },
+    {
+     "trung": "有，你先用我的吧。",
+     "pinyin": [
+      "yǒu",
+      "",
+      "nǐ",
+      "xiān",
+      "yòng",
+      "wǒ",
+      "de",
+      "ba",
+      ""
+     ]
+    }
+   ],
+   "cau": [
+    {
+     "hoi": {
+      "trung": "下个月你怎么去上海？",
+      "pinyin": [
+       "xià",
+       "ge",
+       "yuè",
+       "nǐ",
+       "zěn",
+       "me",
+       "qù",
+       "Shàng",
+       "hǎi",
+       ""
+      ],
+      "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (怎)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "D",
+     "viet": "Tháng sau bạn đi Thượng Hải bằng gì? — Mình định đi tàu cao tốc, vừa nhanh vừa thoải mái."
+    },
+    {
+     "hoi": {
+      "trung": "进站要拿票吗？",
+      "pinyin": [
+       "jìn",
+       "zhàn",
+       "yào",
+       "ná",
+       "piào",
+       "ma",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "B",
+     "viet": "Vào ga có phải cầm vé không? — Không cần, quẹt hộ chiếu là vào ga được."
+    },
+    {
+     "hoi": {
+      "trung": "检票口在哪儿？",
+      "pinyin": [
+       "jiǎn",
+       "piào",
+       "kǒu",
+       "zài",
+       "nǎr",
+       "",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "C",
+     "viet": "Cửa soát vé ở đâu? — Ở tầng hai, mình đi thang máy lên nhé."
+    },
+    {
+     "hoi": {
+      "trung": "我的手机没电了，你有充电宝吗？",
+      "pinyin": [
+       "wǒ",
+       "de",
+       "shǒu",
+       "jī",
+       "méi",
+       "diàn",
+       "le",
+       "",
+       "nǐ",
+       "yǒu",
+       "chōng",
+       "diàn",
+       "bǎo",
+       "ma",
+       ""
+      ],
+      "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (有)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "E",
+     "viet": "Điện thoại mình hết pin rồi, cậu có sạc dự phòng không? — Có, cậu dùng của mình trước đi."
+    },
+    {
+     "hoi": {
+      "trung": "都九点了，我们会不会迟到？",
+      "pinyin": [
+       "dōu",
+       "jiǔ",
+       "diǎn",
+       "le",
+       "",
+       "wǒ",
+       "men",
+       "huì",
+       "bù",
+       "huì",
+       "chí",
+       "dào",
+       ""
+      ],
+      "ghiChuBienDieu": "不 trong 会不会 đọc nhẹ (thanh nhẹ). 九 đọc thành thanh 2 khi đứng trước thanh 3 (点)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "A",
+     "viet": "Chín giờ rồi, liệu chúng ta có muộn không? — Đừng vội, vẫn còn nửa tiếng nữa mà."
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc đoạn văn, chọn đáp án đúng",
+   "cau": [
+    {
+     "hoi": {
+      "trung": "李文以前常常坐飞机去上海。后来他发现坐高铁也很方便，高铁站离他家很近，车上也很安静。★李文现在喜欢怎么去上海？",
+      "pinyin": [
+       "Lǐ",
+       "Wén",
+       "yǐ",
+       "qián",
+       "cháng",
+       "cháng",
+       "zuò",
+       "fēi",
+       "jī",
+       "qù",
+       "Shàng",
+       "hǎi",
+       "",
+       "hòu",
+       "lái",
+       "tā",
+       "fā",
+       "xiàn",
+       "zuò",
+       "gāo",
+       "tiě",
+       "yě",
+       "hěn",
+       "fāng",
+       "biàn",
+       "",
+       "gāo",
+       "tiě",
+       "zhàn",
+       "lí",
+       "tā",
+       "jiā",
+       "hěn",
+       "jìn",
+       "",
+       "chē",
+       "shang",
+       "yě",
+       "hěn",
+       "ān",
+       "jìng",
+       "",
+       "",
+       "Lǐ",
+       "Wén",
+       "xiàn",
+       "zài",
+       "xǐ",
+       "huan",
+       "zěn",
+       "me",
+       "qù",
+       "Shàng",
+       "hǎi",
+       ""
+      ],
+      "ghiChuBienDieu": "铁也很: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu. 也 đọc thành thanh 2 khi đứng trước thanh 3 (很)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "坐飞机",
+       "pinyin": [
+        "zuò",
+        "fēi",
+        "jī"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "坐高铁",
+       "pinyin": [
+        "zuò",
+        "gāo",
+        "tiě"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "开车",
+       "pinyin": [
+        "kāi",
+        "chē"
+       ]
+      }
+     ],
+     "dapAn": "B",
+     "viet": "Trước đây Lý Văn hay đi máy bay đến Thượng Hải. Sau đó cậu ấy thấy đi tàu cao tốc cũng rất tiện, ga tàu gần nhà, trên tàu lại yên tĩnh. ★ Bây giờ Lý Văn thích đi Thượng Hải bằng gì?"
+    },
+    {
+     "hoi": {
+      "trung": "今天早上我八点才起床，路上车又多，到学校的时候已经九点半了。老师让我以后早点儿出门。★他今天怎么了？",
+      "pinyin": [
+       "jīn",
+       "tiān",
+       "zǎo",
+       "shang",
+       "wǒ",
+       "bā",
+       "diǎn",
+       "cái",
+       "qǐ",
+       "chuáng",
+       "",
+       "lù",
+       "shang",
+       "chē",
+       "yòu",
+       "duō",
+       "",
+       "dào",
+       "xué",
+       "xiào",
+       "de",
+       "shí",
+       "hou",
+       "yǐ",
+       "jīng",
+       "jiǔ",
+       "diǎn",
+       "bàn",
+       "le",
+       "",
+       "lǎo",
+       "shī",
+       "ràng",
+       "wǒ",
+       "yǐ",
+       "hòu",
+       "zǎo",
+       "diǎnr",
+       "",
+       "chū",
+       "mén",
+       "",
+       "",
+       "tā",
+       "jīn",
+       "tiān",
+       "zěn",
+       "me",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "九 đọc thành thanh 2 khi đứng trước thanh 3 (点). 我 đọc thành thanh 2 khi đứng trước thanh 3 (以). 早 đọc thành thanh 2 khi đứng trước thanh 3 (点)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "迟到了",
+       "pinyin": [
+        "chí",
+        "dào",
+        "le"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "生病了",
+       "pinyin": [
+        "shēng",
+        "bìng",
+        "le"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "没去学校",
+       "pinyin": [
+        "méi",
+        "qù",
+        "xué",
+        "xiào"
+       ]
+      }
+     ],
+     "dapAn": "A",
+     "viet": "Sáng nay tám giờ tôi mới dậy, đường lại đông xe, lúc đến trường đã chín rưỡi rồi. Thầy giáo bảo sau này tôi ra khỏi nhà sớm một chút. ★ Hôm nay cậu ấy làm sao?"
+    },
+    {
+     "hoi": {
+      "trung": "坐高铁的时候，耳机、充电宝这些常用的东西，你最好放在身边的小包里，用的时候就不用站起来找了。★常用的东西最好放在哪儿？",
+      "pinyin": [
+       "zuò",
+       "gāo",
+       "tiě",
+       "de",
+       "shí",
+       "hou",
+       "",
+       "ěr",
+       "jī",
+       "",
+       "chōng",
+       "diàn",
+       "bǎo",
+       "zhè",
+       "xiē",
+       "cháng",
+       "yòng",
+       "de",
+       "dōng",
+       "xi",
+       "",
+       "nǐ",
+       "zuì",
+       "hǎo",
+       "fàng",
+       "zài",
+       "shēn",
+       "biān",
+       "de",
+       "xiǎo",
+       "bāo",
+       "li",
+       "",
+       "yòng",
+       "de",
+       "shí",
+       "hou",
+       "jiù",
+       "bù",
+       "yòng",
+       "zhàn",
+       "qǐ",
+       "lái",
+       "zhǎo",
+       "le",
+       "",
+       "",
+       "cháng",
+       "yòng",
+       "de",
+       "dōng",
+       "xi",
+       "zuì",
+       "hǎo",
+       "fàng",
+       "zài",
+       "nǎr",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (用)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "家里",
+       "pinyin": [
+        "jiā",
+        "li"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "服务员那儿",
+       "pinyin": [
+        "fú",
+        "wù",
+        "yuán",
+        "nàr",
+        ""
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "身边的小包里",
+       "pinyin": [
+        "shēn",
+        "biān",
+        "de",
+        "xiǎo",
+        "bāo",
+        "li"
+       ]
+      }
+     ],
+     "dapAn": "C",
+     "viet": "Khi đi tàu cao tốc, những thứ hay dùng như tai nghe, sạc dự phòng tốt nhất bạn nên để trong túi nhỏ bên mình, lúc cần dùng thì không phải đứng dậy tìm. ★ Đồ hay dùng tốt nhất nên để ở đâu?"
+    },
+    {
+     "hoi": {
+      "trung": "如果你在高铁上饿了，不用下车买东西，用手机就能点外卖，服务员会给你送过来。★在高铁上饿了，可以怎么做？",
+      "pinyin": [
+       "rú",
+       "guǒ",
+       "nǐ",
+       "zài",
+       "gāo",
+       "tiě",
+       "shang",
+       "è",
+       "le",
+       "",
+       "bù",
+       "yòng",
+       "xià",
+       "chē",
+       "mǎi",
+       "dōng",
+       "xi",
+       "",
+       "yòng",
+       "shǒu",
+       "jī",
+       "jiù",
+       "néng",
+       "diǎn",
+       "wài",
+       "mài",
+       "",
+       "fú",
+       "wù",
+       "yuán",
+       "huì",
+       "gěi",
+       "nǐ",
+       "sòng",
+       "guò",
+       "lái",
+       "",
+       "",
+       "zài",
+       "gāo",
+       "tiě",
+       "shang",
+       "è",
+       "le",
+       "",
+       "kě",
+       "yǐ",
+       "zěn",
+       "me",
+       "zuò",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (用). 果 đọc thành thanh 2 khi đứng trước thanh 3 (你). 给 đọc thành thanh 2 khi đứng trước thanh 3 (你). 可以怎: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "下车去买",
+       "pinyin": [
+        "xià",
+        "chē",
+        "qù",
+        "mǎi"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "用手机点外卖",
+       "pinyin": [
+        "yòng",
+        "shǒu",
+        "jī",
+        "diǎn",
+        "wài",
+        "mài"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "到站以后再吃",
+       "pinyin": [
+        "dào",
+        "zhàn",
+        "yǐ",
+        "hòu",
+        "zài",
+        "chī"
+       ]
+      }
+     ],
+     "dapAn": "B",
+     "viet": "Nếu bạn đói trên tàu cao tốc thì không cần xuống tàu mua đồ, dùng điện thoại là gọi được đồ ăn, nhân viên sẽ mang đến cho bạn. ★ Đói trên tàu cao tốc thì có thể làm gì?"
+    },
+    {
+     "hoi": {
+      "trung": "我家旁边新开了一个地铁站。以前我坐公交车上班要一个小时，现在坐地铁只要二十分钟。★他现在怎么去上班？",
+      "pinyin": [
+       "wǒ",
+       "jiā",
+       "páng",
+       "biān",
+       "xīn",
+       "kāi",
+       "le",
+       "yī",
+       "ge",
+       "dì",
+       "tiě",
+       "zhàn",
+       "",
+       "yǐ",
+       "qián",
+       "wǒ",
+       "zuò",
+       "gōng",
+       "jiāo",
+       "chē",
+       "shàng",
+       "bān",
+       "yào",
+       "yī",
+       "ge",
+       "xiǎo",
+       "shí",
+       "",
+       "xiàn",
+       "zài",
+       "zuò",
+       "dì",
+       "tiě",
+       "zhǐ",
+       "yào",
+       "èr",
+       "shí",
+       "fēn",
+       "zhōng",
+       "",
+       "",
+       "tā",
+       "xiàn",
+       "zài",
+       "zěn",
+       "me",
+       "qù",
+       "shàng",
+       "bān",
+       ""
+      ],
+      "ghiChuBienDieu": "铁 đọc thành thanh 2 khi đứng trước thanh 3 (只)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "坐公交车",
+       "pinyin": [
+        "zuò",
+        "gōng",
+        "jiāo",
+        "chē"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "坐地铁",
+       "pinyin": [
+        "zuò",
+        "dì",
+        "tiě"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "开车",
+       "pinyin": [
+        "kāi",
+        "chē"
+       ]
+      }
+     ],
+     "dapAn": "B",
+     "viet": "Cạnh nhà tôi mới mở một ga tàu điện ngầm. Trước đây tôi đi xe buýt đi làm mất một tiếng, bây giờ đi tàu điện ngầm chỉ mất hai mươi phút. ★ Bây giờ anh ấy đi làm bằng gì?"
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    {
+     "hoi": {
+      "trung": "李文和白家月打算怎么去上海？",
+      "pinyin": [
+       "Lǐ",
+       "Wén",
+       "hé",
+       "Bái",
+       "Jiā",
+       "yuè",
+       "dǎ",
+       "suàn",
+       "zěn",
+       "me",
+       "qù",
+       "Shàng",
+       "hǎi",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "他们打算坐高铁去上海。",
+      "pinyin": [
+       "tā",
+       "men",
+       "dǎ",
+       "suàn",
+       "zuò",
+       "gāo",
+       "tiě",
+       "qù",
+       "Shàng",
+       "hǎi",
+       ""
+      ],
+      "viet": "Họ định đi tàu cao tốc đến Thượng Hải."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "刘明为什么不太坐地铁了？",
+      "pinyin": [
+       "Liú",
+       "Míng",
+       "wèi",
+       "shén",
+       "me",
+       "bù",
+       "tài",
+       "zuò",
+       "dì",
+       "tiě",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (太)."
+     },
+     "mau": {
+      "trung": "因为他后来买了车。",
+      "pinyin": [
+       "yīn",
+       "wèi",
+       "tā",
+       "hòu",
+       "lái",
+       "mǎi",
+       "le",
+       "chē",
+       ""
+      ],
+      "viet": "Vì sau này anh ấy mua xe rồi."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "检票的时候，要拿票吗？",
+      "pinyin": [
+       "jiǎn",
+       "piào",
+       "de",
+       "shí",
+       "hou",
+       "",
+       "yào",
+       "ná",
+       "piào",
+       "ma",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "不用拿票，刷护照就行。",
+      "pinyin": [
+       "bù",
+       "yòng",
+       "ná",
+       "piào",
+       "",
+       "shuā",
+       "hù",
+       "zhào",
+       "jiù",
+       "xíng",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (用).",
+      "viet": "Không cần cầm vé, quẹt hộ chiếu là được."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "李文的小包里有什么？",
+      "pinyin": [
+       "Lǐ",
+       "Wén",
+       "de",
+       "xiǎo",
+       "bāo",
+       "li",
+       "yǒu",
+       "shén",
+       "me",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "有手机、耳机和充电宝。",
+      "pinyin": [
+       "yǒu",
+       "shǒu",
+       "jī",
+       "",
+       "ěr",
+       "jī",
+       "hé",
+       "chōng",
+       "diàn",
+       "bǎo",
+       ""
+      ],
+      "ghiChuBienDieu": "有 đọc thành thanh 2 khi đứng trước thanh 3 (手).",
+      "viet": "Có điện thoại, tai nghe và sạc dự phòng."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "白家月在高铁上吃了什么？",
+      "pinyin": [
+       "Bái",
+       "Jiā",
+       "yuè",
+       "zài",
+       "gāo",
+       "tiě",
+       "shang",
+       "chī",
+       "le",
+       "shén",
+       "me",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "她吃了饺子，还喝了一杯茶。",
+      "pinyin": [
+       "tā",
+       "chī",
+       "le",
+       "jiǎo",
+       "zi",
+       "",
+       "hái",
+       "hē",
+       "le",
+       "yī",
+       "bēi",
+       "chá",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (杯).",
+      "viet": "Cô ấy ăn sủi cảo, còn uống một cốc trà."
+     }
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ cho sẵn đặt câu",
+   "cau": [
+    {
+     "hoi": {
+      "trung": "用“打算”说一说你放假想做什么。",
+      "pinyin": [
+       "yòng",
+       "",
+       "dǎ",
+       "suàn",
+       "",
+       "shuō",
+       "yī",
+       "shuō",
+       "nǐ",
+       "fàng",
+       "jià",
+       "xiǎng",
+       "zuò",
+       "shén",
+       "me",
+       ""
+      ],
+      "ghiChuBienDieu": "一 trong 说一说 đọc nhẹ (thanh nhẹ)."
+     },
+     "mau": {
+      "trung": "放假我打算跟家人去海边玩几天。",
+      "pinyin": [
+       "fàng",
+       "jià",
+       "wǒ",
+       "dǎ",
+       "suàn",
+       "gēn",
+       "jiā",
+       "rén",
+       "qù",
+       "hǎi",
+       "biān",
+       "wán",
+       "jǐ",
+       "tiān",
+       ""
+      ],
+      "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (打).",
+      "viet": "Kỳ nghỉ tôi định đi biển chơi vài ngày với gia đình."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "用“如果……，就……”说一句话。",
+      "pinyin": [
+       "yòng",
+       "",
+       "rú",
+       "guǒ",
+       "",
+       "",
+       "",
+       "jiù",
+       "",
+       "",
+       "",
+       "shuō",
+       "yī",
+       "jù",
+       "huà",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (句)."
+     },
+     "mau": {
+      "trung": "如果明天天气好，我们就去公园跑步。",
+      "pinyin": [
+       "rú",
+       "guǒ",
+       "míng",
+       "tiān",
+       "tiān",
+       "qì",
+       "hǎo",
+       "",
+       "wǒ",
+       "men",
+       "jiù",
+       "qù",
+       "gōng",
+       "yuán",
+       "pǎo",
+       "bù",
+       ""
+      ],
+      "viet": "Nếu mai trời đẹp thì chúng ta đi công viên chạy bộ."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "用“越来越”说一说你学中文的情况。",
+      "pinyin": [
+       "yòng",
+       "",
+       "yuè",
+       "lái",
+       "yuè",
+       "",
+       "shuō",
+       "yī",
+       "shuō",
+       "nǐ",
+       "xué",
+       "Zhōng",
+       "wén",
+       "de",
+       "qíng",
+       "kuàng",
+       ""
+      ],
+      "ghiChuBienDieu": "一 trong 说一说 đọc nhẹ (thanh nhẹ)."
+     },
+     "mau": {
+      "trung": "我学了一年中文，现在说得越来越好了。",
+      "pinyin": [
+       "wǒ",
+       "xué",
+       "le",
+       "yī",
+       "nián",
+       "Zhōng",
+       "wén",
+       "",
+       "xiàn",
+       "zài",
+       "shuō",
+       "de",
+       "yuè",
+       "lái",
+       "yuè",
+       "hǎo",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (年).",
+      "viet": "Tôi học tiếng Trung một năm rồi, bây giờ nói càng ngày càng tốt."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "用“该……了”说一句话。",
+      "pinyin": [
+       "yòng",
+       "",
+       "gāi",
+       "",
+       "",
+       "le",
+       "",
+       "shuō",
+       "yī",
+       "jù",
+       "huà",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (句)."
+     },
+     "mau": {
+      "trung": "已经十一点了，我该睡觉了。",
+      "pinyin": [
+       "yǐ",
+       "jīng",
+       "shí",
+       "yī",
+       "diǎn",
+       "le",
+       "",
+       "wǒ",
+       "gāi",
+       "shuì",
+       "jiào",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (点).",
+      "viet": "Đã mười một giờ rồi, tôi phải đi ngủ thôi."
+     }
+    }
+   ]
+  }
+ ],
+ "vanDung": {
+  "tieuDe": "Đóng vai: hỏi đường ra ga tàu cao tốc",
+  "viDu": [
+   {
+    "trung": "你好，请问去高铁站怎么走？",
+    "pinyin": [
+     "nǐ",
+     "hǎo",
+     "",
+     "qǐng",
+     "wèn",
+     "qù",
+     "gāo",
+     "tiě",
+     "zhàn",
+     "zěn",
+     "me",
+     "zǒu",
+     ""
+    ],
+    "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (好).",
+    "nguoi": "A",
+    "viet": "Chào anh, xin hỏi đi ga tàu cao tốc thế nào ạ?"
+   },
+   {
+    "trung": "往前走，过了第二个路口就到了。",
+    "pinyin": [
+     "wǎng",
+     "qián",
+     "zǒu",
+     "",
+     "guò",
+     "le",
+     "dì",
+     "èr",
+     "ge",
+     "lù",
+     "kǒu",
+     "jiù",
+     "dào",
+     "le",
+     ""
+    ],
+    "nguoi": "B",
+    "viet": "Đi thẳng, qua ngã tư thứ hai là đến."
+   },
+   {
+    "trung": "走路要多长时间？",
+    "pinyin": [
+     "zǒu",
+     "lù",
+     "yào",
+     "duō",
+     "cháng",
+     "shí",
+     "jiān",
+     ""
+    ],
+    "nguoi": "A",
+    "viet": "Đi bộ mất bao lâu ạ?"
+   },
+   {
+    "trung": "二十分钟左右。如果你急，就打车去吧。",
+    "pinyin": [
+     "èr",
+     "shí",
+     "fēn",
+     "zhōng",
+     "zuǒ",
+     "yòu",
+     "",
+     "rú",
+     "guǒ",
+     "nǐ",
+     "jí",
+     "",
+     "jiù",
+     "dǎ",
+     "chē",
+     "qù",
+     "ba",
+     ""
+    ],
+    "ghiChuBienDieu": "果 đọc thành thanh 2 khi đứng trước thanh 3 (你).",
+    "nguoi": "B",
+    "viet": "Khoảng hai mươi phút. Nếu cậu vội thì đi taxi đi."
+   },
+   {
+    "trung": "我的高铁还有一个小时才开。",
+    "pinyin": [
+     "wǒ",
+     "de",
+     "gāo",
+     "tiě",
+     "hái",
+     "yǒu",
+     "yī",
+     "ge",
+     "xiǎo",
+     "shí",
+     "cái",
+     "kāi",
+     ""
+    ],
+    "nguoi": "A",
+    "viet": "Còn một tiếng nữa tàu của em mới chạy."
+   },
+   {
+    "trung": "那你不用急，走路去也不会迟到。",
+    "pinyin": [
+     "nà",
+     "nǐ",
+     "bù",
+     "yòng",
+     "jí",
+     "",
+     "zǒu",
+     "lù",
+     "qù",
+     "yě",
+     "bù",
+     "huì",
+     "chí",
+     "dào",
+     ""
+    ],
+    "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (用). 不 đọc thành bú vì đứng trước thanh 4 (会).",
+    "nguoi": "B",
+    "viet": "Vậy thì không cần vội, đi bộ cũng không bị muộn đâu."
+   },
+   {
+    "trung": "好的，谢谢您！",
+    "pinyin": [
+     "hǎo",
+     "de",
+     "",
+     "xiè",
+     "xie",
+     "nín",
+     ""
+    ],
+    "nguoi": "A",
+    "viet": "Vâng, cảm ơn anh!"
+   },
+   {
+    "trung": "不客气，路上小心！",
+    "pinyin": [
+     "bù",
+     "kè",
+     "qi",
+     "",
+     "lù",
+     "shang",
+     "xiǎo",
+     "xīn",
+     ""
+    ],
+    "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (客).",
+    "nguoi": "B",
+    "viet": "Không có gì, đi đường cẩn thận nhé!"
+   }
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": {
+   "trung": "中国的高铁",
+   "viet": "Tàu cao tốc Trung Quốc"
+  },
+  "noiDung": "Trung Quốc có mạng lưới đường sắt cao tốc (高铁) dài nhất thế giới, nối Bắc Kinh với Thượng Hải và nhiều thành phố lớn khác. Số hiệu tàu cao tốc thường bắt đầu bằng chữ G, tàu chạy chậm hơn một chút thì bắt đầu bằng chữ D. Vé tàu mua theo tên thật, thường mua trên trang web hoặc ứng dụng chính thức của đường sắt Trung Quốc là 12306; người nước ngoài mua vé bằng hộ chiếu. Vào ga phải qua kiểm tra an ninh rồi mới đến cửa soát vé (检票口).",
+  "cau": [
+   {
+    "trung": "高铁",
+    "pinyin": [
+     "gāo",
+     "tiě"
+    ]
+   },
+   {
+    "trung": "检票口",
+    "pinyin": [
+     "jiǎn",
+     "piào",
+     "kǒu"
+    ]
+   }
+  ]
+ },
+ "chuHanSach": {
+  "hinhGan": [
+   {
+    "chu": [
+     {
+      "trung": "心",
+      "pinyin": [
+       "xīn"
+      ],
+      "viet": "tim, lòng"
+     },
+     {
+      "trung": "必",
+      "pinyin": [
+       "bì"
+      ],
+      "viet": "ắt, nhất định"
+     }
+    ],
+    "phanBiet": "心 có 4 nét. 必 có 5 nét: trông giống 心 nhưng có thêm một nét phẩy chéo cắt ngang qua giữa chữ. Mẹo nhớ: 必须 là \"nhất định phải\", như một nét gạch dứt khoát vạch qua chữ 心.",
+    "viDu": [
+     {
+      "trung": "小心",
+      "pinyin": [
+       "xiǎo",
+       "xīn"
+      ],
+      "viet": "cẩn thận"
+     },
+     {
+      "trung": "开心",
+      "pinyin": [
+       "kāi",
+       "xīn"
+      ],
+      "viet": "vui vẻ"
+     },
+     {
+      "trung": "必须",
+      "pinyin": [
+       "bì",
+       "xū"
+      ],
+      "viet": "nhất định phải"
+     },
+     {
+      "trung": "过马路要小心，必须等红绿灯。",
+      "pinyin": [
+       "guò",
+       "mǎ",
+       "lù",
+       "yào",
+       "xiǎo",
+       "xīn",
+       "",
+       "bì",
+       "xū",
+       "děng",
+       "hóng",
+       "lǜ",
+       "dēng",
+       ""
+      ],
+      "viet": "Qua đường phải cẩn thận, bắt buộc phải chờ đèn tín hiệu."
+     }
+    ]
+   }
+  ],
+  "daAm": [
+   {
+    "chu": "过",
+    "am": [
+     {
+      "pinyin": "guò",
+      "viet": "đi qua, vượt qua; trải qua",
+      "viDu": {
+       "trung": "过马路",
+       "pinyin": [
+        "guò",
+        "mǎ",
+        "lù"
+       ],
+       "viet": "qua đường"
+      }
+     },
+     {
+      "pinyin": "guo",
+      "viet": "trợ từ chỉ việc đã từng làm (đọc nhẹ)",
+      "viDu": {
+       "trung": "去过",
+       "pinyin": [
+        "qù",
+        "guo"
+       ],
+       "viet": "đã từng đi"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "cumTu": [
+  {
+   "trung": "坐高铁",
+   "pinyin": [
+    "zuò",
+    "gāo",
+    "tiě"
+   ],
+   "viet": "đi tàu cao tốc"
+  },
+  {
+   "trung": "高铁票",
+   "pinyin": [
+    "gāo",
+    "tiě",
+    "piào"
+   ],
+   "viet": "vé tàu cao tốc"
+  },
+  {
+   "trung": "公交车站",
+   "pinyin": [
+    "gōng",
+    "jiāo",
+    "chē",
+    "zhàn"
+   ],
+   "viet": "trạm xe buýt"
+  },
+  {
+   "trung": "检票口",
+   "pinyin": [
+    "jiǎn",
+    "piào",
+    "kǒu"
+   ],
+   "viet": "cửa soát vé"
+  },
+  {
+   "trung": "打出租车",
+   "pinyin": [
+    "dǎ",
+    "chū",
+    "zū",
+    "chē"
+   ],
+   "viet": "bắt taxi (cũng nói 叫出租车)"
+  },
+  {
+   "trung": "骑自行车",
+   "pinyin": [
+    "qí",
+    "zì",
+    "xíng",
+    "chē"
+   ],
+   "viet": "đi xe đạp"
+  },
+  {
+   "trung": "前面的路口",
+   "pinyin": [
+    "qián",
+    "miàn",
+    "de",
+    "lù",
+    "kǒu"
+   ],
+   "viet": "ngã tư phía trước"
+  },
+  {
+   "trung": "等红灯",
+   "pinyin": [
+    "děng",
+    "hóng",
+    "dēng"
+   ],
+   "viet": "chờ đèn đỏ"
+  },
+  {
+   "trung": "飞机起飞",
+   "pinyin": [
+    "fēi",
+    "jī",
+    "qǐ",
+    "fēi"
+   ],
+   "viet": "máy bay cất cánh"
+  },
+  {
+   "trung": "火车晚点",
+   "pinyin": [
+    "huǒ",
+    "chē",
+    "wǎn",
+    "diǎn"
+   ],
+   "ghiChuBienDieu": "晚 đọc thành thanh 2 khi đứng trước thanh 3 (点).",
+   "viet": "tàu hoả trễ giờ"
+  },
+  {
+   "trung": "刷护照",
+   "pinyin": [
+    "shuā",
+    "hù",
+    "zhào"
+   ],
+   "viet": "quẹt hộ chiếu"
+  },
+  {
+   "trung": "去机场的路上",
+   "pinyin": [
+    "qù",
+    "jī",
+    "chǎng",
+    "de",
+    "lù",
+    "shang"
+   ],
+   "viet": "trên đường ra sân bay"
+  }
+ ],
+ "tuBoSung2025": [
+  {
+   "trung": "路边",
+   "pinyin": [
+    "lù",
+    "biān"
+   ],
+   "idTuVung": "tu-0762",
+   "capHsk": 3,
+   "viet": "lề đường, ven đường"
+  }
+ ],
+ "canKiemTra": [
+  "Bản dịch tiếng Việt, giải thích ngữ pháp, đáp án mẫu là bản nháp của Claude, chưa có người duyệt.",
+  "Pinyin chép tay từ sách (đã đối chiếu tự động với từ điển); ghi chú biến điệu do máy sinh theo quy tắc.",
+  "Nghĩa Việt của từ mới là nghĩa theo ngữ cảnh bài (sách in nghĩa tiếng Anh); sách theo đại cương HSK mới."
+ ],
+ "chuHanBai": [
+  {
+   "chu": "算",
+   "tu": {
+    "trung": "打算",
+    "pinyin": [
+     "dǎ",
+     "suàn"
+    ],
+    "viet": "định, dự định; dự định"
+   }
+  },
+  {
+   "chu": "心",
+   "tu": {
+    "trung": "小心",
+    "pinyin": [
+     "xiǎo",
+     "xīn"
+    ],
+    "viet": "cẩn thận"
+   }
+  },
+  {
+   "chu": "迟",
+   "tu": {
+    "trung": "迟到",
+    "pinyin": [
+     "chí",
+     "dào"
+    ],
+    "viet": "đến muộn, trễ"
+   }
+  },
+  {
+   "chu": "如",
+   "tu": {
+    "trung": "如果",
+    "pinyin": [
+     "rú",
+     "guǒ"
+    ],
+    "viet": "nếu"
+   }
+  },
+  {
+   "chu": "耳",
+   "tu": {
+    "trung": "耳机",
+    "pinyin": [
+     "ěr",
+     "jī"
+    ],
+    "viet": "tai nghe"
+   }
+  },
+  {
+   "chu": "越",
+   "tu": {
+    "trung": "越",
+    "pinyin": [
+     "yuè"
+    ],
+    "viet": "càng (越来越: càng ngày càng)"
+   }
+  },
+  {
+   "chu": "检",
+   "tu": {
+    "trung": "检查",
+    "pinyin": [
+     "jiǎn",
+     "chá"
+    ],
+    "viet": "kiểm tra"
+   }
+  },
+  {
+   "chu": "查",
+   "tu": {
+    "trung": "检查",
+    "pinyin": [
+     "jiǎn",
+     "chá"
+    ],
+    "viet": "kiểm tra"
+   }
+  },
+  {
+   "chu": "梯",
+   "tu": {
+    "trung": "电梯",
+    "pinyin": [
+     "diàn",
+     "tī"
+    ],
+    "viet": "thang máy; thang cuốn"
+   }
+  },
+  {
+   "chu": "放",
+   "tu": {
+    "trung": "放假",
+    "pinyin": [
+     "fàng",
+     "jià"
+    ],
+    "viet": "được nghỉ (lễ, hè…)"
+   }
+  },
+  {
+   "chu": "沙",
+   "tu": {
+    "trung": "沙发",
+    "pinyin": [
+     "shā",
+     "fā"
+    ],
+    "viet": "ghế sô pha"
+   }
+  },
+  {
+   "chu": "静",
+   "tu": {
+    "trung": "安静",
+    "pinyin": [
+     "ān",
+     "jìng"
+    ],
+    "viet": "yên tĩnh"
+   }
+  },
+  {
+   "chu": "择",
+   "tu": {
+    "trung": "选择",
+    "pinyin": [
+     "xuǎn",
+     "zé"
+    ],
+    "viet": "chọn, lựa chọn"
+   }
+  },
+  {
+   "chu": "必",
+   "tu": {
+    "trung": "必须",
+    "pinyin": [
+     "bì",
+     "xū"
+    ],
+    "viet": "nhất định phải, bắt buộc phải"
+   }
+  },
+  {
+   "chu": "须",
+   "tu": {
+    "trung": "必须",
+    "pinyin": [
+     "bì",
+     "xū"
+    ],
+    "viet": "nhất định phải, bắt buộc phải"
+   }
+  },
+  {
+   "chu": "饺"
+  }
+ ]
+}

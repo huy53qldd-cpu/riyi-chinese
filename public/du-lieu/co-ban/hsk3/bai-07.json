@@ -1,0 +1,5408 @@
+{
+ "loai": "bai-co-ban",
+ "version": 1,
+ "cap": 3,
+ "bai": 7,
+ "quyen": null,
+ "capNhatLuc": "2026-11-28",
+ "nguon": "Theo khung 新HSK教程 3 (New HSK Course 3), bài 7: chủ đề, từ mới, điểm ngữ pháp. Bài khoá, ví dụ, bài tập do Riyi soạn.",
+ "ten": {
+  "trung": "那条裙子比短裤更好看",
+  "pinyin": [
+   "nà",
+   "tiáo",
+   "qún",
+   "zi",
+   "bǐ",
+   "duǎn",
+   "kù",
+   "gèng",
+   "hǎo",
+   "kàn"
+  ],
+  "ghiChuBienDieu": "比 đọc thành thanh 2 khi đứng trước thanh 3 (短).",
+  "viet": "Chiếc váy đó đẹp hơn quần soóc"
+ },
+ "buoi": [
+  {
+   "so": 1,
+   "ten": "Từ vựng",
+   "moTa": "Từ mới của bài, nghĩa theo ngữ cảnh, nhãn HSK 2025, câu kiểm tra"
+  },
+  {
+   "so": 2,
+   "ten": "Ngữ pháp",
+   "moTa": "Các điểm ngữ pháp, câu tự luyện, câu kiểm tra"
+  },
+  {
+   "so": 3,
+   "ten": "Chữ Hán",
+   "moTa": "Chữ HSK 3 mới của bài, chữ dễ nhầm, chữ đa âm, tập viết, câu kiểm tra"
+  },
+  {
+   "so": 4,
+   "ten": "Bài khoá",
+   "moTa": "Đọc bốn bài khoá, câu hỏi đọc hiểu"
+  },
+  {
+   "so": 5,
+   "ten": "Luyện tập",
+   "moTa": "Chọn từ điền, nối câu, đọc hiểu, trả lời câu hỏi dạng đề HSK 3"
+  },
+  {
+   "so": 6,
+   "ten": "Ôn tập",
+   "moTa": "Kiểm tra nhanh nghĩa, từ hay đi cùng nhau, đóng vai, văn hoá"
+  }
+ ],
+ "hoiThoai": [
+  {
+   "so": 1,
+   "am": null,
+   "boiCanh": {
+    "trung": "周六早上，王一雪和刘明在家里说给小雪买自行车的事。",
+    "pinyin": [
+     "zhōu",
+     "liù",
+     "zǎo",
+     "shang",
+     "",
+     "Wáng",
+     "Yī",
+     "xuě",
+     "hé",
+     "Liú",
+     "Míng",
+     "zài",
+     "jiā",
+     "li",
+     "shuō",
+     "gěi",
+     "Xiǎo",
+     "xuě",
+     "mǎi",
+     "zì",
+     "xíng",
+     "chē",
+     "de",
+     "shì",
+     ""
+    ],
+    "ghiChuBienDieu": "给小雪买: có 4 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+    "viet": "Sáng thứ bảy, Vương Nhất Tuyết và Lưu Minh ở nhà bàn chuyện mua xe đạp cho Tiểu Tuyết."
+   },
+   "cau": [
+    {
+     "trung": "小雪最近长高了不少，她那辆自行车骑起来有点儿矮了。",
+     "pinyin": [
+      "Xiǎo",
+      "xuě",
+      "zuì",
+      "jìn",
+      "zhǎng",
+      "gāo",
+      "le",
+      "bù",
+      "shǎo",
+      "",
+      "tā",
+      "nà",
+      "liàng",
+      "zì",
+      "xíng",
+      "chē",
+      "qí",
+      "qǐ",
+      "lái",
+      "yǒu",
+      "diǎnr",
+      "",
+      "ǎi",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (雪). 有 đọc thành thanh 2 khi đứng trước thanh 3 (点).",
+     "nguoi": "王一雪",
+     "viet": "Dạo này Tiểu Tuyết cao lên nhiều, chiếc xe đạp của con đạp đã hơi thấp rồi.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "是啊，那辆车是她六岁的时候买的，已经很旧了。",
+     "pinyin": [
+      "shì",
+      "a",
+      "",
+      "nà",
+      "liàng",
+      "chē",
+      "shì",
+      "tā",
+      "liù",
+      "suì",
+      "de",
+      "shí",
+      "hou",
+      "mǎi",
+      "de",
+      "",
+      "yǐ",
+      "jīng",
+      "hěn",
+      "jiù",
+      "le",
+      ""
+     ],
+     "nguoi": "刘明",
+     "viet": "Ừ, chiếc xe đó mua hồi con sáu tuổi, cũ lắm rồi.",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "咱们今天给她买一辆新的吧。我听说学校附近有一家自行车店，东西不错。",
+     "pinyin": [
+      "zán",
+      "men",
+      "jīn",
+      "tiān",
+      "gěi",
+      "tā",
+      "mǎi",
+      "yī",
+      "liàng",
+      "xīn",
+      "de",
+      "ba",
+      "",
+      "wǒ",
+      "tīng",
+      "shuō",
+      "xué",
+      "xiào",
+      "fù",
+      "jìn",
+      "yǒu",
+      "yī",
+      "jiā",
+      "zì",
+      "xíng",
+      "chē",
+      "diàn",
+      "",
+      "dōng",
+      "xi",
+      "bù",
+      "cuò",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (辆). 一 đọc thành yì vì đứng trước thanh 1 (家). 不 đọc thành bú vì đứng trước thanh 4 (错).",
+     "nguoi": "王一雪",
+     "viet": "Hôm nay mình mua cho con một chiếc mới đi. Em nghe nói gần trường có một cửa hàng xe đạp, hàng khá tốt.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "好。买自行车要让小雪自己去试一试。",
+     "pinyin": [
+      "hǎo",
+      "",
+      "mǎi",
+      "zì",
+      "xíng",
+      "chē",
+      "yào",
+      "ràng",
+      "Xiǎo",
+      "xuě",
+      "zì",
+      "jǐ",
+      "qù",
+      "shì",
+      "yī",
+      "shì",
+      ""
+     ],
+     "ghiChuBienDieu": "一 trong 试一试 đọc nhẹ (thanh nhẹ). 小 đọc thành thanh 2 khi đứng trước thanh 3 (雪).",
+     "nguoi": "刘明",
+     "viet": "Được. Mua xe đạp thì phải để Tiểu Tuyết tự đi thử.",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "对。那家店离这儿远吗？咱们开车去还是走着去？",
+     "pinyin": [
+      "duì",
+      "",
+      "nà",
+      "jiā",
+      "diàn",
+      "lí",
+      "zhèr",
+      "",
+      "yuǎn",
+      "ma",
+      "",
+      "zán",
+      "men",
+      "kāi",
+      "chē",
+      "qù",
+      "hái",
+      "shi",
+      "zǒu",
+      "zhe",
+      "qù",
+      ""
+     ],
+     "nguoi": "王一雪",
+     "viet": "Đúng. Cửa hàng đó có xa đây không? Mình lái xe đi hay đi bộ đi?",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "不远，走路十五分钟就到了。咱们走着去吧，路上还能买杯咖啡。",
+     "pinyin": [
+      "bù",
+      "yuǎn",
+      "",
+      "zǒu",
+      "lù",
+      "shí",
+      "wǔ",
+      "fēn",
+      "zhōng",
+      "jiù",
+      "dào",
+      "le",
+      "",
+      "zán",
+      "men",
+      "zǒu",
+      "zhe",
+      "qù",
+      "ba",
+      "",
+      "lù",
+      "shang",
+      "hái",
+      "néng",
+      "mǎi",
+      "bēi",
+      "kā",
+      "fēi",
+      ""
+     ],
+     "nguoi": "刘明",
+     "viet": "Không xa, đi bộ mười lăm phút là tới. Mình đi bộ đi, trên đường còn mua được cốc cà phê.",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "好。小雪，快过来，我们带你去买新自行车！",
+     "pinyin": [
+      "hǎo",
+      "",
+      "Xiǎo",
+      "xuě",
+      "",
+      "kuài",
+      "guò",
+      "lái",
+      "",
+      "wǒ",
+      "men",
+      "dài",
+      "nǐ",
+      "qù",
+      "mǎi",
+      "xīn",
+      "zì",
+      "xíng",
+      "chē",
+      ""
+     ],
+     "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (雪).",
+     "nguoi": "王一雪",
+     "viet": "Được. Tiểu Tuyết ơi, lại đây nhanh, bố mẹ đưa con đi mua xe đạp mới!",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "你看，她笑着跑过来了。",
+     "pinyin": [
+      "nǐ",
+      "kàn",
+      "",
+      "tā",
+      "xiào",
+      "zhe",
+      "pǎo",
+      "guò",
+      "lái",
+      "le",
+      ""
+     ],
+     "nguoi": "刘明",
+     "viet": "Em xem, con vừa cười vừa chạy lại kìa.",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "辆",
+     "pinyin": [
+      "liàng"
+     ],
+     "tuLoai": "lượng từ",
+     "viet": "chiếc (dùng cho xe)",
+     "idTuVung": "tu-0749",
+     "capHsk": 3
+    },
+    {
+     "trung": "自行车",
+     "pinyin": [
+      "zì",
+      "xíng",
+      "chē"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "xe đạp",
+     "idTuVung": "tu-0992",
+     "capHsk": 3
+    },
+    {
+     "trung": "旧",
+     "pinyin": [
+      "jiù"
+     ],
+     "tuLoai": "tính từ",
+     "viet": "cũ",
+     "idTuVung": "tu-0719",
+     "capHsk": 3
+    },
+    {
+     "trung": "矮",
+     "pinyin": [
+      "ǎi"
+     ],
+     "tuLoai": "tính từ",
+     "viet": "thấp (chiều cao)",
+     "idTuVung": "tu-0501",
+     "capHsk": 3
+    },
+    {
+     "trung": "试",
+     "pinyin": [
+      "shì"
+     ],
+     "tuLoai": "động từ",
+     "viet": "thử",
+     "idTuVung": "tu-0833",
+     "capHsk": 3
+    }
+   ],
+   "tenRieng": [
+    {
+     "trung": "王一雪",
+     "pinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ],
+     "viet": "Vương Nhất Tuyết (vợ của Lưu Minh)"
+    },
+    {
+     "trung": "刘明",
+     "pinyin": [
+      "Liú",
+      "Míng"
+     ],
+     "viet": "Lưu Minh"
+    },
+    {
+     "trung": "小雪",
+     "pinyin": [
+      "Xiǎo",
+      "xuě"
+     ],
+     "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (雪).",
+     "viet": "Tiểu Tuyết (Lưu Tiểu Tuyết, con gái của hai người)"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": {
+      "trung": "为什么要给小雪买新自行车？",
+      "pinyin": [
+       "wèi",
+       "shén",
+       "me",
+       "yào",
+       "gěi",
+       "Xiǎo",
+       "xuě",
+       "mǎi",
+       "xīn",
+       "zì",
+       "xíng",
+       "chē",
+       ""
+      ],
+      "ghiChuBienDieu": "给小雪买: có 4 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "旧车坏了",
+       "pinyin": [
+        "jiù",
+        "chē",
+        "huài",
+        "le"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "小雪长高了，车有点儿矮了",
+       "pinyin": [
+        "Xiǎo",
+        "xuě",
+        "zhǎng",
+        "gāo",
+        "le",
+        "",
+        "chē",
+        "yǒu",
+        "diǎnr",
+        "",
+        "ǎi",
+        "le"
+       ],
+       "ghiChuBienDieu": "小雪长: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu. 有 đọc thành thanh 2 khi đứng trước thanh 3 (点)."
+      },
+      {
+       "ma": "C",
+       "trung": "小雪不喜欢旧车的颜色",
+       "pinyin": [
+        "Xiǎo",
+        "xuě",
+        "bù",
+        "xǐ",
+        "huan",
+        "jiù",
+        "chē",
+        "de",
+        "yán",
+        "sè"
+       ],
+       "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (雪)."
+      }
+     ],
+     "dapAn": "B"
+    },
+    {
+     "hoi": {
+      "trung": "他们打算怎么去自行车店？",
+      "pinyin": [
+       "tā",
+       "men",
+       "dǎ",
+       "suàn",
+       "zěn",
+       "me",
+       "qù",
+       "zì",
+       "xíng",
+       "chē",
+       "diàn",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "开车去",
+       "pinyin": [
+        "kāi",
+        "chē",
+        "qù"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "走着去",
+       "pinyin": [
+        "zǒu",
+        "zhe",
+        "qù"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "坐公交车去",
+       "pinyin": [
+        "zuò",
+        "gōng",
+        "jiāo",
+        "chē",
+        "qù"
+       ]
+      }
+     ],
+     "dapAn": "B"
+    }
+   ]
+  },
+  {
+   "so": 2,
+   "am": null,
+   "boiCanh": {
+    "trung": "买完自行车，王一雪和刘明在商场里看夏天的衣服。",
+    "pinyin": [
+     "mǎi",
+     "wán",
+     "zì",
+     "xíng",
+     "chē",
+     "",
+     "Wáng",
+     "Yī",
+     "xuě",
+     "hé",
+     "Liú",
+     "Míng",
+     "zài",
+     "shāng",
+     "chǎng",
+     "li",
+     "kàn",
+     "xià",
+     "tiān",
+     "de",
+     "yī",
+     "fu",
+     ""
+    ],
+    "viet": "Mua xe đạp xong, Vương Nhất Tuyết và Lưu Minh xem quần áo mùa hè trong trung tâm thương mại."
+   },
+   "cau": [
+    {
+     "trung": "这条白色的短裤我刚试了，大小正合适。你觉得怎么样？",
+     "pinyin": [
+      "zhè",
+      "tiáo",
+      "bái",
+      "sè",
+      "de",
+      "duǎn",
+      "kù",
+      "wǒ",
+      "gāng",
+      "shì",
+      "le",
+      "",
+      "dà",
+      "xiǎo",
+      "zhèng",
+      "hé",
+      "shì",
+      "",
+      "nǐ",
+      "jué",
+      "de",
+      "zěn",
+      "me",
+      "yàng",
+      ""
+     ],
+     "nguoi": "王一雪",
+     "viet": "Chiếc quần soóc trắng này em vừa thử, cỡ vừa khít. Anh thấy thế nào?",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "也不错。不过刚才那条黄色的裙子，你穿着更漂亮。",
+     "pinyin": [
+      "yě",
+      "bù",
+      "cuò",
+      "",
+      "bù",
+      "guò",
+      "gāng",
+      "cái",
+      "nà",
+      "tiáo",
+      "huáng",
+      "sè",
+      "de",
+      "qún",
+      "zi",
+      "",
+      "nǐ",
+      "chuān",
+      "zhe",
+      "gèng",
+      "piào",
+      "liang",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (错). 不 đọc thành bú vì đứng trước thanh 4 (过).",
+     "nguoi": "刘明",
+     "viet": "Cũng được. Nhưng chiếc váy màu vàng lúc nãy em mặc đẹp hơn.",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "可是裙子比短裤贵。",
+     "pinyin": [
+      "kě",
+      "shì",
+      "qún",
+      "zi",
+      "bǐ",
+      "duǎn",
+      "kù",
+      "guì",
+      ""
+     ],
+     "ghiChuBienDieu": "比 đọc thành thanh 2 khi đứng trước thanh 3 (短).",
+     "nguoi": "王一雪",
+     "viet": "Nhưng váy đắt hơn quần soóc.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "裙子三百二，短裤三百，裙子不比短裤贵多少。",
+     "pinyin": [
+      "qún",
+      "zi",
+      "sān",
+      "bǎi",
+      "èr",
+      "",
+      "duǎn",
+      "kù",
+      "sān",
+      "bǎi",
+      "",
+      "qún",
+      "zi",
+      "bù",
+      "bǐ",
+      "duǎn",
+      "kù",
+      "guì",
+      "duō",
+      "shao",
+      ""
+     ],
+     "ghiChuBienDieu": "比 đọc thành thanh 2 khi đứng trước thanh 3 (短).",
+     "nguoi": "刘明",
+     "viet": "Váy ba trăm hai, quần soóc ba trăm, váy cũng chẳng đắt hơn quần soóc bao nhiêu.",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "夏天天气热，我觉得穿短裤更方便。",
+     "pinyin": [
+      "xià",
+      "tiān",
+      "tiān",
+      "qì",
+      "rè",
+      "",
+      "wǒ",
+      "jué",
+      "de",
+      "chuān",
+      "duǎn",
+      "kù",
+      "gèng",
+      "fāng",
+      "biàn",
+      ""
+     ],
+     "nguoi": "王一雪",
+     "viet": "Mùa hè trời nóng, em thấy mặc quần soóc tiện hơn.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "穿裙子也不比穿短裤热啊。我还是觉得那条裙子比短裤更好看。",
+     "pinyin": [
+      "chuān",
+      "qún",
+      "zi",
+      "yě",
+      "bù",
+      "bǐ",
+      "chuān",
+      "duǎn",
+      "kù",
+      "rè",
+      "a",
+      "",
+      "wǒ",
+      "hái",
+      "shi",
+      "jué",
+      "de",
+      "nà",
+      "tiáo",
+      "qún",
+      "zi",
+      "bǐ",
+      "duǎn",
+      "kù",
+      "gèng",
+      "hǎo",
+      "kàn",
+      ""
+     ],
+     "ghiChuBienDieu": "比 đọc thành thanh 2 khi đứng trước thanh 3 (短).",
+     "nguoi": "刘明",
+     "viet": "Mặc váy cũng đâu có nóng hơn mặc quần soóc. Anh vẫn thấy chiếc váy đó đẹp hơn quần soóc.",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "你说得也对。我再去别的店看看，然后再决定。",
+     "pinyin": [
+      "nǐ",
+      "shuō",
+      "de",
+      "yě",
+      "duì",
+      "",
+      "wǒ",
+      "zài",
+      "qù",
+      "bié",
+      "de",
+      "diàn",
+      "kàn",
+      "kan",
+      "",
+      "rán",
+      "hòu",
+      "zài",
+      "jué",
+      "dìng",
+      ""
+     ],
+     "nguoi": "王一雪",
+     "viet": "Anh nói cũng đúng. Em đi xem thêm cửa hàng khác rồi mới quyết định.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "行，你慢慢选。我和小雪在门口坐着等你。",
+     "pinyin": [
+      "xíng",
+      "",
+      "nǐ",
+      "màn",
+      "màn",
+      "xuǎn",
+      "",
+      "wǒ",
+      "hé",
+      "Xiǎo",
+      "xuě",
+      "zài",
+      "mén",
+      "kǒu",
+      "zuò",
+      "zhe",
+      "děng",
+      "nǐ",
+      ""
+     ],
+     "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (雪). 等 đọc thành thanh 2 khi đứng trước thanh 3 (你).",
+     "nguoi": "刘明",
+     "viet": "Được, em cứ từ từ chọn. Anh với Tiểu Tuyết ngồi đợi em ở cửa.",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "好，我很快就回来。",
+     "pinyin": [
+      "hǎo",
+      "",
+      "wǒ",
+      "hěn",
+      "kuài",
+      "jiù",
+      "huí",
+      "lái",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (很).",
+     "nguoi": "王一雪",
+     "viet": "Ừ, em quay lại ngay.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "黄色",
+     "pinyin": [
+      "huáng",
+      "sè"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "màu vàng",
+     "idTuVung": "tu-0677",
+     "capHsk": 3
+    },
+    {
+     "trung": "短裤",
+     "pinyin": [
+      "duǎn",
+      "kù"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "quần soóc, quần đùi",
+     "idTuVung": "tu-0607",
+     "capHsk": 3
+    },
+    {
+     "trung": "大小",
+     "pinyin": [
+      "dà",
+      "xiǎo"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "cỡ, kích cỡ",
+     "idTuVung": "tu-0580",
+     "capHsk": 3
+    },
+    {
+     "trung": "合适",
+     "pinyin": [
+      "hé",
+      "shì"
+     ],
+     "tuLoai": "tính từ",
+     "viet": "vừa, phù hợp",
+     "idTuVung": "tu-0669",
+     "capHsk": 3
+    },
+    {
+     "trung": "裙子",
+     "pinyin": [
+      "qún",
+      "zi"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "váy",
+     "idTuVung": "tu-0812",
+     "capHsk": 3
+    },
+    {
+     "trung": "更",
+     "pinyin": [
+      "gèng"
+     ],
+     "tuLoai": "phó từ",
+     "viet": "càng, hơn (nữa)",
+     "idTuVung": "tu-0645",
+     "capHsk": 3
+    },
+    {
+     "trung": "决定",
+     "pinyin": [
+      "jué",
+      "dìng"
+     ],
+     "tuLoai": "động từ / danh từ",
+     "viet": "quyết định",
+     "idTuVung": "tu-0723",
+     "capHsk": 3
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": {
+      "trung": "裙子比短裤贵多少？",
+      "pinyin": [
+       "qún",
+       "zi",
+       "bǐ",
+       "duǎn",
+       "kù",
+       "guì",
+       "duō",
+       "shao",
+       ""
+      ],
+      "ghiChuBienDieu": "比 đọc thành thanh 2 khi đứng trước thanh 3 (短)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "二十块",
+       "pinyin": [
+        "èr",
+        "shí",
+        "kuài"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "一百块",
+       "pinyin": [
+        "yī",
+        "bǎi",
+        "kuài"
+       ],
+       "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (百)."
+      },
+      {
+       "ma": "C",
+       "trung": "三百块",
+       "pinyin": [
+        "sān",
+        "bǎi",
+        "kuài"
+       ]
+      }
+     ],
+     "dapAn": "A"
+    },
+    {
+     "hoi": {
+      "trung": "刘明觉得王一雪穿什么更好看？",
+      "pinyin": [
+       "Liú",
+       "Míng",
+       "jué",
+       "de",
+       "Wáng",
+       "Yī",
+       "xuě",
+       "chuān",
+       "shén",
+       "me",
+       "gèng",
+       "hǎo",
+       "kàn",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "白色的短裤",
+       "pinyin": [
+        "bái",
+        "sè",
+        "de",
+        "duǎn",
+        "kù"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "黄色的裙子",
+       "pinyin": [
+        "huáng",
+        "sè",
+        "de",
+        "qún",
+        "zi"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "白色的裙子",
+       "pinyin": [
+        "bái",
+        "sè",
+        "de",
+        "qún",
+        "zi"
+       ]
+      }
+     ],
+     "dapAn": "B"
+    }
+   ]
+  },
+  {
+   "so": 3,
+   "am": null,
+   "boiCanh": {
+    "trung": "回家的路上，王一雪在水果店买水果。",
+    "pinyin": [
+     "huí",
+     "jiā",
+     "de",
+     "lù",
+     "shang",
+     "",
+     "Wáng",
+     "Yī",
+     "xuě",
+     "zài",
+     "shuǐ",
+     "guǒ",
+     "diàn",
+     "mǎi",
+     "shuǐ",
+     "guǒ",
+     ""
+    ],
+    "ghiChuBienDieu": "水 đọc thành thanh 2 khi đứng trước thanh 3 (果). 买水果: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+    "viet": "Trên đường về nhà, Vương Nhất Tuyết mua hoa quả ở cửa hàng hoa quả."
+   },
+   "cau": [
+    {
+     "trung": "您好，今天的水果都很新鲜，您想买点儿什么？",
+     "pinyin": [
+      "nín",
+      "hǎo",
+      "",
+      "jīn",
+      "tiān",
+      "de",
+      "shuǐ",
+      "guǒ",
+      "dōu",
+      "hěn",
+      "xīn",
+      "xiān",
+      "",
+      "nín",
+      "xiǎng",
+      "mǎi",
+      "diǎnr",
+      "",
+      "shén",
+      "me",
+      ""
+     ],
+     "ghiChuBienDieu": "水 đọc thành thanh 2 khi đứng trước thanh 3 (果). 想买点: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "nguoi": "店员",
+     "viet": "Chào chị, hoa quả hôm nay đều rất tươi, chị muốn mua gì ạ?",
+     "nguoiPinyin": [
+      "diàn",
+      "yuán"
+     ]
+    },
+    {
+     "trung": "天气这么热，我想买个西瓜。西瓜多少钱一公斤？",
+     "pinyin": [
+      "tiān",
+      "qì",
+      "zhè",
+      "me",
+      "rè",
+      "",
+      "wǒ",
+      "xiǎng",
+      "mǎi",
+      "ge",
+      "xī",
+      "guā",
+      "",
+      "xī",
+      "guā",
+      "duō",
+      "shao",
+      "qián",
+      "yī",
+      "gōng",
+      "jīn",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (公). 我想买: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "nguoi": "王一雪",
+     "viet": "Trời nóng thế này, tôi muốn mua quả dưa hấu. Dưa hấu bao nhiêu tiền một ký?",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "四块钱一公斤，也就是两块钱一斤。您尝尝这块冰西瓜。",
+     "pinyin": [
+      "sì",
+      "kuài",
+      "qián",
+      "yī",
+      "gōng",
+      "jīn",
+      "",
+      "yě",
+      "jiù",
+      "shì",
+      "liǎng",
+      "kuài",
+      "qián",
+      "yī",
+      "jīn",
+      "",
+      "nín",
+      "cháng",
+      "chang",
+      "zhè",
+      "kuài",
+      "bīng",
+      "xī",
+      "guā",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (公). 一 đọc thành yì vì đứng trước thanh 1 (斤).",
+     "nguoi": "店员",
+     "viet": "Bốn tệ một ký, tức là hai tệ một cân. Chị nếm thử miếng dưa hấu ướp lạnh này đi.",
+     "nguoiPinyin": [
+      "diàn",
+      "yuán"
+     ]
+    },
+    {
+     "trung": "真甜，甜极了！就要这个大的吧。",
+     "pinyin": [
+      "zhēn",
+      "tián",
+      "",
+      "tián",
+      "jí",
+      "le",
+      "",
+      "jiù",
+      "yào",
+      "zhè",
+      "ge",
+      "dà",
+      "de",
+      "ba",
+      ""
+     ],
+     "nguoi": "王一雪",
+     "viet": "Ngọt thật, ngọt lắm luôn! Lấy quả to này nhé.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "好的，这个西瓜五公斤，二十块。还要别的吗？",
+     "pinyin": [
+      "hǎo",
+      "de",
+      "",
+      "zhè",
+      "ge",
+      "xī",
+      "guā",
+      "wǔ",
+      "gōng",
+      "jīn",
+      "",
+      "èr",
+      "shí",
+      "kuài",
+      "",
+      "hái",
+      "yào",
+      "bié",
+      "de",
+      "ma",
+      ""
+     ],
+     "nguoi": "店员",
+     "viet": "Vâng, quả này năm ký, hai mươi tệ. Chị còn lấy gì nữa không?",
+     "nguoiPinyin": [
+      "diàn",
+      "yuán"
+     ]
+    },
+    {
+     "trung": "再要三斤香蕉。小雪最喜欢吃香蕉了。",
+     "pinyin": [
+      "zài",
+      "yào",
+      "sān",
+      "jīn",
+      "xiāng",
+      "jiāo",
+      "",
+      "Xiǎo",
+      "xuě",
+      "zuì",
+      "xǐ",
+      "huan",
+      "chī",
+      "xiāng",
+      "jiāo",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (雪).",
+     "nguoi": "王一雪",
+     "viet": "Lấy thêm ba cân chuối. Tiểu Tuyết thích ăn chuối nhất.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "香蕉三块五一斤，三斤是十块五毛，一共三十块五毛。",
+     "pinyin": [
+      "xiāng",
+      "jiāo",
+      "sān",
+      "kuài",
+      "wǔ",
+      "yī",
+      "jīn",
+      "",
+      "sān",
+      "jīn",
+      "shì",
+      "shí",
+      "kuài",
+      "wǔ",
+      "máo",
+      "",
+      "yī",
+      "gòng",
+      "sān",
+      "shí",
+      "kuài",
+      "wǔ",
+      "máo",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (斤). 一 đọc thành yí vì đứng trước thanh 4 (共).",
+     "nguoi": "店员",
+     "viet": "Chuối ba tệ rưỡi một cân, ba cân là mười tệ năm hào, tổng cộng ba mươi tệ năm hào.",
+     "nguoiPinyin": [
+      "diàn",
+      "yuán"
+     ]
+    },
+    {
+     "trung": "我常来你们店买水果，五毛就别要了吧？",
+     "pinyin": [
+      "wǒ",
+      "cháng",
+      "lái",
+      "nǐ",
+      "men",
+      "diàn",
+      "mǎi",
+      "shuǐ",
+      "guǒ",
+      "",
+      "wǔ",
+      "máo",
+      "jiù",
+      "bié",
+      "yào",
+      "le",
+      "ba",
+      ""
+     ],
+     "ghiChuBienDieu": "买水果: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "nguoi": "王一雪",
+     "viet": "Tôi hay đến cửa hàng mua hoa quả, năm hào thì bớt cho tôi nhé?",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "没问题，您给三十块就行。欢迎下次再来！",
+     "pinyin": [
+      "méi",
+      "wèn",
+      "tí",
+      "",
+      "nín",
+      "gěi",
+      "sān",
+      "shí",
+      "kuài",
+      "jiù",
+      "xíng",
+      "",
+      "huān",
+      "yíng",
+      "xià",
+      "cì",
+      "zài",
+      "lái",
+      ""
+     ],
+     "nguoi": "店员",
+     "viet": "Không vấn đề gì, chị đưa ba mươi tệ là được. Lần sau lại ghé nhé!",
+     "nguoiPinyin": [
+      "diàn",
+      "yuán"
+     ]
+    },
+    {
+     "trung": "谢谢！你们的水果又新鲜又便宜，我一定再来。",
+     "pinyin": [
+      "xiè",
+      "xie",
+      "",
+      "nǐ",
+      "men",
+      "de",
+      "shuǐ",
+      "guǒ",
+      "yòu",
+      "xīn",
+      "xiān",
+      "yòu",
+      "pián",
+      "yi",
+      "",
+      "wǒ",
+      "yī",
+      "dìng",
+      "zài",
+      "lái",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (定). 水 đọc thành thanh 2 khi đứng trước thanh 3 (果).",
+     "nguoi": "王一雪",
+     "viet": "Cảm ơn! Hoa quả ở đây vừa tươi vừa rẻ, nhất định tôi sẽ lại đến.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "西瓜",
+     "pinyin": [
+      "xī",
+      "guā"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "dưa hấu",
+     "idTuVung": "tu-0897",
+     "capHsk": 3
+    },
+    {
+     "trung": "新鲜",
+     "pinyin": [
+      "xīn",
+      "xiān"
+     ],
+     "tuLoai": "tính từ",
+     "viet": "tươi",
+     "idTuVung": "tu-0907",
+     "capHsk": 3
+    },
+    {
+     "trung": "甜",
+     "pinyin": [
+      "tián"
+     ],
+     "tuLoai": "tính từ",
+     "viet": "ngọt",
+     "idTuVung": "tu-0852",
+     "capHsk": 3
+    },
+    {
+     "trung": "公斤",
+     "pinyin": [
+      "gōng",
+      "jīn"
+     ],
+     "tuLoai": "lượng từ",
+     "viet": "kilôgam, ký (1 kg)",
+     "idTuVung": "tu-0647",
+     "capHsk": 3
+    },
+    {
+     "trung": "冰",
+     "pinyin": [
+      "bīng"
+     ],
+     "tuLoai": "động từ / danh từ",
+     "viet": "ướp lạnh; băng, đá",
+     "idTuVung": "tu-0530",
+     "capHsk": 3
+    },
+    {
+     "trung": "极",
+     "pinyin": [
+      "jí"
+     ],
+     "tuLoai": "phó từ",
+     "viet": "cực, cực kỳ (极了: … cực kỳ, … lắm)",
+     "idTuVung": "tu-0687",
+     "capHsk": 3
+    },
+    {
+     "trung": "斤",
+     "pinyin": [
+      "jīn"
+     ],
+     "tuLoai": "lượng từ",
+     "viet": "cân (đơn vị đo của Trung Quốc, 1 斤 = 500 g)",
+     "idTuVung": "tu-0716",
+     "capHsk": 3
+    },
+    {
+     "trung": "香蕉",
+     "pinyin": [
+      "xiāng",
+      "jiāo"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "chuối",
+     "idTuVung": "tu-0886",
+     "capHsk": 3
+    },
+    {
+     "trung": "一共",
+     "pinyin": [
+      "yī",
+      "gòng"
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (共).",
+     "tuLoai": "phó từ",
+     "viet": "tổng cộng, cả thảy",
+     "idTuVung": "tu-0925",
+     "capHsk": 3
+    },
+    {
+     "trung": "毛",
+     "pinyin": [
+      "máo"
+     ],
+     "tuLoai": "lượng từ",
+     "viet": "hào (= 1/10 tệ, cách nói khẩu ngữ của 角)",
+     "idTuVung": "tu-0767",
+     "capHsk": 3
+    }
+   ],
+   "tenRieng": [
+    {
+     "trung": "小雪",
+     "pinyin": [
+      "Xiǎo",
+      "xuě"
+     ],
+     "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (雪).",
+     "viet": "Tiểu Tuyết"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": {
+      "trung": "西瓜多少钱一斤？",
+      "pinyin": [
+       "xī",
+       "guā",
+       "duō",
+       "shao",
+       "qián",
+       "yī",
+       "jīn",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (斤)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "两块",
+       "pinyin": [
+        "liǎng",
+        "kuài"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "四块",
+       "pinyin": [
+        "sì",
+        "kuài"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "五块",
+       "pinyin": [
+        "wǔ",
+        "kuài"
+       ]
+      }
+     ],
+     "dapAn": "A"
+    },
+    {
+     "hoi": {
+      "trung": "王一雪最后给了店员多少钱？",
+      "pinyin": [
+       "Wáng",
+       "Yī",
+       "xuě",
+       "zuì",
+       "hòu",
+       "gěi",
+       "le",
+       "diàn",
+       "yuán",
+       "duō",
+       "shao",
+       "qián",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "三十块",
+       "pinyin": [
+        "sān",
+        "shí",
+        "kuài"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "三十块五毛",
+       "pinyin": [
+        "sān",
+        "shí",
+        "kuài",
+        "wǔ",
+        "máo"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "二十块",
+       "pinyin": [
+        "èr",
+        "shí",
+        "kuài"
+       ]
+      }
+     ],
+     "dapAn": "A"
+    }
+   ]
+  },
+  {
+   "so": 4,
+   "am": null,
+   "boiCanh": {
+    "trung": "晚上，刘明在家里说说他们家要换电视的事。",
+    "pinyin": [
+     "wǎn",
+     "shang",
+     "",
+     "Liú",
+     "Míng",
+     "zài",
+     "jiā",
+     "li",
+     "shuō",
+     "shuo",
+     "tā",
+     "men",
+     "jiā",
+     "yào",
+     "huàn",
+     "diàn",
+     "shì",
+     "de",
+     "shì",
+     ""
+    ],
+    "viet": "Buổi tối ở nhà, Lưu Minh kể chuyện nhà mình sắp đổi ti vi."
+   },
+   "doanVan": true,
+   "dauDoan": [
+    0,
+    4
+   ],
+   "cau": [
+    {
+     "trung": "我和一雪是八年前结婚的，家里的电视也是那一年买的。",
+     "pinyin": [
+      "wǒ",
+      "hé",
+      "Yī",
+      "xuě",
+      "shì",
+      "bā",
+      "nián",
+      "qián",
+      "jié",
+      "hūn",
+      "de",
+      "",
+      "jiā",
+      "li",
+      "de",
+      "diàn",
+      "shì",
+      "yě",
+      "shì",
+      "nà",
+      "yī",
+      "nián",
+      "mǎi",
+      "de",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (年).",
+     "viet": "Tôi và Nhất Tuyết cưới nhau tám năm trước, chiếc ti vi trong nhà cũng mua năm đó."
+    },
+    {
+     "trung": "搬到新家以后，房间大了，这个旧电视看起来就更小了。",
+     "pinyin": [
+      "bān",
+      "dào",
+      "xīn",
+      "jiā",
+      "yǐ",
+      "hòu",
+      "",
+      "fáng",
+      "jiān",
+      "dà",
+      "le",
+      "",
+      "zhè",
+      "ge",
+      "jiù",
+      "diàn",
+      "shì",
+      "kàn",
+      "qǐ",
+      "lái",
+      "jiù",
+      "gèng",
+      "xiǎo",
+      "le",
+      ""
+     ],
+     "viet": "Chuyển sang nhà mới, phòng rộng hơn, chiếc ti vi cũ này trông lại càng nhỏ."
+    },
+    {
+     "trung": "晚上我们坐着看电视的时候，小雪常常说看不清楚。",
+     "pinyin": [
+      "wǎn",
+      "shang",
+      "wǒ",
+      "men",
+      "zuò",
+      "zhe",
+      "kàn",
+      "diàn",
+      "shì",
+      "de",
+      "shí",
+      "hou",
+      "",
+      "Xiǎo",
+      "xuě",
+      "cháng",
+      "cháng",
+      "shuō",
+      "kàn",
+      "bù",
+      "qīng",
+      "chu",
+      ""
+     ],
+     "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (雪).",
+     "viet": "Buổi tối lúc cả nhà ngồi xem ti vi, Tiểu Tuyết hay kêu là nhìn không rõ."
+    },
+    {
+     "trung": "所以我们决定换一个大一点儿的。",
+     "pinyin": [
+      "suǒ",
+      "yǐ",
+      "wǒ",
+      "men",
+      "jué",
+      "dìng",
+      "huàn",
+      "yī",
+      "ge",
+      "dà",
+      "yī",
+      "diǎnr",
+      "",
+      "de",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (点). 所以我: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "viet": "Vì vậy chúng tôi quyết định đổi một chiếc to hơn một chút."
+    },
+    {
+     "trung": "今天我在网上看了很多电视，发现现在的电视不但更大、更便宜，而且用起来非常方便。",
+     "pinyin": [
+      "jīn",
+      "tiān",
+      "wǒ",
+      "zài",
+      "wǎng",
+      "shang",
+      "kàn",
+      "le",
+      "hěn",
+      "duō",
+      "diàn",
+      "shì",
+      "",
+      "fā",
+      "xiàn",
+      "xiàn",
+      "zài",
+      "de",
+      "diàn",
+      "shì",
+      "bù",
+      "dàn",
+      "gèng",
+      "dà",
+      "",
+      "gèng",
+      "pián",
+      "yi",
+      "",
+      "ér",
+      "qiě",
+      "yòng",
+      "qǐ",
+      "lái",
+      "fēi",
+      "cháng",
+      "fāng",
+      "biàn",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (但).",
+     "viet": "Hôm nay tôi xem rất nhiều ti vi trên mạng, thấy ti vi bây giờ không những to hơn, rẻ hơn mà dùng còn rất tiện."
+    },
+    {
+     "trung": "有的电视不用手开，你在旁边说一声“开机”，它就开了。",
+     "pinyin": [
+      "yǒu",
+      "de",
+      "diàn",
+      "shì",
+      "bù",
+      "yòng",
+      "shǒu",
+      "kāi",
+      "",
+      "nǐ",
+      "zài",
+      "páng",
+      "biān",
+      "shuō",
+      "yī",
+      "shēng",
+      "",
+      "kāi",
+      "jī",
+      "",
+      "",
+      "tā",
+      "jiù",
+      "kāi",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (用). 一 đọc thành yì vì đứng trước thanh 1 (声).",
+     "viet": "Có loại ti vi không cần bật bằng tay, bạn đứng cạnh nói một tiếng \"bật máy\" là nó bật."
+    },
+    {
+     "trung": "不但我喜欢，而且一雪和小雪也一定会喜欢。",
+     "pinyin": [
+      "bù",
+      "dàn",
+      "wǒ",
+      "xǐ",
+      "huan",
+      "",
+      "ér",
+      "qiě",
+      "Yī",
+      "xuě",
+      "hé",
+      "Xiǎo",
+      "xuě",
+      "yě",
+      "yī",
+      "dìng",
+      "huì",
+      "xǐ",
+      "huan",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (但). 一 đọc thành yí vì đứng trước thanh 4 (定). 我 đọc thành thanh 2 khi đứng trước thanh 3 (喜). 小雪也: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "viet": "Không những tôi thích, mà Nhất Tuyết và Tiểu Tuyết chắc chắn cũng sẽ thích."
+    },
+    {
+     "trung": "我选了三个，晚上让一雪来决定买哪一个。",
+     "pinyin": [
+      "wǒ",
+      "xuǎn",
+      "le",
+      "sān",
+      "ge",
+      "",
+      "wǎn",
+      "shang",
+      "ràng",
+      "Yī",
+      "xuě",
+      "lái",
+      "jué",
+      "dìng",
+      "mǎi",
+      "nǎ",
+      "yī",
+      "ge",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (选). 买 đọc thành thanh 2 khi đứng trước thanh 3 (哪).",
+     "viet": "Tôi chọn ra ba chiếc, tối nay để Nhất Tuyết quyết định mua chiếc nào."
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "结婚",
+     "pinyin": [
+      "jié",
+      "hūn"
+     ],
+     "tuLoai": "động từ",
+     "viet": "kết hôn, cưới",
+     "idTuVung": "tu-0707",
+     "capHsk": 3
+    },
+    {
+     "trung": "不但",
+     "pinyin": [
+      "bù",
+      "dàn"
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (但).",
+     "tuLoai": "liên từ",
+     "viet": "không những",
+     "idTuVung": "tu-0539",
+     "capHsk": 3
+    },
+    {
+     "trung": "而且",
+     "pinyin": [
+      "ér",
+      "qiě"
+     ],
+     "tuLoai": "liên từ",
+     "viet": "mà còn, hơn nữa",
+     "idTuVung": "tu-0613",
+     "capHsk": 3
+    },
+    {
+     "trung": "声",
+     "pinyin": [
+      "shēng"
+     ],
+     "tuLoai": "lượng từ / danh từ",
+     "viet": "tiếng (lượng từ cho âm thanh); tiếng, âm thanh",
+     "idTuVung": "tu-0827",
+     "capHsk": 3
+    },
+    {
+     "trung": "开机",
+     "pinyin": [
+      "kāi",
+      "jī"
+     ],
+     "tuLoai": "động từ",
+     "viet": "bật máy, khởi động máy",
+     "idTuVung": "tu-0728",
+     "capHsk": 3
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": {
+      "trung": "刘明家的旧电视是什么时候买的？",
+      "pinyin": [
+       "Liú",
+       "Míng",
+       "jiā",
+       "de",
+       "jiù",
+       "diàn",
+       "shì",
+       "shì",
+       "shén",
+       "me",
+       "shí",
+       "hou",
+       "mǎi",
+       "de",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "搬家的时候",
+       "pinyin": [
+        "bān",
+        "jiā",
+        "de",
+        "shí",
+        "hou"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "他们结婚那年",
+       "pinyin": [
+        "tā",
+        "men",
+        "jié",
+        "hūn",
+        "nà",
+        "nián"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "去年",
+       "pinyin": [
+        "qù",
+        "nián"
+       ]
+      }
+     ],
+     "dapAn": "B"
+    },
+    {
+     "hoi": {
+      "trung": "刘明已经买了新电视。",
+      "pinyin": [
+       "Liú",
+       "Míng",
+       "yǐ",
+       "jīng",
+       "mǎi",
+       "le",
+       "xīn",
+       "diàn",
+       "shì",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "对",
+       "pinyin": [
+        "duì"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "错",
+       "pinyin": [
+        "cuò"
+       ]
+      }
+     ],
+     "dapAn": "B"
+    },
+    {
+     "hoi": {
+      "trung": "有的新电视说一声“开机”就能开。",
+      "pinyin": [
+       "yǒu",
+       "de",
+       "xīn",
+       "diàn",
+       "shì",
+       "shuō",
+       "yī",
+       "shēng",
+       "",
+       "kāi",
+       "jī",
+       "",
+       "jiù",
+       "néng",
+       "kāi",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (声)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "对",
+       "pinyin": [
+        "duì"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "错",
+       "pinyin": [
+        "cuò"
+       ]
+      }
+     ],
+     "dapAn": "A"
+    }
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": {
+    "trung": "连动句（2）",
+    "viet": "Câu liên động (2): động từ 1 + 着 + động từ 2"
+   },
+   "mau": "Động từ 1 + 着 + (tân ngữ 1) + động từ 2 + (tân ngữ 2)",
+   "giaiThich": "Trợ từ động thái 着 đặt sau động từ thứ nhất, cho biết động tác thứ hai được làm trong trạng thái hoặc theo cách nào. Hành động chính là động từ thứ hai; động từ thứ nhất chỉ cách làm. Giống tiếng Việt \"đi bộ đi\", \"ngồi xem\", \"vừa cười vừa chạy lại\": 走着去 = đi bộ đi, 坐着看电视 = ngồi xem ti vi.",
+   "viDu": [
+    {
+     "trung": "咱们走着去吧。",
+     "pinyin": [
+      "zán",
+      "men",
+      "zǒu",
+      "zhe",
+      "qù",
+      "ba",
+      ""
+     ],
+     "viet": "Mình đi bộ đi nhé."
+    },
+    {
+     "trung": "她笑着跑过来了。",
+     "pinyin": [
+      "tā",
+      "xiào",
+      "zhe",
+      "pǎo",
+      "guò",
+      "lái",
+      "le",
+      ""
+     ],
+     "viet": "Con bé vừa cười vừa chạy lại."
+    },
+    {
+     "trung": "我和小雪在门口坐着等你。",
+     "pinyin": [
+      "wǒ",
+      "hé",
+      "Xiǎo",
+      "xuě",
+      "zài",
+      "mén",
+      "kǒu",
+      "zuò",
+      "zhe",
+      "děng",
+      "nǐ",
+      ""
+     ],
+     "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (雪). 等 đọc thành thanh 2 khi đứng trước thanh 3 (你).",
+     "viet": "Anh với Tiểu Tuyết ngồi đợi em ở cửa."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "A：你们怎么去公园？B：公园很近，我们___。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "men",
+       "zěn",
+       "me",
+       "qù",
+       "gōng",
+       "yuán",
+       "",
+       "",
+       "",
+       "gōng",
+       "yuán",
+       "hěn",
+       "jìn",
+       "",
+       "wǒ",
+       "men",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "Đi bộ đi",
+     "mau": {
+      "trung": "A：你们怎么去公园？B：公园很近，我们走着去。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "men",
+       "zěn",
+       "me",
+       "qù",
+       "gōng",
+       "yuán",
+       "",
+       "",
+       "",
+       "gōng",
+       "yuán",
+       "hěn",
+       "jìn",
+       "",
+       "wǒ",
+       "men",
+       "zǒu",
+       "zhe",
+       "qù",
+       ""
+      ],
+      "viet": "A: Các bạn đi công viên bằng gì? B: Công viên gần lắm, bọn mình đi bộ đi."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：爷爷在干什么？B：他在外面___。",
+      "pinyin": [
+       "",
+       "",
+       "yé",
+       "ye",
+       "zài",
+       "gàn",
+       "shén",
+       "me",
+       "",
+       "",
+       "",
+       "tā",
+       "zài",
+       "wài",
+       "miàn",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "Ngồi uống trà",
+     "mau": {
+      "trung": "A：爷爷在干什么？B：他在外面坐着喝茶。",
+      "pinyin": [
+       "",
+       "",
+       "yé",
+       "ye",
+       "zài",
+       "gàn",
+       "shén",
+       "me",
+       "",
+       "",
+       "",
+       "tā",
+       "zài",
+       "wài",
+       "miàn",
+       "zuò",
+       "zhe",
+       "hē",
+       "chá",
+       ""
+      ],
+      "viet": "A: Ông đang làm gì thế? B: Ông đang ngồi uống trà ở ngoài."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：你们老师怎么上课？B：我们老师常常___。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "men",
+       "lǎo",
+       "shī",
+       "zěn",
+       "me",
+       "shàng",
+       "kè",
+       "",
+       "",
+       "",
+       "wǒ",
+       "men",
+       "lǎo",
+       "shī",
+       "cháng",
+       "cháng",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "Đứng giảng bài",
+     "mau": {
+      "trung": "A：你们老师怎么上课？B：我们老师常常站着上课。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "men",
+       "lǎo",
+       "shī",
+       "zěn",
+       "me",
+       "shàng",
+       "kè",
+       "",
+       "",
+       "",
+       "wǒ",
+       "men",
+       "lǎo",
+       "shī",
+       "cháng",
+       "cháng",
+       "zhàn",
+       "zhe",
+       "shàng",
+       "kè",
+       ""
+      ],
+      "viet": "A: Thầy các bạn giảng bài thế nào? B: Thầy bọn mình thường đứng giảng bài."
+     }
+    }
+   ]
+  },
+  {
+   "ten": {
+    "trung": "比较句（10）",
+    "viet": "Câu so sánh (10): A 不比 B + tính từ"
+   },
+   "mau": "A + 不比 + B + tính từ (+ 多少)",
+   "giaiThich": "A 不比 B + tính từ nghĩa là A và B không chênh nhau mấy, A không hơn B ở điểm đó. Hay dùng để nói hai thứ gần như nhau, hoặc để phản bác ý kiến của người khác, giống \"đâu có … hơn\", \"cũng chẳng … hơn\" trong tiếng Việt. Thêm 多少 ở cuối (不比……贵多少) nghĩa là \"chẳng … hơn bao nhiêu\". Lưu ý: 不比 khác 没有: 裙子没有短裤贵 = váy rẻ hơn quần soóc; còn 裙子不比短裤贵 = váy không đắt hơn (giá gần như nhau). Trong câu so sánh có 比, trước tính từ có thể thêm 更 hoặc 还 để nói mức độ cao hơn nữa (比短裤更好看), nhưng không thêm 很, 非常.",
+   "viDu": [
+    {
+     "trung": "裙子不比短裤贵多少。",
+     "pinyin": [
+      "qún",
+      "zi",
+      "bù",
+      "bǐ",
+      "duǎn",
+      "kù",
+      "guì",
+      "duō",
+      "shao",
+      ""
+     ],
+     "ghiChuBienDieu": "比 đọc thành thanh 2 khi đứng trước thanh 3 (短).",
+     "viet": "Váy chẳng đắt hơn quần soóc bao nhiêu."
+    },
+    {
+     "trung": "穿裙子也不比穿短裤热。",
+     "pinyin": [
+      "chuān",
+      "qún",
+      "zi",
+      "yě",
+      "bù",
+      "bǐ",
+      "chuān",
+      "duǎn",
+      "kù",
+      "rè",
+      ""
+     ],
+     "viet": "Mặc váy cũng đâu có nóng hơn mặc quần soóc."
+    },
+    {
+     "trung": "弟弟的个子不比哥哥矮。",
+     "pinyin": [
+      "dì",
+      "di",
+      "de",
+      "gè",
+      "zi",
+      "bù",
+      "bǐ",
+      "gē",
+      "ge",
+      "ǎi",
+      ""
+     ],
+     "viet": "Em trai cũng chẳng thấp hơn anh."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "A：坐地铁比打车慢吧？B：___，地铁不用等红绿灯。",
+      "pinyin": [
+       "",
+       "",
+       "zuò",
+       "dì",
+       "tiě",
+       "bǐ",
+       "dǎ",
+       "chē",
+       "màn",
+       "ba",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "dì",
+       "tiě",
+       "bù",
+       "yòng",
+       "děng",
+       "hóng",
+       "lǜ",
+       "dēng",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (用). 铁比打: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu."
+     },
+     "goiY": "Phản bác: không chậm hơn",
+     "mau": {
+      "trung": "A：坐地铁比打车慢吧？B：坐地铁不比打车慢，地铁不用等红绿灯。",
+      "pinyin": [
+       "",
+       "",
+       "zuò",
+       "dì",
+       "tiě",
+       "bǐ",
+       "dǎ",
+       "chē",
+       "màn",
+       "ba",
+       "",
+       "",
+       "",
+       "zuò",
+       "dì",
+       "tiě",
+       "bù",
+       "bǐ",
+       "dǎ",
+       "chē",
+       "màn",
+       "",
+       "dì",
+       "tiě",
+       "bù",
+       "yòng",
+       "děng",
+       "hóng",
+       "lǜ",
+       "dēng",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (用). 铁比打: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu. 比 đọc thành thanh 2 khi đứng trước thanh 3 (打).",
+      "viet": "A: Đi tàu điện ngầm chậm hơn đi taxi nhỉ? B: Đi tàu điện ngầm đâu có chậm hơn taxi, tàu điện ngầm không phải chờ đèn đỏ."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：你妹妹比你高吧？B：___，我们差不多高。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "mèi",
+       "mei",
+       "bǐ",
+       "nǐ",
+       "gāo",
+       "ba",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "wǒ",
+       "men",
+       "chà",
+       "bù",
+       "duō",
+       "gāo",
+       ""
+      ],
+      "ghiChuBienDieu": "比 đọc thành thanh 2 khi đứng trước thanh 3 (你)."
+     },
+     "goiY": "Phản bác: không cao hơn",
+     "mau": {
+      "trung": "A：你妹妹比你高吧？B：她不比我高，我们差不多高。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "mèi",
+       "mei",
+       "bǐ",
+       "nǐ",
+       "gāo",
+       "ba",
+       "",
+       "",
+       "",
+       "tā",
+       "bù",
+       "bǐ",
+       "wǒ",
+       "gāo",
+       "",
+       "wǒ",
+       "men",
+       "chà",
+       "bù",
+       "duō",
+       "gāo",
+       ""
+      ],
+      "ghiChuBienDieu": "比 đọc thành thanh 2 khi đứng trước thanh 3 (你). 比 đọc thành thanh 2 khi đứng trước thanh 3 (我).",
+      "viet": "A: Em gái cậu cao hơn cậu nhỉ? B: Nó đâu có cao hơn mình, bọn mình cao gần bằng nhau."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：这个西瓜比那个甜吗？B：___，你买哪个都行。",
+      "pinyin": [
+       "",
+       "",
+       "zhè",
+       "ge",
+       "xī",
+       "guā",
+       "bǐ",
+       "nà",
+       "ge",
+       "tián",
+       "ma",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "nǐ",
+       "mǎi",
+       "nǎ",
+       "ge",
+       "dōu",
+       "xíng",
+       ""
+      ],
+      "ghiChuBienDieu": "你买哪: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu."
+     },
+     "goiY": "Ngọt như nhau",
+     "mau": {
+      "trung": "A：这个西瓜比那个甜吗？B：这个不比那个甜，你买哪个都行。",
+      "pinyin": [
+       "",
+       "",
+       "zhè",
+       "ge",
+       "xī",
+       "guā",
+       "bǐ",
+       "nà",
+       "ge",
+       "tián",
+       "ma",
+       "",
+       "",
+       "",
+       "zhè",
+       "ge",
+       "bù",
+       "bǐ",
+       "nà",
+       "ge",
+       "tián",
+       "",
+       "nǐ",
+       "mǎi",
+       "nǎ",
+       "ge",
+       "dōu",
+       "xíng",
+       ""
+      ],
+      "ghiChuBienDieu": "你买哪: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+      "viet": "A: Quả dưa này ngọt hơn quả kia không? B: Quả này cũng chẳng ngọt hơn quả kia, chị mua quả nào cũng được."
+     }
+    }
+   ]
+  },
+  {
+   "ten": {
+    "trung": "程度补语（3）",
+    "viet": "Bổ ngữ trình độ (3): … 极了"
+   },
+   "mau": "Tính từ / động từ tâm lý + 极了",
+   "giaiThich": "极了 đặt sau tính từ (甜, 热, 好吃…) hoặc động từ chỉ tâm lý (喜欢, 高兴…) để nói mức độ rất cao, giống \"… cực kỳ\", \"… lắm\", \"… quá chừng\" trong tiếng Việt. 极了 đứng ngay sau từ đó, không cần 得, và trước từ đó không thêm 很, 非常: nói 甜极了, không nói 很甜极了.",
+   "viDu": [
+    {
+     "trung": "这块冰西瓜甜极了。",
+     "pinyin": [
+      "zhè",
+      "kuài",
+      "bīng",
+      "xī",
+      "guā",
+      "tián",
+      "jí",
+      "le",
+      ""
+     ],
+     "viet": "Miếng dưa hấu ướp lạnh này ngọt cực kỳ."
+    },
+    {
+     "trung": "今天热极了，我们别出去了。",
+     "pinyin": [
+      "jīn",
+      "tiān",
+      "rè",
+      "jí",
+      "le",
+      "",
+      "wǒ",
+      "men",
+      "bié",
+      "chū",
+      "qù",
+      "le",
+      ""
+     ],
+     "viet": "Hôm nay nóng kinh khủng, mình đừng ra ngoài nữa."
+    },
+    {
+     "trung": "听说要买新自行车，小雪高兴极了。",
+     "pinyin": [
+      "tīng",
+      "shuō",
+      "yào",
+      "mǎi",
+      "xīn",
+      "zì",
+      "xíng",
+      "chē",
+      "",
+      "Xiǎo",
+      "xuě",
+      "gāo",
+      "xìng",
+      "jí",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (雪).",
+     "viet": "Nghe nói sắp được mua xe đạp mới, Tiểu Tuyết vui lắm."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "A：你觉得这家饭馆的菜怎么样？B：___，我们下次再来吧。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "jué",
+       "de",
+       "zhè",
+       "jiā",
+       "fàn",
+       "guǎn",
+       "de",
+       "cài",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "wǒ",
+       "men",
+       "xià",
+       "cì",
+       "zài",
+       "lái",
+       "ba",
+       ""
+      ]
+     },
+     "goiY": "Ngon cực kỳ",
+     "mau": {
+      "trung": "A：你觉得这家饭馆的菜怎么样？B：好吃极了，我们下次再来吧。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "jué",
+       "de",
+       "zhè",
+       "jiā",
+       "fàn",
+       "guǎn",
+       "de",
+       "cài",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "hǎo",
+       "chī",
+       "jí",
+       "le",
+       "",
+       "wǒ",
+       "men",
+       "xià",
+       "cì",
+       "zài",
+       "lái",
+       "ba",
+       ""
+      ],
+      "viet": "A: Cậu thấy món ăn ở quán này thế nào? B: Ngon cực kỳ, lần sau mình lại đến nhé."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：昨天的考试难吗？B：___，很多题我都不会。",
+      "pinyin": [
+       "",
+       "",
+       "zuó",
+       "tiān",
+       "de",
+       "kǎo",
+       "shì",
+       "nán",
+       "ma",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "hěn",
+       "duō",
+       "tí",
+       "wǒ",
+       "dōu",
+       "bù",
+       "huì",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (会)."
+     },
+     "goiY": "Khó cực kỳ",
+     "mau": {
+      "trung": "A：昨天的考试难吗？B：难极了，很多题我都不会。",
+      "pinyin": [
+       "",
+       "",
+       "zuó",
+       "tiān",
+       "de",
+       "kǎo",
+       "shì",
+       "nán",
+       "ma",
+       "",
+       "",
+       "",
+       "nán",
+       "jí",
+       "le",
+       "",
+       "hěn",
+       "duō",
+       "tí",
+       "wǒ",
+       "dōu",
+       "bù",
+       "huì",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (会).",
+      "viet": "A: Bài thi hôm qua có khó không? B: Khó kinh khủng, nhiều câu mình không làm được."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：周末去爬山累不累？B：___，回家就睡觉了。",
+      "pinyin": [
+       "",
+       "",
+       "zhōu",
+       "mò",
+       "qù",
+       "pá",
+       "shān",
+       "lèi",
+       "bù",
+       "lèi",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "huí",
+       "jiā",
+       "jiù",
+       "shuì",
+       "jiào",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "不 trong 累不累 đọc nhẹ (thanh nhẹ)."
+     },
+     "goiY": "Mệt cực kỳ",
+     "mau": {
+      "trung": "A：周末去爬山累不累？B：累极了，回家就睡觉了。",
+      "pinyin": [
+       "",
+       "",
+       "zhōu",
+       "mò",
+       "qù",
+       "pá",
+       "shān",
+       "lèi",
+       "bù",
+       "lèi",
+       "",
+       "",
+       "",
+       "lèi",
+       "jí",
+       "le",
+       "",
+       "huí",
+       "jiā",
+       "jiù",
+       "shuì",
+       "jiào",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "不 trong 累不累 đọc nhẹ (thanh nhẹ).",
+      "viet": "A: Cuối tuần đi leo núi có mệt không? B: Mệt rã rời, về nhà là ngủ luôn."
+     }
+    }
+   ]
+  },
+  {
+   "ten": {
+    "trung": "递进复句“不但……，而且……”",
+    "viet": "Câu tăng tiến 不但……，而且……: không những … mà còn …"
+   },
+   "mau": "Chủ ngữ + 不但 + A，而且 + B ／ 不但 + chủ ngữ 1 + A，而且 + chủ ngữ 2 + (也) + B",
+   "giaiThich": "Nối hai vế, vế sau nói thêm một ý ở mức cao hơn vế trước, giống \"không những … mà còn …\" trong tiếng Việt. Nếu hai vế CÙNG chủ ngữ thì 不但 đứng SAU chủ ngữ (电视不但便宜，而且……). Nếu hai vế KHÁC chủ ngữ thì 不但 đứng TRƯỚC chủ ngữ thứ nhất, và vế sau thường có 也 (不但我喜欢，而且她也喜欢).",
+   "viDu": [
+    {
+     "trung": "现在的电视不但便宜，而且用起来非常方便。",
+     "pinyin": [
+      "xiàn",
+      "zài",
+      "de",
+      "diàn",
+      "shì",
+      "bù",
+      "dàn",
+      "pián",
+      "yi",
+      "",
+      "ér",
+      "qiě",
+      "yòng",
+      "qǐ",
+      "lái",
+      "fēi",
+      "cháng",
+      "fāng",
+      "biàn",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (但).",
+     "viet": "Ti vi bây giờ không những rẻ mà dùng còn rất tiện."
+    },
+    {
+     "trung": "这家店的水果不但新鲜，而且很甜。",
+     "pinyin": [
+      "zhè",
+      "jiā",
+      "diàn",
+      "de",
+      "shuǐ",
+      "guǒ",
+      "bù",
+      "dàn",
+      "xīn",
+      "xiān",
+      "",
+      "ér",
+      "qiě",
+      "hěn",
+      "tián",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (但). 水 đọc thành thanh 2 khi đứng trước thanh 3 (果). 且 đọc thành thanh 2 khi đứng trước thanh 3 (很).",
+     "viet": "Hoa quả cửa hàng này không những tươi mà còn rất ngọt."
+    },
+    {
+     "trung": "不但我喜欢这条裙子，而且我妹妹也喜欢。",
+     "pinyin": [
+      "bù",
+      "dàn",
+      "wǒ",
+      "xǐ",
+      "huan",
+      "zhè",
+      "tiáo",
+      "qún",
+      "zi",
+      "",
+      "ér",
+      "qiě",
+      "wǒ",
+      "mèi",
+      "mei",
+      "yě",
+      "xǐ",
+      "huan",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (但). 我 đọc thành thanh 2 khi đứng trước thanh 3 (喜). 且 đọc thành thanh 2 khi đứng trước thanh 3 (我). 也 đọc thành thanh 2 khi đứng trước thanh 3 (喜).",
+     "viet": "Không những tôi thích chiếc váy này mà em gái tôi cũng thích."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "A：你为什么常去那家水果店？B：___。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "wèi",
+       "shén",
+       "me",
+       "cháng",
+       "qù",
+       "nà",
+       "jiā",
+       "shuǐ",
+       "guǒ",
+       "diàn",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "水 đọc thành thanh 2 khi đứng trước thanh 3 (果)."
+     },
+     "goiY": "Tươi và rẻ",
+     "mau": {
+      "trung": "A：你为什么常去那家水果店？B：那家店的水果不但新鲜，而且很便宜。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "wèi",
+       "shén",
+       "me",
+       "cháng",
+       "qù",
+       "nà",
+       "jiā",
+       "shuǐ",
+       "guǒ",
+       "diàn",
+       "",
+       "",
+       "",
+       "nà",
+       "jiā",
+       "diàn",
+       "de",
+       "shuǐ",
+       "guǒ",
+       "bù",
+       "dàn",
+       "xīn",
+       "xiān",
+       "",
+       "ér",
+       "qiě",
+       "hěn",
+       "pián",
+       "yi",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (但). 水 đọc thành thanh 2 khi đứng trước thanh 3 (果). 水 đọc thành thanh 2 khi đứng trước thanh 3 (果). 且 đọc thành thanh 2 khi đứng trước thanh 3 (很).",
+      "viet": "A: Sao cậu hay đến cửa hàng hoa quả đó thế? B: Hoa quả ở đó không những tươi mà còn rẻ."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：你的新同学怎么样？B：他___。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "de",
+       "xīn",
+       "tóng",
+       "xué",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "tā",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "Hát hay và nhảy giỏi",
+     "mau": {
+      "trung": "A：你的新同学怎么样？B：他不但唱歌唱得好，而且跳舞也跳得很好。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "de",
+       "xīn",
+       "tóng",
+       "xué",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "tā",
+       "bù",
+       "dàn",
+       "chàng",
+       "gē",
+       "chàng",
+       "de",
+       "hǎo",
+       "",
+       "ér",
+       "qiě",
+       "tiào",
+       "wǔ",
+       "yě",
+       "tiào",
+       "de",
+       "hěn",
+       "hǎo",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (但). 舞 đọc thành thanh 2 khi đứng trước thanh 3 (也). 很 đọc thành thanh 2 khi đứng trước thanh 3 (好).",
+      "viet": "A: Bạn học mới của cậu thế nào? B: Cậu ấy không những hát hay mà nhảy cũng rất giỏi."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：谁会骑自行车？B：___。",
+      "pinyin": [
+       "",
+       "",
+       "shéi",
+       "huì",
+       "qí",
+       "zì",
+       "xíng",
+       "chē",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "Khác chủ ngữ: tôi và em trai",
+     "mau": {
+      "trung": "A：谁会骑自行车？B：不但我会骑，而且我弟弟也会骑。",
+      "pinyin": [
+       "",
+       "",
+       "shéi",
+       "huì",
+       "qí",
+       "zì",
+       "xíng",
+       "chē",
+       "",
+       "",
+       "",
+       "bù",
+       "dàn",
+       "wǒ",
+       "huì",
+       "qí",
+       "",
+       "ér",
+       "qiě",
+       "wǒ",
+       "dì",
+       "di",
+       "yě",
+       "huì",
+       "qí",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (但). 且 đọc thành thanh 2 khi đứng trước thanh 3 (我).",
+      "viet": "A: Ai biết đi xe đạp? B: Không những tôi biết đi mà em trai tôi cũng biết."
+     }
+    }
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [
+      {
+       "trung": "旧",
+       "pinyin": [
+        "jiù"
+       ]
+      },
+      {
+       "trung": "矮",
+       "pinyin": [
+        "ǎi"
+       ]
+      },
+      {
+       "trung": "试",
+       "pinyin": [
+        "shì"
+       ]
+      },
+      {
+       "trung": "合适",
+       "pinyin": [
+        "hé",
+        "shì"
+       ]
+      },
+      {
+       "trung": "决定",
+       "pinyin": [
+        "jué",
+        "dìng"
+       ]
+      }
+     ],
+     "cau": [
+      {
+       "trung": "这件衣服是我十年前买的，已经很___了。",
+       "pinyin": [
+        "zhè",
+        "jiàn",
+        "yī",
+        "fu",
+        "shì",
+        "wǒ",
+        "shí",
+        "nián",
+        "qián",
+        "mǎi",
+        "de",
+        "",
+        "yǐ",
+        "jīng",
+        "hěn",
+        "",
+        "",
+        "",
+        "le",
+        ""
+       ],
+       "dapAn": "旧",
+       "viet": "Chiếc áo này tôi mua mười năm trước, đã cũ lắm rồi."
+      },
+      {
+       "trung": "弟弟比我___，可是他跑得比我快。",
+       "pinyin": [
+        "dì",
+        "di",
+        "bǐ",
+        "wǒ",
+        "",
+        "",
+        "",
+        "",
+        "kě",
+        "shì",
+        "tā",
+        "pǎo",
+        "de",
+        "bǐ",
+        "wǒ",
+        "kuài",
+        ""
+       ],
+       "ghiChuBienDieu": "比 đọc thành thanh 2 khi đứng trước thanh 3 (我). 比 đọc thành thanh 2 khi đứng trước thanh 3 (我).",
+       "dapAn": "矮",
+       "viet": "Em trai thấp hơn tôi, nhưng chạy nhanh hơn tôi."
+      },
+      {
+       "trung": "这双鞋你先___一下，看看大小怎么样。",
+       "pinyin": [
+        "zhè",
+        "shuāng",
+        "xié",
+        "nǐ",
+        "xiān",
+        "",
+        "",
+        "",
+        "yī",
+        "xià",
+        "",
+        "kàn",
+        "kan",
+        "dà",
+        "xiǎo",
+        "zěn",
+        "me",
+        "yàng",
+        ""
+       ],
+       "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (下). 小 đọc thành thanh 2 khi đứng trước thanh 3 (怎).",
+       "dapAn": "试",
+       "viet": "Đôi giày này bạn thử trước đã, xem cỡ thế nào."
+      },
+      {
+       "trung": "这条裤子大小很___，就买这条吧。",
+       "pinyin": [
+        "zhè",
+        "tiáo",
+        "kù",
+        "zi",
+        "dà",
+        "xiǎo",
+        "hěn",
+        "",
+        "",
+        "",
+        "",
+        "jiù",
+        "mǎi",
+        "zhè",
+        "tiáo",
+        "ba",
+        ""
+       ],
+       "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (很).",
+       "dapAn": "合适",
+       "viet": "Chiếc quần này cỡ rất vừa, mua chiếc này đi."
+      },
+      {
+       "trung": "放假去哪儿旅游，我们还没___。",
+       "pinyin": [
+        "fàng",
+        "jià",
+        "qù",
+        "nǎr",
+        "",
+        "lǚ",
+        "yóu",
+        "",
+        "wǒ",
+        "men",
+        "hái",
+        "méi",
+        "",
+        "",
+        "",
+        ""
+       ],
+       "dapAn": "决定",
+       "viet": "Kỳ nghỉ đi du lịch ở đâu, chúng tôi vẫn chưa quyết định."
+      }
+     ]
+    },
+    {
+     "tu": [
+      {
+       "trung": "新鲜",
+       "pinyin": [
+        "xīn",
+        "xiān"
+       ]
+      },
+      {
+       "trung": "一共",
+       "pinyin": [
+        "yī",
+        "gòng"
+       ]
+      },
+      {
+       "trung": "更",
+       "pinyin": [
+        "gèng"
+       ]
+      },
+      {
+       "trung": "结婚",
+       "pinyin": [
+        "jié",
+        "hūn"
+       ]
+      },
+      {
+       "trung": "声",
+       "pinyin": [
+        "shēng"
+       ]
+      }
+     ],
+     "cau": [
+      {
+       "trung": "这些菜是早上刚买的，非常___。",
+       "pinyin": [
+        "zhè",
+        "xiē",
+        "cài",
+        "shì",
+        "zǎo",
+        "shang",
+        "gāng",
+        "mǎi",
+        "de",
+        "",
+        "fēi",
+        "cháng",
+        "",
+        "",
+        "",
+        ""
+       ],
+       "dapAn": "新鲜",
+       "viet": "Rau này mới mua sáng nay, rất tươi."
+      },
+      {
+       "trung": "我买了三个苹果和两斤香蕉，___花了二十块。",
+       "pinyin": [
+        "wǒ",
+        "mǎi",
+        "le",
+        "sān",
+        "ge",
+        "píng",
+        "guǒ",
+        "hé",
+        "liǎng",
+        "jīn",
+        "xiāng",
+        "jiāo",
+        "",
+        "",
+        "",
+        "",
+        "huā",
+        "le",
+        "èr",
+        "shí",
+        "kuài",
+        ""
+       ],
+       "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (买).",
+       "dapAn": "一共",
+       "viet": "Tôi mua ba quả táo và hai cân chuối, tổng cộng hết hai mươi tệ."
+      },
+      {
+       "trung": "这件衣服很好看，那件___好看。",
+       "pinyin": [
+        "zhè",
+        "jiàn",
+        "yī",
+        "fu",
+        "hěn",
+        "hǎo",
+        "kàn",
+        "",
+        "nà",
+        "jiàn",
+        "",
+        "",
+        "",
+        "hǎo",
+        "kàn",
+        ""
+       ],
+       "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (好).",
+       "dapAn": "更",
+       "viet": "Chiếc áo này rất đẹp, chiếc kia còn đẹp hơn."
+      },
+      {
+       "trung": "他们两个认识五年了，打算明年___。",
+       "pinyin": [
+        "tā",
+        "men",
+        "liǎng",
+        "ge",
+        "rèn",
+        "shi",
+        "wǔ",
+        "nián",
+        "le",
+        "",
+        "dǎ",
+        "suàn",
+        "míng",
+        "nián",
+        "",
+        "",
+        "",
+        ""
+       ],
+       "dapAn": "结婚",
+       "viet": "Hai người họ quen nhau năm năm rồi, định sang năm cưới."
+      },
+      {
+       "trung": "门外有人叫了一___，小狗马上跑过去了。",
+       "pinyin": [
+        "mén",
+        "wài",
+        "yǒu",
+        "rén",
+        "jiào",
+        "le",
+        "yī",
+        "",
+        "",
+        "",
+        "",
+        "xiǎo",
+        "gǒu",
+        "mǎ",
+        "shàng",
+        "pǎo",
+        "guò",
+        "qù",
+        "le",
+        ""
+       ],
+       "ghiChuBienDieu": "小狗马: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+       "dapAn": "声",
+       "viet": "Ngoài cửa có người gọi một tiếng, chú chó con lập tức chạy ra."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Chọn câu trả lời thích hợp (A–E)",
+   "chung": [
+    {
+     "trung": "不贵，香蕉三块钱一斤。",
+     "pinyin": [
+      "bù",
+      "guì",
+      "",
+      "xiāng",
+      "jiāo",
+      "sān",
+      "kuài",
+      "qián",
+      "yī",
+      "jīn",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (贵). 一 đọc thành yì vì đứng trước thanh 1 (斤)."
+    },
+    {
+     "trung": "大小合适，颜色也好看，就买它吧。",
+     "pinyin": [
+      "dà",
+      "xiǎo",
+      "hé",
+      "shì",
+      "",
+      "yán",
+      "sè",
+      "yě",
+      "hǎo",
+      "kàn",
+      "",
+      "jiù",
+      "mǎi",
+      "tā",
+      "ba",
+      ""
+     ],
+     "ghiChuBienDieu": "也 đọc thành thanh 2 khi đứng trước thanh 3 (好)."
+    },
+    {
+     "trung": "不远，我们走着去吧。",
+     "pinyin": [
+      "bù",
+      "yuǎn",
+      "",
+      "wǒ",
+      "men",
+      "zǒu",
+      "zhe",
+      "qù",
+      "ba",
+      ""
+     ]
+    },
+    {
+     "trung": "好，我试一下这条黄色的。",
+     "pinyin": [
+      "hǎo",
+      "",
+      "wǒ",
+      "shì",
+      "yī",
+      "xià",
+      "zhè",
+      "tiáo",
+      "huáng",
+      "sè",
+      "de",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (下)."
+    },
+    {
+     "trung": "甜极了，你也尝尝。",
+     "pinyin": [
+      "tián",
+      "jí",
+      "le",
+      "",
+      "nǐ",
+      "yě",
+      "cháng",
+      "chang",
+      ""
+     ],
+     "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (也)."
+    }
+   ],
+   "cau": [
+    {
+     "hoi": {
+      "trung": "这个西瓜怎么样？",
+      "pinyin": [
+       "zhè",
+       "ge",
+       "xī",
+       "guā",
+       "zěn",
+       "me",
+       "yàng",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "E",
+     "viet": "Quả dưa hấu này thế nào? — Ngọt cực kỳ, cậu cũng nếm thử đi."
+    },
+    {
+     "hoi": {
+      "trung": "香蕉贵不贵？",
+      "pinyin": [
+       "xiāng",
+       "jiāo",
+       "guì",
+       "bù",
+       "guì",
+       ""
+      ],
+      "ghiChuBienDieu": "不 trong 贵不贵 đọc nhẹ (thanh nhẹ)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "A",
+     "viet": "Chuối có đắt không? — Không đắt, chuối ba tệ một cân."
+    },
+    {
+     "hoi": {
+      "trung": "你觉得我穿这件衬衫怎么样？",
+      "pinyin": [
+       "nǐ",
+       "jué",
+       "de",
+       "wǒ",
+       "chuān",
+       "zhè",
+       "jiàn",
+       "chèn",
+       "shān",
+       "zěn",
+       "me",
+       "yàng",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "B",
+     "viet": "Cậu thấy mình mặc chiếc sơ mi này thế nào? — Cỡ vừa, màu cũng đẹp, mua nó đi."
+    },
+    {
+     "hoi": {
+      "trung": "商场离这儿远吗？",
+      "pinyin": [
+       "shāng",
+       "chǎng",
+       "lí",
+       "zhèr",
+       "",
+       "yuǎn",
+       "ma",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "C",
+     "viet": "Trung tâm thương mại có xa đây không? — Không xa, mình đi bộ đi."
+    },
+    {
+     "hoi": {
+      "trung": "那边的裙子不错，你去试试吧。",
+      "pinyin": [
+       "nà",
+       "bian",
+       "de",
+       "qún",
+       "zi",
+       "bù",
+       "cuò",
+       "",
+       "nǐ",
+       "qù",
+       "shì",
+       "shi",
+       "ba",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (错)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "D",
+     "viet": "Váy bên kia đẹp đấy, cậu đi thử xem. — Ừ, mình thử chiếc màu vàng này."
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc đoạn văn, chọn đáp án đúng",
+   "cau": [
+    {
+     "hoi": {
+      "trung": "小明以前比哥哥矮，这一年他长高了很多，现在已经不比哥哥矮了。★小明这一年怎么了？",
+      "pinyin": [
+       "Xiǎo",
+       "Míng",
+       "yǐ",
+       "qián",
+       "bǐ",
+       "gē",
+       "ge",
+       "ǎi",
+       "",
+       "zhè",
+       "yī",
+       "nián",
+       "tā",
+       "zhǎng",
+       "gāo",
+       "le",
+       "hěn",
+       "duō",
+       "",
+       "xiàn",
+       "zài",
+       "yǐ",
+       "jīng",
+       "bù",
+       "bǐ",
+       "gē",
+       "ge",
+       "ǎi",
+       "le",
+       "",
+       "",
+       "Xiǎo",
+       "Míng",
+       "zhè",
+       "yī",
+       "nián",
+       "zěn",
+       "me",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (年). 一 đọc thành yì vì đứng trước thanh 2 (年)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "长高了很多",
+       "pinyin": [
+        "zhǎng",
+        "gāo",
+        "le",
+        "hěn",
+        "duō"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "变矮了",
+       "pinyin": [
+        "biàn",
+        "ǎi",
+        "le"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "没长高",
+       "pinyin": [
+        "méi",
+        "zhǎng",
+        "gāo"
+       ]
+      }
+     ],
+     "dapAn": "A",
+     "viet": "Trước đây Tiểu Minh thấp hơn anh trai, năm nay cậu ấy cao lên nhiều, bây giờ đã không thấp hơn anh nữa. ★ Năm nay Tiểu Minh thế nào?"
+    },
+    {
+     "hoi": {
+      "trung": "这家商店今天买二送一。王一雪买了两条裙子，商店又送了她一条短裤。★王一雪一共拿回家几件衣服？",
+      "pinyin": [
+       "zhè",
+       "jiā",
+       "shāng",
+       "diàn",
+       "jīn",
+       "tiān",
+       "mǎi",
+       "èr",
+       "sòng",
+       "yī",
+       "",
+       "Wáng",
+       "Yī",
+       "xuě",
+       "mǎi",
+       "le",
+       "liǎng",
+       "tiáo",
+       "qún",
+       "zi",
+       "",
+       "shāng",
+       "diàn",
+       "yòu",
+       "sòng",
+       "le",
+       "tā",
+       "yī",
+       "tiáo",
+       "duǎn",
+       "kù",
+       "",
+       "",
+       "Wáng",
+       "Yī",
+       "xuě",
+       "yī",
+       "gòng",
+       "ná",
+       "huí",
+       "jiā",
+       "jǐ",
+       "jiàn",
+       "yī",
+       "fu",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (条). 一 đọc thành yí vì đứng trước thanh 4 (共). 雪 đọc thành thanh 2 khi đứng trước thanh 3 (买)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "两件",
+       "pinyin": [
+        "liǎng",
+        "jiàn"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "三件",
+       "pinyin": [
+        "sān",
+        "jiàn"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "四件",
+       "pinyin": [
+        "sì",
+        "jiàn"
+       ]
+      }
+     ],
+     "dapAn": "B",
+     "viet": "Hôm nay cửa hàng này mua hai tặng một. Vương Nhất Tuyết mua hai chiếc váy, cửa hàng tặng thêm cho cô ấy một chiếc quần soóc. ★ Vương Nhất Tuyết mang về nhà tổng cộng mấy món đồ?"
+    },
+    {
+     "hoi": {
+      "trung": "以前我上学都是坐公交车。现在家旁边有了一条新路，我每天骑着自行车去学校，只要十分钟。★他现在怎么去学校？",
+      "pinyin": [
+       "yǐ",
+       "qián",
+       "wǒ",
+       "shàng",
+       "xué",
+       "dōu",
+       "shì",
+       "zuò",
+       "gōng",
+       "jiāo",
+       "chē",
+       "",
+       "xiàn",
+       "zài",
+       "jiā",
+       "páng",
+       "biān",
+       "yǒu",
+       "le",
+       "yī",
+       "tiáo",
+       "xīn",
+       "lù",
+       "",
+       "wǒ",
+       "měi",
+       "tiān",
+       "qí",
+       "zhe",
+       "zì",
+       "xíng",
+       "chē",
+       "qù",
+       "xué",
+       "xiào",
+       "",
+       "zhǐ",
+       "yào",
+       "shí",
+       "fēn",
+       "zhōng",
+       "",
+       "",
+       "tā",
+       "xiàn",
+       "zài",
+       "zěn",
+       "me",
+       "qù",
+       "xué",
+       "xiào",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (条). 我 đọc thành thanh 2 khi đứng trước thanh 3 (每)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "坐公交车",
+       "pinyin": [
+        "zuò",
+        "gōng",
+        "jiāo",
+        "chē"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "骑自行车",
+       "pinyin": [
+        "qí",
+        "zì",
+        "xíng",
+        "chē"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "走路",
+       "pinyin": [
+        "zǒu",
+        "lù"
+       ]
+      }
+     ],
+     "dapAn": "B",
+     "viet": "Trước đây tôi đi học toàn đi xe buýt. Bây giờ cạnh nhà có một con đường mới, ngày nào tôi cũng đạp xe đến trường, chỉ mất mười phút. ★ Bây giờ cậu ấy đến trường bằng gì?"
+    },
+    {
+     "hoi": {
+      "trung": "我家的电视是十年前买的，已经很旧了。新电视不但很大，而且说一声就能开机。我们决定这个周末去买一个。★他们为什么要买新电视？",
+      "pinyin": [
+       "wǒ",
+       "jiā",
+       "de",
+       "diàn",
+       "shì",
+       "shì",
+       "shí",
+       "nián",
+       "qián",
+       "mǎi",
+       "de",
+       "",
+       "yǐ",
+       "jīng",
+       "hěn",
+       "jiù",
+       "le",
+       "",
+       "xīn",
+       "diàn",
+       "shì",
+       "bù",
+       "dàn",
+       "hěn",
+       "dà",
+       "",
+       "ér",
+       "qiě",
+       "shuō",
+       "yī",
+       "shēng",
+       "jiù",
+       "néng",
+       "kāi",
+       "jī",
+       "",
+       "wǒ",
+       "men",
+       "jué",
+       "dìng",
+       "zhè",
+       "ge",
+       "zhōu",
+       "mò",
+       "qù",
+       "mǎi",
+       "yī",
+       "ge",
+       "",
+       "",
+       "tā",
+       "men",
+       "wèi",
+       "shén",
+       "me",
+       "yào",
+       "mǎi",
+       "xīn",
+       "diàn",
+       "shì",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (但). 一 đọc thành yì vì đứng trước thanh 1 (声)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "家里的电视太旧了",
+       "pinyin": [
+        "jiā",
+        "li",
+        "de",
+        "diàn",
+        "shì",
+        "tài",
+        "jiù",
+        "le"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "家里的电视太大了",
+       "pinyin": [
+        "jiā",
+        "li",
+        "de",
+        "diàn",
+        "shì",
+        "tài",
+        "dà",
+        "le"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "新电视很便宜",
+       "pinyin": [
+        "xīn",
+        "diàn",
+        "shì",
+        "hěn",
+        "pián",
+        "yi"
+       ]
+      }
+     ],
+     "dapAn": "A",
+     "viet": "Ti vi nhà tôi mua mười năm trước, đã cũ lắm rồi. Ti vi mới không những to mà nói một tiếng là bật được. Chúng tôi quyết định cuối tuần này đi mua một chiếc. ★ Vì sao họ muốn mua ti vi mới?"
+    },
+    {
+     "hoi": {
+      "trung": "西瓜四块钱一公斤，也就是两块钱一斤。王一雪买了一个三公斤的西瓜。★这个西瓜多少钱？",
+      "pinyin": [
+       "xī",
+       "guā",
+       "sì",
+       "kuài",
+       "qián",
+       "yī",
+       "gōng",
+       "jīn",
+       "",
+       "yě",
+       "jiù",
+       "shì",
+       "liǎng",
+       "kuài",
+       "qián",
+       "yī",
+       "jīn",
+       "",
+       "Wáng",
+       "Yī",
+       "xuě",
+       "mǎi",
+       "le",
+       "yī",
+       "ge",
+       "sān",
+       "gōng",
+       "jīn",
+       "de",
+       "xī",
+       "guā",
+       "",
+       "",
+       "zhè",
+       "ge",
+       "xī",
+       "guā",
+       "duō",
+       "shao",
+       "qián",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (公). 一 đọc thành yì vì đứng trước thanh 1 (斤). 雪 đọc thành thanh 2 khi đứng trước thanh 3 (买)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "六块",
+       "pinyin": [
+        "liù",
+        "kuài"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "十二块",
+       "pinyin": [
+        "shí",
+        "èr",
+        "kuài"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "八块",
+       "pinyin": [
+        "bā",
+        "kuài"
+       ]
+      }
+     ],
+     "dapAn": "B",
+     "viet": "Dưa hấu bốn tệ một ký, tức là hai tệ một cân. Vương Nhất Tuyết mua một quả dưa nặng ba ký. ★ Quả dưa này bao nhiêu tiền?"
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    {
+     "hoi": {
+      "trung": "为什么要给小雪买新自行车？",
+      "pinyin": [
+       "wèi",
+       "shén",
+       "me",
+       "yào",
+       "gěi",
+       "Xiǎo",
+       "xuě",
+       "mǎi",
+       "xīn",
+       "zì",
+       "xíng",
+       "chē",
+       ""
+      ],
+      "ghiChuBienDieu": "给小雪买: có 4 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu."
+     },
+     "mau": {
+      "trung": "因为小雪长高了，旧自行车有点儿矮了。",
+      "pinyin": [
+       "yīn",
+       "wèi",
+       "Xiǎo",
+       "xuě",
+       "zhǎng",
+       "gāo",
+       "le",
+       "",
+       "jiù",
+       "zì",
+       "xíng",
+       "chē",
+       "yǒu",
+       "diǎnr",
+       "",
+       "ǎi",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "小雪长: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu. 有 đọc thành thanh 2 khi đứng trước thanh 3 (点).",
+      "viet": "Vì Tiểu Tuyết cao lên rồi, xe đạp cũ hơi thấp."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "刘明觉得王一雪穿什么更好看？",
+      "pinyin": [
+       "Liú",
+       "Míng",
+       "jué",
+       "de",
+       "Wáng",
+       "Yī",
+       "xuě",
+       "chuān",
+       "shén",
+       "me",
+       "gèng",
+       "hǎo",
+       "kàn",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "他觉得她穿那条黄色的裙子更好看。",
+      "pinyin": [
+       "tā",
+       "jué",
+       "de",
+       "tā",
+       "chuān",
+       "nà",
+       "tiáo",
+       "huáng",
+       "sè",
+       "de",
+       "qún",
+       "zi",
+       "gèng",
+       "hǎo",
+       "kàn",
+       ""
+      ],
+      "viet": "Anh ấy thấy cô ấy mặc chiếc váy màu vàng đẹp hơn."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "王一雪在水果店买了什么？",
+      "pinyin": [
+       "Wáng",
+       "Yī",
+       "xuě",
+       "zài",
+       "shuǐ",
+       "guǒ",
+       "diàn",
+       "mǎi",
+       "le",
+       "shén",
+       "me",
+       ""
+      ],
+      "ghiChuBienDieu": "水 đọc thành thanh 2 khi đứng trước thanh 3 (果)."
+     },
+     "mau": {
+      "trung": "她买了一个西瓜和三斤香蕉。",
+      "pinyin": [
+       "tā",
+       "mǎi",
+       "le",
+       "yī",
+       "ge",
+       "xī",
+       "guā",
+       "hé",
+       "sān",
+       "jīn",
+       "xiāng",
+       "jiāo",
+       ""
+      ],
+      "viet": "Cô ấy mua một quả dưa hấu và ba cân chuối."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "王一雪最后给了店员多少钱？",
+      "pinyin": [
+       "Wáng",
+       "Yī",
+       "xuě",
+       "zuì",
+       "hòu",
+       "gěi",
+       "le",
+       "diàn",
+       "yuán",
+       "duō",
+       "shao",
+       "qián",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "她给了三十块。",
+      "pinyin": [
+       "tā",
+       "gěi",
+       "le",
+       "sān",
+       "shí",
+       "kuài",
+       ""
+      ],
+      "viet": "Cô ấy đưa ba mươi tệ."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "刘明觉得现在的电视怎么样？",
+      "pinyin": [
+       "Liú",
+       "Míng",
+       "jué",
+       "de",
+       "xiàn",
+       "zài",
+       "de",
+       "diàn",
+       "shì",
+       "zěn",
+       "me",
+       "yàng",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "他觉得现在的电视不但更大、更便宜，而且用起来非常方便。",
+      "pinyin": [
+       "tā",
+       "jué",
+       "de",
+       "xiàn",
+       "zài",
+       "de",
+       "diàn",
+       "shì",
+       "bù",
+       "dàn",
+       "gèng",
+       "dà",
+       "",
+       "gèng",
+       "pián",
+       "yi",
+       "",
+       "ér",
+       "qiě",
+       "yòng",
+       "qǐ",
+       "lái",
+       "fēi",
+       "cháng",
+       "fāng",
+       "biàn",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (但).",
+      "viet": "Anh ấy thấy ti vi bây giờ không những to hơn, rẻ hơn mà dùng còn rất tiện."
+     }
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ cho sẵn đặt câu",
+   "cau": [
+    {
+     "hoi": {
+      "trung": "用“着”说一句连动句。",
+      "pinyin": [
+       "yòng",
+       "",
+       "zhe",
+       "",
+       "shuō",
+       "yī",
+       "jù",
+       "lián",
+       "dòng",
+       "jù",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (句)."
+     },
+     "mau": {
+      "trung": "我每天早上听着音乐跑步。",
+      "pinyin": [
+       "wǒ",
+       "měi",
+       "tiān",
+       "zǎo",
+       "shang",
+       "tīng",
+       "zhe",
+       "yīn",
+       "yuè",
+       "pǎo",
+       "bù",
+       ""
+      ],
+      "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (每).",
+      "viet": "Sáng nào tôi cũng vừa nghe nhạc vừa chạy bộ."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "用“不比”说一句话。",
+      "pinyin": [
+       "yòng",
+       "",
+       "bù",
+       "bǐ",
+       "",
+       "shuō",
+       "yī",
+       "jù",
+       "huà",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (句)."
+     },
+     "mau": {
+      "trung": "这家店的衣服不比商场里的贵。",
+      "pinyin": [
+       "zhè",
+       "jiā",
+       "diàn",
+       "de",
+       "yī",
+       "fu",
+       "bù",
+       "bǐ",
+       "shāng",
+       "chǎng",
+       "li",
+       "de",
+       "guì",
+       ""
+      ],
+      "viet": "Quần áo ở cửa hàng này đâu có đắt hơn trong trung tâm thương mại."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "用“极了”说一说你喜欢的水果。",
+      "pinyin": [
+       "yòng",
+       "",
+       "jí",
+       "le",
+       "",
+       "shuō",
+       "yī",
+       "shuō",
+       "nǐ",
+       "xǐ",
+       "huan",
+       "de",
+       "shuǐ",
+       "guǒ",
+       ""
+      ],
+      "ghiChuBienDieu": "一 trong 说一说 đọc nhẹ (thanh nhẹ). 你 đọc thành thanh 2 khi đứng trước thanh 3 (喜). 水 đọc thành thanh 2 khi đứng trước thanh 3 (果)."
+     },
+     "mau": {
+      "trung": "我最喜欢吃西瓜，夏天吃冰西瓜舒服极了。",
+      "pinyin": [
+       "wǒ",
+       "zuì",
+       "xǐ",
+       "huan",
+       "chī",
+       "xī",
+       "guā",
+       "",
+       "xià",
+       "tiān",
+       "chī",
+       "bīng",
+       "xī",
+       "guā",
+       "shū",
+       "fu",
+       "jí",
+       "le",
+       ""
+      ],
+      "viet": "Tôi thích ăn dưa hấu nhất, mùa hè ăn dưa hấu ướp lạnh thì đã cực kỳ."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "用“不但”和“而且”造句。",
+      "pinyin": [
+       "yòng",
+       "",
+       "bù",
+       "dàn",
+       "",
+       "hé",
+       "",
+       "ér",
+       "qiě",
+       "",
+       "zào",
+       "jù",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (但)."
+     },
+     "mau": {
+      "trung": "我的新手机不但很便宜，而且非常好用。",
+      "pinyin": [
+       "wǒ",
+       "de",
+       "xīn",
+       "shǒu",
+       "jī",
+       "bù",
+       "dàn",
+       "hěn",
+       "pián",
+       "yi",
+       "",
+       "ér",
+       "qiě",
+       "fēi",
+       "cháng",
+       "hǎo",
+       "yòng",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (但).",
+      "viet": "Điện thoại mới của tôi không những rẻ mà còn rất dễ dùng."
+     }
+    }
+   ]
+  }
+ ],
+ "vanDung": {
+  "tieuDe": "Đóng vai: mua áo ở cửa hàng quần áo",
+  "viDu": [
+   {
+    "trung": "你好，这件衬衫有没有大一点儿的？",
+    "pinyin": [
+     "nǐ",
+     "hǎo",
+     "",
+     "zhè",
+     "jiàn",
+     "chèn",
+     "shān",
+     "yǒu",
+     "méi",
+     "yǒu",
+     "dà",
+     "yī",
+     "diǎnr",
+     "",
+     "de",
+     ""
+    ],
+    "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (点). 你 đọc thành thanh 2 khi đứng trước thanh 3 (好).",
+    "nguoi": "A",
+    "viet": "Chào chị, chiếc sơ mi này có cỡ to hơn một chút không ạ?"
+   },
+   {
+    "trung": "有，您试试这件。",
+    "pinyin": [
+     "yǒu",
+     "",
+     "nín",
+     "shì",
+     "shi",
+     "zhè",
+     "jiàn",
+     ""
+    ],
+    "nguoi": "B",
+    "viet": "Có, anh thử chiếc này xem."
+   },
+   {
+    "trung": "这件大小很合适。多少钱？",
+    "pinyin": [
+     "zhè",
+     "jiàn",
+     "dà",
+     "xiǎo",
+     "hěn",
+     "hé",
+     "shì",
+     "",
+     "duō",
+     "shao",
+     "qián",
+     ""
+    ],
+    "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (很).",
+    "nguoi": "A",
+    "viet": "Chiếc này cỡ rất vừa. Bao nhiêu tiền ạ?"
+   },
+   {
+    "trung": "一百八。今天买二送一，买两件送一件。",
+    "pinyin": [
+     "yī",
+     "bǎi",
+     "bā",
+     "",
+     "jīn",
+     "tiān",
+     "mǎi",
+     "èr",
+     "sòng",
+     "yī",
+     "",
+     "mǎi",
+     "liǎng",
+     "jiàn",
+     "sòng",
+     "yī",
+     "jiàn",
+     ""
+    ],
+    "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (百). 一 đọc thành yí vì đứng trước thanh 4 (件). 买 đọc thành thanh 2 khi đứng trước thanh 3 (两).",
+    "nguoi": "B",
+    "viet": "Một trăm tám. Hôm nay mua hai tặng một, mua hai chiếc tặng một chiếc."
+   },
+   {
+    "trung": "我只要一件，能便宜点儿吗？",
+    "pinyin": [
+     "wǒ",
+     "zhǐ",
+     "yào",
+     "yī",
+     "jiàn",
+     "",
+     "néng",
+     "pián",
+     "yi",
+     "diǎnr",
+     "",
+     "ma",
+     ""
+    ],
+    "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (件). 我 đọc thành thanh 2 khi đứng trước thanh 3 (只).",
+    "nguoi": "A",
+    "viet": "Tôi chỉ lấy một chiếc, bớt chút được không?"
+   },
+   {
+    "trung": "只买一件不能再便宜了。您再选一件吧，买两件还送一件呢。",
+    "pinyin": [
+     "zhǐ",
+     "mǎi",
+     "yī",
+     "jiàn",
+     "bù",
+     "néng",
+     "zài",
+     "pián",
+     "yi",
+     "le",
+     "",
+     "nín",
+     "zài",
+     "xuǎn",
+     "yī",
+     "jiàn",
+     "ba",
+     "",
+     "mǎi",
+     "liǎng",
+     "jiàn",
+     "hái",
+     "sòng",
+     "yī",
+     "jiàn",
+     "ne",
+     ""
+    ],
+    "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (件). 一 đọc thành yí vì đứng trước thanh 4 (件). 一 đọc thành yí vì đứng trước thanh 4 (件). 只 đọc thành thanh 2 khi đứng trước thanh 3 (买). 买 đọc thành thanh 2 khi đứng trước thanh 3 (两).",
+    "nguoi": "B",
+    "viet": "Mua một chiếc thì không bớt được nữa. Anh chọn thêm một chiếc đi, mua hai chiếc còn được tặng một chiếc nữa đấy."
+   },
+   {
+    "trung": "那我再看看，然后再决定。",
+    "pinyin": [
+     "nà",
+     "wǒ",
+     "zài",
+     "kàn",
+     "kan",
+     "",
+     "rán",
+     "hòu",
+     "zài",
+     "jué",
+     "dìng",
+     ""
+    ],
+    "nguoi": "A",
+    "viet": "Vậy tôi xem thêm rồi mới quyết định."
+   },
+   {
+    "trung": "好的，您慢慢看。",
+    "pinyin": [
+     "hǎo",
+     "de",
+     "",
+     "nín",
+     "màn",
+     "màn",
+     "kàn",
+     ""
+    ],
+    "nguoi": "B",
+    "viet": "Vâng, anh cứ từ từ xem."
+   }
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": {
+   "trung": "斤、块、毛：在中国买东西",
+   "viet": "Cân 斤 và tiền 块, 毛 khi mua bán ở Trung Quốc"
+  },
+  "noiDung": "Ở chợ và cửa hàng hoa quả Trung Quốc, rau, thịt, hoa quả thường được tính giá theo 斤 chứ không theo kilôgam: 1 斤 = 500 g, nên 1 公斤 = 2 斤. Vì vậy khi người bán nói \"两块钱一斤\" thì một ký là bốn tệ. Đơn vị tiền chính thức là 元, 角, 分 (1 元 = 10 角 = 100 分), nhưng trong khẩu ngữ người ta thường nói 块 thay cho 元 và 毛 thay cho 角: 十块五毛 chính là 十元五角. Ngày nay người Trung Quốc rất hay trả tiền bằng cách quét mã trên điện thoại, kể cả ở các sạp hàng nhỏ.",
+  "cau": [
+   {
+    "trung": "两块钱一斤",
+    "pinyin": [
+     "liǎng",
+     "kuài",
+     "qián",
+     "yī",
+     "jīn"
+    ],
+    "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (斤)."
+   },
+   {
+    "trung": "十块五毛",
+    "pinyin": [
+     "shí",
+     "kuài",
+     "wǔ",
+     "máo"
+    ]
+   }
+  ]
+ },
+ "chuHanSach": {
+  "hinhGan": [
+   {
+    "chu": [
+     {
+      "trung": "我",
+      "pinyin": [
+       "wǒ"
+      ],
+      "viet": "tôi"
+     },
+     {
+      "trung": "找",
+      "pinyin": [
+       "zhǎo"
+      ],
+      "viet": "tìm"
+     }
+    ],
+    "phanBiet": "Hai chữ đều có phần 戈 ở bên phải. 找 có bộ 扌 (tay) tách riêng ở bên trái. 我 thì phần bên trái liền với phần bên phải và có một nét phẩy ngắn ở trên cùng, không có bộ 扌. Mẹo nhớ: muốn tìm đồ thì phải dùng tay, nên 找 có bộ 扌.",
+    "viDu": [
+     {
+      "trung": "我们",
+      "pinyin": [
+       "wǒ",
+       "men"
+      ],
+      "viet": "chúng tôi"
+     },
+     {
+      "trung": "找东西",
+      "pinyin": [
+       "zhǎo",
+       "dōng",
+       "xi"
+      ],
+      "viet": "tìm đồ"
+     },
+     {
+      "trung": "我在找我的手机。",
+      "pinyin": [
+       "wǒ",
+       "zài",
+       "zhǎo",
+       "wǒ",
+       "de",
+       "shǒu",
+       "jī",
+       ""
+      ],
+      "ghiChuBienDieu": "找 đọc thành thanh 2 khi đứng trước thanh 3 (我).",
+      "viet": "Tôi đang tìm điện thoại của tôi."
+     }
+    ]
+   }
+  ],
+  "daAm": [
+   {
+    "chu": "干",
+    "am": [
+     {
+      "pinyin": "gàn",
+      "viet": "làm (việc)",
+      "viDu": {
+       "trung": "干什么",
+       "pinyin": [
+        "gàn",
+        "shén",
+        "me"
+       ],
+       "viet": "làm gì"
+      }
+     },
+     {
+      "pinyin": "gān",
+      "viet": "khô; (trong 干净) sạch",
+      "viDu": {
+       "trung": "干净",
+       "pinyin": [
+        "gān",
+        "jìng"
+       ],
+       "viet": "sạch sẽ"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "cumTu": [
+  {
+   "trung": "试穿大衣",
+   "pinyin": [
+    "shì",
+    "chuān",
+    "dà",
+    "yī"
+   ],
+   "viet": "mặc thử áo khoác"
+  },
+  {
+   "trung": "一件衬衫",
+   "pinyin": [
+    "yī",
+    "jiàn",
+    "chèn",
+    "shān"
+   ],
+   "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (件).",
+   "viet": "một chiếc áo sơ mi"
+  },
+  {
+   "trung": "一条裙子",
+   "pinyin": [
+    "yī",
+    "tiáo",
+    "qún",
+    "zi"
+   ],
+   "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (条).",
+   "viet": "một chiếc váy"
+  },
+  {
+   "trung": "大小合适",
+   "pinyin": [
+    "dà",
+    "xiǎo",
+    "hé",
+    "shì"
+   ],
+   "viet": "cỡ vừa vặn"
+  },
+  {
+   "trung": "冰西瓜",
+   "pinyin": [
+    "bīng",
+    "xī",
+    "guā"
+   ],
+   "viet": "dưa hấu ướp lạnh"
+  },
+  {
+   "trung": "两斤香蕉",
+   "pinyin": [
+    "liǎng",
+    "jīn",
+    "xiāng",
+    "jiāo"
+   ],
+   "viet": "hai cân chuối (1 kg)"
+  },
+  {
+   "trung": "便宜点儿",
+   "pinyin": [
+    "pián",
+    "yi",
+    "diǎnr",
+    ""
+   ],
+   "viet": "rẻ chút đi, bớt chút"
+  },
+  {
+   "trung": "一共十二块五毛",
+   "pinyin": [
+    "yī",
+    "gòng",
+    "shí",
+    "èr",
+    "kuài",
+    "wǔ",
+    "máo"
+   ],
+   "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (共).",
+   "viet": "tổng cộng mười hai tệ năm hào"
+  },
+  {
+   "trung": "买二送一",
+   "pinyin": [
+    "mǎi",
+    "èr",
+    "sòng",
+    "yī"
+   ],
+   "viet": "mua hai tặng một"
+  },
+  {
+   "trung": "一辆自行车",
+   "pinyin": [
+    "yī",
+    "liàng",
+    "zì",
+    "xíng",
+    "chē"
+   ],
+   "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (辆).",
+   "viet": "một chiếc xe đạp"
+  },
+  {
+   "trung": "旧电视",
+   "pinyin": [
+    "jiù",
+    "diàn",
+    "shì"
+   ],
+   "viet": "ti vi cũ"
+  },
+  {
+   "trung": "看看再决定",
+   "pinyin": [
+    "kàn",
+    "kan",
+    "zài",
+    "jué",
+    "dìng"
+   ],
+   "viet": "xem đã rồi mới quyết định"
+  }
+ ],
+ "tuBoSung2025": [
+  {
+   "trung": "衬衫",
+   "pinyin": [
+    "chèn",
+    "shān"
+   ],
+   "idTuVung": "tu-0560",
+   "capHsk": 3,
+   "viet": "áo sơ mi"
+  },
+  {
+   "trung": "角",
+   "pinyin": [
+    "jiǎo"
+   ],
+   "idTuVung": "tu-0700",
+   "capHsk": 3,
+   "viet": "hào (đơn vị tiền, 1/10 đồng)"
+  },
+  {
+   "trung": "西",
+   "pinyin": [
+    "xī"
+   ],
+   "idTuVung": "tu-0880",
+   "capHsk": 3,
+   "viet": "phía tây"
+  },
+  {
+   "trung": "以下",
+   "pinyin": [
+    "yǐ",
+    "xià"
+   ],
+   "idTuVung": "tu-0938",
+   "capHsk": 3,
+   "viet": "trở xuống; sau đây"
+  }
+ ],
+ "canKiemTra": [
+  "Bản dịch tiếng Việt, giải thích ngữ pháp, đáp án mẫu là bản nháp của Claude, chưa có người duyệt.",
+  "Pinyin chép tay từ sách (đã đối chiếu tự động với từ điển); ghi chú biến điệu do máy sinh theo quy tắc.",
+  "Nghĩa Việt của từ mới là nghĩa theo ngữ cảnh bài (sách in nghĩa tiếng Anh); sách theo đại cương HSK mới."
+ ],
+ "chuHanBai": [
+  {
+   "chu": "辆",
+   "tu": {
+    "trung": "辆",
+    "pinyin": [
+     "liàng"
+    ],
+    "viet": "chiếc (dùng cho xe)"
+   }
+  },
+  {
+   "chu": "旧",
+   "tu": {
+    "trung": "旧",
+    "pinyin": [
+     "jiù"
+    ],
+    "viet": "cũ"
+   }
+  },
+  {
+   "chu": "矮",
+   "tu": {
+    "trung": "矮",
+    "pinyin": [
+     "ǎi"
+    ],
+    "viet": "thấp (chiều cao)"
+   }
+  },
+  {
+   "chu": "黄",
+   "tu": {
+    "trung": "黄色",
+    "pinyin": [
+     "huáng",
+     "sè"
+    ],
+    "viet": "màu vàng"
+   }
+  },
+  {
+   "chu": "合",
+   "tu": {
+    "trung": "合适",
+    "pinyin": [
+     "hé",
+     "shì"
+    ],
+    "viet": "vừa, phù hợp"
+   }
+  },
+  {
+   "chu": "适",
+   "tu": {
+    "trung": "合适",
+    "pinyin": [
+     "hé",
+     "shì"
+    ],
+    "viet": "vừa, phù hợp"
+   }
+  },
+  {
+   "chu": "裙",
+   "tu": {
+    "trung": "裙子",
+    "pinyin": [
+     "qún",
+     "zi"
+    ],
+    "viet": "váy"
+   }
+  },
+  {
+   "chu": "更",
+   "tu": {
+    "trung": "更",
+    "pinyin": [
+     "gèng"
+    ],
+    "viet": "càng, hơn (nữa)"
+   }
+  },
+  {
+   "chu": "决",
+   "tu": {
+    "trung": "决定",
+    "pinyin": [
+     "jué",
+     "dìng"
+    ],
+    "viet": "quyết định"
+   }
+  },
+  {
+   "chu": "瓜",
+   "tu": {
+    "trung": "西瓜",
+    "pinyin": [
+     "xī",
+     "guā"
+    ],
+    "viet": "dưa hấu"
+   }
+  },
+  {
+   "chu": "鲜",
+   "tu": {
+    "trung": "新鲜",
+    "pinyin": [
+     "xīn",
+     "xiān"
+    ],
+    "viet": "tươi"
+   }
+  },
+  {
+   "chu": "甜",
+   "tu": {
+    "trung": "甜",
+    "pinyin": [
+     "tián"
+    ],
+    "viet": "ngọt"
+   }
+  },
+  {
+   "chu": "斤",
+   "tu": {
+    "trung": "公斤",
+    "pinyin": [
+     "gōng",
+     "jīn"
+    ],
+    "viet": "kilôgam, ký (1 kg)"
+   }
+  },
+  {
+   "chu": "极",
+   "tu": {
+    "trung": "极",
+    "pinyin": [
+     "jí"
+    ],
+    "viet": "cực, cực kỳ (极了: … cực kỳ, … lắm)"
+   }
+  },
+  {
+   "chu": "香",
+   "tu": {
+    "trung": "香蕉",
+    "pinyin": [
+     "xiāng",
+     "jiāo"
+    ],
+    "viet": "chuối"
+   }
+  },
+  {
+   "chu": "蕉",
+   "tu": {
+    "trung": "香蕉",
+    "pinyin": [
+     "xiāng",
+     "jiāo"
+    ],
+    "viet": "chuối"
+   }
+  },
+  {
+   "chu": "共",
+   "tu": {
+    "trung": "一共",
+    "pinyin": [
+     "yī",
+     "gòng"
+    ],
+    "viet": "tổng cộng, cả thảy"
+   }
+  },
+  {
+   "chu": "毛",
+   "tu": {
+    "trung": "毛",
+    "pinyin": [
+     "máo"
+    ],
+    "viet": "hào (= 1/10 tệ, cách nói khẩu ngữ của 角)"
+   }
+  },
+  {
+   "chu": "婚",
+   "tu": {
+    "trung": "结婚",
+    "pinyin": [
+     "jié",
+     "hūn"
+    ],
+    "viet": "kết hôn, cưới"
+   }
+  },
+  {
+   "chu": "而",
+   "tu": {
+    "trung": "而且",
+    "pinyin": [
+     "ér",
+     "qiě"
+    ],
+    "viet": "mà còn, hơn nữa"
+   }
+  },
+  {
+   "chu": "且",
+   "tu": {
+    "trung": "而且",
+    "pinyin": [
+     "ér",
+     "qiě"
+    ],
+    "viet": "mà còn, hơn nữa"
+   }
+  },
+  {
+   "chu": "声",
+   "tu": {
+    "trung": "声",
+    "pinyin": [
+     "shēng"
+    ],
+    "viet": "tiếng (lượng từ cho âm thanh); tiếng, âm thanh"
+   }
+  },
+  {
+   "chu": "衬",
+   "tu": {
+    "trung": "衬衫",
+    "pinyin": [
+     "chèn",
+     "shān"
+    ],
+    "viet": "áo sơ mi"
+   }
+  },
+  {
+   "chu": "衫",
+   "tu": {
+    "trung": "衬衫",
+    "pinyin": [
+     "chèn",
+     "shān"
+    ],
+    "viet": "áo sơ mi"
+   }
+  },
+  {
+   "chu": "角",
+   "tu": {
+    "trung": "角",
+    "pinyin": [
+     "jiǎo"
+    ],
+    "viet": "hào (đơn vị tiền, 1/10 đồng)"
+   }
+  }
+ ]
+}

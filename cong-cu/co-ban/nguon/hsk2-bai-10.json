@@ -1,0 +1,209 @@
+{
+ "_ghiChu": "Chép tay từ 新HSK教程2 (外研社 2026), bài 10, trang sách 84–92 (trang PDF 99–107). Bài này sách không có phần 小语的彩蛋. Khởi động có 6 ảnh. Pinyin thanh GỐC (不错 búcuò → bù; 一起 yìqǐ → yī). Dịch Việt, đáp án mẫu, đáp án khởi động do Claude làm.",
+ "bai": 10,
+ "ten": ["就要考试了", "jiù yào kǎo shì le", "Sắp thi rồi"],
+ "khoiDong": {
+  "tieuDe": "Chọn ảnh tương ứng với từ",
+  "trang": 99,
+  "anh": ["A", "B", "C", "D", "E", "F"],
+  "khung": {"A": [0.105, 0.539, 0.331, 0.655], "B": [0.363, 0.539, 0.589, 0.655], "C": [0.619, 0.539, 0.846, 0.655], "D": [0.105, 0.676, 0.331, 0.792], "E": [0.363, 0.676, 0.589, 0.792], "F": [0.619, 0.676, 0.846, 0.792]},
+  "tu": [["门", "mén", "E"], ["题", "tí", "C"], ["笑", "xiào", "F"], ["错", "cuò", "B"], ["考试", "kǎo shì", "A"], ["本子", "běn zi", "D"]]
+ },
+ "hoiThoai": [
+  {
+   "am": "10-1",
+   "boiCanh": ["在房间，刘明在帮刘小明准备东西。", "zài fáng jiān Liú Míng zài bāng Liú Xiǎo míng zhǔn bèi dōng xi", "Trong phòng, Lưu Minh đang giúp Lưu Tiểu Minh chuẩn bị đồ."],
+   "cauHoi": [
+    ["书包在哪儿？", "shū bāo zài nǎr _", [["床上", "chuáng shang"], ["桌子上", "zhuō zi shang"], ["门后面", "mén hòu miàn"]], "C"],
+    ["笔在哪儿？", "bǐ zài nǎr _", [["床上", "chuáng shang"], ["桌子上", "zhuō zi shang"], ["门后面", "mén hòu miàn"]], "B"]
+   ],
+   "cau": [
+    ["刘明", "小明，你们明天开学，你准备好了吗？", "Xiǎo míng nǐ men míng tiān kāi xué nǐ zhǔn bèi hǎo le ma", "Tiểu Minh, mai các con khai giảng, con chuẩn bị xong chưa?"],
+    ["刘小明", "明天就开学啊？爸爸，我的书包你看见了吗？", "míng tiān jiù kāi xué a bà ba wǒ de shū bāo nǐ kàn jiàn le ma", "Mai đã khai giảng rồi ạ? Bố ơi, bố có thấy cặp sách của con không?"],
+    ["刘明", "书包在门后面。", "shū bāo zài mén hòu miàn", "Cặp ở sau cửa."],
+    ["刘小明", "书在哪儿呢？笔呢？", "shū zài nǎr _ ne bǐ ne", "Thế sách đâu ạ? Bút đâu? (呢 ở đây là giọng hỏi, nhắc)"],
+    ["刘明", "书在床上，笔在桌子上。", "shū zài chuáng shang bǐ zài zhuō zi shang", "Sách ở trên giường, bút ở trên bàn."],
+    ["刘小明", "太好了！现在都准备好了。", "tài hǎo le xiàn zài dōu zhǔn bèi hǎo le", "Tuyệt quá! Giờ chuẩn bị xong hết rồi."],
+    ["刘明", "这次爸爸帮你，下次你自己准备，好不好？", "zhè cì bà ba bāng nǐ xià cì nǐ zì jǐ zhǔn bèi hǎo bu hǎo", "Lần này bố giúp con, lần sau con tự chuẩn bị nhé?"],
+    ["刘小明", "好！", "hǎo", "Vâng ạ!"]
+   ],
+   "tuMoi": [
+    ["开学", "kāi xué", "động từ", "khai giảng, bắt đầu năm học"],
+    ["门", "mén", "danh từ", "cửa"],
+    ["后面", "hòu miàn", "danh từ", "phía sau"],
+    ["笔", "bǐ", "danh từ", "bút"],
+    ["帮", "bāng", "động từ", "giúp"]
+   ]
+  },
+  {
+   "am": "10-3",
+   "boiCanh": ["在房间，王一雪和刘小雪在聊学习。", "zài fáng jiān Wáng Yī xuě hé Liú Xiǎo xuě zài liáo xué xí", "Trong phòng, Vương Nhất Tuyết và Lưu Tiểu Tuyết đang nói chuyện học hành."],
+   "cauHoi": [
+    ["刘小雪在做什么？", "Liú Xiǎo xuě zài zuò shén me", [["看书", "kàn shū"], ["考试", "kǎo shì"], ["找本子", "zhǎo běn zi"]], "A"],
+    ["做错的题在哪儿？", "zuò cuò de tí zài nǎr _", [["书上", "shū shang"], ["本子上", "běn zi shang"], ["书包里", "shū bāo li"]], "B"]
+   ],
+   "cau": [
+    ["王一雪", "小雪，你在做什么呢？", "Xiǎo xuě nǐ zài zuò shén me ne", "Tiểu Tuyết, con đang làm gì đấy?"],
+    ["刘小雪", "明天考试，我在看书呢。", "míng tiān kǎo shì wǒ zài kàn shū ne", "Mai thi rồi, con đang đọc sách ạ."],
+    ["王一雪", "这些词要好好看看。", "zhè xiē cí yào hǎo hǎo kàn kan", "Những từ này phải xem kỹ đấy."],
+    ["刘小雪", "我看过了，意思也都懂了。", "wǒ kàn guo le yì si yě dōu dǒng le", "Con xem rồi, nghĩa cũng hiểu hết rồi."],
+    ["王一雪", "你的本子呢？本子上做错的题也要看一看。", "nǐ de běn zi ne běn zi shang zuò cuò de tí yě yào kàn yi kàn", "Vở của con đâu? Những bài làm sai trong vở cũng phải xem lại."],
+    ["刘小雪", "妈妈，是您准备考试还是我准备考试？", "mā ma shì nín zhǔn bèi kǎo shì hái shi wǒ zhǔn bèi kǎo shì", "Mẹ ơi, là mẹ ôn thi hay con ôn thi đây?"]
+   ],
+   "tuMoi": [
+    ["考试", "kǎo shì", "động từ / danh từ", "thi; kỳ thi"],
+    ["词", "cí", "danh từ", "từ"],
+    ["本子", "běn zi", "danh từ", "vở, sổ"],
+    ["错", "cuò", "tính từ", "sai"],
+    ["题", "tí", "danh từ", "câu hỏi, bài tập"],
+    ["还是", "hái shi", "liên từ", "hay, hay là (trong câu hỏi lựa chọn)"]
+   ]
+  },
+  {
+   "am": "10-5",
+   "boiCanh": ["在客厅，王一雪和孩子们在聊天儿。", "zài kè tīng Wáng Yī xuě hé hái zi men zài liáo tiānr _", "Ở phòng khách, Vương Nhất Tuyết đang trò chuyện với các con."],
+   "cauHoi": [
+    ["刘小雪考试考得怎么样？", "Liú Xiǎo xuě kǎo shì kǎo de zěn me yàng", [["很不好", "hěn bù hǎo"], ["没上次好", "méi shàng cì hǎo"], ["比上次好", "bǐ shàng cì hǎo"]], "C"],
+    ["王一雪正在做什么？", "Wáng Yī xuě zhèng zài zuò shén me", [["考试", "kǎo shì"], ["做菜", "zuò cài"], ["洗手", "xǐ shǒu"]], "B"]
+   ],
+   "cau": [
+    ["刘小雪", "妈妈，我回来了！", "mā ma wǒ huí lái le", "Mẹ ơi, con về rồi!"],
+    ["王一雪", "我买了奶茶，就在桌子上，自己去拿吧。", "wǒ mǎi le nǎi chá jiù zài zhuō zi shang zì jǐ qù ná ba", "Mẹ mua trà sữa rồi, ở ngay trên bàn, con tự lấy nhé."],
+    ["刘小雪", "谢谢妈妈！", "xiè xie mā ma", "Con cảm ơn mẹ!"],
+    ["王一雪", "今天考试考得怎么样？", "jīn tiān kǎo shì kǎo de zěn me yàng", "Hôm nay thi thế nào?"],
+    ["刘小雪", "我觉得比上次好。", "wǒ jué de bǐ shàng cì hǎo", "Con thấy tốt hơn lần trước."],
+    ["王一雪", "真不错！饭菜快要做好了，你叫弟弟一起去洗手吧。", "zhēn bù cuò fàn cài kuài yào zuò hǎo le nǐ jiào dì di yī qǐ qù xǐ shǒu ba", "Giỏi quá! Cơm sắp nấu xong rồi, con gọi em cùng đi rửa tay nhé."],
+    ["刘小明", "妈妈，我是第一名，姐姐还没洗完呢。", "mā ma wǒ shì dì yī míng jiě jie hái méi xǐ wán ne", "(Một lúc sau) Mẹ ơi, con xong đầu tiên, chị còn chưa rửa xong."],
+    ["王一雪", "你洗得真快啊！", "nǐ xǐ de zhēn kuài a", "Con rửa nhanh thật đấy!"]
+   ],
+   "tuMoi": [
+    ["考", "kǎo", "động từ", "thi"],
+    ["快要", "kuài yào", "phó từ", "sắp (… rồi)"]
+   ]
+  },
+  {
+   "am": "10-7",
+   "doanVan": true,
+   "dauDoan": [0],
+   "boiCanh": ["在房间，刘小雪在写日记。", "zài fáng jiān Liú Xiǎo xuě zài xiě rì jì", "Trong phòng, Lưu Tiểu Tuyết đang viết nhật ký."],
+   "cauHoi": [
+    ["刘小雪考试前，爸爸帮她准备考试。", "Liú Xiǎo xuě kǎo shì qián bà ba bāng tā zhǔn bèi kǎo shì", [["对", "duì"], ["错", "cuò"]], "B"],
+    ["刘小雪和弟弟上学，爸爸、妈妈比他们还忙。", "Liú Xiǎo xuě hé dì di shàng xué bà ba mā ma bǐ tā men hái máng", [["对", "duì"], ["错", "cuò"]], "A"],
+    ["爸爸为什么帮弟弟准备书包、本子和笔？", "bà ba wèi shén me bāng dì di zhǔn bèi shū bāo běn zi hé bǐ", [["快要上课了", "kuài yào shàng kè le"], ["快要开学了", "kuài yào kāi xué le"], ["快要考试了", "kuài yào kǎo shì le"]], "B"],
+    ["爸爸、妈妈为什么笑了？", "bà ba mā ma wèi shén me xiào le", [["孩子们去上学了", "hái zi men qù shàng xué le"], ["孩子们考试考得很好", "hái zi men kǎo shì kǎo de hěn hǎo"], ["孩子上学，他们比孩子还忙", "hái zi shàng xué tā men bǐ hái zi hái máng"]], "C"]
+   ],
+   "cau": [
+    ["", "快要开学了，爸爸帮弟弟准备书包、本子和笔。", "kuài yào kāi xué le bà ba bāng dì di zhǔn bèi shū bāo běn zi hé bǐ", "Sắp khai giảng rồi, bố giúp em trai chuẩn bị cặp, vở và bút."],
+    ["", "我就要考试了，妈妈让我看书、看做错的题。", "wǒ jiù yào kǎo shì le mā ma ràng wǒ kàn shū kàn zuò cuò de tí", "Mình sắp thi, mẹ bảo mình đọc sách, xem lại bài làm sai."],
+    ["", "我们上学，爸爸、妈妈比我们还忙。", "wǒ men shàng xué bà ba mā ma bǐ wǒ men hái máng", "Bọn mình đi học mà bố mẹ còn bận hơn bọn mình."],
+    ["", "我问他们：“是我和弟弟上学还是你们上学？”", "wǒ wèn tā men shì wǒ hé dì di shàng xué hái shi nǐ men shàng xué", "Mình hỏi bố mẹ: \"Là con với em đi học hay bố mẹ đi học ạ?\""],
+    ["", "我问完，他们都笑了。", "wǒ wèn wán tā men dōu xiào le", "Mình hỏi xong, bố mẹ đều cười."]
+   ],
+   "tuMoi": [
+    ["笑", "xiào", "động từ", "cười"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["主谓谓语句", "Câu vị ngữ chủ–vị"],
+   "mau": "Chủ ngữ + (chủ ngữ nhỏ + vị ngữ)",
+   "giaiThich": "Vị ngữ của câu là một cụm chủ–vị, dùng để nói rõ hoặc mô tả chủ ngữ. Chủ ngữ nhỏ thường là một phần của chủ ngữ lớn hoặc có liên quan đến nó: 弟弟手很小 = em trai, tay (nó) rất nhỏ. Tiếng Việt cũng có cách nói tương tự: \"Nó tay rất nhỏ\", \"Cái cặp, bố có thấy không?\".",
+   "viDu": [
+    ["我的书包你看见了吗？", "wǒ de shū bāo nǐ kàn jiàn le ma", "Cặp sách của con, bố có thấy không?"],
+    ["弟弟手很小。", "dì di shǒu hěn xiǎo", "Em trai tay rất nhỏ."],
+    ["这件事他知道。", "zhè jiàn shì tā zhī dào", "Chuyện này anh ấy biết."]
+   ],
+   "luyen": [
+    ["A：刘明工作忙吗？B：___。", "Liú Míng gōng zuò máng ma _", "Trả lời", "A：刘明工作忙吗？B：刘明工作很忙。", "Liú Míng gōng zuò máng ma Liú Míng gōng zuò hěn máng", "A: Lưu Minh công việc có bận không? B: Lưu Minh công việc rất bận."],
+    ["A：你知道哪个电影好看吗？B：这个电影___，很好看。", "nǐ zhī dào nǎ ge diàn yǐng hǎo kàn ma zhè ge diàn yǐng _ hěn hǎo kàn", "Phim này tôi đã xem", "A：你知道哪个电影好看吗？B：这个电影我看过，很好看。", "nǐ zhī dào nǎ ge diàn yǐng hǎo kàn ma zhè ge diàn yǐng wǒ kàn guo hěn hǎo kàn", "A: Bạn có biết phim nào hay không? B: Phim này tôi xem rồi, rất hay."],
+    ["A：陈天中学习怎么样？B：___。", "Chén Tiān zhōng xué xí zěn me yàng _", "Trả lời", "A：陈天中学习怎么样？B：陈天中学习很好。", "Chén Tiān zhōng xué xí zěn me yàng Chén Tiān zhōng xué xí hěn hǎo", "A: Trần Thiên Trung học hành thế nào? B: Trần Thiên Trung học rất giỏi."]
+   ]
+  },
+  {
+   "ten": ["选择问句", "Câu hỏi lựa chọn: (是) A 还是 B？"],
+   "mau": "(是) A 还是 B？",
+   "giaiThich": "Liên từ 还是 dùng trong câu hỏi để người nghe chọn một trong hai (hoặc nhiều) khả năng: \"A hay B?\". Cuối câu không thêm 吗.",
+   "viDu": [
+    ["妈妈，是您准备考试还是我准备考试？", "mā ma shì nín zhǔn bèi kǎo shì hái shi wǒ zhǔn bèi kǎo shì", "Mẹ ơi, là mẹ ôn thi hay con ôn thi?"],
+    ["你更喜欢打篮球、踢足球还是游泳？", "nǐ gèng xǐ huan dǎ lán qiú tī zú qiú hái shi yóu yǒng", "Bạn thích chơi bóng rổ, đá bóng hay bơi hơn?"],
+    ["我们什么时候去看电影？今天还是明天？", "wǒ men shén me shí hou qù kàn diàn yǐng jīn tiān hái shi míng tiān", "Khi nào chúng ta đi xem phim? Hôm nay hay ngày mai?"]
+   ],
+   "luyen": [
+    ["A：你吃___？B：饺子，我觉得饺子比包子更好吃。", "nǐ chī _ jiǎo zi wǒ jué de jiǎo zi bǐ bāo zi gèng hǎo chī", "Hỏi chọn món", "A：你吃饺子还是包子？B：饺子，我觉得饺子比包子更好吃。", "nǐ chī jiǎo zi hái shi bāo zi jiǎo zi wǒ jué de jiǎo zi bǐ bāo zi gèng hǎo chī", "A: Bạn ăn sủi cảo hay bánh bao? B: Sủi cảo, tôi thấy sủi cảo ngon hơn bánh bao."],
+    ["A：你想___？B：打车吧，坐公交车没有打车快。", "nǐ xiǎng _ dǎ chē ba zuò gōng jiāo chē méi yǒu dǎ chē kuài", "Hỏi chọn phương tiện", "A：你想坐公交车还是打车？B：打车吧，坐公交车没有打车快。", "nǐ xiǎng zuò gōng jiāo chē hái shi dǎ chē dǎ chē ba zuò gōng jiāo chē méi yǒu dǎ chē kuài", "A: Bạn muốn đi xe buýt hay đi taxi? B: Taxi đi, xe buýt không nhanh bằng taxi."],
+    ["A：你喝___？B：奶茶吧，我觉得奶茶比茶和咖啡好喝。", "nǐ hē _ nǎi chá ba wǒ jué de nǎi chá bǐ chá hé kā fēi hǎo hē", "Hỏi chọn đồ uống", "A：你喝茶、咖啡还是奶茶？B：奶茶吧，我觉得奶茶比茶和咖啡好喝。", "nǐ hē chá kā fēi hái shi nǎi chá nǎi chá ba wǒ jué de nǎi chá bǐ chá hé kā fēi hǎo hē", "A: Bạn uống trà, cà phê hay trà sữa? B: Trà sữa đi, tôi thấy trà sữa ngon hơn trà và cà phê."]
+   ]
+  },
+  {
+   "ten": ["固定格式“要/快/快要/就要……了”", "Mẫu 要 / 快 / 快要 / 就要 …… 了: sắp … rồi"],
+   "mau": "(Chủ ngữ +) 要 / 快 / 快要 / 就要 + động từ + 了",
+   "giaiThich": "Diễn đạt việc gì đó sắp xảy ra. Nếu câu có trạng ngữ chỉ thời gian cụ thể (下星期, 明天…) thì thường dùng 就要……了, không dùng 快要……了.",
+   "viDu": [
+    ["饭菜快要做好了。", "fàn cài kuài yào zuò hǎo le", "Cơm sắp nấu xong rồi."],
+    ["火车快开了。", "huǒ chē kuài kāi le", "Tàu sắp chạy rồi."],
+    ["我们下星期就要考试了。", "wǒ men xià xīng qī jiù yào kǎo shì le", "Tuần sau chúng tôi thi rồi."]
+   ],
+   "luyen": [
+    ["A：___，你别出去吃了。B：那不好，小王还在饭馆等我呢。", "_ nǐ bié chū qù chī le nà bù hǎo Xiǎo Wáng hái zài fàn guǎn děng wǒ ne", "Cơm sắp xong", "A：饭菜快要做好了，你别出去吃了。B：那不好，小王还在饭馆等我呢。", "fàn cài kuài yào zuò hǎo le nǐ bié chū qù chī le nà bù hǎo Xiǎo Wáng hái zài fàn guǎn děng wǒ ne", "A: Cơm sắp nấu xong rồi, anh đừng ra ngoài ăn nữa. B: Thế không được, Tiểu Vương còn đang đợi anh ở quán."],
+    ["A：___，陈天中怎么还没来？B：他说今天不舒服，不来上课了。", "_ Chén Tiān zhōng zěn me hái méi lái tā shuō jīn tiān bù shū fu bù lái shàng kè le", "Sắp vào học", "A：快要上课了，陈天中怎么还没来？B：他说今天不舒服，不来上课了。", "kuài yào shàng kè le Chén Tiān zhōng zěn me hái méi lái tā shuō jīn tiān bù shū fu bù lái shàng kè le", "A: Sắp vào học rồi, sao Trần Thiên Trung còn chưa đến? B: Cậu ấy nói hôm nay không khỏe, không đi học."],
+    ["A：儿子10号过生日，今天都7号了。B：是啊，___。", "ér zi shí hào guò shēng rì jīn tiān dōu qī hào le shì a _", "Dùng 3天", "A：儿子10号过生日，今天都7号了。B：是啊，还有三天就要过生日了。", "ér zi shí hào guò shēng rì jīn tiān dōu qī hào le shì a hái yǒu sān tiān jiù yào guò shēng rì le", "A: Ngày 10 là sinh nhật con trai, hôm nay đã mùng 7 rồi. B: Đúng thế, còn ba ngày nữa là sinh nhật con rồi."]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [["后面", "hòu miàn"], ["错", "cuò"], ["帮", "bāng"], ["考试", "kǎo shì"], ["笑", "xiào"]],
+     "cau": [
+      ["看到生日礼物，儿子高兴地___了。", "kàn dào shēng rì lǐ wù ér zi gāo xìng de _ le", "笑", "Nhìn thấy quà sinh nhật, con trai vui vẻ cười."],
+      ["小雪，你们什么时候___？你准备好了吗？", "Xiǎo xuě nǐ men shén me shí hou _ nǐ zhǔn bèi hǎo le ma", "考试", "Tiểu Tuyết, khi nào các con thi? Con chuẩn bị xong chưa?"],
+      ["我们公司___有一个商店，下班后我就去那儿买东西。", "wǒ men gōng sī _ yǒu yī ge shāng diàn xià bān hòu wǒ jiù qù nàr _ mǎi dōng xi", "后面", "Phía sau công ty chúng tôi có một cửa hàng, tan làm tôi đến đó mua đồ."],
+      ["A：不好意思，你能___我叫一下白家月吗？B：没问题，你等一下。", "bù hǎo yì si nǐ néng _ wǒ jiào yī xià Bái Jiā yuè ma méi wèn tí nǐ děng yī xià", "帮", "A: Làm phiền, bạn có thể gọi giúp tôi Bạch Gia Nguyệt một chút không? B: Không vấn đề, bạn đợi một chút."],
+      ["A：这个字写___了，左边是“口”，不是“日”。B：好的，我知道了。", "zhè ge zì xiě _ le zuǒ bian shì kǒu bù shì rì hǎo de wǒ zhī dào le", "错", "A: Chữ này viết sai rồi, bên trái là 口, không phải 日. B: Vâng, tôi biết rồi."]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    ["刘小明什么时候开学？", "Liú Xiǎo míng shén me shí hou kāi xué", "他明天开学。", "tā míng tiān kāi xué", "Ngày mai cậu bé khai giảng."],
+    ["刘小明准备好了吗？为什么？", "Liú Xiǎo míng zhǔn bèi hǎo le ma wèi shén me", "准备好了，因为爸爸帮他准备了。", "zhǔn bèi hǎo le yīn wèi bà ba bāng tā zhǔn bèi le", "Chuẩn bị xong rồi, vì bố đã giúp cậu chuẩn bị."],
+    ["刘小雪明天要做什么？", "Liú Xiǎo xuě míng tiān yào zuò shén me", "她明天要考试。", "tā míng tiān yào kǎo shì", "Mai cô bé phải đi thi."],
+    ["这些词的意思刘小雪都懂了吗？", "zhè xiē cí de yì si Liú Xiǎo xuě dōu dǒng le ma", "都懂了。", "dōu dǒng le", "Hiểu hết rồi."],
+    ["王一雪叫刘小雪做什么？", "Wáng Yī xuě jiào Liú Xiǎo xuě zuò shén me", "叫她和弟弟一起去洗手。", "jiào tā hé dì di yī qǐ qù xǐ shǒu", "Bảo cô bé cùng em trai đi rửa tay."],
+    ["孩子们洗完手了吗？", "hái zi men xǐ wán shǒu le ma", "弟弟洗完了，姐姐还没洗完。", "dì di xǐ wán le jiě jie hái méi xǐ wán", "Em trai rửa xong rồi, chị vẫn chưa rửa xong."]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ và ngữ pháp mới của bài để tả tranh",
+   "cau": [
+    ["往左边走___往右边走？", "wǎng zuǒ bian zǒu _ wǎng yòu bian zǒu", "往左边走还是往右边走？", "wǎng zuǒ bian zǒu hái shi wǎng yòu bian zǒu", "Đi sang trái hay sang phải?", "ta-tranh-1"],
+    ["___我都___了。", "_ wǒ dōu _ le", "苹果我都洗好了。", "píng guǒ wǒ dōu xǐ hǎo le", "Táo tôi rửa xong cả rồi.", "ta-tranh-2"],
+    ["___下雨___，别玩了，我们回家吧。", "_ xià yǔ _ bié wán le wǒ men huí jiā ba", "快要下雨了，别玩了，我们回家吧。", "kuài yào xià yǔ le bié wán le wǒ men huí jiā ba", "Sắp mưa rồi, đừng chơi nữa, mình về nhà thôi.", "ta-tranh-3"],
+    ["电影___开始___，你到哪儿了？", "diàn yǐng _ kāi shǐ _ nǐ dào nǎr _ le", "电影快要开始了，你到哪儿了？", "diàn yǐng kuài yào kāi shǐ le nǐ dào nǎr _ le", "Phim sắp bắt đầu rồi, bạn đến đâu rồi?", "ta-tranh-4"]
+   ]
+  }
+ ],
+ "anhCat": {
+  "ta-tranh-1": [107, 0.141, 0.133, 0.467, 0.280],
+  "ta-tranh-2": [107, 0.507, 0.133, 0.832, 0.280],
+  "ta-tranh-3": [107, 0.141, 0.338, 0.467, 0.478],
+  "ta-tranh-4": [107, 0.507, 0.338, 0.832, 0.478]
+ },
+ "vanDung": {
+  "tieuDe": "Hỏi nhau về việc học",
+  "viDu": [
+   ["A", "开学快一个月了，你学会什么了？", "kāi xué kuài yī ge yuè le nǐ xué huì shén me le", "Khai giảng sắp được một tháng rồi, bạn học được gì rồi?"],
+   ["B", "学会了60多个词，还写了20多个汉字。", "xué huì le liùshí duō ge cí hái xiě le èrshí duō ge Hàn zì", "Học được hơn 60 từ, còn viết được hơn 20 chữ Hán."],
+   ["A", "你学得怎么样？有没有做错的题？", "nǐ xué de zěn me yàng yǒu méi yǒu zuò cuò de tí", "Bạn học thế nào? Có bài nào làm sai không?"],
+   ["B", "有几个题做错了，我要再看看。", "yǒu jǐ ge tí zuò cuò le wǒ yào zài kàn kan", "Có mấy bài làm sai, tôi phải xem lại."]
+  ]
+ }
+}

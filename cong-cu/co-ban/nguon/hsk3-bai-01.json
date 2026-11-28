@@ -1,0 +1,1412 @@
+{
+ "_ghiChu": "Khung theo 新HSK教程3 bài 1 (trang sách 1–9): tên bài, từ mới, tên riêng, điểm ngữ pháp; chữ dễ nhầm, chữ đa âm, cụm từ theo sách bài tập. Bài khoá, ví dụ, bài tập, giải thích do Claude soạn.",
+ "bai": 1,
+ "ten": [
+  "我们去机场接你们",
+  "wǒ men qù jī chǎng jiē nǐ men",
+  "Chúng tôi ra sân bay đón các bạn"
+ ],
+ "hoiThoai": [
+  {
+   "boiCanh": [
+    "晚上，刘明和王一雪在家里看手机上的照片。",
+    "wǎn shang Liú Míng hé Wáng Yī xuě zài jiā li kàn shǒu jī shang de zhào piàn",
+    "Buổi tối, Lưu Minh và Vương Nhất Tuyết ở nhà xem ảnh trên điện thoại."
+   ],
+   "cauHoi": [
+    [
+     "王一雪在看什么？",
+     "Wáng Yī xuě zài kàn shén me",
+     [
+      [
+       "电视",
+       "diàn shì"
+      ],
+      [
+       "手机上的照片",
+       "shǒu jī shang de zhào piàn"
+      ],
+      [
+       "一本书",
+       "yī běn shū"
+      ]
+     ],
+     "B"
+    ],
+    [
+     "王一雪下个星期三要去做什么？",
+     "Wáng Yī xuě xià ge xīng qī sān yào qù zuò shén me",
+     [
+      [
+       "去机场接人",
+       "qù jī chǎng jiē rén"
+      ],
+      [
+       "坐飞机去旅游",
+       "zuò fēi jī qù lǚ yóu"
+      ],
+      [
+       "去学校上课",
+       "qù xué xiào shàng kè"
+      ]
+     ],
+     "A"
+    ]
+   ],
+   "cau": [
+    [
+     "刘明",
+     "一雪，你在看什么呢？看得这么高兴。",
+     "Yī xuě nǐ zài kàn shén me ne kàn de zhè me gāo xìng",
+     "Nhất Tuyết, em đang xem gì thế? Xem mà vui thế."
+    ],
+    [
+     "王一雪",
+     "家月给我发了一张照片，你看看。",
+     "Jiā yuè gěi wǒ fā le yī zhāng zhào piàn nǐ kàn kan",
+     "Gia Nguyệt gửi cho em một tấm ảnh, anh xem này."
+    ],
+    [
+     "刘明",
+     "站在家月旁边的这个人是杨同乐吧？",
+     "zhàn zài Jiā yuè páng biān de zhè ge rén shì Yáng Tóng lè ba",
+     "Người đứng cạnh Gia Nguyệt là Dương Đồng Lạc phải không?"
+    ],
+    [
+     "王一雪",
+     "不是，他叫李文，是家月的同学。我刚看到的时候，也以为是同乐呢。",
+     "bù shì tā jiào Lǐ Wén shì Jiā yuè de tóng xué wǒ gāng kàn dào de shí hou yě yǐ wéi shì Tóng lè ne",
+     "Không phải, cậu ấy tên là Lý Văn, bạn học của Gia Nguyệt. Lúc mới nhìn em cũng tưởng là Đồng Lạc."
+    ],
+    [
+     "刘明",
+     "他长得真像同乐！但是看起来比同乐瘦一点儿。",
+     "tā zhǎng de zhēn xiàng Tóng lè dàn shì kàn qǐ lái bǐ Tóng lè shòu yī diǎnr _",
+     "Cậu ấy trông giống Đồng Lạc thật! Nhưng có vẻ gầy hơn Đồng Lạc một chút."
+    ],
+    [
+     "王一雪",
+     "对，个子也比同乐高。家月说他身高有一米八五。",
+     "duì gè zi yě bǐ Tóng lè gāo Jiā yuè shuō tā shēn gāo yǒu yī mǐ bā wǔ",
+     "Đúng, dáng người cũng cao hơn Đồng Lạc. Gia Nguyệt bảo cậu ấy cao tới một mét tám lăm."
+    ],
+    [
+     "刘明",
+     "他们什么时候来北京？",
+     "tā men shén me shí hou lái Běi jīng",
+     "Khi nào họ đến Bắc Kinh?"
+    ],
+    [
+     "王一雪",
+     "下个星期三。一飞让我去机场接他们。",
+     "xià ge xīng qī sān Yī fēi ràng wǒ qù jī chǎng jiē tā men",
+     "Thứ Tư tuần sau. Nhất Phi nhờ em ra sân bay đón họ."
+    ],
+    [
+     "刘明",
+     "那天我不上班，我开车跟你一起去吧。",
+     "nà tiān wǒ bù shàng bān wǒ kāi chē gēn nǐ yī qǐ qù ba",
+     "Hôm đó anh không đi làm, anh lái xe đi cùng em nhé."
+    ],
+    [
+     "王一雪",
+     "好啊，到时候我们早点儿出门。",
+     "hǎo a dào shí hou wǒ men zǎo diǎnr _ chū mén",
+     "Được đấy, đến hôm đó mình ra khỏi nhà sớm một chút."
+    ]
+   ],
+   "tuMoi": [
+    [
+     "以为",
+     "yǐ wéi",
+     "động từ",
+     "tưởng (là), cứ nghĩ (thường là nghĩ sai)"
+    ],
+    [
+     "像",
+     "xiàng",
+     "động từ",
+     "giống"
+    ],
+    [
+     "长",
+     "zhǎng",
+     "động từ",
+     "mọc, lớn lên; (长得) trông, có vẻ ngoài"
+    ],
+    [
+     "身高",
+     "shēn gāo",
+     "danh từ",
+     "chiều cao (của người)"
+    ],
+    [
+     "米",
+     "mǐ",
+     "lượng từ",
+     "mét"
+    ],
+    [
+     "瘦",
+     "shòu",
+     "tính từ",
+     "gầy"
+    ],
+    [
+     "接",
+     "jiē",
+     "động từ",
+     "đón"
+    ]
+   ],
+   "tenRieng": [
+    [
+     "刘明",
+     "Liú Míng",
+     "Lưu Minh (chồng của Vương Nhất Tuyết)"
+    ],
+    [
+     "王一雪",
+     "Wáng Yī xuě",
+     "Vương Nhất Tuyết (chị họ của Nhất Phi)"
+    ],
+    [
+     "白家月",
+     "Bái Jiā yuè",
+     "Bạch Gia Nguyệt"
+    ],
+    [
+     "李文",
+     "Lǐ Wén",
+     "Lý Văn"
+    ],
+    [
+     "杨同乐",
+     "Yáng Tóng lè",
+     "Dương Đồng Lạc (bạn trai của Vương Nhất Phi)"
+    ],
+    [
+     "王一飞",
+     "Wáng Yī fēi",
+     "Vương Nhất Phi (cô giáo của Gia Nguyệt)"
+    ]
+   ]
+  },
+  {
+   "boiCanh": [
+    "在机场，白家月和李文在等行李。",
+    "zài jī chǎng Bái Jiā yuè hé Lǐ Wén zài děng xíng li",
+    "Ở sân bay, Bạch Gia Nguyệt và Lý Văn đang đợi hành lý."
+   ],
+   "cauHoi": [
+    [
+     "白家月为什么很着急？",
+     "Bái Jiā yuè wèi shén me hěn zháo jí",
+     [
+      [
+       "她的箱子还没出来",
+       "tā de xiāng zi hái méi chū lái"
+      ],
+      [
+       "她的护照丢了",
+       "tā de hù zhào diū le"
+      ],
+      [
+       "她找不到李文",
+       "tā zhǎo bù dào Lǐ Wén"
+      ]
+     ],
+     "A"
+    ],
+    [
+     "李文让白家月去哪儿？",
+     "Lǐ Wén ràng Bái Jiā yuè qù nǎr _",
+     [
+      [
+       "出租车站",
+       "chū zū chē zhàn"
+      ],
+      [
+       "服务台",
+       "fú wù tái"
+      ],
+      [
+       "商店",
+       "shāng diàn"
+      ]
+     ],
+     "B"
+    ]
+   ],
+   "cau": [
+    [
+     "李文",
+     "我的箱子已经拿到了，你的呢？",
+     "wǒ de xiāng zi yǐ jīng ná dào le nǐ de ne",
+     "Vali của mình lấy được rồi, còn của cậu?"
+    ],
+    [
+     "白家月",
+     "还没看到。别人的行李都快拿完了，我的箱子是不是丢了？",
+     "hái méi kàn dào bié rén de xíng li dōu kuài ná wán le wǒ de xiāng zi shì bù shì diū le",
+     "Vẫn chưa thấy. Hành lý của người khác sắp lấy hết rồi, vali của mình có phải bị mất rồi không?"
+    ],
+    [
+     "李文",
+     "别着急，再等一会儿。你的箱子是什么样的？",
+     "bié zháo jí zài děng yī huìr _ nǐ de xiāng zi shì shén me yàng de",
+     "Đừng sốt ruột, đợi thêm lát nữa. Vali của cậu trông thế nào?"
+    ],
+    [
+     "白家月",
+     "红色的，不太大。为了好找，我在箱子上写了自己的手机号码。",
+     "hóng sè de bù tài dà wèi le hǎo zhǎo wǒ zài xiāng zi shang xiě le zì jǐ de shǒu jī hào mǎ",
+     "Màu đỏ, không to lắm. Để dễ tìm, mình đã viết số điện thoại của mình lên vali."
+    ],
+    [
+     "李文",
+     "红色的？刚才好像有谁拿走了一个红箱子。",
+     "hóng sè de gāng cái hǎo xiàng yǒu shéi ná zǒu le yī ge hóng xiāng zi",
+     "Màu đỏ à? Lúc nãy hình như có ai đó lấy đi một chiếc vali đỏ."
+    ],
+    [
+     "白家月",
+     "真的吗？那怎么办？我给妈妈买的礼物都在里面呢，很重要！",
+     "zhēn de ma nà zěn me bàn wǒ gěi mā ma mǎi de lǐ wù dōu zài lǐ miàn ne hěn zhòng yào",
+     "Thật à? Thế phải làm sao? Quà mình mua cho mẹ đều ở trong đó, quan trọng lắm!"
+    ],
+    [
+     "李文",
+     "你的护照呢？也在箱子里吗？",
+     "nǐ de hù zhào ne yě zài xiāng zi li ma",
+     "Còn hộ chiếu của cậu? Cũng ở trong vali à?"
+    ],
+    [
+     "白家月",
+     "没有，护照我一直拿在手里。",
+     "méi yǒu hù zhào wǒ yī zhí ná zài shǒu li",
+     "Không, hộ chiếu mình vẫn cầm trên tay suốt."
+    ],
+    [
+     "李文",
+     "那就好。我们去服务台问问吧，他们会帮我们找的。",
+     "nà jiù hǎo wǒ men qù fú wù tái wèn wen ba tā men huì bāng wǒ men zhǎo de",
+     "Thế thì tốt. Chúng ta ra quầy dịch vụ hỏi thử đi, họ sẽ giúp chúng ta tìm."
+    ],
+    [
+     "白家月",
+     "好，我们快去吧！",
+     "hǎo wǒ men kuài qù ba",
+     "Được, mình đi nhanh lên!"
+    ]
+   ],
+   "tuMoi": [
+    [
+     "行李",
+     "xíng li",
+     "danh từ",
+     "hành lý"
+    ],
+    [
+     "丢",
+     "diū",
+     "động từ",
+     "mất, đánh rơi"
+    ],
+    [
+     "箱子",
+     "xiāng zi",
+     "danh từ",
+     "cái hòm, cái vali"
+    ],
+    [
+     "号码",
+     "hào mǎ",
+     "danh từ",
+     "số (điện thoại, phòng…)"
+    ],
+    [
+     "好像",
+     "hǎo xiàng",
+     "phó từ",
+     "hình như"
+    ],
+    [
+     "重要",
+     "zhòng yào",
+     "tính từ",
+     "quan trọng"
+    ],
+    [
+     "着急",
+     "zháo jí",
+     "tính từ",
+     "sốt ruột, lo lắng"
+    ],
+    [
+     "护照",
+     "hù zhào",
+     "danh từ",
+     "hộ chiếu"
+    ],
+    [
+     "服务台",
+     "fú wù tái",
+     "danh từ",
+     "quầy dịch vụ, quầy phục vụ"
+    ]
+   ]
+  },
+  {
+   "boiCanh": [
+    "在机场大厅，刘明和王一雪在等白家月和李文出来。",
+    "zài jī chǎng dà tīng Liú Míng hé Wáng Yī xuě zài děng Bái Jiā yuè hé Lǐ Wén chū lái",
+    "Ở sảnh sân bay, Lưu Minh và Vương Nhất Tuyết đang đợi Bạch Gia Nguyệt và Lý Văn đi ra."
+   ],
+   "cauHoi": [
+    [
+     "刘明觉得白家月他们为什么还没出来？",
+     "Liú Míng jué de Bái Jiā yuè tā men wèi shén me hái méi chū lái",
+     [
+      [
+       "飞机还没到",
+       "fēi jī hái méi dào"
+      ],
+      [
+       "他们还在等行李",
+       "tā men hái zài děng xíng li"
+      ],
+      [
+       "他们走错路了",
+       "tā men zǒu cuò lù le"
+      ]
+     ],
+     "B"
+    ],
+    [
+     "白家月拉着什么颜色的箱子？",
+     "Bái Jiā yuè lā zhe shén me yán sè de xiāng zi",
+     [
+      [
+       "黑色",
+       "hēi sè"
+      ],
+      [
+       "白色",
+       "bái sè"
+      ],
+      [
+       "红色",
+       "hóng sè"
+      ]
+     ],
+     "C"
+    ]
+   ],
+   "cau": [
+    [
+     "王一雪",
+     "飞机九点就到了，现在都快十点了，他们怎么还没出来？",
+     "fēi jī jiǔ diǎn jiù dào le xiàn zài dōu kuài shí diǎn le tā men zěn me hái méi chū lái",
+     "Máy bay chín giờ đã đến rồi, giờ sắp mười giờ rồi, sao họ vẫn chưa ra?"
+    ],
+    [
+     "刘明",
+     "别着急，他们应该还在等行李。这儿人太多了，我们去中间站着吧，他们一出来就能看见我们。",
+     "bié zháo jí tā men yīng gāi hái zài děng xíng li zhèr _ rén tài duō le wǒ men qù zhōng jiān zhàn zhe ba tā men yī chū lái jiù néng kàn jiàn wǒ men",
+     "Đừng sốt ruột, chắc họ vẫn đang đợi hành lý. Chỗ này đông người quá, mình ra giữa đứng đi, họ vừa ra là nhìn thấy mình ngay."
+    ],
+    [
+     "王一雪",
+     "好。你看，门口那个拿着手机的短头发的年轻人是不是李文？",
+     "hǎo nǐ kàn mén kǒu nà ge ná zhe shǒu jī de duǎn tóu fa de nián qīng rén shì bù shì Lǐ Wén",
+     "Được. Anh xem, cậu thanh niên tóc ngắn cầm điện thoại ở cửa kia có phải Lý Văn không?"
+    ],
+    [
+     "刘明",
+     "不是吧，李文个子很高，那个人看上去不太高。",
+     "bù shì ba Lǐ Wén gè zi hěn gāo nà ge rén kàn shàng qù bù tài gāo",
+     "Chắc không phải đâu, Lý Văn cao lắm, người kia trông không cao lắm."
+    ],
+    [
+     "王一雪",
+     "你说得对。哎，你看那边！",
+     "nǐ shuō de duì āi nǐ kàn nà biān",
+     "Anh nói đúng. Ơ, anh nhìn bên kia kìa!"
+    ],
+    [
+     "刘明",
+     "哪边？我怎么没看见？",
+     "nǎ biān wǒ zěn me méi kàn jiàn",
+     "Bên nào? Sao anh không thấy?"
+    ],
+    [
+     "王一雪",
+     "门口左边，那个拉着红箱子的长头发的女孩子，就是家月！",
+     "mén kǒu zuǒ biān nà ge lā zhe hóng xiāng zi de cháng tóu fa de nǚ hái zi jiù shì Jiā yuè",
+     "Bên trái cửa ra, cô gái tóc dài kéo vali đỏ kia chính là Gia Nguyệt!"
+    ],
+    [
+     "刘明",
+     "对，是她！李文就站在她后面呢。",
+     "duì shì tā Lǐ Wén jiù zhàn zài tā hòu miàn ne",
+     "Đúng, là cô ấy! Lý Văn đứng ngay sau cô ấy kìa."
+    ],
+    [
+     "王一雪",
+     "家月！李文！我们在这儿！",
+     "Jiā yuè Lǐ Wén wǒ men zài zhèr _",
+     "Gia Nguyệt! Lý Văn! Bọn chị ở đây!"
+    ],
+    [
+     "刘明",
+     "他们看见我们了，正向这边走过来呢。",
+     "tā men kàn jiàn wǒ men le zhèng xiàng zhè biān zǒu guò lái ne",
+     "Họ thấy mình rồi, đang đi về phía này."
+    ]
+   ],
+   "tuMoi": [
+    [
+     "应该",
+     "yīng gāi",
+     "động từ năng nguyện",
+     "chắc là; nên"
+    ],
+    [
+     "站",
+     "zhàn",
+     "động từ",
+     "đứng"
+    ],
+    [
+     "中间",
+     "zhōng jiān",
+     "danh từ",
+     "ở giữa"
+    ],
+    [
+     "短",
+     "duǎn",
+     "tính từ",
+     "ngắn"
+    ],
+    [
+     "头发",
+     "tóu fa",
+     "danh từ",
+     "tóc"
+    ],
+    [
+     "年轻",
+     "nián qīng",
+     "tính từ",
+     "trẻ"
+    ]
+   ]
+  },
+  {
+   "doanVan": true,
+   "dauDoan": [
+    0
+   ],
+   "boiCanh": [
+    "晚上，李文在宾馆房间里写日记。",
+    "wǎn shang Lǐ Wén zài bīn guǎn fáng jiān li xiě rì jì",
+    "Buổi tối, Lý Văn viết nhật ký trong phòng khách sạn."
+   ],
+   "cauHoi": [
+    [
+     "家月的箱子是她自己找到的。",
+     "Jiā yuè de xiāng zi shì tā zì jǐ zhǎo dào de",
+     [
+      [
+       "对",
+       "duì"
+      ],
+      [
+       "错",
+       "cuò"
+      ]
+     ],
+     "B"
+    ],
+    [
+     "李文他们走出机场的时候，一雪姐已经在等他们了。",
+     "Lǐ Wén tā men zǒu chū jī chǎng de shí hou Yī xuě jiě yǐ jīng zài děng tā men le",
+     [
+      [
+       "对",
+       "duì"
+      ],
+      [
+       "错",
+       "cuò"
+      ]
+     ],
+     "A"
+    ],
+    [
+     "一雪姐长得像谁？",
+     "Yī xuě jiě zhǎng de xiàng shéi",
+     [
+      [
+       "白家月",
+       "Bái Jiā yuè"
+      ],
+      [
+       "王老师",
+       "Wáng lǎo shī"
+      ],
+      [
+       "刘明",
+       "Liú Míng"
+      ]
+     ],
+     "B"
+    ],
+    [
+     "晚上他们做什么了？",
+     "wǎn shang tā men zuò shén me le",
+     [
+      [
+       "去饭馆吃饭",
+       "qù fàn guǎn chī fàn"
+      ],
+      [
+       "在宾馆休息",
+       "zài bīn guǎn xiū xi"
+      ],
+      [
+       "去商店买东西",
+       "qù shāng diàn mǎi dōng xi"
+      ]
+     ],
+     "A"
+    ]
+   ],
+   "cau": [
+    [
+     "",
+     "今天上午，我和家月到了北京。",
+     "jīn tiān shàng wǔ wǒ hé Jiā yuè dào le Běi jīng",
+     "Sáng nay, tôi và Gia Nguyệt đã đến Bắc Kinh."
+    ],
+    [
+     "",
+     "在机场等行李的时候，家月发现她的箱子不见了，非常着急。",
+     "zài jī chǎng děng xíng li de shí hou Jiā yuè fā xiàn tā de xiāng zi bù jiàn le fēi cháng zháo jí",
+     "Lúc đợi hành lý ở sân bay, Gia Nguyệt phát hiện vali của cô ấy không thấy đâu, cô ấy rất sốt ruột."
+    ],
+    [
+     "",
+     "我们去了服务台，一位年轻的服务员帮助我们找到了箱子。",
+     "wǒ men qù le fú wù tái yī wèi nián qīng de fú wù yuán bāng zhù wǒ men zhǎo dào le xiāng zi",
+     "Chúng tôi ra quầy dịch vụ, một nhân viên trẻ đã giúp chúng tôi tìm được chiếc vali."
+    ],
+    [
+     "",
+     "拿走箱子的人以为那是他的。",
+     "ná zǒu xiāng zi de rén yǐ wéi nà shì tā de",
+     "Người lấy chiếc vali đi đã tưởng đó là của mình."
+    ],
+    [
+     "",
+     "走出机场的时候，一雪姐和她爱人刘明已经在门口等我们了。",
+     "zǒu chū jī chǎng de shí hou Yī xuě jiě hé tā ài ren Liú Míng yǐ jīng zài mén kǒu děng wǒ men le",
+     "Lúc ra khỏi sân bay, chị Nhất Tuyết và chồng chị là anh Lưu Minh đã đợi chúng tôi ở cửa."
+    ],
+    [
+     "",
+     "一雪姐长得很像王老师，看上去也很年轻。",
+     "Yī xuě jiě zhǎng de hěn xiàng Wáng lǎo shī kàn shàng qù yě hěn nián qīng",
+     "Chị Nhất Tuyết trông rất giống cô Vương, nhìn cũng rất trẻ."
+    ],
+    [
+     "",
+     "晚上，他们带我们去了一家很有名的饭馆，那儿的菜都很好吃。",
+     "wǎn shang tā men dài wǒ men qù le yī jiā hěn yǒu míng de fàn guǎn nàr _ de cài dōu hěn hǎo chī",
+     "Buổi tối, anh chị đưa chúng tôi đến một quán ăn rất nổi tiếng, món nào ở đó cũng ngon."
+    ],
+    [
+     "",
+     "吃饭的时候，我们拍了很多照片，明天我想发给家里人看看。",
+     "chī fàn de shí hou wǒ men pāi le hěn duō zhào piàn míng tiān wǒ xiǎng fā gěi jiā li rén kàn kan",
+     "Trong bữa ăn, chúng tôi chụp rất nhiều ảnh, mai tôi muốn gửi cho người nhà xem."
+    ]
+   ],
+   "tuMoi": [
+    [
+     "发现",
+     "fā xiàn",
+     "động từ",
+     "phát hiện, nhận ra"
+    ],
+    [
+     "不见",
+     "bù jiàn",
+     "động từ",
+     "không thấy đâu, bị mất"
+    ],
+    [
+     "带",
+     "dài",
+     "động từ",
+     "mang theo; dẫn, đưa (ai đi đâu)"
+    ],
+    [
+     "帮助",
+     "bāng zhù",
+     "động từ",
+     "giúp đỡ"
+    ],
+    [
+     "照片",
+     "zhào piàn",
+     "danh từ",
+     "ảnh, tấm ảnh"
+    ]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": [
+    "固定短语“看上去/看起来”",
+    "Cụm cố định 看上去 / 看起来: trông có vẻ"
+   ],
+   "mau": "Người / vật + 看上去 / 看起来 + tính từ / cụm miêu tả",
+   "giaiThich": "Dùng để nói về vẻ ngoài hoặc trạng thái của người, vật theo những gì người nói nhìn thấy, giống \"trông …\", \"nhìn có vẻ …\" trong tiếng Việt. Đây là nhận xét theo ấn tượng, chưa chắc đúng như thật. Khi tả vẻ ngoài, hai cụm này thường dùng thay cho nhau được.",
+   "viDu": [
+    [
+     "你今天看起来很累。",
+     "nǐ jīn tiān kàn qǐ lái hěn lèi",
+     "Hôm nay trông bạn có vẻ mệt."
+    ],
+    [
+     "这个箱子看上去不太重。",
+     "zhè ge xiāng zi kàn shàng qù bù tài zhòng",
+     "Cái vali này trông không nặng lắm."
+    ],
+    [
+     "你爷爷看起来很年轻。",
+     "nǐ yé ye kàn qǐ lái hěn nián qīng",
+     "Ông của bạn trông trẻ quá."
+    ]
+   ],
+   "luyen": [
+    [
+     "A：这家饭馆的菜___。B：是啊，我们进去吃吧。",
+     "zhè jiā fàn guǎn de cài _ shì a wǒ men jìn qù chī ba",
+     "Khen món ăn trông ngon",
+     "A：这家饭馆的菜看起来很好吃。B：是啊，我们进去吃吧。",
+     "zhè jiā fàn guǎn de cài kàn qǐ lái hěn hǎo chī shì a wǒ men jìn qù chī ba",
+     "A: Món ăn của quán này trông ngon quá. B: Ừ, mình vào ăn đi."
+    ],
+    [
+     "A：你___，昨天没睡好吗？B：是啊，我十二点多才睡。",
+     "nǐ _ zuó tiān méi shuì hǎo ma shì a wǒ shí èr diǎn duō cái shuì",
+     "Nói người kia trông mệt",
+     "A：你看上去很累，昨天没睡好吗？B：是啊，我十二点多才睡。",
+     "nǐ kàn shàng qù hěn lèi zuó tiān méi shuì hǎo ma shì a wǒ shí èr diǎn duō cái shuì",
+     "A: Trông bạn mệt quá, hôm qua ngủ không ngon à? B: Ừ, hơn mười hai giờ mình mới ngủ."
+    ],
+    [
+     "A：这件上衣怎么样？B：___，买吧！",
+     "zhè jiàn shàng yī zěn me yàng _ mǎi ba",
+     "Nhận xét chiếc áo",
+     "A：这件上衣怎么样？B：看起来很不错，买吧！",
+     "zhè jiàn shàng yī zěn me yàng kàn qǐ lái hěn bù cuò mǎi ba",
+     "A: Chiếc áo này thế nào? B: Trông được lắm, mua đi!"
+    ]
+   ]
+  },
+  {
+   "ten": [
+    "疑问代词的非疑问用法（1）",
+    "Đại từ nghi vấn không dùng để hỏi (1): chỉ người, vật, nơi chốn không xác định"
+   ],
+   "mau": "… 哪儿 / 什么 / 谁 / 哪 + lượng từ … (trong câu trần thuật)",
+   "giaiThich": "Trong câu trần thuật, 哪儿, 什么, 谁, 哪 không dùng để hỏi mà chỉ nơi chốn, sự vật, người, thời điểm mà người nói không biết rõ hoặc không cần nói rõ, giống \"đâu đó\", \"cái gì đó\", \"ai đó\", \"hôm nào đó\" trong tiếng Việt. Người nghe không cần trả lời câu này.",
+   "viDu": [
+    [
+     "我好像在哪儿见过他。",
+     "wǒ hǎo xiàng zài nǎr _ jiàn guo tā",
+     "Hình như tôi đã gặp anh ấy ở đâu đó."
+    ],
+    [
+     "我有点儿饿，想吃点儿什么。",
+     "wǒ yǒu diǎnr _ è xiǎng chī diǎnr _ shén me",
+     "Tôi hơi đói, muốn ăn chút gì đó."
+    ],
+    [
+     "我们哪天一起去看电影吧。",
+     "wǒ men nǎ tiān yī qǐ qù kàn diàn yǐng ba",
+     "Hôm nào đó chúng ta cùng đi xem phim nhé."
+    ]
+   ],
+   "luyen": [
+    [
+     "A：我的书呢？刚才还在桌子上。B：___，你问问大家吧。（谁）",
+     "wǒ de shū ne gāng cái hái zài zhuō zi shang _ nǐ wèn wen dà jiā ba shéi",
+     "Đoán có ai đó cầm nhầm",
+     "A：我的书呢？刚才还在桌子上。B：可能是谁拿错了，你问问大家吧。",
+     "wǒ de shū ne gāng cái hái zài zhuō zi shang kě néng shì shéi ná cuò le nǐ wèn wen dà jiā ba",
+     "A: Sách của mình đâu rồi? Vừa nãy vẫn còn trên bàn. B: Có thể ai đó cầm nhầm rồi, cậu hỏi mọi người xem."
+    ],
+    [
+     "A：这个周末你有什么打算？B：天气这么好，我想___。（哪儿）",
+     "zhè ge zhōu mò nǐ yǒu shén me dǎ suàn tiān qì zhè me hǎo wǒ xiǎng _ nǎr _",
+     "Muốn đi đâu đó chơi",
+     "A：这个周末你有什么打算？B：天气这么好，我想去哪儿走走。",
+     "zhè ge zhōu mò nǐ yǒu shén me dǎ suàn tiān qì zhè me hǎo wǒ xiǎng qù nǎr _ zǒu zou",
+     "A: Cuối tuần này bạn định làm gì? B: Trời đẹp thế này, mình muốn đi đâu đó dạo một chút."
+    ],
+    [
+     "A：快上课了，你吃早饭了吗？B：还没呢，我去买点儿___。（什么）",
+     "kuài shàng kè le nǐ chī zǎo fàn le ma hái méi ne wǒ qù mǎi diǎnr _ _ shén me",
+     "Mua chút gì đó để ăn",
+     "A：快上课了，你吃早饭了吗？B：还没呢，我去买点儿什么吃。",
+     "kuài shàng kè le nǐ chī zǎo fàn le ma hái méi ne wǒ qù mǎi diǎnr _ shén me chī",
+     "A: Sắp vào học rồi, bạn ăn sáng chưa? B: Chưa, mình đi mua chút gì đó ăn."
+    ]
+   ]
+  },
+  {
+   "ten": [
+    "多项定语",
+    "Nhiều định ngữ cùng bổ nghĩa cho một danh từ"
+   ],
+   "mau": "(thời gian / nơi chốn) + (hành động / trạng thái) + (đặc điểm) + danh từ; cụm 这 / 那 / số từ + lượng từ đứng trước hoặc sau phần hành động / trạng thái",
+   "giaiThich": "Trước một danh từ có thể có nhiều định ngữ cùng lúc. Thứ tự thường là: thời gian / nơi chốn → hành động / trạng thái → đặc điểm (màu sắc, dáng vẻ…). Cụm số lượng (一个, 两本…) hoặc cụm chỉ định (这个, 那件…) khá linh hoạt, có thể đứng trước hoặc sau định ngữ chỉ hành động / trạng thái. Khác tiếng Việt: tiếng Việt đặt phần miêu tả SAU danh từ (\"cô gái tóc dài kéo vali đỏ kia\"), còn tiếng Trung đặt tất cả TRƯỚC danh từ.",
+   "viDu": [
+    [
+     "那个拉着红箱子的长头发的女孩子是家月。",
+     "nà ge lā zhe hóng xiāng zi de cháng tóu fa de nǚ hái zi shì Jiā yuè",
+     "Cô gái tóc dài kéo vali đỏ kia là Gia Nguyệt."
+    ],
+    [
+     "昨天在商店买的那件白上衣很好看。",
+     "zuó tiān zài shāng diàn mǎi de nà jiàn bái shàng yī hěn hǎo kàn",
+     "Chiếc áo trắng mua ở cửa hàng hôm qua rất đẹp."
+    ],
+    [
+     "站在门口的两个年轻人是我的同学。",
+     "zhàn zài mén kǒu de liǎng ge nián qīng rén shì wǒ de tóng xué",
+     "Hai người trẻ đứng ở cửa là bạn học của tôi."
+    ]
+   ],
+   "luyen": [
+    [
+     "A：照片上哪个是你哥哥？B：___就是我哥哥。",
+     "zhào piàn shang nǎ ge shì nǐ gē ge _ jiù shì wǒ gē ge",
+     "Tả vị trí và dáng người",
+     "A：照片上哪个是你哥哥？B：站在中间的那个高个子的人就是我哥哥。",
+     "zhào piàn shang nǎ ge shì nǐ gē ge zhàn zài zhōng jiān de nà ge gāo gè zi de rén jiù shì wǒ gē ge",
+     "A: Trong ảnh ai là anh của bạn? B: Người cao đứng ở giữa chính là anh mình."
+    ],
+    [
+     "A：你要买哪个箱子？B：我要买___。",
+     "nǐ yào mǎi nǎ ge xiāng zi wǒ yào mǎi _",
+     "Nói màu sắc và cỡ",
+     "A：你要买哪个箱子？B：我要买那个黑色的小箱子。",
+     "nǐ yào mǎi nǎ ge xiāng zi wǒ yào mǎi nà ge hēi sè de xiǎo xiāng zi",
+     "A: Bạn muốn mua cái vali nào? B: Mình muốn mua cái vali nhỏ màu đen kia."
+    ],
+    [
+     "A：你在找什么？B：我在找___。",
+     "nǐ zài zhǎo shén me wǒ zài zhǎo _",
+     "Nói thời gian và việc đã làm",
+     "A：你在找什么？B：我在找我昨天买的那本中文书。",
+     "nǐ zài zhǎo shén me wǒ zài zhǎo wǒ zuó tiān mǎi de nà běn Zhōng wén shū",
+     "A: Bạn đang tìm gì thế? B: Mình đang tìm quyển sách tiếng Trung mình mua hôm qua."
+    ]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [
+      [
+       "以为",
+       "yǐ wéi"
+      ],
+      [
+       "着急",
+       "zháo jí"
+      ],
+      [
+       "号码",
+       "hào mǎ"
+      ],
+      [
+       "带",
+       "dài"
+      ],
+      [
+       "应该",
+       "yīng gāi"
+      ]
+     ],
+     "cau": [
+      [
+       "你的电话___是多少？我晚上给你打电话。",
+       "nǐ de diàn huà _ shì duō shao wǒ wǎn shang gěi nǐ dǎ diàn huà",
+       "号码",
+       "Số điện thoại của bạn là bao nhiêu? Tối mình gọi cho bạn."
+      ],
+      [
+       "别___，我们一定能找到你的护照。",
+       "bié _ wǒ men yī dìng néng zhǎo dào nǐ de hù zhào",
+       "着急",
+       "Đừng sốt ruột, chúng ta nhất định sẽ tìm được hộ chiếu của bạn."
+      ],
+      [
+       "我___你已经回家了，你怎么还在这儿？",
+       "wǒ _ nǐ yǐ jīng huí jiā le nǐ zěn me hái zài zhèr _",
+       "以为",
+       "Mình tưởng bạn về nhà rồi, sao bạn vẫn còn ở đây?"
+      ],
+      [
+       "外面下雨了，出门的时候___上雨伞吧。",
+       "wài miàn xià yǔ le chū mén de shí hou _ shang yǔ sǎn ba",
+       "带",
+       "Bên ngoài mưa rồi, lúc ra ngoài nhớ mang theo ô nhé."
+      ],
+      [
+       "他七点就从家里出发了，现在___到学校了。",
+       "tā qī diǎn jiù cóng jiā li chū fā le xiàn zài _ dào xué xiào le",
+       "应该",
+       "Anh ấy đã xuất phát từ nhà lúc bảy giờ, giờ chắc là đến trường rồi."
+      ]
+     ]
+    },
+    {
+     "tu": [
+      [
+       "发现",
+       "fā xiàn"
+      ],
+      [
+       "年轻",
+       "nián qīng"
+      ],
+      [
+       "重要",
+       "zhòng yào"
+      ],
+      [
+       "丢",
+       "diū"
+      ],
+      [
+       "中间",
+       "zhōng jiān"
+      ]
+     ],
+     "cau": [
+      [
+       "明天的会很___，你一定要来。",
+       "míng tiān de huì hěn _ nǐ yī dìng yào lái",
+       "重要",
+       "Cuộc họp ngày mai rất quan trọng, bạn nhất định phải đến."
+      ],
+      [
+       "照片上站在___的人是我妈妈。",
+       "zhào piàn shang zhàn zài _ de rén shì wǒ mā ma",
+       "中间",
+       "Người đứng ở giữa trong ảnh là mẹ tôi."
+      ],
+      [
+       "我到家以后才___手机没带回来。",
+       "wǒ dào jiā yǐ hòu cái _ shǒu jī méi dài huí lái",
+       "发现",
+       "Về đến nhà tôi mới phát hiện ra không mang điện thoại về."
+      ],
+      [
+       "你奶奶看上去真___，一点儿也不像七十岁的人。",
+       "nǐ nǎi nai kàn shàng qù zhēn _ yī diǎnr _ yě bù xiàng qī shí suì de rén",
+       "年轻",
+       "Bà của bạn trông trẻ thật, chẳng giống người bảy mươi tuổi chút nào."
+      ],
+      [
+       "我的钱包___了，你看见了吗？",
+       "wǒ de qián bāo _ le nǐ kàn jiàn le ma",
+       "丢",
+       "Ví của mình mất rồi, bạn có nhìn thấy không?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Chọn câu trả lời thích hợp (A–E)",
+   "chung": [
+    [
+     "别着急，我帮你一起找。",
+     "bié zháo jí wǒ bāng nǐ yī qǐ zhǎo"
+    ],
+    [
+     "不是，那是我姐姐，我们长得很像。",
+     "bù shì nà shì wǒ jiě jie wǒ men zhǎng de hěn xiàng"
+    ],
+    [
+     "一米七五，比我爸爸还高。",
+     "yī mǐ qī wǔ bǐ wǒ bà ba hái gāo"
+    ],
+    [
+     "应该在服务台，你去问问吧。",
+     "yīng gāi zài fú wù tái nǐ qù wèn wen ba"
+    ],
+    [
+     "好像是谁的护照，上面有照片。",
+     "hǎo xiàng shì shéi de hù zhào shàng miàn yǒu zhào piàn"
+    ]
+   ],
+   "cau": [
+    [
+     "我的手机不见了！",
+     "wǒ de shǒu jī bù jiàn le",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "A",
+     "Điện thoại của mình không thấy đâu rồi! — Đừng sốt ruột, mình giúp bạn tìm."
+    ],
+    [
+     "照片上这个年轻人是你吗？",
+     "zhào piàn shang zhè ge nián qīng rén shì nǐ ma",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "B",
+     "Người trẻ trong ảnh này là bạn à? — Không, đó là chị mình, bọn mình trông rất giống nhau."
+    ],
+    [
+     "你弟弟身高多少？",
+     "nǐ dì di shēn gāo duō shao",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "C",
+     "Em trai bạn cao bao nhiêu? — Một mét bảy lăm, còn cao hơn cả bố mình."
+    ],
+    [
+     "在机场丢了的东西，可能在哪儿？",
+     "zài jī chǎng diū le de dōng xi kě néng zài nǎr _",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "D",
+     "Đồ bị mất ở sân bay có thể ở đâu? — Chắc là ở quầy dịch vụ, bạn ra hỏi thử đi."
+    ],
+    [
+     "桌子上的那个小本子是什么？",
+     "zhuō zi shang de nà ge xiǎo běn zi shì shén me",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "E",
+     "Quyển sổ nhỏ trên bàn kia là gì? — Hình như là hộ chiếu của ai đó, bên trong có ảnh."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc đoạn văn, chọn đáp án đúng",
+   "cau": [
+    [
+     "我哥哥身高一米八，很瘦，头发很短。他今年三十岁，但是看上去只有二十多岁。★他哥哥看上去怎么样？",
+     "wǒ gē ge shēn gāo yī mǐ bā hěn shòu tóu fa hěn duǎn tā jīn nián sān shí suì dàn shì kàn shàng qù zhǐ yǒu èr shí duō suì tā gē ge kàn shàng qù zěn me yàng",
+     [
+      [
+       "很年轻",
+       "hěn nián qīng"
+      ],
+      [
+       "很胖",
+       "hěn pàng"
+      ],
+      [
+       "头发很长",
+       "tóu fa hěn cháng"
+      ]
+     ],
+     "A",
+     "Anh tôi cao một mét tám, rất gầy, tóc rất ngắn. Năm nay anh ấy ba mươi tuổi nhưng trông chỉ hơn hai mươi. ★ Anh của người nói trông thế nào? (A: rất trẻ)"
+    ],
+    [
+     "我在机场发现护照不见了，非常着急。后来服务台的人给我打电话，说他们找到了我的护照，让我过去拿。★他的护照现在在哪儿？",
+     "wǒ zài jī chǎng fā xiàn hù zhào bù jiàn le fēi cháng zháo jí hòu lái fú wù tái de rén gěi wǒ dǎ diàn huà shuō tā men zhǎo dào le wǒ de hù zhào ràng wǒ guò qù ná tā de hù zhào xiàn zài zài nǎr _",
+     [
+      [
+       "他的箱子里",
+       "tā de xiāng zi li"
+      ],
+      [
+       "服务台",
+       "fú wù tái"
+      ],
+      [
+       "他朋友那儿",
+       "tā péng you nàr _"
+      ]
+     ],
+     "B",
+     "Ở sân bay tôi phát hiện hộ chiếu không thấy đâu, rất sốt ruột. Sau đó người ở quầy dịch vụ gọi cho tôi, nói họ đã tìm được hộ chiếu của tôi, bảo tôi qua lấy. ★ Hộ chiếu của anh ấy bây giờ ở đâu? (B: quầy dịch vụ)"
+    ],
+    [
+     "明天我去机场接一个朋友。我们没见过面，他告诉我，他会穿一件红色的上衣，带着一个黑色的箱子。★明天怎么找到这个朋友？",
+     "míng tiān wǒ qù jī chǎng jiē yī ge péng you wǒ men méi jiàn guo miàn tā gào su wǒ tā huì chuān yī jiàn hóng sè de shàng yī dài zhe yī ge hēi sè de xiāng zi míng tiān zěn me zhǎo dào zhè ge péng you",
+     [
+      [
+       "看他的照片",
+       "kàn tā de zhào piàn"
+      ],
+      [
+       "问服务台",
+       "wèn fú wù tái"
+      ],
+      [
+       "看他的上衣和箱子",
+       "kàn tā de shàng yī hé xiāng zi"
+      ]
+     ],
+     "C",
+     "Mai tôi ra sân bay đón một người bạn. Chúng tôi chưa gặp nhau bao giờ, cậu ấy bảo sẽ mặc áo đỏ, mang theo một chiếc vali đen. ★ Mai làm sao tìm được người bạn này? (C: nhìn áo và vali)"
+    ],
+    [
+     "小李以为今天是星期六，所以九点才起床。到了学校他才发现，同学们已经上了一个小时的课了。★小李为什么九点才起床？",
+     "Xiǎo Lǐ yǐ wéi jīn tiān shì xīng qī liù suǒ yǐ jiǔ diǎn cái qǐ chuáng dào le xué xiào tā cái fā xiàn tóng xué men yǐ jīng shàng le yī ge xiǎo shí de kè le Xiǎo Lǐ wèi shén me jiǔ diǎn cái qǐ chuáng",
+     [
+      [
+       "他以为今天是周末",
+       "tā yǐ wéi jīn tiān shì zhōu mò"
+      ],
+      [
+       "他身体不舒服",
+       "tā shēn tǐ bù shū fu"
+      ],
+      [
+       "他昨天睡得很晚",
+       "tā zuó tiān shuì de hěn wǎn"
+      ]
+     ],
+     "A",
+     "Tiểu Lý tưởng hôm nay là thứ Bảy nên chín giờ mới dậy. Đến trường cậu ấy mới biết các bạn đã học được một tiếng rồi. ★ Vì sao Tiểu Lý chín giờ mới dậy? (A: cậu ấy tưởng hôm nay là cuối tuần)"
+    ],
+    [
+     "这张照片是去年拍的。站在中间的是我爷爷和奶奶，左边是我爸爸妈妈，右边那个长头发的女孩子就是我。★说话人在照片的哪边？",
+     "zhè zhāng zhào piàn shì qù nián pāi de zhàn zài zhōng jiān de shì wǒ yé ye hé nǎi nai zuǒ biān shì wǒ bà ba mā ma yòu biān nà ge cháng tóu fa de nǚ hái zi jiù shì wǒ shuō huà rén zài zhào piàn de nǎ biān",
+     [
+      [
+       "中间",
+       "zhōng jiān"
+      ],
+      [
+       "左边",
+       "zuǒ biān"
+      ],
+      [
+       "右边",
+       "yòu biān"
+      ]
+     ],
+     "C",
+     "Tấm ảnh này chụp năm ngoái. Đứng ở giữa là ông bà tôi, bên trái là bố mẹ tôi, cô gái tóc dài bên phải chính là tôi. ★ Người nói ở bên nào trong ảnh? (C: bên phải)"
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    [
+     "李文是杨同乐吗？",
+     "Lǐ Wén shì Yáng Tóng lè ma",
+     "不是，他是白家月的同学，只是长得很像杨同乐。",
+     "bù shì tā shì Bái Jiā yuè de tóng xué zhǐ shì zhǎng de hěn xiàng Yáng Tóng lè",
+     "Không, cậu ấy là bạn học của Bạch Gia Nguyệt, chỉ là trông rất giống Dương Đồng Lạc."
+    ],
+    [
+     "李文长什么样？",
+     "Lǐ Wén zhǎng shén me yàng",
+     "他个子很高，身高一米八五，比杨同乐瘦一点儿。",
+     "tā gè zi hěn gāo shēn gāo yī mǐ bā wǔ bǐ Yáng Tóng lè shòu yī diǎnr _",
+     "Cậu ấy rất cao, cao một mét tám lăm, gầy hơn Dương Đồng Lạc một chút."
+    ],
+    [
+     "白家月的箱子是什么样的？",
+     "Bái Jiā yuè de xiāng zi shì shén me yàng de",
+     "是一个红色的箱子，不太大，上面写着她的手机号码。",
+     "shì yī ge hóng sè de xiāng zi bù tài dà shàng miàn xiě zhe tā de shǒu jī hào mǎ",
+     "Là một chiếc vali màu đỏ, không to lắm, bên trên có viết số điện thoại của cô ấy."
+    ],
+    [
+     "在机场大厅，刘明为什么想站到中间去？",
+     "zài jī chǎng dà tīng Liú Míng wèi shén me xiǎng zhàn dào zhōng jiān qù",
+     "因为那儿人太多了，站在中间，白家月他们一出来就能看见他们。",
+     "yīn wèi nàr _ rén tài duō le zhàn zài zhōng jiān Bái Jiā yuè tā men yī chū lái jiù néng kàn jiàn tā men",
+     "Vì chỗ đó đông người quá, đứng ở giữa thì Bạch Gia Nguyệt và Lý Văn vừa ra là thấy họ ngay."
+    ],
+    [
+     "白家月的箱子是怎么找到的？",
+     "Bái Jiā yuè de xiāng zi shì zěn me zhǎo dào de",
+     "服务台一位年轻的服务员帮助他们找到的。",
+     "fú wù tái yī wèi nián qīng de fú wù yuán bāng zhù tā men zhǎo dào de",
+     "Một nhân viên trẻ ở quầy dịch vụ đã giúp họ tìm được."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ cho sẵn đặt câu",
+   "cau": [
+    [
+     "用“以为”造句。",
+     "yòng yǐ wéi zào jù",
+     "我以为他是老师，后来才知道他也是学生。",
+     "wǒ yǐ wéi tā shì lǎo shī hòu lái cái zhī dào tā yě shì xué sheng",
+     "Tôi cứ tưởng anh ấy là thầy giáo, sau này mới biết anh ấy cũng là sinh viên."
+    ],
+    [
+     "用“好像”造句。",
+     "yòng hǎo xiàng zào jù",
+     "天好像要下雨了，你带上雨伞吧。",
+     "tiān hǎo xiàng yào xià yǔ le nǐ dài shang yǔ sǎn ba",
+     "Trời hình như sắp mưa rồi, bạn mang theo ô đi."
+    ],
+    [
+     "用“看起来”造句。",
+     "yòng kàn qǐ lái zào jù",
+     "你妹妹看起来比你高。",
+     "nǐ mèi mei kàn qǐ lái bǐ nǐ gāo",
+     "Em gái bạn trông cao hơn bạn."
+    ],
+    [
+     "用“哪儿”（不表示疑问）造句。",
+     "yòng nǎr _ bù biǎo shì yí wèn zào jù",
+     "这个周末我想去哪儿走走。",
+     "zhè ge zhōu mò wǒ xiǎng qù nǎr _ zǒu zou",
+     "Cuối tuần này tôi muốn đi đâu đó dạo một chút."
+    ]
+   ]
+  }
+ ],
+ "vanDung": {
+  "tieuDe": "Đóng vai: ra sân bay đón người chưa gặp bao giờ",
+  "viDu": [
+   [
+    "A",
+    "喂，你好！我是来接你的小王。你已经下飞机了吗？",
+    "wèi nǐ hǎo wǒ shì lái jiē nǐ de Xiǎo Wáng nǐ yǐ jīng xià fēi jī le ma",
+    "A lô, chào bạn! Mình là Tiểu Vương đến đón bạn. Bạn xuống máy bay chưa?"
+   ],
+   [
+    "B",
+    "你好！我刚拿到行李，现在在门口。",
+    "nǐ hǎo wǒ gāng ná dào xíng li xiàn zài zài mén kǒu",
+    "Chào bạn! Mình vừa lấy được hành lý, giờ đang ở cửa ra."
+   ],
+   [
+    "A",
+    "我也在门口，可是人太多了。你今天穿着什么衣服？",
+    "wǒ yě zài mén kǒu kě shì rén tài duō le nǐ jīn tiān chuān zhe shén me yī fu",
+    "Mình cũng ở cửa, nhưng đông người quá. Hôm nay bạn mặc quần áo gì?"
+   ],
+   [
+    "B",
+    "我穿着一件黑色的上衣，带着一个白色的大箱子。",
+    "wǒ chuān zhe yī jiàn hēi sè de shàng yī dài zhe yī ge bái sè de dà xiāng zi",
+    "Mình mặc áo đen, mang một chiếc vali to màu trắng."
+   ],
+   [
+    "A",
+    "你是不是站在门口左边的那个短头发的女孩子？",
+    "nǐ shì bù shì zhàn zài mén kǒu zuǒ biān de nà ge duǎn tóu fa de nǚ hái zi",
+    "Có phải bạn là cô gái tóc ngắn đứng bên trái cửa không?"
+   ],
+   [
+    "B",
+    "对，就是我！我看见你了。",
+    "duì jiù shì wǒ wǒ kàn jiàn nǐ le",
+    "Đúng, chính là mình! Mình thấy bạn rồi."
+   ],
+   [
+    "A",
+    "好，你别动，我过去帮你拿行李。",
+    "hǎo nǐ bié dòng wǒ guò qù bāng nǐ ná xíng li",
+    "Được, bạn đứng yên đó, mình qua cầm hành lý giúp bạn."
+   ]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": [
+   "接风",
+   "Tục 接风: mời cơm đón người từ xa đến"
+  ],
+  "noiDung": "Ở Trung Quốc, khi người thân hay bạn bè từ xa đến hoặc đi xa trở về, chủ nhà thường mời họ một bữa cơm để chào đón, gọi là 接风 (jiē fēng). Người ta hay nói 给你接风 – \"mời bạn bữa cơm đón bạn\". Cách nói đầy đủ là 接风洗尘 (jiē fēng xǐ chén), nghĩa đen là \"đón gió, rửa bụi\", ý là giúp khách rũ bỏ mệt mỏi của chuyến đi. Vì vậy trong bài, ngay tối đầu tiên ở Bắc Kinh, chị Nhất Tuyết và anh Lưu Minh đã đưa Gia Nguyệt và Lý Văn đi ăn.",
+  "cau": [
+   [
+    "接风",
+    "jiē fēng"
+   ],
+   [
+    "给你接风",
+    "gěi nǐ jiē fēng"
+   ],
+   [
+    "接风洗尘",
+    "jiē fēng xǐ chén"
+   ]
+  ]
+ },
+ "chuHanSach": {
+  "hinhGan": [
+   {
+    "chu": [
+     [
+      "问",
+      "wèn",
+      "hỏi"
+     ],
+     [
+      "间",
+      "jiān",
+      "gian, khoảng giữa"
+     ]
+    ],
+    "phanBiet": "Hai chữ đều có bộ 门 (cửa) bao bên ngoài, chỉ khác phần bên trong: 问 có 口 (miệng), 间 có 日 (mặt trời). Mẹo nhớ: đứng ở cửa mở miệng ra để hỏi → 问; ánh mặt trời lọt qua khe cửa, tức là khoảng giữa → 间.",
+    "viDu": [
+     [
+      "请问",
+      "qǐng wèn",
+      "xin hỏi"
+     ],
+     [
+      "问题",
+      "wèn tí",
+      "vấn đề, câu hỏi"
+     ],
+     [
+      "时间",
+      "shí jiān",
+      "thời gian"
+     ],
+     [
+      "中间",
+      "zhōng jiān",
+      "ở giữa"
+     ]
+    ]
+   }
+  ],
+  "daAm": [
+   {
+    "chu": "发",
+    "am": [
+     [
+      "fà",
+      "tóc",
+      "短发",
+      "duǎn fà",
+      "tóc ngắn"
+     ],
+     [
+      "fā",
+      "gửi; phát ra; phát hiện",
+      "发现",
+      "fā xiàn",
+      "phát hiện"
+     ]
+    ]
+   }
+  ]
+ },
+ "cumTu": [
+  [
+   "高个子",
+   "gāo gè zi",
+   "người cao, dáng cao"
+  ],
+  [
+   "瘦瘦高高的女人",
+   "shòu shòu gāo gāo de nǚ rén",
+   "người phụ nữ cao gầy"
+  ],
+  [
+   "身高一米八",
+   "shēn gāo yī mǐ bā",
+   "cao một mét tám"
+  ],
+  [
+   "小男孩儿",
+   "xiǎo nán háir _",
+   "cậu bé"
+  ],
+  [
+   "头发很长",
+   "tóu fa hěn cháng",
+   "tóc rất dài"
+  ],
+  [
+   "短头发",
+   "duǎn tóu fa",
+   "tóc ngắn"
+  ],
+  [
+   "年轻男人",
+   "nián qīng nán rén",
+   "người đàn ông trẻ"
+  ],
+  [
+   "好姐妹",
+   "hǎo jiě mèi",
+   "chị em thân thiết, bạn gái thân"
+  ],
+  [
+   "黑箱子",
+   "hēi xiāng zi",
+   "vali đen"
+  ],
+  [
+   "一本护照",
+   "yī běn hù zhào",
+   "một cuốn hộ chiếu"
+  ],
+  [
+   "朋友的照片",
+   "péng you de zhào piàn",
+   "ảnh của bạn"
+  ],
+  [
+   "站在中间",
+   "zhàn zài zhōng jiān",
+   "đứng ở giữa"
+  ]
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "_ghiChu": "Chép tay từ 新HSK教程2 (外研社 2026), bài 12, trang sách 102–110 (trang PDF 117–125); trang 111 là 学习小结 bài 10–12 (không chép). Bài này sách không có phần 小语的彩蛋. Khởi động 2 (bảng điều tra) không đưa vào. Pinyin thanh GỐC (不错 búcuò, 不大 bú dà → bù; 一次 yí cì → yī). Dịch Việt, đáp án mẫu, đáp án khởi động do Claude làm.",
+ "bai": 12,
+ "ten": ["这里比北京冷多了", "zhè lǐ bǐ Běi jīng lěng duō le", "Ở đây lạnh hơn Bắc Kinh nhiều"],
+ "khoiDong": {
+  "tieuDe": "Chọn ảnh tương ứng với từ",
+  "trang": 117,
+  "anh": ["A", "B", "C", "D"],
+  "khung": {"A": [0.108, 0.519, 0.281, 0.634], "B": [0.297, 0.519, 0.472, 0.634], "C": [0.487, 0.519, 0.661, 0.634], "D": [0.677, 0.519, 0.851, 0.634]},
+  "tu": [["晴", "qíng", "B"], ["楼", "lóu", "D"], ["地铁", "dì tiě", "A"], ["阴", "yīn", "C"]]
+ },
+ "hoiThoai": [
+  {
+   "am": "12-1",
+   "boiCanh": ["在房间，王一雪接到白家月的电话。", "zài fáng jiān Wáng Yī xuě jiē dào Bái Jiā yuè de diàn huà", "Trong phòng, Vương Nhất Tuyết nhận điện thoại của Bạch Gia Nguyệt."],
+   "cauHoi": [
+    ["白家月今天什么时候有课？", "Bái Jiā yuè jīn tiān shén me shí hou yǒu kè", [["上午", "shàng wǔ"], ["下午", "xià wǔ"], ["晚上", "wǎn shang"]], "B"],
+    ["北京天气怎么样？", "Běi jīng tiān qì zěn me yàng", [["不是晴天", "bù shì qíng tiān"], ["正下着雪", "zhèng xià zhe xuě"], ["有点儿冷", "yǒu diǎnr _ lěng"]], "C"]
+   ],
+   "cau": [
+    ["王一雪", "喂，家月，是你啊！有什么事情吗？", "wèi Jiā yuè shì nǐ a yǒu shén me shì qing ma", "A lô, Gia Nguyệt, là em à! Có việc gì không em?"],
+    ["白家月", "没什么事，就想跟您说说话。", "méi shén me shì jiù xiǎng gēn nín shuō shuo huà", "Không có gì ạ, em chỉ muốn nói chuyện với chị một chút."],
+    ["王一雪", "好啊。你今天没课吗？", "hǎo a nǐ jīn tiān méi kè ma", "Được thôi. Hôm nay em không có tiết học à?"],
+    ["白家月", "下午有课。您那里天气怎么样？", "xià wǔ yǒu kè nín nà lǐ tiān qì zěn me yàng", "Chiều em có tiết. Chỗ chị thời tiết thế nào ạ?"],
+    ["王一雪", "北京这几天虽然是晴天，但是有点儿冷。", "Běi jīng zhè jǐ tiān suī rán shì qíng tiān dàn shì yǒu diǎnr _ lěng", "Bắc Kinh mấy hôm nay tuy trời nắng, nhưng hơi lạnh."],
+    ["白家月", "我这里比北京冷多了，外边还正下着雪呢！", "wǒ zhè lǐ bǐ Běi jīng lěng duō le wài bian hái zhèng xià zhe xuě ne", "Chỗ em lạnh hơn Bắc Kinh nhiều, bên ngoài đang có tuyết rơi đây!"]
+   ],
+   "tuMoi": [
+    ["事情", "shì qing", "danh từ", "việc, chuyện"],
+    ["晴", "qíng", "tính từ", "nắng, quang đãng"],
+    ["正", "zhèng", "phó từ", "đang (đúng lúc)"]
+   ]
+  },
+  {
+   "am": "12-3",
+   "boiCanh": ["在客厅，王一雪给王一飞打电话。", "zài kè tīng Wáng Yī xuě gěi Wáng Yī fēi dǎ diàn huà", "Ở phòng khách, Vương Nhất Tuyết gọi điện cho Vương Nhất Phi."],
+   "cauHoi": [
+    ["王一飞那里的天气怎么样？", "Wáng Yī fēi nà lǐ de tiān qì zěn me yàng", [["晴", "qíng"], ["阴", "yīn"], ["下雪", "xià xuě"]], "C"],
+    ["王一飞现在要去做什么？", "Wáng Yī fēi xiàn zài yào qù zuò shén me", [["上课", "shàng kè"], ["穿衣服", "chuān yī fu"], ["买吃的", "mǎi chī de"]], "C"]
+   ],
+   "cau": [
+    ["王一雪", "喂，一飞，听家月说你那边下雪了，下得大不大？", "wèi Yī fēi tīng Jiā yuè shuō nǐ nà biān xià xuě le xià de dà bu dà", "A lô, Nhất Phi, nghe Gia Nguyệt nói chỗ em có tuyết, tuyết có to không?"],
+    ["王一飞", "今天不大，昨天比今天下得大。", "jīn tiān bù dà zuó tiān bǐ jīn tiān xià de dà", "Hôm nay không to, hôm qua tuyết rơi to hơn hôm nay."],
+    ["王一雪", "天气不好，你去外面的时候多穿点儿衣服。", "tiān qì bù hǎo nǐ qù wài miàn de shí hou duō chuān diǎnr _ yī fu", "Thời tiết xấu, lúc ra ngoài em mặc thêm áo vào."],
+    ["王一飞", "这几天我在网上上课，没出去过。", "zhè jǐ tiān wǒ zài wǎng shang shàng kè méi chū qù guo", "Mấy hôm nay em dạy trên mạng, chưa ra ngoài lần nào."],
+    ["王一雪", "那就好，有事记得给我打电话。", "nà jiù hǎo yǒu shì jì de gěi wǒ dǎ diàn huà", "Vậy thì tốt, có việc gì nhớ gọi cho chị."],
+    ["王一飞", "好的。现在不下雪了，我出去买点儿吃的。", "hǎo de xiàn zài bù xià xuě le wǒ chū qù mǎi diǎnr _ chī de", "Vâng. Giờ hết tuyết rồi, em ra ngoài mua ít đồ ăn."],
+    ["王一雪", "一次多买点儿，阴天下雪什么的就少出去吧。", "yī cì duō mǎi diǎnr _ yīn tiān xià xuě shén me de jiù shǎo chū qù ba", "Mua một lần nhiều nhiều vào, trời âm u, có tuyết thì ít ra ngoài thôi."]
+   ],
+   "tuMoi": [
+    ["外面", "wài miàn", "danh từ", "bên ngoài"],
+    ["阴", "yīn", "tính từ", "âm u, nhiều mây"]
+   ]
+  },
+  {
+   "am": "12-5",
+   "boiCanh": ["在房间，李文给白家月打电话。", "zài fáng jiān Lǐ Wén gěi Bái Jiā yuè dǎ diàn huà", "Trong phòng, Lý Văn gọi điện cho Bạch Gia Nguyệt."],
+   "cauHoi": [
+    ["李文找白家月做什么？", "Lǐ Wén zhǎo Bái Jiā yuè zuò shén me", [["一起去跑步", "yī qǐ qù pǎo bù"], ["一起坐地铁", "yī qǐ zuò dì tiě"], ["一起见朋友", "yī qǐ jiàn péng you"]], "A"],
+    ["李文怎么去找白家月？", "Lǐ Wén zěn me qù zhǎo Bái Jiā yuè", [["跑步", "pǎo bù"], ["打车", "dǎ chē"], ["坐地铁", "zuò dì tiě"]], "C"]
+   ],
+   "cau": [
+    ["李文", "喂，家月，今天天气不错，我们去跑步吧！", "wèi Jiā yuè jīn tiān tiān qì bù cuò wǒ men qù pǎo bù ba", "A lô, Gia Nguyệt, hôm nay trời đẹp, mình đi chạy bộ đi!"],
+    ["白家月", "你跑步跑得比我快，我们能一起跑吗？", "nǐ pǎo bù pǎo de bǐ wǒ kuài wǒ men néng yī qǐ pǎo ma", "Cậu chạy nhanh hơn mình, mình chạy cùng nhau được không?"],
+    ["李文", "可以的，我慢慢跑，等着你。", "kě yǐ de wǒ màn màn pǎo děng zhe nǐ", "Được mà, mình chạy chậm thôi, đợi cậu."],
+    ["白家月", "好吧。你真爱跑步啊！", "hǎo ba nǐ zhēn ài pǎo bù a", "Thôi được. Cậu mê chạy bộ thật đấy!"],
+    ["李文", "我从小就经常跟爸爸跑步，跑步能让人快乐！", "wǒ cóng xiǎo jiù jīng cháng gēn bà ba pǎo bù pǎo bù néng ràng rén kuài lè", "Từ nhỏ mình đã hay chạy bộ với bố, chạy bộ làm người ta vui vẻ!"],
+    ["白家月", "好，那我准备一下。", "hǎo nà wǒ zhǔn bèi yī xià", "Được, vậy mình chuẩn bị một chút."],
+    ["李文", "我现在坐地铁去找你，一会儿楼下见。", "wǒ xiàn zài zuò dì tiě qù zhǎo nǐ yī huìr _ lóu xià jiàn", "Giờ mình đi tàu điện ngầm qua chỗ cậu, lát nữa gặp dưới tầng."]
+   ],
+   "tuMoi": [
+    ["从小", "cóng xiǎo", "phó từ", "từ nhỏ"],
+    ["地铁", "dì tiě", "danh từ", "tàu điện ngầm"],
+    ["楼", "lóu", "danh từ", "toà nhà, tầng nhà"]
+   ]
+  },
+  {
+   "am": "12-7",
+   "doanVan": true,
+   "dauDoan": [0],
+   "boiCanh": ["在房间，白家月在写日记。", "zài fáng jiān Bái Jiā yuè zài xiě rì jì", "Trong phòng, Bạch Gia Nguyệt đang viết nhật ký."],
+   "cauHoi": [
+    ["今天是个晴天，白家月去外面跑步了。", "jīn tiān shì ge qíng tiān Bái Jiā yuè qù wài miàn pǎo bù le", [["对", "duì"], ["错", "cuò"]], "A"],
+    ["白家月很喜欢跟李文一起跑步。", "Bái Jiā yuè hěn xǐ huan gēn Lǐ Wén yī qǐ pǎo bù", [["对", "duì"], ["错", "cuò"]], "A"],
+    ["这几天白家月是怎么去学校的？", "zhè jǐ tiān Bái Jiā yuè shì zěn me qù xué xiào de", [["跑步", "pǎo bù"], ["走路", "zǒu lù"], ["坐地铁", "zuò dì tiě"]], "C"],
+    ["李文让白家月跟他去做什么？", "Lǐ Wén ràng Bái Jiā yuè gēn tā qù zuò shén me", [["跑步", "pǎo bù"], ["坐地铁", "zuò dì tiě"], ["等朋友", "děng péng you"]], "A"]
+   ],
+   "cau": [
+    ["", "前几天天气不好，我没走路，每天坐两站地铁去学校。", "qián jǐ tiān tiān qì bù hǎo wǒ méi zǒu lù měi tiān zuò liǎng zhàn dì tiě qù xué xiào", "Mấy hôm trước thời tiết xấu, mình không đi bộ, ngày nào cũng đi hai bến tàu điện ngầm đến trường."],
+    ["", "今天是个大晴天，李文让我跟他去外面跑步。", "jīn tiān shì ge dà qíng tiān Lǐ Wén ràng wǒ gēn tā qù wài miàn pǎo bù", "Hôm nay trời nắng đẹp (大晴天: trời rất quang đãng), Lý Văn rủ mình ra ngoài chạy bộ."],
+    ["", "他小时候经常跑步，跑得比我快，但是他会等我。", "tā xiǎo shí hou jīng cháng pǎo bù pǎo de bǐ wǒ kuài dàn shì tā huì děng wǒ", "Hồi nhỏ cậu ấy hay chạy bộ, chạy nhanh hơn mình, nhưng cậu ấy chờ mình."],
+    ["", "跟李文一起跑步，我好高兴啊！", "gēn Lǐ Wén yī qǐ pǎo bù wǒ hǎo gāo xìng a", "Chạy bộ cùng Lý Văn, mình vui quá!"]
+   ],
+   "tuMoi": [
+    ["站", "zhàn", "danh từ", "bến, trạm (lượng từ đếm số bến)"],
+    ["小时候", "xiǎo shí hou", "danh từ", "hồi nhỏ"],
+    ["好", "hǎo", "phó từ", "rất, thật là"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["比较句（4）", "Câu so sánh (4): … hơn nhiều"],
+   "mau": "A + 比 + B + tính từ + 多了 / 得多",
+   "giaiThich": "Trong câu so sánh với 比, thêm 多了 hoặc 得多 sau tính từ để nói chênh lệch rất lớn (hơn nhiều).",
+   "viDu": [
+    ["我这里比北京冷多了。", "wǒ zhè lǐ bǐ Běi jīng lěng duō le", "Chỗ tôi lạnh hơn Bắc Kinh nhiều."],
+    ["坐飞机比坐火车快得多。", "zuò fēi jī bǐ zuò huǒ chē kuài de duō", "Đi máy bay nhanh hơn đi tàu hoả nhiều."],
+    ["他觉得红茶比绿茶好喝得多。", "tā jué de hóng chá bǐ lǜ chá hǎo hē de duō", "Anh ấy thấy hồng trà ngon hơn trà xanh nhiều."]
+   ],
+   "luyen": [
+    ["A：左边这块手表好看还是右边那块好看？B：左边这块，但是它___。", "zuǒ bian zhè kuài shǒu biǎo hǎo kàn hái shi yòu bian nà kuài hǎo kàn zuǒ bian zhè kuài dàn shì tā _", "Đắt hơn nhiều", "A：左边这块手表好看还是右边那块好看？B：左边这块，但是它比右边那块贵多了。", "zuǒ bian zhè kuài shǒu biǎo hǎo kàn hái shi yòu bian nà kuài hǎo kàn zuǒ bian zhè kuài dàn shì tā bǐ yòu bian nà kuài guì duō le", "A: Chiếc đồng hồ bên trái đẹp hay chiếc bên phải đẹp? B: Chiếc bên trái, nhưng nó đắt hơn chiếc bên phải nhiều."],
+    ["A：走，我请你喝咖啡。B：喝奶茶吧，奶茶店___。我有点儿累，不想走太远。", "zǒu wǒ qǐng nǐ hē kā fēi hē nǎi chá ba nǎi chá diàn _ wǒ yǒu diǎnr _ lèi bù xiǎng zǒu tài yuǎn", "Gần hơn nhiều", "A：走，我请你喝咖啡。B：喝奶茶吧，奶茶店比咖啡店近多了。我有点儿累，不想走太远。", "zǒu wǒ qǐng nǐ hē kā fēi hē nǎi chá ba nǎi chá diàn bǐ kā fēi diàn jìn duō le wǒ yǒu diǎnr _ lèi bù xiǎng zǒu tài yuǎn", "A: Đi, tôi mời bạn uống cà phê. B: Uống trà sữa đi, quán trà sữa gần hơn quán cà phê nhiều. Tôi hơi mệt, không muốn đi xa quá."],
+    ["A：几年没见你女儿了，她个子很高了吧？B：是啊，个子___。", "jǐ nián méi jiàn nǐ nǚ ér le tā gè zi hěn gāo le ba shì a gè zi _", "Cao hơn nhiều", "A：几年没见你女儿了，她个子很高了吧？B：是啊，个子比我高多了。", "jǐ nián méi jiàn nǐ nǚ ér le tā gè zi hěn gāo le ba shì a gè zi bǐ wǒ gāo duō le", "A: Mấy năm không gặp con gái bạn, chắc cháu cao lắm rồi nhỉ? B: Đúng thế, cao hơn tôi nhiều rồi."]
+   ]
+  },
+  {
+   "ten": ["比较句（5）", "Câu so sánh (5): có bổ ngữ trạng thái"],
+   "mau": "A + 比 + B + động từ + 得 + tính từ; hoặc A + động từ + 得 + 比 + B + tính từ",
+   "giaiThich": "Khi động từ có bổ ngữ trạng thái (động từ + 得 + tính từ), 比 có thể đặt trước động từ hoặc sau 得 đều được.",
+   "viDu": [
+    ["昨天比今天下得大。", "zuó tiān bǐ jīn tiān xià de dà", "Hôm qua tuyết rơi to hơn hôm nay."],
+    ["妈妈比我睡得晚。", "mā ma bǐ wǒ shuì de wǎn", "Mẹ ngủ muộn hơn tôi."],
+    ["李文跑得比白家月快。", "Lǐ Wén pǎo de bǐ Bái Jiā yuè kuài", "Lý Văn chạy nhanh hơn Bạch Gia Nguyệt."]
+   ],
+   "luyen": [
+    ["A：家月，你今天来得真早！B：老师，天中___，他去外面跑步了。", "Jiā yuè nǐ jīn tiān lái de zhēn zǎo lǎo shī Tiān zhōng _ tā qù wài miàn pǎo bù le", "Đến sớm hơn", "A：家月，你今天来得真早！B：老师，天中比我来得还早，他去外面跑步了。", "Jiā yuè nǐ jīn tiān lái de zhēn zǎo lǎo shī Tiān zhōng bǐ wǒ lái de hái zǎo tā qù wài miàn pǎo bù le", "A: Gia Nguyệt, hôm nay em đến sớm thật! B: Thưa cô, Thiên Trung còn đến sớm hơn em, cậu ấy ra ngoài chạy bộ rồi."],
+    ["A：小明，你中午没吃饭吧？晚上吃得这么多！B：多吗？您看看姐姐，她___。", "Xiǎo míng nǐ zhōng wǔ méi chī fàn ba wǎn shang chī de zhè me duō duō ma nín kàn kan jiě jie tā _", "Ăn nhiều hơn", "A：小明，你中午没吃饭吧？晚上吃得这么多！B：多吗？您看看姐姐，她吃得比我还多。", "Xiǎo míng nǐ zhōng wǔ méi chī fàn ba wǎn shang chī de zhè me duō duō ma nín kàn kan jiě jie tā chī de bǐ wǒ hái duō", "A: Tiểu Minh, trưa con không ăn cơm à? Tối ăn nhiều thế! B: Nhiều ạ? Mẹ xem chị kìa, chị còn ăn nhiều hơn con."],
+    ["A：一飞，这些汉字是外国人写的吗？B：是啊！A：真好看！我觉得___。", "Yī fēi zhè xiē Hàn zì shì wài guó rén xiě de ma shì a zhēn hǎo kàn wǒ jué de _", "Viết đẹp hơn", "A：一飞，这些汉字是外国人写的吗？B：是啊！A：真好看！我觉得他们写得比我好。", "Yī fēi zhè xiē Hàn zì shì wài guó rén xiě de ma shì a zhēn hǎo kàn wǒ jué de tā men xiě de bǐ wǒ hǎo", "A: Nhất Phi, những chữ Hán này là người nước ngoài viết à? B: Đúng vậy! A: Đẹp thật! Chị thấy họ viết đẹp hơn chị."]
+   ]
+  },
+  {
+   "ten": ["比较句（6）", "Câu so sánh (6): động từ có tân ngữ và bổ ngữ trạng thái"],
+   "mau": "(Động từ +) tân ngữ + động từ + 得 + 比 + B + tính từ; hoặc A + tân ngữ + 比 + B + động từ + 得 + tính từ",
+   "giaiThich": "Khi động từ vừa có tân ngữ vừa có bổ ngữ trạng thái, có thể đưa tân ngữ lên trước hoặc lặp lại động từ. Từ li hợp (跑步, 唱歌…) phải lặp lại phần động từ: 跑步跑得比我快.",
+   "viDu": [
+    ["你跑步跑得比我快。", "nǐ pǎo bù pǎo de bǐ wǒ kuài", "Bạn chạy bộ nhanh hơn tôi."],
+    ["白家月汉字写得比陈天中好。", "Bái Jiā yuè Hàn zì xiě de bǐ Chén Tiān zhōng hǎo", "Bạch Gia Nguyệt viết chữ Hán đẹp hơn Trần Thiên Trung."],
+    ["他踢足球比我踢得好。", "tā tī zú qiú bǐ wǒ tī de hǎo", "Anh ấy đá bóng giỏi hơn tôi."]
+   ],
+   "luyen": [
+    ["A：你们几个谁打篮球打得好？B：李文，他___。", "nǐ men jǐ ge shéi dǎ lán qiú dǎ de hǎo Lǐ Wén tā _", "Chơi giỏi hơn mọi người", "A：你们几个谁打篮球打得好？B：李文，他打篮球打得比我们都好。", "nǐ men jǐ ge shéi dǎ lán qiú dǎ de hǎo Lǐ Wén tā dǎ lán qiú dǎ de bǐ wǒ men dōu hǎo", "A: Mấy người các bạn ai chơi bóng rổ giỏi? B: Lý Văn, cậu ấy chơi giỏi hơn tất cả chúng tôi."],
+    ["A：你会做菜吗？B：会，但___，所以我更喜欢吃妈妈做的菜。", "nǐ huì zuò cài ma huì dàn _ suǒ yǐ wǒ gèng xǐ huan chī mā ma zuò de cài", "Nấu không ngon bằng mẹ", "A：你会做菜吗？B：会，但妈妈做菜做得比我好，所以我更喜欢吃妈妈做的菜。", "nǐ huì zuò cài ma huì dàn mā ma zuò cài zuò de bǐ wǒ hǎo suǒ yǐ wǒ gèng xǐ huan chī mā ma zuò de cài", "A: Bạn biết nấu ăn không? B: Biết, nhưng mẹ nấu ngon hơn tôi, nên tôi thích ăn món mẹ nấu hơn."],
+    ["A：你唱歌唱得怎么样？B：还可以，但家月___。", "nǐ chàng gē chàng de zěn me yàng hái kě yǐ dàn Jiā yuè _", "Hát hay hơn", "A：你唱歌唱得怎么样？B：还可以，但家月唱歌唱得比我好。", "nǐ chàng gē chàng de zěn me yàng hái kě yǐ dàn Jiā yuè chàng gē chàng de bǐ wǒ hǎo", "A: Bạn hát thế nào? B: Cũng được, nhưng Gia Nguyệt hát hay hơn tôi."]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [["事情", "shì qing"], ["正", "zhèng"], ["从小", "cóng xiǎo"], ["外面", "wài miàn"], ["好", "hǎo"]],
+     "cau": [
+      ["你看，前边的那个人___高啊！", "nǐ kàn qián bian de nà ge rén _ gāo a", "好", "Bạn xem, người phía trước kia cao quá!"],
+      ["今天的天气没有昨天好，___正下着雨呢。", "jīn tiān de tiān qì méi yǒu zuó tiān hǎo _ zhèng xià zhe yǔ ne", "外面", "Thời tiết hôm nay không đẹp bằng hôm qua, bên ngoài đang mưa."],
+      ["对不起，公司这几天___很多，太忙了，所以忘了你的生日。", "duì bu qǐ gōng sī zhè jǐ tiān _ hěn duō tài máng le suǒ yǐ wàng le nǐ de shēng rì", "事情", "Xin lỗi, mấy hôm nay công ty nhiều việc, bận quá, nên anh quên sinh nhật em."],
+      ["A：我___就爱动，经常跟朋友一起踢球、跑步。B：所以你身体这么好！", "wǒ _ jiù ài dòng jīng cháng gēn péng you yī qǐ tī qiú pǎo bù suǒ yǐ nǐ shēn tǐ zhè me hǎo", "从小", "A: Từ nhỏ tôi đã thích vận động, hay cùng bạn bè đá bóng, chạy bộ. B: Thảo nào sức khoẻ bạn tốt thế!"],
+      ["A：小雪在做什么呢？B：快要考试了，她___看书呢。", "Xiǎo xuě zài zuò shén me ne kuài yào kǎo shì le tā _ kàn shū ne", "正", "A: Tiểu Tuyết đang làm gì vậy? B: Sắp thi rồi, con bé đang đọc sách."]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    ["白家月为什么打电话？", "Bái Jiā yuè wèi shén me dǎ diàn huà", "没什么事，她就想跟王一雪说说话。", "méi shén me shì tā jiù xiǎng gēn Wáng Yī xuě shuō shuo huà", "Không có việc gì, cô ấy chỉ muốn nói chuyện với Vương Nhất Tuyết."],
+    ["白家月那里的天气怎么样？", "Bái Jiā yuè nà lǐ de tiān qì zěn me yàng", "比北京冷多了，外边还正下着雪。", "bǐ Běi jīng lěng duō le wài bian hái zhèng xià zhe xuě", "Lạnh hơn Bắc Kinh nhiều, bên ngoài còn đang có tuyết."],
+    ["王一飞这几天怎么给学生们上课？", "Wáng Yī fēi zhè jǐ tiān zěn me gěi xué sheng men shàng kè", "她在网上给学生们上课。", "tā zài wǎng shang gěi xué sheng men shàng kè", "Cô ấy dạy học sinh trên mạng."],
+    ["王一雪为什么让王一飞多买点儿吃的？", "Wáng Yī xuě wèi shén me ràng Wáng Yī fēi duō mǎi diǎnr _ chī de", "因为天气不好，阴天下雪的时候最好少出去。", "yīn wèi tiān qì bù hǎo yīn tiān xià xuě de shí hou zuì hǎo shǎo chū qù", "Vì thời tiết xấu, lúc trời âm u, có tuyết thì tốt nhất ít ra ngoài."],
+    ["李文是从什么时候开始跑步的？", "Lǐ Wén shì cóng shén me shí hou kāi shǐ pǎo bù de", "他从小就经常跟爸爸跑步。", "tā cóng xiǎo jiù jīng cháng gēn bà ba pǎo bù", "Từ nhỏ cậu ấy đã hay chạy bộ với bố."],
+    ["李文和白家月在哪儿见？", "Lǐ Wén hé Bái Jiā yuè zài nǎr _ jiàn", "他们在楼下见。", "tā men zài lóu xià jiàn", "Họ gặp nhau ở dưới tầng."]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ và ngữ pháp mới của bài để tả tranh",
+   "cau": [
+    ["___我比弟弟高多了，但现在没有他高了。", "_ wǒ bǐ dì di gāo duō le dàn xiàn zài méi yǒu tā gāo le", "小时候我比弟弟高多了，但现在没有他高了。", "xiǎo shí hou wǒ bǐ dì di gāo duō le dàn xiàn zài méi yǒu tā gāo le", "Hồi nhỏ tôi cao hơn em trai nhiều, nhưng bây giờ không cao bằng nó nữa.", "ta-tranh-1"],
+    ["明天的天气会___今天___得多。", "míng tiān de tiān qì huì _ jīn tiān _ de duō", "明天的天气会比今天热得多。", "míng tiān de tiān qì huì bǐ jīn tiān rè de duō", "Thời tiết ngày mai sẽ nóng hơn hôm nay nhiều.", "ta-tranh-2"],
+    ["弟弟跑得___姐姐___。", "dì di pǎo de _ jiě jie _", "弟弟跑得比姐姐快。", "dì di pǎo de bǐ jiě jie kuài", "Em trai chạy nhanh hơn chị.", "ta-tranh-3"],
+    ["她___唱得___。", "tā _ chàng de _", "她唱歌唱得很好听。", "tā chàng gē chàng de hěn hǎo tīng", "Cô ấy hát rất hay.", "ta-tranh-4"]
+   ]
+  }
+ ],
+ "anhCat": {
+  "ta-tranh-1": [125, 0.148, 0.124, 0.475, 0.263],
+  "ta-tranh-2": [125, 0.514, 0.124, 0.839, 0.263],
+  "ta-tranh-3": [125, 0.148, 0.348, 0.475, 0.487],
+  "ta-tranh-4": [125, 0.514, 0.348, 0.839, 0.487]
+ },
+ "vanDung": {
+  "tieuDe": "Gọi điện nói chuyện thời tiết",
+  "viDu": [
+   ["A", "喂，家月，你在做什么呢？", "wèi Jiā yuè nǐ zài zuò shén me ne", "A lô, Gia Nguyệt, cậu đang làm gì đấy?"],
+   ["B", "我在家休息呢。", "wǒ zài jiā xiū xi ne", "Mình đang nghỉ ở nhà."],
+   ["A", "你那里天气怎么样？", "nǐ nà lǐ tiān qì zěn me yàng", "Chỗ cậu thời tiết thế nào?"],
+   ["B", "正下着雪呢，比北京冷多了。", "zhèng xià zhe xuě ne bǐ Běi jīng lěng duō le", "Đang có tuyết, lạnh hơn Bắc Kinh nhiều."],
+   ["A", "北京今天是大晴天。", "Běi jīng jīn tiān shì dà qíng tiān", "Bắc Kinh hôm nay nắng đẹp."]
+  ]
+ }
+}

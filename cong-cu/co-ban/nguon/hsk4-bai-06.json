@@ -1,0 +1,344 @@
+{
+ "_ghiChu": "Chép tay từ HSK标准教程4（上）, bài 6 (trang sách 66–77 = trang PDF 78–89). Pinyin theo 拼音课文 của sách, thanh GỐC; số nhiều chữ số ghi một mục pinyin. Bản dịch Việt, giải thích ngữ pháp, đáp án mẫu là bản nháp của Claude. Đáp án khởi động suy từ ảnh. Bỏ: khởi động 2 (bảng tự chọn).",
+ "bai": 6,
+ "quyen": "上",
+ "ten": ["一分钱一分货", "yī fēn qián yī fēn huò", "Tiền nào của nấy"],
+ "trangPdf": [78, 89],
+ "khoiDong": {
+  "tieuDe": "Ghép từ với ảnh",
+  "trang": 78,
+  "anh": ["A", "B", "C", "D", "E", "F"],
+  "khung": {
+   "A": [0.230, 0.207, 0.446, 0.309],
+   "B": [0.535, 0.207, 0.642, 0.309],
+   "C": [0.729, 0.207, 0.943, 0.309],
+   "D": [0.230, 0.336, 0.446, 0.438],
+   "E": [0.535, 0.336, 0.642, 0.438],
+   "F": [0.729, 0.336, 0.943, 0.438]
+  },
+  "tu": [
+   ["裤子", "kù zi", "B"],
+   ["果汁", "guǒ zhī", "A"],
+   ["西红柿", "xī hóng shì", "D"],
+   ["衬衫", "chèn shān", "F"],
+   ["袜子", "wà zi", "C"],
+   ["行李箱", "xíng li xiāng", "E"]
+  ]
+ },
+ "hoiThoai": [
+  {
+   "am": "06-1",
+   "boiCanh": ["张远和李进聊李进昨晚的购物经历", "Zhāng Yuǎn hé Lǐ Jìn liáo Lǐ Jìn zuó wǎn de gòu wù jīng lì", "Trương Viễn và Lý Tiến nói chuyện về chuyến mua sắm tối qua của Lý Tiến"],
+   "cau": [
+    ["张远", "昨天晚上我给你打电话一直没人接，你忙什么呢？", "zuó tiān wǎn shang wǒ gěi nǐ dǎ diàn huà yī zhí méi rén jiē nǐ máng shén me ne", "Tối qua tôi gọi điện cho cậu mãi không ai nghe, cậu bận gì thế?"],
+    ["李进", "昨天妻子让我陪她去超市买果汁。我把手机忘在家里了。", "zuó tiān qī zi ràng wǒ péi tā qù chāo shì mǎi guǒ zhī wǒ bǎ shǒu jī wàng zài jiā li le", "Hôm qua vợ bảo tôi đi siêu thị mua nước hoa quả với cô ấy. Tôi để quên điện thoại ở nhà."],
+    ["张远", "买这么点儿东西也用不了那么长时间啊！", "mǎi zhè me diǎnr _ dōng xi yě yòng bu liǎo nà me cháng shí jiān a", "Mua có chút đồ ấy đâu cần lâu thế!"],
+    ["李进", "我们先去逛了会儿商场。一进门，售货员就热情地为我们介绍这、介绍那，她买了一条裤子、一件衬衫、两双袜子，然后我们就高高兴兴地回家了。", "wǒ men xiān qù guàng le huìr _ shāng chǎng yī jìn mén shòu huò yuán jiù rè qíng de wèi wǒ men jiè shào zhè jiè shào nà tā mǎi le yī tiáo kù zi yī jiàn chèn shān liǎng shuāng wà zi rán hòu wǒ men jiù gāo gāo xìng xìng de huí jiā le", "Bọn tôi đi dạo trung tâm thương mại một lúc trước. Vừa vào cửa, nhân viên bán hàng đã nhiệt tình giới thiệu đủ thứ, cô ấy mua một chiếc quần, một chiếc áo sơ mi, hai đôi tất, rồi bọn tôi vui vẻ về nhà."],
+    ["张远", "买东西时我只看自己想买的，而且喜欢自己看、自己选，不希望被别人打扰。", "mǎi dōng xi shí wǒ zhǐ kàn zì jǐ xiǎng mǎi de ér qiě xǐ huan zì jǐ kàn zì jǐ xuǎn bù xī wàng bèi bié rén dǎ rǎo", "Lúc mua đồ tôi chỉ xem thứ mình muốn mua, lại thích tự xem tự chọn, không muốn bị người khác làm phiền."],
+    ["李进", "是啊！回家以后，我才发现，竟然忘了去商场的超市买果汁！", "shì a huí jiā yǐ hòu wǒ cái fā xiàn jìng rán wàng le qù shāng chǎng de chāo shì mǎi guǒ zhī", "Đúng thế! Về đến nhà tôi mới phát hiện, thế mà quên vào siêu thị trong trung tâm mua nước hoa quả!"]
+   ],
+   "tuMoi": [
+    ["果汁", "guǒ zhī", "danh từ", "nước hoa quả"],
+    ["售货员", "shòu huò yuán", "danh từ", "nhân viên bán hàng"],
+    ["袜子", "wà zi", "danh từ", "tất, vớ"],
+    ["打扰", "dǎ rǎo", "động từ", "làm phiền, quấy rầy"],
+    ["竟然", "jìng rán", "phó từ", "thế mà, không ngờ"]
+   ]
+  },
+  {
+   "am": "06-2",
+   "boiCanh": ["王静在商店买西红柿", "Wáng Jìng zài shāng diàn mǎi xī hóng shì", "Vương Tĩnh mua cà chua ở cửa hàng"],
+   "cau": [
+    ["王静", "西红柿新鲜吗？怎么卖？", "xī hóng shì xīn xiān ma zěn me mài", "Cà chua có tươi không? Bán thế nào?"],
+    ["售货员", "七块钱一斤，您放心，保证百分之百新鲜。", "qī kuài qián yī jīn nín fàng xīn bǎo zhèng bǎi fēn zhī bǎi xīn xiān", "Bảy tệ một cân (nửa ký), chị yên tâm, đảm bảo tươi trăm phần trăm."],
+    ["王静", "怎么这么贵啊！我记得昨天才三块五一斤，今天的价格是昨天的两倍。", "zěn me zhè me guì a wǒ jì de zuó tiān cái sān kuài wǔ yī jīn jīn tiān de jià gé shì zuó tiān de liǎng bèi", "Sao đắt thế! Tôi nhớ hôm qua mới ba tệ rưỡi một cân, giá hôm nay gấp đôi hôm qua."],
+    ["售货员", "您问的这种是“绿色”的。一分钱一分货。每天吃一两个这种新鲜的西红柿，对皮肤有好处。", "nín wèn de zhè zhǒng shì lǜ sè de yī fēn qián yī fēn huò měi tiān chī yī liǎng ge zhè zhǒng xīn xiān de xī hóng shì duì pí fū yǒu hǎo chù", "Loại chị hỏi là loại \"sạch\". Tiền nào của nấy. Mỗi ngày ăn một hai quả cà chua tươi loại này tốt cho da."],
+    ["王静", "好，那我先买几个尝尝。", "hǎo nà wǒ xiān mǎi jǐ ge cháng chang", "Được, vậy tôi mua mấy quả ăn thử trước."],
+    ["售货员", "好的，给您西红柿，一共两斤，十四块。", "hǎo de gěi nín xī hóng shì yī gòng liǎng jīn shí sì kuài", "Vâng, cà chua của chị đây, tổng cộng hai cân, mười bốn tệ."]
+   ],
+   "tuMoi": [
+    ["西红柿", "xī hóng shì", "danh từ", "cà chua"],
+    ["百分之", "bǎi fēn zhī", "cụm từ", "phần trăm"],
+    ["倍", "bèi", "lượng từ", "lần (gấp bao nhiêu lần)"],
+    ["皮肤", "pí fū", "danh từ", "da"],
+    ["好处", "hǎo chù", "danh từ", "lợi ích, điều tốt"],
+    ["尝", "cháng", "động từ", "nếm, ăn thử"]
+   ]
+  },
+  {
+   "am": "06-3",
+   "boiCanh": ["李进在商场买行李箱", "Lǐ Jìn zài shāng chǎng mǎi xíng li xiāng", "Lý Tiến mua vali ở trung tâm thương mại"],
+   "cau": [
+    ["售货员", "先生，我们店的行李箱都在这里，请问您要什么样的？", "xiān sheng wǒ men diàn de xíng li xiāng dōu zài zhè li qǐng wèn nín yào shén me yàng de", "Thưa anh, vali của cửa hàng đều ở đây, anh muốn loại nào ạ?"],
+    ["李进", "我想买一个轻一点儿的。", "wǒ xiǎng mǎi yī ge qīng yī diǎnr _ de", "Tôi muốn mua một cái nhẹ hơn chút."],
+    ["售货员", "您看看这个，不管从价格方面看，还是从质量上看，都是值得考虑的。", "nín kàn kan zhè ge bù guǎn cóng jià gé fāng miàn kàn hái shì cóng zhì liàng shang kàn dōu shì zhí de kǎo lǜ de", "Anh xem cái này, dù xét về giá hay về chất lượng thì đều đáng để cân nhắc."],
+    ["李进", "质量是不错。请问这个多少钱？", "zhì liàng shì bù cuò qǐng wèn zhè ge duō shao qián", "Chất lượng đúng là tốt. Cái này bao nhiêu tiền?"],
+    ["售货员", "现在我们商场正好有打折活动，打完折是999。另外，一年内我们都负责免费修理。", "xiàn zài wǒ men shāng chǎng zhèng hǎo yǒu dǎ zhé huó dòng dǎ wán zhé shì jiǔbǎijiǔshíjiǔ lìng wài yī nián nèi wǒ men dōu fù zé miǎn fèi xiū lǐ", "Hiện trung tâm đang có chương trình giảm giá, giảm xong còn 999. Ngoài ra, trong vòng một năm chúng tôi sửa chữa miễn phí."],
+    ["李进", "你们的服务不错，价格也可以，就买这个吧。", "nǐ men de fú wù bù cuò jià gé yě kě yǐ jiù mǎi zhè ge ba", "Dịch vụ của các chị tốt, giá cũng được, tôi mua cái này."]
+   ],
+   "tuMoi": [
+    ["轻", "qīng", "tính từ", "nhẹ"],
+    ["方面", "fāng miàn", "danh từ", "phương diện, mặt"],
+    ["值得", "zhí de", "động từ", "đáng"],
+    ["活动", "huó dòng", "danh từ", "hoạt động, chương trình"],
+    ["内", "nèi", "danh từ", "trong (khoảng)"],
+    ["免费", "miǎn fèi", "động từ", "miễn phí"],
+    ["修理", "xiū lǐ", "động từ", "sửa chữa"]
+   ]
+  },
+  {
+   "am": "06-4",
+   "doanVan": true,
+   "dauDoan": [0],
+   "cau": [
+    ["", "顾客朋友们，为了感谢大家的支持，我们书店今天举行“购书送好礼”活动，购书满100元送一个笔记本，满200元送一本词典。", "gù kè péng you men wèi le gǎn xiè dà jiā de zhī chí wǒ men shū diàn jīn tiān jǔ xíng gòu shū sòng hǎo lǐ huó dòng gòu shū mǎn yībǎi yuán sòng yī ge bǐ jì běn mǎn èrbǎi yuán sòng yī běn cí diǎn", "Thưa quý khách, để cảm ơn sự ủng hộ của mọi người, hôm nay hiệu sách chúng tôi tổ chức chương trình \"mua sách tặng quà\": mua đủ 100 tệ tặng một cuốn sổ, đủ 200 tệ tặng một cuốn từ điển."],
+    ["", "另外，一些图书还有打折活动，其中，小说7.5折，地图8折，留学考试用书6折。", "lìng wài yī xiē tú shū hái yǒu dǎ zhé huó dòng qí zhōng xiǎo shuō qī wǔ zhé dì tú bā zhé liú xué kǎo shì yòng shū liù zhé", "Ngoài ra, một số sách còn giảm giá, trong đó tiểu thuyết chỉ còn 75% giá, bản đồ còn 80%, sách luyện thi du học còn 60%."],
+    ["", "如果购书满500元可免费办会员卡，以后购书可打8折。", "rú guǒ gòu shū mǎn wǔbǎi yuán kě miǎn fèi bàn huì yuán kǎ yǐ hòu gòu shū kě dǎ bā zhé", "Mua đủ 500 tệ được làm thẻ hội viên miễn phí, sau này mua sách được giảm còn 80%."],
+    ["", "今天过生日的朋友和所有的小朋友还可以获得一份小礼物。", "jīn tiān guò shēng rì de péng you hé suǒ yǒu de xiǎo péng you hái kě yǐ huò dé yī fèn xiǎo lǐ wù", "Những ai sinh nhật hôm nay và tất cả các bạn nhỏ còn được nhận một món quà nhỏ."],
+    ["", "欢迎大家选购！", "huān yíng dà jiā xuǎn gòu", "Mời mọi người đến chọn mua!"]
+   ],
+   "tuMoi": [
+    ["支持", "zhī chí", "động từ", "ủng hộ"],
+    ["举行", "jǔ xíng", "động từ", "tổ chức (cuộc họp, sự kiện)"],
+    ["满", "mǎn", "động từ", "đủ, đạt (mức)"],
+    ["其中", "qí zhōng", "danh từ", "trong đó"],
+    ["小说", "xiǎo shuō", "danh từ", "tiểu thuyết"],
+    ["会员卡", "huì yuán kǎ", "danh từ", "thẻ hội viên", "boSung"],
+    ["所有", "suǒ yǒu", "tính từ", "tất cả"],
+    ["获得", "huò dé", "động từ", "nhận được, giành được"]
+   ]
+  },
+  {
+   "am": "06-5",
+   "doanVan": true,
+   "dauDoan": [0],
+   "cau": [
+    ["", "人们常说“一分钱一分货”，意思是东西的质量和价格有很大的关系，也可以说“便宜没好货，好货不便宜”，一般情况下，你花的钱越多，买的东西也就越好。", "rén men cháng shuō yī fēn qián yī fēn huò yì si shì dōng xi de zhì liàng hé jià gé yǒu hěn dà de guān xi yě kě yǐ shuō pián yi méi hǎo huò hǎo huò bù pián yi yī bān qíng kuàng xia nǐ huā de qián yuè duō mǎi de dōng xi yě jiù yuè hǎo", "Người ta hay nói \"tiền nào của nấy\", nghĩa là chất lượng và giá cả có quan hệ mật thiết, cũng có thể nói \"rẻ thì không có hàng tốt, hàng tốt thì không rẻ\"; thông thường bạn tiêu càng nhiều tiền, đồ mua được càng tốt."],
+    ["", "其实也不一定都是这样的。", "qí shí yě bù yī dìng dōu shì zhè yàng de", "Thật ra cũng không hẳn lúc nào cũng vậy."],
+    ["", "有的时候，质量很好的东西也会很便宜。", "yǒu de shí hou zhì liàng hěn hǎo de dōng xi yě huì hěn pián yi", "Có lúc đồ chất lượng rất tốt cũng rất rẻ."],
+    ["", "例如，春天来了，冬天的衣服就会打折，质量很好，还很便宜，花很少的钱就可以买到。", "lì rú chūn tiān lái le dōng tiān de yī fu jiù huì dǎ zhé zhì liàng hěn hǎo hái hěn pián yi huā hěn shǎo de qián jiù kě yǐ mǎi dào", "Ví dụ, mùa xuân đến thì quần áo mùa đông sẽ giảm giá, chất lượng rất tốt mà lại rẻ, tiêu rất ít tiền là mua được."],
+    ["", "一到节日，商场也会举办各种各样的活动，降低价格，这个时候我们也可以买到又便宜又好的东西。", "yī dào jié rì shāng chǎng yě huì jǔ bàn gè zhǒng gè yàng de huó dòng jiàng dī jià gé zhè ge shí hou wǒ men yě kě yǐ mǎi dào yòu pián yi yòu hǎo de dōng xi", "Hễ đến ngày lễ, trung tâm thương mại cũng tổ chức đủ loại chương trình, hạ giá, lúc đó chúng ta cũng mua được đồ vừa rẻ vừa tốt."]
+   ],
+   "tuMoi": [
+    ["情况", "qíng kuàng", "danh từ", "tình hình, tình huống"],
+    ["例如", "lì rú", "động từ", "ví dụ như"],
+    ["举办", "jǔ bàn", "động từ", "tổ chức"],
+    ["各", "gè", "đại từ", "các, mỗi"],
+    ["降低", "jiàng dī", "động từ", "hạ thấp, giảm"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["竟然", "Thế mà, không ngờ"],
+   "mau": "Chủ ngữ + 竟然 + động từ / tính từ",
+   "giaiThich": "Phó từ 竟然 đứng trước động từ hoặc tính từ, biểu thị điều xảy ra ngoài dự đoán, khiến người nói bất ngờ (thế mà, vậy mà, không ngờ).",
+   "viDu": [
+    ["这个歌特别好听，最近很流行，你竟然没听过？", "zhè ge gē tè bié hǎo tīng zuì jìn hěn liú xíng nǐ jìng rán méi tīng guo", "Bài hát này rất hay, dạo này rất thịnh hành, thế mà bạn chưa nghe à?"],
+    ["来这家饭馆吃饭的人竟然这么多，排队都排到门口外边去了！", "lái zhè jiā fàn guǎn chī fàn de rén jìng rán zhè me duō pái duì dōu pái dào mén kǒu wài bian qu le", "Không ngờ người đến quán này ăn đông thế, xếp hàng ra tận ngoài cửa!"],
+    ["回家以后，我才发现，竟然忘了去商场的超市买果汁！", "huí jiā yǐ hòu wǒ cái fā xiàn jìng rán wàng le qù shāng chǎng de chāo shì mǎi guǒ zhī", "Về đến nhà tôi mới phát hiện, thế mà quên vào siêu thị trong trung tâm mua nước hoa quả!"]
+   ],
+   "luyen": [
+    ["在我听来，上海话和北京话几乎完全不同，___。", "zài wǒ tīng lái Shàng hǎi huà hé Běi jīng huà jī hū wán quán bù tóng _", "竟然", "在我听来，上海话和北京话几乎完全不同，他竟然都能听懂。", "zài wǒ tīng lái Shàng hǎi huà hé Běi jīng huà jī hū wán quán bù tóng tā jìng rán dōu néng tīng dǒng", "Theo tôi nghe thì tiếng Thượng Hải và tiếng Bắc Kinh gần như khác hẳn nhau, thế mà anh ấy nghe hiểu cả."],
+    ["真是没想到，___，我几乎没认出你来。", "zhēn shì méi xiǎng dào _ wǒ jī hū méi rèn chu nǐ lai", "竟然", "真是没想到，你竟然变化这么大，我几乎没认出你来。", "zhēn shì méi xiǎng dào nǐ jìng rán biàn huà zhè me dà wǒ jī hū méi rèn chu nǐ lai", "Thật không ngờ bạn thay đổi nhiều thế, tôi suýt không nhận ra bạn."],
+    ["A：这么远的路，___？B：今天天气好，而且我喜欢骑自行车，又能锻炼身体，不好吗？", "zhè me yuǎn de lù _ jīn tiān tiān qì hǎo ér qiě wǒ xǐ huan qí zì xíng chē yòu néng duàn liàn shēn tǐ bù hǎo ma", "竟然", "这么远的路，你竟然是骑自行车来的？", "zhè me yuǎn de lù nǐ jìng rán shì qí zì xíng chē lái de", "Đường xa thế mà bạn lại đạp xe đến à?"]
+   ]
+  },
+  {
+   "ten": ["倍", "Lần (gấp bao nhiêu lần)"],
+   "mau": "A 是 B 的 + số + 倍",
+   "giaiThich": "倍 là lượng từ chỉ bội số (gấp mấy lần). Đây là lượng từ đứng một mình, phía sau thường không có danh từ. Cấu trúc hay gặp: A 是 B 的 X 倍 = A gấp X lần B.",
+   "viDu": [
+    ["二的五倍是十。", "èr de wǔ bèi shì shí", "Năm lần của hai là mười."],
+    ["我的工资是每月5000块，他的工资是我的两倍。", "wǒ de gōng zī shì měi yuè wǔqiān kuài tā de gōng zī shì wǒ de liǎng bèi", "Lương tôi mỗi tháng 5000 tệ, lương anh ấy gấp đôi tôi."],
+    ["我记得昨天才三块五一斤，今天的价格是昨天的两倍。", "wǒ jì de zuó tiān cái sān kuài wǔ yī jīn jīn tiān de jià gé shì zuó tiān de liǎng bèi", "Tôi nhớ hôm qua mới ba tệ rưỡi một cân, giá hôm nay gấp đôi hôm qua."]
+   ],
+   "luyen": [
+    ["200是___。", "èrbǎi shì _", "倍", "200是100的两倍。", "èrbǎi shì yībǎi de liǎng bèi", "200 gấp đôi 100."],
+    ["每年七八月，有很多游客来这儿玩儿，最多的时候___。", "měi nián qī bā yuè yǒu hěn duō yóu kè lái zhèr _ wánr _ zuì duō de shí hou _", "倍", "每年七八月，有很多游客来这儿玩儿，最多的时候是平时的三倍。", "měi nián qī bā yuè yǒu hěn duō yóu kè lái zhèr _ wánr _ zuì duō de shí hou shì píng shí de sān bèi", "Mỗi năm vào tháng bảy, tháng tám có rất nhiều du khách đến đây chơi, lúc đông nhất gấp ba ngày thường."],
+    ["A：今年咱们公司的收入怎么样？B：___。", "jīn nián zán men gōng sī de shōu rù zěn me yàng _", "倍", "很不错，是去年的两倍。", "hěn bù cuò shì qù nián de liǎng bèi", "Rất tốt, gấp đôi năm ngoái."]
+   ]
+  },
+  {
+   "ten": ["值得", "Đáng"],
+   "mau": "值得 + động từ / mệnh đề; (不)值得",
+   "giaiThich": "Động từ 值得: làm việc gì đó có giá trị, có kết quả tốt (đáng làm).",
+   "viDu": [
+    ["您看看这个，不管从价格方面看，还是从质量上看，都是值得考虑的。", "nín kàn kan zhè ge bù guǎn cóng jià gé fāng miàn kàn hái shì cóng zhì liàng shang kàn dōu shì zhí de kǎo lǜ de", "Anh xem cái này, dù xét về giá hay chất lượng thì đều đáng cân nhắc."],
+    ["你应该改改自己的脾气，别总是为一点儿小事生气，不值得。", "nǐ yīng gāi gǎi gai zì jǐ de pí qi bié zǒng shì wèi yī diǎnr _ xiǎo shì shēng qì bù zhí de", "Bạn nên sửa tính đi, đừng lúc nào cũng nổi giận vì chuyện nhỏ, không đáng."],
+    ["我们总是很容易看到一个人的缺点，但是别忘了，他身上的优点更值得我们去发现、去学习。", "wǒ men zǒng shì hěn róng yì kàn dào yī ge rén de quē diǎn dàn shì bié wàng le tā shēn shang de yōu diǎn gèng zhí de wǒ men qù fā xiàn qù xué xí", "Chúng ta luôn dễ thấy khuyết điểm của một người, nhưng đừng quên ưu điểm của họ càng đáng để ta phát hiện và học hỏi."]
+   ],
+   "luyen": [
+    ["这件衣服___。", "zhè jiàn yī fu _", "值得", "这件衣服质量好，价格也不贵，值得买。", "zhè jiàn yī fu zhì liàng hǎo jià gé yě bù guì zhí de mǎi", "Cái áo này chất lượng tốt, giá cũng không đắt, đáng mua."],
+    ["A：你觉得这个办法怎么样？会有效果吗？B：___。", "nǐ jué de zhè ge bàn fǎ zěn me yàng huì yǒu xiào guǒ ma _", "值得", "我觉得值得试一试。", "wǒ jué de zhí de shì yī shì", "Tôi thấy đáng thử."],
+    ["A：你学法律一定很辛苦很累吧？B：是，不过___。", "nǐ xué fǎ lǜ yī dìng hěn xīn kǔ hěn lèi ba shì bù guò _", "值得", "是，不过我觉得很值得。", "shì bù guò wǒ jué de hěn zhí de", "Đúng vậy, nhưng tôi thấy rất đáng."]
+   ]
+  },
+  {
+   "ten": ["其中", "Trong đó"],
+   "mau": "……，其中……",
+   "giaiThich": "Danh từ 其中: trong số đó, trong cái đó (chỉ phạm vi đã nói ở trước).",
+   "viDu": [
+    ["我们不仅要会读书，还要会选择其中的好书来读。", "wǒ men bù jǐn yào huì dú shū hái yào huì xuǎn zé qí zhōng de hǎo shū lái dú", "Chúng ta không những phải biết đọc sách mà còn phải biết chọn sách hay trong đó để đọc."],
+    ["虽然妻子工作很忙，但是她忙在其中也乐在其中。", "suī rán qī zi gōng zuò hěn máng dàn shì tā máng zài qí zhōng yě lè zài qí zhōng", "Tuy công việc của vợ tôi rất bận, nhưng cô ấy bận mà vẫn vui."],
+    ["一些图书还有打折活动，其中，小说7.5折，地图8折，留学考试用书6折。", "yī xiē tú shū hái yǒu dǎ zhé huó dòng qí zhōng xiǎo shuō qī wǔ zhé dì tú bā zhé liú xué kǎo shì yòng shū liù zhé", "Một số sách còn giảm giá, trong đó tiểu thuyết còn 75% giá, bản đồ còn 80%, sách luyện thi du học còn 60%."]
+   ],
+   "luyen": [
+    ["很多人能取得成功，___。", "hěn duō rén néng qǔ dé chéng gōng _", "其中", "很多人能取得成功，其中最重要的原因是努力。", "hěn duō rén néng qǔ dé chéng gōng qí zhōng zuì zhòng yào de yuán yīn shì nǔ lì", "Nhiều người thành công được, trong đó nguyên nhân quan trọng nhất là sự cố gắng."],
+    ["我有很多爱好，___。", "wǒ yǒu hěn duō ài hào _", "其中", "我有很多爱好，其中我最喜欢的是游泳。", "wǒ yǒu hěn duō ài hào qí zhōng wǒ zuì xǐ huan de shì yóu yǒng", "Tôi có nhiều sở thích, trong đó tôi thích nhất là bơi."],
+    ["虽然联系老同学聚会比较麻烦，___。", "suī rán lián xì lǎo tóng xué jù huì bǐ jiào má fan _", "其中", "虽然联系老同学聚会比较麻烦，但是我觉得乐在其中。", "suī rán lián xì lǎo tóng xué jù huì bǐ jiào má fan dàn shì wǒ jué de lè zài qí zhōng", "Tuy liên lạc bạn cũ để họp lớp khá phiền, nhưng tôi thấy vui khi làm việc đó."]
+   ]
+  },
+  {
+   "ten": ["（在）……下", "Trong điều kiện…, nhờ…"],
+   "mau": "(在) + (định ngữ) + danh từ / động từ hai âm tiết + 下",
+   "giaiThich": "Phần ở giữa cấu trúc (在)……下 thường là danh từ hoặc động từ hai âm tiết có định ngữ đi trước, chỉ điều kiện hoặc hoàn cảnh (trong tình huống…, dưới sự…, nhờ sự…).",
+   "viDu": [
+    ["一般情况下，你花的钱越多，买的东西也就越好。", "yī bān qíng kuàng xia nǐ huā de qián yuè duō mǎi de dōng xi yě jiù yuè hǎo", "Thông thường, bạn tiêu càng nhiều tiền thì đồ mua được càng tốt."],
+    ["在冬天比较冷的情况下，吃碗热面条会让人觉得很舒服。", "zài dōng tiān bǐ jiào lěng de qíng kuàng xia chī wǎn rè miàn tiáo huì ràng rén jué de hěn shū fu", "Khi mùa đông khá lạnh, ăn bát mì nóng sẽ thấy rất dễ chịu."],
+    ["在老师和同学们的帮助下，他的汉语提高得非常快。", "zài lǎo shī hé tóng xué men de bāng zhù xia tā de Hàn yǔ tí gāo de fēi cháng kuài", "Nhờ sự giúp đỡ của thầy cô và bạn bè, tiếng Trung của anh ấy tiến bộ rất nhanh."]
+   ],
+   "luyen": [
+    ["考试时别紧张，___。", "kǎo shì shí bié jǐn zhāng _", "在……下", "考试时别紧张，在紧张的情况下很容易出错。", "kǎo shì shí bié jǐn zhāng zài jǐn zhāng de qíng kuàng xia hěn róng yì chū cuò", "Lúc thi đừng căng thẳng, trong lúc căng thẳng rất dễ làm sai."],
+    ["A：我今年已经换了三次工作了。B：___。", "wǒ jīn nián yǐ jīng huàn le sān cì gōng zuò le _", "……下", "一般情况下，经常换工作不一定好。", "yī bān qíng kuàng xia jīng cháng huàn gōng zuò bù yī dìng hǎo", "Thông thường, hay đổi việc chưa chắc đã tốt."],
+    ["A：游戏教学不仅让学生学到了知识，更重要的是提供了快乐的学习环境。B：是啊，___。", "yóu xì jiào xué bù jǐn ràng xué sheng xué dào le zhī shi gèng zhòng yào de shì tí gōng le kuài lè de xué xí huán jìng shì a _", "在……下", "是啊，在这样的环境下，学生们都很喜欢学习。", "shì a zài zhè yàng de huán jìng xia xué sheng men dōu hěn xǐ huan xué xí", "Đúng vậy, trong môi trường như thế, học sinh đều rất thích học."]
+   ]
+  }
+ ],
+ "soSanh": [
+  {
+   "tu": ["值得", "值"],
+   "sauNguPhap": 3,
+   "giong": "Đều có thể nói làm việc gì đó có ý nghĩa, có giá trị (đáng).",
+   "viDuGiong": [
+    ["这个调查对今后的工作很有用，花再多时间也值得/值。", "zhè ge diào chá duì jīn hòu de gōng zuò hěn yǒu yòng huā zài duō shí jiān yě zhí de zhí", "Cuộc khảo sát này rất có ích cho công việc sau này, tốn bao nhiêu thời gian cũng đáng."]
+   ],
+   "khac": [
+    {
+     "y": "Với nghĩa trên: 值得 là động từ, phía sau có thể có động từ hoặc mệnh đề; 值 là tính từ, phía sau thường không có thành phần khác.",
+     "viDu": [
+      ["别生气了，咱们不值得为这么点儿小事生气。", "bié shēng qì le zán men bù zhí de wèi zhè me diǎnr _ xiǎo shì shēng qì", "Đừng giận nữa, mình không đáng nổi giận vì chút chuyện nhỏ này."],
+      ["为这么点儿小事生气，一点儿也不值。", "wèi zhè me diǎnr _ xiǎo shì shēng qì yī diǎnr _ yě bù zhí", "Nổi giận vì chút chuyện nhỏ này chẳng đáng chút nào."]
+     ]
+    },
+    {
+     "y": "Đều làm động từ được nhưng nghĩa khác: 值得 là giá tiền tương xứng, đáng (làm gì), phía sau thêm động từ; 值 là món hàng đáng giá bao nhiêu, phía sau thêm số tiền.",
+     "viDu": [
+      ["这个沙发价钱不贵，质量又好，值得买。", "zhè ge shā fā jià qian bù guì zhì liàng yòu hǎo zhí de mǎi", "Chiếc sofa này giá không đắt, chất lượng lại tốt, đáng mua."],
+      ["这个手机值五千块。", "zhè ge shǒu jī zhí wǔ qiān kuài", "Chiếc điện thoại này đáng giá năm nghìn tệ."]
+     ]
+    }
+   ],
+   "baiTap": [
+    ["花了两个小时看这么个没意思的电影，你说___吗？", "huā le liǎng ge xiǎo shí kàn zhè me ge méi yì si de diàn yǐng nǐ shuō _ ma", [true, true]],
+    ["这本书___一看。", "zhè běn shū _ yī kàn", [true, false]],
+    ["这瓶葡萄酒___一千块。", "zhè píng pú tao jiǔ _ yī qiān kuài", [false, true]],
+    ["这个问题___大家注意。", "zhè ge wèn tí _ dà jiā zhù yì", [true, false]],
+    ["一件毛衣不___花两千块钱。", "yī jiàn máo yī bù _ huā liǎng qiān kuài qián", [true, false]]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo bài khoá",
+   "cau": [
+    ["昨天晚上李进为什么没接张远的电话？", "zuó tiān wǎn shang Lǐ Jìn wèi shén me méi jiē Zhāng Yuǎn de diàn huà", "因为他陪妻子去买东西，把手机忘在家里了。", "yīn wèi tā péi qī zi qù mǎi dōng xi bǎ shǒu jī wàng zài jiā li le", "Vì anh ấy đi mua đồ với vợ, để quên điện thoại ở nhà."],
+    ["李进夫妻俩都买什么了？", "Lǐ Jìn fū qī liǎ dōu mǎi shén me le", "买了一条裤子、一件衬衫、两双袜子。", "mǎi le yī tiáo kù zi yī jiàn chèn shān liǎng shuāng wà zi", "Mua một chiếc quần, một chiếc áo sơ mi, hai đôi tất."],
+    ["昨天西红柿多少钱一斤？今天呢？", "zuó tiān xī hóng shì duō shao qián yī jīn jīn tiān ne", "昨天三块五一斤，今天七块钱一斤。", "zuó tiān sān kuài wǔ yī jīn jīn tiān qī kuài qián yī jīn", "Hôm qua ba tệ rưỡi một cân, hôm nay bảy tệ một cân."],
+    ["王静买的西红柿怎么样？", "Wáng Jìng mǎi de xī hóng shì zěn me yàng", "是“绿色”的，很新鲜，对皮肤有好处。", "shì lǜ sè de hěn xīn xiān duì pí fū yǒu hǎo chù", "Là loại \"sạch\", rất tươi, tốt cho da."],
+    ["李进想买什么样的行李箱？花了多少钱买的？", "Lǐ Jìn xiǎng mǎi shén me yàng de xíng li xiāng huā le duō shao qián mǎi de", "他想买一个轻一点儿的，花了999块。", "tā xiǎng mǎi yī ge qīng yī diǎnr _ de huā le jiǔbǎijiǔshíjiǔ kuài", "Anh ấy muốn mua cái nhẹ hơn chút, tốn 999 tệ."],
+    ["这个店的售后服务怎么样？", "zhè ge diàn de shòu hòu fú wù zěn me yàng", "一年内负责免费修理。", "yī nián nèi fù zé miǎn fèi xiū lǐ", "Trong một năm được sửa chữa miễn phí."],
+    ["书店今天有什么活动？请介绍一下。", "shū diàn jīn tiān yǒu shén me huó dòng qǐng jiè shào yī xià", "举行“购书送好礼”活动：满100元送笔记本，满200元送词典，一些书还打折。", "jǔ xíng gòu shū sòng hǎo lǐ huó dòng mǎn yībǎi yuán sòng bǐ jì běn mǎn èrbǎi yuán sòng cí diǎn yī xiē shū hái dǎ zhé", "Tổ chức chương trình \"mua sách tặng quà\": đủ 100 tệ tặng sổ, đủ 200 tệ tặng từ điển, một số sách còn giảm giá."],
+    ["怎么才能免费办会员卡？", "zěn me cái néng miǎn fèi bàn huì yuán kǎ", "购书满500元就可以免费办会员卡。", "gòu shū mǎn wǔbǎi yuán jiù kě yǐ miǎn fèi bàn huì yuán kǎ", "Mua sách đủ 500 tệ là được làm thẻ hội viên miễn phí."],
+    ["“一分钱一分货”是什么意思？", "yī fēn qián yī fēn huò shì shén me yì si", "意思是东西的质量和价格有很大的关系，花的钱越多，买的东西就越好。", "yì si shì dōng xi de zhì liàng hé jià gé yǒu hěn dà de guān xi huā de qián yuè duō mǎi de dōng xi jiù yuè hǎo", "Nghĩa là chất lượng và giá cả có quan hệ mật thiết, tiêu càng nhiều tiền thì đồ càng tốt."],
+    ["一般什么时候商场会降价？", "yī bān shén me shí hou shāng chǎng huì jiàng jià", "换季的时候和节日的时候。", "huàn jì de shí hou hé jié rì de shí hou", "Lúc giao mùa và vào ngày lễ."]
+   ]
+  },
+  {
+   "loai": "ke-lai",
+   "tieuDe": "Kể lại bài khoá (đóng vai nhân vật)",
+   "cau": [
+    ["昨天晚上妻子让我陪她去超市买果汁。……", "zuó tiān wǎn shang qī zi ràng wǒ péi tā qù chāo shì mǎi guǒ zhī _", "Bài khoá 1 · vai Lý Tiến"],
+    ["今天我买了两斤西红柿，……", "jīn tiān wǒ mǎi le liǎng jīn xī hóng shì _", "Bài khoá 2 · vai Vương Tĩnh"],
+    ["我想买个轻一点儿的行李箱，……", "wǒ xiǎng mǎi ge qīng yī diǎnr _ de xíng li xiāng _", "Bài khoá 3 · vai Lý Tiến"]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": ["支持", "打扰", "皮肤", "百分之", "售货员"],
+     "cau": [
+      ["喂，孙阿姨吗？我是小周。不好意思这么晚___您。", "wèi Sūn ā yí ma wǒ shì xiǎo Zhōu bù hǎo yì si zhè me wǎn _ nín", "打扰", "Alô, dì Tôn phải không ạ? Cháu là Tiểu Chu. Xin lỗi muộn thế này còn làm phiền dì."],
+      ["谢谢大家这一年来对我的___和帮助，能和大家一起工作，我感到非常高兴。", "xiè xie dà jiā zhè yī nián lái duì wǒ de _ hé bāng zhù néng hé dà jiā yī qǐ gōng zuò wǒ gǎn dào fēi cháng gāo xìng", "支持", "Cảm ơn mọi người đã ủng hộ và giúp đỡ tôi suốt một năm qua, được làm việc cùng mọi người tôi rất vui."],
+      ["王小姐在商场买裙子。她从试衣间出来后，___说：“您穿这条裙子有点儿大。”", "Wáng xiǎo jiě zài shāng chǎng mǎi qún zi tā cóng shì yī jiān chū lai hòu _ shuō nín chuān zhè tiáo qún zi yǒu diǎnr _ dà", "售货员", "Cô Vương mua váy ở trung tâm thương mại. Cô ấy ra khỏi phòng thử, nhân viên bán hàng nói: \"Chị mặc chiếc váy này hơi rộng.\""],
+      ["我们调查的近七千名上班族中，有___六十四的人经常加班。", "wǒ men diào chá de jìn qī qiān míng shàng bān zú zhōng yǒu _ liù shí sì de rén jīng cháng jiā bān", "百分之", "Trong gần bảy nghìn người đi làm chúng tôi khảo sát, 64% thường xuyên tăng ca."],
+      ["这种水不仅很好喝，用它来洗脸对___也很有好处，所以价格要比其他水贵一些。", "zhè zhǒng shuǐ bù jǐn hěn hǎo hē yòng tā lái xǐ liǎn duì _ yě hěn yǒu hǎo chù suǒ yǐ jià gé yào bǐ qí tā shuǐ guì yī xiē", "皮肤", "Loại nước này không chỉ ngon mà rửa mặt cũng tốt cho da, nên giá đắt hơn các loại nước khác một chút."]
+     ]
+    },
+    {
+     "tu": ["轻", "内", "尝", "满", "各"],
+     "cau": [
+      ["A：你___了吗？这次蛋糕做得怎么样？B：很好吃，没想到你水平提高了这么多。", "nǐ _ le ma zhè cì dàn gāo zuò de zěn me yàng hěn hǎo chī méi xiǎng dào nǐ shuǐ píng tí gāo le zhè me duō", "尝", "A: Bạn nếm chưa? Bánh lần này làm thế nào? B: Rất ngon, không ngờ tay nghề bạn tiến bộ nhiều thế."],
+      ["A：计划书你看了没？B：看了，___方面都介绍得挺不错。", "jì huà shū nǐ kàn le méi kàn le _ fāng miàn dōu jiè shào de tǐng bù cuò", "各", "A: Bạn xem bản kế hoạch chưa? B: Xem rồi, các mặt đều giới thiệu khá tốt."],
+      ["A：这个纸箱里面是酒，麻烦您搬的时候___一点儿。B：好的，我会注意的。", "zhè ge zhǐ xiāng lǐ miàn shì jiǔ má fan nín bān de shí hou _ yī diǎnr _ hǎo de wǒ huì zhù yì de", "轻", "A: Trong thùng giấy này là rượu, phiền anh lúc chuyển nhẹ tay một chút. B: Vâng, tôi sẽ chú ý."],
+      ["A：现在买沙发，能免费送货上门吗？B：可以，我们三日___给您送到。", "xiàn zài mǎi shā fā néng miǎn fèi sòng huò shàng mén ma kě yǐ wǒ men sān rì _ gěi nín sòng dào", "内", "A: Bây giờ mua sofa có được giao hàng tận nhà miễn phí không? B: Được, trong vòng ba ngày chúng tôi giao đến."],
+      ["A：今天购物___四百元的顾客可以免费获得一份小礼物。B：咱们已经买了三百八十多了，再买两双袜子就够了。", "jīn tiān gòu wù _ sì bǎi yuán de gù kè kě yǐ miǎn fèi huò dé yī fèn xiǎo lǐ wù zán men yǐ jīng mǎi le sān bǎi bā shí duō le zài mǎi liǎng shuāng wà zi jiù gòu le", "满", "A: Hôm nay khách mua đủ bốn trăm tệ được nhận miễn phí một món quà nhỏ. B: Mình đã mua hơn ba trăm tám mươi rồi, mua thêm hai đôi tất là đủ."]
+     ]
+    }
+   ]
+  }
+ ],
+ "moRong": {
+  "chu": "其",
+  "tu": [["其次", "qí cì"], ["其中", "qí zhōng"], ["其实", "qí shí"], ["其他", "qí tā"], ["尤其", "yóu qí"]],
+  "viDu": [
+   ["A：能谈谈你为什么会选择这份工作吗？B：首先，我对这份工作很感兴趣，其次，我学的也是这个专业，比较熟悉。", "néng tán tan nǐ wèi shén me huì xuǎn zé zhè fèn gōng zuò ma shǒu xiān wǒ duì zhè fèn gōng zuò hěn gǎn xìng qù qí cì wǒ xué de yě shì zhè ge zhuān yè bǐ jiào shú xi", "A: Bạn có thể nói vì sao chọn công việc này không? B: Trước hết, tôi rất hứng thú với công việc này; thứ hai, tôi cũng học đúng chuyên ngành này, khá quen thuộc."],
+   ["这个电影讲的是一个浪漫的爱情故事，但是我觉得其中人与动物之间的友谊更感人，给我的印象更深。", "zhè ge diàn yǐng jiǎng de shì yī ge làng màn de ài qíng gù shi dàn shì wǒ jué de qí zhōng rén yǔ dòng wù zhī jiān de yǒu yì gèng gǎn rén gěi wǒ de yìn xiàng gèng shēn", "Bộ phim kể một câu chuyện tình lãng mạn, nhưng tôi thấy tình bạn giữa người và động vật trong đó cảm động hơn, để lại ấn tượng sâu hơn."],
+   ["生活中有这样两种人：一种总是看别人怎么生活，另一种喜欢生活给别人看。其实，各人有各人的生活，不用羡慕别人。", "shēng huó zhōng yǒu zhè yàng liǎng zhǒng rén yī zhǒng zǒng shì kàn bié rén zěn me shēng huó lìng yī zhǒng xǐ huan shēng huó gěi bié rén kàn qí shí gè rén yǒu gè rén de shēng huó bù yòng xiàn mù bié rén", "Trong cuộc sống có hai kiểu người: một kiểu luôn nhìn xem người khác sống thế nào, một kiểu thích sống cho người khác xem. Thật ra mỗi người có cuộc sống riêng, không cần ngưỡng mộ người khác."],
+   ["A：饭店的工作，我想请你来负责，你看有问题没？B：对不起，我最近在忙另一件事，您还是考虑其他人吧。", "fàn diàn de gōng zuò wǒ xiǎng qǐng nǐ lái fù zé nǐ kàn yǒu wèn tí méi duì bu qǐ wǒ zuì jìn zài máng lìng yī jiàn shì nín hái shi kǎo lǜ qí tā rén ba", "A: Việc ở nhà hàng tôi muốn nhờ cậu phụ trách, có vấn đề gì không? B: Xin lỗi, dạo này tôi đang bận việc khác, anh cân nhắc người khác thì hơn."],
+   ["不管做什么事情，都要注意方法，学习尤其是这样。如果方法对了，就会取得很好的效果；如果方法错了，不管你怎么努力，也很难取得成功。", "bù guǎn zuò shén me shì qing dōu yào zhù yì fāng fǎ xué xí yóu qí shì zhè yàng rú guǒ fāng fǎ duì le jiù huì qǔ dé hěn hǎo de xiào guǒ rú guǒ fāng fǎ cuò le bù guǎn nǐ zěn me nǔ lì yě hěn nán qǔ dé chéng gōng", "Làm việc gì cũng phải chú ý phương pháp, việc học càng như vậy. Phương pháp đúng thì sẽ có hiệu quả tốt; phương pháp sai thì dù cố gắng đến đâu cũng khó thành công."]
+  ],
+  "baiTap": {
+   "tu": ["其次", "其中", "其实", "其他", "尤其"],
+   "cau": [
+    ["小时候，大家都说我长得像我妈，___是眼睛和鼻子。", "xiǎo shí hou dà jiā dōu shuō wǒ zhǎng de xiàng wǒ mā _ shì yǎn jing hé bí zi", "尤其", "Hồi nhỏ ai cũng nói tôi giống mẹ, nhất là đôi mắt và cái mũi."],
+    ["他和弟弟虽然是同一天出生的，但是他们俩除了长得很像外，几乎再找不到___共同点。", "tā hé dì di suī rán shì tóng yī tiān chū shēng de dàn shì tā men liǎ chú le zhǎng de hěn xiàng wài jī hū zài zhǎo bu dào _ gòng tóng diǎn", "其他", "Anh ấy và em trai tuy sinh cùng một ngày, nhưng ngoài việc trông rất giống nhau thì gần như không tìm được điểm chung nào khác."],
+    ["为了找到最美丽的地方，有些人总是不停地去找，却从不注意身边的地方。___，如果他能停下来，也许就会发现最美的地方就在身边。", "wèi le zhǎo dào zuì měi lì de dì fang yǒu xiē rén zǒng shì bù tíng de qù zhǎo què cóng bù zhù yì shēn biān de dì fang _ rú guǒ tā néng tíng xia lai yě xǔ jiù huì fā xiàn zuì měi de dì fang jiù zài shēn biān", "其实", "Để tìm nơi đẹp nhất, có người cứ đi tìm mãi mà chẳng bao giờ để ý những nơi bên cạnh. Thật ra, nếu dừng lại, có lẽ họ sẽ thấy nơi đẹp nhất ở ngay bên mình."],
+    ["大学生毕业前找工作时，首先，要知道自己想干什么；___，还要知道自己能干什么。", "dà xué shēng bì yè qián zhǎo gōng zuò shí shǒu xiān yào zhī dào zì jǐ xiǎng gàn shén me _ hái yào zhī dào zì jǐ néng gàn shén me", "其次", "Sinh viên tìm việc trước khi tốt nghiệp, trước hết phải biết mình muốn làm gì; thứ hai còn phải biết mình làm được gì."],
+    ["8小时内，共有1620个女人经过这面镜子，___1/3的人花很短的时间看镜子中的自己；而经过镜子的600个男人，差不多每个人都会照镜子，大多数还会看看四周，看有没有被人注意。", "bā xiǎo shí nèi gòng yǒu yīqiānliùbǎi'èrshí ge nǚ rén jīng guò zhè miàn jìng zi _ sānfēnzhīyī _ de rén huā hěn duǎn de shí jiān kàn jìng zi zhōng de zì jǐ ér jīng guò jìng zi de liùbǎi ge nán rén chà bu duō měi ge rén dōu huì zhào jìng zi dà duō shù hái huì kàn kan sì zhōu kàn yǒu méi yǒu bèi rén zhù yì", "其中", "Trong 8 tiếng có 1620 phụ nữ đi qua tấm gương này, trong đó 1/3 dành chút thời gian ngắm mình trong gương; còn 600 đàn ông đi qua thì gần như ai cũng soi gương, phần lớn còn nhìn quanh xem có bị ai để ý không."]
+   ]
+  }
+ },
+ "vanDung": {
+  "tieuDe": "Hỏi nhau về thói quen mua sắm",
+  "viDu": [
+   ["", "你会货比三家吗？", "nǐ huì huò bǐ sān jiā ma", "Bạn có so giá ở vài cửa hàng trước khi mua không?"],
+   ["", "你喜欢自己选还是售货员为你介绍？", "nǐ xǐ huan zì jǐ xuǎn hái shì shòu huò yuán wèi nǐ jiè shào", "Bạn thích tự chọn hay để nhân viên bán hàng giới thiệu?"],
+   ["", "你只看自己想买的吗？", "nǐ zhǐ kàn zì jǐ xiǎng mǎi de ma", "Bạn chỉ xem thứ mình muốn mua thôi à?"],
+   ["", "你相信“一分钱一分货”吗？为什么？", "nǐ xiāng xìn yī fēn qián yī fēn huò ma wèi shén me", "Bạn có tin \"tiền nào của nấy\" không? Vì sao?"],
+   ["", "你喜欢“购物送好礼”还是打折活动？", "nǐ xǐ huan gòu wù sòng hǎo lǐ hái shì dǎ zhé huó dòng", "Bạn thích chương trình \"mua hàng tặng quà\" hay giảm giá?"],
+   ["", "价格、服务、质量，哪个最重要？为什么？", "jià gé fú wù zhì liàng nǎ ge zuì zhòng yào wèi shén me", "Giá cả, dịch vụ, chất lượng, cái nào quan trọng nhất? Vì sao?"]
+  ],
+  "cauTruc": [
+   ["售货员热情地为我介绍", "shòu huò yuán rè qíng de wèi wǒ jiè shào", "nhân viên nhiệt tình giới thiệu cho tôi"],
+   ["不希望被别人打扰", "bù xī wàng bèi bié rén dǎ rǎo", "không muốn bị người khác làm phiền"],
+   ["从价格方面看", "cóng jià gé fāng miàn kàn", "xét về mặt giá cả"],
+   ["从质量上看", "cóng zhì liàng shang kàn", "xét về chất lượng"],
+   ["值得考虑", "zhí de kǎo lǜ", "đáng cân nhắc"],
+   ["负责免费修理", "fù zé miǎn fèi xiū lǐ", "sửa chữa miễn phí"],
+   ["免费办会员卡", "miǎn fèi bàn huì yuán kǎ", "làm thẻ hội viên miễn phí"],
+   ["一分钱一分货", "yī fēn qián yī fēn huò", "tiền nào của nấy"]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": ["绿色食品", "Thực phẩm xanh"],
+  "noiDung": "Thực phẩm xanh (绿色食品) chủ yếu là thực phẩm mà trong toàn bộ quá trình sản xuất không bị ô nhiễm, ăn an toàn. Lô thực phẩm xanh đầu tiên của Trung Quốc được bán ra thị trường vào dịp Đại hội Thể thao châu Á 1990 tổ chức ở Bắc Kinh và lập tức được người dân đón nhận. Giá thực phẩm xanh thường cao hơn thực phẩm thông thường, nhưng tốt cho sức khoẻ và có ý nghĩa lớn đối với việc bảo vệ môi trường. Trong bài khoá 2, người bán gọi cà chua đắt hơn là loại \"绿色\" chính theo nghĩa này.",
+  "cau": [
+   ["绿色食品", "lǜ sè shí pǐn"],
+   ["一分钱一分货", "yī fēn qián yī fēn huò"]
+  ]
+ }
+}

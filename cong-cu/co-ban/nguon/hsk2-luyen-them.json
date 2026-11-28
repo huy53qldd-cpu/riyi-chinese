@@ -1,0 +1,4183 @@
+{
+ "_ghiChu": "Luyện thêm HSK 2 lấy từ sách bài tập 'HSK 2 Workbook' của SayMei (saymei.app, tải miễn phí, chủ dự án cung cấp; quyết định 18.86). Sách SayMei có 12 bài, nhân vật riêng (林浩, 小雨, 美琳老师), không có phần nghe; mỗi bài SayMei được gắn vào bài 新HSK教程2 đã dạy xong điểm ngữ pháp đó. Chọn lọc: từ vựng (chọn nghĩa, chọn từ điền, chọn pinyin), ngữ pháp (điền, viết lại, sửa câu), đọc hiểu (đoạn văn + câu hỏi), sắp xếp câu, ba bài ôn tập. Bỏ: phần nói theo cặp, chép chữ, viết tự do. Đáp án theo phần đáp án của sách; Claude dịch sang tiếng Việt (sách dịch tiếng Anh). File này không có pinyin: chạy cong-cu/sinh-pinyin-luyen-them.py để sinh hsk2-luyen-them.json.",
+ "6": [
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 1 · Chọn nghĩa của từ",
+   "cau": [
+    [
+     "丈夫",
+     "zhàng fu",
+     [
+      "vợ",
+      "chồng",
+      "cậu bé"
+     ],
+     "B",
+     "丈夫: chồng"
+    ],
+    [
+     "眼睛",
+     "yǎn jing",
+     [
+      "mắt",
+      "tay",
+      "đầu"
+     ],
+     "A",
+     "眼睛: mắt"
+    ],
+    [
+     "小时候",
+     "xiǎo shí hou",
+     [
+      "sinh nhật",
+      "hồi nhỏ",
+      "bản thân"
+     ],
+     "B",
+     "小时候: hồi nhỏ"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "SayMei bài 1 · Chọn từ điền (thừa một từ)",
+   "nhom": [
+    {
+     "tu": [
+      [
+       "介绍",
+       "jiè shào"
+      ],
+      [
+       "位",
+       "wèi"
+      ],
+      [
+       "生日",
+       "shēng rì"
+      ],
+      [
+       "自己",
+       "zì jǐ"
+      ]
+     ],
+     "cau": [
+      [
+       "我来___一下，这是我奶奶。",
+       "wǒ lái _ yī xià zhè shì wǒ nǎi nai",
+       "介绍",
+       "Để tôi giới thiệu một chút, đây là bà tôi."
+      ],
+      [
+       "这___是我的汉语老师。",
+       "zhè _ shì wǒ de Hàn yǔ lǎo shī",
+       "位",
+       "Vị này là thầy giáo tiếng Trung của tôi."
+      ],
+      [
+       "今天是我妻子的___。",
+       "jīn tiān shì wǒ qī zi de _",
+       "生日",
+       "Hôm nay là sinh nhật vợ tôi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 1 · Chọn pinyin đúng",
+   "anPinyin": true,
+   "cau": [
+    [
+     "个子",
+     "gè zi",
+     [
+      "gèzi",
+      "gēzǐ",
+      "kèzi"
+     ],
+     "A",
+     "个子 gèzi: vóc dáng, chiều cao"
+    ],
+    [
+     "快乐",
+     "kuài lè",
+     [
+      "kuàilè",
+      "kuàilě",
+      "guàilè"
+     ],
+     "A",
+     "快乐 kuàilè: vui vẻ"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "SayMei bài 1 · Điền 是 hoặc 的 (câu 是……的)",
+   "nhom": [
+    {
+     "tu": [
+      [
+       "是",
+       "shì"
+      ],
+      [
+       "的",
+       "de"
+      ]
+     ],
+     "cau": [
+      [
+       "她___在上海认识她丈夫的。",
+       "tā _ zài Shàng hǎi rèn shi tā zhàng fu de",
+       "是",
+       "Cô ấy quen chồng ở Thượng Hải."
+      ],
+      [
+       "爷爷是昨天到北京___。",
+       "yé ye shì zuó tiān dào Běi jīng _",
+       "的",
+       "Ông đến Bắc Kinh hôm qua."
+      ],
+      [
+       "这本书你是在哪儿买___？",
+       "zhè běn shū nǐ shì zài nǎr _ mǎi _",
+       "的",
+       "Quyển sách này bạn mua ở đâu?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 1 · Viết lại bằng tính từ lặp lại, bỏ 很",
+   "cau": [
+    [
+     "这个房间很小。",
+     "zhè ge fáng jiān hěn xiǎo",
+     "这个房间小小的。",
+     "zhè ge fáng jiān xiǎo xiǎo de",
+     "Căn phòng này nhỏ xíu."
+    ],
+    [
+     "那个男孩儿的个子很高。",
+     "nà ge nán háir _ de gè zi hěn gāo",
+     "那个男孩儿的个子高高的。",
+     "nà ge nán háir _ de gè zi gāo gāo de",
+     "Cậu bé kia cao ráo."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 1 · Sửa câu sai",
+   "cau": [
+    [
+     "他们是坐火车来。",
+     "tā men shì zuò huǒ chē lái",
+     "他们是坐火车来的。",
+     "tā men shì zuò huǒ chē lái de",
+     "Họ đến bằng tàu hoả. (thiếu 的 cuối câu 是……的)"
+    ],
+    [
+     "她的手非常小小的。",
+     "tā de shǒu fēi cháng xiǎo xiǎo de",
+     "她的手小小的。",
+     "tā de shǒu xiǎo xiǎo de",
+     "Tay cô ấy nhỏ nhắn. (tính từ lặp không đi với 非常, 很)"
+    ],
+    [
+     "他个子高高。",
+     "tā gè zi gāo gāo",
+     "他个子高高的。",
+     "tā gè zi gāo gāo de",
+     "Anh ấy cao ráo. (tính từ lặp làm vị ngữ cần 的)"
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 1 · Đọc hiểu: Gia đình Lâm Hạo",
+   "doan": [
+    [
+     "今天我给小雨介绍我的家人。",
+     "jīn tiān wǒ gěi xiǎo yǔ jiè shào wǒ de jiā rén",
+     "Hôm nay tôi giới thiệu gia đình mình với Tiểu Vũ."
+    ],
+    [
+     "这位是我爷爷，他个子高高的。",
+     "zhè wèi shì wǒ yé ye tā gè zi gāo gāo de",
+     "Đây là ông tôi, ông cao ráo."
+    ],
+    [
+     "我奶奶是北京人，她和爷爷是在火车上认识的。",
+     "wǒ nǎi nai shì Běi jīng rén tā hé yé ye shì zài huǒ chē shang rèn shi de",
+     "Bà tôi là người Bắc Kinh, bà và ông quen nhau trên tàu hoả."
+    ],
+    [
+     "我从小喜欢听他们说话。",
+     "wǒ cóng xiǎo xǐ huan tīng tā men shuō huà",
+     "Từ nhỏ tôi đã thích nghe ông bà nói chuyện."
+    ],
+    [
+     "我的小妹妹今年八岁，个子小小的。",
+     "wǒ de xiǎo mèi mei jīn nián bā suì gè zi xiǎo xiǎo de",
+     "Em gái út của tôi năm nay tám tuổi, nhỏ nhắn."
+    ]
+   ],
+   "cau": [
+    [
+     "林浩的奶奶是哪儿人？",
+     "lín hào de nǎi nai shì nǎr _ rén",
+     [
+      [
+       "北京人",
+       "Běi jīng rén"
+      ],
+      [
+       "上海人",
+       "Shàng hǎi rén"
+      ],
+      [
+       "南京人",
+       "nán jīng rén"
+      ]
+     ],
+     "A",
+     "Bà của Lâm Hạo là người ở đâu? — Người Bắc Kinh."
+    ],
+    [
+     "爷爷和奶奶是在哪儿认识的？",
+     "yé ye hé nǎi nai shì zài nǎr _ rèn shi de",
+     [
+      [
+       "在大学",
+       "zài dà xué"
+      ],
+      [
+       "在火车上",
+       "zài huǒ chē shang"
+      ],
+      [
+       "在公司",
+       "zài gōng sī"
+      ]
+     ],
+     "B",
+     "Ông bà quen nhau ở đâu? — Trên tàu hoả."
+    ],
+    [
+     "林浩的妹妹多大？",
+     "lín hào de mèi mei duō dà",
+     [
+      [
+       "七岁",
+       "qī suì"
+      ],
+      [
+       "八岁",
+       "bā suì"
+      ],
+      [
+       "十八岁",
+       "shí bā suì"
+      ]
+     ],
+     "B",
+     "Em gái Lâm Hạo bao nhiêu tuổi? — Tám tuổi."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 1 · Sắp xếp thành câu",
+   "cau": [
+    [
+     "的 / 个子 / 高高的 / 男孩儿 / 那个",
+     "de gè zi gāo gāo de nán háir _ nà ge",
+     "那个男孩儿的个子高高的。",
+     "nà ge nán háir _ de gè zi gāo gāo de",
+     "Cậu bé kia cao ráo."
+    ],
+    [
+     "是 / 去年 / 我丈夫 / 来中国 / 的",
+     "shì qù nián wǒ zhàng fu lái Zhōng guó de",
+     "我丈夫是去年来中国的。",
+     "wǒ zhàng fu shi qù nián lái Zhōng guó de",
+     "Chồng tôi sang Trung Quốc năm ngoái."
+    ],
+    [
+     "喜欢 / 我 / 从小 / 看书",
+     "xǐ huan wǒ cóng xiǎo kàn shū",
+     "我从小喜欢看书。",
+     "wǒ cóng xiǎo xǐ huan kàn shū",
+     "Từ nhỏ tôi đã thích đọc sách."
+    ]
+   ]
+  }
+ ],
+ "8": [
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 2 · Chọn nghĩa của từ",
+   "cau": [
+    [
+     "本子",
+     "běn zi",
+     [
+      "vở",
+      "bút",
+      "cặp sách"
+     ],
+     "A",
+     "本子: vở"
+    ],
+    [
+     "商场",
+     "shāng chǎng",
+     [
+      "bến xe",
+      "trung tâm thương mại",
+      "quán ăn"
+     ],
+     "B",
+     "商场: trung tâm thương mại"
+    ],
+    [
+     "坏",
+     "huài",
+     [
+      "dài",
+      "hỏng",
+      "xanh lá"
+     ],
+     "B",
+     "坏: hỏng"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "SayMei bài 2 · Chọn lượng từ điền (thừa một từ)",
+   "nhom": [
+    {
+     "tu": [
+      [
+       "条",
+       "tiáo"
+      ],
+      [
+       "包",
+       "bāo"
+      ],
+      [
+       "本",
+       "běn"
+      ],
+      [
+       "个",
+       "gè"
+      ]
+     ],
+     "cau": [
+      [
+       "两___裤子",
+       "liǎng _ kù zi",
+       "条",
+       "hai cái quần"
+      ],
+      [
+       "一___茶",
+       "yī _ chá",
+       "包",
+       "một gói trà"
+      ],
+      [
+       "三___书",
+       "sān _ shū",
+       "本",
+       "ba quyển sách"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 2 · Chọn pinyin đúng",
+   "anPinyin": true,
+   "cau": [
+    [
+     "颜色",
+     "yán sè",
+     [
+      "yánsè",
+      "yānsè",
+      "yǎnsè"
+     ],
+     "A",
+     "颜色 yánsè: màu sắc"
+    ],
+    [
+     "绿色",
+     "lǜ sè",
+     [
+      "lùsè",
+      "lǜsè",
+      "lǚsè"
+     ],
+     "B",
+     "绿色 lǜsè: màu xanh lá"
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 2 · Câu so sánh với 比 (sau 比 B không dùng 很)",
+   "cau": [
+    [
+     "这块手表比那块贵___。",
+     "zhè kuài shǒu biǎo bǐ nà kuài guì _",
+     [
+      [
+       "两百块",
+       "liǎng bǎi kuài"
+      ],
+      [
+       "非常",
+       "fēi cháng"
+      ],
+      [
+       "很",
+       "hěn"
+      ]
+     ],
+     "A",
+     "Chiếc đồng hồ này đắt hơn chiếc kia hai trăm tệ."
+    ],
+    [
+     "白色的本子比黑色的便宜___。",
+     "bái sè de běn zi bǐ hēi sè de pián yi _",
+     [
+      [
+       "很",
+       "hěn"
+      ],
+      [
+       "多了",
+       "duō le"
+      ],
+      [
+       "太",
+       "tài"
+      ]
+     ],
+     "B",
+     "Vở trắng rẻ hơn vở đen nhiều."
+    ],
+    [
+     "我姐姐___我大三岁。",
+     "wǒ jiě jie _ wǒ dà sān suì",
+     [
+      [
+       "比",
+       "bǐ"
+      ],
+      [
+       "很",
+       "hěn"
+      ],
+      [
+       "是",
+       "shì"
+      ]
+     ],
+     "A",
+     "Chị tôi lớn hơn tôi ba tuổi."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 2 · Trả lời bằng cụm 的, không lặp danh từ",
+   "cau": [
+    [
+     "这是谁的笔？（我）",
+     "zhè shì shéi de bǐ wǒ",
+     "这是我的。",
+     "zhè shì wǒ de",
+     "Cái bút này của ai? — Của tôi."
+    ],
+    [
+     "你喜欢哪条裤子？（黑色）",
+     "nǐ xǐ huan nǎ tiáo kù zi hēi sè",
+     "我喜欢黑色的。",
+     "wǒ xǐ huan hēi sè de",
+     "Bạn thích cái quần nào? — Tôi thích cái màu đen."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 2 · Sửa câu sai",
+   "cau": [
+    [
+     "我买了两个裤子。",
+     "wǒ mǎi le liǎng ge kù zi",
+     "我买了两条裤子。",
+     "wǒ mǎi le liǎng tiáo kù zi",
+     "Tôi mua hai cái quần. (quần dùng lượng từ 条)"
+    ],
+    [
+     "我的手表比你的很贵。",
+     "wǒ de shǒu biǎo bǐ nǐ de hěn guì",
+     "我的手表比你的贵。",
+     "wǒ de shǒu biǎo bǐ nǐ de guì",
+     "Đồng hồ của tôi đắt hơn của bạn. (câu 比 không dùng 很)"
+    ],
+    [
+     "红色是我的，黑色的是你的。",
+     "hóng sè shì wǒ de hēi sè de shì nǐ de",
+     "红色的是我的，黑色的是你的。",
+     "hóng sè de shì wǒ de hēi sè de shì nǐ de",
+     "Cái màu đỏ là của tôi, cái màu đen là của bạn."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 2 · Đọc hiểu: Cô Mỹ Lâm đi mua đồ cho lớp",
+   "doan": [
+    [
+     "星期天，美琳老师去商场给学生买本子和笔。",
+     "xīng qī tiān měi lín lǎo shī qù shāng chǎng gěi xué sheng mǎi běn zi hé bǐ",
+     "Chủ nhật, cô Mỹ Lâm đi trung tâm thương mại mua vở và bút cho học sinh."
+    ],
+    [
+     "红色的本子十块一个，绿色的比红色的便宜两块，她买了二十个绿色的。",
+     "hóng sè de běn zi shí kuài yī ge lǜ sè de bǐ hóng sè de pián yi liǎng kuài tā mǎi le èr shí ge lǜ sè de",
+     "Vở màu đỏ mười tệ một quyển, vở xanh rẻ hơn vở đỏ hai tệ, cô mua hai mươi quyển màu xanh."
+    ],
+    [
+     "她还买了一包黑色的笔。",
+     "tā hái mǎi le yī bāo hēi sè de bǐ",
+     "Cô còn mua một gói bút màu đen."
+    ],
+    [
+     "她花了两百多块钱。",
+     "tā huā le liǎng bǎi duō kuài qián",
+     "Cô tiêu hết hơn hai trăm tệ."
+    ]
+   ],
+   "cau": [
+    [
+     "绿色的本子多少钱一个？",
+     "lǜ sè de běn zi duō shao qián yī ge",
+     [
+      [
+       "十块",
+       "shí kuài"
+      ],
+      [
+       "八块",
+       "bā kuài"
+      ],
+      [
+       "两块",
+       "liǎng kuài"
+      ]
+     ],
+     "B",
+     "Vở màu xanh bao nhiêu tiền một quyển? — Tám tệ."
+    ],
+    [
+     "美琳老师买了几个本子？",
+     "měi lín lǎo shī mǎi le jǐ ge běn zi",
+     [
+      [
+       "十个",
+       "shí ge"
+      ],
+      [
+       "两个",
+       "liǎng ge"
+      ],
+      [
+       "二十个",
+       "èr shí ge"
+      ]
+     ],
+     "C",
+     "Cô Mỹ Lâm mua mấy quyển vở? — Hai mươi quyển."
+    ],
+    [
+     "她买的笔是什么颜色的？",
+     "tā mǎi de bǐ shì shén me yán sè de",
+     [
+      [
+       "黑色的",
+       "hēi sè de"
+      ],
+      [
+       "白色的",
+       "bái sè de"
+      ],
+      [
+       "红色的",
+       "hóng sè de"
+      ]
+     ],
+     "A",
+     "Bút cô mua màu gì? — Màu đen."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 2 · Dùng 比 ghép thành câu, phần chênh lệch đặt cuối",
+   "cau": [
+    [
+     "哥哥 / 我 / 高 / 多了",
+     "gē ge wǒ gāo duō le",
+     "哥哥比我高多了。",
+     "gē ge bǐ wǒ gāo duō le",
+     "Anh trai cao hơn tôi nhiều."
+    ],
+    [
+     "这个书包 / 那个 / 贵 / 五十块",
+     "zhè ge shū bāo nà ge guì wǔ shí kuài",
+     "这个书包比那个贵五十块。",
+     "zhè ge shū bāo bǐ nà ge guì wǔ shí kuài",
+     "Cái cặp này đắt hơn cái kia năm mươi tệ."
+    ],
+    [
+     "今天 / 昨天 / 冷 / 一点儿",
+     "jīn tiān zuó tiān lěng yī diǎnr _",
+     "今天比昨天冷一点儿。",
+     "jīn tiān bǐ zuó tiān lěng yī diǎnr _",
+     "Hôm nay lạnh hơn hôm qua một chút."
+    ]
+   ]
+  }
+ ],
+ "10": [
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 3 · Chọn nghĩa của từ",
+   "cau": [
+    [
+     "洗手间",
+     "xǐ shǒu jiān",
+     [
+      "nhà bếp",
+      "nhà vệ sinh",
+      "phòng học"
+     ],
+     "B",
+     "洗手间: nhà vệ sinh"
+    ],
+    [
+     "拿",
+     "ná",
+     [
+      "đợi",
+      "gọi món",
+      "cầm, lấy"
+     ],
+     "C",
+     "拿: cầm, lấy"
+    ],
+    [
+     "不好意思",
+     "bù hǎo yì si",
+     [
+      "xin lỗi, làm phiền",
+      "cảm ơn",
+      "không ngon"
+     ],
+     "A",
+     "不好意思: xin lỗi, ngại quá"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "SayMei bài 3 · Chọn từ điền (thừa một từ)",
+   "nhom": [
+    {
+     "tu": [
+      [
+       "点",
+       "diǎn"
+      ],
+      [
+       "等",
+       "děng"
+      ],
+      [
+       "拿",
+       "ná"
+      ],
+      [
+       "一会儿",
+       "yī huìr _"
+      ]
+     ],
+     "cau": [
+      [
+       "我们___菜吧。",
+       "wǒ men _ cài ba",
+       "点",
+       "Chúng ta gọi món đi."
+      ],
+      [
+       "你去___两个杯子，好吗？",
+       "nǐ qù _ liǎng ge bēi zi hǎo ma",
+       "拿",
+       "Bạn đi lấy hai cái cốc nhé?"
+      ],
+      [
+       "请___我一会儿。",
+       "qǐng _ wǒ yī huìr _",
+       "等",
+       "Làm ơn đợi tôi một lát."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 3 · Chọn pinyin đúng",
+   "anPinyin": true,
+   "cau": [
+    [
+     "奶茶",
+     "nǎi chá",
+     [
+      "nǎichá",
+      "nàichá",
+      "nǎichà"
+     ],
+     "A",
+     "奶茶 nǎichá: trà sữa"
+    ],
+    [
+     "咖啡",
+     "kā fēi",
+     [
+      "kāfēi",
+      "kǎfēi",
+      "gāfēi"
+     ],
+     "A",
+     "咖啡 kāfēi: cà phê"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "SayMei bài 3 · Điền 还是 hoặc 吗 (câu hỏi lựa chọn với 还是 không có 吗)",
+   "nhom": [
+    {
+     "tu": [
+      [
+       "还是",
+       "hái shi"
+      ],
+      [
+       "吗",
+       "ma"
+      ]
+     ],
+     "cau": [
+      [
+       "你吃肉___吃鱼？",
+       "nǐ chī ròu _ chī yú",
+       "还是",
+       "Bạn ăn thịt hay ăn cá?"
+      ],
+      [
+       "你喜欢喝绿茶___？",
+       "nǐ xǐ huan hē lǜ chá _",
+       "吗",
+       "Bạn có thích uống trà xanh không?"
+      ],
+      [
+       "这个是你的___你丈夫的？",
+       "zhè ge shì nǐ de _ nǐ zhàng fu de",
+       "还是",
+       "Cái này của chị hay của chồng chị?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 3 · Trả lời bằng 完了 (rồi) hoặc 还没……完 (chưa)",
+   "cau": [
+    [
+     "你看完那本书了吗？（看完了）",
+     "nǐ kàn wán nà běn shū le ma kàn wán le",
+     "我看完了。",
+     "wǒ kàn wán le",
+     "Bạn đọc xong quyển sách đó chưa? — Tôi đọc xong rồi."
+    ],
+    [
+     "你喝完奶茶了吗？（还没有）",
+     "nǐ hē wán nǎi chá le ma hái méi yǒu",
+     "我还没喝完。",
+     "wǒ hái méi hē wán",
+     "Bạn uống hết trà sữa chưa? — Tôi vẫn chưa uống hết."
+    ],
+    [
+     "他做完菜了吗？（做完了）",
+     "tā zuò wán cài le ma zuò wán le",
+     "他做完了。",
+     "tā zuò wán le",
+     "Anh ấy nấu xong chưa? — Anh ấy nấu xong rồi."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 3 · Sửa câu sai",
+   "cau": [
+    [
+     "我还没吃完了。",
+     "wǒ hái méi chī wán le",
+     "我还没吃完。",
+     "wǒ hái méi chī wán",
+     "Tôi vẫn chưa ăn xong. (câu 没 không dùng 了)"
+    ],
+    [
+     "我完了看这本书。",
+     "wǒ wán le kàn zhè běn shū",
+     "我看完这本书了。",
+     "wǒ kàn wán zhè běn shū le",
+     "Tôi đọc xong quyển sách này rồi. (完 đặt sau động từ)"
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 3 · Đọc hiểu: Đợi Tiểu Vũ",
+   "doan": [
+    [
+     "早上，林浩在一家饭馆等小雨。",
+     "zǎo shang lín hào zài yī jiā fàn guǎn děng xiǎo yǔ",
+     "Buổi sáng, Lâm Hạo đợi Tiểu Vũ ở một quán ăn."
+    ],
+    [
+     "他问：“你喝咖啡还是奶茶？”",
+     "tā wèn nǐ hē kā fēi hái shi nǎi chá",
+     "Cậu hỏi: \"Cậu uống cà phê hay trà sữa?\""
+    ],
+    [
+     "小雨说：“奶茶。不好意思，请等一会儿，我去一下洗手间。”",
+     "xiǎo yǔ shuō nǎi chá bù hǎo yì si qǐng děng yī huìr _ wǒ qù yī xià xǐ shǒu jiān",
+     "Tiểu Vũ nói: \"Trà sữa. Ngại quá, đợi mình một lát, mình đi nhà vệ sinh chút.\""
+    ],
+    [
+     "林浩点了两个奶茶。",
+     "lín hào diǎn le liǎng ge nǎi chá",
+     "Lâm Hạo gọi hai cốc trà sữa."
+    ],
+    [
+     "他们喝完奶茶，去上课了。",
+     "tā men hē wán nǎi chá qù shàng kè le",
+     "Uống xong trà sữa, hai bạn đi học."
+    ]
+   ],
+   "cau": [
+    [
+     "林浩在哪儿等小雨？",
+     "lín hào zài nǎr _ děng xiǎo yǔ",
+     [
+      [
+       "饭馆",
+       "fàn guǎn"
+      ],
+      [
+       "商场",
+       "shāng chǎng"
+      ],
+      [
+       "学校",
+       "xué xiào"
+      ]
+     ],
+     "A",
+     "Lâm Hạo đợi Tiểu Vũ ở đâu? — Ở quán ăn."
+    ],
+    [
+     "小雨想喝什么？",
+     "xiǎo yǔ xiǎng hē shén me",
+     [
+      [
+       "咖啡",
+       "kā fēi"
+      ],
+      [
+       "绿茶",
+       "lǜ chá"
+      ],
+      [
+       "奶茶",
+       "nǎi chá"
+      ]
+     ],
+     "C",
+     "Tiểu Vũ muốn uống gì? — Trà sữa."
+    ],
+    [
+     "他们喝完奶茶做什么了？",
+     "tā men hē wán nǎi chá zuò shén me le",
+     [
+      [
+       "去上课了",
+       "qù shàng kè le"
+      ],
+      [
+       "去饭馆了",
+       "qù fàn guǎn le"
+      ],
+      [
+       "回家了",
+       "huí jiā le"
+      ]
+     ],
+     "A",
+     "Uống xong trà sữa họ làm gì? — Đi học."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 3 · Sắp xếp thành câu hỏi",
+   "cau": [
+    [
+     "他 / 医生 / 是 / 还是 / 老师",
+     "tā yī shēng shì hái shi lǎo shī",
+     "他是医生还是老师？",
+     "tā shì yī shēng hái shi lǎo shī",
+     "Anh ấy là bác sĩ hay giáo viên?"
+    ],
+    [
+     "你们 / 还是 / 星期六去 / 星期天去",
+     "nǐ men hái shi xīng qī liù qù xīng qī tiān qù",
+     "你们星期六去还是星期天去？",
+     "nǐ men xīng qī liù qù hái shi xīng qī tiān qù",
+     "Các bạn đi thứ Bảy hay Chủ nhật?"
+    ],
+    [
+     "你 / 了 / 吃完 / 吗 / 饭",
+     "nǐ le chī wán ma fàn",
+     "你吃完饭了吗？",
+     "nǐ chī wán fàn le ma",
+     "Bạn ăn cơm xong chưa?"
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 8 · Chọn nghĩa của từ",
+   "cau": [
+    [
+     "记得",
+     "jì de",
+     [
+      "quên",
+      "nhớ",
+      "viết"
+     ],
+     "B",
+     "记得: nhớ"
+    ],
+    [
+     "准备",
+     "zhǔn bèi",
+     [
+      "chuẩn bị",
+      "bắt đầu",
+      "dạy"
+     ],
+     "A",
+     "准备: chuẩn bị"
+    ],
+    [
+     "题",
+     "tí",
+     [
+      "từ",
+      "nghĩa",
+      "câu hỏi (trong bài thi)"
+     ],
+     "C",
+     "题: câu hỏi, bài tập"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "SayMei bài 8 · Chọn từ điền (thừa một từ)",
+   "nhom": [
+    {
+     "tu": [
+      [
+       "开学",
+       "kāi xué"
+      ],
+      [
+       "忘",
+       "wàng"
+      ],
+      [
+       "班",
+       "bān"
+      ],
+      [
+       "词",
+       "cí"
+      ]
+     ],
+     "cau": [
+      [
+       "我们___有十二个学生。",
+       "wǒ men _ yǒu shí èr ge xué sheng",
+       "班",
+       "Lớp chúng tôi có mười hai học sinh."
+      ],
+      [
+       "对不起，我___了你的名字。",
+       "duì bù qǐ wǒ _ le nǐ de míng zi",
+       "忘",
+       "Xin lỗi, tôi quên tên bạn rồi."
+      ],
+      [
+       "下个星期一___，我要买新书包。",
+       "xià ge xīng qī yī _ wǒ yào mǎi xīn shū bāo",
+       "开学",
+       "Thứ Hai tuần sau khai giảng, tôi phải mua cặp mới."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 8 · Chọn pinyin đúng",
+   "anPinyin": true,
+   "cau": [
+    [
+     "考试",
+     "kǎo shì",
+     [
+      "kǎoshì",
+      "kāoshí"
+     ],
+     "A",
+     "考试 kǎoshì: thi"
+    ],
+    [
+     "高中",
+     "gāo zhōng",
+     [
+      "gàozhōng",
+      "gāozhōng"
+     ],
+     "B",
+     "高中 gāozhōng: cấp ba"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "SayMei bài 8 · Điền 已经 hoặc 快要 (giữ 了 cuối câu)",
+   "nhom": [
+    {
+     "tu": [
+      [
+       "已经",
+       "yǐ jīng"
+      ],
+      [
+       "快要",
+       "kuài yào"
+      ]
+     ],
+     "cau": [
+      [
+       "我___吃饭了，不想吃了。",
+       "wǒ _ chī fàn le bù xiǎng chī le",
+       "已经",
+       "Tôi ăn rồi, không muốn ăn nữa."
+      ],
+      [
+       "___考试了，他每天都在准备。",
+       "_ kǎo shì le tā měi tiān dōu zài zhǔn bèi",
+       "快要",
+       "Sắp thi rồi, ngày nào cậu ấy cũng ôn bài."
+      ],
+      [
+       "林浩___回家了，你明天再给他打电话吧。",
+       "lín hào _ huí jiā le nǐ míng tiān zài gěi tā dǎ diàn huà ba",
+       "已经",
+       "Lâm Hạo về nhà rồi, mai bạn gọi lại cho cậu ấy nhé."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 8 · Ghép động từ với bổ ngữ kết quả rồi viết câu",
+   "cau": [
+    [
+     "他 / 写 + 错 / 了 / 两个字",
+     "tā xiě cuò le liǎng ge zì",
+     "他写错了两个字。",
+     "tā xiě cuò le liǎng ge zì",
+     "Cậu ấy viết sai hai chữ."
+    ],
+    [
+     "我 / 没 / 看 + 懂 / 这个题",
+     "wǒ méi kàn dǒng zhè ge tí",
+     "我没看懂这个题。",
+     "wǒ méi kàn dǒng zhè ge tí",
+     "Tôi đọc không hiểu bài này."
+    ],
+    [
+     "你 / 做 + 完 / 了 / 吗",
+     "nǐ zuò wán le ma",
+     "你做完了吗？",
+     "nǐ zuò wán le ma",
+     "Bạn làm xong chưa?"
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 8 · Sửa câu sai",
+   "cau": [
+    [
+     "快要考试。",
+     "kuài yào kǎo shì",
+     "快要考试了。",
+     "kuài yào kǎo shì le",
+     "Sắp thi rồi. (快要 đi với 了 cuối câu)"
+    ],
+    [
+     "我不看懂这个词。",
+     "wǒ bù kàn dǒng zhè ge cí",
+     "我没看懂这个词。",
+     "wǒ méi kàn dǒng zhè ge cí",
+     "Tôi đọc không hiểu từ này. (bổ ngữ kết quả phủ định bằng 没)"
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 8 · Đọc hiểu: Tin nhắn trước kỳ thi (对 = đúng, 不对 = sai)",
+   "doan": [
+    [
+     "小雨，快要考试了！",
+     "xiǎo yǔ kuài yào kǎo shì le",
+     "Tiểu Vũ ơi, sắp thi rồi!"
+    ],
+    [
+     "我已经看完了第一课到第八课，但是有的词我忘了。",
+     "wǒ yǐ jīng kàn wán le dì yī kè dào dì bā kè dàn shì yǒu de cí wǒ wàng le",
+     "Mình đã xem hết từ bài một đến bài tám, nhưng có từ mình quên rồi."
+    ],
+    [
+     "今天老师说的那个题，我没听懂。你听懂了吗？",
+     "jīn tiān lǎo shī shuō de nà ge tí wǒ méi tīng dǒng nǐ tīng dǒng le ma",
+     "Bài hôm nay thầy giảng mình nghe không hiểu. Cậu có hiểu không?"
+    ],
+    [
+     "明天早上八点，我们在教室见吧。林浩",
+     "míng tiān zǎo shang bā diǎn wǒ men zài jiào shì jiàn ba lín hào",
+     "Tám giờ sáng mai gặp nhau ở lớp nhé. Lâm Hạo"
+    ]
+   ],
+   "cau": [
+    [
+     "考试已经开始了。",
+     "kǎo shì yǐ jīng kāi shǐ le",
+     [
+      [
+       "对",
+       "duì"
+      ],
+      [
+       "不对",
+       "bù duì"
+      ]
+     ],
+     "B",
+     "Kỳ thi đã bắt đầu rồi. — Sai (sắp thi)."
+    ],
+    [
+     "林浩看完了八课。",
+     "lín hào kàn wán le bā kè",
+     [
+      [
+       "对",
+       "duì"
+      ],
+      [
+       "不对",
+       "bù duì"
+      ]
+     ],
+     "A",
+     "Lâm Hạo đã xem hết tám bài. — Đúng."
+    ],
+    [
+     "林浩听懂了老师说的题。",
+     "lín hào tīng dǒng le lǎo shī shuō de tí",
+     [
+      [
+       "对",
+       "duì"
+      ],
+      [
+       "不对",
+       "bù duì"
+      ]
+     ],
+     "B",
+     "Lâm Hạo hiểu bài thầy giảng. — Sai."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 8 · Trả lời bằng từ trong ngoặc",
+   "cau": [
+    [
+     "什么时候考试？（快要）",
+     "shén me shí hou kǎo shì kuài yào",
+     "快要考试了。",
+     "kuài yào kǎo shì le",
+     "Khi nào thi? — Sắp thi rồi."
+    ],
+    [
+     "你听懂了吗？（没）",
+     "nǐ tīng dǒng le ma méi",
+     "我没听懂。",
+     "wǒ méi tīng dǒng",
+     "Bạn nghe hiểu không? — Tôi nghe không hiểu."
+    ]
+   ]
+  }
+ ],
+ "11": [
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 7 · Chọn nghĩa của từ",
+   "cau": [
+    [
+     "跳舞",
+     "tiào wǔ",
+     [
+      "bơi",
+      "nhảy múa",
+      "đá"
+     ],
+     "B",
+     "跳舞: nhảy múa"
+    ],
+    [
+     "爱好",
+     "ài hào",
+     [
+      "sở thích",
+      "thể thao",
+      "quả bóng"
+     ],
+     "A",
+     "爱好: sở thích"
+    ],
+    [
+     "有意思",
+     "yǒu yì si",
+     [
+      "chán",
+      "chậm",
+      "thú vị"
+     ],
+     "C",
+     "有意思: thú vị"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "SayMei bài 7 · Chọn từ điền (thừa một từ)",
+   "nhom": [
+    {
+     "tu": [
+      [
+       "踢",
+       "tī"
+      ],
+      [
+       "画",
+       "huà"
+      ],
+      [
+       "游泳",
+       "yóu yǒng"
+      ],
+      [
+       "经常",
+       "jīng cháng"
+      ]
+     ],
+     "cau": [
+      [
+       "星期六我和朋友去___足球。",
+       "xīng qī liù wǒ hé péng you qù _ zú qiú",
+       "踢",
+       "Thứ Bảy tôi đi đá bóng với bạn."
+      ],
+      [
+       "陈小雨很会___猫和狗。",
+       "chén xiǎo yǔ hěn huì _ māo hé gǒu",
+       "画",
+       "Trần Tiểu Vũ vẽ chó mèo rất giỏi."
+      ],
+      [
+       "今天很热，我想去___。",
+       "jīn tiān hěn rè wǒ xiǎng qù _",
+       "游泳",
+       "Hôm nay nóng quá, tôi muốn đi bơi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 7 · Chọn pinyin đúng",
+   "anPinyin": true,
+   "cau": [
+    [
+     "运动",
+     "yùn dòng",
+     [
+      "yùndòng",
+      "yǔndōng"
+     ],
+     "A",
+     "运动 yùndòng: thể thao, vận động"
+    ],
+    [
+     "慢",
+     "màn",
+     [
+      "mán",
+      "màn"
+     ],
+     "B",
+     "慢 màn: chậm"
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 7 · Chọn câu đúng (động từ + 得 + tính từ)",
+   "cau": [
+    [
+     "哪个句子对？",
+     "nǎ ge jù zi duì",
+     [
+      [
+       "小雨画得很好。",
+       "xiǎo yǔ huà de hěn hǎo"
+      ],
+      [
+       "小雨画很好得。",
+       "xiǎo yǔ huà hěn hǎo de"
+      ]
+     ],
+     "A",
+     "Tiểu Vũ vẽ rất đẹp."
+    ],
+    [
+     "哪个句子对？",
+     "nǎ ge jù zi duì",
+     [
+      [
+       "我不游得快。",
+       "wǒ bù yóu de kuài"
+      ],
+      [
+       "我游得不快。",
+       "wǒ yóu de bù kuài"
+      ]
+     ],
+     "B",
+     "Tôi bơi không nhanh. (phủ định đặt 不 trước tính từ)"
+    ],
+    [
+     "哪个句子对？",
+     "nǎ ge jù zi duì",
+     [
+      [
+       "林浩足球踢得很好。",
+       "lín hào zú qiú tī de hěn hǎo"
+      ],
+      [
+       "林浩踢得足球很好。",
+       "lín hào tī de zú qiú hěn hǎo"
+      ]
+     ],
+     "A",
+     "Lâm Hạo đá bóng rất giỏi. (tân ngữ đưa lên trước động từ)"
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 7 · Sắp xếp: 有时, 一起, 最 đứng sau người, trước động từ",
+   "cau": [
+    [
+     "有时 / 他 / 篮球 / 打",
+     "yǒu shí tā lán qiú dǎ",
+     "他有时打篮球。",
+     "tā yǒu shí dǎ lán qiú",
+     "Thỉnh thoảng anh ấy chơi bóng rổ."
+    ],
+    [
+     "一起 / 我们 / 跳舞 / 每天",
+     "yī qǐ wǒ men tiào wǔ měi tiān",
+     "我们每天一起跳舞。",
+     "wǒ men měi tiān yī qǐ tiào wǔ",
+     "Ngày nào chúng tôi cũng nhảy cùng nhau."
+    ],
+    [
+     "最 / 喜欢 / 小雨 / 游泳",
+     "zuì xǐ huan xiǎo yǔ yóu yǒng",
+     "小雨最喜欢游泳。",
+     "xiǎo yǔ zuì xǐ huan yóu yǒng",
+     "Tiểu Vũ thích bơi nhất."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 7 · Sửa câu sai",
+   "cau": [
+    [
+     "他说汉语得很好。",
+     "tā shuō Hàn yǔ de hěn hǎo",
+     "他汉语说得很好。",
+     "tā Hàn yǔ shuō de hěn hǎo",
+     "Anh ấy nói tiếng Trung rất giỏi. (hoặc 他说汉语说得很好。)"
+    ],
+    [
+     "我们踢足球一起。",
+     "wǒ men tī zú qiú yī qǐ",
+     "我们一起踢足球。",
+     "wǒ men yī qǐ tī zú qiú",
+     "Chúng tôi cùng đá bóng. (一起 đứng trước động từ)"
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 7 · Đọc hiểu: Thứ Bảy ở bể bơi",
+   "doan": [
+    [
+     "星期六，林浩和陈小雨一起去游泳。",
+     "xīng qī liù lín hào hé Chén xiǎo yǔ yī qǐ qù yóu yǒng",
+     "Thứ Bảy, Lâm Hạo và Trần Tiểu Vũ cùng đi bơi."
+    ],
+    [
+     "林浩游得很快，小雨游得有点儿慢。",
+     "lín hào yóu de hěn kuài xiǎo yǔ yóu de yǒu diǎnr _ màn",
+     "Lâm Hạo bơi rất nhanh, Tiểu Vũ bơi hơi chậm."
+    ],
+    [
+     "小雨说：“我最喜欢跳舞，游泳有时没意思。”",
+     "xiǎo yǔ shuō wǒ zuì xǐ huan tiào wǔ yóu yǒng yǒu shí méi yì si",
+     "Tiểu Vũ nói: \"Mình thích nhảy nhất, bơi đôi khi chán lắm.\""
+    ],
+    [
+     "下午，他们去打篮球。小雨打得很好。",
+     "xià wǔ tā men qù dǎ lán qiú xiǎo yǔ dǎ de hěn hǎo",
+     "Buổi chiều, họ đi chơi bóng rổ. Tiểu Vũ chơi rất giỏi."
+    ],
+    [
+     "林浩说：“你打得比我好！”",
+     "lín hào shuō nǐ dǎ de bǐ wǒ hǎo",
+     "Lâm Hạo nói: \"Cậu chơi giỏi hơn mình!\""
+    ]
+   ],
+   "cau": [
+    [
+     "谁游得快？",
+     "shuí yóu de kuài",
+     [
+      [
+       "林浩",
+       "lín hào"
+      ],
+      [
+       "陈小雨",
+       "chén xiǎo yǔ"
+      ],
+      [
+       "美琳",
+       "měi lín"
+      ]
+     ],
+     "A",
+     "Ai bơi nhanh? — Lâm Hạo."
+    ],
+    [
+     "小雨最喜欢什么？",
+     "xiǎo yǔ zuì xǐ huan shén me",
+     [
+      [
+       "游泳",
+       "yóu yǒng"
+      ],
+      [
+       "跳舞",
+       "tiào wǔ"
+      ],
+      [
+       "跑步",
+       "pǎo bù"
+      ]
+     ],
+     "B",
+     "Tiểu Vũ thích gì nhất? — Nhảy múa."
+    ],
+    [
+     "下午他们做什么？",
+     "xià wǔ tā men zuò shén me",
+     [
+      [
+       "踢足球",
+       "tī zú qiú"
+      ],
+      [
+       "打篮球",
+       "dǎ lán qiú"
+      ],
+      [
+       "去跑步",
+       "qù pǎo bù"
+      ]
+     ],
+     "B",
+     "Buổi chiều họ làm gì? — Chơi bóng rổ."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 7 · Đặt câu: động từ + 得 + 很 + tính từ",
+   "cau": [
+    [
+     "我妈妈 / 画 / 好",
+     "wǒ mā ma huà hǎo",
+     "我妈妈画得很好。",
+     "wǒ mā ma huà de hěn hǎo",
+     "Mẹ tôi vẽ rất đẹp."
+    ],
+    [
+     "林浩 / 说 / 慢",
+     "lín hào shuō màn",
+     "林浩说得很慢。",
+     "lín hào shuō de hěn màn",
+     "Lâm Hạo nói rất chậm."
+    ]
+   ]
+  }
+ ],
+ "12": [
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 4 · Chọn nghĩa của từ",
+   "cau": [
+    [
+     "公交车",
+     "gōng jiāo chē",
+     [
+      "tàu hoả",
+      "xe buýt",
+      "máy bay"
+     ],
+     "B",
+     "公交车: xe buýt"
+    ],
+    [
+     "旁边",
+     "páng biān",
+     [
+      "bên cạnh",
+      "phía sau",
+      "phía trước"
+     ],
+     "A",
+     "旁边: bên cạnh"
+    ],
+    [
+     "门口",
+     "mén kǒu",
+     [
+      "cửa, cổng",
+      "con đường",
+      "bến xe"
+     ],
+     "A",
+     "门口: cửa, cổng"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "SayMei bài 4 · Chọn từ trái nghĩa (thừa một từ)",
+   "nhom": [
+    {
+     "tu": [
+      [
+       "远",
+       "yuǎn"
+      ],
+      [
+       "右边",
+       "yòu bian"
+      ],
+      [
+       "后面",
+       "hòu miàn"
+      ],
+      [
+       "走路",
+       "zǒu lù"
+      ]
+     ],
+     "cau": [
+      [
+       "近 ↔ ___",
+       "jìn _",
+       "远",
+       "gần ↔ xa"
+      ],
+      [
+       "左边 ↔ ___",
+       "zuǒ bian _",
+       "右边",
+       "bên trái ↔ bên phải"
+      ],
+      [
+       "前面 ↔ ___",
+       "qián miàn _",
+       "后面",
+       "phía trước ↔ phía sau"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 4 · Chọn pinyin đúng",
+   "anPinyin": true,
+   "cau": [
+    [
+     "打车",
+     "dǎ chē",
+     [
+      "dǎchē",
+      "dàchē",
+      "dǎché"
+     ],
+     "A",
+     "打车 dǎchē: đi taxi"
+    ],
+    [
+     "车站",
+     "chē zhàn",
+     [
+      "chēzhàn",
+      "chēzhǎn",
+      "cèzhàn"
+     ],
+     "A",
+     "车站 chēzhàn: bến xe"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "SayMei bài 4 · Điền 离 hoặc 从",
+   "nhom": [
+    {
+     "tu": [
+      [
+       "离",
+       "lí"
+      ],
+      [
+       "从",
+       "cóng"
+      ]
+     ],
+     "cau": [
+      [
+       "车站___这儿不太远。",
+       "chē zhàn _ zhèr _ bù tài yuǎn",
+       "离",
+       "Bến xe cách đây không xa lắm."
+      ],
+      [
+       "你___哪儿来？",
+       "nǐ _ nǎr _ lái",
+       "从",
+       "Bạn từ đâu đến?"
+      ],
+      [
+       "饭馆___商场很近。",
+       "fàn guǎn _ shāng chǎng hěn jìn",
+       "离",
+       "Quán ăn rất gần trung tâm thương mại."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 4 · Chỉ đường: 从 + nơi + 往 + hướng + 走",
+   "cau": [
+    [
+     "车站 / 前",
+     "chē zhàn qián",
+     "从车站往前走。",
+     "cóng chē zhàn wǎng qián zǒu",
+     "Từ bến xe đi thẳng về phía trước."
+    ],
+    [
+     "这儿 / 右",
+     "zhèr _ yòu",
+     "从这儿往右走。",
+     "cóng zhèr _ wǎng yòu zǒu",
+     "Từ đây rẽ phải."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 4 · Sửa câu sai",
+   "cau": [
+    [
+     "洗手间在左边饭馆。",
+     "xǐ shǒu jiān zài zuǒ bian fàn guǎn",
+     "洗手间在饭馆左边。",
+     "xǐ shǒu jiān zài fàn guǎn zuǒ bian",
+     "Nhà vệ sinh ở bên trái quán ăn. (nơi chốn đứng trước từ chỉ phương hướng)"
+    ],
+    [
+     "往右从门口走。",
+     "wǎng yòu cóng mén kǒu zǒu",
+     "从门口往右走。",
+     "cóng mén kǒu wǎng yòu zǒu",
+     "Từ cửa rẽ phải. (从 đứng trước 往)"
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 4 · Đọc hiểu: Cô Mỹ Lâm chỉ đường",
+   "doan": [
+    [
+     "小雨想去书店买书。",
+     "xiǎo yǔ xiǎng qù shū diàn mǎi shū",
+     "Tiểu Vũ muốn đến hiệu sách mua sách."
+    ],
+    [
+     "美琳老师说：“书店离学校不远，可以走路去。”",
+     "měi lín lǎo shī shuō shū diàn lí xué xiào bù yuǎn kě yǐ zǒu lù qù",
+     "Cô Mỹ Lâm nói: \"Hiệu sách cách trường không xa, có thể đi bộ.\""
+    ],
+    [
+     "“从学校门口往右走，到车站再往左走。书店在一家饭馆旁边。”",
+     "cóng xué xiào mén kǒu wǎng yòu zǒu dào chē zhàn zài wǎng zuǒ zǒu shū diàn zài yī jiā fàn guǎn páng biān",
+     "\"Từ cổng trường rẽ phải, đến bến xe thì rẽ trái. Hiệu sách ở cạnh một quán ăn.\""
+    ],
+    [
+     "小雨走了十五分钟，路上还买了一个奶茶。",
+     "xiǎo yǔ zǒu le shí wǔ fēn zhōng lù shang hái mǎi le yī ge nǎi chá",
+     "Tiểu Vũ đi mười lăm phút, trên đường còn mua một cốc trà sữa."
+    ]
+   ],
+   "cau": [
+    [
+     "书店离学校远吗？",
+     "shū diàn lí xué xiào yuǎn ma",
+     [
+      [
+       "很远",
+       "hěn yuǎn"
+      ],
+      [
+       "不远",
+       "bù yuǎn"
+      ],
+      [
+       "要打车",
+       "yào dǎ chē"
+      ]
+     ],
+     "B",
+     "Hiệu sách có xa trường không? — Không xa."
+    ],
+    [
+     "从学校门口往哪儿走？",
+     "cóng xué xiào mén kǒu wǎng nǎr _ zǒu",
+     [
+      [
+       "往右",
+       "wǎng yòu"
+      ],
+      [
+       "往左",
+       "wǎng zuǒ"
+      ],
+      [
+       "往前",
+       "wǎng qián"
+      ]
+     ],
+     "A",
+     "Từ cổng trường đi hướng nào? — Rẽ phải."
+    ],
+    [
+     "书店在哪儿？",
+     "shū diàn zài nǎr _",
+     [
+      [
+       "车站后面",
+       "chē zhàn hòu miàn"
+      ],
+      [
+       "学校里",
+       "xué xiào li"
+      ],
+      [
+       "饭馆旁边",
+       "fàn guǎn páng biān"
+      ]
+     ],
+     "C",
+     "Hiệu sách ở đâu? — Cạnh quán ăn."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 4 · Dùng 离 đặt câu",
+   "cau": [
+    [
+     "公司 / 地铁站 / 不远",
+     "gōng sī dì tiě zhàn bù yuǎn",
+     "公司离地铁站不远。",
+     "gōng sī lí dì tiě zhàn bù yuǎn",
+     "Công ty cách ga tàu điện ngầm không xa."
+    ],
+    [
+     "你家 / 学校 / 远 / 吗",
+     "nǐ jiā xué xiào yuǎn ma",
+     "你家离学校远吗？",
+     "nǐ jiā lí xué xiào yuǎn ma",
+     "Nhà bạn có xa trường không?"
+    ],
+    [
+     "医院 / 这儿 / 很近",
+     "yī yuàn zhèr _ hěn jìn",
+     "医院离这儿很近。",
+     "yī yuàn lí zhèr _ hěn jìn",
+     "Bệnh viện rất gần đây."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 11 · Chọn nghĩa của từ",
+   "cau": [
+    [
+     "阴",
+     "yīn",
+     [
+      "nóng",
+      "âm u, nhiều mây",
+      "quang đãng"
+     ],
+     "B",
+     "阴: âm u"
+    ],
+    [
+     "鸟",
+     "niǎo",
+     [
+      "mèo",
+      "chó",
+      "chim"
+     ],
+     "C",
+     "鸟: chim"
+    ],
+    [
+     "这样",
+     "zhè yàng",
+     [
+      "như thế này",
+      "như thế kia",
+      "nhiều như vậy"
+     ],
+     "A",
+     "这样: như thế này"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "SayMei bài 11 · Chọn từ điền (thừa một từ)",
+   "nhom": [
+    {
+     "tu": [
+      [
+       "这么",
+       "zhè me"
+      ],
+      [
+       "这样",
+       "zhè yàng"
+      ],
+      [
+       "正在",
+       "zhèng zài"
+      ],
+      [
+       "阴",
+       "yīn"
+      ]
+     ],
+     "cau": [
+      [
+       "你看，林浩___跑步呢。",
+       "nǐ kàn lín hào _ pǎo bù ne",
+       "正在",
+       "Bạn xem, Lâm Hạo đang chạy bộ kìa."
+      ],
+      [
+       "今天怎么___热！",
+       "jīn tiān zěn me _ rè",
+       "这么",
+       "Sao hôm nay nóng thế!"
+      ],
+      [
+       "我觉得___不好，我们再想想吧。",
+       "wǒ jué de _ bù hǎo wǒ men zài xiǎng xiang ba",
+       "这样",
+       "Tôi thấy như vậy không ổn, chúng ta nghĩ thêm đã."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 11 · Chọn pinyin đúng",
+   "anPinyin": true,
+   "cau": [
+    [
+     "那么",
+     "nà me",
+     [
+      "nàme",
+      "nāme"
+     ],
+     "A",
+     "那么 nàme: như thế, đến thế"
+    ],
+    [
+     "这样",
+     "zhè yàng",
+     [
+      "zhéyáng",
+      "zhèyàng"
+     ],
+     "B",
+     "这样 zhèyàng: như thế này"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "SayMei bài 11 · Điền 正在 (đang diễn ra) hoặc 着 (trạng thái kéo dài)",
+   "nhom": [
+    {
+     "tu": [
+      [
+       "正在",
+       "zhèng zài"
+      ],
+      [
+       "着",
+       "zhe"
+      ]
+     ],
+     "cau": [
+      [
+       "别说话了，林浩___看书呢。",
+       "bié shuo huà le lín hào _ kàn shū ne",
+       "正在",
+       "Đừng nói chuyện nữa, Lâm Hạo đang đọc sách."
+      ],
+      [
+       "她在门口站___，等我们。",
+       "tā zài mén kǒu zhàn _ děng wǒ men",
+       "着",
+       "Cô ấy đứng ở cửa đợi chúng ta."
+      ],
+      [
+       "我给他打电话的时候，他___吃饭。",
+       "wǒ gěi tā dǎ diàn huà de shí hou tā _ chī fàn",
+       "正在",
+       "Lúc tôi gọi điện, anh ấy đang ăn cơm."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 11 · So sánh: A 没有 B 那么 + tính từ",
+   "cau": [
+    [
+     "我的房间 / 你的房间 / 大",
+     "wǒ de fáng jiān nǐ de fáng jiān dà",
+     "我的房间没有你的房间那么大。",
+     "wǒ de fáng jiān méi yǒu nǐ de fáng jiān nà me dà",
+     "Phòng tôi không rộng bằng phòng bạn."
+    ],
+    [
+     "这家酒店 / 那家酒店 / 贵",
+     "zhè jiā jiǔ diàn nà jiā jiǔ diàn guì",
+     "这家酒店没有那家酒店那么贵。",
+     "zhè jiā jiǔ diàn méi yǒu nà jiā jiǔ diàn nà me guì",
+     "Khách sạn này không đắt bằng khách sạn kia."
+    ],
+    [
+     "上海 / 北京 / 冷（hỏi bằng 有……吗）",
+     "Shàng hǎi Běi jīng lěng yǒu _ ma",
+     "上海有北京那么冷吗？",
+     "Shàng hǎi yǒu Běi jīng nà me lěng ma",
+     "Thượng Hải có lạnh bằng Bắc Kinh không?"
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 11 · Sửa câu sai",
+   "cau": [
+    [
+     "这个月不比上个月那么忙。",
+     "zhè ge yuè bù bǐ shàng ge yuè nà me máng",
+     "这个月没有上个月那么忙。",
+     "zhè ge yuè méi yǒu shàng ge yuè nà me máng",
+     "Tháng này không bận bằng tháng trước."
+    ],
+    [
+     "他们正在跳舞着。",
+     "tā men zhèng zài tiào wǔ zhe",
+     "他们正在跳舞呢。",
+     "tā men zhèng zài tiào wǔ ne",
+     "Họ đang nhảy. (正在 đi với 呢, không đi với 着)"
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 11 · Đọc hiểu: Mưa ở hiệu sách",
+   "doan": [
+    [
+     "下午四点，外面正在下雨呢。",
+     "xià wǔ sì diǎn wài miàn zhèng zài xià yǔ ne",
+     "Bốn giờ chiều, bên ngoài đang mưa."
+    ],
+    [
+     "林浩在书店门口站着，等雨小一点儿。",
+     "lín hào zài shū diàn mén kǒu zhàn zhe děng yǔ xiǎo yī diǎnr _",
+     "Lâm Hạo đứng ở cửa hiệu sách, đợi mưa nhỏ bớt."
+    ],
+    [
+     "书店里有很多人正在看书。",
+     "shū diàn li yǒu hěn duō rén zhèng zài kàn shū",
+     "Trong hiệu sách có nhiều người đang đọc sách."
+    ],
+    [
+     "陈小雨打电话说：“我这儿是晴天！没有你那儿那么冷。”",
+     "chén xiǎo yǔ dǎ diàn huà shuō wǒ zhèr _ shì qíng tiān méi yǒu nǐ nàr _ nà me lěng",
+     "Trần Tiểu Vũ gọi điện nói: \"Chỗ mình trời nắng! Không lạnh bằng chỗ cậu.\""
+    ],
+    [
+     "林浩说：“那我也去你那儿吧！”",
+     "lín hào shuō nà wǒ yě qù nǐ nàr _ ba",
+     "Lâm Hạo nói: \"Vậy mình cũng sang chỗ cậu!\""
+    ]
+   ],
+   "cau": [
+    [
+     "林浩在哪儿？",
+     "lín hào zài nǎr _",
+     [
+      [
+       "书店门口",
+       "shū diàn mén kǒu"
+      ],
+      [
+       "教室里",
+       "jiào shì li"
+      ],
+      [
+       "小雨家",
+       "xiǎo yǔ jiā"
+      ]
+     ],
+     "A",
+     "Lâm Hạo ở đâu? — Ở cửa hiệu sách."
+    ],
+    [
+     "书店里的人正在做什么？",
+     "shū diàn li de rén zhèng zài zuò shén me",
+     [
+      [
+       "喝茶",
+       "hē chá"
+      ],
+      [
+       "看书",
+       "kàn shū"
+      ],
+      [
+       "打电话",
+       "dǎ diàn huà"
+      ]
+     ],
+     "B",
+     "Người trong hiệu sách đang làm gì? — Đọc sách."
+    ],
+    [
+     "小雨那儿天气怎么样？",
+     "xiǎo yǔ nàr _ tiān qì zěn me yàng",
+     [
+      [
+       "下雨",
+       "xià yǔ"
+      ],
+      [
+       "阴天",
+       "yīn tiān"
+      ],
+      [
+       "晴天",
+       "qíng tiān"
+      ]
+     ],
+     "C",
+     "Chỗ Tiểu Vũ thời tiết thế nào? — Trời nắng."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 11 · Tả cảnh bằng 正在……呢 (đang làm) hoặc 着 (trạng thái)",
+   "cau": [
+    [
+     "小雨 / 洗衣服（đang làm）",
+     "xiǎo yǔ xǐ yī fu",
+     "小雨正在洗衣服呢。",
+     "xiǎo yǔ zhèng zài xǐ yī fu ne",
+     "Tiểu Vũ đang giặt quần áo."
+    ],
+    [
+     "门 / 开（trạng thái）",
+     "mén kāi",
+     "门开着。",
+     "mén kāi zhe",
+     "Cửa đang mở."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei · Ôn tập A (bài 1–4) · Chọn câu trả lời phù hợp",
+   "cau": [
+    [
+     "你喝红茶还是咖啡？",
+     "nǐ hē hóng chá hái shi kā fēi",
+     [
+      [
+       "我喝咖啡。",
+       "wǒ hē kā fēi"
+      ],
+      [
+       "是的。",
+       "shì de"
+      ],
+      [
+       "我吃完了。",
+       "wǒ chī wán le"
+      ]
+     ],
+     "A",
+     "Bạn uống hồng trà hay cà phê? — Tôi uống cà phê."
+    ],
+    [
+     "地铁站离这儿远吗？",
+     "dì tiě zhàn lí zhèr _ yuǎn ma",
+     [
+      [
+       "往右走。",
+       "wǎng yòu zǒu"
+      ],
+      [
+       "不远，走路五分钟。",
+       "bù yuǎn zǒu lù wǔ fēn zhōng"
+      ],
+      [
+       "红色的。",
+       "hóng sè de"
+      ]
+     ],
+     "B",
+     "Ga tàu điện ngầm có xa đây không? — Không xa, đi bộ năm phút."
+    ],
+    [
+     "这位是谁？",
+     "zhè wèi shì shéi",
+     [
+      [
+       "是我丈夫。",
+       "shì wǒ zhàng fu"
+      ],
+      [
+       "是红色的。",
+       "shì hóng sè de"
+      ],
+      [
+       "是在大学。",
+       "shì zài dà xué"
+      ]
+     ],
+     "A",
+     "Vị này là ai? — Là chồng tôi."
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "SayMei · Ôn tập A · Chọn từ điền (thừa một từ)",
+   "nhom": [
+    {
+     "tu": [
+      [
+       "比",
+       "bǐ"
+      ],
+      [
+       "离",
+       "lí"
+      ],
+      [
+       "完",
+       "wán"
+      ],
+      [
+       "条",
+       "tiáo"
+      ]
+     ],
+     "cau": [
+      [
+       "我买了一___黑色的裤子。",
+       "wǒ mǎi le yī _ hēi sè de kù zi",
+       "条",
+       "Tôi mua một cái quần đen."
+      ],
+      [
+       "这个饭馆___我家很近。",
+       "zhè ge fàn guǎn _ wǒ jiā hěn jìn",
+       "离",
+       "Quán ăn này rất gần nhà tôi."
+      ],
+      [
+       "小雨___林浩小两岁。",
+       "xiǎo yǔ _ lín hào xiǎo liǎng suì",
+       "比",
+       "Tiểu Vũ nhỏ hơn Lâm Hạo hai tuổi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei · Ôn tập A · Đọc đoạn ngắn rồi trả lời",
+   "cau": [
+    [
+     "林浩今天没坐地铁，他是打车来的。他家离公司很远。林浩今天是怎么来的？",
+     "lín hào jīn tiān méi zuò dì tiě tā shì dǎ chē lái de tā jiā lí gōng sī hěn yuǎn lín hào jīn tiān shì zěn me lái de",
+     [
+      [
+       "坐地铁",
+       "zuò dì tiě"
+      ],
+      [
+       "打车",
+       "dǎ chē"
+      ],
+      [
+       "走路",
+       "zǒu lù"
+      ]
+     ],
+     "B",
+     "Hôm nay Lâm Hạo không đi tàu điện ngầm, cậu đi taxi. Nhà cậu xa công ty. — Đi taxi."
+    ],
+    [
+     "我有两个书包，红色的比黑色的大一点儿。我喜欢红色的。哪个书包大？",
+     "wǒ yǒu liǎng ge shū bāo hóng sè de bǐ hēi sè de dà yī diǎnr _ wǒ xǐ huan hóng sè de nǎ ge shū bāo dà",
+     [
+      [
+       "红色的",
+       "hóng sè de"
+      ],
+      [
+       "黑色的",
+       "hēi sè de"
+      ],
+      [
+       "白色的",
+       "bái sè de"
+      ]
+     ],
+     "A",
+     "Tôi có hai cái cặp, cái đỏ to hơn cái đen một chút. Tôi thích cái đỏ. — Cái màu đỏ."
+    ]
+   ]
+  }
+ ],
+ "13": [
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 10 · Chọn nghĩa của từ",
+   "cau": [
+    [
+     "舒服",
+     "shū fu",
+     [
+      "dễ chịu, khoẻ",
+      "mệt",
+      "đau"
+     ],
+     "A",
+     "舒服: dễ chịu"
+    ],
+    [
+     "药店",
+     "yào diàn",
+     [
+      "khách sạn",
+      "hiệu thuốc",
+      "bệnh viện"
+     ],
+     "B",
+     "药店: hiệu thuốc"
+    ],
+    [
+     "告诉",
+     "gào su",
+     [
+      "giúp",
+      "cười",
+      "nói cho biết"
+     ],
+     "C",
+     "告诉: nói cho biết"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "SayMei bài 10 · Chọn từ điền (thừa một từ)",
+   "nhom": [
+    {
+     "tu": [
+      [
+       "疼",
+       "téng"
+      ],
+      [
+       "累",
+       "lèi"
+      ],
+      [
+       "药",
+       "yào"
+      ],
+      [
+       "笑",
+       "xiào"
+      ]
+     ],
+     "cau": [
+      [
+       "我今天工作了十个小时，很___。",
+       "wǒ jīn tiān gōng zuò le shí ge xiǎo shí hěn _",
+       "累",
+       "Hôm nay tôi làm việc mười tiếng, mệt lắm."
+      ],
+      [
+       "他头___，不想吃饭。",
+       "tā tóu _ bù xiǎng chī fàn",
+       "疼",
+       "Anh ấy đau đầu, không muốn ăn."
+      ],
+      [
+       "医生说，这个___一天吃三次。",
+       "yī shēng shuō zhè ge _ yī tiān chī sān cì",
+       "药",
+       "Bác sĩ nói thuốc này ngày uống ba lần."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 10 · Chọn pinyin đúng",
+   "anPinyin": true,
+   "cau": [
+    [
+     "帮忙",
+     "bāng máng",
+     [
+      "bāngmáng",
+      "bàngmāng"
+     ],
+     "A",
+     "帮忙 bāngmáng: giúp đỡ"
+    ],
+    [
+     "别",
+     "bié",
+     [
+      "biē",
+      "bié"
+     ],
+     "B",
+     "别 bié: đừng"
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 10 · Khuyên nhẹ nhàng bằng 别 + động từ (+ 了)",
+   "cau": [
+    [
+     "你身体不舒服，还要去上班。",
+     "nǐ shēn tǐ bù shū fu hái yào qù shàng bān",
+     "别去上班了。",
+     "bié qù shàng bān le",
+     "Bạn không khỏe mà vẫn muốn đi làm. — Đừng đi làm nữa."
+    ],
+    [
+     "外面很冷，他想出去。",
+     "wài miàn hěn lěng tā xiǎng chū qù",
+     "别出去了。",
+     "bié chū qù le",
+     "Bên ngoài lạnh, anh ấy muốn ra ngoài. — Đừng ra ngoài nữa."
+    ],
+    [
+     "现在很晚了，你还在看手机。",
+     "xiàn zài hěn wǎn le nǐ hái zài kàn shǒu jī",
+     "别看手机了。",
+     "bié kàn shǒu jī le",
+     "Muộn rồi mà bạn vẫn xem điện thoại. — Đừng xem điện thoại nữa."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 10 · Sắp xếp: 让 / 叫 / 帮 / 告诉 + người + việc",
+   "cau": [
+    [
+     "妈妈 / 我 / 叫 / 回家吃饭",
+     "mā ma wǒ jiào huí jiā chī fàn",
+     "妈妈叫我回家吃饭。",
+     "mā ma jiào wǒ huí jiā chī fàn",
+     "Mẹ gọi tôi về nhà ăn cơm."
+    ],
+    [
+     "小雨 / 美琳老师 / 帮 / 开门",
+     "xiǎo yǔ měi lín lǎo shī bāng kāi mén",
+     "小雨帮美琳老师开门。",
+     "xiǎo yǔ bāng měi lín lǎo shī kāi mén",
+     "Tiểu Vũ mở cửa giúp cô Mỹ Lâm."
+    ],
+    [
+     "请 / 他 / 告诉 / 明天不上课",
+     "qǐng tā gào su míng tiān bù shàng kè",
+     "请告诉他明天不上课。",
+     "qǐng gào su tā míng tiān bù shàng kè",
+     "Làm ơn báo cho anh ấy mai không có tiết học."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 10 · Sửa câu sai",
+   "cau": [
+    [
+     "你能帮忙我吗？",
+     "nǐ néng bāng máng wǒ ma",
+     "你能帮我吗？",
+     "nǐ néng bāng wǒ ma",
+     "Bạn giúp tôi được không? (帮忙 không mang tân ngữ chỉ người)"
+    ],
+    [
+     "老师让写我名字。",
+     "lǎo shī ràng xiě wǒ míng zi",
+     "老师让我写名字。",
+     "lǎo shī ràng wǒ xiě míng zi",
+     "Thầy bảo tôi viết tên. (người đứng ngay sau 让)"
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 10 · Đọc hiểu: Sau trận bóng đá (对 = đúng, 不对 = sai)",
+   "doan": [
+    [
+     "林浩踢了三个小时足球，现在头很疼，身体也很累。",
+     "lín hào tī le sān ge xiǎo shí zú qiú xiàn zài tóu hěn téng shēn tǐ yě hěn lèi",
+     "Lâm Hạo đá bóng ba tiếng, giờ đau đầu, người cũng rất mệt."
+    ],
+    [
+     "美琳老师说：“别踢了，回家休息吧！”",
+     "měi lín lǎo shī shuō bié tī le huí jiā xiū xi ba",
+     "Cô Mỹ Lâm nói: \"Đừng đá nữa, về nhà nghỉ đi!\""
+    ],
+    [
+     "她让小雨帮林浩拿书包，还告诉他：“明天别来上课了。”",
+     "tā ràng xiǎo yǔ bāng lín hào ná shū bāo hái gào su tā míng tiān bié lái shàng kè le",
+     "Cô bảo Tiểu Vũ cầm cặp giúp Lâm Hạo, còn dặn cậu: \"Mai đừng đến lớp nữa.\""
+    ],
+    [
+     "林浩笑了：“谢谢老师！”",
+     "lín hào xiào le xiè xie lǎo shī",
+     "Lâm Hạo cười: \"Em cảm ơn cô!\""
+    ]
+   ],
+   "cau": [
+    [
+     "林浩打了三个小时篮球。",
+     "lín hào dǎ le sān ge xiǎo shí lán qiú",
+     [
+      [
+       "对",
+       "duì"
+      ],
+      [
+       "不对",
+       "bù duì"
+      ]
+     ],
+     "B",
+     "Lâm Hạo chơi bóng rổ ba tiếng. — Sai (cậu đá bóng)."
+    ],
+    [
+     "林浩身体很累。",
+     "lín hào shēn tǐ hěn lèi",
+     [
+      [
+       "对",
+       "duì"
+      ],
+      [
+       "不对",
+       "bù duì"
+      ]
+     ],
+     "A",
+     "Lâm Hạo rất mệt. — Đúng."
+    ],
+    [
+     "美琳老师让林浩明天来上课。",
+     "měi lín lǎo shī ràng lín hào míng tiān lái shàng kè",
+     [
+      [
+       "对",
+       "duì"
+      ],
+      [
+       "不对",
+       "bù duì"
+      ]
+     ],
+     "B",
+     "Cô Mỹ Lâm bảo Lâm Hạo mai đến lớp. — Sai."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 10 · Thuật lại lời nói bằng từ trong ngoặc",
+   "cau": [
+    [
+     "妈妈：“早一点儿睡觉。”（叫）",
+     "mā ma zǎo yī diǎnr _ shuì jiào jiào",
+     "妈妈叫我早一点儿睡觉。",
+     "mā ma jiào wǒ zǎo yī diǎnr _ shuì jiào",
+     "Mẹ bảo tôi đi ngủ sớm một chút."
+    ],
+    [
+     "老师：“明天考试。”（告诉）",
+     "lǎo shī míng tiān kǎo shì gào su",
+     "老师告诉我们明天考试。",
+     "lǎo shī gào su wǒ men míng tiān kǎo shì",
+     "Thầy báo với chúng tôi mai thi."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 12 · Chọn nghĩa của từ",
+   "cau": [
+    [
+     "事情",
+     "shì qing",
+     [
+      "việc, chuyện",
+      "lý do",
+      "câu chuyện"
+     ],
+     "A",
+     "事情: việc, chuyện"
+    ],
+    [
+     "上网",
+     "shàng wǎng",
+     [
+      "lên lớp",
+      "lên mạng",
+      "lên tầng"
+     ],
+     "B",
+     "上网: lên mạng"
+    ],
+    [
+     "不错",
+     "bù cuò",
+     [
+      "sai",
+      "không đúng",
+      "khá tốt"
+     ],
+     "C",
+     "不错: khá tốt, không tồi"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "SayMei bài 12 · Chọn từ điền (thừa một từ)",
+   "nhom": [
+    {
+     "tu": [
+      [
+       "跟",
+       "gēn"
+      ],
+      [
+       "每",
+       "měi"
+      ],
+      [
+       "网上",
+       "wǎng shang"
+      ],
+      [
+       "事情",
+       "shì qing"
+      ]
+     ],
+     "cau": [
+      [
+       "我___个星期六都去游泳。",
+       "wǒ _ ge xīng qī liù dōu qù yóu yǒng",
+       "每",
+       "Thứ Bảy nào tôi cũng đi bơi."
+      ],
+      [
+       "我想___你一起去书店。",
+       "wǒ xiǎng _ nǐ yī qǐ qù shū diàn",
+       "跟",
+       "Tôi muốn cùng bạn đi hiệu sách."
+      ],
+      [
+       "___有很多中文书，你可以在家看。",
+       "_ yǒu hěn duō Zhōng wén shū nǐ kě yǐ zài jiā kàn",
+       "网上",
+       "Trên mạng có nhiều sách tiếng Trung, bạn có thể đọc ở nhà."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 12 · Chọn pinyin đúng",
+   "anPinyin": true,
+   "cau": [
+    [
+     "虽然",
+     "suī rán",
+     [
+      "suīrán",
+      "suírǎn"
+     ],
+     "A",
+     "虽然 suīrán: tuy"
+    ],
+    [
+     "所以",
+     "suǒ yǐ",
+     [
+      "suóyī",
+      "suǒyǐ"
+     ],
+     "B",
+     "所以 suǒyǐ: cho nên"
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 12 · Điền cặp 因为……所以…… (lý do) hoặc 虽然……但是…… (tương phản)",
+   "cau": [
+    [
+     "___他很累，___他还在工作。",
+     "_ tā hěn lèi _ tā hái zài gōng zuò",
+     "虽然他很累，但是他还在工作。",
+     "suī rán tā hěn lèi dàn shì tā hái zài gōng zuò",
+     "Tuy anh ấy rất mệt, nhưng vẫn đang làm việc."
+    ],
+    [
+     "___明天考试，___我今天不上网了。",
+     "_ míng tiān kǎo shì _ wǒ jīn tiān bù shàng wǎng le",
+     "因为明天考试，所以我今天不上网了。",
+     "yīn wèi míng tiān kǎo shì suǒ yǐ wǒ jīn tiān bù shàng wǎng le",
+     "Vì mai thi nên hôm nay tôi không lên mạng."
+    ],
+    [
+     "___汉字很多，___我很喜欢写。",
+     "_ Hàn zì hěn duō _ wǒ hěn xǐ huan xiě",
+     "虽然汉字很多，但是我很喜欢写。",
+     "suī rán Hàn zì hěn duō dàn shì wǒ hěn xǐ huan xiě",
+     "Tuy chữ Hán rất nhiều, nhưng tôi rất thích viết."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 12 · Ghép hai việc bằng 一……就……",
+   "cau": [
+    [
+     "我到机场 / 给你打电话",
+     "wǒ dào jī chǎng gěi nǐ dǎ diàn huà",
+     "我一到机场就给你打电话。",
+     "wǒ yī dào jī chǎng jiù gěi nǐ dǎ diàn huà",
+     "Tôi vừa đến sân bay là gọi cho bạn ngay."
+    ],
+    [
+     "小雨下课 / 去游泳",
+     "xiǎo yǔ xià kè qù yóu yǒng",
+     "小雨一下课就去游泳。",
+     "xiǎo yǔ yī xià kè jiù qù yóu yǒng",
+     "Tiểu Vũ vừa tan học là đi bơi."
+    ],
+    [
+     "我起床 / 喝水",
+     "wǒ qǐ chuáng hē shuǐ",
+     "我一起床就喝水。",
+     "wǒ yī qǐ chuáng jiù hē shuǐ",
+     "Tôi vừa dậy là uống nước."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 12 · Sửa câu sai (得 sau động từ, 地 trước động từ)",
+   "cau": [
+    [
+     "她说汉语说地很好。",
+     "tā shuō Hàn yǔ shuō de hěn hǎo",
+     "她说汉语说得很好。",
+     "tā shuō Hàn yǔ shuō de hěn hǎo",
+     "Cô ấy nói tiếng Trung rất giỏi."
+    ],
+    [
+     "他慢慢得走进来了。",
+     "tā màn màn de zǒu jìn lái le",
+     "他慢慢地走进来了。",
+     "tā màn màn de zǒu jìn lái le",
+     "Anh ấy chậm rãi bước vào."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 12 · Đọc hiểu: Sao không nghe máy? (对 = đúng, 不对 = sai)",
+   "doan": [
+    [
+     "昨天晚上，林浩给小雨打了三次电话，但是她没听见。",
+     "zuó tiān wǎn shang lín hào gěi xiǎo yǔ dǎ le sān cì diàn huà dàn shì tā méi tīng jiàn",
+     "Tối qua Lâm Hạo gọi cho Tiểu Vũ ba lần, nhưng cô không nghe thấy."
+    ],
+    [
+     "今天林浩问：“你为什么不回电话？”",
+     "jīn tiān lín hào wèn nǐ wèi shén me bù huí diàn huà",
+     "Hôm nay Lâm Hạo hỏi: \"Sao cậu không gọi lại?\""
+    ],
+    [
+     "小雨笑着说：“因为我一吃完饭就睡觉了，所以没听见。”",
+     "xiǎo yǔ xiào zhe shuō yīn wèi wǒ yī chī wán fàn jiù shuì jiào le suǒ yǐ méi tīng jiàn",
+     "Tiểu Vũ cười nói: \"Vì mình ăn xong là đi ngủ luôn nên không nghe thấy.\""
+    ],
+    [
+     "“虽然睡得很早，但是我今天还很累啊！”",
+     "suī rán shuì de hěn zǎo dàn shì wǒ jīn tiān hái hěn lèi a",
+     "\"Tuy ngủ rất sớm, nhưng hôm nay mình vẫn mệt lắm!\""
+    ]
+   ],
+   "cau": [
+    [
+     "林浩给小雨打了两次电话。",
+     "lín hào gěi xiǎo yǔ dǎ le liǎng cì diàn huà",
+     [
+      [
+       "对",
+       "duì"
+      ],
+      [
+       "不对",
+       "bù duì"
+      ]
+     ],
+     "B",
+     "Lâm Hạo gọi cho Tiểu Vũ hai lần. — Sai (ba lần)."
+    ],
+    [
+     "小雨吃完饭就睡觉了。",
+     "xiǎo yǔ chī wán fàn jiù shuì jiào le",
+     [
+      [
+       "对",
+       "duì"
+      ],
+      [
+       "不对",
+       "bù duì"
+      ]
+     ],
+     "A",
+     "Tiểu Vũ ăn xong là đi ngủ. — Đúng."
+    ],
+    [
+     "小雨今天不累。",
+     "xiǎo yǔ jīn tiān bù lèi",
+     [
+      [
+       "对",
+       "duì"
+      ],
+      [
+       "不对",
+       "bù duì"
+      ]
+     ],
+     "B",
+     "Hôm nay Tiểu Vũ không mệt. — Sai."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 12 · Trả lời bằng 因为……所以…… với lý do trong ngoặc",
+   "cau": [
+    [
+     "你为什么学汉语？（想去中国旅游）",
+     "nǐ wèi shén me xué Hàn yǔ xiǎng qù Zhōng guó lǚ yóu",
+     "因为我想去中国旅游，所以学汉语。",
+     "yīn wèi wǒ xiǎng qù Zhōng guó lǚ yóu suǒ yǐ xué Hàn yǔ",
+     "Vì tôi muốn đi du lịch Trung Quốc nên học tiếng Trung."
+    ],
+    [
+     "他为什么这么高兴？（考试考得很好）",
+     "tā wèi shén me zhè me gāo xìng kǎo shì kǎo de hěn hǎo",
+     "因为他考试考得很好，所以这么高兴。",
+     "yīn wèi tā kǎo shì kǎo de hěn hǎo suǒ yǐ zhè me gāo xìng",
+     "Vì anh ấy thi rất tốt nên vui thế."
+    ]
+   ]
+  }
+ ],
+ "14": [
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 5 · Chọn nghĩa của từ",
+   "cau": [
+    [
+     "楼",
+     "lóu",
+     [
+      "toà nhà, tầng",
+      "căn phòng",
+      "giường"
+     ],
+     "A",
+     "楼: toà nhà, tầng"
+    ],
+    [
+     "打开",
+     "dǎ kāi",
+     [
+      "rửa",
+      "mở ra",
+      "dọn nhà"
+     ],
+     "B",
+     "打开: mở ra"
+    ],
+    [
+     "外面",
+     "wài miàn",
+     [
+      "bên trong",
+      "bên ngoài",
+      "bên dưới"
+     ],
+     "B",
+     "外面: bên ngoài"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "SayMei bài 5 · Chọn từ điền (thừa một từ)",
+   "nhom": [
+    {
+     "tu": [
+      [
+       "间",
+       "jiān"
+      ],
+      [
+       "洗",
+       "xǐ"
+      ],
+      [
+       "动",
+       "dòng"
+      ],
+      [
+       "门",
+       "mén"
+      ]
+     ],
+     "cau": [
+      [
+       "这___房间是我的。",
+       "zhè _ fáng jiān shì wǒ de",
+       "间",
+       "Căn phòng này là của tôi."
+      ],
+      [
+       "我去___手，你等我一下。",
+       "wǒ qù _ shǒu nǐ děng wǒ yī xià",
+       "洗",
+       "Tôi đi rửa tay, bạn đợi tôi một chút."
+      ],
+      [
+       "小猫在睡觉，你不要___。",
+       "xiǎo māo zài shuì jiào nǐ bù yào _",
+       "动",
+       "Mèo con đang ngủ, bạn đừng động vào."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 5 · Chọn pinyin đúng",
+   "anPinyin": true,
+   "cau": [
+    [
+     "床",
+     "chuáng",
+     [
+      "chuáng",
+      "chuǎng",
+      "zhuáng"
+     ],
+     "A",
+     "床 chuáng: giường"
+    ],
+    [
+     "里面",
+     "lǐ miàn",
+     [
+      "lǐmiàn",
+      "lìmiàn",
+      "lǐmián"
+     ],
+     "A",
+     "里面 lǐmiàn: bên trong"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "SayMei bài 5 · Điền 着 hoặc 有 (nơi chốn + động từ + 着 + vật / nơi chốn + 有 + vật)",
+   "nhom": [
+    {
+     "tu": [
+      [
+       "着",
+       "zhe"
+      ],
+      [
+       "有",
+       "yǒu"
+      ]
+     ],
+     "cau": [
+      [
+       "楼下站___两位老师。",
+       "lóu xià zhàn _ liǎng wèi lǎo shī",
+       "着",
+       "Dưới nhà có hai thầy cô đang đứng."
+      ],
+      [
+       "外面___很多人。",
+       "wài miàn _ hěn duō rén",
+       "有",
+       "Bên ngoài có rất nhiều người."
+      ],
+      [
+       "本子上写___我的名字。",
+       "běn zi shang xiě _ wǒ de míng zi",
+       "着",
+       "Trên vở có viết tên tôi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 5 · Vật + 在 + nơi chốn + 上面 / 下面 / 里面 / 外面",
+   "cau": [
+    [
+     "小猫 / 床 / 上面",
+     "xiǎo māo chuáng shàng miàn",
+     "小猫在床上面。",
+     "xiǎo māo zài chuáng shang miàn",
+     "Mèo con ở trên giường."
+    ],
+    [
+     "林浩 / 门 / 外面",
+     "lín hào mén wài miàn",
+     "林浩在门外面。",
+     "lín hào zài mén wài miàn",
+     "Lâm Hạo ở ngoài cửa."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 5 · Sửa câu sai",
+   "cau": [
+    [
+     "我的笔在上面桌子。",
+     "wǒ de bǐ zài shàng miàn zhuō zi",
+     "我的笔在桌子上面。",
+     "wǒ de bǐ zài zhuō zi shang miàn",
+     "Bút của tôi ở trên bàn. (nơi chốn đứng trước 上面)"
+    ],
+    [
+     "椅子上坐一个小孩儿。",
+     "yǐ zi shang zuò yī ge xiǎo háir _",
+     "椅子上坐着一个小孩儿。",
+     "yǐ zi shang zuò zhe yī ge xiǎo háir _",
+     "Trên ghế có một đứa bé đang ngồi. (thiếu 着)"
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 5 · Đọc hiểu: Ngày Tiểu Vũ chuyển nhà",
+   "doan": [
+    [
+     "星期六，林浩去小雨的新家。",
+     "xīng qī liù lín hào qù xiǎo yǔ de xīn jiā",
+     "Thứ Bảy, Lâm Hạo đến nhà mới của Tiểu Vũ."
+    ],
+    [
+     "她家在八楼，门开着，外面站着几个小孩儿。",
+     "tā jiā zài bā lóu mén kāi zhe wài miàn zhàn zhe jǐ ge xiǎo háir _",
+     "Nhà cô ở tầng tám, cửa đang mở, bên ngoài có mấy đứa trẻ đứng."
+    ],
+    [
+     "房间里面有很多东西，床上有两个大包。",
+     "fáng jiān lǐ miàn yǒu hěn duō dōng xi chuáng shang yǒu liǎng ge dà bāo",
+     "Trong phòng có nhiều đồ, trên giường có hai cái túi to."
+    ],
+    [
+     "小雨打开一包红茶，说：“你坐，我去洗杯子。”",
+     "xiǎo yǔ dǎ kāi yī bāo hóng chá shuō nǐ zuò wǒ qù xǐ bēi zi",
+     "Tiểu Vũ mở một gói hồng trà, nói: \"Cậu ngồi đi, mình đi rửa cốc.\""
+    ]
+   ],
+   "cau": [
+    [
+     "小雨家在几楼？",
+     "xiǎo yǔ jiā zài jǐ lóu",
+     [
+      [
+       "六楼",
+       "liù lóu"
+      ],
+      [
+       "八楼",
+       "bā lóu"
+      ],
+      [
+       "十楼",
+       "shí lóu"
+      ]
+     ],
+     "B",
+     "Nhà Tiểu Vũ ở tầng mấy? — Tầng tám."
+    ],
+    [
+     "外面站着谁？",
+     "wài miàn zhàn zhe shéi",
+     [
+      [
+       "几个小孩儿",
+       "jǐ ge xiǎo háir _"
+      ],
+      [
+       "美琳老师",
+       "měi lín lǎo shī"
+      ],
+      [
+       "小雨的爷爷",
+       "xiǎo yǔ de yé ye"
+      ]
+     ],
+     "A",
+     "Bên ngoài ai đang đứng? — Mấy đứa trẻ."
+    ],
+    [
+     "小雨打开了什么？",
+     "xiǎo yǔ dǎ kāi le shén me",
+     [
+      [
+       "一个门",
+       "yī ge mén"
+      ],
+      [
+       "一包红茶",
+       "yī bāo hóng chá"
+      ],
+      [
+       "一个书包",
+       "yī ge shū bāo"
+      ]
+     ],
+     "B",
+     "Tiểu Vũ mở cái gì? — Một gói hồng trà."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 5 · Đặt câu: nơi chốn + động từ + 着 + người/vật",
+   "cau": [
+    [
+     "椅子上 / 坐 / 一个男孩儿",
+     "yǐ zi shang zuò yī ge nán háir _",
+     "椅子上坐着一个男孩儿。",
+     "yǐ zi shang zuò zhe yī ge nán háir _",
+     "Trên ghế có một cậu bé đang ngồi."
+    ],
+    [
+     "床上 / 睡 / 一只小猫",
+     "chuáng shang shuì yī zhī xiǎo māo",
+     "床上睡着一只小猫。",
+     "chuáng shang shuì zhe yī zhī xiǎo māo",
+     "Trên giường có một con mèo con đang ngủ."
+    ],
+    [
+     "车站旁边 / 站 / 很多人",
+     "chē zhàn páng biān zhàn hěn duō rén",
+     "车站旁边站着很多人。",
+     "chē zhàn páng biān zhàn zhe hěn duō rén",
+     "Cạnh bến xe có rất nhiều người đang đứng."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 6 · Chọn nghĩa của từ",
+   "cau": [
+    [
+     "出门",
+     "chū mén",
+     [
+      "ra khỏi nhà",
+      "đi vào",
+      "đi lên"
+     ],
+     "A",
+     "出门: ra khỏi nhà"
+    ],
+    [
+     "回去",
+     "huí qù",
+     [
+      "quay lại đây",
+      "quay về đó",
+      "qua đây"
+     ],
+     "B",
+     "回去: quay về (rời chỗ người nói)"
+    ],
+    [
+     "起来",
+     "qǐ lái",
+     [
+      "đi xuống",
+      "đứng dậy, thức dậy",
+      "đi vào"
+     ],
+     "B",
+     "起来: đứng dậy, thức dậy"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "SayMei bài 6 · Chọn từ điền (thừa một từ)",
+   "nhom": [
+    {
+     "tu": [
+      [
+       "进来",
+       "jìn lái"
+      ],
+      [
+       "下来",
+       "xià lái"
+      ],
+      [
+       "回来",
+       "huí lái"
+      ],
+      [
+       "出去",
+       "chū qù"
+      ]
+     ],
+     "cau": [
+      [
+       "外面下雨了，我们不___了。",
+       "wài miàn xià yǔ le wǒ men bù _ le",
+       "出去",
+       "Bên ngoài mưa rồi, chúng ta không ra ngoài nữa."
+      ],
+      [
+       "妈妈去上海了，下个星期___。",
+       "mā ma qù Shàng hǎi le xià ge xīng qī _",
+       "回来",
+       "Mẹ đi Thượng Hải rồi, tuần sau về."
+      ],
+      [
+       "林浩，你___一下，我在房间里。",
+       "lín hào nǐ _ yī xià wǒ zài fáng jiān li",
+       "进来",
+       "Lâm Hạo, vào đây một chút, mình ở trong phòng."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 6 · Chọn pinyin đúng",
+   "anPinyin": true,
+   "cau": [
+    [
+     "过来",
+     "guò lái",
+     [
+      "guòlái",
+      "guōlái",
+      "guólài"
+     ],
+     "A",
+     "过来 guòlái: qua đây"
+    ],
+    [
+     "进去",
+     "jìn qù",
+     [
+      "jìnqù",
+      "jīnqù",
+      "jìnqū"
+     ],
+     "A",
+     "进去 jìnqù: đi vào"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "SayMei bài 6 · Điền 来 (về phía người nói) hoặc 去 (rời xa người nói)",
+   "nhom": [
+    {
+     "tu": [
+      [
+       "来",
+       "lái"
+      ],
+      [
+       "去",
+       "qù"
+      ]
+     ],
+     "cau": [
+      [
+       "（我在家）你几点回___？",
+       "wǒ zài jiā nǐ jǐ diǎn huí _",
+       "来",
+       "(Tôi đang ở nhà) Mấy giờ bạn về?"
+      ],
+      [
+       "（我们在外面）商场开门了，我们进___看看吧。",
+       "wǒ men zài wài miàn shāng chǎng kāi mén le wǒ men jìn _ kàn kan ba",
+       "去",
+       "(Chúng tôi ở ngoài) Trung tâm thương mại mở cửa rồi, mình vào xem đi."
+      ],
+      [
+       "（我在车站）公交车来了，你快过___！",
+       "wǒ zài chē zhàn gōng jiāo chē lái le nǐ kuài guò _",
+       "来",
+       "(Tôi ở bến xe) Xe buýt đến rồi, bạn qua đây mau!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 6 · Động từ + bổ ngữ xu hướng: ghép thành câu",
+   "cau": [
+    [
+     "奶奶 / 坐 / 起来 / 了",
+     "nǎi nai zuò qǐ lái le",
+     "奶奶坐起来了。",
+     "nǎi nai zuò qǐ lái le",
+     "Bà ngồi dậy rồi."
+    ],
+    [
+     "林浩 / 走 / 出去 / 了",
+     "lín hào zǒu chū qù le",
+     "林浩走出去了。",
+     "lín hào zǒu chū qù le",
+     "Lâm Hạo đi ra ngoài rồi."
+    ],
+    [
+     "小猫 / 跑 / 下来 / 了",
+     "xiǎo māo pǎo xià lái le",
+     "小猫跑下来了。",
+     "xiǎo māo pǎo xià lái le",
+     "Mèo con chạy xuống rồi."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 6 · Sửa câu sai",
+   "cau": [
+    [
+     "他进来跑了。",
+     "tā jìn lái pǎo le",
+     "他跑进来了。",
+     "tā pǎo jìn lái le",
+     "Anh ấy chạy vào. (bổ ngữ xu hướng đứng sau động từ)"
+    ],
+    [
+     "他没走进来了。",
+     "tā méi zǒu jìn lái le",
+     "他没走进来。",
+     "tā méi zǒu jìn lái",
+     "Anh ấy không đi vào. (câu 没 không dùng 了)"
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 6 · Đọc hiểu: Tiểu Vũ đến muộn",
+   "doan": [
+    [
+     "今天小雨八点起来，八点半出门。",
+     "jīn tiān xiǎo yǔ bā diǎn qǐ lái bā diǎn bàn chū mén",
+     "Hôm nay Tiểu Vũ tám giờ dậy, tám rưỡi ra khỏi nhà."
+    ],
+    [
+     "到学校的时候，大家都在上课。",
+     "dào xué xiào de shí hou dà jiā dōu zài shàng kè",
+     "Lúc đến trường, mọi người đều đang học."
+    ],
+    [
+     "她不好意思进去，在门口站着。",
+     "tā bù hǎo yì si jìn qù zài mén kǒu zhàn zhe",
+     "Cô ngại không dám vào, đứng ở cửa."
+    ],
+    [
+     "美琳老师看见了，说：“小雨，进来吧！”",
+     "měi lín lǎo shī kàn jiàn le shuō xiǎo yǔ jìn lái ba",
+     "Cô Mỹ Lâm nhìn thấy, nói: \"Tiểu Vũ, vào đi!\""
+    ],
+    [
+     "小雨走进去，坐下来了。",
+     "xiǎo yǔ zǒu jìn qù zuò xià lái le",
+     "Tiểu Vũ đi vào, ngồi xuống."
+    ]
+   ],
+   "cau": [
+    [
+     "小雨几点出门？",
+     "xiǎo yǔ jǐ diǎn chū mén",
+     [
+      [
+       "八点",
+       "bā diǎn"
+      ],
+      [
+       "八点半",
+       "bā diǎn bàn"
+      ],
+      [
+       "九点",
+       "jiǔ diǎn"
+      ]
+     ],
+     "B",
+     "Tiểu Vũ ra khỏi nhà lúc mấy giờ? — Tám rưỡi."
+    ],
+    [
+     "小雨在门口做什么？",
+     "xiǎo yǔ zài mén kǒu zuò shén me",
+     [
+      [
+       "站着",
+       "zhàn zhe"
+      ],
+      [
+       "上课",
+       "shàng kè"
+      ],
+      [
+       "喝茶",
+       "hē chá"
+      ]
+     ],
+     "A",
+     "Tiểu Vũ làm gì ở cửa? — Đứng đó."
+    ],
+    [
+     "美琳老师说什么？",
+     "měi lín lǎo shī shuō shén me",
+     [
+      [
+       "你出去吧",
+       "nǐ chū qù ba"
+      ],
+      [
+       "进来吧",
+       "jìn lái ba"
+      ],
+      [
+       "回家吧",
+       "huí jiā ba"
+      ]
+     ],
+     "B",
+     "Cô Mỹ Lâm nói gì? — Vào đi."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 6 · Sắp xếp thành câu",
+   "cau": [
+    [
+     "林浩 / 上去 / 跑 / 了",
+     "lín hào shàng qù pǎo le",
+     "林浩跑上去了。",
+     "lín hào pǎo shàng qù le",
+     "Lâm Hạo chạy lên rồi."
+    ],
+    [
+     "我们 / 过去 / 走 / 吧",
+     "wǒ men guò qù zǒu ba",
+     "我们走过去吧。",
+     "wǒ men zǒu guò qù ba",
+     "Chúng ta đi bộ qua đó đi."
+    ],
+    [
+     "学生 / 起来 / 站 / 都 / 了",
+     "xué sheng qǐ lái zhàn dōu le",
+     "学生都站起来了。",
+     "xué sheng dōu zhàn qǐ lái le",
+     "Học sinh đều đứng dậy cả rồi."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei · Ôn tập B (bài 5–8) · Chọn câu trả lời phù hợp",
+   "cau": [
+    [
+     "老师在吗？",
+     "lǎo shī zài ma",
+     [
+      [
+       "他已经出去了。",
+       "tā yǐ jīng chū qù le"
+      ],
+      [
+       "他跑得很快。",
+       "tā pǎo de hěn kuài"
+      ],
+      [
+       "他有时打球。",
+       "tā yǒu shí dǎ qiú"
+      ]
+     ],
+     "A",
+     "Thầy có ở đây không? — Thầy ra ngoài rồi."
+    ],
+    [
+     "我的书在哪儿？",
+     "wǒ de shū zài nǎr _",
+     [
+      [
+       "快要考试了。",
+       "kuài yào kǎo shì le"
+      ],
+      [
+       "在床上面。",
+       "zài chuáng shang miàn"
+      ],
+      [
+       "我没听懂。",
+       "wǒ méi tīng dǒng"
+      ]
+     ],
+     "B",
+     "Sách của tôi đâu? — Ở trên giường."
+    ],
+    [
+     "外面很冷，你进来吧。",
+     "wài miàn hěn lěng nǐ jìn lái ba",
+     [
+      [
+       "好，谢谢！",
+       "hǎo xiè xie"
+      ],
+      [
+       "我最喜欢足球。",
+       "wǒ zuì xǐ huan zú qiú"
+      ],
+      [
+       "我写错了。",
+       "wǒ xiě cuò le"
+      ]
+     ],
+     "A",
+     "Bên ngoài lạnh, bạn vào đi. — Được, cảm ơn!"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "SayMei · Ôn tập B · Chọn từ điền (thừa một từ)",
+   "nhom": [
+    {
+     "tu": [
+      [
+       "着",
+       "zhe"
+      ],
+      [
+       "起来",
+       "qǐ lái"
+      ],
+      [
+       "得",
+       "de"
+      ],
+      [
+       "懂",
+       "dǒng"
+      ]
+     ],
+     "cau": [
+      [
+       "门开___，你进来吧。",
+       "mén kāi _ nǐ jìn lái ba",
+       "着",
+       "Cửa đang mở, bạn vào đi."
+      ],
+      [
+       "老师进来了，学生们都站___了。",
+       "lǎo shī jìn lái le xué sheng men dōu zhàn _ le",
+       "起来",
+       "Thầy vào rồi, học sinh đều đứng dậy."
+      ],
+      [
+       "他说得太快，我没听___。",
+       "tā shuō de tài kuài wǒ méi tīng _",
+       "懂",
+       "Anh ấy nói nhanh quá, tôi nghe không hiểu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei · Ôn tập B · Đọc đoạn ngắn rồi trả lời",
+   "cau": [
+    [
+     "我家在五楼。我的房间不大，床上面有很多书。我经常在床上看书。我经常在哪儿看书？",
+     "wǒ jiā zài wǔ lóu wǒ de fáng jiān bù dà chuáng shang miàn yǒu hěn duō shū wǒ jīng cháng zài chuáng shang kàn shū wǒ jīng cháng zài nǎr _ kàn shū",
+     [
+      [
+       "楼下",
+       "lóu xià"
+      ],
+      [
+       "床上",
+       "chuáng shang"
+      ],
+      [
+       "教室",
+       "jiào shì"
+      ]
+     ],
+     "B",
+     "Nhà tôi ở tầng năm. Phòng tôi không lớn, trên giường có nhiều sách. Tôi hay đọc sách trên giường. — Trên giường."
+    ],
+    [
+     "林浩的爱好是踢足球，他踢得很好。星期六他经常和朋友一起踢。林浩星期几踢足球？",
+     "lín hào de ài hào shì tī zú qiú tā tī de hěn hǎo xīng qī liù tā jīng cháng hé péng you yī qǐ tī lín hào xīng qī jǐ tī zú qiú",
+     [
+      [
+       "星期五",
+       "xīng qī wǔ"
+      ],
+      [
+       "星期六",
+       "xīng qī liù"
+      ],
+      [
+       "星期天",
+       "xīng qī tiān"
+      ]
+     ],
+     "B",
+     "Sở thích của Lâm Hạo là đá bóng, cậu đá rất giỏi. Thứ Bảy cậu hay đá cùng bạn bè. — Thứ Bảy."
+    ]
+   ]
+  }
+ ],
+ "15": [
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 9 · Chọn nghĩa của từ",
+   "cau": [
+    [
+     "门票",
+     "mén piào",
+     [
+      "vé máy bay",
+      "vé vào cửa",
+      "cái cửa"
+     ],
+     "B",
+     "门票: vé vào cửa"
+    ],
+    [
+     "希望",
+     "xī wàng",
+     [
+      "gửi",
+      "bay",
+      "hy vọng"
+     ],
+     "C",
+     "希望: hy vọng, mong"
+    ],
+    [
+     "外国",
+     "wài guó",
+     [
+      "nước ngoài",
+      "quê nhà",
+      "sân bay"
+     ],
+     "A",
+     "外国: nước ngoài"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "SayMei bài 9 · Chọn từ điền (thừa một từ)",
+   "nhom": [
+    {
+     "tu": [
+      [
+       "酒店",
+       "jiǔ diàn"
+      ],
+      [
+       "送",
+       "sòng"
+      ],
+      [
+       "旅游",
+       "lǚ yóu"
+      ],
+      [
+       "周",
+       "zhōu"
+      ]
+     ],
+     "cau": [
+      [
+       "这家___很好，我们住三天吧。",
+       "zhè jiā _ hěn hǎo wǒ men zhù sān tiān ba",
+       "酒店",
+       "Khách sạn này tốt, chúng ta ở ba ngày nhé."
+      ],
+      [
+       "朋友要坐飞机走了，我去机场___他。",
+       "péng you yào zuò fēi jī zǒu le wǒ qù jī chǎng _ tā",
+       "送",
+       "Bạn tôi sắp bay đi, tôi ra sân bay tiễn anh ấy."
+      ],
+      [
+       "我很喜欢___，去过上海和北京。",
+       "wǒ hěn xǐ huan _ qù guo Shàng hǎi hé Běi jīng",
+       "旅游",
+       "Tôi rất thích du lịch, đã đến Thượng Hải và Bắc Kinh."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 9 · Chọn pinyin đúng",
+   "anPinyin": true,
+   "cau": [
+    [
+     "过年",
+     "guò nián",
+     [
+      "guònián",
+      "guōniǎn"
+     ],
+     "A",
+     "过年 guònián: ăn Tết"
+    ],
+    [
+     "飞",
+     "fēi",
+     [
+      "fěi",
+      "fēi"
+     ],
+     "B",
+     "飞 fēi: bay"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "SayMei bài 9 · Điền 过 hoặc 次",
+   "nhom": [
+    {
+     "tu": [
+      [
+       "过",
+       "guo"
+      ],
+      [
+       "次",
+       "cì"
+      ]
+     ],
+     "cau": [
+      [
+       "他没坐___飞机。",
+       "tā méi zuò _ fēi jī",
+       "过",
+       "Anh ấy chưa từng đi máy bay."
+      ],
+      [
+       "我来过三___这家酒店。",
+       "wǒ lái guo sān _ zhè jiā jiǔ diàn",
+       "次",
+       "Tôi đã đến khách sạn này ba lần."
+      ],
+      [
+       "你看___这个电影吗？",
+       "nǐ kàn _ zhè ge diàn yǐng ma",
+       "过",
+       "Bạn đã xem bộ phim này chưa?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 9 · Nối hai phần bằng từ trong ngoặc (的时候 đặt cuối vế chỉ thời gian)",
+   "cau": [
+    [
+     "我 / 你们玩得很高兴（希望）",
+     "wǒ nǐ men wán de hěn gāo xìng xī wàng",
+     "我希望你们玩得很高兴。",
+     "wǒ xī wàng nǐ men wán de hěn gāo xìng",
+     "Tôi mong các bạn chơi vui vẻ."
+    ],
+    [
+     "他 / 下周去上海（可能）",
+     "tā xià zhōu qù Shàng hǎi kě néng",
+     "他可能下周去上海。",
+     "tā kě néng xià zhōu qù Shàng hǎi",
+     "Có lẽ tuần sau anh ấy đi Thượng Hải. (cũng được: 他下周可能去上海。)"
+    ],
+    [
+     "坐飞机 / 我喜欢看书（的时候）",
+     "zuò fēi jī wǒ xǐ huan kàn shū de shí hou",
+     "坐飞机的时候，我喜欢看书。",
+     "zuò fēi jī de shí hou wǒ xǐ huan kàn shū",
+     "Lúc đi máy bay, tôi thích đọc sách."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 9 · Sửa câu sai",
+   "cau": [
+    [
+     "我没去过了上海。",
+     "wǒ méi qù guo le Shàng hǎi",
+     "我没去过上海。",
+     "wǒ méi qù guo Shàng hǎi",
+     "Tôi chưa từng đến Thượng Hải. (没……过 không dùng 了)"
+    ],
+    [
+     "的时候下雨，我在家。",
+     "de shí hou xià yǔ wǒ zài jiā",
+     "下雨的时候，我在家。",
+     "xià yǔ de shí hou wǒ zài jiā",
+     "Lúc trời mưa, tôi ở nhà. (的时候 đặt sau)"
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei bài 9 · Đọc hiểu: Bưu thiếp từ Bắc Kinh",
+   "doan": [
+    [
+     "美琳老师：我现在在北京的酒店里。",
+     "měi lín lǎo shī wǒ xiàn zài zài Běi jīng de jiǔ diàn li",
+     "Cô Mỹ Lâm: em đang ở khách sạn tại Bắc Kinh."
+    ],
+    [
+     "这是我第一次来北京！",
+     "zhè shì wǒ dì yī cì lái Běi jīng",
+     "Đây là lần đầu em đến Bắc Kinh!"
+    ],
+    [
+     "昨天我们去玩了一天，门票都不贵。",
+     "zuó tiān wǒ men qù wán le yī tiān mén piào dōu bù guì",
+     "Hôm qua bọn em đi chơi cả ngày, vé vào cửa đều không đắt."
+    ],
+    [
+     "北京菜我吃过三次了，非常好吃。",
+     "Běi jīng cài wǒ chī guo sān cì le fēi cháng hǎo chī",
+     "Món Bắc Kinh em đã ăn ba lần rồi, ngon lắm."
+    ],
+    [
+     "下周可能会很冷。我希望明年还能来。小雨",
+     "xià zhōu kě néng huì hěn lěng wǒ xī wàng míng nián hái néng lái xiǎo yǔ",
+     "Tuần sau có lẽ sẽ rất lạnh. Em mong sang năm lại được đến. Tiểu Vũ"
+    ]
+   ],
+   "cau": [
+    [
+     "小雨现在在哪儿？",
+     "xiǎo yǔ xiàn zài zài nǎr _",
+     [
+      [
+       "机场",
+       "jī chǎng"
+      ],
+      [
+       "酒店",
+       "jiǔ diàn"
+      ],
+      [
+       "教室",
+       "jiào shì"
+      ]
+     ],
+     "B",
+     "Tiểu Vũ đang ở đâu? — Ở khách sạn."
+    ],
+    [
+     "这是小雨第几次来北京？",
+     "zhè shì xiǎo yǔ dì jǐ cì lái Běi jīng",
+     [
+      [
+       "第一次",
+       "dì yī cì"
+      ],
+      [
+       "第二次",
+       "dì èr cì"
+      ],
+      [
+       "第三次",
+       "dì sān cì"
+      ]
+     ],
+     "A",
+     "Đây là lần thứ mấy Tiểu Vũ đến Bắc Kinh? — Lần đầu."
+    ],
+    [
+     "下周天气可能怎么样？",
+     "xià zhōu tiān qì kě néng zěn me yàng",
+     [
+      [
+       "很热",
+       "hěn rè"
+      ],
+      [
+       "下雨",
+       "xià yǔ"
+      ],
+      [
+       "很冷",
+       "hěn lěng"
+      ]
+     ],
+     "C",
+     "Tuần sau thời tiết có thể thế nào? — Rất lạnh."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei bài 9 · Trả lời bằng 过 (và 次 nếu có số lần)",
+   "cau": [
+    [
+     "你看过这个电影吗？（三次）",
+     "nǐ kàn guo zhè ge diàn yǐng ma sān cì",
+     "我看过三次。",
+     "wǒ kàn guo sān cì",
+     "Bạn xem phim này chưa? — Tôi xem ba lần rồi."
+    ],
+    [
+     "你出过国吗？（没）",
+     "nǐ chū guo guó ma méi",
+     "我没出过国。",
+     "wǒ méi chū guo guó",
+     "Bạn ra nước ngoài bao giờ chưa? — Tôi chưa ra nước ngoài bao giờ."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "SayMei · Ôn tập C (bài 9–12) · Chọn câu trả lời phù hợp",
+   "cau": [
+    [
+     "你去过上海吗？",
+     "nǐ qù guo Shàng hǎi ma",
+     [
+      [
+       "去过，我去过两次。",
+       "qù guo wǒ qù guo liǎng cì"
+      ],
+      [
+       "别去了。",
+       "bié qù le"
+      ],
+      [
+       "今天是晴天。",
+       "jīn tiān shì qíng tiān"
+      ]
+     ],
+     "A",
+     "Bạn đến Thượng Hải chưa? — Rồi, tôi đến hai lần."
+    ],
+    [
+     "你身体怎么样？",
+     "nǐ shēn tǐ zěn me yàng",
+     [
+      [
+       "我希望明年去。",
+       "wǒ xī wàng míng nián qù"
+      ],
+      [
+       "我头疼，有点儿累。",
+       "wǒ tóu téng yǒu diǎnr _ lèi"
+      ],
+      [
+       "我一下课就去。",
+       "wǒ yī xià kè jiù qù"
+      ]
+     ],
+     "B",
+     "Sức khoẻ bạn thế nào? — Tôi đau đầu, hơi mệt."
+    ],
+    [
+     "你为什么没来上课？",
+     "nǐ wèi shén me méi lái shàng kè",
+     [
+      [
+       "他正在看书呢。",
+       "tā zhèng zài kàn shū ne"
+      ],
+      [
+       "我去过北京。",
+       "wǒ qù guo Běi jīng"
+      ],
+      [
+       "因为我身体不舒服。",
+       "yīn wèi wǒ shēn tǐ bù shū fu"
+      ]
+     ],
+     "C",
+     "Sao bạn không đi học? — Vì tôi không khỏe."
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "SayMei · Ôn tập C · Chọn từ điền (thừa một từ)",
+   "nhom": [
+    {
+     "tu": [
+      [
+       "让",
+       "ràng"
+      ],
+      [
+       "那么",
+       "nà me"
+      ],
+      [
+       "过",
+       "guo"
+      ],
+      [
+       "就",
+       "jiù"
+      ]
+     ],
+     "cau": [
+      [
+       "我没吃___这个菜。",
+       "wǒ méi chī _ zhè ge cài",
+       "过",
+       "Tôi chưa từng ăn món này."
+      ],
+      [
+       "医生___他多喝水。",
+       "yī shēng _ tā duō hē shuǐ",
+       "让",
+       "Bác sĩ bảo anh ấy uống nhiều nước."
+      ],
+      [
+       "林浩一下课___去踢足球。",
+       "lín hào yī xià kè _ qù tī zú qiú",
+       "就",
+       "Lâm Hạo vừa tan học là đi đá bóng."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "SayMei · Ôn tập C · Sắp xếp thành câu",
+   "cau": [
+    [
+     "没有 / 北京 / 上海 / 那么 / 冷",
+     "méi yǒu Běi jīng Shàng hǎi nà me lěng",
+     "上海没有北京那么冷。",
+     "Shàng hǎi méi yǒu Běi jīng nà me lěng",
+     "Thượng Hải không lạnh bằng Bắc Kinh."
+    ],
+    [
+     "别 / 了 / 你 / 手机 / 看",
+     "bié le nǐ shǒu jī kàn",
+     "你别看手机了。",
+     "nǐ bié kàn shǒu jī le",
+     "Bạn đừng xem điện thoại nữa."
+    ]
+   ]
+  }
+ ]
+}

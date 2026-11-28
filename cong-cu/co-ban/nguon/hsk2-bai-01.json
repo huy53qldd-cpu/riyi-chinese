@@ -1,0 +1,222 @@
+{
+ "_ghiChu": "Chép tay từ 新HSK教程2 (外研社 2026), bài 1, trang sách 1–9 (trang PDF 16–24). Pinyin ghi thanh GỐC (sách in 不客气 bú kèqi → ghi bù). Nghĩa Việt từ mới theo ngữ cảnh (sách in nghĩa tiếng Anh). Dịch Việt, đáp án mẫu, đáp án khởi động và câu hỏi do Claude làm. Phần 小语的彩蛋 của sách là video, không có; phần văn hoá do Claude viết. Âm thanh tách từ file nghe của sách.",
+ "bai": 1,
+ "ten": ["她请我们吃了北京烤鸭", "tā qǐng wǒ men chī le Běi jīng Kǎo yā", "Chị ấy mời chúng tôi ăn vịt quay Bắc Kinh"],
+ "khoiDong": {
+  "tieuDe": "Chọn ảnh tương ứng với từ",
+  "trang": 16,
+  "anh": ["A", "B", "C", "D"],
+  "khung": {"A": [0.152, 0.585, 0.324, 0.698], "B": [0.340, 0.585, 0.513, 0.698], "C": [0.529, 0.585, 0.701, 0.698], "D": [0.719, 0.585, 0.892, 0.698]},
+  "tu": [["不好意思", "bù hǎo yì si", "B"], ["旅游", "lǚ yóu", "C"], ["介绍", "jiè shào", "D"], ["帮忙", "bāng máng", "A"]]
+ },
+ "hoiThoai": [
+  {
+   "am": "01-1",
+   "boiCanh": ["在机场，王一雪接到了白家月和安妮。", "zài jī chǎng Wáng Yī xuě jiē dào le Bái Jiā yuè hé Ān nī", "Ở sân bay, Vương Nhất Tuyết đón được Bạch Gia Nguyệt và Annie."],
+   "cauHoi": [
+    ["谁来接白家月了？", "shéi lái jiē Bái Jiā yuè le", [["王一飞", "Wáng Yī fēi"], ["王一雪", "Wáng Yī xuě"], ["她的姐姐", "tā de jiě jie"]], "B"],
+    ["王一飞给谁打电话了？", "Wáng Yī fēi gěi shéi dǎ diàn huà le", [["安妮", "Ān nī"], ["白家月", "Bái Jiā yuè"], ["王一雪", "Wáng Yī xuě"]], "C"]
+   ],
+   "cau": [
+    ["白家月", "请问，您是王一飞老师的姐姐吗？", "qǐng wèn nín shì Wáng Yī fēi lǎo shī de jiě jie ma", "Xin hỏi, chị có phải là chị của cô Vương Nhất Phi không ạ?"],
+    ["王一雪", "是的，你们就是她的学生吧？", "shì de nǐ men jiù shì tā de xué sheng ba", "Đúng rồi, các em chính là học trò của cô ấy phải không?"],
+    ["白家月", "对。我是白家月，她是安妮。", "duì wǒ shì Bái Jiā yuè tā shì Ān nī", "Vâng. Em là Bạch Gia Nguyệt, bạn ấy là Annie."],
+    ["王一雪", "你们好，我叫王一雪。一飞给我打电话了，让我来接你们。", "nǐ men hǎo wǒ jiào Wáng Yī xuě Yī fēi gěi wǒ dǎ diàn huà le ràng wǒ lái jiē nǐ men", "Chào các em, chị tên là Vương Nhất Tuyết. Nhất Phi đã gọi điện cho chị, nhờ chị đến đón các em."],
+    ["白家月", "谢谢您。", "xiè xie nín", "Cảm ơn chị ạ. (Gia Nguyệt và Annie cùng nói)"],
+    ["王一雪", "不客气。", "bù kè qi", "Không có gì."]
+   ],
+   "tuMoi": [
+    ["就", "jiù", "phó từ", "chính là (nhấn mạnh)"],
+    ["给", "gěi", "giới từ", "cho, với (dẫn ra người nhận hành động)"],
+    ["让", "ràng", "động từ", "bảo, nhờ, để (ai làm gì)"],
+    ["接", "jiē", "động từ", "đón"]
+   ],
+   "tenRieng": [
+    ["王一飞", "Wáng Yī fēi", "Vương Nhất Phi (cô giáo của Gia Nguyệt và Annie)"],
+    ["王一雪", "Wáng Yī xuě", "Vương Nhất Tuyết (chị họ của Nhất Phi)"],
+    ["白家月", "Bái Jiā yuè", "Bạch Gia Nguyệt"],
+    ["安妮", "Ān nī", "Annie"]
+   ]
+  },
+  {
+   "am": "01-3",
+   "boiCanh": ["在王一雪的车里，白家月、安妮和王一雪在聊天儿。", "zài Wáng Yī xuě de chē li Bái Jiā yuè Ān nī hé Wáng Yī xuě zài liáo tiānr _", "Trong xe của Vương Nhất Tuyết, ba người đang trò chuyện."],
+   "cauHoi": [
+    ["白家月是第几次来北京？", "Bái Jiā yuè shì dì jǐ cì lái Běi jīng", [["第一次", "dì yī cì"], ["第四次", "dì sì cì"], ["第七次", "dì qī cì"]], "A"],
+    ["白家月和安妮是来北京做什么的？", "Bái Jiā yuè hé Ān nī shì lái Běi jīng zuò shén me de", [["旅游", "lǚ yóu"], ["学中文", "xué Zhōng wén"], ["找王一雪", "zhǎo Wáng Yī xuě"]], "A"]
+   ],
+   "cau": [
+    ["王一雪", "你们是第一次来北京吗？", "nǐ men shì dì yī cì lái Běi jīng ma", "Các em đến Bắc Kinh lần đầu à?"],
+    ["白家月", "是的，我们都是第一次来。", "shì de wǒ men dōu shì dì yī cì lái", "Vâng, cả hai bọn em đều đến lần đầu."],
+    ["王一雪", "你们是来学中文的吗？", "nǐ men shì lái xué Zhōng wén de ma", "Các em đến để học tiếng Trung à?"],
+    ["安妮", "不是，我们是来旅游的。", "bù shì wǒ men shì lái lǚ yóu de", "Không ạ, bọn em đến để du lịch."],
+    ["王一雪", "我这几天都不忙，你们有事就找我。", "wǒ zhè jǐ tiān dōu bù máng nǐ men yǒu shì jiù zhǎo wǒ", "Mấy hôm nay chị đều rảnh, các em có việc gì thì cứ tìm chị."],
+    ["白家月", "好的，谢谢您。", "hǎo de xiè xie nín", "Vâng, cảm ơn chị."]
+   ],
+   "tuMoi": [
+    ["次", "cì", "lượng từ", "lần"],
+    ["旅游", "lǚ yóu", "động từ", "du lịch"]
+   ]
+  },
+  {
+   "am": "01-5",
+   "boiCanh": ["在王一雪的车上，白家月接了个电话。", "zài Wáng Yī xuě de chē shang Bái Jiā yuè jiē le ge diàn huà", "Trên xe của Vương Nhất Tuyết, Bạch Gia Nguyệt nghe một cuộc điện thoại."],
+   "cauHoi": [
+    ["陈天中为什么给白家月打电话？", "Chén Tiān zhōng wèi shén me gěi Bái Jiā yuè dǎ diàn huà", [["找她帮忙", "zhǎo tā bāng máng"], ["请她吃饭", "qǐng tā chī fàn"], ["让她接个朋友", "ràng tā jiē ge péng you"]], "A"],
+    ["白家月是什么时候到北京的？", "Bái Jiā yuè shì shén me shí hou dào Běi jīng de", [["昨天中午", "zuó tiān zhōng wǔ"], ["昨天晚上", "zuó tiān wǎn shang"], ["今天早上", "jīn tiān zǎo shang"]], "C"]
+   ],
+   "cau": [
+    ["陈天中", "喂，家月，你明天有时间吗？我想请你帮个忙。", "wèi Jiā yuè nǐ míng tiān yǒu shí jiān ma wǒ xiǎng qǐng nǐ bāng ge máng", "A lô, Gia Nguyệt, mai cậu có thời gian không? Mình muốn nhờ cậu giúp một việc."],
+    ["白家月", "不好意思，天中，我已经到北京了。", "bù hǎo yì si Tiān zhōng wǒ yǐ jīng dào Běi jīng le", "Ngại quá, Thiên Trung ơi, mình đến Bắc Kinh rồi."],
+    ["陈天中", "你是什么时候到的？", "nǐ shì shén me shí hou dào de", "Cậu đến lúc nào vậy?"],
+    ["白家月", "我是今天早上到的。你有事可以叫李文帮忙，他还在学校呢。", "wǒ shì jīn tiān zǎo shang dào de nǐ yǒu shì kě yǐ jiào Lǐ Wén bāng máng tā hái zài xué xiào ne", "Mình đến sáng nay. Cậu có việc thì có thể nhờ Lý Văn giúp, cậu ấy vẫn còn ở trường."],
+    ["陈天中", "好的，那我给他打个电话。", "hǎo de nà wǒ gěi tā dǎ ge diàn huà", "Được, vậy mình gọi điện cho cậu ấy."],
+    ["白家月", "好，再见！", "hǎo zài jiàn", "Ừ, tạm biệt!"]
+   ],
+   "tuMoi": [
+    ["帮忙", "bāng máng", "động từ", "giúp, giúp đỡ"],
+    ["不好意思", "bù hǎo yì si", "cụm từ", "ngại quá, xin lỗi (thấy ngại vì làm phiền hoặc không giúp được)"],
+    ["已经", "yǐ jīng", "phó từ", "đã ... rồi"],
+    ["那", "nà", "liên từ", "vậy thì"]
+   ],
+   "tenRieng": [
+    ["陈天中", "Chén Tiān zhōng", "Trần Thiên Trung (bạn của Gia Nguyệt)"],
+    ["李文", "Lǐ Wén", "Lý Văn"]
+   ]
+  },
+  {
+   "am": "01-7",
+   "doanVan": true,
+   "dauDoan": [0],
+   "boiCanh": ["在酒店，白家月给王一飞发信息。", "zài jiǔ diàn Bái Jiā yuè gěi Wáng Yī fēi fā xìn xī", "Ở khách sạn, Bạch Gia Nguyệt nhắn tin cho Vương Nhất Phi."],
+   "cauHoi": [
+    ["王老师到北京了，是她姐姐来接的她。", "Wáng lǎo shī dào Běi jīng le shì tā jiě jie lái jiē de tā", [["对", "duì"], ["错", "cuò"]], "B"],
+    ["白家月现在要去饭店吃北京烤鸭。", "Bái Jiā yuè xiàn zài yào qù fàn diàn chī Běi jīng Kǎo yā", [["对", "duì"], ["错", "cuò"]], "B"],
+    ["王老师的姐姐请白家月吃什么了？", "Wáng lǎo shī de jiě jie qǐng Bái Jiā yuè chī shén me le", [["面包", "miàn bāo"], ["饺子", "jiǎo zi"], ["北京烤鸭", "Běi jīng Kǎo yā"]], "C"],
+    ["白家月为什么不懂王老师姐姐的意思？", "Bái Jiā yuè wèi shén me bù dǒng Wáng lǎo shī jiě jie de yì si", [["她不会中文", "tā bù huì Zhōng wén"], ["她的中文不太好", "tā de Zhōng wén bù tài hǎo"], ["没有王老师帮忙", "méi yǒu Wáng lǎo shī bāng máng"]], "B"]
+   ],
+   "cau": [
+    ["", "王老师，我们已经到北京了，是您姐姐来接的我们。", "Wáng lǎo shī wǒ men yǐ jīng dào Běi jīng le shì nín jiě jie lái jiē de wǒ men", "Cô Vương ơi, chúng em đến Bắc Kinh rồi, là chị của cô ra đón chúng em."],
+    ["", "她请我们吃了北京烤鸭，还给我们介绍了很多东西。", "tā qǐng wǒ men chī le Běi jīng Kǎo yā hái gěi wǒ men jiè shào le hěn duō dōng xi", "Chị ấy mời chúng em ăn vịt quay Bắc Kinh, còn giới thiệu cho chúng em rất nhiều thứ."],
+    ["", "我们的中文不太好，有时不太懂她的意思。", "wǒ men de Zhōng wén bù tài hǎo yǒu shí bù tài dǒng tā de yì si", "Tiếng Trung của chúng em chưa tốt lắm, có lúc không hiểu lắm ý chị ấy."]
+   ],
+   "tuMoi": [
+    ["介绍", "jiè shào", "động từ", "giới thiệu"],
+    ["有时", "yǒu shí", "phó từ", "có lúc, đôi khi"],
+    ["懂", "dǒng", "động từ", "hiểu"],
+    ["意思", "yì si", "danh từ", "ý, ý nghĩa"]
+   ],
+   "tenRieng": [
+    ["北京烤鸭", "Běi jīng Kǎo yā", "vịt quay Bắc Kinh"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["语气助词“吧”（2）", "Trợ từ ngữ khí 吧 (2): đoán và hỏi lại"],
+   "mau": "Câu hỏi + 吧？",
+   "giaiThich": "吧 đặt cuối câu hỏi khi người nói đã đoán gần chắc và muốn người nghe xác nhận, giống \"… phải không?\", \"chắc là … nhỉ?\" trong tiếng Việt.",
+   "viDu": [
+    ["你们就是她的学生吧？", "nǐ men jiù shì tā de xué sheng ba", "Các em chính là học trò của cô ấy phải không?"],
+    ["她唱歌很好听吧？", "tā chàng gē hěn hǎo tīng ba", "Cô ấy hát hay lắm nhỉ?"],
+    ["陈天中是泰国人吧？", "Chén Tiān zhōng shì Tài guó rén ba", "Trần Thiên Trung là người Thái Lan phải không?"]
+   ],
+   "luyen": [
+    ["A：这是___？B：对，是我的手机，谢谢你！", "zhè shì _ duì shì wǒ de shǒu jī xiè xie nǐ", "Dùng 吧 để đoán", "A：这是你的手机吧？B：对，是我的手机，谢谢你！", "zhè shì nǐ de shǒu jī ba duì shì wǒ de shǒu jī xiè xie nǐ", "A: Đây là điện thoại của bạn phải không? B: Đúng, là điện thoại của tôi, cảm ơn bạn!"],
+    ["A：你___？认识你很高兴。B：是。认识你，我也很高兴。", "nǐ _ rèn shi nǐ hěn gāo xìng shì rèn shi nǐ wǒ yě hěn gāo xìng", "Đoán tên người kia", "A：你是安妮吧？认识你很高兴。B：是。认识你，我也很高兴。", "nǐ shì Ān nī ba rèn shi nǐ hěn gāo xìng shì rèn shi nǐ wǒ yě hěn gāo xìng", "A: Bạn là Annie phải không? Rất vui được quen bạn. B: Đúng vậy. Quen bạn tôi cũng rất vui."],
+    ["A：很晚了，老师___？B：那我们明天再去学校找她。", "hěn wǎn le lǎo shī _ nà wǒ men míng tiān zài qù xué xiào zhǎo tā", "Đoán cô giáo đã về chưa", "A：很晚了，老师已经回家了吧？B：那我们明天再去学校找她。", "hěn wǎn le lǎo shī yǐ jīng huí jiā le ba nà wǒ men míng tiān zài qù xué xiào zhǎo tā", "A: Muộn rồi, chắc cô giáo về nhà rồi nhỉ? B: Vậy mai chúng ta lại đến trường tìm cô."]
+   ]
+  },
+  {
+   "ten": ["“是……的”句", "Câu 是……的: nhấn mạnh chi tiết của việc đã xảy ra"],
+   "mau": "(是) + thời gian / nơi chốn / cách thức / mục đích + động từ + 的",
+   "giaiThich": "Dùng để nhấn mạnh thời gian, địa điểm, cách thức, người làm, mục đích… của một việc đã xảy ra. Câu khẳng định và câu hỏi có thể bỏ 是; câu phủ định (不是……的) thì không được bỏ 是.",
+   "viDu": [
+    ["我们是来旅游的。", "wǒ men shì lái lǚ yóu de", "Chúng tôi đến để du lịch."],
+    ["苹果在哪儿买的？", "píng guǒ zài nǎr _ mǎi de", "Táo mua ở đâu vậy?"],
+    ["我们不是坐出租车去的。", "wǒ men bù shì zuò chū zū chē qù de", "Chúng tôi không đi bằng taxi."]
+   ],
+   "luyen": [
+    ["A：你是坐车来学校的吗？B：___。", "nǐ shì zuò chē lái xué xiào de ma _", "Trả lời về cách đến trường", "A：你是坐车来学校的吗？B：不是，我是走路来的。", "nǐ shì zuò chē lái xué xiào de ma bù shì wǒ shì zǒu lù lái de", "A: Bạn đi xe đến trường à? B: Không, tôi đi bộ đến."],
+    ["A：你今天是几点到学校的？B：___。", "nǐ jīn tiān shì jǐ diǎn dào xué xiào de _", "Trả lời về thời gian", "A：你今天是几点到学校的？B：我是八点到学校的。", "nǐ jīn tiān shì jǐ diǎn dào xué xiào de wǒ shì bā diǎn dào xué xiào de", "A: Hôm nay mấy giờ bạn đến trường? B: Tôi đến trường lúc tám giờ."],
+    ["A：___？B：我是在书店看见安妮的。", "_ wǒ shì zài shū diàn kàn jiàn Ān nī de", "Hỏi về nơi chốn", "A：你是在哪儿看见安妮的？B：我是在书店看见安妮的。", "nǐ shì zài nǎr _ kàn jiàn Ān nī de wǒ shì zài shū diàn kàn jiàn Ān nī de", "A: Bạn nhìn thấy Annie ở đâu? B: Tôi nhìn thấy Annie ở hiệu sách."]
+   ]
+  },
+  {
+   "ten": ["兼语句", "Câu kiêm ngữ: 请 / 让 / 叫 ai làm gì"],
+   "mau": "Chủ ngữ + 请 / 让 / 叫 + người (vừa là tân ngữ, vừa là chủ ngữ của động từ sau) + động từ",
+   "giaiThich": "Vị ngữ gồm hai cụm động từ; tân ngữ của động từ thứ nhất đồng thời là chủ ngữ của động từ thứ hai. Khi động từ thứ nhất là 请, 让, 叫 thì câu có nghĩa là mời / bảo / nhờ ai đó làm việc gì. 请 lịch sự nhất.",
+   "viDu": [
+    ["我想请你帮个忙。", "wǒ xiǎng qǐng nǐ bāng ge máng", "Tôi muốn nhờ bạn giúp một việc."],
+    ["王老师让我们说中文。", "Wáng lǎo shī ràng wǒ men shuō Zhōng wén", "Cô Vương bảo chúng tôi nói tiếng Trung."],
+    ["妈妈叫孩子们回家。", "mā ma jiào hái zi men huí jiā", "Mẹ gọi bọn trẻ về nhà."]
+   ],
+   "luyen": [
+    ["A：明天我想请___来___。B：好的，我下班后去买点儿菜。", "míng tiān wǒ xiǎng qǐng _ lái _ hǎo de wǒ xià bān hòu qù mǎi diǎnr _ cài", "Mời ai đến làm gì", "A：明天我想请朋友来家里吃饭。B：好的，我下班后去买点儿菜。", "míng tiān wǒ xiǎng qǐng péng you lái jiā li chī fàn hǎo de wǒ xià bān hòu qù mǎi diǎnr _ cài", "A: Mai em muốn mời bạn đến nhà ăn cơm. B: Được, tan làm anh đi mua ít đồ ăn."],
+    ["A：家月，王老师让___去___。B：好的，我现在就去找她。", "Jiā yuè Wáng lǎo shī ràng _ qù _ hǎo de wǒ xiàn zài jiù qù zhǎo tā", "Cô giáo bảo ai đi đâu", "A：家月，王老师让你去她那儿。B：好的，我现在就去找她。", "Jiā yuè Wáng lǎo shī ràng nǐ qù tā nàr _ hǎo de wǒ xiàn zài jiù qù zhǎo tā", "A: Gia Nguyệt, cô Vương bảo cậu qua chỗ cô ấy. B: Được, mình đi tìm cô ấy ngay đây."],
+    ["A：小雪，你去哪儿？B：我去超市。妈妈叫___。", "Xiǎo xuě nǐ qù nǎr _ wǒ qù chāo shì mā ma jiào _", "Mẹ bảo mình làm gì", "A：小雪，你去哪儿？B：我去超市。妈妈叫我去买水果。", "Xiǎo xuě nǐ qù nǎr _ wǒ qù chāo shì mā ma jiào wǒ qù mǎi shuǐ guǒ", "A: Tiểu Tuyết, em đi đâu đấy? B: Em đi siêu thị. Mẹ bảo em đi mua hoa quả."]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [["帮忙", "bāng máng"], ["已经", "yǐ jīng"], ["意思", "yì si"], ["介绍", "jiè shào"], ["有时", "yǒu shí"]],
+     "cau": [
+      ["我___去电影院看个电影。", "wǒ _ qù diàn yǐng yuàn kàn ge diàn yǐng", "有时", "Thỉnh thoảng tôi đi rạp xem phim."],
+      ["上课要多听、多说，你懂我的___吗？", "shàng kè yào duō tīng duō shuō nǐ dǒng wǒ de _ ma", "意思", "Lên lớp phải nghe nhiều, nói nhiều, em hiểu ý tôi không?"],
+      ["我很喜欢北京，这___是我第三次来北京了。", "wǒ hěn xǐ huan Běi jīng zhè _ shì wǒ dì sān cì lái Běi jīng le", "已经", "Tôi rất thích Bắc Kinh, đây đã là lần thứ ba tôi đến Bắc Kinh rồi."],
+      ["A：安妮，我给你___一下，这是我的中国朋友李文。B：你好，李文。认识你很高兴。", "Ān nī wǒ gěi nǐ _ yī xià zhè shì wǒ de Zhōng guó péng you Lǐ Wén nǐ hǎo Lǐ Wén rèn shi nǐ hěn gāo xìng", "介绍", "A: Annie, để mình giới thiệu một chút, đây là bạn Trung Quốc của mình, Lý Văn. B: Chào Lý Văn, rất vui được quen bạn."],
+      ["A：今天的工作太多了！B：那你找个人来___吧。", "jīn tiān de gōng zuò tài duō le nà nǐ zhǎo ge rén lái _ ba", "帮忙", "A: Hôm nay việc nhiều quá! B: Vậy cậu tìm một người đến giúp đi."]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    ["来北京前，白家月认识王一雪吗？", "lái Běi jīng qián Bái Jiā yuè rèn shi Wáng Yī xuě ma", "不认识，她们是在机场第一次见面的。", "bù rèn shi tā men shì zài jī chǎng dì yī cì jiàn miàn de", "Không quen, hai người gặp nhau lần đầu ở sân bay."],
+    ["王一雪在做什么？", "Wáng Yī xuě zài zuò shén me", "她在机场接白家月和安妮。", "tā zài jī chǎng jiē Bái Jiā yuè hé Ān nī", "Chị ấy đang đón Bạch Gia Nguyệt và Annie ở sân bay."],
+    ["王一雪这几天忙不忙？", "Wáng Yī xuě zhè jǐ tiān máng bù máng", "她这几天都不忙。", "tā zhè jǐ tiān dōu bù máng", "Mấy hôm nay chị ấy đều không bận."],
+    ["白家月有事可以找谁？", "Bái Jiā yuè yǒu shì kě yǐ zhǎo shéi", "她有事可以找王一雪。", "tā yǒu shì kě yǐ zhǎo Wáng Yī xuě", "Có việc gì cô ấy có thể tìm Vương Nhất Tuyết."],
+    ["白家月现在在哪儿？", "Bái Jiā yuè xiàn zài zài nǎr _", "她现在在北京。", "tā xiàn zài zài Běi jīng", "Bây giờ cô ấy đang ở Bắc Kinh."],
+    ["白家月让陈天中找谁帮忙？为什么？", "Bái Jiā yuè ràng Chén Tiān zhōng zhǎo shéi bāng máng wèi shén me", "她让陈天中找李文帮忙，因为她已经到北京了，李文还在学校。", "tā ràng Chén Tiān zhōng zhǎo Lǐ Wén bāng máng yīn wèi tā yǐ jīng dào Běi jīng le Lǐ Wén hái zài xué xiào", "Cô ấy bảo Trần Thiên Trung nhờ Lý Văn giúp, vì cô ấy đã đến Bắc Kinh rồi, còn Lý Văn vẫn ở trường."]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ và ngữ pháp mới của bài để tả tranh",
+   "cau": [
+    ["他们是开车___。", "tā men shì kāi chē _", "他们是开车去旅游的。", "tā men shì kāi chē qù lǚ yóu de", "Họ lái xe đi du lịch.", "ta-tranh-1"],
+    ["妈妈___孩子们___。", "mā ma _ hái zi men _", "妈妈叫孩子们吃饭。", "mā ma jiào hái zi men chī fàn", "Mẹ gọi các con ăn cơm.", "ta-tranh-2"],
+    ["他们___去的。", "tā men _ qù de", "他们是坐飞机去的。", "tā men shì zuò fēi jī qù de", "Họ đi bằng máy bay.", "ta-tranh-3"],
+    ["她___7点___。", "tā _ qī diǎn _", "她是7点起床的。", "tā shì qī diǎn qǐ chuáng de", "Cô ấy dậy lúc 7 giờ.", "ta-tranh-4"]
+   ]
+  }
+ ],
+ "anhCat": {
+  "ta-tranh-1": [23, 0.142, 0.486, 0.467, 0.660],
+  "ta-tranh-2": [23, 0.505, 0.486, 0.830, 0.660],
+  "ta-tranh-3": [23, 0.142, 0.721, 0.467, 0.896],
+  "ta-tranh-4": [23, 0.505, 0.721, 0.830, 0.896]
+ },
+ "vanDung": {
+  "tieuDe": "Đóng vai: ra ga đón bạn",
+  "viDu": [
+   ["A", "你是第一次来北京吗？", "nǐ shì dì yī cì lái Běi jīng ma", "Bạn đến Bắc Kinh lần đầu à?"],
+   ["B", "不是，已经是第二次来北京了。", "bù shì yǐ jīng shì dì èr cì lái Běi jīng le", "Không, đây đã là lần thứ hai mình đến Bắc Kinh rồi."],
+   ["A", "你是来做什么的？", "nǐ shì lái zuò shén me de", "Bạn đến để làm gì?"],
+   ["B", "我是来旅游的。", "wǒ shì lái lǚ yóu de", "Mình đến để du lịch."],
+   ["A", "你现在要去哪儿？", "nǐ xiàn zài yào qù nǎr _", "Bây giờ bạn muốn đi đâu?"]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": ["北京烤鸭的吃法", "Cách ăn vịt quay Bắc Kinh"],
+  "noiDung": "Vịt quay Bắc Kinh (北京烤鸭) là món nổi tiếng nhất của Bắc Kinh. Vịt quay được thái thành lát mỏng, ăn kèm bánh tráng mỏng làm bằng bột mì, hành lá, dưa chuột thái sợi và tương ngọt. Cách ăn: đặt một chiếc bánh lên tay, chấm lát vịt vào tương, đặt lên bánh cùng hành và dưa chuột rồi cuộn lại.",
+  "cau": [["北京烤鸭", "Běi jīng Kǎo yā"]]
+ }
+}

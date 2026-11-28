@@ -1,0 +1,8247 @@
+{
+ "loai": "bai-co-ban",
+ "version": 1,
+ "cap": 4,
+ "bai": 7,
+ "quyen": "上",
+ "capNhatLuc": "2026-11-28",
+ "nguon": "HSK标准教程 4 (上), bài 7: bài khoá, ngữ pháp, từ vựng, bài tập sách bài tập.",
+ "ten": {
+  "trung": "最好的医生是自己",
+  "pinyin": [
+   "zuì",
+   "hǎo",
+   "de",
+   "yī",
+   "shēng",
+   "shì",
+   "zì",
+   "jǐ"
+  ],
+  "viet": "Bác sĩ giỏi nhất là chính mình"
+ },
+ "buoi": [
+  {
+   "so": 1,
+   "ten": "Từ vựng",
+   "moTa": "Từ mới của bài, nghĩa theo ngữ cảnh, nhãn HSK 2025, câu kiểm tra"
+  },
+  {
+   "so": 2,
+   "ten": "Ngữ pháp",
+   "moTa": "Các điểm ngữ pháp, câu tự luyện, so sánh từ gần nghĩa, câu kiểm tra"
+  },
+  {
+   "so": 3,
+   "ten": "Chữ Hán",
+   "moTa": "Chữ HSK 4 mới của bài, tập viết, câu kiểm tra"
+  },
+  {
+   "so": 4,
+   "ten": "Bài khoá",
+   "moTa": "Khởi động, nghe và đọc năm bài khoá"
+  },
+  {
+   "so": 5,
+   "ten": "Luyện tập",
+   "moTa": "Bài tập sách bài tập, chọn từ điền, trả lời, kể lại"
+  },
+  {
+   "so": 6,
+   "ten": "Ôn tập",
+   "moTa": "Kiểm tra nhanh nghĩa, mở rộng từ, vận dụng, văn hoá"
+  }
+ ],
+ "khoiDong": {
+  "tieuDe": "Ghép từ với ảnh",
+  "anh": [
+   "khoi-dong-A",
+   "khoi-dong-B",
+   "khoi-dong-C",
+   "khoi-dong-D",
+   "khoi-dong-E",
+   "khoi-dong-F"
+  ],
+  "tu": [
+   {
+    "trung": "流血",
+    "pinyin": [
+     "liú",
+     "xiě"
+    ],
+    "dapAn": "E"
+   },
+   {
+    "trung": "咳嗽",
+    "pinyin": [
+     "ké",
+     "sou"
+    ],
+    "dapAn": "C"
+   },
+   {
+    "trung": "减肥",
+    "pinyin": [
+     "jiǎn",
+     "féi"
+    ],
+    "dapAn": "F"
+   },
+   {
+    "trung": "抽烟",
+    "pinyin": [
+     "chōu",
+     "yān"
+    ],
+    "dapAn": "A"
+   },
+   {
+    "trung": "植物",
+    "pinyin": [
+     "zhí",
+     "wù"
+    ],
+    "dapAn": "B"
+   },
+   {
+    "trung": "烦恼",
+    "pinyin": [
+     "fán",
+     "nǎo"
+    ],
+    "dapAn": "D"
+   }
+  ]
+ },
+ "hoiThoai": [
+  {
+   "so": 1,
+   "am": "07-1",
+   "boiCanh": {
+    "trung": "小李和小林聊天气和身体情况",
+    "pinyin": [
+     "xiǎo",
+     "Lǐ",
+     "hé",
+     "xiǎo",
+     "Lín",
+     "liáo",
+     "tiān",
+     "qì",
+     "hé",
+     "shēn",
+     "tǐ",
+     "qíng",
+     "kuàng"
+    ],
+    "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (李).",
+    "viet": "Tiểu Lý và Tiểu Lâm nói chuyện về thời tiết và sức khoẻ"
+   },
+   "cau": [
+    {
+     "trung": "你的鼻子怎么流血了？快用纸擦擦。",
+     "pinyin": [
+      "nǐ",
+      "de",
+      "bí",
+      "zi",
+      "zěn",
+      "me",
+      "liú",
+      "xiě",
+      "le",
+      "",
+      "kuài",
+      "yòng",
+      "zhǐ",
+      "cā",
+      "ca",
+      ""
+     ],
+     "nguoi": "小李",
+     "viet": "Mũi cậu sao lại chảy máu thế? Mau lấy giấy lau đi.",
+     "nguoiPinyin": [
+      "xiǎo",
+      "lǐ"
+     ]
+    },
+    {
+     "trung": "我还不习惯北方的气候，估计是天气太干。今天天气不是很冷，你怎么穿这么多？",
+     "pinyin": [
+      "wǒ",
+      "hái",
+      "bù",
+      "xí",
+      "guàn",
+      "běi",
+      "fāng",
+      "de",
+      "qì",
+      "hòu",
+      "",
+      "gū",
+      "jì",
+      "shì",
+      "tiān",
+      "qì",
+      "tài",
+      "gān",
+      "",
+      "jīn",
+      "tiān",
+      "tiān",
+      "qì",
+      "bù",
+      "shì",
+      "hěn",
+      "lěng",
+      "",
+      "nǐ",
+      "zěn",
+      "me",
+      "chuān",
+      "zhè",
+      "me",
+      "duō",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (是). 很 đọc thành thanh 2 khi đứng trước thanh 3 (冷). 你 đọc thành thanh 2 khi đứng trước thanh 3 (怎).",
+     "nguoi": "小林",
+     "viet": "Mình vẫn chưa quen khí hậu miền Bắc, chắc là thời tiết khô quá. Hôm nay trời đâu lạnh lắm, sao cậu mặc nhiều thế?",
+     "nguoiPinyin": [
+      "xiǎo",
+      "lín"
+     ]
+    },
+    {
+     "trung": "就是因为昨天穿得太少，我都感冒了。",
+     "pinyin": [
+      "jiù",
+      "shì",
+      "yīn",
+      "wèi",
+      "zuó",
+      "tiān",
+      "chuān",
+      "de",
+      "tài",
+      "shǎo",
+      "",
+      "wǒ",
+      "dōu",
+      "gǎn",
+      "mào",
+      "le",
+      ""
+     ],
+     "nguoi": "小李",
+     "viet": "Chính vì hôm qua mặc ít quá nên mình bị cảm rồi.",
+     "nguoiPinyin": [
+      "xiǎo",
+      "lǐ"
+     ]
+    },
+    {
+     "trung": "最近感冒的人特别多。你去看医生了吗？",
+     "pinyin": [
+      "zuì",
+      "jìn",
+      "gǎn",
+      "mào",
+      "de",
+      "rén",
+      "tè",
+      "bié",
+      "duō",
+      "",
+      "nǐ",
+      "qù",
+      "kàn",
+      "yī",
+      "shēng",
+      "le",
+      "ma",
+      ""
+     ],
+     "nguoi": "小林",
+     "viet": "Dạo này nhiều người bị cảm lắm. Cậu đi khám chưa?",
+     "nguoiPinyin": [
+      "xiǎo",
+      "lín"
+     ]
+    },
+    {
+     "trung": "没有，我只是咳嗽，有点儿头疼，不严重，多喝点儿水就好了。",
+     "pinyin": [
+      "méi",
+      "yǒu",
+      "",
+      "wǒ",
+      "zhǐ",
+      "shì",
+      "ké",
+      "sou",
+      "",
+      "yǒu",
+      "diǎnr",
+      "",
+      "tóu",
+      "téng",
+      "",
+      "bù",
+      "yán",
+      "zhòng",
+      "",
+      "duō",
+      "hē",
+      "diǎnr",
+      "",
+      "shuǐ",
+      "jiù",
+      "hǎo",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (只). 有 đọc thành thanh 2 khi đứng trước thanh 3 (点).",
+     "nguoi": "小李",
+     "viet": "Chưa, mình chỉ ho, hơi đau đầu, không nặng, uống nhiều nước là khỏi.",
+     "nguoiPinyin": [
+      "xiǎo",
+      "lǐ"
+     ]
+    },
+    {
+     "trung": "春天天气时冷时热，特别容易感冒。这时候一定要多注意保暖，另外，最好经常打开窗户换换空气。",
+     "pinyin": [
+      "chūn",
+      "tiān",
+      "tiān",
+      "qì",
+      "shí",
+      "lěng",
+      "shí",
+      "rè",
+      "",
+      "tè",
+      "bié",
+      "róng",
+      "yì",
+      "gǎn",
+      "mào",
+      "",
+      "zhè",
+      "shí",
+      "hou",
+      "yī",
+      "dìng",
+      "yào",
+      "duō",
+      "zhù",
+      "yì",
+      "bǎo",
+      "nuǎn",
+      "",
+      "lìng",
+      "wài",
+      "",
+      "zuì",
+      "hǎo",
+      "jīng",
+      "cháng",
+      "dǎ",
+      "kāi",
+      "chuāng",
+      "hu",
+      "huàn",
+      "huan",
+      "kōng",
+      "qì",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (定). 保 đọc thành thanh 2 khi đứng trước thanh 3 (暖).",
+     "nguoi": "小林",
+     "viet": "Mùa xuân trời lúc lạnh lúc nóng, rất dễ bị cảm. Lúc này nhất định phải chú ý giữ ấm, ngoài ra tốt nhất nên thường mở cửa sổ cho thoáng khí.",
+     "nguoiPinyin": [
+      "xiǎo",
+      "lín"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "流血",
+     "pinyin": [
+      "liú",
+      "xiě"
+     ],
+     "tuLoai": "động từ",
+     "viet": "chảy máu",
+     "boSung": true
+    },
+    {
+     "trung": "擦",
+     "pinyin": [
+      "cā"
+     ],
+     "tuLoai": "động từ",
+     "viet": "lau, chùi",
+     "idTuVung": "tu-1059",
+     "capHsk": 4
+    },
+    {
+     "trung": "气候",
+     "pinyin": [
+      "qì",
+      "hòu"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "khí hậu",
+     "idTuVung": "tu-1578",
+     "capHsk": 4
+    },
+    {
+     "trung": "估计",
+     "pinyin": [
+      "gū",
+      "jì"
+     ],
+     "tuLoai": "động từ",
+     "viet": "ước đoán, chắc là",
+     "idTuVung": "tu-1274",
+     "capHsk": 4
+    },
+    {
+     "trung": "咳嗽",
+     "pinyin": [
+      "ké",
+      "sou"
+     ],
+     "tuLoai": "động từ",
+     "viet": "ho",
+     "idTuVung": "tu-1431",
+     "capHsk": 4
+    },
+    {
+     "trung": "严重",
+     "pinyin": [
+      "yán",
+      "zhòng"
+     ],
+     "tuLoai": "tính từ",
+     "viet": "nghiêm trọng, nặng",
+     "idTuVung": "tu-1856",
+     "capHsk": 4
+    },
+    {
+     "trung": "窗户",
+     "pinyin": [
+      "chuāng",
+      "hu"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "cửa sổ",
+     "idTuVung": "tu-1089",
+     "capHsk": 4
+    },
+    {
+     "trung": "空气",
+     "pinyin": [
+      "kōng",
+      "qì"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "không khí",
+     "idTuVung": "tu-1439",
+     "capHsk": 4
+    }
+   ]
+  },
+  {
+   "so": 2,
+   "am": "07-2",
+   "boiCanh": {
+    "trung": "小夏和小雨聊小雨抽烟的事情",
+    "pinyin": [
+     "xiǎo",
+     "Xià",
+     "hé",
+     "Xiǎo",
+     "yǔ",
+     "liáo",
+     "Xiǎo",
+     "yǔ",
+     "chōu",
+     "yān",
+     "de",
+     "shì",
+     "qing"
+    ],
+    "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (雨). 小 đọc thành thanh 2 khi đứng trước thanh 3 (雨).",
+    "viet": "Tiểu Hạ và Tiểu Vũ nói chuyện về việc Tiểu Vũ hút thuốc"
+   },
+   "cau": [
+    {
+     "trung": "你咳嗽好点儿了吗？医生怎么说的？",
+     "pinyin": [
+      "nǐ",
+      "ké",
+      "sou",
+      "hǎo",
+      "diǎnr",
+      "",
+      "le",
+      "ma",
+      "",
+      "yī",
+      "shēng",
+      "zěn",
+      "me",
+      "shuō",
+      "de",
+      ""
+     ],
+     "ghiChuBienDieu": "好 đọc thành thanh 2 khi đứng trước thanh 3 (点).",
+     "nguoi": "小夏",
+     "viet": "Cậu đỡ ho chưa? Bác sĩ nói sao?",
+     "nguoiPinyin": [
+      "xiǎo",
+      "xià"
+     ]
+    },
+    {
+     "trung": "还是老样子，他让我以后不要再抽烟了。",
+     "pinyin": [
+      "hái",
+      "shì",
+      "lǎo",
+      "yàng",
+      "zi",
+      "",
+      "tā",
+      "ràng",
+      "wǒ",
+      "yǐ",
+      "hòu",
+      "bù",
+      "yào",
+      "zài",
+      "chōu",
+      "yān",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (要). 我 đọc thành thanh 2 khi đứng trước thanh 3 (以).",
+     "nguoi": "小雨",
+     "viet": "Vẫn thế thôi, bác sĩ bảo sau này đừng hút thuốc nữa.",
+     "nguoiPinyin": [
+      "xiǎo",
+      "yǔ"
+     ]
+    },
+    {
+     "trung": "抽烟对身体一点儿好处也没有。",
+     "pinyin": [
+      "chōu",
+      "yān",
+      "duì",
+      "shēn",
+      "tǐ",
+      "yī",
+      "diǎnr",
+      "",
+      "hǎo",
+      "chù",
+      "yě",
+      "méi",
+      "yǒu",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (点).",
+     "nguoi": "小夏",
+     "viet": "Hút thuốc chẳng có chút lợi nào cho sức khoẻ.",
+     "nguoiPinyin": [
+      "xiǎo",
+      "xià"
+     ]
+    },
+    {
+     "trung": "我也知道，可是我觉得抽烟这个动作看上去很帅。",
+     "pinyin": [
+      "wǒ",
+      "yě",
+      "zhī",
+      "dào",
+      "",
+      "kě",
+      "shì",
+      "wǒ",
+      "jué",
+      "de",
+      "chōu",
+      "yān",
+      "zhè",
+      "ge",
+      "dòng",
+      "zuò",
+      "kàn",
+      "shang",
+      "qu",
+      "hěn",
+      "shuài",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (也).",
+     "nguoi": "小雨",
+     "viet": "Mình cũng biết, nhưng mình thấy động tác hút thuốc trông rất ngầu.",
+     "nguoiPinyin": [
+      "xiǎo",
+      "yǔ"
+     ]
+    },
+    {
+     "trung": "等你身体出现问题了，后悔就来不及了。",
+     "pinyin": [
+      "děng",
+      "nǐ",
+      "shēn",
+      "tǐ",
+      "chū",
+      "xiàn",
+      "wèn",
+      "tí",
+      "le",
+      "",
+      "hòu",
+      "huǐ",
+      "jiù",
+      "lái",
+      "bu",
+      "jí",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "等 đọc thành thanh 2 khi đứng trước thanh 3 (你).",
+     "nguoi": "小夏",
+     "viet": "Đợi đến khi sức khoẻ có vấn đề thì hối hận cũng không kịp.",
+     "nguoiPinyin": [
+      "xiǎo",
+      "xià"
+     ]
+    },
+    {
+     "trung": "其实家人也一直反对我抽烟，我自己却觉得没什么。但最近总是咳嗽，所以我有些担心了。",
+     "pinyin": [
+      "qí",
+      "shí",
+      "jiā",
+      "rén",
+      "yě",
+      "yī",
+      "zhí",
+      "fǎn",
+      "duì",
+      "wǒ",
+      "chōu",
+      "yān",
+      "",
+      "wǒ",
+      "zì",
+      "jǐ",
+      "què",
+      "jué",
+      "de",
+      "méi",
+      "shén",
+      "me",
+      "",
+      "dàn",
+      "zuì",
+      "jìn",
+      "zǒng",
+      "shì",
+      "ké",
+      "sou",
+      "",
+      "suǒ",
+      "yǐ",
+      "wǒ",
+      "yǒu",
+      "xiē",
+      "dān",
+      "xīn",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (直). 所以我有: có 4 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "nguoi": "小雨",
+     "viet": "Thật ra người nhà cũng luôn phản đối mình hút thuốc, còn mình lại thấy chẳng sao. Nhưng dạo này cứ ho mãi nên mình hơi lo.",
+     "nguoiPinyin": [
+      "xiǎo",
+      "yǔ"
+     ]
+    },
+    {
+     "trung": "抽烟不仅对自己没好处，还会影响周围人的身体健康。为了你和你的家人，别再抽了。",
+     "pinyin": [
+      "chōu",
+      "yān",
+      "bù",
+      "jǐn",
+      "duì",
+      "zì",
+      "jǐ",
+      "méi",
+      "hǎo",
+      "chù",
+      "",
+      "hái",
+      "huì",
+      "yǐng",
+      "xiǎng",
+      "zhōu",
+      "wéi",
+      "rén",
+      "de",
+      "shēn",
+      "tǐ",
+      "jiàn",
+      "kāng",
+      "",
+      "wèi",
+      "le",
+      "nǐ",
+      "hé",
+      "nǐ",
+      "de",
+      "jiā",
+      "rén",
+      "",
+      "bié",
+      "zài",
+      "chōu",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "影 đọc thành thanh 2 khi đứng trước thanh 3 (响).",
+     "nguoi": "小夏",
+     "viet": "Hút thuốc không những có hại cho mình mà còn ảnh hưởng đến sức khoẻ người xung quanh. Vì cậu và gia đình, đừng hút nữa.",
+     "nguoiPinyin": [
+      "xiǎo",
+      "xià"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "抽烟",
+     "pinyin": [
+      "chōu",
+      "yān"
+     ],
+     "tuLoai": "động từ",
+     "viet": "hút thuốc"
+    },
+    {
+     "trung": "动作",
+     "pinyin": [
+      "dòng",
+      "zuò"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "động tác",
+     "idTuVung": "tu-1167",
+     "capHsk": 4
+    },
+    {
+     "trung": "帅",
+     "pinyin": [
+      "shuài"
+     ],
+     "tuLoai": "tính từ",
+     "viet": "đẹp trai, ngầu",
+     "idTuVung": "tu-1690",
+     "capHsk": 4
+    },
+    {
+     "trung": "出现",
+     "pinyin": [
+      "chū",
+      "xiàn"
+     ],
+     "tuLoai": "động từ",
+     "viet": "xuất hiện",
+     "idTuVung": "tu-1095",
+     "capHsk": 4
+    },
+    {
+     "trung": "后悔",
+     "pinyin": [
+      "hòu",
+      "huǐ"
+     ],
+     "tuLoai": "động từ",
+     "viet": "hối hận",
+     "idTuVung": "tu-1297",
+     "capHsk": 4
+    },
+    {
+     "trung": "来不及",
+     "pinyin": [
+      "lái",
+      "bu",
+      "jí"
+     ],
+     "tuLoai": "động từ",
+     "viet": "không kịp",
+     "idTuVung": "tu-1449",
+     "capHsk": 4
+    },
+    {
+     "trung": "反对",
+     "pinyin": [
+      "fǎn",
+      "duì"
+     ],
+     "tuLoai": "động từ",
+     "viet": "phản đối",
+     "idTuVung": "tu-1189",
+     "capHsk": 4
+    }
+   ]
+  },
+  {
+   "so": 3,
+   "am": "07-3",
+   "boiCanh": {
+    "trung": "小李和小林聊电脑对身体的影响",
+    "pinyin": [
+     "xiǎo",
+     "Lǐ",
+     "hé",
+     "xiǎo",
+     "Lín",
+     "liáo",
+     "diàn",
+     "nǎo",
+     "duì",
+     "shēn",
+     "tǐ",
+     "de",
+     "yǐng",
+     "xiǎng"
+    ],
+    "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (李). 影 đọc thành thanh 2 khi đứng trước thanh 3 (响).",
+    "viet": "Tiểu Lý và Tiểu Lâm nói chuyện về ảnh hưởng của máy tính đến sức khoẻ"
+   },
+   "cau": [
+    {
+     "trung": "我最近眼睛总是跳，大夫说是因为我长时间看电脑，眼睛太累。",
+     "pinyin": [
+      "wǒ",
+      "zuì",
+      "jìn",
+      "yǎn",
+      "jing",
+      "zǒng",
+      "shì",
+      "tiào",
+      "",
+      "dài",
+      "fu",
+      "shuō",
+      "shì",
+      "yīn",
+      "wèi",
+      "wǒ",
+      "cháng",
+      "shí",
+      "jiān",
+      "kàn",
+      "diàn",
+      "nǎo",
+      "",
+      "yǎn",
+      "jing",
+      "tài",
+      "lèi",
+      ""
+     ],
+     "nguoi": "小李",
+     "viet": "Dạo này mắt mình hay giật, bác sĩ nói vì mình nhìn máy tính lâu quá, mắt mỏi.",
+     "nguoiPinyin": [
+      "xiǎo",
+      "lǐ"
+     ]
+    },
+    {
+     "trung": "长时间坐在电脑前面工作，眼睛很容易累。最好是每过一小时就休息休息，然后再开始工作。",
+     "pinyin": [
+      "cháng",
+      "shí",
+      "jiān",
+      "zuò",
+      "zài",
+      "diàn",
+      "nǎo",
+      "qián",
+      "mian",
+      "gōng",
+      "zuò",
+      "",
+      "yǎn",
+      "jing",
+      "hěn",
+      "róng",
+      "yì",
+      "lèi",
+      "",
+      "zuì",
+      "hǎo",
+      "shì",
+      "měi",
+      "guò",
+      "yī",
+      "xiǎo",
+      "shí",
+      "jiù",
+      "xiū",
+      "xi",
+      "xiū",
+      "xi",
+      "",
+      "rán",
+      "hòu",
+      "zài",
+      "kāi",
+      "shǐ",
+      "gōng",
+      "zuò",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (小).",
+     "nguoi": "小林",
+     "viet": "Ngồi làm việc trước máy tính lâu, mắt rất dễ mỏi. Tốt nhất cứ mỗi tiếng nghỉ một chút rồi mới làm tiếp.",
+     "nguoiPinyin": [
+      "xiǎo",
+      "lín"
+     ]
+    },
+    {
+     "trung": "医生也这么说，他还告诉我要多向远处看看，尤其是多看看绿色的植物。",
+     "pinyin": [
+      "yī",
+      "shēng",
+      "yě",
+      "zhè",
+      "me",
+      "shuō",
+      "",
+      "tā",
+      "hái",
+      "gào",
+      "su",
+      "wǒ",
+      "yào",
+      "duō",
+      "xiàng",
+      "yuǎn",
+      "chù",
+      "kàn",
+      "kan",
+      "",
+      "yóu",
+      "qí",
+      "shì",
+      "duō",
+      "kàn",
+      "kan",
+      "lǜ",
+      "sè",
+      "de",
+      "zhí",
+      "wù",
+      ""
+     ],
+     "nguoi": "小李",
+     "viet": "Bác sĩ cũng nói vậy, còn dặn mình nên nhìn ra xa nhiều hơn, nhất là nhìn cây xanh.",
+     "nguoiPinyin": [
+      "xiǎo",
+      "lǐ"
+     ]
+    },
+    {
+     "trung": "长时间对着电脑不仅对眼睛不好，身体也会不舒服。研究发现，如果人一天静坐超过6小时，就会影响身体健康。",
+     "pinyin": [
+      "cháng",
+      "shí",
+      "jiān",
+      "duì",
+      "zhe",
+      "diàn",
+      "nǎo",
+      "bù",
+      "jǐn",
+      "duì",
+      "yǎn",
+      "jing",
+      "bù",
+      "hǎo",
+      "",
+      "shēn",
+      "tǐ",
+      "yě",
+      "huì",
+      "bù",
+      "shū",
+      "fu",
+      "",
+      "yán",
+      "jiū",
+      "fā",
+      "xiàn",
+      "",
+      "rú",
+      "guǒ",
+      "rén",
+      "yī",
+      "tiān",
+      "jìng",
+      "zuò",
+      "chāo",
+      "guò",
+      "liù",
+      "xiǎo",
+      "shí",
+      "",
+      "jiù",
+      "huì",
+      "yǐng",
+      "xiǎng",
+      "shēn",
+      "tǐ",
+      "jiàn",
+      "kāng",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (天). 体 đọc thành thanh 2 khi đứng trước thanh 3 (也). 影 đọc thành thanh 2 khi đứng trước thanh 3 (响).",
+     "nguoi": "小林",
+     "viet": "Nhìn máy tính lâu không những hại mắt mà người cũng thấy khó chịu. Nghiên cứu cho thấy nếu một ngày ngồi yên quá 6 tiếng sẽ ảnh hưởng sức khoẻ.",
+     "nguoiPinyin": [
+      "xiǎo",
+      "lín"
+     ]
+    },
+    {
+     "trung": "是啊！像咱们这些久坐办公室的人要注意，有时间应该多站起来活动活动。",
+     "pinyin": [
+      "shì",
+      "a",
+      "",
+      "xiàng",
+      "zán",
+      "men",
+      "zhè",
+      "xiē",
+      "jiǔ",
+      "zuò",
+      "bàn",
+      "gōng",
+      "shì",
+      "de",
+      "rén",
+      "yào",
+      "zhù",
+      "yì",
+      "",
+      "yǒu",
+      "shí",
+      "jiān",
+      "yīng",
+      "gāi",
+      "duō",
+      "zhàn",
+      "qi",
+      "lai",
+      "huó",
+      "dòng",
+      "huó",
+      "dòng",
+      ""
+     ],
+     "nguoi": "小李",
+     "viet": "Đúng vậy! Những người ngồi văn phòng lâu như mình phải chú ý, có thời gian nên đứng dậy vận động.",
+     "nguoiPinyin": [
+      "xiǎo",
+      "lǐ"
+     ]
+    },
+    {
+     "trung": "好，咱们午饭后就去附近的公园散散步吧。",
+     "pinyin": [
+      "hǎo",
+      "",
+      "zán",
+      "men",
+      "wǔ",
+      "fàn",
+      "hòu",
+      "jiù",
+      "qù",
+      "fù",
+      "jìn",
+      "de",
+      "gōng",
+      "yuán",
+      "sàn",
+      "san",
+      "bù",
+      "ba",
+      ""
+     ],
+     "nguoi": "小林",
+     "viet": "Được, ăn trưa xong mình ra công viên gần đây đi dạo nhé.",
+     "nguoiPinyin": [
+      "xiǎo",
+      "lín"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "大夫",
+     "pinyin": [
+      "dài",
+      "fu"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "bác sĩ",
+     "idTuVung": "tu-1121",
+     "capHsk": 4
+    },
+    {
+     "trung": "植物",
+     "pinyin": [
+      "zhí",
+      "wù"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "thực vật, cây cối",
+     "idTuVung": "tu-1954",
+     "capHsk": 4
+    },
+    {
+     "trung": "研究",
+     "pinyin": [
+      "yán",
+      "jiū"
+     ],
+     "tuLoai": "động từ",
+     "viet": "nghiên cứu",
+     "idTuVung": "tu-1852",
+     "capHsk": 4
+    },
+    {
+     "trung": "超过",
+     "pinyin": [
+      "chāo",
+      "guò"
+     ],
+     "tuLoai": "động từ",
+     "viet": "vượt quá",
+     "idTuVung": "tu-1071",
+     "capHsk": 4
+    },
+    {
+     "trung": "散步",
+     "pinyin": [
+      "sàn",
+      "bù"
+     ],
+     "tuLoai": "động từ",
+     "viet": "đi dạo",
+     "idTuVung": "tu-1626",
+     "capHsk": 4
+    }
+   ]
+  },
+  {
+   "so": 4,
+   "am": "07-4",
+   "doanVan": true,
+   "dauDoan": [
+    0
+   ],
+   "cau": [
+    {
+     "trung": "每个人都希望自己健康，那么什么才是健康呢？",
+     "pinyin": [
+      "měi",
+      "ge",
+      "rén",
+      "dōu",
+      "xī",
+      "wàng",
+      "zì",
+      "jǐ",
+      "jiàn",
+      "kāng",
+      "",
+      "nà",
+      "me",
+      "shén",
+      "me",
+      "cái",
+      "shì",
+      "jiàn",
+      "kāng",
+      "ne",
+      ""
+     ],
+     "viet": "Ai cũng mong mình khoẻ mạnh, vậy thế nào mới là khoẻ mạnh?"
+    },
+    {
+     "trung": "过去，人们认为健康就是指身体不生病。",
+     "pinyin": [
+      "guò",
+      "qù",
+      "",
+      "rén",
+      "men",
+      "rèn",
+      "wéi",
+      "jiàn",
+      "kāng",
+      "jiù",
+      "shì",
+      "zhǐ",
+      "shēn",
+      "tǐ",
+      "bù",
+      "shēng",
+      "bìng",
+      ""
+     ],
+     "viet": "Trước kia người ta cho rằng khoẻ mạnh chỉ là cơ thể không ốm đau."
+    },
+    {
+     "trung": "但是，现在人们认识到，健康还指精神上的健康。",
+     "pinyin": [
+      "dàn",
+      "shì",
+      "",
+      "xiàn",
+      "zài",
+      "rén",
+      "men",
+      "rèn",
+      "shi",
+      "dào",
+      "",
+      "jiàn",
+      "kāng",
+      "hái",
+      "zhǐ",
+      "jīng",
+      "shén",
+      "shang",
+      "de",
+      "jiàn",
+      "kāng",
+      ""
+     ],
+     "viet": "Nhưng bây giờ người ta nhận ra, khoẻ mạnh còn là khoẻ mạnh về tinh thần."
+    },
+    {
+     "trung": "只有身体和精神都健康，才算是真正的健康。",
+     "pinyin": [
+      "zhǐ",
+      "yǒu",
+      "shēn",
+      "tǐ",
+      "hé",
+      "jīng",
+      "shén",
+      "dōu",
+      "jiàn",
+      "kāng",
+      "",
+      "cái",
+      "suàn",
+      "shì",
+      "zhēn",
+      "zhèng",
+      "de",
+      "jiàn",
+      "kāng",
+      ""
+     ],
+     "ghiChuBienDieu": "只 đọc thành thanh 2 khi đứng trước thanh 3 (有).",
+     "viet": "Chỉ khi cả thể chất và tinh thần đều khoẻ mới tính là khoẻ mạnh thật sự."
+    },
+    {
+     "trung": "有一位教授用数字来说明健康有多么重要：要是健康是1，其他都是1后面的0；如果没有1，不管有多少0也没用。",
+     "pinyin": [
+      "yǒu",
+      "yī",
+      "wèi",
+      "jiào",
+      "shòu",
+      "yòng",
+      "shù",
+      "zì",
+      "lái",
+      "shuō",
+      "míng",
+      "jiàn",
+      "kāng",
+      "yǒu",
+      "duō",
+      "me",
+      "zhòng",
+      "yào",
+      "",
+      "yào",
+      "shi",
+      "jiàn",
+      "kāng",
+      "shì",
+      "yī",
+      "",
+      "qí",
+      "tā",
+      "dōu",
+      "shì",
+      "yī",
+      "hòu",
+      "miàn",
+      "de",
+      "líng",
+      "",
+      "rú",
+      "guǒ",
+      "méi",
+      "yǒu",
+      "yī",
+      "",
+      "bù",
+      "guǎn",
+      "yǒu",
+      "duō",
+      "shao",
+      "líng",
+      "yě",
+      "méi",
+      "yòng",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (位). 管 đọc thành thanh 2 khi đứng trước thanh 3 (有).",
+     "viet": "Có một giáo sư dùng con số để nói sức khoẻ quan trọng thế nào: nếu sức khoẻ là số 1 thì mọi thứ khác là các số 0 đứng sau số 1; nếu không có số 1 thì bao nhiêu số 0 cũng vô dụng."
+    },
+    {
+     "trung": "所以我们平时一定要注意锻炼，别等健康出问题了才后悔。",
+     "pinyin": [
+      "suǒ",
+      "yǐ",
+      "wǒ",
+      "men",
+      "píng",
+      "shí",
+      "yī",
+      "dìng",
+      "yào",
+      "zhù",
+      "yì",
+      "duàn",
+      "liàn",
+      "",
+      "bié",
+      "děng",
+      "jiàn",
+      "kāng",
+      "chū",
+      "wèn",
+      "tí",
+      "le",
+      "cái",
+      "hòu",
+      "huǐ",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (定). 所以我: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "viet": "Vì vậy ngày thường chúng ta nhất định phải chú ý rèn luyện, đừng đợi sức khoẻ có vấn đề mới hối hận."
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "指",
+     "pinyin": [
+      "zhǐ"
+     ],
+     "tuLoai": "động từ",
+     "viet": "chỉ, ý nói",
+     "idTuVung": "tu-1939",
+     "capHsk": 4
+    },
+    {
+     "trung": "精神",
+     "pinyin": [
+      "jīng",
+      "shén"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "tinh thần",
+     "boSung": true
+    },
+    {
+     "trung": "教授",
+     "pinyin": [
+      "jiào",
+      "shòu"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "giáo sư",
+     "idTuVung": "tu-1351",
+     "capHsk": 4
+    },
+    {
+     "trung": "数字",
+     "pinyin": [
+      "shù",
+      "zì"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "con số",
+     "idTuVung": "tu-1702",
+     "capHsk": 4
+    },
+    {
+     "trung": "说明",
+     "pinyin": [
+      "shuō",
+      "míng"
+     ],
+     "tuLoai": "động từ",
+     "viet": "giải thích, cho thấy",
+     "idTuVung": "tu-1698",
+     "capHsk": 4
+    },
+    {
+     "trung": "要是",
+     "pinyin": [
+      "yào",
+      "shi"
+     ],
+     "tuLoai": "liên từ",
+     "viet": "nếu",
+     "idTuVung": "tu-1858",
+     "capHsk": 4
+    }
+   ]
+  },
+  {
+   "so": 5,
+   "am": "07-5",
+   "doanVan": true,
+   "dauDoan": [
+    0
+   ],
+   "cau": [
+    {
+     "trung": "我听一位医生说过一句话：“最好的医生是自己，最好的药是时间，最好的运动是散步。”",
+     "pinyin": [
+      "wǒ",
+      "tīng",
+      "yī",
+      "wèi",
+      "yī",
+      "shēng",
+      "shuō",
+      "guo",
+      "yī",
+      "jù",
+      "huà",
+      "",
+      "",
+      "zuì",
+      "hǎo",
+      "de",
+      "yī",
+      "shēng",
+      "shì",
+      "zì",
+      "jǐ",
+      "",
+      "zuì",
+      "hǎo",
+      "de",
+      "yào",
+      "shì",
+      "shí",
+      "jiān",
+      "",
+      "zuì",
+      "hǎo",
+      "de",
+      "yùn",
+      "dòng",
+      "shì",
+      "sàn",
+      "bù",
+      "",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (位). 一 đọc thành yí vì đứng trước thanh 4 (句).",
+     "viet": "Tôi từng nghe một bác sĩ nói: \"Bác sĩ giỏi nhất là chính mình, thuốc tốt nhất là thời gian, môn thể thao tốt nhất là đi dạo.\""
+    },
+    {
+     "trung": "前两条我理解得不深，最后一条我完全同意。",
+     "pinyin": [
+      "qián",
+      "liǎng",
+      "tiáo",
+      "wǒ",
+      "lǐ",
+      "jiě",
+      "de",
+      "bù",
+      "shēn",
+      "",
+      "zuì",
+      "hòu",
+      "yī",
+      "tiáo",
+      "wǒ",
+      "wán",
+      "quán",
+      "tóng",
+      "yì",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (条). 我理解: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "viet": "Hai câu đầu tôi hiểu chưa sâu, câu cuối thì tôi hoàn toàn đồng ý."
+    },
+    {
+     "trung": "散步是生活中最简单的锻炼方法，既可以活动身体，又可以减肥，而且不会像跑步那样辛苦。",
+     "pinyin": [
+      "sàn",
+      "bù",
+      "shì",
+      "shēng",
+      "huó",
+      "zhōng",
+      "zuì",
+      "jiǎn",
+      "dān",
+      "de",
+      "duàn",
+      "liàn",
+      "fāng",
+      "fǎ",
+      "",
+      "jì",
+      "kě",
+      "yǐ",
+      "huó",
+      "dòng",
+      "shēn",
+      "tǐ",
+      "",
+      "yòu",
+      "kě",
+      "yǐ",
+      "jiǎn",
+      "féi",
+      "",
+      "ér",
+      "qiě",
+      "bù",
+      "huì",
+      "xiàng",
+      "pǎo",
+      "bù",
+      "nà",
+      "yàng",
+      "xīn",
+      "kǔ",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (会). 可 đọc thành thanh 2 khi đứng trước thanh 3 (以). 可以减: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "viet": "Đi dạo là cách rèn luyện đơn giản nhất trong cuộc sống, vừa vận động cơ thể vừa giảm cân, lại không vất vả như chạy bộ."
+    },
+    {
+     "trung": "晚饭后，一家人一起出去散散步，是一件很幸福的事情。",
+     "pinyin": [
+      "wǎn",
+      "fàn",
+      "hòu",
+      "",
+      "yī",
+      "jiā",
+      "rén",
+      "yī",
+      "qǐ",
+      "chū",
+      "qu",
+      "sàn",
+      "san",
+      "bù",
+      "",
+      "shì",
+      "yī",
+      "jiàn",
+      "hěn",
+      "xìng",
+      "fú",
+      "de",
+      "shì",
+      "qing",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (家). 一 đọc thành yì vì đứng trước thanh 3 (起). 一 đọc thành yí vì đứng trước thanh 4 (件).",
+     "viet": "Sau bữa tối, cả nhà cùng ra ngoài đi dạo là một việc rất hạnh phúc."
+    },
+    {
+     "trung": "肚子吃饱了需要活动，家人忙了一天需要交流，夫妻说说一天的工作能加深感情，听孩子谈谈学校里有意思的事，一天的烦恼就都跑掉了。",
+     "pinyin": [
+      "dù",
+      "zi",
+      "chī",
+      "bǎo",
+      "le",
+      "xū",
+      "yào",
+      "huó",
+      "dòng",
+      "",
+      "jiā",
+      "rén",
+      "máng",
+      "le",
+      "yī",
+      "tiān",
+      "xū",
+      "yào",
+      "jiāo",
+      "liú",
+      "",
+      "fū",
+      "qī",
+      "shuō",
+      "shuo",
+      "yī",
+      "tiān",
+      "de",
+      "gōng",
+      "zuò",
+      "néng",
+      "jiā",
+      "shēn",
+      "gǎn",
+      "qíng",
+      "",
+      "tīng",
+      "hái",
+      "zi",
+      "tán",
+      "tan",
+      "xué",
+      "xiào",
+      "li",
+      "yǒu",
+      "yì",
+      "si",
+      "de",
+      "shì",
+      "",
+      "yī",
+      "tiān",
+      "de",
+      "fán",
+      "nǎo",
+      "jiù",
+      "dōu",
+      "pǎo",
+      "diào",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (天). 一 đọc thành yì vì đứng trước thanh 1 (天). 一 đọc thành yì vì đứng trước thanh 1 (天).",
+     "viet": "Ăn no cần vận động, cả nhà bận cả ngày cần trò chuyện; vợ chồng kể nhau nghe công việc trong ngày giúp tình cảm thêm sâu đậm, nghe con kể chuyện vui ở trường, bao phiền muộn trong ngày đều tan biến."
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "既",
+     "pinyin": [
+      "jì"
+     ],
+     "tuLoai": "phó từ",
+     "viet": "vừa… (dùng với 又)",
+     "boSung": true,
+     "idTuVung": "tu-1319",
+     "capHsk": 4
+    },
+    {
+     "trung": "减肥",
+     "pinyin": [
+      "jiǎn",
+      "féi"
+     ],
+     "tuLoai": "động từ",
+     "viet": "giảm cân"
+    },
+    {
+     "trung": "辛苦",
+     "pinyin": [
+      "xīn",
+      "kǔ"
+     ],
+     "tuLoai": "tính từ",
+     "viet": "vất vả",
+     "idTuVung": "tu-1826",
+     "capHsk": 4
+    },
+    {
+     "trung": "肚子",
+     "pinyin": [
+      "dù",
+      "zi"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "bụng",
+     "idTuVung": "tu-1182",
+     "capHsk": 4
+    },
+    {
+     "trung": "感情",
+     "pinyin": [
+      "gǎn",
+      "qíng"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "tình cảm",
+     "idTuVung": "tu-1231",
+     "capHsk": 4
+    },
+    {
+     "trung": "烦恼",
+     "pinyin": [
+      "fán",
+      "nǎo"
+     ],
+     "tuLoai": "tính từ",
+     "viet": "phiền muộn, buồn phiền",
+     "idTuVung": "tu-1196",
+     "capHsk": 4
+    },
+    {
+     "trung": "掉",
+     "pinyin": [
+      "diào"
+     ],
+     "tuLoai": "động từ",
+     "viet": "mất, hết (sau động từ, chỉ kết quả)",
+     "idTuVung": "tu-1155",
+     "capHsk": 4
+    }
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": {
+    "trung": "估计",
+    "viet": "Ước đoán, chắc là"
+   },
+   "mau": "(Chủ ngữ +) 估计 + động từ / mệnh đề",
+   "giaiThich": "Động từ 估计: dựa vào một số tình hình mà suy đoán đại khái về sự việc (chắc là, ước chừng).",
+   "viDu": [
+    {
+     "trung": "我还不习惯北方的气候，估计是天气太干。",
+     "pinyin": [
+      "wǒ",
+      "hái",
+      "bù",
+      "xí",
+      "guàn",
+      "běi",
+      "fāng",
+      "de",
+      "qì",
+      "hòu",
+      "",
+      "gū",
+      "jì",
+      "shì",
+      "tiān",
+      "qì",
+      "tài",
+      "gān",
+      ""
+     ],
+     "viet": "Tôi chưa quen khí hậu miền Bắc, chắc là thời tiết khô quá."
+    },
+    {
+     "trung": "你有没有去问问小王？估计他应该有办法。",
+     "pinyin": [
+      "nǐ",
+      "yǒu",
+      "méi",
+      "yǒu",
+      "qù",
+      "wèn",
+      "wen",
+      "xiǎo",
+      "Wáng",
+      "",
+      "gū",
+      "jì",
+      "tā",
+      "yīng",
+      "gāi",
+      "yǒu",
+      "bàn",
+      "fǎ",
+      ""
+     ],
+     "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (有).",
+     "viet": "Bạn đã hỏi Tiểu Vương chưa? Chắc cậu ấy có cách."
+    },
+    {
+     "trung": "机场通知飞机晚点一个小时，估计他下午六点才能到上海。",
+     "pinyin": [
+      "jī",
+      "chǎng",
+      "tōng",
+      "zhī",
+      "fēi",
+      "jī",
+      "wǎn",
+      "diǎn",
+      "yī",
+      "ge",
+      "xiǎo",
+      "shí",
+      "",
+      "gū",
+      "jì",
+      "tā",
+      "xià",
+      "wǔ",
+      "liù",
+      "diǎn",
+      "cái",
+      "néng",
+      "dào",
+      "Shàng",
+      "hǎi",
+      ""
+     ],
+     "ghiChuBienDieu": "晚 đọc thành thanh 2 khi đứng trước thanh 3 (点).",
+     "viet": "Sân bay thông báo máy bay trễ một tiếng, chắc sáu giờ chiều anh ấy mới đến được Thượng Hải."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "___，我们还是下次再去吧。",
+      "pinyin": [
+       "",
+       "",
+       "",
+       "",
+       "wǒ",
+       "men",
+       "hái",
+       "shì",
+       "xià",
+       "cì",
+       "zài",
+       "qù",
+       "ba",
+       ""
+      ]
+     },
+     "goiY": "估计",
+     "mau": {
+      "trung": "估计现在去已经来不及了，我们还是下次再去吧。",
+      "pinyin": [
+       "gū",
+       "jì",
+       "xiàn",
+       "zài",
+       "qù",
+       "yǐ",
+       "jīng",
+       "lái",
+       "bu",
+       "jí",
+       "le",
+       "",
+       "wǒ",
+       "men",
+       "hái",
+       "shì",
+       "xià",
+       "cì",
+       "zài",
+       "qù",
+       "ba",
+       ""
+      ],
+      "viet": "Chắc bây giờ đi cũng không kịp rồi, chúng ta để lần sau hẵng đi."
+     }
+    },
+    {
+     "de": {
+      "trung": "我现在就过去，___。",
+      "pinyin": [
+       "wǒ",
+       "xiàn",
+       "zài",
+       "jiù",
+       "guò",
+       "qu",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "估计",
+     "mau": {
+      "trung": "我现在就过去，估计半个小时就能到。",
+      "pinyin": [
+       "wǒ",
+       "xiàn",
+       "zài",
+       "jiù",
+       "guò",
+       "qu",
+       "",
+       "gū",
+       "jì",
+       "bàn",
+       "ge",
+       "xiǎo",
+       "shí",
+       "jiù",
+       "néng",
+       "dào",
+       ""
+      ],
+      "viet": "Tôi đi ngay đây, chắc nửa tiếng là tới."
+     }
+    },
+    {
+     "de": {
+      "trung": "你可以上网买书，___。",
+      "pinyin": [
+       "nǐ",
+       "kě",
+       "yǐ",
+       "shàng",
+       "wǎng",
+       "mǎi",
+       "shū",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "你可以: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu. 网 đọc thành thanh 2 khi đứng trước thanh 3 (买)."
+     },
+     "goiY": "估计",
+     "mau": {
+      "trung": "你可以上网买书，估计会便宜一些。",
+      "pinyin": [
+       "nǐ",
+       "kě",
+       "yǐ",
+       "shàng",
+       "wǎng",
+       "mǎi",
+       "shū",
+       "",
+       "gū",
+       "jì",
+       "huì",
+       "pián",
+       "yi",
+       "yī",
+       "xiē",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (些). 你可以: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu. 网 đọc thành thanh 2 khi đứng trước thanh 3 (买).",
+      "viet": "Bạn có thể mua sách trên mạng, chắc sẽ rẻ hơn một chút."
+     }
+    }
+   ]
+  },
+  {
+   "ten": {
+    "trung": "来不及",
+    "viet": "Không kịp"
+   },
+   "mau": "来不及 (+ động từ); trái nghĩa: 来得及",
+   "giaiThich": "Động từ 来不及: vì thời gian ngắn nên không kịp làm. Có thể dùng một mình hoặc theo sau là động từ. Dạng khẳng định là 来得及 (kịp).",
+   "viDu": [
+    {
+     "trung": "等你身体出现问题了，后悔就来不及了。",
+     "pinyin": [
+      "děng",
+      "nǐ",
+      "shēn",
+      "tǐ",
+      "chū",
+      "xiàn",
+      "wèn",
+      "tí",
+      "le",
+      "",
+      "hòu",
+      "huǐ",
+      "jiù",
+      "lái",
+      "bu",
+      "jí",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "等 đọc thành thanh 2 khi đứng trước thanh 3 (你).",
+     "viet": "Đợi đến khi sức khoẻ có vấn đề thì hối hận cũng không kịp."
+    },
+    {
+     "trung": "今天来不及开会了，明天我们再找时间说这个问题吧。",
+     "pinyin": [
+      "jīn",
+      "tiān",
+      "lái",
+      "bu",
+      "jí",
+      "kāi",
+      "huì",
+      "le",
+      "",
+      "míng",
+      "tiān",
+      "wǒ",
+      "men",
+      "zài",
+      "zhǎo",
+      "shí",
+      "jiān",
+      "shuō",
+      "zhè",
+      "ge",
+      "wèn",
+      "tí",
+      "ba",
+      ""
+     ],
+     "viet": "Hôm nay không kịp họp nữa, mai chúng ta tìm thời gian bàn vấn đề này."
+    },
+    {
+     "trung": "你不是和同学约了下午两点见面吗？再不走就来不及了。",
+     "pinyin": [
+      "nǐ",
+      "bù",
+      "shì",
+      "hé",
+      "tóng",
+      "xué",
+      "yuē",
+      "le",
+      "xià",
+      "wǔ",
+      "liǎng",
+      "diǎn",
+      "jiàn",
+      "miàn",
+      "ma",
+      "",
+      "zài",
+      "bù",
+      "zǒu",
+      "jiù",
+      "lái",
+      "bu",
+      "jí",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (是). 午两点: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "viet": "Chẳng phải bạn hẹn bạn học hai giờ chiều gặp sao? Không đi ngay là không kịp đâu."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "节目8点开始，___。",
+      "pinyin": [
+       "jié",
+       "mù",
+       "bā",
+       "diǎn",
+       "kāi",
+       "shǐ",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "来不及",
+     "mau": {
+      "trung": "节目8点开始，我们快走吧，不然就来不及了。",
+      "pinyin": [
+       "jié",
+       "mù",
+       "bā",
+       "diǎn",
+       "kāi",
+       "shǐ",
+       "",
+       "wǒ",
+       "men",
+       "kuài",
+       "zǒu",
+       "ba",
+       "",
+       "bù",
+       "rán",
+       "jiù",
+       "lái",
+       "bu",
+       "jí",
+       "le",
+       ""
+      ],
+      "viet": "Chương trình 8 giờ bắt đầu, mình đi nhanh lên, không thì không kịp."
+     }
+    },
+    {
+     "de": {
+      "trung": "我本来打算去图书馆还书，___。",
+      "pinyin": [
+       "wǒ",
+       "běn",
+       "lái",
+       "dǎ",
+       "suàn",
+       "qù",
+       "tú",
+       "shū",
+       "guǎn",
+       "huán",
+       "shū",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (本)."
+     },
+     "goiY": "来不及",
+     "mau": {
+      "trung": "我本来打算去图书馆还书，可是今天太忙，来不及去了。",
+      "pinyin": [
+       "wǒ",
+       "běn",
+       "lái",
+       "dǎ",
+       "suàn",
+       "qù",
+       "tú",
+       "shū",
+       "guǎn",
+       "huán",
+       "shū",
+       "",
+       "kě",
+       "shì",
+       "jīn",
+       "tiān",
+       "tài",
+       "máng",
+       "",
+       "lái",
+       "bu",
+       "jí",
+       "qù",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (本).",
+      "viet": "Tôi vốn định đến thư viện trả sách, nhưng hôm nay bận quá, không kịp đi."
+     }
+    },
+    {
+     "de": {
+      "trung": "___，原来飞机10点才起飞。",
+      "pinyin": [
+       "",
+       "",
+       "",
+       "",
+       "yuán",
+       "lái",
+       "fēi",
+       "jī",
+       "shí",
+       "",
+       "diǎn",
+       "cái",
+       "qǐ",
+       "fēi",
+       ""
+      ]
+     },
+     "goiY": "来不及",
+     "mau": {
+      "trung": "我以为来不及了，原来飞机10点才起飞。",
+      "pinyin": [
+       "wǒ",
+       "yǐ",
+       "wéi",
+       "lái",
+       "bu",
+       "jí",
+       "le",
+       "",
+       "yuán",
+       "lái",
+       "fēi",
+       "jī",
+       "shí",
+       "",
+       "diǎn",
+       "cái",
+       "qǐ",
+       "fēi",
+       ""
+      ],
+      "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (以).",
+      "viet": "Tôi tưởng không kịp rồi, hoá ra 10 giờ máy bay mới cất cánh."
+     }
+    }
+   ]
+  },
+  {
+   "ten": {
+    "trung": "离合词重叠",
+    "viet": "Lặp từ ly hợp"
+   },
+   "mau": "AB → AAB（散步 → 散散步）",
+   "giaiThich": "Từ ly hợp là động từ có cấu tạo \"động từ + tân ngữ\" như 散步, 帮忙, 睡觉, 游泳. Khi lặp lại, chỉ lặp phần đầu theo dạng AAB (散散步, 帮帮忙, 睡睡觉, 游游泳), mang ý làm trong thời gian ngắn, làm thử, thoải mái tuỳ ý. Không lặp thành ABAB (không nói 散步散步).",
+   "viDu": [
+    {
+     "trung": "咱们午饭后就去附近的公园散散步吧。",
+     "pinyin": [
+      "zán",
+      "men",
+      "wǔ",
+      "fàn",
+      "hòu",
+      "jiù",
+      "qù",
+      "fù",
+      "jìn",
+      "de",
+      "gōng",
+      "yuán",
+      "sàn",
+      "san",
+      "bù",
+      "ba",
+      ""
+     ],
+     "viet": "Ăn trưa xong mình ra công viên gần đây đi dạo một chút nhé."
+    },
+    {
+     "trung": "行李箱怎么这么重啊！你快来帮帮我的忙。",
+     "pinyin": [
+      "xíng",
+      "li",
+      "xiāng",
+      "zěn",
+      "me",
+      "zhè",
+      "me",
+      "zhòng",
+      "a",
+      "",
+      "nǐ",
+      "kuài",
+      "lái",
+      "bāng",
+      "bang",
+      "wǒ",
+      "de",
+      "máng",
+      ""
+     ],
+     "viet": "Vali sao nặng thế! Bạn mau đến giúp tôi một tay."
+    },
+    {
+     "trung": "周末马克一般在宿舍看看书、听听音乐、睡睡觉。",
+     "pinyin": [
+      "zhōu",
+      "mò",
+      "Mǎ",
+      "kè",
+      "yī",
+      "bān",
+      "zài",
+      "sù",
+      "shè",
+      "kàn",
+      "kan",
+      "shū",
+      "",
+      "tīng",
+      "ting",
+      "yīn",
+      "yuè",
+      "",
+      "shuì",
+      "shui",
+      "jiào",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (般).",
+     "viet": "Cuối tuần Mark thường ở ký túc xá đọc sách, nghe nhạc, ngủ một chút."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "你有时间应该多回家看看爸妈，___。",
+      "pinyin": [
+       "nǐ",
+       "yǒu",
+       "shí",
+       "jiān",
+       "yīng",
+       "gāi",
+       "duō",
+       "huí",
+       "jiā",
+       "kàn",
+       "kan",
+       "bà",
+       "mā",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (有)."
+     },
+     "goiY": "聊天儿",
+     "mau": {
+      "trung": "你有时间应该多回家看看爸妈，跟他们聊聊天儿。",
+      "pinyin": [
+       "nǐ",
+       "yǒu",
+       "shí",
+       "jiān",
+       "yīng",
+       "gāi",
+       "duō",
+       "huí",
+       "jiā",
+       "kàn",
+       "kan",
+       "bà",
+       "mā",
+       "",
+       "gēn",
+       "tā",
+       "men",
+       "liáo",
+       "liao",
+       "tiānr",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (有).",
+      "viet": "Có thời gian bạn nên về nhà thăm bố mẹ, trò chuyện với họ."
+     }
+    },
+    {
+     "de": {
+      "trung": "___，对身体特别好。",
+      "pinyin": [
+       "",
+       "",
+       "",
+       "",
+       "duì",
+       "shēn",
+       "tǐ",
+       "tè",
+       "bié",
+       "hǎo",
+       ""
+      ]
+     },
+     "goiY": "游泳",
+     "mau": {
+      "trung": "周末去游游泳，对身体特别好。",
+      "pinyin": [
+       "zhōu",
+       "mò",
+       "qù",
+       "yóu",
+       "you",
+       "yǒng",
+       "",
+       "duì",
+       "shēn",
+       "tǐ",
+       "tè",
+       "bié",
+       "hǎo",
+       ""
+      ],
+      "viet": "Cuối tuần đi bơi một chút rất tốt cho sức khoẻ."
+     }
+    },
+    {
+     "de": {
+      "trung": "我帮你跟小李联系好了，___。",
+      "pinyin": [
+       "wǒ",
+       "bāng",
+       "nǐ",
+       "gēn",
+       "xiǎo",
+       "Lǐ",
+       "lián",
+       "xì",
+       "hǎo",
+       "le",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (李)."
+     },
+     "goiY": "见面",
+     "mau": {
+      "trung": "我帮你跟小李联系好了，你们明天见见面吧。",
+      "pinyin": [
+       "wǒ",
+       "bāng",
+       "nǐ",
+       "gēn",
+       "xiǎo",
+       "Lǐ",
+       "lián",
+       "xì",
+       "hǎo",
+       "le",
+       "",
+       "nǐ",
+       "men",
+       "míng",
+       "tiān",
+       "jiàn",
+       "jian",
+       "miàn",
+       "ba",
+       ""
+      ],
+      "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (李).",
+      "viet": "Tôi liên lạc với Tiểu Lý giúp bạn rồi, mai hai người gặp nhau một chút nhé."
+     }
+    }
+   ]
+  },
+  {
+   "ten": {
+    "trung": "要是",
+    "viet": "Nếu"
+   },
+   "mau": "要是……(的话)，就……",
+   "giaiThich": "Liên từ 要是 nghĩa là \"nếu\" (= 如果), mang tính khẩu ngữ hơn. Hay dùng theo cấu trúc 要是……(的话)，就……: vế có 要是 nêu giả thiết, vế có 就 nêu hành động hoặc kết quả trong giả thiết đó.",
+   "viDu": [
+    {
+     "trung": "要是健康是1，其他都是1后面的0。",
+     "pinyin": [
+      "yào",
+      "shi",
+      "jiàn",
+      "kāng",
+      "shì",
+      "yī",
+      "",
+      "qí",
+      "tā",
+      "dōu",
+      "shì",
+      "yī",
+      "hòu",
+      "miàn",
+      "de",
+      "líng",
+      ""
+     ],
+     "viet": "Nếu sức khoẻ là số 1 thì mọi thứ khác là các số 0 đứng sau số 1."
+    },
+    {
+     "trung": "要是你想来中国的大学留学，和中国学生一起学习专业课，那么就需要做好这些准备。",
+     "pinyin": [
+      "yào",
+      "shi",
+      "nǐ",
+      "xiǎng",
+      "lái",
+      "Zhōng",
+      "guó",
+      "de",
+      "dà",
+      "xué",
+      "liú",
+      "xué",
+      "",
+      "hé",
+      "Zhōng",
+      "guó",
+      "xué",
+      "sheng",
+      "yī",
+      "qǐ",
+      "xué",
+      "xí",
+      "zhuān",
+      "yè",
+      "kè",
+      "",
+      "nà",
+      "me",
+      "jiù",
+      "xū",
+      "yào",
+      "zuò",
+      "hǎo",
+      "zhè",
+      "xiē",
+      "zhǔn",
+      "bèi",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (起). 你 đọc thành thanh 2 khi đứng trước thanh 3 (想).",
+     "viet": "Nếu bạn muốn du học ở đại học Trung Quốc, học chuyên ngành cùng sinh viên Trung Quốc, thì cần chuẩn bị tốt những điều này."
+    },
+    {
+     "trung": "要是质量比别人的好的话，那么价格贵一点儿也是可以接受的。",
+     "pinyin": [
+      "yào",
+      "shi",
+      "zhì",
+      "liàng",
+      "bǐ",
+      "bié",
+      "rén",
+      "de",
+      "hǎo",
+      "de",
+      "huà",
+      "",
+      "nà",
+      "me",
+      "jià",
+      "gé",
+      "guì",
+      "yī",
+      "diǎnr",
+      "",
+      "yě",
+      "shì",
+      "kě",
+      "yǐ",
+      "jiē",
+      "shòu",
+      "de",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (点). 可 đọc thành thanh 2 khi đứng trước thanh 3 (以).",
+     "viet": "Nếu chất lượng tốt hơn của người khác thì giá đắt hơn một chút cũng chấp nhận được."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "___，20分钟就能到。",
+      "pinyin": [
+       "",
+       "",
+       "",
+       "",
+       "èrshí",
+       "",
+       "fēn",
+       "zhōng",
+       "jiù",
+       "néng",
+       "dào",
+       ""
+      ]
+     },
+     "goiY": "要是",
+     "mau": {
+      "trung": "要是坐地铁去，20分钟就能到。",
+      "pinyin": [
+       "yào",
+       "shi",
+       "zuò",
+       "dì",
+       "tiě",
+       "qù",
+       "",
+       "èrshí",
+       "",
+       "fēn",
+       "zhōng",
+       "jiù",
+       "néng",
+       "dào",
+       ""
+      ],
+      "viet": "Nếu đi tàu điện ngầm thì 20 phút là tới."
+     }
+    },
+    {
+     "de": {
+      "trung": "___，可能不够，再买两瓶吧。",
+      "pinyin": [
+       "",
+       "",
+       "",
+       "",
+       "kě",
+       "néng",
+       "bù",
+       "gòu",
+       "",
+       "zài",
+       "mǎi",
+       "liǎng",
+       "píng",
+       "ba",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (够). 买 đọc thành thanh 2 khi đứng trước thanh 3 (两)."
+     },
+     "goiY": "要是……的话",
+     "mau": {
+      "trung": "要是客人来得多的话，可能不够，再买两瓶吧。",
+      "pinyin": [
+       "yào",
+       "shi",
+       "kè",
+       "rén",
+       "lái",
+       "de",
+       "duō",
+       "de",
+       "huà",
+       "",
+       "kě",
+       "néng",
+       "bù",
+       "gòu",
+       "",
+       "zài",
+       "mǎi",
+       "liǎng",
+       "píng",
+       "ba",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (够). 买 đọc thành thanh 2 khi đứng trước thanh 3 (两).",
+      "viet": "Nếu khách đến đông thì có thể không đủ, mua thêm hai chai nữa đi."
+     }
+    },
+    {
+     "de": {
+      "trung": "你要是有时间，___。",
+      "pinyin": [
+       "nǐ",
+       "yào",
+       "shi",
+       "yǒu",
+       "shí",
+       "jiān",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "就",
+     "mau": {
+      "trung": "你要是有时间，就跟我们一起去吧。",
+      "pinyin": [
+       "nǐ",
+       "yào",
+       "shi",
+       "yǒu",
+       "shí",
+       "jiān",
+       "",
+       "jiù",
+       "gēn",
+       "wǒ",
+       "men",
+       "yī",
+       "qǐ",
+       "qù",
+       "ba",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (起).",
+      "viet": "Nếu bạn có thời gian thì đi cùng chúng tôi nhé."
+     }
+    }
+   ]
+  },
+  {
+   "ten": {
+    "trung": "既……又/也/还……",
+    "viet": "Vừa… vừa…"
+   },
+   "mau": "既 A，又 / 也 / 还 B",
+   "giaiThich": "既……又/也/还…… nối hai cấu trúc động từ hoặc tính từ (thường cùng kiểu), chỉ quan hệ song song: cùng lúc có hai mặt, hai mặt đó hoặc đều tích cực, hoặc đều tiêu cực.",
+   "viDu": [
+    {
+     "trung": "散步是生活中最简单的锻炼方法，既可以活动身体，又可以减肥。",
+     "pinyin": [
+      "sàn",
+      "bù",
+      "shì",
+      "shēng",
+      "huó",
+      "zhōng",
+      "zuì",
+      "jiǎn",
+      "dān",
+      "de",
+      "duàn",
+      "liàn",
+      "fāng",
+      "fǎ",
+      "",
+      "jì",
+      "kě",
+      "yǐ",
+      "huó",
+      "dòng",
+      "shēn",
+      "tǐ",
+      "",
+      "yòu",
+      "kě",
+      "yǐ",
+      "jiǎn",
+      "féi",
+      ""
+     ],
+     "ghiChuBienDieu": "可 đọc thành thanh 2 khi đứng trước thanh 3 (以). 可以减: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "viet": "Đi dạo là cách rèn luyện đơn giản nhất, vừa vận động cơ thể vừa giảm cân."
+    },
+    {
+     "trung": "成功离不开交流，交流自然需要说话。会说话的人既容易交到朋友，也容易获得成功。",
+     "pinyin": [
+      "chéng",
+      "gōng",
+      "lí",
+      "bu",
+      "kāi",
+      "jiāo",
+      "liú",
+      "",
+      "jiāo",
+      "liú",
+      "zì",
+      "rán",
+      "xū",
+      "yào",
+      "shuō",
+      "huà",
+      "",
+      "huì",
+      "shuō",
+      "huà",
+      "de",
+      "rén",
+      "jì",
+      "róng",
+      "yì",
+      "jiāo",
+      "dào",
+      "péng",
+      "you",
+      "",
+      "yě",
+      "róng",
+      "yì",
+      "huò",
+      "dé",
+      "chéng",
+      "gōng",
+      ""
+     ],
+     "viet": "Thành công không thể thiếu giao tiếp, giao tiếp thì tất nhiên cần nói. Người khéo ăn nói vừa dễ kết bạn vừa dễ thành công."
+    },
+    {
+     "trung": "他那个人做事既不认真，动作还慢，这个工作这么重要，还是让别人做吧。",
+     "pinyin": [
+      "tā",
+      "nà",
+      "ge",
+      "rén",
+      "zuò",
+      "shì",
+      "jì",
+      "bù",
+      "rèn",
+      "zhēn",
+      "",
+      "dòng",
+      "zuò",
+      "hái",
+      "màn",
+      "",
+      "zhè",
+      "ge",
+      "gōng",
+      "zuò",
+      "zhè",
+      "me",
+      "zhòng",
+      "yào",
+      "",
+      "hái",
+      "shì",
+      "ràng",
+      "bié",
+      "rén",
+      "zuò",
+      "ba",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (认).",
+     "viet": "Người đó làm việc vừa không cẩn thận lại chậm chạp, việc này quan trọng thế, để người khác làm thì hơn."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "A：这两件衣服太漂亮了，你打算买哪件？B：___。",
+      "pinyin": [
+       "",
+       "",
+       "zhè",
+       "liǎng",
+       "jiàn",
+       "yī",
+       "fu",
+       "tài",
+       "piào",
+       "liang",
+       "le",
+       "",
+       "nǐ",
+       "dǎ",
+       "suàn",
+       "mǎi",
+       "nǎ",
+       "jiàn",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (打). 买 đọc thành thanh 2 khi đứng trước thanh 3 (哪)."
+     },
+     "goiY": "既……又……",
+     "mau": {
+      "trung": "这件吧，既好看又便宜。",
+      "pinyin": [
+       "zhè",
+       "jiàn",
+       "ba",
+       "",
+       "jì",
+       "hǎo",
+       "kàn",
+       "yòu",
+       "pián",
+       "yi",
+       ""
+      ],
+      "viet": "Cái này đi, vừa đẹp vừa rẻ."
+     }
+    },
+    {
+     "de": {
+      "trung": "来中国学习汉语，___。",
+      "pinyin": [
+       "lái",
+       "Zhōng",
+       "guó",
+       "xué",
+       "xí",
+       "Hàn",
+       "yǔ",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "既……也……",
+     "mau": {
+      "trung": "来中国学习汉语，既可以提高汉语水平，也可以了解中国文化。",
+      "pinyin": [
+       "lái",
+       "Zhōng",
+       "guó",
+       "xué",
+       "xí",
+       "Hàn",
+       "yǔ",
+       "",
+       "jì",
+       "kě",
+       "yǐ",
+       "tí",
+       "gāo",
+       "Hàn",
+       "yǔ",
+       "shuǐ",
+       "píng",
+       "",
+       "yě",
+       "kě",
+       "yǐ",
+       "liǎo",
+       "jiě",
+       "Zhōng",
+       "guó",
+       "wén",
+       "huà",
+       ""
+      ],
+      "ghiChuBienDieu": "可 đọc thành thanh 2 khi đứng trước thanh 3 (以). 语 đọc thành thanh 2 khi đứng trước thanh 3 (水). 也可以了解: có 5 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+      "viet": "Sang Trung Quốc học tiếng Trung vừa nâng cao trình độ, vừa hiểu thêm văn hoá Trung Quốc."
+     }
+    },
+    {
+     "de": {
+      "trung": "我们都愿意跟他交朋友，___。",
+      "pinyin": [
+       "wǒ",
+       "men",
+       "dōu",
+       "yuàn",
+       "yì",
+       "gēn",
+       "tā",
+       "jiāo",
+       "péng",
+       "you",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "既……还……",
+     "mau": {
+      "trung": "我们都愿意跟他交朋友，因为他既热情，还很幽默。",
+      "pinyin": [
+       "wǒ",
+       "men",
+       "dōu",
+       "yuàn",
+       "yì",
+       "gēn",
+       "tā",
+       "jiāo",
+       "péng",
+       "you",
+       "",
+       "yīn",
+       "wèi",
+       "tā",
+       "jì",
+       "rè",
+       "qíng",
+       "",
+       "hái",
+       "hěn",
+       "yōu",
+       "mò",
+       ""
+      ],
+      "viet": "Chúng tôi đều muốn kết bạn với anh ấy, vì anh ấy vừa nhiệt tình vừa hài hước."
+     }
+    }
+   ]
+  }
+ ],
+ "soSanh": [
+  {
+   "tu": [
+    "估计",
+    "可能"
+   ],
+   "tuCoPinyin": [
+    {
+     "trung": "估计",
+     "pinyin": [
+      "gū",
+      "jì"
+     ]
+    },
+    {
+     "trung": "可能",
+     "pinyin": [
+      "kě",
+      "néng"
+     ]
+    }
+   ],
+   "sauNguPhap": 1,
+   "giong": "Đều có thể chỉ sự suy đoán đại khái dựa vào một số tình hình.",
+   "viDuGiong": [
+    {
+     "trung": "今天的工作估计/可能完不成了，因为出了点儿问题。",
+     "pinyin": [
+      "jīn",
+      "tiān",
+      "de",
+      "gōng",
+      "zuò",
+      "gū",
+      "jì",
+      "",
+      "kě",
+      "néng",
+      "wán",
+      "bu",
+      "chéng",
+      "le",
+      "",
+      "yīn",
+      "wèi",
+      "chū",
+      "le",
+      "diǎnr",
+      "",
+      "wèn",
+      "tí",
+      ""
+     ],
+     "viet": "Công việc hôm nay chắc là không xong được, vì có chút trục trặc."
+    }
+   ],
+   "khac": [
+    {
+     "y": "Với nghĩa trên: 估计 là động từ, làm vị ngữ trực tiếp được, phía sau có thể là động từ hoặc mệnh đề; 可能 là động từ năng nguyện, chỉ đứng trước động từ để bổ nghĩa, động từ phía sau mới là vị ngữ.",
+     "viDu": [
+      {
+       "trung": "明天就可以上网查成绩了，我估计这次考试考得不错。",
+       "pinyin": [
+        "míng",
+        "tiān",
+        "jiù",
+        "kě",
+        "yǐ",
+        "shàng",
+        "wǎng",
+        "chá",
+        "chéng",
+        "jì",
+        "le",
+        "",
+        "wǒ",
+        "gū",
+        "jì",
+        "zhè",
+        "cì",
+        "kǎo",
+        "shì",
+        "kǎo",
+        "de",
+        "bù",
+        "cuò",
+        ""
+       ],
+       "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (错). 可 đọc thành thanh 2 khi đứng trước thanh 3 (以).",
+       "viet": "Mai là có thể lên mạng xem điểm rồi, tôi đoán lần này thi khá tốt."
+      },
+      {
+       "trung": "明天就可以上网查成绩了，我这次考试估计/可能考得不错。",
+       "pinyin": [
+        "míng",
+        "tiān",
+        "jiù",
+        "kě",
+        "yǐ",
+        "shàng",
+        "wǎng",
+        "chá",
+        "chéng",
+        "jì",
+        "le",
+        "",
+        "wǒ",
+        "zhè",
+        "cì",
+        "kǎo",
+        "shì",
+        "gū",
+        "jì",
+        "",
+        "kě",
+        "néng",
+        "kǎo",
+        "de",
+        "bù",
+        "cuò",
+        ""
+       ],
+       "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (错). 可 đọc thành thanh 2 khi đứng trước thanh 3 (以).",
+       "viet": "Mai là có thể lên mạng xem điểm rồi, lần này tôi chắc là thi khá tốt."
+      }
+     ]
+    },
+    {
+     "y": "可能 làm tính từ được: có thể thành hiện thực; 估计 không có cách dùng này.",
+     "viDu": [
+      {
+       "trung": "他这么多天没来上课，最可能的原因就是他回国了。",
+       "pinyin": [
+        "tā",
+        "zhè",
+        "me",
+        "duō",
+        "tiān",
+        "méi",
+        "lái",
+        "shàng",
+        "kè",
+        "",
+        "zuì",
+        "kě",
+        "néng",
+        "de",
+        "yuán",
+        "yīn",
+        "jiù",
+        "shì",
+        "tā",
+        "huí",
+        "guó",
+        "le",
+        ""
+       ],
+       "viet": "Anh ấy nhiều ngày không đi học, khả năng cao nhất là đã về nước."
+      }
+     ]
+    },
+    {
+     "y": "Trước 可能 có thể thêm 很 thành 很可能 (rất có thể), đứng trước hoặc sau chủ ngữ; 估计 không dùng như vậy.",
+     "viDu": [
+      {
+       "trung": "很可能他还不知道这件事。",
+       "pinyin": [
+        "hěn",
+        "kě",
+        "néng",
+        "tā",
+        "hái",
+        "bù",
+        "zhī",
+        "dào",
+        "zhè",
+        "jiàn",
+        "shì",
+        ""
+       ],
+       "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (可).",
+       "viet": "Rất có thể anh ấy vẫn chưa biết chuyện này."
+      },
+      {
+       "trung": "他很可能还不知道这件事。",
+       "pinyin": [
+        "tā",
+        "hěn",
+        "kě",
+        "néng",
+        "hái",
+        "bù",
+        "zhī",
+        "dào",
+        "zhè",
+        "jiàn",
+        "shì",
+        ""
+       ],
+       "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (可).",
+       "viet": "Anh ấy rất có thể vẫn chưa biết chuyện này."
+      }
+     ]
+    }
+   ],
+   "baiTap": [
+    {
+     "cau": {
+      "trung": "那个饭馆儿去晚了人特别多，要等很长时间，这会儿去___来不及了。",
+      "pinyin": [
+       "nà",
+       "ge",
+       "fàn",
+       "guǎnr",
+       "",
+       "qù",
+       "wǎn",
+       "le",
+       "rén",
+       "tè",
+       "bié",
+       "duō",
+       "",
+       "yào",
+       "děng",
+       "hěn",
+       "cháng",
+       "shí",
+       "jiān",
+       "",
+       "zhè",
+       "huìr",
+       "",
+       "qù",
+       "",
+       "",
+       "",
+       "lái",
+       "bu",
+       "jí",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "等 đọc thành thanh 2 khi đứng trước thanh 3 (很)."
+     },
+     "dapAn": [
+      true,
+      true
+     ]
+    },
+    {
+     "cau": {
+      "trung": "还有一分钟比赛就结束了，我___他们没机会再进球了。",
+      "pinyin": [
+       "hái",
+       "yǒu",
+       "yī",
+       "fēn",
+       "zhōng",
+       "bǐ",
+       "sài",
+       "jiù",
+       "jié",
+       "shù",
+       "le",
+       "",
+       "wǒ",
+       "",
+       "",
+       "",
+       "tā",
+       "men",
+       "méi",
+       "jī",
+       "huì",
+       "zài",
+       "jìn",
+       "qiú",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (分)."
+     },
+     "dapAn": [
+      true,
+      false
+     ]
+    },
+    {
+     "cau": {
+      "trung": "已经这么晚了，老师___休息了，你别打电话了。",
+      "pinyin": [
+       "yǐ",
+       "jīng",
+       "zhè",
+       "me",
+       "wǎn",
+       "le",
+       "",
+       "lǎo",
+       "shī",
+       "",
+       "",
+       "",
+       "xiū",
+       "xi",
+       "le",
+       "",
+       "nǐ",
+       "bié",
+       "dǎ",
+       "diàn",
+       "huà",
+       "le",
+       ""
+      ]
+     },
+     "dapAn": [
+      true,
+      true
+     ]
+    },
+    {
+     "cau": {
+      "trung": "我看这是不___的事情，网上的消息可不能全信。",
+      "pinyin": [
+       "wǒ",
+       "kàn",
+       "zhè",
+       "shì",
+       "bù",
+       "",
+       "",
+       "",
+       "de",
+       "shì",
+       "qing",
+       "",
+       "wǎng",
+       "shang",
+       "de",
+       "xiāo",
+       "xi",
+       "kě",
+       "bù",
+       "néng",
+       "quán",
+       "xìn",
+       ""
+      ]
+     },
+     "dapAn": [
+      false,
+      true
+     ]
+    },
+    {
+     "cau": {
+      "trung": "你看，那个人最___想做什么？",
+      "pinyin": [
+       "nǐ",
+       "kàn",
+       "",
+       "nà",
+       "ge",
+       "rén",
+       "zuì",
+       "",
+       "",
+       "",
+       "xiǎng",
+       "zuò",
+       "shén",
+       "me",
+       ""
+      ]
+     },
+     "dapAn": [
+      false,
+      true
+     ]
+    }
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo bài khoá",
+   "cau": [
+    {
+     "hoi": {
+      "trung": "小林可能是中国哪里人？为什么？",
+      "pinyin": [
+       "xiǎo",
+       "Lín",
+       "kě",
+       "néng",
+       "shì",
+       "Zhōng",
+       "guó",
+       "nǎ",
+       "li",
+       "rén",
+       "",
+       "wèi",
+       "shén",
+       "me",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "可能是南方人，因为他还不习惯北方的气候。",
+      "pinyin": [
+       "kě",
+       "néng",
+       "shì",
+       "nán",
+       "fāng",
+       "rén",
+       "",
+       "yīn",
+       "wèi",
+       "tā",
+       "hái",
+       "bù",
+       "xí",
+       "guàn",
+       "běi",
+       "fāng",
+       "de",
+       "qì",
+       "hòu",
+       ""
+      ],
+      "viet": "Có lẽ là người miền Nam, vì cậu ấy chưa quen khí hậu miền Bắc."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "春天的时候怎么才能少感冒？",
+      "pinyin": [
+       "chūn",
+       "tiān",
+       "de",
+       "shí",
+       "hou",
+       "zěn",
+       "me",
+       "cái",
+       "néng",
+       "shǎo",
+       "gǎn",
+       "mào",
+       ""
+      ],
+      "ghiChuBienDieu": "少 đọc thành thanh 2 khi đứng trước thanh 3 (感)."
+     },
+     "mau": {
+      "trung": "要多注意保暖，最好经常打开窗户换换空气。",
+      "pinyin": [
+       "yào",
+       "duō",
+       "zhù",
+       "yì",
+       "bǎo",
+       "nuǎn",
+       "",
+       "zuì",
+       "hǎo",
+       "jīng",
+       "cháng",
+       "dǎ",
+       "kāi",
+       "chuāng",
+       "hu",
+       "huàn",
+       "huan",
+       "kōng",
+       "qì",
+       ""
+      ],
+      "ghiChuBienDieu": "保 đọc thành thanh 2 khi đứng trước thanh 3 (暖).",
+      "viet": "Phải chú ý giữ ấm, tốt nhất thường xuyên mở cửa sổ cho thoáng khí."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "小雨为什么喜欢抽烟？你同意小雨的想法吗？为什么？",
+      "pinyin": [
+       "Xiǎo",
+       "yǔ",
+       "wèi",
+       "shén",
+       "me",
+       "xǐ",
+       "huan",
+       "chōu",
+       "yān",
+       "",
+       "nǐ",
+       "tóng",
+       "yì",
+       "Xiǎo",
+       "yǔ",
+       "de",
+       "xiǎng",
+       "fǎ",
+       "ma",
+       "",
+       "wèi",
+       "shén",
+       "me",
+       ""
+      ],
+      "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (雨). 小 đọc thành thanh 2 khi đứng trước thanh 3 (雨). 想 đọc thành thanh 2 khi đứng trước thanh 3 (法)."
+     },
+     "mau": {
+      "trung": "他觉得抽烟这个动作看上去很帅。我不同意，因为抽烟对身体一点儿好处也没有。",
+      "pinyin": [
+       "tā",
+       "jué",
+       "de",
+       "chōu",
+       "yān",
+       "zhè",
+       "ge",
+       "dòng",
+       "zuò",
+       "kàn",
+       "shang",
+       "qu",
+       "hěn",
+       "shuài",
+       "",
+       "wǒ",
+       "bù",
+       "tóng",
+       "yì",
+       "",
+       "yīn",
+       "wèi",
+       "chōu",
+       "yān",
+       "duì",
+       "shēn",
+       "tǐ",
+       "yī",
+       "diǎnr",
+       "",
+       "hǎo",
+       "chù",
+       "yě",
+       "méi",
+       "yǒu",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (点).",
+      "viet": "Cậu ấy thấy động tác hút thuốc trông rất ngầu. Tôi không đồng ý, vì hút thuốc chẳng có lợi gì cho sức khoẻ."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "如果你有抽烟的朋友，你想对他/她说些什么？",
+      "pinyin": [
+       "rú",
+       "guǒ",
+       "nǐ",
+       "yǒu",
+       "chōu",
+       "yān",
+       "de",
+       "péng",
+       "you",
+       "",
+       "nǐ",
+       "xiǎng",
+       "duì",
+       "tā",
+       "",
+       "tā",
+       "shuō",
+       "xiē",
+       "shén",
+       "me",
+       ""
+      ],
+      "ghiChuBienDieu": "果你有: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu. 你 đọc thành thanh 2 khi đứng trước thanh 3 (想)."
+     },
+     "mau": {
+      "trung": "为了你和你的家人，别再抽烟了。",
+      "pinyin": [
+       "wèi",
+       "le",
+       "nǐ",
+       "hé",
+       "nǐ",
+       "de",
+       "jiā",
+       "rén",
+       "",
+       "bié",
+       "zài",
+       "chōu",
+       "yān",
+       "le",
+       ""
+      ],
+      "viet": "Vì bạn và gia đình bạn, đừng hút thuốc nữa."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "长时间坐在电脑前面工作好不好？为什么？",
+      "pinyin": [
+       "cháng",
+       "shí",
+       "jiān",
+       "zuò",
+       "zài",
+       "diàn",
+       "nǎo",
+       "qián",
+       "mian",
+       "gōng",
+       "zuò",
+       "hǎo",
+       "bu",
+       "hǎo",
+       "",
+       "wèi",
+       "shén",
+       "me",
+       ""
+      ],
+      "ghiChuBienDieu": "不 trong 好不好 đọc nhẹ (thanh nhẹ)."
+     },
+     "mau": {
+      "trung": "不好，眼睛容易累，静坐超过6小时还会影响身体健康。",
+      "pinyin": [
+       "bù",
+       "hǎo",
+       "",
+       "yǎn",
+       "jing",
+       "róng",
+       "yì",
+       "lèi",
+       "",
+       "jìng",
+       "zuò",
+       "chāo",
+       "guò",
+       "liù",
+       "xiǎo",
+       "shí",
+       "hái",
+       "huì",
+       "yǐng",
+       "xiǎng",
+       "shēn",
+       "tǐ",
+       "jiàn",
+       "kāng",
+       ""
+      ],
+      "ghiChuBienDieu": "影 đọc thành thanh 2 khi đứng trước thanh 3 (响).",
+      "viet": "Không tốt, mắt dễ mỏi, ngồi yên quá 6 tiếng còn ảnh hưởng sức khoẻ."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "要是你需要长时间用电脑工作，你会怎么保证自己的身体健康？",
+      "pinyin": [
+       "yào",
+       "shi",
+       "nǐ",
+       "xū",
+       "yào",
+       "cháng",
+       "shí",
+       "jiān",
+       "yòng",
+       "diàn",
+       "nǎo",
+       "gōng",
+       "zuò",
+       "",
+       "nǐ",
+       "huì",
+       "zěn",
+       "me",
+       "bǎo",
+       "zhèng",
+       "zì",
+       "jǐ",
+       "de",
+       "shēn",
+       "tǐ",
+       "jiàn",
+       "kāng",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "每过一小时就休息休息，多向远处看看，多站起来活动活动。",
+      "pinyin": [
+       "měi",
+       "guò",
+       "yī",
+       "xiǎo",
+       "shí",
+       "jiù",
+       "xiū",
+       "xi",
+       "xiū",
+       "xi",
+       "",
+       "duō",
+       "xiàng",
+       "yuǎn",
+       "chù",
+       "kàn",
+       "kan",
+       "",
+       "duō",
+       "zhàn",
+       "qi",
+       "lai",
+       "huó",
+       "dòng",
+       "huó",
+       "dòng",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (小).",
+      "viet": "Cứ mỗi tiếng nghỉ một chút, nhìn ra xa nhiều hơn, đứng dậy vận động nhiều hơn."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "过去和现在的人们对健康的认识有哪些不同？",
+      "pinyin": [
+       "guò",
+       "qù",
+       "hé",
+       "xiàn",
+       "zài",
+       "de",
+       "rén",
+       "men",
+       "duì",
+       "jiàn",
+       "kāng",
+       "de",
+       "rèn",
+       "shi",
+       "yǒu",
+       "nǎ",
+       "xiē",
+       "bù",
+       "tóng",
+       ""
+      ],
+      "ghiChuBienDieu": "有 đọc thành thanh 2 khi đứng trước thanh 3 (哪)."
+     },
+     "mau": {
+      "trung": "过去认为健康就是身体不生病，现在认为健康还指精神上的健康。",
+      "pinyin": [
+       "guò",
+       "qù",
+       "rèn",
+       "wéi",
+       "jiàn",
+       "kāng",
+       "jiù",
+       "shì",
+       "shēn",
+       "tǐ",
+       "bù",
+       "shēng",
+       "bìng",
+       "",
+       "xiàn",
+       "zài",
+       "rèn",
+       "wéi",
+       "jiàn",
+       "kāng",
+       "hái",
+       "zhǐ",
+       "jīng",
+       "shén",
+       "shang",
+       "de",
+       "jiàn",
+       "kāng",
+       ""
+      ],
+      "viet": "Trước kia cho rằng khoẻ là không ốm đau, bây giờ cho rằng khoẻ còn là khoẻ về tinh thần."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "那位教授用什么方法说明健康是非常重要的？",
+      "pinyin": [
+       "nà",
+       "wèi",
+       "jiào",
+       "shòu",
+       "yòng",
+       "shén",
+       "me",
+       "fāng",
+       "fǎ",
+       "shuō",
+       "míng",
+       "jiàn",
+       "kāng",
+       "shì",
+       "fēi",
+       "cháng",
+       "zhòng",
+       "yào",
+       "de",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "他用数字来说明：健康是1，其他都是1后面的0。",
+      "pinyin": [
+       "tā",
+       "yòng",
+       "shù",
+       "zì",
+       "lái",
+       "shuō",
+       "míng",
+       "",
+       "jiàn",
+       "kāng",
+       "shì",
+       "yī",
+       "",
+       "qí",
+       "tā",
+       "dōu",
+       "shì",
+       "yī",
+       "hòu",
+       "miàn",
+       "de",
+       "líng",
+       ""
+      ],
+      "viet": "Ông dùng con số để giải thích: sức khoẻ là số 1, mọi thứ khác là các số 0 sau số 1."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "“我”是怎么理解“最好的运动是散步”这句话的？",
+      "pinyin": [
+       "",
+       "wǒ",
+       "",
+       "shì",
+       "zěn",
+       "me",
+       "lǐ",
+       "jiě",
+       "",
+       "zuì",
+       "hǎo",
+       "de",
+       "yùn",
+       "dòng",
+       "shì",
+       "sàn",
+       "bù",
+       "",
+       "zhè",
+       "jù",
+       "huà",
+       "de",
+       ""
+      ],
+      "ghiChuBienDieu": "理 đọc thành thanh 2 khi đứng trước thanh 3 (解)."
+     },
+     "mau": {
+      "trung": "散步是最简单的锻炼方法，既可以活动身体，又可以减肥，而且不辛苦。",
+      "pinyin": [
+       "sàn",
+       "bù",
+       "shì",
+       "zuì",
+       "jiǎn",
+       "dān",
+       "de",
+       "duàn",
+       "liàn",
+       "fāng",
+       "fǎ",
+       "",
+       "jì",
+       "kě",
+       "yǐ",
+       "huó",
+       "dòng",
+       "shēn",
+       "tǐ",
+       "",
+       "yòu",
+       "kě",
+       "yǐ",
+       "jiǎn",
+       "féi",
+       "",
+       "ér",
+       "qiě",
+       "bù",
+       "xīn",
+       "kǔ",
+       ""
+      ],
+      "ghiChuBienDieu": "可 đọc thành thanh 2 khi đứng trước thanh 3 (以). 可以减: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+      "viet": "Đi dạo là cách rèn luyện đơn giản nhất, vừa vận động vừa giảm cân, lại không vất vả."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "晚饭后和家人一起去散散步有哪几个方面的好处？",
+      "pinyin": [
+       "wǎn",
+       "fàn",
+       "hòu",
+       "hé",
+       "jiā",
+       "rén",
+       "yī",
+       "qǐ",
+       "qù",
+       "sàn",
+       "san",
+       "bù",
+       "yǒu",
+       "nǎ",
+       "jǐ",
+       "ge",
+       "fāng",
+       "miàn",
+       "de",
+       "hǎo",
+       "chù",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (起). 有哪几: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu."
+     },
+     "mau": {
+      "trung": "可以活动身体，家人可以交流，夫妻能加深感情，还能忘掉一天的烦恼。",
+      "pinyin": [
+       "kě",
+       "yǐ",
+       "huó",
+       "dòng",
+       "shēn",
+       "tǐ",
+       "",
+       "jiā",
+       "rén",
+       "kě",
+       "yǐ",
+       "jiāo",
+       "liú",
+       "",
+       "fū",
+       "qī",
+       "néng",
+       "jiā",
+       "shēn",
+       "gǎn",
+       "qíng",
+       "",
+       "hái",
+       "néng",
+       "wàng",
+       "diào",
+       "yī",
+       "tiān",
+       "de",
+       "fán",
+       "nǎo",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (天). 可 đọc thành thanh 2 khi đứng trước thanh 3 (以). 可 đọc thành thanh 2 khi đứng trước thanh 3 (以).",
+      "viet": "Vận động cơ thể, cả nhà trò chuyện được, vợ chồng thêm gắn bó, lại quên được phiền muộn trong ngày."
+     }
+    }
+   ]
+  },
+  {
+   "loai": "ke-lai",
+   "tieuDe": "Kể lại bài khoá (đóng vai nhân vật)",
+   "cau": [
+    {
+     "cau": {
+      "trung": "昨天我的鼻子又流血了，……",
+      "pinyin": [
+       "zuó",
+       "tiān",
+       "wǒ",
+       "de",
+       "bí",
+       "zi",
+       "yòu",
+       "liú",
+       "xiě",
+       "le",
+       "",
+       "",
+       ""
+      ]
+     },
+     "nhan": "Bài khoá 1 · vai Tiểu Lâm"
+    },
+    {
+     "cau": {
+      "trung": "医生让我以后别抽烟了，……",
+      "pinyin": [
+       "yī",
+       "shēng",
+       "ràng",
+       "wǒ",
+       "yǐ",
+       "hòu",
+       "bié",
+       "chōu",
+       "yān",
+       "le",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (以)."
+     },
+     "nhan": "Bài khoá 2 · vai Tiểu Vũ"
+    },
+    {
+     "cau": {
+      "trung": "长时间坐在电脑前面工作，……",
+      "pinyin": [
+       "cháng",
+       "shí",
+       "jiān",
+       "zuò",
+       "zài",
+       "diàn",
+       "nǎo",
+       "qián",
+       "mian",
+       "gōng",
+       "zuò",
+       "",
+       "",
+       ""
+      ]
+     },
+     "nhan": "Bài khoá 3 · vai Tiểu Lâm"
+    }
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [
+      {
+       "trung": "后悔",
+       "pinyin": [
+        "hòu",
+        "huǐ"
+       ]
+      },
+      {
+       "trung": "擦",
+       "pinyin": [
+        "cā"
+       ]
+      },
+      {
+       "trung": "反对",
+       "pinyin": [
+        "fǎn",
+        "duì"
+       ]
+      },
+      {
+       "trung": "动作",
+       "pinyin": [
+        "dòng",
+        "zuò"
+       ]
+      },
+      {
+       "trung": "指",
+       "pinyin": [
+        "zhǐ"
+       ]
+      }
+     ],
+     "cau": [
+      {
+       "trung": "经理让服务员把所有桌子都___干净。",
+       "pinyin": [
+        "jīng",
+        "lǐ",
+        "ràng",
+        "fú",
+        "wù",
+        "yuán",
+        "bǎ",
+        "suǒ",
+        "yǒu",
+        "zhuō",
+        "zi",
+        "dōu",
+        "",
+        "",
+        "",
+        "gān",
+        "jìng",
+        ""
+       ],
+       "ghiChuBienDieu": "把所有: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+       "dapAn": "擦",
+       "viet": "Giám đốc bảo nhân viên lau sạch tất cả các bàn."
+      },
+      {
+       "trung": "第一印象是___在第一次见面时给别人留下的印象。",
+       "pinyin": [
+        "dì",
+        "yī",
+        "yìn",
+        "xiàng",
+        "shì",
+        "",
+        "",
+        "",
+        "zài",
+        "dì",
+        "yī",
+        "cì",
+        "jiàn",
+        "miàn",
+        "shí",
+        "gěi",
+        "bié",
+        "rén",
+        "liú",
+        "xià",
+        "de",
+        "yìn",
+        "xiàng",
+        ""
+       ],
+       "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (印). 一 đọc thành yí vì đứng trước thanh 4 (次).",
+       "dapAn": "指",
+       "viet": "Ấn tượng đầu tiên là chỉ ấn tượng để lại cho người khác trong lần gặp đầu."
+      },
+      {
+       "trung": "生气时不要急着做决定，因为这个时候做的决定可能让你___。",
+       "pinyin": [
+        "shēng",
+        "qì",
+        "shí",
+        "bù",
+        "yào",
+        "jí",
+        "zhe",
+        "zuò",
+        "jué",
+        "dìng",
+        "",
+        "yīn",
+        "wèi",
+        "zhè",
+        "ge",
+        "shí",
+        "hou",
+        "zuò",
+        "de",
+        "jué",
+        "dìng",
+        "kě",
+        "néng",
+        "ràng",
+        "nǐ",
+        "",
+        "",
+        "",
+        ""
+       ],
+       "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (要).",
+       "dapAn": "后悔",
+       "viet": "Lúc tức giận đừng vội quyết định, vì quyết định lúc đó có thể khiến bạn hối hận."
+      },
+      {
+       "trung": "他对自己的要求很高，希望比赛的时候把每个___都做好。",
+       "pinyin": [
+        "tā",
+        "duì",
+        "zì",
+        "jǐ",
+        "de",
+        "yāo",
+        "qiú",
+        "hěn",
+        "gāo",
+        "",
+        "xī",
+        "wàng",
+        "bǐ",
+        "sài",
+        "de",
+        "shí",
+        "hou",
+        "bǎ",
+        "měi",
+        "ge",
+        "",
+        "",
+        "",
+        "dōu",
+        "zuò",
+        "hǎo",
+        ""
+       ],
+       "ghiChuBienDieu": "把 đọc thành thanh 2 khi đứng trước thanh 3 (每).",
+       "dapAn": "动作",
+       "viet": "Anh ấy yêu cầu bản thân rất cao, mong khi thi đấu làm tốt từng động tác."
+      },
+      {
+       "trung": "我本来以为她会___我这么做，没想到她竟然支持我。",
+       "pinyin": [
+        "wǒ",
+        "běn",
+        "lái",
+        "yǐ",
+        "wéi",
+        "tā",
+        "huì",
+        "",
+        "",
+        "",
+        "wǒ",
+        "zhè",
+        "me",
+        "zuò",
+        "",
+        "méi",
+        "xiǎng",
+        "dào",
+        "tā",
+        "jìng",
+        "rán",
+        "zhī",
+        "chí",
+        "wǒ",
+        ""
+       ],
+       "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (本).",
+       "dapAn": "反对",
+       "viet": "Tôi vốn tưởng cô ấy sẽ phản đối tôi làm vậy, không ngờ cô ấy lại ủng hộ."
+      }
+     ]
+    },
+    {
+     "tu": [
+      {
+       "trung": "严重",
+       "pinyin": [
+        "yán",
+        "zhòng"
+       ]
+      },
+      {
+       "trung": "研究",
+       "pinyin": [
+        "yán",
+        "jiū"
+       ]
+      },
+      {
+       "trung": "辛苦",
+       "pinyin": [
+        "xīn",
+        "kǔ"
+       ]
+      },
+      {
+       "trung": "超过",
+       "pinyin": [
+        "chāo",
+        "guò"
+       ]
+      },
+      {
+       "trung": "出现",
+       "pinyin": [
+        "chū",
+        "xiàn"
+       ]
+      }
+     ],
+     "cau": [
+      {
+       "trung": "A：你的腿怎么了？快坐下休息一会儿吧。B：没事儿，大夫说不___。",
+       "pinyin": [
+        "",
+        "",
+        "nǐ",
+        "de",
+        "tuǐ",
+        "zěn",
+        "me",
+        "le",
+        "",
+        "kuài",
+        "zuò",
+        "xia",
+        "xiū",
+        "xi",
+        "yī",
+        "huìr",
+        "",
+        "ba",
+        "",
+        "",
+        "",
+        "méi",
+        "shìr",
+        "",
+        "",
+        "dài",
+        "fu",
+        "shuō",
+        "bù",
+        "",
+        "",
+        "",
+        ""
+       ],
+       "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (会). 腿 đọc thành thanh 2 khi đứng trước thanh 3 (怎).",
+       "dapAn": "严重",
+       "viet": "A: Chân bạn sao thế? Mau ngồi xuống nghỉ một lát. B: Không sao, bác sĩ nói không nặng."
+      },
+      {
+       "trung": "A：你看一下，现在有多少人同意这个计划？B：一共有十五个人，___了三分之二。",
+       "pinyin": [
+        "",
+        "",
+        "nǐ",
+        "kàn",
+        "yī",
+        "xià",
+        "",
+        "xiàn",
+        "zài",
+        "yǒu",
+        "duō",
+        "shao",
+        "rén",
+        "tóng",
+        "yì",
+        "zhè",
+        "ge",
+        "jì",
+        "huà",
+        "",
+        "",
+        "",
+        "yī",
+        "gòng",
+        "yǒu",
+        "shí",
+        "wǔ",
+        "ge",
+        "rén",
+        "",
+        "",
+        "",
+        "",
+        "le",
+        "sān",
+        "fēn",
+        "zhī",
+        "èr",
+        ""
+       ],
+       "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (下). 一 đọc thành yí vì đứng trước thanh 4 (共).",
+       "dapAn": "超过",
+       "viet": "A: Bạn xem giúp, bây giờ có bao nhiêu người đồng ý kế hoạch này? B: Tổng cộng mười lăm người, vượt quá hai phần ba."
+      },
+      {
+       "trung": "A：今天的晚饭怎么样？B：特别好吃，___你了，一会儿我来洗碗。",
+       "pinyin": [
+        "",
+        "",
+        "jīn",
+        "tiān",
+        "de",
+        "wǎn",
+        "fàn",
+        "zěn",
+        "me",
+        "yàng",
+        "",
+        "",
+        "",
+        "tè",
+        "bié",
+        "hǎo",
+        "chī",
+        "",
+        "",
+        "",
+        "",
+        "nǐ",
+        "le",
+        "",
+        "yī",
+        "huìr",
+        "",
+        "wǒ",
+        "lái",
+        "xǐ",
+        "wǎn",
+        ""
+       ],
+       "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (会). 洗 đọc thành thanh 2 khi đứng trước thanh 3 (碗).",
+       "dapAn": "辛苦",
+       "viet": "A: Bữa tối nay thế nào? B: Ngon lắm, vất vả cho bạn rồi, lát nữa tôi rửa bát."
+      },
+      {
+       "trung": "A：你觉得老孙这个人怎么样？B：老孙是个非常热情的人，他总是能在第一时间___，帮助大家解决问题。",
+       "pinyin": [
+        "",
+        "",
+        "nǐ",
+        "jué",
+        "de",
+        "lǎo",
+        "Sūn",
+        "zhè",
+        "ge",
+        "rén",
+        "zěn",
+        "me",
+        "yàng",
+        "",
+        "",
+        "",
+        "lǎo",
+        "Sūn",
+        "shì",
+        "ge",
+        "fēi",
+        "cháng",
+        "rè",
+        "qíng",
+        "de",
+        "rén",
+        "",
+        "tā",
+        "zǒng",
+        "shì",
+        "néng",
+        "zài",
+        "dì",
+        "yī",
+        "shí",
+        "jiān",
+        "",
+        "",
+        "",
+        "",
+        "bāng",
+        "zhù",
+        "dà",
+        "jiā",
+        "jiě",
+        "jué",
+        "wèn",
+        "tí",
+        ""
+       ],
+       "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (时).",
+       "dapAn": "出现",
+       "viet": "A: Bạn thấy ông Tôn là người thế nào? B: Ông Tôn rất nhiệt tình, lúc nào cũng có mặt đầu tiên, giúp mọi người giải quyết vấn đề."
+      },
+      {
+       "trung": "A：你毕业后有什么打算？留北京还是回江西？B：还没决定，我在考虑要不要读___生。",
+       "pinyin": [
+        "",
+        "",
+        "nǐ",
+        "bì",
+        "yè",
+        "hòu",
+        "yǒu",
+        "shén",
+        "me",
+        "dǎ",
+        "suàn",
+        "",
+        "liú",
+        "Běi",
+        "jīng",
+        "hái",
+        "shì",
+        "huí",
+        "Jiāng",
+        "xī",
+        "",
+        "",
+        "",
+        "hái",
+        "méi",
+        "jué",
+        "dìng",
+        "",
+        "wǒ",
+        "zài",
+        "kǎo",
+        "lǜ",
+        "yào",
+        "bu",
+        "yào",
+        "dú",
+        "",
+        "",
+        "",
+        "shēng",
+        ""
+       ],
+       "ghiChuBienDieu": "不 trong 要不要 đọc nhẹ (thanh nhẹ).",
+       "dapAn": "研究",
+       "viet": "A: Tốt nghiệp xong bạn định thế nào? Ở lại Bắc Kinh hay về Giang Tây? B: Chưa quyết định, tôi đang cân nhắc có học cao học không."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "moRong": {
+  "chu": "气",
+  "tu": [
+   {
+    "trung": "生气",
+    "pinyin": [
+     "shēng",
+     "qì"
+    ]
+   },
+   {
+    "trung": "脾气",
+    "pinyin": [
+     "pí",
+     "qi"
+    ]
+   },
+   {
+    "trung": "空气",
+    "pinyin": [
+     "kōng",
+     "qì"
+    ]
+   },
+   {
+    "trung": "气候",
+    "pinyin": [
+     "qì",
+     "hòu"
+    ]
+   }
+  ],
+  "viDu": [
+   {
+    "trung": "别生气了，我刚才真的是跟你开玩笑的。",
+    "pinyin": [
+     "bié",
+     "shēng",
+     "qì",
+     "le",
+     "",
+     "wǒ",
+     "gāng",
+     "cái",
+     "zhēn",
+     "de",
+     "shì",
+     "gēn",
+     "nǐ",
+     "kāi",
+     "wán",
+     "xiào",
+     "de",
+     ""
+    ],
+    "viet": "Đừng giận nữa, lúc nãy tôi thật sự chỉ đùa với bạn thôi."
+   },
+   {
+    "trung": "他不但能力强，而且脾气好，毕业后一定能找到一份好工作。",
+    "pinyin": [
+     "tā",
+     "bù",
+     "dàn",
+     "néng",
+     "lì",
+     "qiáng",
+     "",
+     "ér",
+     "qiě",
+     "pí",
+     "qi",
+     "hǎo",
+     "",
+     "bì",
+     "yè",
+     "hòu",
+     "yī",
+     "dìng",
+     "néng",
+     "zhǎo",
+     "dào",
+     "yī",
+     "fèn",
+     "hǎo",
+     "gōng",
+     "zuò",
+     ""
+    ],
+    "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (但). 一 đọc thành yí vì đứng trước thanh 4 (定). 一 đọc thành yí vì đứng trước thanh 4 (份).",
+    "viet": "Anh ấy không những giỏi mà tính tình còn tốt, tốt nghiệp xong nhất định tìm được việc tốt."
+   },
+   {
+    "trung": "因为太高，这里空气比别的地方少，刚到这里的人会感觉身体不舒服。",
+    "pinyin": [
+     "yīn",
+     "wèi",
+     "tài",
+     "gāo",
+     "",
+     "zhè",
+     "li",
+     "kōng",
+     "qì",
+     "bǐ",
+     "bié",
+     "de",
+     "dì",
+     "fang",
+     "shǎo",
+     "",
+     "gāng",
+     "dào",
+     "zhè",
+     "li",
+     "de",
+     "rén",
+     "huì",
+     "gǎn",
+     "jué",
+     "shēn",
+     "tǐ",
+     "bù",
+     "shū",
+     "fu",
+     ""
+    ],
+    "viet": "Vì quá cao nên ở đây không khí ít hơn nơi khác, người mới đến sẽ thấy khó chịu."
+   },
+   {
+    "trung": "这次活动是从2007年开始的，它使人们更加关心世界气候变化的问题了。",
+    "pinyin": [
+     "zhè",
+     "cì",
+     "huó",
+     "dòng",
+     "shì",
+     "cóng",
+     "èrlínglíngqī",
+     "",
+     "",
+     "",
+     "nián",
+     "kāi",
+     "shǐ",
+     "de",
+     "",
+     "tā",
+     "shǐ",
+     "rén",
+     "men",
+     "gèng",
+     "jiā",
+     "guān",
+     "xīn",
+     "shì",
+     "jiè",
+     "qì",
+     "hòu",
+     "biàn",
+     "huà",
+     "de",
+     "wèn",
+     "tí",
+     "le",
+     ""
+    ],
+    "viet": "Hoạt động này bắt đầu từ năm 2007, nó khiến mọi người quan tâm hơn đến vấn đề biến đổi khí hậu thế giới."
+   }
+  ],
+  "chuCoPinyin": {
+   "trung": "气",
+   "pinyin": [
+    "qì"
+   ]
+  },
+  "baiTap": {
+   "tu": [
+    {
+     "trung": "生气",
+     "pinyin": [
+      "shēng",
+      "qì"
+     ]
+    },
+    {
+     "trung": "脾气",
+     "pinyin": [
+      "pí",
+      "qi"
+     ]
+    },
+    {
+     "trung": "空气",
+     "pinyin": [
+      "kōng",
+      "qì"
+     ]
+    },
+    {
+     "trung": "气候",
+     "pinyin": [
+      "qì",
+      "hòu"
+     ]
+    }
+   ],
+   "cau": [
+    {
+     "trung": "A：听说你去丽江玩儿了？那儿怎么样？B：那里特别美，___也很新鲜。",
+     "pinyin": [
+      "",
+      "",
+      "tīng",
+      "shuō",
+      "nǐ",
+      "qù",
+      "Lì",
+      "jiāng",
+      "wánr",
+      "",
+      "le",
+      "",
+      "nàr",
+      "",
+      "zěn",
+      "me",
+      "yàng",
+      "",
+      "",
+      "",
+      "nà",
+      "li",
+      "tè",
+      "bié",
+      "měi",
+      "",
+      "",
+      "",
+      "",
+      "yě",
+      "hěn",
+      "xīn",
+      "xiān",
+      ""
+     ],
+     "ghiChuBienDieu": "也 đọc thành thanh 2 khi đứng trước thanh 3 (很).",
+     "dapAn": "空气",
+     "viet": "A: Nghe nói bạn đi Lệ Giang chơi à? Ở đó thế nào? B: Ở đó rất đẹp, không khí cũng rất trong lành."
+    },
+    {
+     "trung": "A：为什么有的孩子喜欢发___呢？B：他们主要是想从爸妈那里得到一些好处。",
+     "pinyin": [
+      "",
+      "",
+      "wèi",
+      "shén",
+      "me",
+      "yǒu",
+      "de",
+      "hái",
+      "zi",
+      "xǐ",
+      "huan",
+      "fā",
+      "",
+      "",
+      "",
+      "ne",
+      "",
+      "",
+      "",
+      "tā",
+      "men",
+      "zhǔ",
+      "yào",
+      "shì",
+      "xiǎng",
+      "cóng",
+      "bà",
+      "mā",
+      "nà",
+      "li",
+      "dé",
+      "dào",
+      "yī",
+      "xiē",
+      "hǎo",
+      "chù",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (些).",
+     "dapAn": "脾气",
+     "viet": "A: Sao có đứa trẻ thích nổi cáu thế? B: Chủ yếu là chúng muốn được bố mẹ cho chút lợi."
+    },
+    {
+     "trung": "A：来北方好几年了吧？你觉得北方和南方的___一样吗？B：夏天差不多，但是冬天北方比较干。",
+     "pinyin": [
+      "",
+      "",
+      "lái",
+      "běi",
+      "fāng",
+      "hǎo",
+      "jǐ",
+      "nián",
+      "le",
+      "ba",
+      "",
+      "nǐ",
+      "jué",
+      "de",
+      "běi",
+      "fāng",
+      "hé",
+      "nán",
+      "fāng",
+      "de",
+      "",
+      "",
+      "",
+      "yī",
+      "yàng",
+      "ma",
+      "",
+      "",
+      "",
+      "xià",
+      "tiān",
+      "chà",
+      "bu",
+      "duō",
+      "",
+      "dàn",
+      "shì",
+      "dōng",
+      "tiān",
+      "běi",
+      "fāng",
+      "bǐ",
+      "jiào",
+      "gān",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (样). 好 đọc thành thanh 2 khi đứng trước thanh 3 (几).",
+     "dapAn": "气候",
+     "viet": "A: Đến miền Bắc mấy năm rồi nhỉ? Bạn thấy khí hậu miền Bắc và miền Nam có giống nhau không? B: Mùa hè gần giống, nhưng mùa đông miền Bắc khô hơn."
+    },
+    {
+     "trung": "A：你怎么还没到啊！我已经等了你一个小时了。B：别___，我马上就到门口了。",
+     "pinyin": [
+      "",
+      "",
+      "nǐ",
+      "zěn",
+      "me",
+      "hái",
+      "méi",
+      "dào",
+      "a",
+      "",
+      "wǒ",
+      "yǐ",
+      "jīng",
+      "děng",
+      "le",
+      "nǐ",
+      "yī",
+      "ge",
+      "xiǎo",
+      "shí",
+      "le",
+      "",
+      "",
+      "",
+      "bié",
+      "",
+      "",
+      "",
+      "",
+      "wǒ",
+      "mǎ",
+      "shàng",
+      "jiù",
+      "dào",
+      "mén",
+      "kǒu",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (怎). 我 đọc thành thanh 2 khi đứng trước thanh 3 (已). 我 đọc thành thanh 2 khi đứng trước thanh 3 (马).",
+     "dapAn": "生气",
+     "viet": "A: Sao bạn vẫn chưa đến! Tôi đợi bạn một tiếng rồi. B: Đừng giận, tôi sắp đến cửa rồi."
+    }
+   ]
+  }
+ },
+ "vanDung": {
+  "tieuDe": "Hỏi nhau về khí hậu, giới thiệu môn thể thao yêu thích",
+  "viDu": [
+   {
+    "trung": "你对现在生活的地方的气候习惯吗？",
+    "pinyin": [
+     "nǐ",
+     "duì",
+     "xiàn",
+     "zài",
+     "shēng",
+     "huó",
+     "de",
+     "dì",
+     "fang",
+     "de",
+     "qì",
+     "hòu",
+     "xí",
+     "guàn",
+     "ma",
+     ""
+    ],
+    "viet": "Bạn có quen khí hậu nơi mình đang sống không?"
+   },
+   {
+    "trung": "说说这里的气候有什么特点。",
+    "pinyin": [
+     "shuō",
+     "shuo",
+     "zhè",
+     "li",
+     "de",
+     "qì",
+     "hòu",
+     "yǒu",
+     "shén",
+     "me",
+     "tè",
+     "diǎn",
+     ""
+    ],
+    "viet": "Hãy nói khí hậu ở đây có đặc điểm gì."
+   },
+   {
+    "trung": "要是有重新选择的机会，你会选择在什么样气候的地方生活？为什么？",
+    "pinyin": [
+     "yào",
+     "shi",
+     "yǒu",
+     "chóng",
+     "xīn",
+     "xuǎn",
+     "zé",
+     "de",
+     "jī",
+     "huì",
+     "",
+     "nǐ",
+     "huì",
+     "xuǎn",
+     "zé",
+     "zài",
+     "shén",
+     "me",
+     "yàng",
+     "qì",
+     "hòu",
+     "de",
+     "dì",
+     "fang",
+     "shēng",
+     "huó",
+     "",
+     "wèi",
+     "shén",
+     "me",
+     ""
+    ],
+    "viet": "Nếu được chọn lại, bạn sẽ chọn sống ở nơi có khí hậu thế nào? Vì sao?"
+   },
+   {
+    "trung": "这个地方气候的哪些方面你还不适应？",
+    "pinyin": [
+     "zhè",
+     "ge",
+     "dì",
+     "fang",
+     "qì",
+     "hòu",
+     "de",
+     "nǎ",
+     "xiē",
+     "fāng",
+     "miàn",
+     "nǐ",
+     "hái",
+     "bù",
+     "shì",
+     "yìng",
+     ""
+    ],
+    "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (适).",
+    "viet": "Bạn còn chưa quen những mặt nào của khí hậu nơi này?"
+   },
+   {
+    "trung": "这里的气候对你的身体和生活有什么影响？你是怎么解决这些问题的？",
+    "pinyin": [
+     "zhè",
+     "li",
+     "de",
+     "qì",
+     "hòu",
+     "duì",
+     "nǐ",
+     "de",
+     "shēn",
+     "tǐ",
+     "hé",
+     "shēng",
+     "huó",
+     "yǒu",
+     "shén",
+     "me",
+     "yǐng",
+     "xiǎng",
+     "",
+     "nǐ",
+     "shì",
+     "zěn",
+     "me",
+     "jiě",
+     "jué",
+     "zhè",
+     "xiē",
+     "wèn",
+     "tí",
+     "de",
+     ""
+    ],
+    "ghiChuBienDieu": "影 đọc thành thanh 2 khi đứng trước thanh 3 (响).",
+    "viet": "Khí hậu ở đây ảnh hưởng thế nào đến sức khoẻ và cuộc sống của bạn? Bạn giải quyết thế nào?"
+   }
+  ],
+  "cauTruc": [
+   {
+    "trung": "天气时冷时热",
+    "pinyin": [
+     "tiān",
+     "qì",
+     "shí",
+     "lěng",
+     "shí",
+     "rè"
+    ],
+    "viet": "trời lúc lạnh lúc nóng"
+   },
+   {
+    "trung": "身体出现问题",
+    "pinyin": [
+     "shēn",
+     "tǐ",
+     "chū",
+     "xiàn",
+     "wèn",
+     "tí"
+    ],
+    "viet": "sức khoẻ có vấn đề"
+   },
+   {
+    "trung": "动作看上去很帅",
+    "pinyin": [
+     "dòng",
+     "zuò",
+     "kàn",
+     "shang",
+     "qu",
+     "hěn",
+     "shuài"
+    ],
+    "viet": "động tác trông rất ngầu"
+   },
+   {
+    "trung": "影响身体健康",
+    "pinyin": [
+     "yǐng",
+     "xiǎng",
+     "shēn",
+     "tǐ",
+     "jiàn",
+     "kāng"
+    ],
+    "ghiChuBienDieu": "影 đọc thành thanh 2 khi đứng trước thanh 3 (响).",
+    "viet": "ảnh hưởng sức khoẻ"
+   },
+   {
+    "trung": "最简单的锻炼方法",
+    "pinyin": [
+     "zuì",
+     "jiǎn",
+     "dān",
+     "de",
+     "duàn",
+     "liàn",
+     "fāng",
+     "fǎ"
+    ],
+    "viet": "cách rèn luyện đơn giản nhất"
+   },
+   {
+    "trung": "理解得不深",
+    "pinyin": [
+     "lǐ",
+     "jiě",
+     "de",
+     "bù",
+     "shēn"
+    ],
+    "ghiChuBienDieu": "理 đọc thành thanh 2 khi đứng trước thanh 3 (解).",
+    "viet": "hiểu chưa sâu"
+   },
+   {
+    "trung": "等身体出问题了",
+    "pinyin": [
+     "děng",
+     "shēn",
+     "tǐ",
+     "chū",
+     "wèn",
+     "tí",
+     "le"
+    ],
+    "viet": "đợi đến khi sức khoẻ có vấn đề"
+   },
+   {
+    "trung": "烦恼都跑掉了",
+    "pinyin": [
+     "fán",
+     "nǎo",
+     "dōu",
+     "pǎo",
+     "diào",
+     "le"
+    ],
+    "viet": "phiền muộn đều tan biến"
+   }
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": {
+   "trung": "太极和太极拳",
+   "viet": "Thái cực và thái cực quyền"
+  },
+  "noiDung": "Thái cực (太极) là khái niệm cơ bản quan trọng trong triết học cổ đại Trung Quốc, chỉ nguồn gốc của vũ trụ. Thái cực quyền (太极拳) là môn võ lấy thái cực và âm dương làm lý niệm cơ bản, kết hợp với nghệ thuật, lý luận Đông y… Động tác thái cực quyền mềm mại, tốc độ khá chậm, học không khó, đặc biệt hợp với người trung niên và cao tuổi. Mỗi người có thể tuỳ sức khoẻ mà chọn lượng vận động phù hợp. Thường xuyên tập thái cực quyền không chỉ giữ được sức khoẻ mà còn nâng cao sự tu dưỡng của bản thân.",
+  "cau": [
+   {
+    "trung": "太极",
+    "pinyin": [
+     "tài",
+     "jí"
+    ]
+   },
+   {
+    "trung": "太极拳",
+    "pinyin": [
+     "tài",
+     "jí",
+     "quán"
+    ]
+   },
+   {
+    "trung": "阴阳",
+    "pinyin": [
+     "yīn",
+     "yáng"
+    ]
+   }
+  ]
+ },
+ "tuBoSung2025": [
+  {
+   "trung": "鼻子",
+   "pinyin": [
+    "bí",
+    "zi"
+   ],
+   "idTuVung": "tu-1040",
+   "capHsk": 4,
+   "viet": "mũi"
+  },
+  {
+   "trung": "步",
+   "pinyin": [
+    "bù"
+   ],
+   "idTuVung": "tu-1043",
+   "capHsk": 4,
+   "viet": "bước"
+  },
+  {
+   "trung": "更加",
+   "pinyin": [
+    "gèng",
+    "jiā"
+   ],
+   "idTuVung": "tu-1245",
+   "capHsk": 4,
+   "viet": "càng, hơn nữa"
+  },
+  {
+   "trung": "咳",
+   "pinyin": [
+    "ké"
+   ],
+   "idTuVung": "tu-1424",
+   "capHsk": 4,
+   "viet": "ho"
+  },
+  {
+   "trung": "气",
+   "pinyin": [
+    "qì"
+   ],
+   "idTuVung": "tu-1564",
+   "capHsk": 4,
+   "viet": "khí, hơi; giận; chọc giận"
+  },
+  {
+   "trung": "强",
+   "pinyin": [
+    "qiáng"
+   ],
+   "idTuVung": "tu-1567",
+   "capHsk": 4,
+   "viet": "mạnh"
+  },
+  {
+   "trung": "身",
+   "pinyin": [
+    "shēn"
+   ],
+   "idTuVung": "tu-1640",
+   "capHsk": 4,
+   "viet": "thân, cơ thể; bộ (lượng từ cho quần áo)"
+  },
+  {
+   "trung": "血",
+   "pinyin": [
+    "xiě"
+   ],
+   "idTuVung": "tu-1815",
+   "capHsk": 4,
+   "viet": "máu"
+  },
+  {
+   "trung": "烟",
+   "pinyin": [
+    "yān"
+   ],
+   "idTuVung": "tu-1844",
+   "capHsk": 4,
+   "viet": "khói; thuốc lá"
+  },
+  {
+   "trung": "背",
+   "pinyin": [
+    "bēi"
+   ],
+   "idTuVung": "tu-1021",
+   "capHsk": 4,
+   "viet": "đeo, cõng (trên lưng)"
+  },
+  {
+   "trung": "表现",
+   "pinyin": [
+    "biǎo",
+    "xiàn"
+   ],
+   "idTuVung": "tu-1031",
+   "capHsk": 4,
+   "viet": "thể hiện, biểu hiện"
+  },
+  {
+   "trung": "查看",
+   "pinyin": [
+    "chá",
+    "kàn"
+   ],
+   "idTuVung": "tu-1067",
+   "capHsk": 4,
+   "viet": "xem xét, kiểm tra"
+  },
+  {
+   "trung": "待",
+   "pinyin": [
+    "dāi"
+   ],
+   "idTuVung": "tu-1120",
+   "capHsk": 4,
+   "viet": "ở lại, ở"
+  },
+  {
+   "trung": "获奖",
+   "pinyin": [
+    "huò",
+    "jiǎng"
+   ],
+   "idTuVung": "tu-1313",
+   "capHsk": 4,
+   "viet": "đoạt giải"
+  },
+  {
+   "trung": "获取",
+   "pinyin": [
+    "huò",
+    "qǔ"
+   ],
+   "idTuVung": "tu-1315",
+   "capHsk": 4,
+   "viet": "thu được, lấy được (thông tin, tài liệu)"
+  },
+  {
+   "trung": "加强",
+   "pinyin": [
+    "jiā",
+    "qiáng"
+   ],
+   "idTuVung": "tu-1357",
+   "capHsk": 4,
+   "viet": "tăng cường, củng cố"
+  },
+  {
+   "trung": "全身",
+   "pinyin": [
+    "quán",
+    "shēn"
+   ],
+   "idTuVung": "tu-1599",
+   "capHsk": 4,
+   "viet": "toàn thân"
+  },
+  {
+   "trung": "取消",
+   "pinyin": [
+    "qǔ",
+    "xiāo"
+   ],
+   "idTuVung": "tu-1607",
+   "capHsk": 4,
+   "viet": "hủy bỏ"
+  },
+  {
+   "trung": "失去",
+   "pinyin": [
+    "shī",
+    "qù"
+   ],
+   "idTuVung": "tu-1667",
+   "capHsk": 4,
+   "viet": "mất, đánh mất"
+  },
+  {
+   "trung": "抬头",
+   "pinyin": [
+    "tái",
+    "tóu"
+   ],
+   "idTuVung": "tu-1717",
+   "capHsk": 4,
+   "viet": "ngẩng đầu"
+  },
+  {
+   "trung": "外出",
+   "pinyin": [
+    "wài",
+    "chū"
+   ],
+   "idTuVung": "tu-1759",
+   "capHsk": 4,
+   "viet": "ra ngoài, đi ra ngoài"
+  },
+  {
+   "trung": "远离",
+   "pinyin": [
+    "yuǎn",
+    "lí"
+   ],
+   "idTuVung": "tu-1897",
+   "capHsk": 4,
+   "viet": "tránh xa, rời xa"
+  },
+  {
+   "trung": "着火",
+   "pinyin": [
+    "zháo",
+    "huǒ"
+   ],
+   "idTuVung": "tu-1924",
+   "capHsk": 4,
+   "viet": "bắt lửa, cháy"
+  }
+ ],
+ "baiTap": {
+  "nghe": {
+   "nhom": [
+    {
+     "tieuDe": "第一部分",
+     "kieu": "dung-sai-cau",
+     "huongDan": "判断对错。",
+     "viDu": [
+      {
+       "dong": [
+        [
+         [
+          "我想去办个信用卡，今天下午你有时间吗？陪我去一趟银行？",
+          ""
+         ]
+        ],
+        [
+         [
+          "★他打算下午去银行。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "dung"
+      },
+      {
+       "dong": [
+        [
+         [
+          "现在我很少看电视，其中一个原因是，广告太多了，不管什么时间，也不管什么节目，只要你打开电视，总能看到那么多的广告，浪费我的时间。",
+          ""
+         ]
+        ],
+        [
+         [
+          "★他喜欢看电视广告。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "sai"
+      }
+     ],
+     "cau": [
+      {
+       "so": 1,
+       "dong": [
+        [
+         [
+          "★他最近又胖了。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "sai",
+       "loi": [
+        "尽管很辛苦，但他还是每天锻炼一个小时，几个月下来，减肥的效果很不错。"
+       ]
+      },
+      {
+       "so": 2,
+       "dong": [
+        [
+         [
+          "★春天容易感冒。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "dung",
+       "loi": [
+        "春天天气时冷时热，很多人感冒。医生提醒人们要注意室内空气质量，早上起床后应该打开窗户换换空气，如果感冒了要及时去医院。"
+       ]
+      },
+      {
+       "so": 3,
+       "dong": [
+        [
+         [
+          "★女人都想过减肥。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "sai",
+       "loi": [
+        "我们调查发现，差不多有五分之四的女人考虑过减肥。实际上，她们中的很多人并不胖。"
+       ]
+      },
+      {
+       "so": 4,
+       "dong": [
+        [
+         [
+          "★自己要对健康负责。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "dung",
+       "loi": [
+        "每一包香烟上都印有“吸烟有害健康”的句子，就是告诉人们抽烟对身体不好，提醒人们要对自己的健康负责。"
+       ]
+      },
+      {
+       "so": 5,
+       "dong": [
+        [
+         [
+          "★睡太久对身体不好。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "dung",
+       "loi": [
+        "很多人一到周末就喜欢睡觉，而且一睡就是大半天。医生提醒我们，睡觉时间太长并不好，有时甚至会头疼，一般睡够八小时就可以了。"
+       ]
+      }
+     ],
+     "am": "bt-07-1"
+    },
+    {
+     "tieuDe": "第二部分",
+     "kieu": "chon",
+     "huongDan": "请选出正确答案。",
+     "viDu": {
+      "dong": [
+       [
+        [
+         "女：该加油了，去机场的路上有加油站吗？",
+         ""
+        ]
+       ],
+       [
+        [
+         "男：有，你放心吧。",
+         ""
+        ]
+       ],
+       [
+        [
+         "问：男的主要是什么意思？",
+         ""
+        ]
+       ]
+      ],
+      "luaChon": [
+       {
+        "ma": "A",
+        "chu": [
+         [
+          "去机场",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "B",
+        "chu": [
+         [
+          "快到了",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "C",
+        "chu": [
+         [
+          "油是满的",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "D",
+        "chu": [
+         [
+          "有加油站",
+          ""
+         ]
+        ]
+       }
+      ],
+      "dapAn": "D"
+     },
+     "cau": [
+      {
+       "so": 6,
+       "dong": [],
+       "dapAn": "C",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "发烧了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "感冒了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "流鼻血了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "肚子疼",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "你怎么这两天总是鼻子流血？快用纸擦擦。",
+        "我还不习惯北方的气候，估计是天气太干。",
+        "问：男的怎么了？"
+       ]
+      },
+      {
+       "so": 7,
+       "dong": [],
+       "dapAn": "D",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "饿了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "胖了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "茶喝多了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "肚子不舒服",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "我今天吃得太多了，肚子有点不舒服。",
+        "喝点热茶可能会好一些。",
+        "问：男的怎么了？"
+       ]
+      },
+      {
+       "so": 8,
+       "dong": [],
+       "dapAn": "B",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "嘴",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "牙",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "头",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "肚子",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "大夫，我的牙最近特别疼，不知道是怎么回事。",
+        "你先躺这儿。",
+        "好。",
+        "张开嘴我看看。",
+        "问：男的哪里不舒服？"
+       ]
+      },
+      {
+       "so": 9,
+       "dong": [],
+       "dapAn": "A",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "腿流血了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "手流血了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "足球丢了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "去医院了",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "你的腿怎么流血了？快去医院吧。",
+        "没关系，刚才踢足球不小心擦掉了点皮，不用去医院。",
+        "问：男的刚才怎么了？"
+       ]
+      },
+      {
+       "so": 10,
+       "dong": [],
+       "dapAn": "C",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "图书馆",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "体育馆",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "医院",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "电影院",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "每天要按时吃药，注意休息，下个星期再来检查一次。",
+        "明白了，谢谢大夫，再见。",
+        "问：男的最可能在哪儿？"
+       ]
+      },
+      {
+       "so": 11,
+       "dong": [],
+       "dapAn": "A",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "她不用减肥",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "她太胖了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "她太瘦了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "她在开玩笑",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "我觉得我太胖了，所以我要减肥，以后不吃甜食了。",
+        "没那么严重吧，我觉得你胖一点更漂亮。",
+        "问：男的主要是什么意思？"
+       ]
+      },
+      {
+       "so": 12,
+       "dong": [],
+       "dapAn": "D",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "发烧了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "肚子疼",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "一直咳嗽",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "陪同事看病",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "你怎么也在医院？身体不舒服？",
+        "不是，我同事突然肚子疼，我陪他来检查一下。",
+        "问：女的为什么来医院？"
+       ]
+      }
+     ],
+     "am": "bt-07-2"
+    },
+    {
+     "tieuDe": "第三部分",
+     "kieu": "chon",
+     "huongDan": "请选出正确答案。",
+     "viDu": {
+      "dong": [
+       [
+        [
+         "男：把这个材料复印5份，一会儿拿到会议室发给大家。",
+         ""
+        ]
+       ],
+       [
+        [
+         "女：好的。会议是下午三点吗？",
+         ""
+        ]
+       ],
+       [
+        [
+         "男：改了。三点半，推迟了半个小时。",
+         ""
+        ]
+       ],
+       [
+        [
+         "女：好，602会议室没变吧？",
+         ""
+        ]
+       ],
+       [
+        [
+         "男：对，没变。",
+         ""
+        ]
+       ],
+       [
+        [
+         "问：会议几点开始？",
+         ""
+        ]
+       ]
+      ],
+      "luaChon": [
+       {
+        "ma": "A",
+        "chu": [
+         [
+          "两点",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "B",
+        "chu": [
+         [
+          "3点",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "C",
+        "chu": [
+         [
+          "15：30",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "D",
+        "chu": [
+         [
+          "18：00",
+          ""
+         ]
+        ]
+       }
+      ],
+      "dapAn": "C"
+     },
+     "cau": [
+      {
+       "so": 13,
+       "dong": [],
+       "dapAn": "D",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "病好了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "太忙了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "请不了假",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "不愿意吃药",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "你的咳嗽怎么一直没好？去医院看看吧。",
+        "不去，不是很严重，过两天就好了。",
+        "但是都一个星期了，你也没好呀。",
+        "不去，我不想吃药。",
+        "问：男的为什么不去医院？"
+       ]
+      },
+      {
+       "so": 14,
+       "dong": [],
+       "dapAn": "B",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "少吃饭",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "做运动",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "多吃水果",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "吃减肥药",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "我又胖了七八斤，必须减肥了。",
+        "你又要不吃饭？多影响健康啊。",
+        "我这次打算运动减肥，跑跑步、游游泳。",
+        "那还行。",
+        "问：女的打算怎样减肥？"
+       ]
+      },
+      {
+       "so": 15,
+       "dong": [],
+       "dapAn": "A",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "头疼",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "腿疼",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "肚子疼",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "耳朵疼",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "你不是说下班要去逛街吗？怎么回来了？",
+        "头有点疼，不想去了。",
+        "要不要去医院看看？",
+        "用不着，休息一会儿就好了。",
+        "问：女的怎么了？"
+       ]
+      },
+      {
+       "so": 16,
+       "dong": [],
+       "dapAn": "C",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "多喝水",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "不用吃药",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "少抽烟",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "经常运动",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "你的咳嗽不是很严重，我给你开点药，回去好好休息。",
+        "好，还有其他要注意的吗？",
+        "最近不要抽烟，多喝水。",
+        "好的，谢谢您，大夫。",
+        "问：医生让男的怎么做？"
+       ],
+       "chacChan": false,
+       "lyDo": "Bác sĩ dặn cả \"đừng hút thuốc\" lẫn \"uống nhiều nước\", nên cả A và C đều khớp lời nghe; tạm chọn C."
+      },
+      {
+       "so": 17,
+       "dong": [],
+       "dapAn": "C",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "哭了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "饿了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "生病了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "没吃药",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "怎么样？感觉好点了吗？",
+        "这些天一直在吃您开的药，比上次好多了。",
+        "那就好。回家还要按时吃药，一个星期后再来检查一下。",
+        "好的，大夫，谢谢您。",
+        "问：女的怎么了？"
+       ]
+      },
+      {
+       "so": 18,
+       "dong": [],
+       "dapAn": "D",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "饿了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "渴了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "感冒了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "肚子不舒服",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "你怎么了？脸色不太好。",
+        "我肚子有点不舒服。",
+        "要是严重的话，我陪你去医院吧。",
+        "不用了，谢谢。",
+        "问：男的怎么了？"
+       ]
+      },
+      {
+       "so": 19,
+       "dong": [],
+       "dapAn": "D",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "刮风了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "天气太干",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "看电视太久",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "长时间用电脑",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "我最近眼睛总觉得特别干，医生说是因为我长时间对着电脑，眼睛太累。他告诉我用电脑四五十分钟后就应该休息一下，多向远处看看，最好是多看看绿色的植物。",
+        "问：说话人的眼睛为什么不舒服？"
+       ]
+      },
+      {
+       "so": 20,
+       "dong": [],
+       "dapAn": "B",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "不用电脑",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "注意休息",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "少看电视",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "多做运动",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "（同上一段话）",
+        "问：根据这段话，怎样能保证眼睛健康？"
+       ]
+      },
+      {
+       "so": 21,
+       "dong": [],
+       "dapAn": "D",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "休息好",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "少抽烟",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "幸福快乐",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "身体不生病",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "每个人都希望自己健康，那么到底什么才是健康呢？过去，人们认为健康就是指身体不生病。但是，现在人们认识到，健康既包括身体上的健康，又包括精神上的健康。只有身体和精神都健康，才算是真正的健康。",
+        "问：以前人们认为健康是什么？"
+       ]
+      },
+      {
+       "so": 22,
+       "dong": [],
+       "dapAn": "C",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "身体好",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "少生气",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "身心健康",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "精神健康",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "（同上一段话）",
+        "问：怎样才算是真正的健康？"
+       ]
+      }
+     ],
+     "am": "bt-07-3"
+    }
+   ],
+   "loiNghe": {
+    "1": [
+     "尽管很辛苦，但他还是每天锻炼一个小时，几个月下来，减肥的效果很不错。"
+    ],
+    "2": [
+     "春天天气时冷时热，很多人感冒。医生提醒人们要注意室内空气质量，早上起床后应该打开窗户换换空气，如果感冒了要及时去医院。"
+    ],
+    "3": [
+     "我们调查发现，差不多有五分之四的女人考虑过减肥。实际上，她们中的很多人并不胖。"
+    ],
+    "4": [
+     "每一包香烟上都印有“吸烟有害健康”的句子，就是告诉人们抽烟对身体不好，提醒人们要对自己的健康负责。"
+    ],
+    "5": [
+     "很多人一到周末就喜欢睡觉，而且一睡就是大半天。医生提醒我们，睡觉时间太长并不好，有时甚至会头疼，一般睡够八小时就可以了。"
+    ],
+    "6": [
+     "你怎么这两天总是鼻子流血？快用纸擦擦。",
+     "我还不习惯北方的气候，估计是天气太干。",
+     "问：男的怎么了？"
+    ],
+    "7": [
+     "我今天吃得太多了，肚子有点不舒服。",
+     "喝点热茶可能会好一些。",
+     "问：男的怎么了？"
+    ],
+    "8": [
+     "大夫，我的牙最近特别疼，不知道是怎么回事。",
+     "你先躺这儿。",
+     "好。",
+     "张开嘴我看看。",
+     "问：男的哪里不舒服？"
+    ],
+    "9": [
+     "你的腿怎么流血了？快去医院吧。",
+     "没关系，刚才踢足球不小心擦掉了点皮，不用去医院。",
+     "问：男的刚才怎么了？"
+    ],
+    "10": [
+     "每天要按时吃药，注意休息，下个星期再来检查一次。",
+     "明白了，谢谢大夫，再见。",
+     "问：男的最可能在哪儿？"
+    ],
+    "11": [
+     "我觉得我太胖了，所以我要减肥，以后不吃甜食了。",
+     "没那么严重吧，我觉得你胖一点更漂亮。",
+     "问：男的主要是什么意思？"
+    ],
+    "12": [
+     "你怎么也在医院？身体不舒服？",
+     "不是，我同事突然肚子疼，我陪他来检查一下。",
+     "问：女的为什么来医院？"
+    ],
+    "13": [
+     "你的咳嗽怎么一直没好？去医院看看吧。",
+     "不去，不是很严重，过两天就好了。",
+     "但是都一个星期了，你也没好呀。",
+     "不去，我不想吃药。",
+     "问：男的为什么不去医院？"
+    ],
+    "14": [
+     "我又胖了七八斤，必须减肥了。",
+     "你又要不吃饭？多影响健康啊。",
+     "我这次打算运动减肥，跑跑步、游游泳。",
+     "那还行。",
+     "问：女的打算怎样减肥？"
+    ],
+    "15": [
+     "你不是说下班要去逛街吗？怎么回来了？",
+     "头有点疼，不想去了。",
+     "要不要去医院看看？",
+     "用不着，休息一会儿就好了。",
+     "问：女的怎么了？"
+    ],
+    "16": [
+     "你的咳嗽不是很严重，我给你开点药，回去好好休息。",
+     "好，还有其他要注意的吗？",
+     "最近不要抽烟，多喝水。",
+     "好的，谢谢您，大夫。",
+     "问：医生让男的怎么做？"
+    ],
+    "17": [
+     "怎么样？感觉好点了吗？",
+     "这些天一直在吃您开的药，比上次好多了。",
+     "那就好。回家还要按时吃药，一个星期后再来检查一下。",
+     "好的，大夫，谢谢您。",
+     "问：女的怎么了？"
+    ],
+    "18": [
+     "你怎么了？脸色不太好。",
+     "我肚子有点不舒服。",
+     "要是严重的话，我陪你去医院吧。",
+     "不用了，谢谢。",
+     "问：男的怎么了？"
+    ],
+    "19": [
+     "我最近眼睛总觉得特别干，医生说是因为我长时间对着电脑，眼睛太累。他告诉我用电脑四五十分钟后就应该休息一下，多向远处看看，最好是多看看绿色的植物。",
+     "问：说话人的眼睛为什么不舒服？"
+    ],
+    "20": [
+     "（同上一段话）",
+     "问：根据这段话，怎样能保证眼睛健康？"
+    ],
+    "21": [
+     "每个人都希望自己健康，那么到底什么才是健康呢？过去，人们认为健康就是指身体不生病。但是，现在人们认识到，健康既包括身体上的健康，又包括精神上的健康。只有身体和精神都健康，才算是真正的健康。",
+     "问：以前人们认为健康是什么？"
+    ],
+    "22": [
+     "（同上一段话）",
+     "问：怎样才算是真正的健康？"
+    ]
+   },
+   "am": [
+    "bt-07-1",
+    "bt-07-2",
+    "bt-07-3"
+   ]
+  },
+  "doc": {
+   "nhom": [
+    {
+     "tieuDe": "第一部分",
+     "kieu": "dien-tu",
+     "huongDan": "选词填空。",
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": [
+        [
+         "数字",
+         ""
+        ]
+       ]
+      },
+      {
+       "ma": "B",
+       "chu": [
+        [
+         "植物",
+         ""
+        ]
+       ]
+      },
+      {
+       "ma": "C",
+       "chu": [
+        [
+         "肚子",
+         ""
+        ]
+       ]
+      },
+      {
+       "ma": "D",
+       "chu": [
+        [
+         "坚持",
+         ""
+        ]
+       ]
+      },
+      {
+       "ma": "E",
+       "chu": [
+        [
+         "超过",
+         ""
+        ]
+       ]
+      }
+     ],
+     "viDu": {
+      "dong": [
+       [
+        [
+         "她每天都",
+         ""
+        ],
+        [
+         "__",
+         "D"
+        ],
+        [
+         "走路上下班，所以身体一直很不错。",
+         ""
+        ]
+       ]
+      ],
+      "luaChon": [],
+      "dapAn": "D"
+     },
+     "cau": [
+      {
+       "so": 23,
+       "dong": [
+        [
+         [
+          "我的",
+          ""
+         ],
+         [
+          "__",
+          ""
+         ],
+         [
+          "在叫了，早上只吃了一小块儿蛋糕。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "C"
+      },
+      {
+       "so": 24,
+       "dong": [
+        [
+         [
+          "价格写99.9元，不写100，这其实是在玩儿",
+          ""
+         ],
+         [
+          "__",
+          ""
+         ],
+         [
+          "游戏。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "A"
+      },
+      {
+       "so": 25,
+       "dong": [
+        [
+         [
+          "身高没",
+          ""
+         ],
+         [
+          "__",
+          ""
+         ],
+         [
+          "一米三免费，不用买票。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "E"
+      },
+      {
+       "so": 26,
+       "dong": [
+        [
+         [
+          "他们说的其实是同一种",
+          ""
+         ],
+         [
+          "__",
+          ""
+         ],
+         [
+          "，只是在南方和北方有两个不同的名字。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "B"
+      }
+     ]
+    },
+    {
+     "tieuDe": "第一部分",
+     "kieu": "dien-tu",
+     "huongDan": "选词填空。",
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": [
+        [
+         "严重",
+         ""
+        ]
+       ]
+      },
+      {
+       "ma": "B",
+       "chu": [
+        [
+         "后悔",
+         ""
+        ]
+       ]
+      },
+      {
+       "ma": "C",
+       "chu": [
+        [
+         "温度",
+         ""
+        ]
+       ]
+      },
+      {
+       "ma": "D",
+       "chu": [
+        [
+         "抽烟",
+         ""
+        ]
+       ]
+      },
+      {
+       "ma": "E",
+       "chu": [
+        [
+         "来不及",
+         ""
+        ]
+       ]
+      }
+     ],
+     "viDu": {
+      "dong": [
+       [
+        [
+         "A：今天真冷啊，好像白天最高",
+         ""
+        ],
+        [
+         "__",
+         "C"
+        ],
+        [
+         "才2℃。",
+         ""
+        ]
+       ],
+       [
+        [
+         "B：刚才电视里说明天更冷。",
+         ""
+        ]
+       ]
+      ],
+      "luaChon": [],
+      "dapAn": "C"
+     },
+     "cau": [
+      {
+       "so": 27,
+       "dong": [
+        [
+         [
+          "A：你咳嗽好点儿了吗？医生怎么说？",
+          ""
+         ]
+        ],
+        [
+         [
+          "B：还是老样子，他让我以后不要再",
+          ""
+         ],
+         [
+          "__",
+          ""
+         ],
+         [
+          "了。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "D"
+      },
+      {
+       "so": 28,
+       "dong": [
+        [
+         [
+          "A：我的感冒更",
+          ""
+         ],
+         [
+          "__",
+          ""
+         ],
+         [
+          "了，我想明天请一天假。",
+          ""
+         ]
+        ],
+        [
+         [
+          "B：没问题。你最好去医院看一下。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "A"
+      },
+      {
+       "so": 29,
+       "dong": [
+        [
+         [
+          "A：最近我总是感冒，吃点儿什么药好？",
+          ""
+         ]
+        ],
+        [
+         [
+          "B：冬天这么冷你还穿裙子，能不感冒吗？别光想着漂亮，等身体出现问题了，",
+          ""
+         ],
+         [
+          "__",
+          ""
+         ],
+         [
+          "就晚了。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "B"
+      },
+      {
+       "so": 30,
+       "dong": [
+        [
+         [
+          "A：这个地方真大啊！咱们再去那边逛逛吧。",
+          ""
+         ]
+        ],
+        [
+         [
+          "B：估计",
+          ""
+         ],
+         [
+          "__",
+          ""
+         ],
+         [
+          "了，旅游车马上就要回去了。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "E"
+      }
+     ]
+    },
+    {
+     "tieuDe": "第二部分",
+     "kieu": "sap-xep-doan",
+     "huongDan": "排列顺序。",
+     "viDu": {
+      "dong": [],
+      "luaChon": [
+       {
+        "ma": "A",
+        "chu": [
+         [
+          "可是今天起晚了",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "B",
+        "chu": [
+         [
+          "平时我骑自行车上下班",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "C",
+        "chu": [
+         [
+          "所以就打车来公司",
+          ""
+         ]
+        ]
+       }
+      ],
+      "dapAn": "BAC"
+     },
+     "cau": [
+      {
+       "so": 31,
+       "dong": [],
+       "dapAn": "ACB",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "我晚点儿才能回去，桌子上有早上没吃完的面包",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "就先吃点儿",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "冰箱里还有面条，你要是饿了",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 32,
+       "dong": [],
+       "dapAn": "ACB",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "如果你没有准备好",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "它也会离开你去找别人",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "那么就算机会走到了你面前",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 33,
+       "dong": [],
+       "dapAn": "CBA",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "嘴上就会马上说出来",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "意思是说一个人心里有什么想法",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "“心直口快”常用来说明人的性格",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 34,
+       "dong": [],
+       "dapAn": "ABC",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "秋冬季节，皮肤容易变得很干",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "这是让很多人烦恼的事",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "为了远离这个烦恼，我们要注意多喝水",
+           ""
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tieuDe": "第三部分",
+     "kieu": "chon",
+     "huongDan": "请选出正确答案。",
+     "viDu": {
+      "dong": [
+       [
+        [
+         "她很活泼，说话很有趣，总能给我们带来快乐，我们都很喜欢和她在一起。",
+         ""
+        ]
+       ],
+       [
+        [
+         "★她是个什么样的人？",
+         ""
+        ]
+       ]
+      ],
+      "luaChon": [
+       {
+        "ma": "A",
+        "chu": [
+         [
+          "幽默",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "B",
+        "chu": [
+         [
+          "马虎",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "C",
+        "chu": [
+         [
+          "骄傲",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "D",
+        "chu": [
+         [
+          "害羞",
+          ""
+         ]
+        ]
+       }
+      ],
+      "dapAn": "A"
+     },
+     "doanVan": [
+      {
+       "tu": 40,
+       "den": 41,
+       "dong": [
+        [
+         [
+          "以前的人认为胖是美的，现在的人却认为瘦是美的，所以美女的标准一直在变，但是不管什么时候，想要变美必须要先健康。如果没有了健康，也就没有了真正的美。所以，女孩子们在减肥的时候要记得，健康才是第一位的。",
+          ""
+         ]
+        ]
+       ],
+       "hinh": []
+      },
+      {
+       "tu": 42,
+       "den": 43,
+       "dong": [
+        [
+         [
+          "研究发现，久坐对人的身体健康有很大影响。医生提醒人们，每天静坐的时间最好不要超过4小时，如果超过6小时就会对身体非常不好。所以坐办公室的人和司机一定要注意，有时间就站起来活动活动，别等到身体出了问题再后悔。",
+          ""
+         ]
+        ]
+       ],
+       "hinh": []
+      }
+     ],
+     "cau": [
+      {
+       "so": 35,
+       "dong": [
+        [
+         [
+          "医生提醒人们，在吃感冒药前，一定要认真看说明书。并且最好只选择一种感冒药，如果药物之间互相影响，可能会对健康不好。",
+          ""
+         ]
+        ],
+        [
+         [
+          "★医生一共有几个提醒？",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "B",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "一个",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "两个",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "三个",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "四个",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 36,
+       "dong": [
+        [
+         [
+          "没关系，不是很严重，不用住院，但是要注意多休息，不要太累。我再给你开点儿药，你要每天按时吃。",
+          ""
+         ]
+        ],
+        [
+         [
+          "★这段话最可能是谁说的？",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "C",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "售货员",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "顾客",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "大夫",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "律师",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 37,
+       "dong": [
+        [
+         [
+          "夏天空调不能开得太低，室内比室外低不要超过7℃。不然，从室外进入室内，很容易感冒。",
+          ""
+         ]
+        ],
+        [
+         [
+          "★夏天空调开得太低，容易让人：",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "B",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "生气",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "生病",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "牙疼",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "难过",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 38,
+       "dong": [
+        [
+         [
+          "人们一般认为，一个人每天的睡觉时间应保证7到8个小时。但也有人认为，如果只睡5到6个小时，你感觉也很好，那就不需要睡更长时间。",
+          ""
+         ]
+        ],
+        [
+         [
+          "★根据这段话，睡觉时间：",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "D",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "越长越好",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "越短越好",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "应保证7到8个小时",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "人们看法不同",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 39,
+       "dong": [
+        [
+         [
+          "人们常说“生命在于运动”，运动对身体健康非常重要。所以我们应该有按时锻炼的好习惯，打篮球、踢足球、跑步等都是不错的选择。",
+          ""
+         ]
+        ],
+        [
+         [
+          "★这段话主要谈：",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "B",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "动作要标准",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "应按时运动",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "减肥的方法",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "工作很重要",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 40,
+       "dong": [
+        [
+         [
+          "★以前人们觉得什么样的女孩子更美？",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "A",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "胖的",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "瘦的",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "爱笑的",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "安静的",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 41,
+       "dong": [
+        [
+         [
+          "★这段话主要想告诉我们：",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "C",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "要少吃饭",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "要减肥",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "健康最重要",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "变美很难",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 42,
+       "dong": [
+        [
+         [
+          "★静坐的时间最好：",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "C",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "不要超过6小时",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "4到6个小时",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "4小时以内",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "超过睡觉时间",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 43,
+       "dong": [
+        [
+         [
+          "★科学家提醒人们：",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "B",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "要多散步",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "不要久坐",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "不要抽烟",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "要常检查身体",
+           ""
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "loiNghe": {}
+  },
+  "viet": {
+   "nhom": [
+    {
+     "tieuDe": "第一部分",
+     "kieu": "sap-xep-tu",
+     "huongDan": "完成句子。",
+     "viDu": {
+      "manh": [
+       "那座桥",
+       "800年的",
+       "历史",
+       "有",
+       "了"
+      ],
+      "dapAn": [
+       "那座桥有800年的历史了。"
+      ]
+     },
+     "cau": [
+      {
+       "so": 44,
+       "manh": [
+        "我",
+        "适应这里的",
+        "还不太",
+        "气候"
+       ],
+       "dapAn": [
+        "我还不太适应这里的气候。"
+       ]
+      },
+      {
+       "so": 45,
+       "manh": [
+        "那位病人",
+        "严重",
+        "的",
+        "情况",
+        "吗"
+       ],
+       "dapAn": [
+        "那位病人的情况严重吗？"
+       ]
+      },
+      {
+       "so": 46,
+       "manh": [
+        "你",
+        "关",
+        "把窗户",
+        "吗",
+        "了"
+       ],
+       "dapAn": [
+        "你把窗户关了吗？"
+       ]
+      },
+      {
+       "so": 47,
+       "manh": [
+        "好处",
+        "抽烟",
+        "身体",
+        "没有",
+        "对"
+       ],
+       "dapAn": [
+        "抽烟对身体没有好处。"
+       ]
+      },
+      {
+       "so": 48,
+       "manh": [
+        "反对这样做",
+        "差不多",
+        "三分之二的人",
+        "有"
+       ],
+       "dapAn": [
+        "差不多有三分之二的人反对这样做。",
+        "有差不多三分之二的人反对这样做。"
+       ]
+      }
+     ]
+    },
+    {
+     "tieuDe": "第二部分",
+     "kieu": "viet-hinh",
+     "huongDan": "看图，用词造句。",
+     "viDu": {
+      "hinh": "bai-07/bt-p70-vd.webp",
+      "tuGoiY": "乒乓球",
+      "thamKhao": [
+       "她很喜欢打乒乓球。"
+      ]
+     },
+     "cau": [
+      {
+       "so": 49,
+       "hinh": "bai-07/bt-p70-49.webp",
+       "tuGoiY": "动作",
+       "thamKhao": [
+        "她跳舞的动作非常漂亮。"
+       ]
+      },
+      {
+       "so": 50,
+       "hinh": "bai-07/bt-p70-50.webp",
+       "tuGoiY": "烦恼",
+       "thamKhao": [
+        "她最近为工作的事情很烦恼。"
+       ]
+      }
+     ]
+    }
+   ],
+   "loiNghe": {}
+  }
+ },
+ "canKiemTra": [
+  "Bản dịch tiếng Việt, giải thích ngữ pháp, đáp án mẫu là bản nháp của Claude, chưa có người duyệt.",
+  "Pinyin chép tay từ sách (đã đối chiếu tự động với từ điển); ghi chú biến điệu do máy sinh theo quy tắc.",
+  "Nghĩa Việt của từ mới là nghĩa theo ngữ cảnh bài; sách theo chuẩn HSK 2009, app đánh dấu từ thuộc HSK 2025.",
+  "Đáp án phần khởi động do Claude suy ra, sách không in đáp án."
+ ],
+ "chuHanBai": [
+  {
+   "chu": "血",
+   "tu": {
+    "trung": "流血",
+    "pinyin": [
+     "liú",
+     "xiě"
+    ],
+    "viet": "chảy máu"
+   }
+  },
+  {
+   "chu": "擦",
+   "tu": {
+    "trung": "擦",
+    "pinyin": [
+     "cā"
+    ],
+    "viet": "lau, chùi"
+   }
+  },
+  {
+   "chu": "估",
+   "tu": {
+    "trung": "估计",
+    "pinyin": [
+     "gū",
+     "jì"
+    ],
+    "viet": "ước đoán, chắc là"
+   }
+  },
+  {
+   "chu": "咳",
+   "tu": {
+    "trung": "咳嗽",
+    "pinyin": [
+     "ké",
+     "sou"
+    ],
+    "viet": "ho"
+   }
+  },
+  {
+   "chu": "嗽",
+   "tu": {
+    "trung": "咳嗽",
+    "pinyin": [
+     "ké",
+     "sou"
+    ],
+    "viet": "ho"
+   }
+  },
+  {
+   "chu": "严",
+   "tu": {
+    "trung": "严重",
+    "pinyin": [
+     "yán",
+     "zhòng"
+    ],
+    "viet": "nghiêm trọng, nặng"
+   }
+  },
+  {
+   "chu": "窗",
+   "tu": {
+    "trung": "窗户",
+    "pinyin": [
+     "chuāng",
+     "hu"
+    ],
+    "viet": "cửa sổ"
+   }
+  },
+  {
+   "chu": "户",
+   "tu": {
+    "trung": "窗户",
+    "pinyin": [
+     "chuāng",
+     "hu"
+    ],
+    "viet": "cửa sổ"
+   }
+  },
+  {
+   "chu": "烟",
+   "tu": {
+    "trung": "抽烟",
+    "pinyin": [
+     "chōu",
+     "yān"
+    ],
+    "viet": "hút thuốc"
+   }
+  },
+  {
+   "chu": "帅",
+   "tu": {
+    "trung": "帅",
+    "pinyin": [
+     "shuài"
+    ],
+    "viet": "đẹp trai, ngầu"
+   }
+  },
+  {
+   "chu": "悔",
+   "tu": {
+    "trung": "后悔",
+    "pinyin": [
+     "hòu",
+     "huǐ"
+    ],
+    "viet": "hối hận"
+   }
+  },
+  {
+   "chu": "反",
+   "tu": {
+    "trung": "反对",
+    "pinyin": [
+     "fǎn",
+     "duì"
+    ],
+    "viet": "phản đối"
+   }
+  },
+  {
+   "chu": "植",
+   "tu": {
+    "trung": "植物",
+    "pinyin": [
+     "zhí",
+     "wù"
+    ],
+    "viet": "thực vật, cây cối"
+   }
+  },
+  {
+   "chu": "研",
+   "tu": {
+    "trung": "研究",
+    "pinyin": [
+     "yán",
+     "jiū"
+    ],
+    "viet": "nghiên cứu"
+   }
+  },
+  {
+   "chu": "究",
+   "tu": {
+    "trung": "研究",
+    "pinyin": [
+     "yán",
+     "jiū"
+    ],
+    "viet": "nghiên cứu"
+   }
+  },
+  {
+   "chu": "散",
+   "tu": {
+    "trung": "散步",
+    "pinyin": [
+     "sàn",
+     "bù"
+    ],
+    "viet": "đi dạo"
+   }
+  },
+  {
+   "chu": "指",
+   "tu": {
+    "trung": "指",
+    "pinyin": [
+     "zhǐ"
+    ],
+    "viet": "chỉ, ý nói"
+   }
+  },
+  {
+   "chu": "精",
+   "tu": {
+    "trung": "精神",
+    "pinyin": [
+     "jīng",
+     "shén"
+    ],
+    "viet": "tinh thần"
+   }
+  },
+  {
+   "chu": "授",
+   "tu": {
+    "trung": "教授",
+    "pinyin": [
+     "jiào",
+     "shòu"
+    ],
+    "viet": "giáo sư"
+   }
+  },
+  {
+   "chu": "既",
+   "tu": {
+    "trung": "既",
+    "pinyin": [
+     "jì"
+    ],
+    "viet": "vừa… (dùng với 又)"
+   }
+  },
+  {
+   "chu": "减",
+   "tu": {
+    "trung": "减肥",
+    "pinyin": [
+     "jiǎn",
+     "féi"
+    ],
+    "viet": "giảm cân"
+   }
+  },
+  {
+   "chu": "辛",
+   "tu": {
+    "trung": "辛苦",
+    "pinyin": [
+     "xīn",
+     "kǔ"
+    ],
+    "viet": "vất vả"
+   }
+  },
+  {
+   "chu": "苦",
+   "tu": {
+    "trung": "辛苦",
+    "pinyin": [
+     "xīn",
+     "kǔ"
+    ],
+    "viet": "vất vả"
+   }
+  },
+  {
+   "chu": "肚",
+   "tu": {
+    "trung": "肚子",
+    "pinyin": [
+     "dù",
+     "zi"
+    ],
+    "viet": "bụng"
+   }
+  },
+  {
+   "chu": "恼",
+   "tu": {
+    "trung": "烦恼",
+    "pinyin": [
+     "fán",
+     "nǎo"
+    ],
+    "viet": "phiền muộn, buồn phiền"
+   }
+  },
+  {
+   "chu": "掉",
+   "tu": {
+    "trung": "掉",
+    "pinyin": [
+     "diào"
+    ],
+    "viet": "mất, hết (sau động từ, chỉ kết quả)"
+   }
+  },
+  {
+   "chu": "鼻",
+   "tu": {
+    "trung": "鼻子",
+    "pinyin": [
+     "bí",
+     "zi"
+    ],
+    "viet": "mũi"
+   }
+  },
+  {
+   "chu": "强",
+   "tu": {
+    "trung": "强",
+    "pinyin": [
+     "qiáng"
+    ],
+    "viet": "mạnh"
+   }
+  },
+  {
+   "chu": "背",
+   "tu": {
+    "trung": "背",
+    "pinyin": [
+     "bēi"
+    ],
+    "viet": "đeo, cõng (trên lưng)"
+   }
+  },
+  {
+   "chu": "待",
+   "tu": {
+    "trung": "待",
+    "pinyin": [
+     "dāi"
+    ],
+    "viet": "ở lại, ở"
+   }
+  },
+  {
+   "chu": "失",
+   "tu": {
+    "trung": "失去",
+    "pinyin": [
+     "shī",
+     "qù"
+    ],
+    "viet": "mất, đánh mất"
+   }
+  },
+  {
+   "chu": "抬",
+   "tu": {
+    "trung": "抬头",
+    "pinyin": [
+     "tái",
+     "tóu"
+    ],
+    "viet": "ngẩng đầu"
+   }
+  }
+ ]
+}

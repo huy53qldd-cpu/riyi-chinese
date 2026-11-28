@@ -1,0 +1,5177 @@
+{
+ "loai": "bai-co-ban",
+ "version": 1,
+ "cap": 3,
+ "bai": 3,
+ "quyen": null,
+ "capNhatLuc": "2026-11-28",
+ "nguon": "Theo khung 新HSK教程 3 (New HSK Course 3), bài 3: chủ đề, từ mới, điểm ngữ pháp. Bài khoá, ví dụ, bài tập do Riyi soạn.",
+ "ten": {
+  "trung": "这个小区挺好的",
+  "pinyin": [
+   "zhè",
+   "ge",
+   "xiǎo",
+   "qū",
+   "tǐng",
+   "hǎo",
+   "de"
+  ],
+  "ghiChuBienDieu": "挺 đọc thành thanh 2 khi đứng trước thanh 3 (好).",
+  "viet": "Khu dân cư này khá tốt"
+ },
+ "buoi": [
+  {
+   "so": 1,
+   "ten": "Từ vựng",
+   "moTa": "Từ mới của bài, nghĩa theo ngữ cảnh, nhãn HSK 2025, câu kiểm tra"
+  },
+  {
+   "so": 2,
+   "ten": "Ngữ pháp",
+   "moTa": "Các điểm ngữ pháp, câu tự luyện, câu kiểm tra"
+  },
+  {
+   "so": 3,
+   "ten": "Chữ Hán",
+   "moTa": "Chữ HSK 3 mới của bài, chữ dễ nhầm, chữ đa âm, tập viết, câu kiểm tra"
+  },
+  {
+   "so": 4,
+   "ten": "Bài khoá",
+   "moTa": "Đọc bốn bài khoá, câu hỏi đọc hiểu"
+  },
+  {
+   "so": 5,
+   "ten": "Luyện tập",
+   "moTa": "Chọn từ điền, nối câu, đọc hiểu, trả lời câu hỏi dạng đề HSK 3"
+  },
+  {
+   "so": 6,
+   "ten": "Ôn tập",
+   "moTa": "Kiểm tra nhanh nghĩa, từ hay đi cùng nhau, đóng vai, văn hoá"
+  }
+ ],
+ "hoiThoai": [
+  {
+   "so": 1,
+   "am": null,
+   "boiCanh": {
+    "trung": "晚上在家里，王一雪和刘明在说小雪上学的事。",
+    "pinyin": [
+     "wǎn",
+     "shang",
+     "zài",
+     "jiā",
+     "li",
+     "",
+     "Wáng",
+     "Yī",
+     "xuě",
+     "hé",
+     "Liú",
+     "Míng",
+     "zài",
+     "shuō",
+     "Xiǎo",
+     "xuě",
+     "shàng",
+     "xué",
+     "de",
+     "shì",
+     ""
+    ],
+    "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (雪).",
+    "viet": "Buổi tối ở nhà, Vương Nhất Tuyết và Lưu Minh nói chuyện đi học của Tiểu Tuyết."
+   },
+   "cau": [
+    {
+     "trung": "小雪上初中以后，每天去学校都要坐一个多小时的车。",
+     "pinyin": [
+      "Xiǎo",
+      "xuě",
+      "shàng",
+      "chū",
+      "zhōng",
+      "yǐ",
+      "hòu",
+      "",
+      "měi",
+      "tiān",
+      "qù",
+      "xué",
+      "xiào",
+      "dōu",
+      "yào",
+      "zuò",
+      "yī",
+      "ge",
+      "duō",
+      "xiǎo",
+      "shí",
+      "de",
+      "chē",
+      ""
+     ],
+     "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (雪).",
+     "nguoi": "王一雪",
+     "viet": "Từ khi Tiểu Tuyết lên cấp hai, ngày nào đi học cũng phải ngồi xe hơn một tiếng.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "是啊，她早上六点就要起床，太累了。",
+     "pinyin": [
+      "shì",
+      "a",
+      "",
+      "tā",
+      "zǎo",
+      "shang",
+      "liù",
+      "diǎn",
+      "jiù",
+      "yào",
+      "qǐ",
+      "chuáng",
+      "",
+      "tài",
+      "lèi",
+      "le",
+      ""
+     ],
+     "nguoi": "刘明",
+     "viet": "Đúng vậy, mới sáu giờ sáng con đã phải dậy, mệt quá.",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "我想，咱们还是换个房子吧，离她的学校近一点儿。",
+     "pinyin": [
+      "wǒ",
+      "xiǎng",
+      "",
+      "zán",
+      "men",
+      "hái",
+      "shi",
+      "huàn",
+      "ge",
+      "fáng",
+      "zi",
+      "ba",
+      "",
+      "lí",
+      "tā",
+      "de",
+      "xué",
+      "xiào",
+      "jìn",
+      "yī",
+      "diǎnr",
+      "",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (点). 我 đọc thành thanh 2 khi đứng trước thanh 3 (想).",
+     "nguoi": "王一雪",
+     "viet": "Em nghĩ hay là mình đổi nhà đi, cho gần trường con hơn một chút.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "好啊。我上网看了看，学校旁边就有一个小区。",
+     "pinyin": [
+      "hǎo",
+      "a",
+      "",
+      "wǒ",
+      "shàng",
+      "wǎng",
+      "kàn",
+      "le",
+      "kan",
+      "",
+      "xué",
+      "xiào",
+      "páng",
+      "biān",
+      "jiù",
+      "yǒu",
+      "yī",
+      "ge",
+      "xiǎo",
+      "qū",
+      ""
+     ],
+     "nguoi": "刘明",
+     "viet": "Được đấy. Anh lên mạng xem rồi, ngay cạnh trường có một khu dân cư.",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "那个小区怎么样？",
+     "pinyin": [
+      "nà",
+      "ge",
+      "xiǎo",
+      "qū",
+      "zěn",
+      "me",
+      "yàng",
+      ""
+     ],
+     "nguoi": "王一雪",
+     "viet": "Khu đó thế nào?",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "环境挺好的，里面有很多树和花。",
+     "pinyin": [
+      "huán",
+      "jìng",
+      "tǐng",
+      "hǎo",
+      "de",
+      "",
+      "lǐ",
+      "miàn",
+      "yǒu",
+      "hěn",
+      "duō",
+      "shù",
+      "hé",
+      "huā",
+      ""
+     ],
+     "ghiChuBienDieu": "挺 đọc thành thanh 2 khi đứng trước thanh 3 (好). 有 đọc thành thanh 2 khi đứng trước thanh 3 (很).",
+     "nguoi": "刘明",
+     "viet": "Môi trường khá tốt, bên trong có nhiều cây và hoa.",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "房子在几层？里面怎么样？",
+     "pinyin": [
+      "fáng",
+      "zi",
+      "zài",
+      "jǐ",
+      "céng",
+      "",
+      "lǐ",
+      "miàn",
+      "zěn",
+      "me",
+      "yàng",
+      ""
+     ],
+     "nguoi": "王一雪",
+     "viet": "Nhà ở tầng mấy? Bên trong thế nào?",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "在一层。空调、洗衣机都是新的，房间也挺大的。",
+     "pinyin": [
+      "zài",
+      "yī",
+      "céng",
+      "",
+      "kōng",
+      "tiáo",
+      "",
+      "xǐ",
+      "yī",
+      "jī",
+      "dōu",
+      "shì",
+      "xīn",
+      "de",
+      "",
+      "fáng",
+      "jiān",
+      "yě",
+      "tǐng",
+      "dà",
+      "de",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (层). 也 đọc thành thanh 2 khi đứng trước thanh 3 (挺).",
+     "nguoi": "刘明",
+     "viet": "Ở tầng một. Điều hoà, máy giặt đều mới, phòng cũng khá rộng.",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "可是我不太喜欢住一层，有点儿黑。",
+     "pinyin": [
+      "kě",
+      "shì",
+      "wǒ",
+      "bù",
+      "tài",
+      "xǐ",
+      "huan",
+      "zhù",
+      "yī",
+      "céng",
+      "",
+      "yǒu",
+      "diǎnr",
+      "",
+      "hēi",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (太). 一 đọc thành yì vì đứng trước thanh 2 (层). 有 đọc thành thanh 2 khi đứng trước thanh 3 (点).",
+     "nguoi": "王一雪",
+     "viet": "Nhưng em không thích ở tầng một lắm, hơi tối.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "这个房子外面有一个小花园，你不是挺喜欢花的吗？",
+     "pinyin": [
+      "zhè",
+      "ge",
+      "fáng",
+      "zi",
+      "wài",
+      "miàn",
+      "yǒu",
+      "yī",
+      "ge",
+      "xiǎo",
+      "huā",
+      "yuán",
+      "",
+      "nǐ",
+      "bù",
+      "shì",
+      "tǐng",
+      "xǐ",
+      "huan",
+      "huā",
+      "de",
+      "ma",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (是). 挺 đọc thành thanh 2 khi đứng trước thanh 3 (喜).",
+     "nguoi": "刘明",
+     "viet": "Bên ngoài căn nhà có một khu vườn nhỏ, chẳng phải em khá thích hoa sao?",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "有花园？那咱们这个周末去看看吧。",
+     "pinyin": [
+      "yǒu",
+      "huā",
+      "yuán",
+      "",
+      "nà",
+      "zán",
+      "men",
+      "zhè",
+      "ge",
+      "zhōu",
+      "mò",
+      "qù",
+      "kàn",
+      "kan",
+      "ba",
+      ""
+     ],
+     "nguoi": "王一雪",
+     "viet": "Có vườn à? Vậy cuối tuần này mình đi xem thử nhé.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "初中",
+     "pinyin": [
+      "chū",
+      "zhōng"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "trường cấp hai (trung học cơ sở)",
+     "idTuVung": "tu-0568",
+     "capHsk": 3
+    },
+    {
+     "trung": "咱们",
+     "pinyin": [
+      "zán",
+      "men"
+     ],
+     "tuLoai": "đại từ",
+     "viet": "chúng ta, mình (gồm cả người nghe)",
+     "idTuVung": "tu-0963",
+     "capHsk": 3
+    },
+    {
+     "trung": "换",
+     "pinyin": [
+      "huàn"
+     ],
+     "tuLoai": "động từ",
+     "viet": "đổi, thay",
+     "idTuVung": "tu-0676",
+     "capHsk": 3
+    },
+    {
+     "trung": "房子",
+     "pinyin": [
+      "fáng",
+      "zi"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "nhà, căn nhà",
+     "idTuVung": "tu-0623",
+     "capHsk": 3
+    },
+    {
+     "trung": "小区",
+     "pinyin": [
+      "xiǎo",
+      "qū"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "khu dân cư, khu chung cư",
+     "idTuVung": "tu-0889",
+     "capHsk": 3
+    },
+    {
+     "trung": "环境",
+     "pinyin": [
+      "huán",
+      "jìng"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "môi trường, khung cảnh xung quanh",
+     "idTuVung": "tu-0678",
+     "capHsk": 3
+    },
+    {
+     "trung": "挺",
+     "pinyin": [
+      "tǐng"
+     ],
+     "tuLoai": "phó từ",
+     "viet": "khá, rất (khẩu ngữ)",
+     "idTuVung": "tu-0855",
+     "capHsk": 3
+    },
+    {
+     "trung": "空调",
+     "pinyin": [
+      "kōng",
+      "tiáo"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "điều hoà",
+     "idTuVung": "tu-0739",
+     "capHsk": 3
+    },
+    {
+     "trung": "洗衣机",
+     "pinyin": [
+      "xǐ",
+      "yī",
+      "jī"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "máy giặt",
+     "idTuVung": "tu-0910",
+     "capHsk": 3
+    },
+    {
+     "trung": "层",
+     "pinyin": [
+      "céng"
+     ],
+     "tuLoai": "lượng từ",
+     "viet": "tầng",
+     "idTuVung": "tu-0549",
+     "capHsk": 3
+    },
+    {
+     "trung": "花园",
+     "pinyin": [
+      "huā",
+      "yuán"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "vườn hoa, khu vườn",
+     "idTuVung": "tu-0680",
+     "capHsk": 3
+    }
+   ],
+   "tenRieng": [
+    {
+     "trung": "王一雪",
+     "pinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ],
+     "viet": "Vương Nhất Tuyết (vợ của Lưu Minh)"
+    },
+    {
+     "trung": "刘明",
+     "pinyin": [
+      "Liú",
+      "Míng"
+     ],
+     "viet": "Lưu Minh (chồng của Vương Nhất Tuyết, bác sĩ)"
+    },
+    {
+     "trung": "小雪",
+     "pinyin": [
+      "Xiǎo",
+      "xuě"
+     ],
+     "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (雪).",
+     "viet": "Tiểu Tuyết (Lưu Tiểu Tuyết, con gái của hai người)"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": {
+      "trung": "王一雪为什么想换房子？",
+      "pinyin": [
+       "Wáng",
+       "Yī",
+       "xuě",
+       "wèi",
+       "shén",
+       "me",
+       "xiǎng",
+       "huàn",
+       "fáng",
+       "zi",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "房子太小了",
+       "pinyin": [
+        "fáng",
+        "zi",
+        "tài",
+        "xiǎo",
+        "le"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "小雪的学校太远了",
+       "pinyin": [
+        "Xiǎo",
+        "xuě",
+        "de",
+        "xué",
+        "xiào",
+        "tài",
+        "yuǎn",
+        "le"
+       ],
+       "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (雪)."
+      },
+      {
+       "ma": "C",
+       "trung": "小区环境不好",
+       "pinyin": [
+        "xiǎo",
+        "qū",
+        "huán",
+        "jìng",
+        "bù",
+        "hǎo"
+       ]
+      }
+     ],
+     "dapAn": "B"
+    },
+    {
+     "hoi": {
+      "trung": "王一雪为什么不太喜欢那个房子？",
+      "pinyin": [
+       "Wáng",
+       "Yī",
+       "xuě",
+       "wèi",
+       "shén",
+       "me",
+       "bù",
+       "tài",
+       "xǐ",
+       "huan",
+       "nà",
+       "ge",
+       "fáng",
+       "zi",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (太)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "空调太旧了",
+       "pinyin": [
+        "kōng",
+        "tiáo",
+        "tài",
+        "jiù",
+        "le"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "没有花园",
+       "pinyin": [
+        "méi",
+        "yǒu",
+        "huā",
+        "yuán"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "房子在一层",
+       "pinyin": [
+        "fáng",
+        "zi",
+        "zài",
+        "yī",
+        "céng"
+       ],
+       "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (层)."
+      }
+     ],
+     "dapAn": "C"
+    }
+   ]
+  },
+  {
+   "so": 2,
+   "am": null,
+   "boiCanh": {
+    "trung": "搬家前，王一雪在新家打扫，刘明下班后也来了。",
+    "pinyin": [
+     "bān",
+     "jiā",
+     "qián",
+     "",
+     "Wáng",
+     "Yī",
+     "xuě",
+     "zài",
+     "xīn",
+     "jiā",
+     "dǎ",
+     "sǎo",
+     "",
+     "Liú",
+     "Míng",
+     "xià",
+     "bān",
+     "hòu",
+     "yě",
+     "lái",
+     "le",
+     ""
+    ],
+    "ghiChuBienDieu": "打 đọc thành thanh 2 khi đứng trước thanh 3 (扫).",
+    "viet": "Trước khi chuyển nhà, Vương Nhất Tuyết dọn dẹp ở nhà mới, Lưu Minh tan làm cũng đến."
+   },
+   "cau": [
+    {
+     "trung": "我来了！你打扫了一天，累坏了吧？",
+     "pinyin": [
+      "wǒ",
+      "lái",
+      "le",
+      "",
+      "nǐ",
+      "dǎ",
+      "sǎo",
+      "le",
+      "yī",
+      "tiān",
+      "",
+      "lèi",
+      "huài",
+      "le",
+      "ba",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (天). 你打扫: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "nguoi": "刘明",
+     "viet": "Anh đến rồi! Em dọn cả ngày, mệt lả rồi phải không?",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "累坏了。房间打扫完了，卫生间还没打扫呢。",
+     "pinyin": [
+      "lèi",
+      "huài",
+      "le",
+      "",
+      "fáng",
+      "jiān",
+      "dǎ",
+      "sǎo",
+      "wán",
+      "le",
+      "",
+      "wèi",
+      "shēng",
+      "jiān",
+      "hái",
+      "méi",
+      "dǎ",
+      "sǎo",
+      "ne",
+      ""
+     ],
+     "ghiChuBienDieu": "打 đọc thành thanh 2 khi đứng trước thanh 3 (扫). 打 đọc thành thanh 2 khi đứng trước thanh 3 (扫).",
+     "nguoi": "王一雪",
+     "viet": "Mệt rã rời. Phòng thì dọn xong rồi, nhà vệ sinh vẫn chưa dọn.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "我来打扫卫生间吧。房间里的灯怎么都开着？",
+     "pinyin": [
+      "wǒ",
+      "lái",
+      "dǎ",
+      "sǎo",
+      "wèi",
+      "shēng",
+      "jiān",
+      "ba",
+      "",
+      "fáng",
+      "jiān",
+      "li",
+      "de",
+      "dēng",
+      "zěn",
+      "me",
+      "dōu",
+      "kāi",
+      "zhe",
+      ""
+     ],
+     "ghiChuBienDieu": "打 đọc thành thanh 2 khi đứng trước thanh 3 (扫).",
+     "nguoi": "刘明",
+     "viet": "Để anh dọn nhà vệ sinh. Sao đèn trong phòng đều bật thế?",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "刚才有点儿黑，现在不用了，你帮我关了吧。",
+     "pinyin": [
+      "gāng",
+      "cái",
+      "yǒu",
+      "diǎnr",
+      "",
+      "hēi",
+      "",
+      "xiàn",
+      "zài",
+      "bù",
+      "yòng",
+      "le",
+      "",
+      "nǐ",
+      "bāng",
+      "wǒ",
+      "guān",
+      "le",
+      "ba",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (用). 有 đọc thành thanh 2 khi đứng trước thanh 3 (点).",
+     "nguoi": "王一雪",
+     "viet": "Lúc nãy hơi tối, giờ không cần nữa, anh tắt giúp em nhé.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "好。冰箱里有喝的吗？我渴坏了。",
+     "pinyin": [
+      "hǎo",
+      "",
+      "bīng",
+      "xiāng",
+      "li",
+      "yǒu",
+      "hē",
+      "de",
+      "ma",
+      "",
+      "wǒ",
+      "kě",
+      "huài",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (渴).",
+     "nguoi": "刘明",
+     "viet": "Ừ. Trong tủ lạnh có gì uống không? Anh khát khô cả cổ.",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "冰箱还不能用，里面什么都没有。",
+     "pinyin": [
+      "bīng",
+      "xiāng",
+      "hái",
+      "bù",
+      "néng",
+      "yòng",
+      "",
+      "lǐ",
+      "miàn",
+      "shén",
+      "me",
+      "dōu",
+      "méi",
+      "yǒu",
+      ""
+     ],
+     "nguoi": "王一雪",
+     "viet": "Tủ lạnh chưa dùng được, bên trong chẳng có gì cả.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "那我一会儿去楼下买瓶水。洗衣机呢？能用吗？",
+     "pinyin": [
+      "nà",
+      "wǒ",
+      "yī",
+      "huìr",
+      "",
+      "qù",
+      "lóu",
+      "xià",
+      "mǎi",
+      "píng",
+      "shuǐ",
+      "",
+      "xǐ",
+      "yī",
+      "jī",
+      "ne",
+      "",
+      "néng",
+      "yòng",
+      "ma",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (会).",
+     "nguoi": "刘明",
+     "viet": "Thế lát nữa anh xuống dưới mua chai nước. Còn máy giặt? Dùng được không?",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "洗衣机能用。等你打扫完卫生间，明天就能洗衣服了。",
+     "pinyin": [
+      "xǐ",
+      "yī",
+      "jī",
+      "néng",
+      "yòng",
+      "",
+      "děng",
+      "nǐ",
+      "dǎ",
+      "sǎo",
+      "wán",
+      "wèi",
+      "shēng",
+      "jiān",
+      "",
+      "míng",
+      "tiān",
+      "jiù",
+      "néng",
+      "xǐ",
+      "yī",
+      "fu",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "等你打扫: có 4 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "nguoi": "王一雪",
+     "viet": "Máy giặt dùng được. Đợi anh dọn xong nhà vệ sinh, mai là giặt đồ được rồi.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "那咱们星期六能搬家吗？",
+     "pinyin": [
+      "nà",
+      "zán",
+      "men",
+      "xīng",
+      "qī",
+      "liù",
+      "néng",
+      "bān",
+      "jiā",
+      "ma",
+      ""
+     ],
+     "nguoi": "刘明",
+     "viet": "Vậy thứ Bảy mình chuyển nhà được không?",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "能。冰箱明天也能用了，星期六搬家没问题。",
+     "pinyin": [
+      "néng",
+      "",
+      "bīng",
+      "xiāng",
+      "míng",
+      "tiān",
+      "yě",
+      "néng",
+      "yòng",
+      "le",
+      "",
+      "xīng",
+      "qī",
+      "liù",
+      "bān",
+      "jiā",
+      "méi",
+      "wèn",
+      "tí",
+      ""
+     ],
+     "nguoi": "王一雪",
+     "viet": "Được. Mai tủ lạnh cũng dùng được rồi, thứ Bảy chuyển nhà không vấn đề gì.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "灯",
+     "pinyin": [
+      "dēng"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "đèn",
+     "idTuVung": "tu-0588",
+     "capHsk": 3
+    },
+    {
+     "trung": "关",
+     "pinyin": [
+      "guān"
+     ],
+     "tuLoai": "động từ",
+     "viet": "tắt (đèn, máy); đóng",
+     "idTuVung": "tu-0651",
+     "capHsk": 3
+    },
+    {
+     "trung": "冰箱",
+     "pinyin": [
+      "bīng",
+      "xiāng"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "tủ lạnh",
+     "idTuVung": "tu-0534",
+     "capHsk": 3
+    },
+    {
+     "trung": "卫生间",
+     "pinyin": [
+      "wèi",
+      "shēng",
+      "jiān"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "nhà vệ sinh, phòng tắm",
+     "idTuVung": "tu-0877",
+     "capHsk": 3
+    },
+    {
+     "trung": "打扫",
+     "pinyin": [
+      "dǎ",
+      "sǎo"
+     ],
+     "ghiChuBienDieu": "打 đọc thành thanh 2 khi đứng trước thanh 3 (扫).",
+     "tuLoai": "động từ",
+     "viet": "quét dọn, dọn dẹp",
+     "idTuVung": "tu-0578",
+     "capHsk": 3
+    },
+    {
+     "trung": "搬家",
+     "pinyin": [
+      "bān",
+      "jiā"
+     ],
+     "tuLoai": "động từ",
+     "viet": "chuyển nhà",
+     "idTuVung": "tu-0513",
+     "capHsk": 3
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": {
+      "trung": "刘明为什么要去楼下买水？",
+      "pinyin": [
+       "Liú",
+       "Míng",
+       "wèi",
+       "shén",
+       "me",
+       "yào",
+       "qù",
+       "lóu",
+       "xià",
+       "mǎi",
+       "shuǐ",
+       ""
+      ],
+      "ghiChuBienDieu": "买 đọc thành thanh 2 khi đứng trước thanh 3 (水)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "冰箱还不能用",
+       "pinyin": [
+        "bīng",
+        "xiāng",
+        "hái",
+        "bù",
+        "néng",
+        "yòng"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "他想喝咖啡",
+       "pinyin": [
+        "tā",
+        "xiǎng",
+        "hē",
+        "kā",
+        "fēi"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "卫生间没有水",
+       "pinyin": [
+        "wèi",
+        "shēng",
+        "jiān",
+        "méi",
+        "yǒu",
+        "shuǐ"
+       ],
+       "ghiChuBienDieu": "有 đọc thành thanh 2 khi đứng trước thanh 3 (水)."
+      }
+     ],
+     "dapAn": "A"
+    },
+    {
+     "hoi": {
+      "trung": "他们想哪天搬家？",
+      "pinyin": [
+       "tā",
+       "men",
+       "xiǎng",
+       "nǎ",
+       "tiān",
+       "bān",
+       "jiā",
+       ""
+      ],
+      "ghiChuBienDieu": "想 đọc thành thanh 2 khi đứng trước thanh 3 (哪)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "明天",
+       "pinyin": [
+        "míng",
+        "tiān"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "星期六",
+       "pinyin": [
+        "xīng",
+        "qī",
+        "liù"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "星期天",
+       "pinyin": [
+        "xīng",
+        "qī",
+        "tiān"
+       ]
+      }
+     ],
+     "dapAn": "B"
+    }
+   ]
+  },
+  {
+   "so": 3,
+   "am": null,
+   "boiCanh": {
+    "trung": "搬家以后，王一雪和刘明在家里说这个月花的钱。",
+    "pinyin": [
+     "bān",
+     "jiā",
+     "yǐ",
+     "hòu",
+     "",
+     "Wáng",
+     "Yī",
+     "xuě",
+     "hé",
+     "Liú",
+     "Míng",
+     "zài",
+     "jiā",
+     "li",
+     "shuō",
+     "zhè",
+     "ge",
+     "yuè",
+     "huā",
+     "de",
+     "qián",
+     ""
+    ],
+    "viet": "Sau khi chuyển nhà, Vương Nhất Tuyết và Lưu Minh ở nhà nói chuyện về khoản tiền đã tiêu tháng này."
+   },
+   "cau": [
+    {
+     "trung": "搬一次家要买的东西真多，这个月的钱快花完了。",
+     "pinyin": [
+      "bān",
+      "yī",
+      "cì",
+      "jiā",
+      "yào",
+      "mǎi",
+      "de",
+      "dōng",
+      "xi",
+      "zhēn",
+      "duō",
+      "",
+      "zhè",
+      "ge",
+      "yuè",
+      "de",
+      "qián",
+      "kuài",
+      "huā",
+      "wán",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (次).",
+     "nguoi": "王一雪",
+     "viet": "Chuyển nhà một lần mà phải mua bao nhiêu thứ, tiền tháng này sắp tiêu hết rồi.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "是啊，买了新床、新桌子，还买了很多小东西。",
+     "pinyin": [
+      "shì",
+      "a",
+      "",
+      "mǎi",
+      "le",
+      "xīn",
+      "chuáng",
+      "",
+      "xīn",
+      "zhuō",
+      "zi",
+      "",
+      "hái",
+      "mǎi",
+      "le",
+      "hěn",
+      "duō",
+      "xiǎo",
+      "dōng",
+      "xi",
+      ""
+     ],
+     "nguoi": "刘明",
+     "viet": "Đúng thế, mua giường mới, bàn mới, còn mua bao nhiêu đồ lặt vặt.",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "我想去银行办一张信用卡。",
+     "pinyin": [
+      "wǒ",
+      "xiǎng",
+      "qù",
+      "yín",
+      "háng",
+      "bàn",
+      "yī",
+      "zhāng",
+      "xìn",
+      "yòng",
+      "kǎ",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (张). 我 đọc thành thanh 2 khi đứng trước thanh 3 (想).",
+     "nguoi": "王一雪",
+     "viet": "Em muốn ra ngân hàng làm một cái thẻ tín dụng.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "用信用卡买东西，下个月再还钱，对吧？",
+     "pinyin": [
+      "yòng",
+      "xìn",
+      "yòng",
+      "kǎ",
+      "mǎi",
+      "dōng",
+      "xi",
+      "",
+      "xià",
+      "ge",
+      "yuè",
+      "zài",
+      "huán",
+      "qián",
+      "",
+      "duì",
+      "ba",
+      ""
+     ],
+     "ghiChuBienDieu": "卡 đọc thành thanh 2 khi đứng trước thanh 3 (买).",
+     "nguoi": "刘明",
+     "viet": "Dùng thẻ tín dụng mua đồ, tháng sau mới trả tiền, đúng không?",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "对。我听说小区旁边的那家银行办卡很快，二十分钟就能办好。",
+     "pinyin": [
+      "duì",
+      "",
+      "wǒ",
+      "tīng",
+      "shuō",
+      "xiǎo",
+      "qū",
+      "páng",
+      "biān",
+      "de",
+      "nà",
+      "jiā",
+      "yín",
+      "háng",
+      "bàn",
+      "kǎ",
+      "hěn",
+      "kuài",
+      "",
+      "èr",
+      "shí",
+      "fēn",
+      "zhōng",
+      "jiù",
+      "néng",
+      "bàn",
+      "hǎo",
+      ""
+     ],
+     "ghiChuBienDieu": "卡 đọc thành thanh 2 khi đứng trước thanh 3 (很).",
+     "nguoi": "王一雪",
+     "viet": "Đúng. Em nghe nói ngân hàng cạnh khu mình làm thẻ nhanh lắm, hai mươi phút là xong.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "那家银行很近，走路五分钟就到了。你想什么时候去？",
+     "pinyin": [
+      "nà",
+      "jiā",
+      "yín",
+      "háng",
+      "hěn",
+      "jìn",
+      "",
+      "zǒu",
+      "lù",
+      "wǔ",
+      "fēn",
+      "zhōng",
+      "jiù",
+      "dào",
+      "le",
+      "",
+      "nǐ",
+      "xiǎng",
+      "shén",
+      "me",
+      "shí",
+      "hou",
+      "qù",
+      ""
+     ],
+     "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (想).",
+     "nguoi": "刘明",
+     "viet": "Ngân hàng đó gần lắm, đi bộ năm phút là tới. Em định khi nào đi?",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "明天上午，你跟我一起去吧？",
+     "pinyin": [
+      "míng",
+      "tiān",
+      "shàng",
+      "wǔ",
+      "",
+      "nǐ",
+      "gēn",
+      "wǒ",
+      "yī",
+      "qǐ",
+      "qù",
+      "ba",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (起).",
+     "nguoi": "王一雪",
+     "viet": "Sáng mai, anh đi cùng em nhé?",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "明天我在医院上班，晚上八点才能回来。",
+     "pinyin": [
+      "míng",
+      "tiān",
+      "wǒ",
+      "zài",
+      "yī",
+      "yuàn",
+      "shàng",
+      "bān",
+      "",
+      "wǎn",
+      "shang",
+      "bā",
+      "diǎn",
+      "cái",
+      "néng",
+      "huí",
+      "lái",
+      ""
+     ],
+     "nguoi": "刘明",
+     "viet": "Mai anh làm ở bệnh viện, tám giờ tối mới về được.",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "那我自己去吧，办好了给你打电话。",
+     "pinyin": [
+      "nà",
+      "wǒ",
+      "zì",
+      "jǐ",
+      "qù",
+      "ba",
+      "",
+      "bàn",
+      "hǎo",
+      "le",
+      "gěi",
+      "nǐ",
+      "dǎ",
+      "diàn",
+      "huà",
+      ""
+     ],
+     "ghiChuBienDieu": "给你打: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "nguoi": "王一雪",
+     "viet": "Vậy em tự đi vậy, làm xong em gọi điện cho anh.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "好。用信用卡也别花太多钱啊！",
+     "pinyin": [
+      "hǎo",
+      "",
+      "yòng",
+      "xìn",
+      "yòng",
+      "kǎ",
+      "yě",
+      "bié",
+      "huā",
+      "tài",
+      "duō",
+      "qián",
+      "a",
+      ""
+     ],
+     "ghiChuBienDieu": "卡 đọc thành thanh 2 khi đứng trước thanh 3 (也).",
+     "nguoi": "刘明",
+     "viet": "Ừ. Dùng thẻ tín dụng cũng đừng tiêu nhiều quá đấy!",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "办",
+     "pinyin": [
+      "bàn"
+     ],
+     "tuLoai": "động từ",
+     "viet": "làm (thủ tục), làm (thẻ, giấy tờ)",
+     "idTuVung": "tu-0507",
+     "capHsk": 3
+    },
+    {
+     "trung": "信用卡",
+     "pinyin": [
+      "xìn",
+      "yòng",
+      "kǎ"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "thẻ tín dụng",
+     "idTuVung": "tu-0908",
+     "capHsk": 3
+    },
+    {
+     "trung": "还",
+     "pinyin": [
+      "huán"
+     ],
+     "tuLoai": "động từ",
+     "viet": "trả (tiền, đồ đã mượn)",
+     "idTuVung": "tu-0067",
+     "capHsk": 1
+    },
+    {
+     "trung": "听说",
+     "pinyin": [
+      "tīng",
+      "shuō"
+     ],
+     "tuLoai": "động từ",
+     "viet": "nghe nói",
+     "idTuVung": "tu-0856",
+     "capHsk": 3
+    },
+    {
+     "trung": "银行",
+     "pinyin": [
+      "yín",
+      "háng"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "ngân hàng",
+     "idTuVung": "tu-0930",
+     "capHsk": 3
+    },
+    {
+     "trung": "才",
+     "pinyin": [
+      "cái"
+     ],
+     "tuLoai": "phó từ",
+     "viet": "mới (muộn, chậm hơn dự tính)",
+     "idTuVung": "tu-0544",
+     "capHsk": 3
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": {
+      "trung": "王一雪为什么想办信用卡？",
+      "pinyin": [
+       "Wáng",
+       "Yī",
+       "xuě",
+       "wèi",
+       "shén",
+       "me",
+       "xiǎng",
+       "bàn",
+       "xìn",
+       "yòng",
+       "kǎ",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "她想去旅游",
+       "pinyin": [
+        "tā",
+        "xiǎng",
+        "qù",
+        "lǚ",
+        "yóu"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "刘明让她办",
+       "pinyin": [
+        "Liú",
+        "Míng",
+        "ràng",
+        "tā",
+        "bàn"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "这个月的钱快花完了",
+       "pinyin": [
+        "zhè",
+        "ge",
+        "yuè",
+        "de",
+        "qián",
+        "kuài",
+        "huā",
+        "wán",
+        "le"
+       ]
+      }
+     ],
+     "dapAn": "C"
+    },
+    {
+     "hoi": {
+      "trung": "刘明明天为什么不能去银行？",
+      "pinyin": [
+       "Liú",
+       "Míng",
+       "míng",
+       "tiān",
+       "wèi",
+       "shén",
+       "me",
+       "bù",
+       "néng",
+       "qù",
+       "yín",
+       "háng",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "他要上班",
+       "pinyin": [
+        "tā",
+        "yào",
+        "shàng",
+        "bān"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "银行太远了",
+       "pinyin": [
+        "yín",
+        "háng",
+        "tài",
+        "yuǎn",
+        "le"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "他不想办信用卡",
+       "pinyin": [
+        "tā",
+        "bù",
+        "xiǎng",
+        "bàn",
+        "xìn",
+        "yòng",
+        "kǎ"
+       ]
+      }
+     ],
+     "dapAn": "A"
+    }
+   ]
+  },
+  {
+   "so": 4,
+   "am": null,
+   "boiCanh": {
+    "trung": "搬家以后，王一雪说一说她们家搬家那天的事。",
+    "pinyin": [
+     "bān",
+     "jiā",
+     "yǐ",
+     "hòu",
+     "",
+     "Wáng",
+     "Yī",
+     "xuě",
+     "shuō",
+     "yī",
+     "shuō",
+     "tā",
+     "men",
+     "jiā",
+     "bān",
+     "jiā",
+     "nà",
+     "tiān",
+     "de",
+     "shì",
+     ""
+    ],
+    "ghiChuBienDieu": "一 trong 说一说 đọc nhẹ (thanh nhẹ).",
+    "viet": "Sau khi chuyển nhà, Vương Nhất Tuyết kể lại ngày cả nhà chuyển nhà."
+   },
+   "doanVan": true,
+   "dauDoan": [
+    0
+   ],
+   "cau": [
+    {
+     "trung": "上个星期六，我们搬进了新家。",
+     "pinyin": [
+      "shàng",
+      "ge",
+      "xīng",
+      "qī",
+      "liù",
+      "",
+      "wǒ",
+      "men",
+      "bān",
+      "jìn",
+      "le",
+      "xīn",
+      "jiā",
+      ""
+     ],
+     "viet": "Thứ Bảy tuần trước, chúng tôi đã chuyển vào nhà mới."
+    },
+    {
+     "trung": "搬家以前，刘明说咱们的东西不多，一天就能搬完。",
+     "pinyin": [
+      "bān",
+      "jiā",
+      "yǐ",
+      "qián",
+      "",
+      "Liú",
+      "Míng",
+      "shuō",
+      "zán",
+      "men",
+      "de",
+      "dōng",
+      "xi",
+      "bù",
+      "duō",
+      "",
+      "yī",
+      "tiān",
+      "jiù",
+      "néng",
+      "bān",
+      "wán",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (天).",
+     "viet": "Trước khi chuyển, Lưu Minh nói đồ đạc nhà mình không nhiều, một ngày là chuyển xong."
+    },
+    {
+     "trung": "可是我觉得东西挺多的，需要早点儿准备。",
+     "pinyin": [
+      "kě",
+      "shì",
+      "wǒ",
+      "jué",
+      "de",
+      "dōng",
+      "xi",
+      "tǐng",
+      "duō",
+      "de",
+      "",
+      "xū",
+      "yào",
+      "zǎo",
+      "diǎnr",
+      "",
+      "zhǔn",
+      "bèi",
+      ""
+     ],
+     "ghiChuBienDieu": "早 đọc thành thanh 2 khi đứng trước thanh 3 (点).",
+     "viet": "Nhưng tôi thấy đồ đạc khá nhiều, cần chuẩn bị sớm."
+    },
+    {
+     "trung": "我们买了二十多个纸箱子，放书、衣服和小雪的东西。",
+     "pinyin": [
+      "wǒ",
+      "men",
+      "mǎi",
+      "le",
+      "èr",
+      "shí",
+      "duō",
+      "ge",
+      "zhǐ",
+      "xiāng",
+      "zi",
+      "",
+      "fàng",
+      "shū",
+      "",
+      "yī",
+      "fu",
+      "hé",
+      "Xiǎo",
+      "xuě",
+      "de",
+      "dōng",
+      "xi",
+      ""
+     ],
+     "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (雪).",
+     "viet": "Chúng tôi mua hơn hai mươi thùng giấy để đựng sách, quần áo và đồ của Tiểu Tuyết."
+    },
+    {
+     "trung": "冰箱和洗衣机太大了，我们两个人不能搬，就找了一家搬家公司。",
+     "pinyin": [
+      "bīng",
+      "xiāng",
+      "hé",
+      "xǐ",
+      "yī",
+      "jī",
+      "tài",
+      "dà",
+      "le",
+      "",
+      "wǒ",
+      "men",
+      "liǎng",
+      "ge",
+      "rén",
+      "bù",
+      "néng",
+      "bān",
+      "",
+      "jiù",
+      "zhǎo",
+      "le",
+      "yī",
+      "jiā",
+      "bān",
+      "jiā",
+      "gōng",
+      "sī",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (家).",
+     "viet": "Tủ lạnh và máy giặt to quá, hai chúng tôi không khiêng được, nên đã thuê một công ty chuyển nhà."
+    },
+    {
+     "trung": "那天我们早上七点就开始搬，晚上九点才搬完，大家都累坏了。",
+     "pinyin": [
+      "nà",
+      "tiān",
+      "wǒ",
+      "men",
+      "zǎo",
+      "shang",
+      "qī",
+      "diǎn",
+      "jiù",
+      "kāi",
+      "shǐ",
+      "bān",
+      "",
+      "wǎn",
+      "shang",
+      "jiǔ",
+      "diǎn",
+      "cái",
+      "bān",
+      "wán",
+      "",
+      "dà",
+      "jiā",
+      "dōu",
+      "lèi",
+      "huài",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "九 đọc thành thanh 2 khi đứng trước thanh 3 (点).",
+     "viet": "Hôm đó mới bảy giờ sáng chúng tôi đã bắt đầu chuyển, đến chín giờ tối mới xong, ai cũng mệt rã rời."
+    },
+    {
+     "trung": "现在小雪走路十分钟就能到学校，每天能多睡一个小时。",
+     "pinyin": [
+      "xiàn",
+      "zài",
+      "Xiǎo",
+      "xuě",
+      "zǒu",
+      "lù",
+      "shí",
+      "fēn",
+      "zhōng",
+      "jiù",
+      "néng",
+      "dào",
+      "xué",
+      "xiào",
+      "",
+      "měi",
+      "tiān",
+      "néng",
+      "duō",
+      "shuì",
+      "yī",
+      "ge",
+      "xiǎo",
+      "shí",
+      ""
+     ],
+     "ghiChuBienDieu": "小雪走: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "viet": "Bây giờ Tiểu Tuyết đi bộ mười phút là tới trường, mỗi ngày được ngủ thêm một tiếng."
+    },
+    {
+     "trung": "新家的环境挺好的，我们都很喜欢。",
+     "pinyin": [
+      "xīn",
+      "jiā",
+      "de",
+      "huán",
+      "jìng",
+      "tǐng",
+      "hǎo",
+      "de",
+      "",
+      "wǒ",
+      "men",
+      "dōu",
+      "hěn",
+      "xǐ",
+      "huan",
+      ""
+     ],
+     "ghiChuBienDieu": "挺 đọc thành thanh 2 khi đứng trước thanh 3 (好). 很 đọc thành thanh 2 khi đứng trước thanh 3 (喜).",
+     "viet": "Khung cảnh quanh nhà mới khá tốt, cả nhà đều rất thích."
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "纸",
+     "pinyin": [
+      "zhǐ"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "giấy",
+     "idTuVung": "tu-0975",
+     "capHsk": 3
+    },
+    {
+     "trung": "搬",
+     "pinyin": [
+      "bān"
+     ],
+     "tuLoai": "động từ",
+     "viet": "chuyển, khiêng, bê (đồ vật)",
+     "idTuVung": "tu-0508",
+     "capHsk": 3
+    },
+    {
+     "trung": "需要",
+     "pinyin": [
+      "xū",
+      "yào"
+     ],
+     "tuLoai": "động từ / danh từ",
+     "viet": "cần; nhu cầu",
+     "idTuVung": "tu-0915",
+     "capHsk": 3
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": {
+      "trung": "他们是上个星期六搬家的。",
+      "pinyin": [
+       "tā",
+       "men",
+       "shì",
+       "shàng",
+       "ge",
+       "xīng",
+       "qī",
+       "liù",
+       "bān",
+       "jiā",
+       "de",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "对",
+       "pinyin": [
+        "duì"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "错",
+       "pinyin": [
+        "cuò"
+       ]
+      }
+     ],
+     "dapAn": "A"
+    },
+    {
+     "hoi": {
+      "trung": "刘明觉得搬家需要很多天。",
+      "pinyin": [
+       "Liú",
+       "Míng",
+       "jué",
+       "de",
+       "bān",
+       "jiā",
+       "xū",
+       "yào",
+       "hěn",
+       "duō",
+       "tiān",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "对",
+       "pinyin": [
+        "duì"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "错",
+       "pinyin": [
+        "cuò"
+       ]
+      }
+     ],
+     "dapAn": "B"
+    },
+    {
+     "hoi": {
+      "trung": "他们为什么找了搬家公司？",
+      "pinyin": [
+       "tā",
+       "men",
+       "wèi",
+       "shén",
+       "me",
+       "zhǎo",
+       "le",
+       "bān",
+       "jiā",
+       "gōng",
+       "sī",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "他们没有时间",
+       "pinyin": [
+        "tā",
+        "men",
+        "méi",
+        "yǒu",
+        "shí",
+        "jiān"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "冰箱和洗衣机太大了",
+       "pinyin": [
+        "bīng",
+        "xiāng",
+        "hé",
+        "xǐ",
+        "yī",
+        "jī",
+        "tài",
+        "dà",
+        "le"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "纸箱子太多了",
+       "pinyin": [
+        "zhǐ",
+        "xiāng",
+        "zi",
+        "tài",
+        "duō",
+        "le"
+       ]
+      }
+     ],
+     "dapAn": "B"
+    },
+    {
+     "hoi": {
+      "trung": "搬家以后，小雪每天能怎么样？",
+      "pinyin": [
+       "bān",
+       "jiā",
+       "yǐ",
+       "hòu",
+       "",
+       "Xiǎo",
+       "xuě",
+       "měi",
+       "tiān",
+       "néng",
+       "zěn",
+       "me",
+       "yàng",
+       ""
+      ],
+      "ghiChuBienDieu": "小雪每: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "坐车去学校",
+       "pinyin": [
+        "zuò",
+        "chē",
+        "qù",
+        "xué",
+        "xiào"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "早上七点起床",
+       "pinyin": [
+        "zǎo",
+        "shang",
+        "qī",
+        "diǎn",
+        "qǐ",
+        "chuáng"
+       ],
+       "ghiChuBienDieu": "点 đọc thành thanh 2 khi đứng trước thanh 3 (起)."
+      },
+      {
+       "ma": "C",
+       "trung": "多睡一个小时",
+       "pinyin": [
+        "duō",
+        "shuì",
+        "yī",
+        "ge",
+        "xiǎo",
+        "shí"
+       ]
+      }
+     ],
+     "dapAn": "C"
+    }
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": {
+    "trung": "程度副词“挺”",
+    "viet": "Phó từ chỉ mức độ 挺: khá, rất (khẩu ngữ)"
+   },
+   "mau": "挺 + tính từ / động từ tâm lý (喜欢, 想…) + 的",
+   "giaiThich": "挺 đứng trước tính từ hoặc động từ chỉ tâm lý để nói mức độ khá cao, giống \"khá\", \"rất\" trong tiếng Việt nói. Dùng nhiều trong khẩu ngữ, cuối câu thường có 的: 挺好的, 挺喜欢……的.",
+   "viDu": [
+    {
+     "trung": "新房子的卫生间挺大的。",
+     "pinyin": [
+      "xīn",
+      "fáng",
+      "zi",
+      "de",
+      "wèi",
+      "shēng",
+      "jiān",
+      "tǐng",
+      "dà",
+      "de",
+      ""
+     ],
+     "viet": "Nhà vệ sinh của nhà mới khá rộng."
+    },
+    {
+     "trung": "我挺喜欢这个花园的。",
+     "pinyin": [
+      "wǒ",
+      "tǐng",
+      "xǐ",
+      "huan",
+      "zhè",
+      "ge",
+      "huā",
+      "yuán",
+      "de",
+      ""
+     ],
+     "ghiChuBienDieu": "我挺喜: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "viet": "Tôi khá thích khu vườn này."
+    },
+    {
+     "trung": "从这儿坐地铁去银行挺方便的。",
+     "pinyin": [
+      "cóng",
+      "zhèr",
+      "",
+      "zuò",
+      "dì",
+      "tiě",
+      "qù",
+      "yín",
+      "háng",
+      "tǐng",
+      "fāng",
+      "biàn",
+      "de",
+      ""
+     ],
+     "viet": "Từ đây đi tàu điện ngầm đến ngân hàng khá tiện."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "A：你的新房子怎么样？B：___。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "de",
+       "xīn",
+       "fáng",
+       "zi",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "Dùng 挺……的 để khen nhà",
+     "mau": {
+      "trung": "A：你的新房子怎么样？B：我的新房子挺大的。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "de",
+       "xīn",
+       "fáng",
+       "zi",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "wǒ",
+       "de",
+       "xīn",
+       "fáng",
+       "zi",
+       "tǐng",
+       "dà",
+       "de",
+       ""
+      ],
+      "viet": "A: Nhà mới của bạn thế nào? B: Nhà mới của mình khá rộng."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：你喜欢喝咖啡吗？B：___。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "xǐ",
+       "huan",
+       "hē",
+       "kā",
+       "fēi",
+       "ma",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (喜)."
+     },
+     "goiY": "Dùng 挺 + 喜欢",
+     "mau": {
+      "trung": "A：你喜欢喝咖啡吗？B：我挺喜欢喝咖啡的。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "xǐ",
+       "huan",
+       "hē",
+       "kā",
+       "fēi",
+       "ma",
+       "",
+       "",
+       "",
+       "wǒ",
+       "tǐng",
+       "xǐ",
+       "huan",
+       "hē",
+       "kā",
+       "fēi",
+       "de",
+       ""
+      ],
+      "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (喜). 我挺喜: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+      "viet": "A: Bạn có thích uống cà phê không? B: Mình khá thích uống cà phê."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：那家饭店的菜好吃吗？B：___。",
+      "pinyin": [
+       "",
+       "",
+       "nà",
+       "jiā",
+       "fàn",
+       "diàn",
+       "de",
+       "cài",
+       "hǎo",
+       "chī",
+       "ma",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "Nói món ăn khá ngon",
+     "mau": {
+      "trung": "A：那家饭店的菜好吃吗？B：那家饭店的菜挺好吃的。",
+      "pinyin": [
+       "",
+       "",
+       "nà",
+       "jiā",
+       "fàn",
+       "diàn",
+       "de",
+       "cài",
+       "hǎo",
+       "chī",
+       "ma",
+       "",
+       "",
+       "",
+       "nà",
+       "jiā",
+       "fàn",
+       "diàn",
+       "de",
+       "cài",
+       "tǐng",
+       "hǎo",
+       "chī",
+       "de",
+       ""
+      ],
+      "ghiChuBienDieu": "挺 đọc thành thanh 2 khi đứng trước thanh 3 (好).",
+      "viet": "A: Món ăn ở nhà hàng đó có ngon không? B: Món ăn ở đó khá ngon."
+     }
+    }
+   ]
+  },
+  {
+   "ten": {
+    "trung": "程度补语（1）",
+    "viet": "Bổ ngữ mức độ (1): tính từ + 坏了"
+   },
+   "mau": "Tính từ + 坏了 (累坏了, 饿坏了, 渴坏了, 忙坏了…)",
+   "giaiThich": "坏了 đặt sau tính từ để nói mức độ rất cao, có ý phóng đại, giống \"… rã rời\", \"… muốn chết\" trong tiếng Việt. Thường dùng cho tình trạng không dễ chịu như mệt, đói, khát, bận. Chú ý: 冰箱坏了 (tủ lạnh hỏng rồi) là 坏 làm vị ngữ với nghĩa \"hỏng\", khác với 累坏了.",
+   "viDu": [
+    {
+     "trung": "打扫了一天，我累坏了。",
+     "pinyin": [
+      "dǎ",
+      "sǎo",
+      "le",
+      "yī",
+      "tiān",
+      "",
+      "wǒ",
+      "lèi",
+      "huài",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (天). 打 đọc thành thanh 2 khi đứng trước thanh 3 (扫).",
+     "viet": "Dọn dẹp cả ngày, tôi mệt rã rời."
+    },
+    {
+     "trung": "一天没吃饭，孩子饿坏了。",
+     "pinyin": [
+      "yī",
+      "tiān",
+      "méi",
+      "chī",
+      "fàn",
+      "",
+      "hái",
+      "zi",
+      "è",
+      "huài",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (天).",
+     "viet": "Cả ngày không ăn cơm, đứa bé đói lả rồi."
+    },
+    {
+     "trung": "今天太热了，大家都热坏了。",
+     "pinyin": [
+      "jīn",
+      "tiān",
+      "tài",
+      "rè",
+      "le",
+      "",
+      "dà",
+      "jiā",
+      "dōu",
+      "rè",
+      "huài",
+      "le",
+      ""
+     ],
+     "viet": "Hôm nay nóng quá, ai cũng nóng muốn chết."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "今天没吃早饭，到中午我___。",
+      "pinyin": [
+       "jīn",
+       "tiān",
+       "méi",
+       "chī",
+       "zǎo",
+       "fàn",
+       "",
+       "dào",
+       "zhōng",
+       "wǔ",
+       "wǒ",
+       "",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "午 đọc thành thanh 2 khi đứng trước thanh 3 (我)."
+     },
+     "goiY": "Đói lắm",
+     "mau": {
+      "trung": "今天没吃早饭，到中午我饿坏了。",
+      "pinyin": [
+       "jīn",
+       "tiān",
+       "méi",
+       "chī",
+       "zǎo",
+       "fàn",
+       "",
+       "dào",
+       "zhōng",
+       "wǔ",
+       "wǒ",
+       "è",
+       "huài",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "午 đọc thành thanh 2 khi đứng trước thanh 3 (我).",
+      "viet": "Hôm nay không ăn sáng, đến trưa tôi đói lả."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：你最近怎么样？B：最近工作太多，___。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "zuì",
+       "jìn",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "zuì",
+       "jìn",
+       "gōng",
+       "zuò",
+       "tài",
+       "duō",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "Bận lắm",
+     "mau": {
+      "trung": "A：你最近怎么样？B：最近工作太多，我忙坏了。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "zuì",
+       "jìn",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "zuì",
+       "jìn",
+       "gōng",
+       "zuò",
+       "tài",
+       "duō",
+       "",
+       "wǒ",
+       "máng",
+       "huài",
+       "le",
+       ""
+      ],
+      "viet": "A: Dạo này bạn thế nào? B: Dạo này việc nhiều quá, mình bận tối mắt."
+     }
+    },
+    {
+     "de": {
+      "trung": "外面太热了，我___，有水吗？",
+      "pinyin": [
+       "wài",
+       "miàn",
+       "tài",
+       "rè",
+       "le",
+       "",
+       "wǒ",
+       "",
+       "",
+       "",
+       "",
+       "yǒu",
+       "shuǐ",
+       "ma",
+       ""
+      ],
+      "ghiChuBienDieu": "有 đọc thành thanh 2 khi đứng trước thanh 3 (水)."
+     },
+     "goiY": "Khát lắm",
+     "mau": {
+      "trung": "外面太热了，我渴坏了，有水吗？",
+      "pinyin": [
+       "wài",
+       "miàn",
+       "tài",
+       "rè",
+       "le",
+       "",
+       "wǒ",
+       "kě",
+       "huài",
+       "le",
+       "",
+       "yǒu",
+       "shuǐ",
+       "ma",
+       ""
+      ],
+      "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (渴). 有 đọc thành thanh 2 khi đứng trước thanh 3 (水).",
+      "viet": "Ngoài trời nóng quá, tôi khát khô cả cổ, có nước không?"
+     }
+    }
+   ]
+  },
+  {
+   "ten": {
+    "trung": "“就”和“才”",
+    "viet": "就 và 才: sớm, nhanh / muộn, chậm"
+   },
+   "mau": "(thời gian / số lượng) + 就 + động từ (+ 了)；(thời gian / số lượng) + 才 + động từ",
+   "giaiThich": "就 và 才 đều đứng trước động từ. 就 cho biết người nói thấy việc xảy ra sớm, nhanh hoặc suôn sẻ, giống \"đã … rồi\", \"… là xong\"; câu thường có 了. 才 cho biết người nói thấy việc xảy ra muộn, chậm hoặc không suôn sẻ, giống \"mãi … mới\"; câu kể việc đã xảy ra với 才 thường không thêm 了.",
+   "viDu": [
+    {
+     "trung": "超市很近，走路三分钟就到了。",
+     "pinyin": [
+      "chāo",
+      "shì",
+      "hěn",
+      "jìn",
+      "",
+      "zǒu",
+      "lù",
+      "sān",
+      "fēn",
+      "zhōng",
+      "jiù",
+      "dào",
+      "le",
+      ""
+     ],
+     "viet": "Siêu thị gần lắm, đi bộ ba phút là tới."
+    },
+    {
+     "trung": "他昨天晚上十一点才回家。",
+     "pinyin": [
+      "tā",
+      "zuó",
+      "tiān",
+      "wǎn",
+      "shang",
+      "shí",
+      "yī",
+      "diǎn",
+      "cái",
+      "huí",
+      "jiā",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (点).",
+     "viet": "Tối qua mười một giờ anh ấy mới về nhà."
+    },
+    {
+     "trung": "这本书我两天就看完了，她看了两个星期才看完。",
+     "pinyin": [
+      "zhè",
+      "běn",
+      "shū",
+      "wǒ",
+      "liǎng",
+      "tiān",
+      "jiù",
+      "kàn",
+      "wán",
+      "le",
+      "",
+      "tā",
+      "kàn",
+      "le",
+      "liǎng",
+      "ge",
+      "xīng",
+      "qī",
+      "cái",
+      "kàn",
+      "wán",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (两).",
+     "viet": "Cuốn sách này tôi đọc hai ngày là xong, cô ấy đọc hai tuần mới xong."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "A：你今天几点起床的？B：___。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "jīn",
+       "tiān",
+       "jǐ",
+       "diǎn",
+       "qǐ",
+       "chuáng",
+       "de",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "几点起: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu."
+     },
+     "goiY": "Nói mình dậy sớm (dùng 就)",
+     "mau": {
+      "trung": "A：你今天几点起床的？B：我六点就起床了。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "jīn",
+       "tiān",
+       "jǐ",
+       "diǎn",
+       "qǐ",
+       "chuáng",
+       "de",
+       "",
+       "",
+       "",
+       "wǒ",
+       "liù",
+       "diǎn",
+       "jiù",
+       "qǐ",
+       "chuáng",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "几点起: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+      "viet": "A: Hôm nay mấy giờ bạn dậy? B: Mới sáu giờ mình đã dậy rồi."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：你等她等了多长时间？B：___。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "děng",
+       "tā",
+       "děng",
+       "le",
+       "duō",
+       "cháng",
+       "shí",
+       "jiān",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (等)."
+     },
+     "goiY": "Nói phải đợi lâu (dùng 才)",
+     "mau": {
+      "trung": "A：你等她等了多长时间？B：我等了一个小时，她才来。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "děng",
+       "tā",
+       "děng",
+       "le",
+       "duō",
+       "cháng",
+       "shí",
+       "jiān",
+       "",
+       "",
+       "",
+       "wǒ",
+       "děng",
+       "le",
+       "yī",
+       "ge",
+       "xiǎo",
+       "shí",
+       "",
+       "tā",
+       "cái",
+       "lái",
+       ""
+      ],
+      "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (等). 我 đọc thành thanh 2 khi đứng trước thanh 3 (等).",
+      "viet": "A: Bạn đợi cô ấy bao lâu? B: Mình đợi một tiếng cô ấy mới đến."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：搬家公司的人什么时候来？B：___。",
+      "pinyin": [
+       "",
+       "",
+       "bān",
+       "jiā",
+       "gōng",
+       "sī",
+       "de",
+       "rén",
+       "shén",
+       "me",
+       "shí",
+       "hou",
+       "lái",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "Nói họ đến muộn (dùng 才)",
+     "mau": {
+      "trung": "A：搬家公司的人什么时候来？B：他们下午三点才来。",
+      "pinyin": [
+       "",
+       "",
+       "bān",
+       "jiā",
+       "gōng",
+       "sī",
+       "de",
+       "rén",
+       "shén",
+       "me",
+       "shí",
+       "hou",
+       "lái",
+       "",
+       "",
+       "",
+       "tā",
+       "men",
+       "xià",
+       "wǔ",
+       "sān",
+       "diǎn",
+       "cái",
+       "lái",
+       ""
+      ],
+      "viet": "A: Người của công ty chuyển nhà khi nào đến? B: Ba giờ chiều họ mới đến."
+     }
+    }
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [
+      {
+       "trung": "挺",
+       "pinyin": [
+        "tǐng"
+       ]
+      },
+      {
+       "trung": "关",
+       "pinyin": [
+        "guān"
+       ]
+      },
+      {
+       "trung": "办",
+       "pinyin": [
+        "bàn"
+       ]
+      },
+      {
+       "trung": "还",
+       "pinyin": [
+        "huán"
+       ]
+      },
+      {
+       "trung": "才",
+       "pinyin": [
+        "cái"
+       ]
+      }
+     ],
+     "cau": [
+      {
+       "trung": "睡觉以前，别忘了___空调。",
+       "pinyin": [
+        "shuì",
+        "jiào",
+        "yǐ",
+        "qián",
+        "",
+        "bié",
+        "wàng",
+        "le",
+        "",
+        "",
+        "",
+        "kōng",
+        "tiáo",
+        ""
+       ],
+       "dapAn": "关",
+       "viet": "Trước khi đi ngủ, đừng quên tắt điều hoà."
+      },
+      {
+       "trung": "她今天去银行___了一张银行卡。",
+       "pinyin": [
+        "tā",
+        "jīn",
+        "tiān",
+        "qù",
+        "yín",
+        "háng",
+        "",
+        "",
+        "",
+        "le",
+        "yī",
+        "zhāng",
+        "yín",
+        "háng",
+        "kǎ",
+        ""
+       ],
+       "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (张).",
+       "dapAn": "办",
+       "viet": "Hôm nay cô ấy ra ngân hàng làm một chiếc thẻ ngân hàng."
+      },
+      {
+       "trung": "上个月借你的钱，我今天___给你。",
+       "pinyin": [
+        "shàng",
+        "ge",
+        "yuè",
+        "jiè",
+        "nǐ",
+        "de",
+        "qián",
+        "",
+        "wǒ",
+        "jīn",
+        "tiān",
+        "",
+        "",
+        "",
+        "gěi",
+        "nǐ",
+        ""
+       ],
+       "ghiChuBienDieu": "给 đọc thành thanh 2 khi đứng trước thanh 3 (你).",
+       "dapAn": "还",
+       "viet": "Tiền tháng trước mượn bạn, hôm nay tôi trả lại bạn."
+      },
+      {
+       "trung": "你看，这件衣服___漂亮的，买吧。",
+       "pinyin": [
+        "nǐ",
+        "kàn",
+        "",
+        "zhè",
+        "jiàn",
+        "yī",
+        "fu",
+        "",
+        "",
+        "",
+        "piào",
+        "liang",
+        "de",
+        "",
+        "mǎi",
+        "ba",
+        ""
+       ],
+       "dapAn": "挺",
+       "viet": "Bạn xem, chiếc áo này khá đẹp, mua đi."
+      },
+      {
+       "trung": "我等了半个小时，公共汽车___来。",
+       "pinyin": [
+        "wǒ",
+        "děng",
+        "le",
+        "bàn",
+        "ge",
+        "xiǎo",
+        "shí",
+        "",
+        "gōng",
+        "gòng",
+        "qì",
+        "chē",
+        "",
+        "",
+        "",
+        "lái",
+        ""
+       ],
+       "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (等).",
+       "dapAn": "才",
+       "viet": "Tôi đợi nửa tiếng xe buýt mới đến."
+      }
+     ]
+    },
+    {
+     "tu": [
+      {
+       "trung": "环境",
+       "pinyin": [
+        "huán",
+        "jìng"
+       ]
+      },
+      {
+       "trung": "需要",
+       "pinyin": [
+        "xū",
+        "yào"
+       ]
+      },
+      {
+       "trung": "搬家",
+       "pinyin": [
+        "bān",
+        "jiā"
+       ]
+      },
+      {
+       "trung": "听说",
+       "pinyin": [
+        "tīng",
+        "shuō"
+       ]
+      },
+      {
+       "trung": "打扫",
+       "pinyin": [
+        "dǎ",
+        "sǎo"
+       ]
+      }
+     ],
+     "cau": [
+      {
+       "trung": "我___小区旁边要开一家大超市。",
+       "pinyin": [
+        "wǒ",
+        "",
+        "",
+        "",
+        "xiǎo",
+        "qū",
+        "páng",
+        "biān",
+        "yào",
+        "kāi",
+        "yī",
+        "jiā",
+        "dà",
+        "chāo",
+        "shì",
+        ""
+       ],
+       "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (家).",
+       "dapAn": "听说",
+       "viet": "Tôi nghe nói cạnh khu dân cư sắp mở một siêu thị lớn."
+      },
+      {
+       "trung": "房间里东西太多了，咱们一起___一下吧。",
+       "pinyin": [
+        "fáng",
+        "jiān",
+        "li",
+        "dōng",
+        "xi",
+        "tài",
+        "duō",
+        "le",
+        "",
+        "zán",
+        "men",
+        "yī",
+        "qǐ",
+        "",
+        "",
+        "",
+        "yī",
+        "xià",
+        "ba",
+        ""
+       ],
+       "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (起). 一 đọc thành yí vì đứng trước thanh 4 (下).",
+       "dapAn": "打扫",
+       "viet": "Trong phòng đồ đạc bừa bộn quá, mình cùng dọn dẹp một chút đi."
+      },
+      {
+       "trung": "这里的___很好，有很多树和花。",
+       "pinyin": [
+        "zhè",
+        "lǐ",
+        "de",
+        "",
+        "",
+        "",
+        "hěn",
+        "hǎo",
+        "",
+        "yǒu",
+        "hěn",
+        "duō",
+        "shù",
+        "hé",
+        "huā",
+        ""
+       ],
+       "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (好). 有 đọc thành thanh 2 khi đứng trước thanh 3 (很).",
+       "dapAn": "环境",
+       "viet": "Khung cảnh ở đây rất đẹp, có nhiều cây và hoa."
+      },
+      {
+       "trung": "我们下个月___，新家离公司很近。",
+       "pinyin": [
+        "wǒ",
+        "men",
+        "xià",
+        "ge",
+        "yuè",
+        "",
+        "",
+        "",
+        "",
+        "xīn",
+        "jiā",
+        "lí",
+        "gōng",
+        "sī",
+        "hěn",
+        "jìn",
+        ""
+       ],
+       "dapAn": "搬家",
+       "viet": "Tháng sau chúng tôi chuyển nhà, nhà mới gần công ty lắm."
+      },
+      {
+       "trung": "去银行办信用卡，___带什么？",
+       "pinyin": [
+        "qù",
+        "yín",
+        "háng",
+        "bàn",
+        "xìn",
+        "yòng",
+        "kǎ",
+        "",
+        "",
+        "",
+        "",
+        "dài",
+        "shén",
+        "me",
+        ""
+       ],
+       "dapAn": "需要",
+       "viet": "Ra ngân hàng làm thẻ tín dụng thì cần mang theo gì?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Chọn câu trả lời thích hợp (A–E)",
+   "chung": [
+    {
+     "trung": "挺好的，离地铁站也不远。",
+     "pinyin": [
+      "tǐng",
+      "hǎo",
+      "de",
+      "",
+      "lí",
+      "dì",
+      "tiě",
+      "zhàn",
+      "yě",
+      "bù",
+      "yuǎn",
+      ""
+     ],
+     "ghiChuBienDieu": "挺 đọc thành thanh 2 khi đứng trước thanh 3 (好)."
+    },
+    {
+     "trung": "不出去了，我累坏了，想早点儿睡觉。",
+     "pinyin": [
+      "bù",
+      "chū",
+      "qù",
+      "le",
+      "",
+      "wǒ",
+      "lèi",
+      "huài",
+      "le",
+      "",
+      "xiǎng",
+      "zǎo",
+      "diǎnr",
+      "",
+      "shuì",
+      "jiào",
+      ""
+     ],
+     "ghiChuBienDieu": "想早点: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu."
+    },
+    {
+     "trung": "灯坏了，明天我找人来看看。",
+     "pinyin": [
+      "dēng",
+      "huài",
+      "le",
+      "",
+      "míng",
+      "tiān",
+      "wǒ",
+      "zhǎo",
+      "rén",
+      "lái",
+      "kàn",
+      "kan",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (找)."
+    },
+    {
+     "trung": "不远，走路十分钟就到了。",
+     "pinyin": [
+      "bù",
+      "yuǎn",
+      "",
+      "zǒu",
+      "lù",
+      "shí",
+      "fēn",
+      "zhōng",
+      "jiù",
+      "dào",
+      "le",
+      ""
+     ]
+    },
+    {
+     "trung": "听说下个星期才能搬。",
+     "pinyin": [
+      "tīng",
+      "shuō",
+      "xià",
+      "ge",
+      "xīng",
+      "qī",
+      "cái",
+      "néng",
+      "bān",
+      ""
+     ]
+    }
+   ],
+   "cau": [
+    {
+     "hoi": {
+      "trung": "你们的新小区怎么样？",
+      "pinyin": [
+       "nǐ",
+       "men",
+       "de",
+       "xīn",
+       "xiǎo",
+       "qū",
+       "zěn",
+       "me",
+       "yàng",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "A",
+     "viet": "Khu dân cư mới của các bạn thế nào? — Khá tốt, cách ga tàu điện ngầm cũng không xa."
+    },
+    {
+     "hoi": {
+      "trung": "银行离你家远吗？",
+      "pinyin": [
+       "yín",
+       "háng",
+       "lí",
+       "nǐ",
+       "jiā",
+       "yuǎn",
+       "ma",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "D",
+     "viet": "Ngân hàng có xa nhà bạn không? — Không xa, đi bộ mười phút là tới."
+    },
+    {
+     "hoi": {
+      "trung": "你们什么时候搬家？",
+      "pinyin": [
+       "nǐ",
+       "men",
+       "shén",
+       "me",
+       "shí",
+       "hou",
+       "bān",
+       "jiā",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "E",
+     "viet": "Khi nào các bạn chuyển nhà? — Nghe nói tuần sau mới chuyển được."
+    },
+    {
+     "hoi": {
+      "trung": "卫生间怎么这么黑？",
+      "pinyin": [
+       "wèi",
+       "shēng",
+       "jiān",
+       "zěn",
+       "me",
+       "zhè",
+       "me",
+       "hēi",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "C",
+     "viet": "Sao nhà vệ sinh tối thế? — Đèn hỏng rồi, mai tôi gọi người đến xem."
+    },
+    {
+     "hoi": {
+      "trung": "晚上你还出去吗？",
+      "pinyin": [
+       "wǎn",
+       "shang",
+       "nǐ",
+       "hái",
+       "chū",
+       "qù",
+       "ma",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "B",
+     "viet": "Tối nay bạn còn ra ngoài không? — Không đi nữa, tôi mệt rã rời, muốn ngủ sớm."
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc đoạn văn, chọn đáp án đúng",
+   "cau": [
+    {
+     "hoi": {
+      "trung": "我家住在六层，每天上下楼很累。我们想明年换一个有花园的房子。★他们想换什么样的房子？",
+      "pinyin": [
+       "wǒ",
+       "jiā",
+       "zhù",
+       "zài",
+       "liù",
+       "céng",
+       "",
+       "měi",
+       "tiān",
+       "shàng",
+       "xià",
+       "lóu",
+       "hěn",
+       "lèi",
+       "",
+       "wǒ",
+       "men",
+       "xiǎng",
+       "míng",
+       "nián",
+       "huàn",
+       "yī",
+       "ge",
+       "yǒu",
+       "huā",
+       "yuán",
+       "de",
+       "fáng",
+       "zi",
+       "",
+       "",
+       "tā",
+       "men",
+       "xiǎng",
+       "huàn",
+       "shén",
+       "me",
+       "yàng",
+       "de",
+       "fáng",
+       "zi",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "有花园的",
+       "pinyin": [
+        "yǒu",
+        "huā",
+        "yuán",
+        "de"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "在六层的",
+       "pinyin": [
+        "zài",
+        "liù",
+        "céng",
+        "de"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "离学校近的",
+       "pinyin": [
+        "lí",
+        "xué",
+        "xiào",
+        "jìn",
+        "de"
+       ]
+      }
+     ],
+     "dapAn": "A",
+     "viet": "Nhà tôi ở tầng sáu, ngày nào lên xuống cầu thang cũng mệt. Sang năm chúng tôi muốn đổi sang một căn nhà có vườn. ★ Họ muốn đổi sang căn nhà như thế nào? (Có vườn)"
+    },
+    {
+     "hoi": {
+      "trung": "小王昨天晚上十二点才睡觉，今天早上九点才起床，上班晚了。★小王今天怎么了？",
+      "pinyin": [
+       "Xiǎo",
+       "Wáng",
+       "zuó",
+       "tiān",
+       "wǎn",
+       "shang",
+       "shí",
+       "èr",
+       "diǎn",
+       "cái",
+       "shuì",
+       "jiào",
+       "",
+       "jīn",
+       "tiān",
+       "zǎo",
+       "shang",
+       "jiǔ",
+       "diǎn",
+       "cái",
+       "qǐ",
+       "chuáng",
+       "",
+       "shàng",
+       "bān",
+       "wǎn",
+       "le",
+       "",
+       "",
+       "Xiǎo",
+       "Wáng",
+       "jīn",
+       "tiān",
+       "zěn",
+       "me",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "九 đọc thành thanh 2 khi đứng trước thanh 3 (点)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "没去上班",
+       "pinyin": [
+        "méi",
+        "qù",
+        "shàng",
+        "bān"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "上班晚了",
+       "pinyin": [
+        "shàng",
+        "bān",
+        "wǎn",
+        "le"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "起床很早",
+       "pinyin": [
+        "qǐ",
+        "chuáng",
+        "hěn",
+        "zǎo"
+       ],
+       "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (早)."
+      }
+     ],
+     "dapAn": "B",
+     "viet": "Tối qua mười hai giờ Tiểu Vương mới ngủ, sáng nay chín giờ mới dậy, đi làm muộn. ★ Hôm nay Tiểu Vương bị sao? (Đi làm muộn)"
+    },
+    {
+     "hoi": {
+      "trung": "这家银行的服务挺好的，办一张信用卡只需要二十分钟。★在这家银行办信用卡怎么样？",
+      "pinyin": [
+       "zhè",
+       "jiā",
+       "yín",
+       "háng",
+       "de",
+       "fú",
+       "wù",
+       "tǐng",
+       "hǎo",
+       "de",
+       "",
+       "bàn",
+       "yī",
+       "zhāng",
+       "xìn",
+       "yòng",
+       "kǎ",
+       "zhǐ",
+       "xū",
+       "yào",
+       "èr",
+       "shí",
+       "fēn",
+       "zhōng",
+       "",
+       "",
+       "zài",
+       "zhè",
+       "jiā",
+       "yín",
+       "háng",
+       "bàn",
+       "xìn",
+       "yòng",
+       "kǎ",
+       "zěn",
+       "me",
+       "yàng",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (张). 挺 đọc thành thanh 2 khi đứng trước thanh 3 (好). 卡 đọc thành thanh 2 khi đứng trước thanh 3 (只). 卡 đọc thành thanh 2 khi đứng trước thanh 3 (怎)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "很慢",
+       "pinyin": [
+        "hěn",
+        "màn"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "不能办",
+       "pinyin": [
+        "bù",
+        "néng",
+        "bàn"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "很快",
+       "pinyin": [
+        "hěn",
+        "kuài"
+       ]
+      }
+     ],
+     "dapAn": "C",
+     "viet": "Ngân hàng này phục vụ khá tốt, làm một thẻ tín dụng chỉ cần hai mươi phút. ★ Làm thẻ tín dụng ở ngân hàng này thế nào? (Rất nhanh)"
+    },
+    {
+     "hoi": {
+      "trung": "搬家公司说，冰箱、洗衣机和空调他们都能搬，可是需要多花两百块钱。★下面哪个是对的？",
+      "pinyin": [
+       "bān",
+       "jiā",
+       "gōng",
+       "sī",
+       "shuō",
+       "",
+       "bīng",
+       "xiāng",
+       "",
+       "xǐ",
+       "yī",
+       "jī",
+       "hé",
+       "kōng",
+       "tiáo",
+       "tā",
+       "men",
+       "dōu",
+       "néng",
+       "bān",
+       "",
+       "kě",
+       "shì",
+       "xū",
+       "yào",
+       "duō",
+       "huā",
+       "liǎng",
+       "bǎi",
+       "kuài",
+       "qián",
+       "",
+       "",
+       "xià",
+       "miàn",
+       "nǎ",
+       "ge",
+       "shì",
+       "duì",
+       "de",
+       ""
+      ],
+      "ghiChuBienDieu": "两 đọc thành thanh 2 khi đứng trước thanh 3 (百)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "搬冰箱要多花钱",
+       "pinyin": [
+        "bān",
+        "bīng",
+        "xiāng",
+        "yào",
+        "duō",
+        "huā",
+        "qián"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "搬家公司不搬空调",
+       "pinyin": [
+        "bān",
+        "jiā",
+        "gōng",
+        "sī",
+        "bù",
+        "bān",
+        "kōng",
+        "tiáo"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "搬家不需要花钱",
+       "pinyin": [
+        "bān",
+        "jiā",
+        "bù",
+        "xū",
+        "yào",
+        "huā",
+        "qián"
+       ]
+      }
+     ],
+     "dapAn": "A",
+     "viet": "Công ty chuyển nhà nói tủ lạnh, máy giặt và điều hoà họ đều chuyển được, nhưng phải trả thêm hai trăm tệ. ★ Câu nào dưới đây đúng? (Chuyển tủ lạnh phải trả thêm tiền)"
+    },
+    {
+     "hoi": {
+      "trung": "刘明今天在医院忙了一天，回家以后又打扫了卫生间，现在他累坏了。★刘明现在怎么样？",
+      "pinyin": [
+       "Liú",
+       "Míng",
+       "jīn",
+       "tiān",
+       "zài",
+       "yī",
+       "yuàn",
+       "máng",
+       "le",
+       "yī",
+       "tiān",
+       "",
+       "huí",
+       "jiā",
+       "yǐ",
+       "hòu",
+       "yòu",
+       "dǎ",
+       "sǎo",
+       "le",
+       "wèi",
+       "shēng",
+       "jiān",
+       "",
+       "xiàn",
+       "zài",
+       "tā",
+       "lèi",
+       "huài",
+       "le",
+       "",
+       "",
+       "Liú",
+       "Míng",
+       "xiàn",
+       "zài",
+       "zěn",
+       "me",
+       "yàng",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (天). 打 đọc thành thanh 2 khi đứng trước thanh 3 (扫)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "很饿",
+       "pinyin": [
+        "hěn",
+        "è"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "很累",
+       "pinyin": [
+        "hěn",
+        "lèi"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "在医院",
+       "pinyin": [
+        "zài",
+        "yī",
+        "yuàn"
+       ]
+      }
+     ],
+     "dapAn": "B",
+     "viet": "Hôm nay Lưu Minh bận cả ngày ở bệnh viện, về nhà lại dọn nhà vệ sinh, bây giờ anh ấy mệt rã rời. ★ Bây giờ Lưu Minh thế nào? (Rất mệt)"
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    {
+     "hoi": {
+      "trung": "王一雪为什么想换房子？",
+      "pinyin": [
+       "Wáng",
+       "Yī",
+       "xuě",
+       "wèi",
+       "shén",
+       "me",
+       "xiǎng",
+       "huàn",
+       "fáng",
+       "zi",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "因为小雪的初中离家太远，每天要坐一个多小时的车。",
+      "pinyin": [
+       "yīn",
+       "wèi",
+       "Xiǎo",
+       "xuě",
+       "de",
+       "chū",
+       "zhōng",
+       "lí",
+       "jiā",
+       "tài",
+       "yuǎn",
+       "",
+       "měi",
+       "tiān",
+       "yào",
+       "zuò",
+       "yī",
+       "ge",
+       "duō",
+       "xiǎo",
+       "shí",
+       "de",
+       "chē",
+       ""
+      ],
+      "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (雪).",
+      "viet": "Vì trường cấp hai của Tiểu Tuyết xa nhà quá, ngày nào cũng phải ngồi xe hơn một tiếng."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "王一雪觉得一层的房子怎么样？",
+      "pinyin": [
+       "Wáng",
+       "Yī",
+       "xuě",
+       "jué",
+       "de",
+       "yī",
+       "céng",
+       "de",
+       "fáng",
+       "zi",
+       "zěn",
+       "me",
+       "yàng",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (层)."
+     },
+     "mau": {
+      "trung": "她不太喜欢住一层，觉得有点儿黑。",
+      "pinyin": [
+       "tā",
+       "bù",
+       "tài",
+       "xǐ",
+       "huan",
+       "zhù",
+       "yī",
+       "céng",
+       "",
+       "jué",
+       "de",
+       "yǒu",
+       "diǎnr",
+       "",
+       "hēi",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (太). 一 đọc thành yì vì đứng trước thanh 2 (层). 有 đọc thành thanh 2 khi đứng trước thanh 3 (点).",
+      "viet": "Chị ấy không thích ở tầng một lắm, thấy hơi tối."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "刘明为什么要去楼下买水？",
+      "pinyin": [
+       "Liú",
+       "Míng",
+       "wèi",
+       "shén",
+       "me",
+       "yào",
+       "qù",
+       "lóu",
+       "xià",
+       "mǎi",
+       "shuǐ",
+       ""
+      ],
+      "ghiChuBienDieu": "买 đọc thành thanh 2 khi đứng trước thanh 3 (水)."
+     },
+     "mau": {
+      "trung": "因为他渴坏了，可是冰箱还不能用。",
+      "pinyin": [
+       "yīn",
+       "wèi",
+       "tā",
+       "kě",
+       "huài",
+       "le",
+       "",
+       "kě",
+       "shì",
+       "bīng",
+       "xiāng",
+       "hái",
+       "bù",
+       "néng",
+       "yòng",
+       ""
+      ],
+      "viet": "Vì anh ấy khát khô cổ, mà tủ lạnh vẫn chưa dùng được."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "在小区旁边的银行办信用卡要多长时间？",
+      "pinyin": [
+       "zài",
+       "xiǎo",
+       "qū",
+       "páng",
+       "biān",
+       "de",
+       "yín",
+       "háng",
+       "bàn",
+       "xìn",
+       "yòng",
+       "kǎ",
+       "yào",
+       "duō",
+       "cháng",
+       "shí",
+       "jiān",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "二十分钟就能办好。",
+      "pinyin": [
+       "èr",
+       "shí",
+       "fēn",
+       "zhōng",
+       "jiù",
+       "néng",
+       "bàn",
+       "hǎo",
+       ""
+      ],
+      "viet": "Hai mươi phút là làm xong."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "他们搬家那天搬了多长时间？",
+      "pinyin": [
+       "tā",
+       "men",
+       "bān",
+       "jiā",
+       "nà",
+       "tiān",
+       "bān",
+       "le",
+       "duō",
+       "cháng",
+       "shí",
+       "jiān",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "他们早上七点就开始搬，晚上九点才搬完。",
+      "pinyin": [
+       "tā",
+       "men",
+       "zǎo",
+       "shang",
+       "qī",
+       "diǎn",
+       "jiù",
+       "kāi",
+       "shǐ",
+       "bān",
+       "",
+       "wǎn",
+       "shang",
+       "jiǔ",
+       "diǎn",
+       "cái",
+       "bān",
+       "wán",
+       ""
+      ],
+      "ghiChuBienDieu": "九 đọc thành thanh 2 khi đứng trước thanh 3 (点).",
+      "viet": "Mới bảy giờ sáng họ đã bắt đầu chuyển, đến chín giờ tối mới xong."
+     }
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ cho sẵn đặt câu",
+   "cau": [
+    {
+     "hoi": {
+      "trung": "用“挺……的”说一说你住的地方。",
+      "pinyin": [
+       "yòng",
+       "",
+       "tǐng",
+       "",
+       "",
+       "de",
+       "",
+       "shuō",
+       "yī",
+       "shuō",
+       "nǐ",
+       "zhù",
+       "de",
+       "dì",
+       "fang",
+       ""
+      ],
+      "ghiChuBienDieu": "一 trong 说一说 đọc nhẹ (thanh nhẹ)."
+     },
+     "mau": {
+      "trung": "我住的小区挺安静的。",
+      "pinyin": [
+       "wǒ",
+       "zhù",
+       "de",
+       "xiǎo",
+       "qū",
+       "tǐng",
+       "ān",
+       "jìng",
+       "de",
+       ""
+      ],
+      "viet": "Khu tôi ở khá yên tĩnh."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "用“……坏了”说一说你今天怎么样。",
+      "pinyin": [
+       "yòng",
+       "",
+       "",
+       "",
+       "huài",
+       "le",
+       "",
+       "shuō",
+       "yī",
+       "shuō",
+       "nǐ",
+       "jīn",
+       "tiān",
+       "zěn",
+       "me",
+       "yàng",
+       ""
+      ],
+      "ghiChuBienDieu": "一 trong 说一说 đọc nhẹ (thanh nhẹ)."
+     },
+     "mau": {
+      "trung": "今天工作太多，我忙坏了。",
+      "pinyin": [
+       "jīn",
+       "tiān",
+       "gōng",
+       "zuò",
+       "tài",
+       "duō",
+       "",
+       "wǒ",
+       "máng",
+       "huài",
+       "le",
+       ""
+      ],
+      "viet": "Hôm nay việc nhiều quá, tôi bận tối mắt."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "用“就”说一说你今天几点起床。",
+      "pinyin": [
+       "yòng",
+       "",
+       "jiù",
+       "",
+       "shuō",
+       "yī",
+       "shuō",
+       "nǐ",
+       "jīn",
+       "tiān",
+       "jǐ",
+       "diǎn",
+       "qǐ",
+       "chuáng",
+       ""
+      ],
+      "ghiChuBienDieu": "一 trong 说一说 đọc nhẹ (thanh nhẹ). 几点起: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu."
+     },
+     "mau": {
+      "trung": "我今天早上五点半就起床了。",
+      "pinyin": [
+       "wǒ",
+       "jīn",
+       "tiān",
+       "zǎo",
+       "shang",
+       "wǔ",
+       "diǎn",
+       "bàn",
+       "jiù",
+       "qǐ",
+       "chuáng",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "五 đọc thành thanh 2 khi đứng trước thanh 3 (点).",
+      "viet": "Sáng nay mới năm rưỡi tôi đã dậy rồi."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "用“才”说一说你昨天几点睡觉。",
+      "pinyin": [
+       "yòng",
+       "",
+       "cái",
+       "",
+       "shuō",
+       "yī",
+       "shuō",
+       "nǐ",
+       "zuó",
+       "tiān",
+       "jǐ",
+       "diǎn",
+       "shuì",
+       "jiào",
+       ""
+      ],
+      "ghiChuBienDieu": "一 trong 说一说 đọc nhẹ (thanh nhẹ). 几 đọc thành thanh 2 khi đứng trước thanh 3 (点)."
+     },
+     "mau": {
+      "trung": "昨天作业太多，我十二点才睡觉。",
+      "pinyin": [
+       "zuó",
+       "tiān",
+       "zuò",
+       "yè",
+       "tài",
+       "duō",
+       "",
+       "wǒ",
+       "shí",
+       "èr",
+       "diǎn",
+       "cái",
+       "shuì",
+       "jiào",
+       ""
+      ],
+      "viet": "Hôm qua bài tập nhiều quá, mười hai giờ tôi mới đi ngủ."
+     }
+    }
+   ]
+  }
+ ],
+ "vanDung": {
+  "tieuDe": "Đóng vai: kể cho bạn nghe về nhà mới",
+  "viDu": [
+   {
+    "trung": "听说你搬家了？新家怎么样？",
+    "pinyin": [
+     "tīng",
+     "shuō",
+     "nǐ",
+     "bān",
+     "jiā",
+     "le",
+     "",
+     "xīn",
+     "jiā",
+     "zěn",
+     "me",
+     "yàng",
+     ""
+    ],
+    "nguoi": "A",
+    "viet": "Nghe nói bạn chuyển nhà rồi à? Nhà mới thế nào?"
+   },
+   {
+    "trung": "挺好的，小区环境不错，还有一个大花园。",
+    "pinyin": [
+     "tǐng",
+     "hǎo",
+     "de",
+     "",
+     "xiǎo",
+     "qū",
+     "huán",
+     "jìng",
+     "bù",
+     "cuò",
+     "",
+     "hái",
+     "yǒu",
+     "yī",
+     "ge",
+     "dà",
+     "huā",
+     "yuán",
+     ""
+    ],
+    "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (错). 挺 đọc thành thanh 2 khi đứng trước thanh 3 (好).",
+    "nguoi": "B",
+    "viet": "Khá tốt, khu dân cư đẹp, còn có một khu vườn lớn."
+   },
+   {
+    "trung": "离你公司远不远？",
+    "pinyin": [
+     "lí",
+     "nǐ",
+     "gōng",
+     "sī",
+     "yuǎn",
+     "bù",
+     "yuǎn",
+     ""
+    ],
+    "ghiChuBienDieu": "不 trong 远不远 đọc nhẹ (thanh nhẹ).",
+    "nguoi": "A",
+    "viet": "Có xa công ty bạn không?"
+   },
+   {
+    "trung": "不远，坐地铁二十分钟就到了。",
+    "pinyin": [
+     "bù",
+     "yuǎn",
+     "",
+     "zuò",
+     "dì",
+     "tiě",
+     "èr",
+     "shí",
+     "fēn",
+     "zhōng",
+     "jiù",
+     "dào",
+     "le",
+     ""
+    ],
+    "nguoi": "B",
+    "viet": "Không xa, đi tàu điện ngầm hai mươi phút là tới."
+   },
+   {
+    "trung": "房子在几层？",
+    "pinyin": [
+     "fáng",
+     "zi",
+     "zài",
+     "jǐ",
+     "céng",
+     ""
+    ],
+    "nguoi": "A",
+    "viet": "Nhà ở tầng mấy?"
+   },
+   {
+    "trung": "在八层。房间不大，可是空调、冰箱、洗衣机都是新的。",
+    "pinyin": [
+     "zài",
+     "bā",
+     "céng",
+     "",
+     "fáng",
+     "jiān",
+     "bù",
+     "dà",
+     "",
+     "kě",
+     "shì",
+     "kōng",
+     "tiáo",
+     "",
+     "bīng",
+     "xiāng",
+     "",
+     "xǐ",
+     "yī",
+     "jī",
+     "dōu",
+     "shì",
+     "xīn",
+     "de",
+     ""
+    ],
+    "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (大).",
+    "nguoi": "B",
+    "viet": "Ở tầng tám. Phòng không rộng, nhưng điều hoà, tủ lạnh, máy giặt đều mới."
+   },
+   {
+    "trung": "搬家累不累？",
+    "pinyin": [
+     "bān",
+     "jiā",
+     "lèi",
+     "bù",
+     "lèi",
+     ""
+    ],
+    "ghiChuBienDieu": "不 trong 累不累 đọc nhẹ (thanh nhẹ).",
+    "nguoi": "A",
+    "viet": "Chuyển nhà có mệt không?"
+   },
+   {
+    "trung": "累坏了！我们搬了一天，晚上十点才搬完。",
+    "pinyin": [
+     "lèi",
+     "huài",
+     "le",
+     "",
+     "wǒ",
+     "men",
+     "bān",
+     "le",
+     "yī",
+     "tiān",
+     "",
+     "wǎn",
+     "shang",
+     "shí",
+     "diǎn",
+     "cái",
+     "bān",
+     "wán",
+     ""
+    ],
+    "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (天).",
+    "nguoi": "B",
+    "viet": "Mệt rã rời! Chúng mình chuyển cả ngày, mười giờ tối mới xong."
+   }
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": {
+   "trung": "中国城市的小区",
+   "viet": "Khu dân cư (小区) ở thành phố Trung Quốc"
+  },
+  "noiDung": "Ở các thành phố Trung Quốc, rất nhiều gia đình sống trong 小区: một khu gồm nhiều toà nhà ở, có tường bao và cổng ra vào. Khu thường có đơn vị quản lý (物业) lo vệ sinh, sửa chữa, và có bảo vệ (保安) trực ở cổng. Bên trong thường có cây xanh, lối đi bộ, chỗ cho người già tập thể dục và trẻ em vui chơi. Cách đếm tầng cũng cần chú ý: ở Trung Quốc, tầng sát mặt đất gọi luôn là 一层 (tầng một), không có cách gọi riêng như \"tầng trệt\" ở miền Nam Việt Nam.",
+  "cau": [
+   {
+    "trung": "小区",
+    "pinyin": [
+     "xiǎo",
+     "qū"
+    ]
+   },
+   {
+    "trung": "物业",
+    "pinyin": [
+     "wù",
+     "yè"
+    ]
+   },
+   {
+    "trung": "保安",
+    "pinyin": [
+     "bǎo",
+     "ān"
+    ]
+   }
+  ]
+ },
+ "chuHanSach": {
+  "hinhGan": [
+   {
+    "chu": [
+     {
+      "trung": "坏",
+      "pinyin": [
+       "huài"
+      ],
+      "viet": "hỏng, xấu"
+     },
+     {
+      "trung": "环",
+      "pinyin": [
+       "huán"
+      ],
+      "viet": "vòng; xung quanh"
+     }
+    ],
+    "phanBiet": "Hai chữ có chung phần bên phải là 不. 坏 có bộ 土 (đất) bên trái; 环 có bộ 王 bên trái (bộ Ngọc 玉 khi đứng bên trái viết thành 王, không có dấu chấm). Mẹo nhớ: vòng (环) làm bằng ngọc nên có 王; còn 坏 là chữ có 土.",
+    "viDu": [
+     {
+      "trung": "冰箱坏了。",
+      "pinyin": [
+       "bīng",
+       "xiāng",
+       "huài",
+       "le",
+       ""
+      ],
+      "viet": "Tủ lạnh hỏng rồi."
+     },
+     {
+      "trung": "我累坏了。",
+      "pinyin": [
+       "wǒ",
+       "lèi",
+       "huài",
+       "le",
+       ""
+      ],
+      "viet": "Tôi mệt rã rời."
+     },
+     {
+      "trung": "这里的环境挺好的。",
+      "pinyin": [
+       "zhè",
+       "lǐ",
+       "de",
+       "huán",
+       "jìng",
+       "tǐng",
+       "hǎo",
+       "de",
+       ""
+      ],
+      "ghiChuBienDieu": "挺 đọc thành thanh 2 khi đứng trước thanh 3 (好).",
+      "viet": "Khung cảnh ở đây khá tốt."
+     }
+    ]
+   }
+  ],
+  "daAm": [
+   {
+    "chu": "行",
+    "am": [
+     {
+      "pinyin": "xíng",
+      "viet": "đi; được, ổn",
+      "viDu": {
+       "trung": "行李",
+       "pinyin": [
+        "xíng",
+        "li"
+       ],
+       "viet": "hành lý"
+      }
+     },
+     {
+      "pinyin": "háng",
+      "viet": "hàng, ngân hàng (nơi kinh doanh)",
+      "viDu": {
+       "trung": "银行",
+       "pinyin": [
+        "yín",
+        "háng"
+       ],
+       "viet": "ngân hàng"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "cumTu": [
+  {
+   "trung": "小区环境",
+   "pinyin": [
+    "xiǎo",
+    "qū",
+    "huán",
+    "jìng"
+   ],
+   "viet": "môi trường khu dân cư"
+  },
+  {
+   "trung": "6号楼",
+   "pinyin": [
+    "liù",
+    "hào",
+    "lóu"
+   ],
+   "viet": "toà nhà số 6"
+  },
+  {
+   "trung": "二层203房间",
+   "pinyin": [
+    "èr",
+    "céng",
+    "èrlíngsān",
+    "",
+    "",
+    "fáng",
+    "jiān"
+   ],
+   "viet": "phòng 203 tầng hai"
+  },
+  {
+   "trung": "小花园",
+   "pinyin": [
+    "xiǎo",
+    "huā",
+    "yuán"
+   ],
+   "viet": "khu vườn nhỏ"
+  },
+  {
+   "trung": "开灯",
+   "pinyin": [
+    "kāi",
+    "dēng"
+   ],
+   "viet": "bật đèn"
+  },
+  {
+   "trung": "关灯",
+   "pinyin": [
+    "guān",
+    "dēng"
+   ],
+   "viet": "tắt đèn"
+  },
+  {
+   "trung": "打开空调",
+   "pinyin": [
+    "dǎ",
+    "kāi",
+    "kōng",
+    "tiáo"
+   ],
+   "viet": "bật điều hoà"
+  },
+  {
+   "trung": "关上空调",
+   "pinyin": [
+    "guān",
+    "shang",
+    "kōng",
+    "tiáo"
+   ],
+   "viet": "tắt điều hoà"
+  },
+  {
+   "trung": "搬东西",
+   "pinyin": [
+    "bān",
+    "dōng",
+    "xi"
+   ],
+   "viet": "chuyển đồ, khiêng đồ"
+  },
+  {
+   "trung": "扫一下",
+   "pinyin": [
+    "sǎo",
+    "yī",
+    "xià"
+   ],
+   "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (下).",
+   "viet": "quét một chút"
+  },
+  {
+   "trung": "办银行卡",
+   "pinyin": [
+    "bàn",
+    "yín",
+    "háng",
+    "kǎ"
+   ],
+   "viet": "làm thẻ ngân hàng"
+  },
+  {
+   "trung": "还信用卡",
+   "pinyin": [
+    "huán",
+    "xìn",
+    "yòng",
+    "kǎ"
+   ],
+   "viet": "trả nợ thẻ tín dụng"
+  }
+ ],
+ "tuBoSung2025": [
+  {
+   "trung": "东",
+   "pinyin": [
+    "dōng"
+   ],
+   "idTuVung": "tu-0597",
+   "capHsk": 3,
+   "viet": "phía đông"
+  },
+  {
+   "trung": "瓶子",
+   "pinyin": [
+    "píng",
+    "zi"
+   ],
+   "idTuVung": "tu-0796",
+   "capHsk": 3,
+   "viet": "cái chai, cái bình"
+  },
+  {
+   "trung": "铅笔",
+   "pinyin": [
+    "qiān",
+    "bǐ"
+   ],
+   "idTuVung": "tu-0799",
+   "capHsk": 3,
+   "viet": "bút chì"
+  },
+  {
+   "trung": "汽车",
+   "pinyin": [
+    "qì",
+    "chē"
+   ],
+   "idTuVung": "tu-0802",
+   "capHsk": 3,
+   "viet": "ô tô, xe hơi"
+  },
+  {
+   "trung": "扫",
+   "pinyin": [
+    "sǎo"
+   ],
+   "idTuVung": "tu-0821",
+   "capHsk": 3,
+   "viet": "quét"
+  },
+  {
+   "trung": "信",
+   "pinyin": [
+    "xìn"
+   ],
+   "idTuVung": "tu-0899",
+   "capHsk": 3,
+   "viet": "tin; thư"
+  },
+  {
+   "trung": "牙刷",
+   "pinyin": [
+    "yá",
+    "shuā"
+   ],
+   "idTuVung": "tu-0920",
+   "capHsk": 3,
+   "viet": "bàn chải đánh răng"
+  },
+  {
+   "trung": "银行卡",
+   "pinyin": [
+    "yín",
+    "háng",
+    "kǎ"
+   ],
+   "idTuVung": "tu-0931",
+   "capHsk": 3,
+   "viet": "thẻ ngân hàng"
+  }
+ ],
+ "canKiemTra": [
+  "Bản dịch tiếng Việt, giải thích ngữ pháp, đáp án mẫu là bản nháp của Claude, chưa có người duyệt.",
+  "Pinyin chép tay từ sách (đã đối chiếu tự động với từ điển); ghi chú biến điệu do máy sinh theo quy tắc.",
+  "Nghĩa Việt của từ mới là nghĩa theo ngữ cảnh bài (sách in nghĩa tiếng Anh); sách theo đại cương HSK mới."
+ ],
+ "chuHanBai": [
+  {
+   "chu": "初",
+   "tu": {
+    "trung": "初中",
+    "pinyin": [
+     "chū",
+     "zhōng"
+    ],
+    "viet": "trường cấp hai (trung học cơ sở)"
+   }
+  },
+  {
+   "chu": "咱",
+   "tu": {
+    "trung": "咱们",
+    "pinyin": [
+     "zán",
+     "men"
+    ],
+    "viet": "chúng ta, mình (gồm cả người nghe)"
+   }
+  },
+  {
+   "chu": "换",
+   "tu": {
+    "trung": "换",
+    "pinyin": [
+     "huàn"
+    ],
+    "viet": "đổi, thay"
+   }
+  },
+  {
+   "chu": "区",
+   "tu": {
+    "trung": "小区",
+    "pinyin": [
+     "xiǎo",
+     "qū"
+    ],
+    "viet": "khu dân cư, khu chung cư"
+   }
+  },
+  {
+   "chu": "环",
+   "tu": {
+    "trung": "环境",
+    "pinyin": [
+     "huán",
+     "jìng"
+    ],
+    "viet": "môi trường, khung cảnh xung quanh"
+   }
+  },
+  {
+   "chu": "境",
+   "tu": {
+    "trung": "环境",
+    "pinyin": [
+     "huán",
+     "jìng"
+    ],
+    "viet": "môi trường, khung cảnh xung quanh"
+   }
+  },
+  {
+   "chu": "挺",
+   "tu": {
+    "trung": "挺",
+    "pinyin": [
+     "tǐng"
+    ],
+    "viet": "khá, rất (khẩu ngữ)"
+   }
+  },
+  {
+   "chu": "空",
+   "tu": {
+    "trung": "空调",
+    "pinyin": [
+     "kōng",
+     "tiáo"
+    ],
+    "viet": "điều hoà"
+   }
+  },
+  {
+   "chu": "调",
+   "tu": {
+    "trung": "空调",
+    "pinyin": [
+     "kōng",
+     "tiáo"
+    ],
+    "viet": "điều hoà"
+   }
+  },
+  {
+   "chu": "层",
+   "tu": {
+    "trung": "层",
+    "pinyin": [
+     "céng"
+    ],
+    "viet": "tầng"
+   }
+  },
+  {
+   "chu": "园",
+   "tu": {
+    "trung": "花园",
+    "pinyin": [
+     "huā",
+     "yuán"
+    ],
+    "viet": "vườn hoa, khu vườn"
+   }
+  },
+  {
+   "chu": "灯",
+   "tu": {
+    "trung": "灯",
+    "pinyin": [
+     "dēng"
+    ],
+    "viet": "đèn"
+   }
+  },
+  {
+   "chu": "卫",
+   "tu": {
+    "trung": "卫生间",
+    "pinyin": [
+     "wèi",
+     "shēng",
+     "jiān"
+    ],
+    "viet": "nhà vệ sinh, phòng tắm"
+   }
+  },
+  {
+   "chu": "扫",
+   "tu": {
+    "trung": "打扫",
+    "pinyin": [
+     "dǎ",
+     "sǎo"
+    ],
+    "viet": "quét dọn, dọn dẹp"
+   }
+  },
+  {
+   "chu": "搬",
+   "tu": {
+    "trung": "搬家",
+    "pinyin": [
+     "bān",
+     "jiā"
+    ],
+    "viet": "chuyển nhà"
+   }
+  },
+  {
+   "chu": "办",
+   "tu": {
+    "trung": "办",
+    "pinyin": [
+     "bàn"
+    ],
+    "viet": "làm (thủ tục), làm (thẻ, giấy tờ)"
+   }
+  },
+  {
+   "chu": "信",
+   "tu": {
+    "trung": "信用卡",
+    "pinyin": [
+     "xìn",
+     "yòng",
+     "kǎ"
+    ],
+    "viet": "thẻ tín dụng"
+   }
+  },
+  {
+   "chu": "卡",
+   "tu": {
+    "trung": "信用卡",
+    "pinyin": [
+     "xìn",
+     "yòng",
+     "kǎ"
+    ],
+    "viet": "thẻ tín dụng"
+   }
+  },
+  {
+   "chu": "银",
+   "tu": {
+    "trung": "银行",
+    "pinyin": [
+     "yín",
+     "háng"
+    ],
+    "viet": "ngân hàng"
+   }
+  },
+  {
+   "chu": "才",
+   "tu": {
+    "trung": "才",
+    "pinyin": [
+     "cái"
+    ],
+    "viet": "mới (muộn, chậm hơn dự tính)"
+   }
+  },
+  {
+   "chu": "纸",
+   "tu": {
+    "trung": "纸",
+    "pinyin": [
+     "zhǐ"
+    ],
+    "viet": "giấy"
+   }
+  },
+  {
+   "chu": "需",
+   "tu": {
+    "trung": "需要",
+    "pinyin": [
+     "xū",
+     "yào"
+    ],
+    "viet": "cần; nhu cầu"
+   }
+  },
+  {
+   "chu": "瓶",
+   "tu": {
+    "trung": "瓶子",
+    "pinyin": [
+     "píng",
+     "zi"
+    ],
+    "viet": "cái chai, cái bình"
+   }
+  },
+  {
+   "chu": "铅",
+   "tu": {
+    "trung": "铅笔",
+    "pinyin": [
+     "qiān",
+     "bǐ"
+    ],
+    "viet": "bút chì"
+   }
+  },
+  {
+   "chu": "汽",
+   "tu": {
+    "trung": "汽车",
+    "pinyin": [
+     "qì",
+     "chē"
+    ],
+    "viet": "ô tô, xe hơi"
+   }
+  },
+  {
+   "chu": "牙",
+   "tu": {
+    "trung": "牙刷",
+    "pinyin": [
+     "yá",
+     "shuā"
+    ],
+    "viet": "bàn chải đánh răng"
+   }
+  },
+  {
+   "chu": "刷",
+   "tu": {
+    "trung": "牙刷",
+    "pinyin": [
+     "yá",
+     "shuā"
+    ],
+    "viet": "bàn chải đánh răng"
+   }
+  }
+ ]
+}

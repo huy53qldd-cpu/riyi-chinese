@@ -1,0 +1,219 @@
+{
+ "_ghiChu": "Chép tay từ 新HSK教程2 (外研社 2026), bài 6, trang sách 46–54 (trang PDF 61–69); trang 55 là 学习小结 bài 4–6 (không chép). Khởi động 2 (4 ảnh cụm từ) không đưa vào. Pinyin thanh GỐC. Dịch Việt, đáp án mẫu, đáp án khởi động, văn hoá do Claude làm.",
+ "bai": 6,
+ "ten": ["小雪，生日快乐！", "Xiǎo xuě shēng rì kuài lè", "Tiểu Tuyết, chúc mừng sinh nhật!"],
+ "khoiDong": {
+  "tieuDe": "Chọn ảnh tương ứng với từ",
+  "trang": 61,
+  "anh": ["A", "B", "C", "D"],
+  "khung": {"A": [0.107, 0.586, 0.280, 0.701], "B": [0.295, 0.586, 0.469, 0.701], "C": [0.485, 0.586, 0.658, 0.701], "D": [0.675, 0.586, 0.849, 0.701]},
+  "tu": [["鱼", "yú", "C"], ["画笔", "huà bǐ", "B"], ["床", "chuáng", "D"], ["快乐", "kuài lè", "A"]]
+ },
+ "hoiThoai": [
+  {
+   "am": "06-1",
+   "boiCanh": ["在家里，刘明和王一雪在聊天儿。", "zài jiā li Liú Míng hé Wáng Yī xuě zài liáo tiānr _", "Ở nhà, Lưu Minh và Vương Nhất Tuyết đang trò chuyện."],
+   "cauHoi": [
+    ["王一雪和刘明要准备什么礼物？", "Wáng Yī xuě hé Liú Míng yào zhǔn bèi shén me lǐ wù", [["画", "huà"], ["衣服", "yī fu"], ["画笔", "huà bǐ"]], "C"],
+    ["王一雪什么时候去买礼物？", "Wáng Yī xuě shén me shí hou qù mǎi lǐ wù", [["明天早上", "míng tiān zǎo shang"], ["明天上午", "míng tiān shàng wǔ"], ["明天晚上", "míng tiān wǎn shang"]], "B"]
+   ],
+   "cau": [
+    ["王一雪", "明天就是女儿的生日了。", "míng tiān jiù shì nǚ ér de shēng rì le", "Mai là sinh nhật con gái rồi đấy."],
+    ["刘明", "你不说，我还真忘了。我们给她准备个什么礼物呢？", "nǐ bù shuō wǒ hái zhēn wàng le wǒ men gěi tā zhǔn bèi ge shén me lǐ wù ne", "Em không nói thì anh quên thật. Mình chuẩn bị quà gì cho con nhỉ?"],
+    ["王一雪", "她喜欢画画，你觉得画笔怎么样？", "tā xǐ huan huà huà nǐ jué de huà bǐ zěn me yàng", "Con thích vẽ, anh thấy tặng bút màu thế nào?"],
+    ["刘明", "就送画笔吧！", "jiù sòng huà bǐ ba", "Tặng bút màu đi!"],
+    ["王一雪", "那我明天上午就去买。", "nà wǒ míng tiān shàng wǔ jiù qù mǎi", "Vậy sáng mai em đi mua."],
+    ["刘明", "好的！我再给她买个大大的生日蛋糕。", "hǎo de wǒ zài gěi tā mǎi ge dà dà de shēng rì dàn gāo", "Được! Anh mua thêm cho con một cái bánh sinh nhật thật to."]
+   ],
+   "tuMoi": [
+    ["生日", "shēng rì", "danh từ", "sinh nhật"],
+    ["忘", "wàng", "động từ", "quên"],
+    ["画", "huà", "động từ / danh từ", "vẽ; bức tranh"],
+    ["画笔", "huà bǐ", "danh từ", "bút màu, bút vẽ"],
+    ["蛋糕", "dàn gāo", "danh từ", "bánh ngọt, bánh kem"]
+   ]
+  },
+  {
+   "am": "06-3",
+   "boiCanh": ["在客厅，刘明一家人在聊天儿。", "zài kè tīng Liú Míng yī jiā rén zài liáo tiānr _", "Ở phòng khách, cả nhà Lưu Minh đang trò chuyện."],
+   "cauHoi": [
+    ["刘小雪想画什么？", "Liú Xiǎo xuě xiǎng huà shén me", [["黑色的狗", "hēi sè de gǒu"], ["黑色的猫", "hēi sè de māo"], ["白色的衣服", "bái sè de yī fu"]], "A"],
+    ["刘小明想画什么？", "Liú Xiǎo míng xiǎng huà shén me", [["爸爸", "bà ba"], ["妈妈", "mā ma"], ["姐姐", "jiě jie"]], "C"]
+   ],
+   "cau": [
+    ["刘明", "小雪，生日快乐！", "Xiǎo xuě shēng rì kuài lè", "Tiểu Tuyết, chúc mừng sinh nhật con!"],
+    ["刘小明", "姐姐，生日快乐！", "jiě jie shēng rì kuài lè", "Chị ơi, chúc mừng sinh nhật!"],
+    ["王一雪", "小雪，这是爸爸、妈妈送你的礼物。", "Xiǎo xuě zhè shì bà ba mā ma sòng nǐ de lǐ wù", "Tiểu Tuyết, đây là quà bố mẹ tặng con."],
+    ["刘明", "你打开看看喜欢不喜欢。", "nǐ dǎ kāi kàn kan xǐ huan bu xǐ huan", "Con mở ra xem có thích không."],
+    ["刘小雪", "画笔！我很喜欢！", "huà bǐ wǒ hěn xǐ huan", "Bút màu! Con thích lắm!"],
+    ["王一雪", "那你想画点儿什么？", "nà nǐ xiǎng huà diǎnr _ shén me", "Thế con muốn vẽ gì nào?"],
+    ["刘小雪", "画我们的家！有爸爸、妈妈、弟弟，还有黑色的狗、白色的猫什么的。", "huà wǒ men de jiā yǒu bà ba mā ma dì di hái yǒu hēi sè de gǒu bái sè de māo shén me de", "Vẽ nhà mình! Có bố, mẹ, em trai, còn có con chó đen, con mèo trắng, vân vân."],
+    ["刘小明", "那我要画一个穿白色衣服的姐姐。", "nà wǒ yào huà yī ge chuān bái sè yī fu de jiě jie", "Vậy em sẽ vẽ chị mặc áo trắng."]
+   ],
+   "tuMoi": [
+    ["快乐", "kuài lè", "tính từ", "vui vẻ"],
+    ["打开", "dǎ kāi", "động từ", "mở ra"]
+   ],
+   "tenRieng": [
+    ["刘小明", "Liú Xiǎo míng", "Lưu Tiểu Minh (em trai của Tiểu Tuyết)"]
+   ]
+  },
+  {
+   "am": "06-5",
+   "boiCanh": ["在客厅，刘明一家人在给刘小雪过生日。", "zài kè tīng Liú Míng yī jiā rén zài gěi Liú Xiǎo xuě guò shēng rì", "Ở phòng khách, cả nhà Lưu Minh đang tổ chức sinh nhật cho Tiểu Tuyết."],
+   "cauHoi": [
+    ["今天的东西都是谁爱吃的？", "jīn tiān de dōng xi dōu shì shéi ài chī de", [["爸爸", "bà ba"], ["妈妈", "mā ma"], ["小雪", "Xiǎo xuě"]], "C"],
+    ["他们吃完饭要做什么？", "tā men chī wán fàn yào zuò shén me", [["休息", "xiū xi"], ["买蛋糕", "mǎi dàn gāo"], ["出去玩", "chū qù wán"]], "C"]
+   ],
+   "cau": [
+    ["刘明", "小雪，看看今天有什么好吃的。", "Xiǎo xuě kàn kan jīn tiān yǒu shén me hǎo chī de", "Tiểu Tuyết, xem hôm nay có món gì ngon nào."],
+    ["刘小雪", "长长的面条儿，大大的蛋糕。", "cháng cháng de miàn tiáor _ dà dà de dàn gāo", "Mì sợi dài thật dài, bánh kem to thật to. (Sinh nhật người Trung Quốc hay ăn mì, sợi mì dài tượng trưng cho sống lâu)"],
+    ["刘明", "你看，还有鱼啊肉啊什么的，都是你喜欢吃的。", "nǐ kàn hái yǒu yú a ròu a shén me de dōu shì nǐ xǐ huan chī de", "Con xem, còn có cá, thịt, đủ thứ, đều là món con thích ăn."],
+    ["刘小雪", "谢谢爸爸、妈妈！", "xiè xie bà ba mā ma", "Con cảm ơn bố mẹ!"],
+    ["王一雪", "快去叫弟弟过来吃饭吧，吃完饭我们还要出去玩呢。", "kuài qù jiào dì di guò lái chī fàn ba chī wán fàn wǒ men hái yào chū qù wán ne", "Mau đi gọi em qua ăn cơm, ăn xong cả nhà còn đi chơi nữa."],
+    ["刘小雪", "过生日真好啊！", "guò shēng rì zhēn hǎo a", "Sinh nhật thích thật!"],
+    ["王一雪", "是的，过生日就要吃好吃的，还要高高兴兴地玩。", "shì de guò shēng rì jiù yào chī hǎo chī de hái yào gāo gāo xìng xìng de wán", "Đúng thế, sinh nhật thì phải ăn món ngon, lại phải vui vẻ đi chơi."]
+   ],
+   "tuMoi": [
+    ["长", "cháng", "tính từ", "dài"],
+    ["鱼", "yú", "danh từ", "cá"],
+    ["肉", "ròu", "danh từ", "thịt"],
+    ["过", "guò", "động từ", "đón, trải qua (sinh nhật, ngày lễ)"],
+    ["地", "de", "trợ từ", "(nối trạng ngữ với động từ: một cách …)"]
+   ]
+  },
+  {
+   "am": "06-7",
+   "doanVan": true,
+   "dauDoan": [0],
+   "boiCanh": ["在房间，王一雪在写日记。", "zài fáng jiān Wáng Yī xuě zài xiě rì jì", "Trong phòng, Vương Nhất Tuyết đang viết nhật ký."],
+   "cauHoi": [
+    ["女儿学会做面条儿了。", "nǚ ér xué huì zuò miàn tiáor _ le", [["对", "duì"], ["错", "cuò"]], "B"],
+    ["王一雪今天高高兴兴地过了个生日。", "Wáng Yī xuě jīn tiān gāo gāo xìng xìng de guò le ge shēng rì", [["对", "duì"], ["错", "cuò"]], "B"],
+    ["今天他们一起做什么了？", "jīn tiān tā men yī qǐ zuò shén me le", [["看电影", "kàn diàn yǐng"], ["做蛋糕", "zuò dàn gāo"], ["出去吃饭", "chū qù chī fàn"]], "A"],
+    ["孩子们明天为什么要晚点儿起床？", "hái zi men míng tiān wèi shén me yào wǎn diǎnr _ qǐ chuáng", [["太累了", "tài lèi le"], ["不上学", "bù shàng xué"], ["过生日", "guò shēng rì"]], "B"]
+   ],
+   "cau": [
+    ["", "今天是女儿的生日。", "jīn tiān shì nǚ ér de shēng rì", "Hôm nay là sinh nhật con gái."],
+    ["", "我们买了蛋糕，做了面条儿，还做了鱼啊肉啊什么的。", "wǒ men mǎi le dàn gāo zuò le miàn tiáor _ hái zuò le yú a ròu a shén me de", "Chúng tôi mua bánh kem, nấu mì, còn nấu cá, thịt, đủ món."],
+    ["", "吃完晚饭，一家人去看了个电影。", "chī wán wǎn fàn yī jiā rén qù kàn le ge diàn yǐng", "Ăn tối xong, cả nhà đi xem phim."],
+    ["", "回家后，孩子们早早地就上床了。", "huí jiā hòu hái zi men zǎo zǎo de jiù shàng chuáng le", "Về nhà, bọn trẻ lên giường từ sớm."],
+    ["", "明天不上学，他们说要舒舒服服地睡一觉，让我们晚点儿叫他们起床。", "míng tiān bù shàng xué tā men shuō yào shū shū fú fú de shuì yī jiào ràng wǒ men wǎn diǎnr _ jiào tā men qǐ chuáng", "Mai không phải đi học, chúng bảo muốn ngủ một giấc thật thoải mái, dặn chúng tôi gọi dậy muộn một chút."],
+    ["", "这是很忙、很累，但很快乐的一天。", "zhè shì hěn máng hěn lèi dàn hěn kuài lè de yī tiān", "Đây là một ngày rất bận, rất mệt, nhưng rất vui."]
+   ],
+   "tuMoi": [
+    ["床", "chuáng", "danh từ", "giường"],
+    ["舒服", "shū fu", "tính từ", "dễ chịu, thoải mái"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["形容词重叠", "Lặp lại tính từ: AA, AABB"],
+   "mau": "Tính từ một âm tiết A → AA (大大的); hai âm tiết AB → AABB (高高兴兴)",
+   "giaiThich": "Lặp lại tính từ để nhấn mạnh mức độ hoặc để tỏ ý yêu thích, trìu mến. Tính từ một âm tiết lặp thành AA, hai âm tiết thường lặp thành AABB. Khi làm định ngữ hoặc vị ngữ thường kèm 的; khi đứng trước động từ thường kèm 地.",
+   "viDu": [
+    ["我再给她买个大大的生日蛋糕。", "wǒ zài gěi tā mǎi ge dà dà de shēng rì dàn gāo", "Anh mua thêm cho con một cái bánh sinh nhật thật to."],
+    ["这只猫小小的，真让人喜欢。", "zhè zhī māo xiǎo xiǎo de zhēn ràng rén xǐ huan", "Con mèo này nhỏ xíu, thật đáng yêu."],
+    ["一雪的女儿每天都漂漂亮亮的。", "Yī xuě de nǚ ér měi tiān dōu piào piào liàng liàng de", "Con gái chị Nhất Tuyết ngày nào cũng xinh xắn."]
+   ],
+   "luyen": [
+    ["A：今天买的苹果___。B：我吃了一个，也很好吃。", "jīn tiān mǎi de píng guǒ _ wǒ chī le yī ge yě hěn hǎo chī", "Táo to", "A：今天买的苹果大大的。B：我吃了一个，也很好吃。", "jīn tiān mǎi de píng guǒ dà dà de wǒ chī le yī ge yě hěn hǎo chī", "A: Táo mua hôm nay quả nào cũng to. B: Tôi ăn một quả rồi, cũng ngon lắm."],
+    ["A：这家饭店的饺子___，我一次能吃二十个。B：吃吧，我知道你爱吃饺子。", "zhè jiā fàn diàn de jiǎo zi _ wǒ yī cì néng chī èr shí ge chī ba wǒ zhī dào nǐ ài chī jiǎo zi", "Sủi cảo nhỏ", "A：这家饭店的饺子小小的，我一次能吃二十个。B：吃吧，我知道你爱吃饺子。", "zhè jiā fàn diàn de jiǎo zi xiǎo xiǎo de wǒ yī cì néng chī èr shí ge chī ba wǒ zhī dào nǐ ài chī jiǎo zi", "A: Sủi cảo quán này nhỏ xíu, tôi ăn một lần được hai mươi cái. B: Ăn đi, tôi biết bạn mê sủi cảo mà."],
+    ["A：这几天你在家___休息，别出去了。B：好的，我也觉得太累了。", "zhè jǐ tiān nǐ zài jiā _ xiū xi bié chū qù le hǎo de wǒ yě jué de tài lèi le", "Nghỉ ngơi cho tử tế", "A：这几天你在家好好休息，别出去了。B：好的，我也觉得太累了。", "zhè jǐ tiān nǐ zài jiā hǎo hǎo xiū xi bié chū qù le hǎo de wǒ yě jué de tài lèi le", "A: Mấy hôm nay bạn ở nhà nghỉ ngơi cho tốt, đừng ra ngoài. B: Được, tôi cũng thấy mệt quá rồi."]
+   ]
+  },
+  {
+   "ten": ["固定短语“什么的”", "Cụm cố định 什么的: … vân vân"],
+   "mau": "A、B、C + 什么的",
+   "giaiThich": "什么的 đặt sau một loạt sự vật, nghĩa là \"… và những thứ như vậy, vân vân\"; dùng khi liệt kê chưa hết.",
+   "viDu": [
+    ["画我们的家！有爸爸、妈妈、弟弟，还有黑色的狗、白色的猫什么的。", "huà wǒ men de jiā yǒu bà ba mā ma dì di hái yǒu hēi sè de gǒu bái sè de māo shén me de", "Vẽ nhà mình! Có bố, mẹ, em trai, còn có chó đen, mèo trắng, vân vân."],
+    ["桌子上有电脑、杯子、书和画笔什么的。", "zhuō zi shang yǒu diàn nǎo bēi zi shū hé huà bǐ shén me de", "Trên bàn có máy tính, cốc, sách, bút màu, vân vân."],
+    ["她拿来了一些水、面包和苹果什么的。", "tā ná lái le yī xiē shuǐ miàn bāo hé píng guǒ shén me de", "Cô ấy mang đến ít nước, bánh mì, táo và mấy thứ nữa."]
+   ],
+   "luyen": [
+    ["A：你爱吃什么？B：___，我都爱吃。", "nǐ ài chī shén me _ wǒ dōu ài chī", "Liệt kê món ăn", "A：你爱吃什么？B：面条儿、饺子、米饭什么的，我都爱吃。", "nǐ ài chī shén me miàn tiáor _ jiǎo zi mǐ fàn shén me de wǒ dōu ài chī", "A: Bạn thích ăn gì? B: Mì, sủi cảo, cơm, mấy món đó tôi đều thích."],
+    ["A：那间教室里有些什么？B：___。", "nà jiān jiào shì li yǒu xiē shén me _", "Liệt kê đồ vật", "A：那间教室里有些什么？B：有桌子、椅子、电脑什么的。", "nà jiān jiào shì li yǒu xiē shén me yǒu zhuō zi yǐ zi diàn nǎo shén me de", "A: Trong phòng học kia có những gì? B: Có bàn, ghế, máy tính, vân vân."],
+    ["A：休息的时候，你喜欢做些什么？B：___。", "xiū xi de shí hou nǐ xǐ huan zuò xiē shén me _", "Liệt kê sở thích", "A：休息的时候，你喜欢做些什么？B：看书、听歌、画画什么的。", "xiū xi de shí hou nǐ xǐ huan zuò xiē shén me kàn shū tīng gē huà huà shén me de", "A: Lúc nghỉ ngơi bạn thích làm gì? B: Đọc sách, nghe nhạc, vẽ tranh, mấy việc như vậy."]
+   ]
+  },
+  {
+   "ten": ["结构助词“地”", "Trợ từ kết cấu 地: một cách …"],
+   "mau": "Tính từ (thường lặp lại) + 地 + động từ",
+   "giaiThich": "地 thường đứng giữa tính từ và động từ, cho biết hành động diễn ra theo trạng thái hoặc cách thức nào (高高兴兴地玩 = chơi một cách vui vẻ). Đọc là de giống 的, nhưng viết khác.",
+   "viDu": [
+    ["过生日就要吃好吃的，还要高高兴兴地玩。", "guò shēng rì jiù yào chī hǎo chī de hái yào gāo gāo xìng xìng de wán", "Sinh nhật thì phải ăn món ngon, lại phải vui vẻ đi chơi."],
+    ["老师早早地到了教室。", "lǎo shī zǎo zǎo de dào le jiào shì", "Thầy giáo đã đến lớp từ sớm."],
+    ["爸爸很快地吃完早饭，就去上班了。", "bà ba hěn kuài de chī wán zǎo fàn jiù qù shàng bān le", "Bố ăn sáng thật nhanh rồi đi làm."]
+   ],
+   "luyen": [
+    ["A：你姐姐去哪儿了？B：她生病了，___回房间休息了。", "nǐ jiě jie qù nǎr _ le tā shēng bìng le _ huí fáng jiān xiū xi le", "Dùng 早", "A：你姐姐去哪儿了？B：她生病了，早早地回房间休息了。", "nǐ jiě jie qù nǎr _ le tā shēng bìng le zǎo zǎo de huí fáng jiān xiū xi le", "A: Chị bạn đi đâu rồi? B: Chị ấy ốm, đã về phòng nghỉ từ sớm."],
+    ["A：你回家___睡一觉，明天也别来上班了。B：好的，您也别太累了。", "nǐ huí jiā _ shuì yī jiào míng tiān yě bié lái shàng bān le hǎo de nín yě bié tài lèi le", "Dùng 好", "A：你回家好好地睡一觉，明天也别来上班了。B：好的，您也别太累了。", "nǐ huí jiā hǎo hǎo de shuì yī jiào míng tiān yě bié lái shàng bān le hǎo de nín yě bié tài lèi le", "A: Cậu về nhà ngủ một giấc cho ngon, mai cũng đừng đi làm. B: Vâng, anh cũng đừng làm việc quá sức nhé."],
+    ["A：小明喜欢你送的礼物吗？B：喜欢，他拿到礼物___说：“这个礼物太好了！”", "Xiǎo míng xǐ huan nǐ sòng de lǐ wù ma xǐ huan tā ná dào lǐ wù _ shuō zhè ge lǐ wù tài hǎo le", "Dùng 高兴", "A：小明喜欢你送的礼物吗？B：喜欢，他拿到礼物高高兴兴地说：“这个礼物太好了！”", "Xiǎo míng xǐ huan nǐ sòng de lǐ wù ma xǐ huan tā ná dào lǐ wù gāo gāo xìng xìng de shuō zhè ge lǐ wù tài hǎo le", "A: Tiểu Minh có thích quà bạn tặng không? B: Thích chứ, nhận được quà cậu ấy vui vẻ nói: \"Món quà này tuyệt quá!\""]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [["忘", "wàng"], ["快乐", "kuài lè"], ["打开", "dǎ kāi"], ["画", "huà"], ["床", "chuáng"]],
+     "cau": [
+      ["明天10点去小雪家，你别___了。", "míng tiān shí diǎn qù Xiǎo xuě jiā nǐ bié _ le", "忘", "Mai 10 giờ đến nhà Tiểu Tuyết, bạn đừng quên nhé."],
+      ["衣服在___上，你看看想穿哪一件？", "yī fu zài _ shang nǐ kàn kan xiǎng chuān nǎ yī jiàn", "床", "Quần áo ở trên giường, con xem muốn mặc cái nào?"],
+      ["看，这是我妹妹___的，漂亮不漂亮？", "kàn zhè shì wǒ mèi mei _ de piào liang bu piào liang", "画", "Xem này, đây là em gái tôi vẽ, có đẹp không?"],
+      ["A：这是什么？B：送你的礼物，快___看看。", "zhè shì shén me sòng nǐ de lǐ wù kuài _ kàn kan", "打开", "A: Đây là gì vậy? B: Quà tặng bạn, mở ra xem đi."],
+      ["A：今天我过了一个非常___的生日，谢谢爸爸、妈妈！B：不客气！我们都很爱你！", "jīn tiān wǒ guò le yī ge fēi cháng _ de shēng rì xiè xie bà ba mā ma bù kè qi wǒ men dōu hěn ài nǐ", "快乐", "A: Hôm nay con có một ngày sinh nhật rất vui, cảm ơn bố mẹ! B: Không có gì! Bố mẹ đều rất yêu con!"]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    ["明天是谁的生日？", "míng tiān shì shéi de shēng rì", "明天是刘小雪的生日。", "míng tiān shì Liú Xiǎo xuě de shēng rì", "Mai là sinh nhật Lưu Tiểu Tuyết."],
+    ["他们为什么觉得画笔是很好的礼物？", "tā men wèi shén me jué de huà bǐ shì hěn hǎo de lǐ wù", "因为小雪喜欢画画。", "yīn wèi Xiǎo xuě xǐ huan huà huà", "Vì Tiểu Tuyết thích vẽ."],
+    ["爸爸、妈妈送了小雪什么礼物？", "bà ba mā ma sòng le Xiǎo xuě shén me lǐ wù", "他们送了小雪画笔。", "tā men sòng le Xiǎo xuě huà bǐ", "Bố mẹ tặng Tiểu Tuyết bút màu."],
+    ["小雪喜欢这个礼物吗？", "Xiǎo xuě xǐ huan zhè ge lǐ wù ma", "她很喜欢。", "tā hěn xǐ huan", "Cô bé rất thích."],
+    ["刘明和王一雪准备了哪些吃的？", "Liú Míng hé Wáng Yī xuě zhǔn bèi le nǎ xiē chī de", "他们准备了长长的面条儿、大大的蛋糕，还有鱼啊肉啊什么的。", "tā men zhǔn bèi le cháng cháng de miàn tiáor _ dà dà de dàn gāo hái yǒu yú a ròu a shén me de", "Họ chuẩn bị mì sợi dài, bánh kem to, còn có cá, thịt, đủ món."],
+    ["刘小雪为什么觉得过生日真好？", "Liú Xiǎo xuě wèi shén me jué de guò shēng rì zhēn hǎo", "因为过生日可以吃好吃的，还可以出去玩。", "yīn wèi guò shēng rì kě yǐ chī hǎo chī de hái kě yǐ chū qù wán", "Vì sinh nhật được ăn món ngon, lại được đi chơi."]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ và ngữ pháp mới của bài để tả tranh",
+   "cau": [
+    ["大家高高兴兴地给他___。", "dà jiā gāo gāo xìng xìng de gěi tā _", "大家高高兴兴地给他过生日。", "dà jiā gāo gāo xìng xìng de gěi tā guò shēng rì", "Mọi người vui vẻ tổ chức sinh nhật cho anh ấy.", "ta-tranh-1"],
+    ["桌子上有电脑、杯子___。", "zhuō zi shang yǒu diàn nǎo bēi zi _", "桌子上有电脑、杯子什么的。", "zhuō zi shang yǒu diàn nǎo bēi zi shén me de", "Trên bàn có máy tính, cốc, vân vân.", "ta-tranh-2"],
+    ["爷爷过生日，爸爸给他做了___的面条儿。", "yé ye guò shēng rì bà ba gěi tā zuò le _ de miàn tiáor _", "爷爷过生日，爸爸给他做了长长的面条儿。", "yé ye guò shēng rì bà ba gěi tā zuò le cháng cháng de miàn tiáor _", "Sinh nhật ông, bố nấu cho ông bát mì sợi thật dài.", "ta-tranh-3"],
+    ["下班了，他___在家休息。", "xià bān le tā _ zài jiā xiū xi", "下班了，他舒舒服服地在家休息。", "xià bān le tā shū shū fú fú de zài jiā xiū xi", "Tan làm rồi, anh ấy thoải mái nghỉ ngơi ở nhà.", "ta-tranh-4"]
+   ]
+  }
+ ],
+ "anhCat": {
+  "ta-tranh-1": [68, 0.189, 0.564, 0.515, 0.673],
+  "ta-tranh-2": [68, 0.553, 0.564, 0.879, 0.673],
+  "ta-tranh-3": [68, 0.189, 0.733, 0.515, 0.843],
+  "ta-tranh-4": [68, 0.553, 0.733, 0.879, 0.843]
+ },
+ "vanDung": {
+  "tieuDe": "Đóng vai: chúc mừng sinh nhật bạn",
+  "viDu": [
+   ["A", "明明，今天是你的生日！", "Míng ming jīn tiān shì nǐ de shēng rì", "Minh Minh, hôm nay là sinh nhật cậu!"],
+   ["B", "生日快乐！", "shēng rì kuài lè", "Chúc mừng sinh nhật!"],
+   ["C", "谢谢你们！", "xiè xie nǐ men", "Cảm ơn các cậu!"],
+   ["A", "这是送你的礼物，快打开看看。", "zhè shì sòng nǐ de lǐ wù kuài dǎ kāi kàn kan", "Đây là quà tặng cậu, mở ra xem đi."],
+   ["B", "今天你想吃什么？想去哪儿玩？", "jīn tiān nǐ xiǎng chī shén me xiǎng qù nǎr _ wán", "Hôm nay cậu muốn ăn gì? Muốn đi đâu chơi?"],
+   ["C", "我想吃长长的面条儿，还想去看电影。", "wǒ xiǎng chī cháng cháng de miàn tiáor _ hái xiǎng qù kàn diàn yǐng", "Mình muốn ăn mì sợi dài, còn muốn đi xem phim."]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": ["生日特色食物", "Món ăn đặc trưng ngày sinh nhật"],
+  "noiDung": "Người Trung Quốc mừng sinh nhật thường ăn mì trường thọ (长寿面): sợi mì dài tượng trưng cho sống lâu, nên khi ăn người ta cố không cắn đứt sợi mì. Bát mì sinh nhật hay có thêm một quả trứng. Ngày nay nhiều gia đình cũng mua bánh kem (蛋糕) và thổi nến như ở nhiều nước khác.",
+  "cau": [["长寿面", "cháng shòu miàn"], ["生日快乐！", "shēng rì kuài lè"]]
+ }
+}

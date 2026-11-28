@@ -1,0 +1,8319 @@
+{
+ "loai": "bai-co-ban",
+ "version": 1,
+ "cap": 4,
+ "bai": 6,
+ "quyen": "上",
+ "capNhatLuc": "2026-11-28",
+ "nguon": "HSK标准教程 4 (上), bài 6: bài khoá, ngữ pháp, từ vựng, bài tập sách bài tập.",
+ "ten": {
+  "trung": "一分钱一分货",
+  "pinyin": [
+   "yī",
+   "fēn",
+   "qián",
+   "yī",
+   "fēn",
+   "huò"
+  ],
+  "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (分). 一 đọc thành yì vì đứng trước thanh 1 (分).",
+  "viet": "Tiền nào của nấy"
+ },
+ "buoi": [
+  {
+   "so": 1,
+   "ten": "Từ vựng",
+   "moTa": "Từ mới của bài, nghĩa theo ngữ cảnh, nhãn HSK 2025, câu kiểm tra"
+  },
+  {
+   "so": 2,
+   "ten": "Ngữ pháp",
+   "moTa": "Các điểm ngữ pháp, câu tự luyện, so sánh từ gần nghĩa, câu kiểm tra"
+  },
+  {
+   "so": 3,
+   "ten": "Chữ Hán",
+   "moTa": "Chữ HSK 4 mới của bài, tập viết, câu kiểm tra"
+  },
+  {
+   "so": 4,
+   "ten": "Bài khoá",
+   "moTa": "Khởi động, nghe và đọc năm bài khoá"
+  },
+  {
+   "so": 5,
+   "ten": "Luyện tập",
+   "moTa": "Bài tập sách bài tập, chọn từ điền, trả lời, kể lại"
+  },
+  {
+   "so": 6,
+   "ten": "Ôn tập",
+   "moTa": "Kiểm tra nhanh nghĩa, mở rộng từ, vận dụng, văn hoá"
+  }
+ ],
+ "khoiDong": {
+  "tieuDe": "Ghép từ với ảnh",
+  "anh": [
+   "khoi-dong-A",
+   "khoi-dong-B",
+   "khoi-dong-C",
+   "khoi-dong-D",
+   "khoi-dong-E",
+   "khoi-dong-F"
+  ],
+  "tu": [
+   {
+    "trung": "裤子",
+    "pinyin": [
+     "kù",
+     "zi"
+    ],
+    "dapAn": "B"
+   },
+   {
+    "trung": "果汁",
+    "pinyin": [
+     "guǒ",
+     "zhī"
+    ],
+    "dapAn": "A"
+   },
+   {
+    "trung": "西红柿",
+    "pinyin": [
+     "xī",
+     "hóng",
+     "shì"
+    ],
+    "dapAn": "D"
+   },
+   {
+    "trung": "衬衫",
+    "pinyin": [
+     "chèn",
+     "shān"
+    ],
+    "dapAn": "F"
+   },
+   {
+    "trung": "袜子",
+    "pinyin": [
+     "wà",
+     "zi"
+    ],
+    "dapAn": "C"
+   },
+   {
+    "trung": "行李箱",
+    "pinyin": [
+     "xíng",
+     "li",
+     "xiāng"
+    ],
+    "dapAn": "E"
+   }
+  ]
+ },
+ "hoiThoai": [
+  {
+   "so": 1,
+   "am": "06-1",
+   "boiCanh": {
+    "trung": "张远和李进聊李进昨晚的购物经历",
+    "pinyin": [
+     "Zhāng",
+     "Yuǎn",
+     "hé",
+     "Lǐ",
+     "Jìn",
+     "liáo",
+     "Lǐ",
+     "Jìn",
+     "zuó",
+     "wǎn",
+     "de",
+     "gòu",
+     "wù",
+     "jīng",
+     "lì"
+    ],
+    "viet": "Trương Viễn và Lý Tiến nói chuyện về chuyến mua sắm tối qua của Lý Tiến"
+   },
+   "cau": [
+    {
+     "trung": "昨天晚上我给你打电话一直没人接，你忙什么呢？",
+     "pinyin": [
+      "zuó",
+      "tiān",
+      "wǎn",
+      "shang",
+      "wǒ",
+      "gěi",
+      "nǐ",
+      "dǎ",
+      "diàn",
+      "huà",
+      "yī",
+      "zhí",
+      "méi",
+      "rén",
+      "jiē",
+      "",
+      "nǐ",
+      "máng",
+      "shén",
+      "me",
+      "ne",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (直). 我给你打: có 4 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "nguoi": "张远",
+     "viet": "Tối qua tôi gọi điện cho cậu mãi không ai nghe, cậu bận gì thế?",
+     "nguoiPinyin": [
+      "zhāng",
+      "yuǎn"
+     ]
+    },
+    {
+     "trung": "昨天妻子让我陪她去超市买果汁。我把手机忘在家里了。",
+     "pinyin": [
+      "zuó",
+      "tiān",
+      "qī",
+      "zi",
+      "ràng",
+      "wǒ",
+      "péi",
+      "tā",
+      "qù",
+      "chāo",
+      "shì",
+      "mǎi",
+      "guǒ",
+      "zhī",
+      "",
+      "wǒ",
+      "bǎ",
+      "shǒu",
+      "jī",
+      "wàng",
+      "zài",
+      "jiā",
+      "li",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "买 đọc thành thanh 2 khi đứng trước thanh 3 (果). 我把手: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "nguoi": "李进",
+     "viet": "Hôm qua vợ bảo tôi đi siêu thị mua nước hoa quả với cô ấy. Tôi để quên điện thoại ở nhà.",
+     "nguoiPinyin": [
+      "lǐ",
+      "jìn"
+     ]
+    },
+    {
+     "trung": "买这么点儿东西也用不了那么长时间啊！",
+     "pinyin": [
+      "mǎi",
+      "zhè",
+      "me",
+      "diǎnr",
+      "",
+      "dōng",
+      "xi",
+      "yě",
+      "yòng",
+      "bu",
+      "liǎo",
+      "nà",
+      "me",
+      "cháng",
+      "shí",
+      "jiān",
+      "a",
+      ""
+     ],
+     "nguoi": "张远",
+     "viet": "Mua có chút đồ ấy đâu cần lâu thế!",
+     "nguoiPinyin": [
+      "zhāng",
+      "yuǎn"
+     ]
+    },
+    {
+     "trung": "我们先去逛了会儿商场。一进门，售货员就热情地为我们介绍这、介绍那，她买了一条裤子、一件衬衫、两双袜子，然后我们就高高兴兴地回家了。",
+     "pinyin": [
+      "wǒ",
+      "men",
+      "xiān",
+      "qù",
+      "guàng",
+      "le",
+      "huìr",
+      "",
+      "shāng",
+      "chǎng",
+      "",
+      "yī",
+      "jìn",
+      "mén",
+      "",
+      "shòu",
+      "huò",
+      "yuán",
+      "jiù",
+      "rè",
+      "qíng",
+      "de",
+      "wèi",
+      "wǒ",
+      "men",
+      "jiè",
+      "shào",
+      "zhè",
+      "",
+      "jiè",
+      "shào",
+      "nà",
+      "",
+      "tā",
+      "mǎi",
+      "le",
+      "yī",
+      "tiáo",
+      "kù",
+      "zi",
+      "",
+      "yī",
+      "jiàn",
+      "chèn",
+      "shān",
+      "",
+      "liǎng",
+      "shuāng",
+      "wà",
+      "zi",
+      "",
+      "rán",
+      "hòu",
+      "wǒ",
+      "men",
+      "jiù",
+      "gāo",
+      "gāo",
+      "xìng",
+      "xìng",
+      "de",
+      "huí",
+      "jiā",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (进). 一 đọc thành yì vì đứng trước thanh 2 (条). 一 đọc thành yí vì đứng trước thanh 4 (件).",
+     "nguoi": "李进",
+     "viet": "Bọn tôi đi dạo trung tâm thương mại một lúc trước. Vừa vào cửa, nhân viên bán hàng đã nhiệt tình giới thiệu đủ thứ, cô ấy mua một chiếc quần, một chiếc áo sơ mi, hai đôi tất, rồi bọn tôi vui vẻ về nhà.",
+     "nguoiPinyin": [
+      "lǐ",
+      "jìn"
+     ]
+    },
+    {
+     "trung": "买东西时我只看自己想买的，而且喜欢自己看、自己选，不希望被别人打扰。",
+     "pinyin": [
+      "mǎi",
+      "dōng",
+      "xi",
+      "shí",
+      "wǒ",
+      "zhǐ",
+      "kàn",
+      "zì",
+      "jǐ",
+      "xiǎng",
+      "mǎi",
+      "de",
+      "",
+      "ér",
+      "qiě",
+      "xǐ",
+      "huan",
+      "zì",
+      "jǐ",
+      "kàn",
+      "",
+      "zì",
+      "jǐ",
+      "xuǎn",
+      "",
+      "bù",
+      "xī",
+      "wàng",
+      "bèi",
+      "bié",
+      "rén",
+      "dǎ",
+      "rǎo",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (只). 己想买: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu. 且 đọc thành thanh 2 khi đứng trước thanh 3 (喜). 己 đọc thành thanh 2 khi đứng trước thanh 3 (选). 打 đọc thành thanh 2 khi đứng trước thanh 3 (扰).",
+     "nguoi": "张远",
+     "viet": "Lúc mua đồ tôi chỉ xem thứ mình muốn mua, lại thích tự xem tự chọn, không muốn bị người khác làm phiền.",
+     "nguoiPinyin": [
+      "zhāng",
+      "yuǎn"
+     ]
+    },
+    {
+     "trung": "是啊！回家以后，我才发现，竟然忘了去商场的超市买果汁！",
+     "pinyin": [
+      "shì",
+      "a",
+      "",
+      "huí",
+      "jiā",
+      "yǐ",
+      "hòu",
+      "",
+      "wǒ",
+      "cái",
+      "fā",
+      "xiàn",
+      "",
+      "jìng",
+      "rán",
+      "wàng",
+      "le",
+      "qù",
+      "shāng",
+      "chǎng",
+      "de",
+      "chāo",
+      "shì",
+      "mǎi",
+      "guǒ",
+      "zhī",
+      ""
+     ],
+     "ghiChuBienDieu": "买 đọc thành thanh 2 khi đứng trước thanh 3 (果).",
+     "nguoi": "李进",
+     "viet": "Đúng thế! Về đến nhà tôi mới phát hiện, thế mà quên vào siêu thị trong trung tâm mua nước hoa quả!",
+     "nguoiPinyin": [
+      "lǐ",
+      "jìn"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "果汁",
+     "pinyin": [
+      "guǒ",
+      "zhī"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "nước hoa quả",
+     "idTuVung": "tu-1281",
+     "capHsk": 4
+    },
+    {
+     "trung": "售货员",
+     "pinyin": [
+      "shòu",
+      "huò",
+      "yuán"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "nhân viên bán hàng"
+    },
+    {
+     "trung": "袜子",
+     "pinyin": [
+      "wà",
+      "zi"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "tất, vớ",
+     "idTuVung": "tu-1769",
+     "capHsk": 4
+    },
+    {
+     "trung": "打扰",
+     "pinyin": [
+      "dǎ",
+      "rǎo"
+     ],
+     "ghiChuBienDieu": "打 đọc thành thanh 2 khi đứng trước thanh 3 (扰).",
+     "tuLoai": "động từ",
+     "viet": "làm phiền, quấy rầy",
+     "idTuVung": "tu-1135",
+     "capHsk": 4
+    },
+    {
+     "trung": "竟然",
+     "pinyin": [
+      "jìng",
+      "rán"
+     ],
+     "tuLoai": "phó từ",
+     "viet": "thế mà, không ngờ",
+     "idTuVung": "tu-1389",
+     "capHsk": 4
+    }
+   ]
+  },
+  {
+   "so": 2,
+   "am": "06-2",
+   "boiCanh": {
+    "trung": "王静在商店买西红柿",
+    "pinyin": [
+     "Wáng",
+     "Jìng",
+     "zài",
+     "shāng",
+     "diàn",
+     "mǎi",
+     "xī",
+     "hóng",
+     "shì"
+    ],
+    "viet": "Vương Tĩnh mua cà chua ở cửa hàng"
+   },
+   "cau": [
+    {
+     "trung": "西红柿新鲜吗？怎么卖？",
+     "pinyin": [
+      "xī",
+      "hóng",
+      "shì",
+      "xīn",
+      "xiān",
+      "ma",
+      "",
+      "zěn",
+      "me",
+      "mài",
+      ""
+     ],
+     "nguoi": "王静",
+     "viet": "Cà chua có tươi không? Bán thế nào?",
+     "nguoiPinyin": [
+      "wáng",
+      "jìng"
+     ]
+    },
+    {
+     "trung": "七块钱一斤，您放心，保证百分之百新鲜。",
+     "pinyin": [
+      "qī",
+      "kuài",
+      "qián",
+      "yī",
+      "jīn",
+      "",
+      "nín",
+      "fàng",
+      "xīn",
+      "",
+      "bǎo",
+      "zhèng",
+      "bǎi",
+      "fēn",
+      "zhī",
+      "bǎi",
+      "xīn",
+      "xiān",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (斤).",
+     "nguoi": "售货员",
+     "viet": "Bảy tệ một cân (nửa ký), chị yên tâm, đảm bảo tươi trăm phần trăm.",
+     "nguoiPinyin": [
+      "shòu",
+      "huò",
+      "yuán"
+     ]
+    },
+    {
+     "trung": "怎么这么贵啊！我记得昨天才三块五一斤，今天的价格是昨天的两倍。",
+     "pinyin": [
+      "zěn",
+      "me",
+      "zhè",
+      "me",
+      "guì",
+      "a",
+      "",
+      "wǒ",
+      "jì",
+      "de",
+      "zuó",
+      "tiān",
+      "cái",
+      "sān",
+      "kuài",
+      "wǔ",
+      "yī",
+      "jīn",
+      "",
+      "jīn",
+      "tiān",
+      "de",
+      "jià",
+      "gé",
+      "shì",
+      "zuó",
+      "tiān",
+      "de",
+      "liǎng",
+      "bèi",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (斤).",
+     "nguoi": "王静",
+     "viet": "Sao đắt thế! Tôi nhớ hôm qua mới ba tệ rưỡi một cân, giá hôm nay gấp đôi hôm qua.",
+     "nguoiPinyin": [
+      "wáng",
+      "jìng"
+     ]
+    },
+    {
+     "trung": "您问的这种是“绿色”的。一分钱一分货。每天吃一两个这种新鲜的西红柿，对皮肤有好处。",
+     "pinyin": [
+      "nín",
+      "wèn",
+      "de",
+      "zhè",
+      "zhǒng",
+      "shì",
+      "",
+      "lǜ",
+      "sè",
+      "",
+      "de",
+      "",
+      "yī",
+      "fēn",
+      "qián",
+      "yī",
+      "fēn",
+      "huò",
+      "",
+      "měi",
+      "tiān",
+      "chī",
+      "yī",
+      "liǎng",
+      "ge",
+      "zhè",
+      "zhǒng",
+      "xīn",
+      "xiān",
+      "de",
+      "xī",
+      "hóng",
+      "shì",
+      "",
+      "duì",
+      "pí",
+      "fū",
+      "yǒu",
+      "hǎo",
+      "chù",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (分). 一 đọc thành yì vì đứng trước thanh 1 (分). 一 đọc thành yì vì đứng trước thanh 3 (两). 有 đọc thành thanh 2 khi đứng trước thanh 3 (好).",
+     "nguoi": "售货员",
+     "viet": "Loại chị hỏi là loại \"sạch\". Tiền nào của nấy. Mỗi ngày ăn một hai quả cà chua tươi loại này tốt cho da.",
+     "nguoiPinyin": [
+      "shòu",
+      "huò",
+      "yuán"
+     ]
+    },
+    {
+     "trung": "好，那我先买几个尝尝。",
+     "pinyin": [
+      "hǎo",
+      "",
+      "nà",
+      "wǒ",
+      "xiān",
+      "mǎi",
+      "jǐ",
+      "ge",
+      "cháng",
+      "chang",
+      ""
+     ],
+     "ghiChuBienDieu": "买 đọc thành thanh 2 khi đứng trước thanh 3 (几).",
+     "nguoi": "王静",
+     "viet": "Được, vậy tôi mua mấy quả ăn thử trước.",
+     "nguoiPinyin": [
+      "wáng",
+      "jìng"
+     ]
+    },
+    {
+     "trung": "好的，给您西红柿，一共两斤，十四块。",
+     "pinyin": [
+      "hǎo",
+      "de",
+      "",
+      "gěi",
+      "nín",
+      "xī",
+      "hóng",
+      "shì",
+      "",
+      "yī",
+      "gòng",
+      "liǎng",
+      "jīn",
+      "",
+      "shí",
+      "sì",
+      "kuài",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (共).",
+     "nguoi": "售货员",
+     "viet": "Vâng, cà chua của chị đây, tổng cộng hai cân, mười bốn tệ.",
+     "nguoiPinyin": [
+      "shòu",
+      "huò",
+      "yuán"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "西红柿",
+     "pinyin": [
+      "xī",
+      "hóng",
+      "shì"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "cà chua",
+     "idTuVung": "tu-1816",
+     "capHsk": 4
+    },
+    {
+     "trung": "百分之",
+     "pinyin": [
+      "bǎi",
+      "fēn",
+      "zhī"
+     ],
+     "tuLoai": "cụm từ",
+     "viet": "phần trăm"
+    },
+    {
+     "trung": "倍",
+     "pinyin": [
+      "bèi"
+     ],
+     "tuLoai": "lượng từ",
+     "viet": "lần (gấp bao nhiêu lần)",
+     "idTuVung": "tu-1020",
+     "capHsk": 4
+    },
+    {
+     "trung": "皮肤",
+     "pinyin": [
+      "pí",
+      "fū"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "da",
+     "idTuVung": "tu-1552",
+     "capHsk": 4
+    },
+    {
+     "trung": "好处",
+     "pinyin": [
+      "hǎo",
+      "chù"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "lợi ích, điều tốt",
+     "idTuVung": "tu-1290",
+     "capHsk": 4
+    },
+    {
+     "trung": "尝",
+     "pinyin": [
+      "cháng"
+     ],
+     "tuLoai": "động từ",
+     "viet": "nếm, ăn thử",
+     "idTuVung": "tu-0553",
+     "capHsk": 3
+    }
+   ]
+  },
+  {
+   "so": 3,
+   "am": "06-3",
+   "boiCanh": {
+    "trung": "李进在商场买行李箱",
+    "pinyin": [
+     "Lǐ",
+     "Jìn",
+     "zài",
+     "shāng",
+     "chǎng",
+     "mǎi",
+     "xíng",
+     "li",
+     "xiāng"
+    ],
+    "ghiChuBienDieu": "场 đọc thành thanh 2 khi đứng trước thanh 3 (买).",
+    "viet": "Lý Tiến mua vali ở trung tâm thương mại"
+   },
+   "cau": [
+    {
+     "trung": "先生，我们店的行李箱都在这里，请问您要什么样的？",
+     "pinyin": [
+      "xiān",
+      "sheng",
+      "",
+      "wǒ",
+      "men",
+      "diàn",
+      "de",
+      "xíng",
+      "li",
+      "xiāng",
+      "dōu",
+      "zài",
+      "zhè",
+      "li",
+      "",
+      "qǐng",
+      "wèn",
+      "nín",
+      "yào",
+      "shén",
+      "me",
+      "yàng",
+      "de",
+      ""
+     ],
+     "nguoi": "售货员",
+     "viet": "Thưa anh, vali của cửa hàng đều ở đây, anh muốn loại nào ạ?",
+     "nguoiPinyin": [
+      "shòu",
+      "huò",
+      "yuán"
+     ]
+    },
+    {
+     "trung": "我想买一个轻一点儿的。",
+     "pinyin": [
+      "wǒ",
+      "xiǎng",
+      "mǎi",
+      "yī",
+      "ge",
+      "qīng",
+      "yī",
+      "diǎnr",
+      "",
+      "de",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (点). 我想买: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "nguoi": "李进",
+     "viet": "Tôi muốn mua một cái nhẹ hơn chút.",
+     "nguoiPinyin": [
+      "lǐ",
+      "jìn"
+     ]
+    },
+    {
+     "trung": "您看看这个，不管从价格方面看，还是从质量上看，都是值得考虑的。",
+     "pinyin": [
+      "nín",
+      "kàn",
+      "kan",
+      "zhè",
+      "ge",
+      "",
+      "bù",
+      "guǎn",
+      "cóng",
+      "jià",
+      "gé",
+      "fāng",
+      "miàn",
+      "kàn",
+      "",
+      "hái",
+      "shì",
+      "cóng",
+      "zhì",
+      "liàng",
+      "shang",
+      "kàn",
+      "",
+      "dōu",
+      "shì",
+      "zhí",
+      "de",
+      "kǎo",
+      "lǜ",
+      "de",
+      ""
+     ],
+     "nguoi": "售货员",
+     "viet": "Anh xem cái này, dù xét về giá hay về chất lượng thì đều đáng để cân nhắc.",
+     "nguoiPinyin": [
+      "shòu",
+      "huò",
+      "yuán"
+     ]
+    },
+    {
+     "trung": "质量是不错。请问这个多少钱？",
+     "pinyin": [
+      "zhì",
+      "liàng",
+      "shì",
+      "bù",
+      "cuò",
+      "",
+      "qǐng",
+      "wèn",
+      "zhè",
+      "ge",
+      "duō",
+      "shao",
+      "qián",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (错).",
+     "nguoi": "李进",
+     "viet": "Chất lượng đúng là tốt. Cái này bao nhiêu tiền?",
+     "nguoiPinyin": [
+      "lǐ",
+      "jìn"
+     ]
+    },
+    {
+     "trung": "现在我们商场正好有打折活动，打完折是999。另外，一年内我们都负责免费修理。",
+     "pinyin": [
+      "xiàn",
+      "zài",
+      "wǒ",
+      "men",
+      "shāng",
+      "chǎng",
+      "zhèng",
+      "hǎo",
+      "yǒu",
+      "dǎ",
+      "zhé",
+      "huó",
+      "dòng",
+      "",
+      "dǎ",
+      "wán",
+      "zhé",
+      "shì",
+      "jiǔbǎijiǔshíjiǔ",
+      "",
+      "",
+      "",
+      "lìng",
+      "wài",
+      "",
+      "yī",
+      "nián",
+      "nèi",
+      "wǒ",
+      "men",
+      "dōu",
+      "fù",
+      "zé",
+      "miǎn",
+      "fèi",
+      "xiū",
+      "lǐ",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (年). 好有打: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "nguoi": "售货员",
+     "viet": "Hiện trung tâm đang có chương trình giảm giá, giảm xong còn 999. Ngoài ra, trong vòng một năm chúng tôi sửa chữa miễn phí.",
+     "nguoiPinyin": [
+      "shòu",
+      "huò",
+      "yuán"
+     ]
+    },
+    {
+     "trung": "你们的服务不错，价格也可以，就买这个吧。",
+     "pinyin": [
+      "nǐ",
+      "men",
+      "de",
+      "fú",
+      "wù",
+      "bù",
+      "cuò",
+      "",
+      "jià",
+      "gé",
+      "yě",
+      "kě",
+      "yǐ",
+      "",
+      "jiù",
+      "mǎi",
+      "zhè",
+      "ge",
+      "ba",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (错). 也可以: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "nguoi": "李进",
+     "viet": "Dịch vụ của các chị tốt, giá cũng được, tôi mua cái này.",
+     "nguoiPinyin": [
+      "lǐ",
+      "jìn"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "轻",
+     "pinyin": [
+      "qīng"
+     ],
+     "tuLoai": "tính từ",
+     "viet": "nhẹ",
+     "idTuVung": "tu-1581",
+     "capHsk": 4
+    },
+    {
+     "trung": "方面",
+     "pinyin": [
+      "fāng",
+      "miàn"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "phương diện, mặt",
+     "idTuVung": "tu-1191",
+     "capHsk": 4
+    },
+    {
+     "trung": "值得",
+     "pinyin": [
+      "zhí",
+      "de"
+     ],
+     "tuLoai": "động từ",
+     "viet": "đáng",
+     "idTuVung": "tu-1943",
+     "capHsk": 4
+    },
+    {
+     "trung": "活动",
+     "pinyin": [
+      "huó",
+      "dòng"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "hoạt động, chương trình",
+     "idTuVung": "tu-1312",
+     "capHsk": 4
+    },
+    {
+     "trung": "内",
+     "pinyin": [
+      "nèi"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "trong (khoảng)",
+     "idTuVung": "tu-1528",
+     "capHsk": 4
+    },
+    {
+     "trung": "免费",
+     "pinyin": [
+      "miǎn",
+      "fèi"
+     ],
+     "tuLoai": "động từ",
+     "viet": "miễn phí",
+     "idTuVung": "tu-1508",
+     "capHsk": 4
+    },
+    {
+     "trung": "修理",
+     "pinyin": [
+      "xiū",
+      "lǐ"
+     ],
+     "tuLoai": "động từ",
+     "viet": "sửa chữa",
+     "idTuVung": "tu-1833",
+     "capHsk": 4
+    }
+   ]
+  },
+  {
+   "so": 4,
+   "am": "06-4",
+   "doanVan": true,
+   "dauDoan": [
+    0
+   ],
+   "cau": [
+    {
+     "trung": "顾客朋友们，为了感谢大家的支持，我们书店今天举行“购书送好礼”活动，购书满100元送一个笔记本，满200元送一本词典。",
+     "pinyin": [
+      "gù",
+      "kè",
+      "péng",
+      "you",
+      "men",
+      "",
+      "wèi",
+      "le",
+      "gǎn",
+      "xiè",
+      "dà",
+      "jiā",
+      "de",
+      "zhī",
+      "chí",
+      "",
+      "wǒ",
+      "men",
+      "shū",
+      "diàn",
+      "jīn",
+      "tiān",
+      "jǔ",
+      "xíng",
+      "",
+      "gòu",
+      "shū",
+      "sòng",
+      "hǎo",
+      "lǐ",
+      "",
+      "huó",
+      "dòng",
+      "",
+      "gòu",
+      "shū",
+      "mǎn",
+      "yībǎi",
+      "",
+      "",
+      "yuán",
+      "sòng",
+      "yī",
+      "ge",
+      "bǐ",
+      "jì",
+      "běn",
+      "",
+      "mǎn",
+      "èrbǎi",
+      "",
+      "",
+      "yuán",
+      "sòng",
+      "yī",
+      "běn",
+      "cí",
+      "diǎn",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (本). 好 đọc thành thanh 2 khi đứng trước thanh 3 (礼).",
+     "viet": "Thưa quý khách, để cảm ơn sự ủng hộ của mọi người, hôm nay hiệu sách chúng tôi tổ chức chương trình \"mua sách tặng quà\": mua đủ 100 tệ tặng một cuốn sổ, đủ 200 tệ tặng một cuốn từ điển."
+    },
+    {
+     "trung": "另外，一些图书还有打折活动，其中，小说7.5折，地图8折，留学考试用书6折。",
+     "pinyin": [
+      "lìng",
+      "wài",
+      "",
+      "yī",
+      "xiē",
+      "tú",
+      "shū",
+      "hái",
+      "yǒu",
+      "dǎ",
+      "zhé",
+      "huó",
+      "dòng",
+      "",
+      "qí",
+      "zhōng",
+      "",
+      "xiǎo",
+      "shuō",
+      "qī",
+      "",
+      "wǔ",
+      "zhé",
+      "",
+      "dì",
+      "tú",
+      "bā",
+      "zhé",
+      "",
+      "liú",
+      "xué",
+      "kǎo",
+      "shì",
+      "yòng",
+      "shū",
+      "liù",
+      "zhé",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (些). 有 đọc thành thanh 2 khi đứng trước thanh 3 (打).",
+     "viet": "Ngoài ra, một số sách còn giảm giá, trong đó tiểu thuyết chỉ còn 75% giá, bản đồ còn 80%, sách luyện thi du học còn 60%."
+    },
+    {
+     "trung": "如果购书满500元可免费办会员卡，以后购书可打8折。",
+     "pinyin": [
+      "rú",
+      "guǒ",
+      "gòu",
+      "shū",
+      "mǎn",
+      "wǔbǎi",
+      "",
+      "",
+      "yuán",
+      "kě",
+      "miǎn",
+      "fèi",
+      "bàn",
+      "huì",
+      "yuán",
+      "kǎ",
+      "",
+      "yǐ",
+      "hòu",
+      "gòu",
+      "shū",
+      "kě",
+      "dǎ",
+      "bā",
+      "zhé",
+      ""
+     ],
+     "ghiChuBienDieu": "满 đọc thành thanh 2 khi đứng trước thanh 3 (5). 可 đọc thành thanh 2 khi đứng trước thanh 3 (免). 可 đọc thành thanh 2 khi đứng trước thanh 3 (打).",
+     "viet": "Mua đủ 500 tệ được làm thẻ hội viên miễn phí, sau này mua sách được giảm còn 80%."
+    },
+    {
+     "trung": "今天过生日的朋友和所有的小朋友还可以获得一份小礼物。",
+     "pinyin": [
+      "jīn",
+      "tiān",
+      "guò",
+      "shēng",
+      "rì",
+      "de",
+      "péng",
+      "you",
+      "hé",
+      "suǒ",
+      "yǒu",
+      "de",
+      "xiǎo",
+      "péng",
+      "you",
+      "hái",
+      "kě",
+      "yǐ",
+      "huò",
+      "dé",
+      "yī",
+      "fèn",
+      "xiǎo",
+      "lǐ",
+      "wù",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (份). 所 đọc thành thanh 2 khi đứng trước thanh 3 (有). 可 đọc thành thanh 2 khi đứng trước thanh 3 (以). 小 đọc thành thanh 2 khi đứng trước thanh 3 (礼).",
+     "viet": "Những ai sinh nhật hôm nay và tất cả các bạn nhỏ còn được nhận một món quà nhỏ."
+    },
+    {
+     "trung": "欢迎大家选购！",
+     "pinyin": [
+      "huān",
+      "yíng",
+      "dà",
+      "jiā",
+      "xuǎn",
+      "gòu",
+      ""
+     ],
+     "viet": "Mời mọi người đến chọn mua!"
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "支持",
+     "pinyin": [
+      "zhī",
+      "chí"
+     ],
+     "tuLoai": "động từ",
+     "viet": "ủng hộ",
+     "idTuVung": "tu-1941",
+     "capHsk": 4
+    },
+    {
+     "trung": "举行",
+     "pinyin": [
+      "jǔ",
+      "xíng"
+     ],
+     "tuLoai": "động từ",
+     "viet": "tổ chức (cuộc họp, sự kiện)",
+     "idTuVung": "tu-1417",
+     "capHsk": 4
+    },
+    {
+     "trung": "满",
+     "pinyin": [
+      "mǎn"
+     ],
+     "tuLoai": "động từ",
+     "viet": "đủ, đạt (mức)",
+     "idTuVung": "tu-1495",
+     "capHsk": 4
+    },
+    {
+     "trung": "其中",
+     "pinyin": [
+      "qí",
+      "zhōng"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "trong đó",
+     "idTuVung": "tu-1591",
+     "capHsk": 4
+    },
+    {
+     "trung": "小说",
+     "pinyin": [
+      "xiǎo",
+      "shuō"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "tiểu thuyết",
+     "idTuVung": "tu-1811",
+     "capHsk": 4
+    },
+    {
+     "trung": "会员卡",
+     "pinyin": [
+      "huì",
+      "yuán",
+      "kǎ"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "thẻ hội viên",
+     "boSung": true
+    },
+    {
+     "trung": "所有",
+     "pinyin": [
+      "suǒ",
+      "yǒu"
+     ],
+     "ghiChuBienDieu": "所 đọc thành thanh 2 khi đứng trước thanh 3 (有).",
+     "tuLoai": "tính từ",
+     "viet": "tất cả",
+     "idTuVung": "tu-1713",
+     "capHsk": 4
+    },
+    {
+     "trung": "获得",
+     "pinyin": [
+      "huò",
+      "dé"
+     ],
+     "tuLoai": "động từ",
+     "viet": "nhận được, giành được",
+     "idTuVung": "tu-1311",
+     "capHsk": 4
+    }
+   ]
+  },
+  {
+   "so": 5,
+   "am": "06-5",
+   "doanVan": true,
+   "dauDoan": [
+    0
+   ],
+   "cau": [
+    {
+     "trung": "人们常说“一分钱一分货”，意思是东西的质量和价格有很大的关系，也可以说“便宜没好货，好货不便宜”，一般情况下，你花的钱越多，买的东西也就越好。",
+     "pinyin": [
+      "rén",
+      "men",
+      "cháng",
+      "shuō",
+      "",
+      "yī",
+      "fēn",
+      "qián",
+      "yī",
+      "fēn",
+      "huò",
+      "",
+      "",
+      "yì",
+      "si",
+      "shì",
+      "dōng",
+      "xi",
+      "de",
+      "zhì",
+      "liàng",
+      "hé",
+      "jià",
+      "gé",
+      "yǒu",
+      "hěn",
+      "dà",
+      "de",
+      "guān",
+      "xi",
+      "",
+      "yě",
+      "kě",
+      "yǐ",
+      "shuō",
+      "",
+      "pián",
+      "yi",
+      "méi",
+      "hǎo",
+      "huò",
+      "",
+      "hǎo",
+      "huò",
+      "bù",
+      "pián",
+      "yi",
+      "",
+      "",
+      "yī",
+      "bān",
+      "qíng",
+      "kuàng",
+      "xia",
+      "",
+      "nǐ",
+      "huā",
+      "de",
+      "qián",
+      "yuè",
+      "duō",
+      "",
+      "mǎi",
+      "de",
+      "dōng",
+      "xi",
+      "yě",
+      "jiù",
+      "yuè",
+      "hǎo",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (分). 一 đọc thành yì vì đứng trước thanh 1 (分). 一 đọc thành yì vì đứng trước thanh 1 (般). 有 đọc thành thanh 2 khi đứng trước thanh 3 (很). 也可以: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "viet": "Người ta hay nói \"tiền nào của nấy\", nghĩa là chất lượng và giá cả có quan hệ mật thiết, cũng có thể nói \"rẻ thì không có hàng tốt, hàng tốt thì không rẻ\"; thông thường bạn tiêu càng nhiều tiền, đồ mua được càng tốt."
+    },
+    {
+     "trung": "其实也不一定都是这样的。",
+     "pinyin": [
+      "qí",
+      "shí",
+      "yě",
+      "bù",
+      "yī",
+      "dìng",
+      "dōu",
+      "shì",
+      "zhè",
+      "yàng",
+      "de",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (定).",
+     "viet": "Thật ra cũng không hẳn lúc nào cũng vậy."
+    },
+    {
+     "trung": "有的时候，质量很好的东西也会很便宜。",
+     "pinyin": [
+      "yǒu",
+      "de",
+      "shí",
+      "hou",
+      "",
+      "zhì",
+      "liàng",
+      "hěn",
+      "hǎo",
+      "de",
+      "dōng",
+      "xi",
+      "yě",
+      "huì",
+      "hěn",
+      "pián",
+      "yi",
+      ""
+     ],
+     "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (好).",
+     "viet": "Có lúc đồ chất lượng rất tốt cũng rất rẻ."
+    },
+    {
+     "trung": "例如，春天来了，冬天的衣服就会打折，质量很好，还很便宜，花很少的钱就可以买到。",
+     "pinyin": [
+      "lì",
+      "rú",
+      "",
+      "chūn",
+      "tiān",
+      "lái",
+      "le",
+      "",
+      "dōng",
+      "tiān",
+      "de",
+      "yī",
+      "fu",
+      "jiù",
+      "huì",
+      "dǎ",
+      "zhé",
+      "",
+      "zhì",
+      "liàng",
+      "hěn",
+      "hǎo",
+      "",
+      "hái",
+      "hěn",
+      "pián",
+      "yi",
+      "",
+      "huā",
+      "hěn",
+      "shǎo",
+      "de",
+      "qián",
+      "jiù",
+      "kě",
+      "yǐ",
+      "mǎi",
+      "dào",
+      ""
+     ],
+     "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (好). 很 đọc thành thanh 2 khi đứng trước thanh 3 (少). 可以买: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "viet": "Ví dụ, mùa xuân đến thì quần áo mùa đông sẽ giảm giá, chất lượng rất tốt mà lại rẻ, tiêu rất ít tiền là mua được."
+    },
+    {
+     "trung": "一到节日，商场也会举办各种各样的活动，降低价格，这个时候我们也可以买到又便宜又好的东西。",
+     "pinyin": [
+      "yī",
+      "dào",
+      "jié",
+      "rì",
+      "",
+      "shāng",
+      "chǎng",
+      "yě",
+      "huì",
+      "jǔ",
+      "bàn",
+      "gè",
+      "zhǒng",
+      "gè",
+      "yàng",
+      "de",
+      "huó",
+      "dòng",
+      "",
+      "jiàng",
+      "dī",
+      "jià",
+      "gé",
+      "",
+      "zhè",
+      "ge",
+      "shí",
+      "hou",
+      "wǒ",
+      "men",
+      "yě",
+      "kě",
+      "yǐ",
+      "mǎi",
+      "dào",
+      "yòu",
+      "pián",
+      "yi",
+      "yòu",
+      "hǎo",
+      "de",
+      "dōng",
+      "xi",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (到). 场 đọc thành thanh 2 khi đứng trước thanh 3 (也). 也可以买: có 4 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "viet": "Hễ đến ngày lễ, trung tâm thương mại cũng tổ chức đủ loại chương trình, hạ giá, lúc đó chúng ta cũng mua được đồ vừa rẻ vừa tốt."
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "情况",
+     "pinyin": [
+      "qíng",
+      "kuàng"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "tình hình, tình huống",
+     "idTuVung": "tu-1582",
+     "capHsk": 4
+    },
+    {
+     "trung": "例如",
+     "pinyin": [
+      "lì",
+      "rú"
+     ],
+     "tuLoai": "động từ",
+     "viet": "ví dụ như",
+     "idTuVung": "tu-1479",
+     "capHsk": 4
+    },
+    {
+     "trung": "举办",
+     "pinyin": [
+      "jǔ",
+      "bàn"
+     ],
+     "tuLoai": "động từ",
+     "viet": "tổ chức",
+     "idTuVung": "tu-1411",
+     "capHsk": 4
+    },
+    {
+     "trung": "各",
+     "pinyin": [
+      "gè"
+     ],
+     "tuLoai": "đại từ",
+     "viet": "các, mỗi",
+     "idTuVung": "tu-1241",
+     "capHsk": 4
+    },
+    {
+     "trung": "降低",
+     "pinyin": [
+      "jiàng",
+      "dī"
+     ],
+     "tuLoai": "động từ",
+     "viet": "hạ thấp, giảm",
+     "idTuVung": "tu-1331",
+     "capHsk": 4
+    }
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": {
+    "trung": "竟然",
+    "viet": "Thế mà, không ngờ"
+   },
+   "mau": "Chủ ngữ + 竟然 + động từ / tính từ",
+   "giaiThich": "Phó từ 竟然 đứng trước động từ hoặc tính từ, biểu thị điều xảy ra ngoài dự đoán, khiến người nói bất ngờ (thế mà, vậy mà, không ngờ).",
+   "viDu": [
+    {
+     "trung": "这个歌特别好听，最近很流行，你竟然没听过？",
+     "pinyin": [
+      "zhè",
+      "ge",
+      "gē",
+      "tè",
+      "bié",
+      "hǎo",
+      "tīng",
+      "",
+      "zuì",
+      "jìn",
+      "hěn",
+      "liú",
+      "xíng",
+      "",
+      "nǐ",
+      "jìng",
+      "rán",
+      "méi",
+      "tīng",
+      "guo",
+      ""
+     ],
+     "viet": "Bài hát này rất hay, dạo này rất thịnh hành, thế mà bạn chưa nghe à?"
+    },
+    {
+     "trung": "来这家饭馆吃饭的人竟然这么多，排队都排到门口外边去了！",
+     "pinyin": [
+      "lái",
+      "zhè",
+      "jiā",
+      "fàn",
+      "guǎn",
+      "chī",
+      "fàn",
+      "de",
+      "rén",
+      "jìng",
+      "rán",
+      "zhè",
+      "me",
+      "duō",
+      "",
+      "pái",
+      "duì",
+      "dōu",
+      "pái",
+      "dào",
+      "mén",
+      "kǒu",
+      "wài",
+      "bian",
+      "qu",
+      "le",
+      ""
+     ],
+     "viet": "Không ngờ người đến quán này ăn đông thế, xếp hàng ra tận ngoài cửa!"
+    },
+    {
+     "trung": "回家以后，我才发现，竟然忘了去商场的超市买果汁！",
+     "pinyin": [
+      "huí",
+      "jiā",
+      "yǐ",
+      "hòu",
+      "",
+      "wǒ",
+      "cái",
+      "fā",
+      "xiàn",
+      "",
+      "jìng",
+      "rán",
+      "wàng",
+      "le",
+      "qù",
+      "shāng",
+      "chǎng",
+      "de",
+      "chāo",
+      "shì",
+      "mǎi",
+      "guǒ",
+      "zhī",
+      ""
+     ],
+     "ghiChuBienDieu": "买 đọc thành thanh 2 khi đứng trước thanh 3 (果).",
+     "viet": "Về đến nhà tôi mới phát hiện, thế mà quên vào siêu thị trong trung tâm mua nước hoa quả!"
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "在我听来，上海话和北京话几乎完全不同，___。",
+      "pinyin": [
+       "zài",
+       "wǒ",
+       "tīng",
+       "lái",
+       "",
+       "Shàng",
+       "hǎi",
+       "huà",
+       "hé",
+       "Běi",
+       "jīng",
+       "huà",
+       "jī",
+       "hū",
+       "wán",
+       "quán",
+       "bù",
+       "tóng",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "竟然",
+     "mau": {
+      "trung": "在我听来，上海话和北京话几乎完全不同，他竟然都能听懂。",
+      "pinyin": [
+       "zài",
+       "wǒ",
+       "tīng",
+       "lái",
+       "",
+       "Shàng",
+       "hǎi",
+       "huà",
+       "hé",
+       "Běi",
+       "jīng",
+       "huà",
+       "jī",
+       "hū",
+       "wán",
+       "quán",
+       "bù",
+       "tóng",
+       "",
+       "tā",
+       "jìng",
+       "rán",
+       "dōu",
+       "néng",
+       "tīng",
+       "dǒng",
+       ""
+      ],
+      "viet": "Theo tôi nghe thì tiếng Thượng Hải và tiếng Bắc Kinh gần như khác hẳn nhau, thế mà anh ấy nghe hiểu cả."
+     }
+    },
+    {
+     "de": {
+      "trung": "真是没想到，___，我几乎没认出你来。",
+      "pinyin": [
+       "zhēn",
+       "shì",
+       "méi",
+       "xiǎng",
+       "dào",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "wǒ",
+       "jī",
+       "hū",
+       "méi",
+       "rèn",
+       "chu",
+       "nǐ",
+       "lai",
+       ""
+      ]
+     },
+     "goiY": "竟然",
+     "mau": {
+      "trung": "真是没想到，你竟然变化这么大，我几乎没认出你来。",
+      "pinyin": [
+       "zhēn",
+       "shì",
+       "méi",
+       "xiǎng",
+       "dào",
+       "",
+       "nǐ",
+       "jìng",
+       "rán",
+       "biàn",
+       "huà",
+       "zhè",
+       "me",
+       "dà",
+       "",
+       "wǒ",
+       "jī",
+       "hū",
+       "méi",
+       "rèn",
+       "chu",
+       "nǐ",
+       "lai",
+       ""
+      ],
+      "viet": "Thật không ngờ bạn thay đổi nhiều thế, tôi suýt không nhận ra bạn."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：这么远的路，___？B：今天天气好，而且我喜欢骑自行车，又能锻炼身体，不好吗？",
+      "pinyin": [
+       "",
+       "",
+       "zhè",
+       "me",
+       "yuǎn",
+       "de",
+       "lù",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "jīn",
+       "tiān",
+       "tiān",
+       "qì",
+       "hǎo",
+       "",
+       "ér",
+       "qiě",
+       "wǒ",
+       "xǐ",
+       "huan",
+       "qí",
+       "zì",
+       "xíng",
+       "chē",
+       "",
+       "yòu",
+       "néng",
+       "duàn",
+       "liàn",
+       "shēn",
+       "tǐ",
+       "",
+       "bù",
+       "hǎo",
+       "ma",
+       ""
+      ],
+      "ghiChuBienDieu": "且我喜: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu."
+     },
+     "goiY": "竟然",
+     "mau": {
+      "trung": "这么远的路，你竟然是骑自行车来的？",
+      "pinyin": [
+       "zhè",
+       "me",
+       "yuǎn",
+       "de",
+       "lù",
+       "",
+       "nǐ",
+       "jìng",
+       "rán",
+       "shì",
+       "qí",
+       "zì",
+       "xíng",
+       "chē",
+       "lái",
+       "de",
+       ""
+      ],
+      "viet": "Đường xa thế mà bạn lại đạp xe đến à?"
+     }
+    }
+   ]
+  },
+  {
+   "ten": {
+    "trung": "倍",
+    "viet": "Lần (gấp bao nhiêu lần)"
+   },
+   "mau": "A 是 B 的 + số + 倍",
+   "giaiThich": "倍 là lượng từ chỉ bội số (gấp mấy lần). Đây là lượng từ đứng một mình, phía sau thường không có danh từ. Cấu trúc hay gặp: A 是 B 的 X 倍 = A gấp X lần B.",
+   "viDu": [
+    {
+     "trung": "二的五倍是十。",
+     "pinyin": [
+      "èr",
+      "de",
+      "wǔ",
+      "bèi",
+      "shì",
+      "shí",
+      ""
+     ],
+     "viet": "Năm lần của hai là mười."
+    },
+    {
+     "trung": "我的工资是每月5000块，他的工资是我的两倍。",
+     "pinyin": [
+      "wǒ",
+      "de",
+      "gōng",
+      "zī",
+      "shì",
+      "měi",
+      "yuè",
+      "wǔqiān",
+      "",
+      "",
+      "",
+      "kuài",
+      "",
+      "tā",
+      "de",
+      "gōng",
+      "zī",
+      "shì",
+      "wǒ",
+      "de",
+      "liǎng",
+      "bèi",
+      ""
+     ],
+     "viet": "Lương tôi mỗi tháng 5000 tệ, lương anh ấy gấp đôi tôi."
+    },
+    {
+     "trung": "我记得昨天才三块五一斤，今天的价格是昨天的两倍。",
+     "pinyin": [
+      "wǒ",
+      "jì",
+      "de",
+      "zuó",
+      "tiān",
+      "cái",
+      "sān",
+      "kuài",
+      "wǔ",
+      "yī",
+      "jīn",
+      "",
+      "jīn",
+      "tiān",
+      "de",
+      "jià",
+      "gé",
+      "shì",
+      "zuó",
+      "tiān",
+      "de",
+      "liǎng",
+      "bèi",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (斤).",
+     "viet": "Tôi nhớ hôm qua mới ba tệ rưỡi một cân, giá hôm nay gấp đôi hôm qua."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "200是___。",
+      "pinyin": [
+       "èrbǎi",
+       "",
+       "",
+       "shì",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "倍",
+     "mau": {
+      "trung": "200是100的两倍。",
+      "pinyin": [
+       "èrbǎi",
+       "",
+       "",
+       "shì",
+       "yībǎi",
+       "",
+       "",
+       "de",
+       "liǎng",
+       "bèi",
+       ""
+      ],
+      "viet": "200 gấp đôi 100."
+     }
+    },
+    {
+     "de": {
+      "trung": "每年七八月，有很多游客来这儿玩儿，最多的时候___。",
+      "pinyin": [
+       "měi",
+       "nián",
+       "qī",
+       "bā",
+       "yuè",
+       "",
+       "yǒu",
+       "hěn",
+       "duō",
+       "yóu",
+       "kè",
+       "lái",
+       "zhèr",
+       "",
+       "wánr",
+       "",
+       "",
+       "zuì",
+       "duō",
+       "de",
+       "shí",
+       "hou",
+       "",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "有 đọc thành thanh 2 khi đứng trước thanh 3 (很)."
+     },
+     "goiY": "倍",
+     "mau": {
+      "trung": "每年七八月，有很多游客来这儿玩儿，最多的时候是平时的三倍。",
+      "pinyin": [
+       "měi",
+       "nián",
+       "qī",
+       "bā",
+       "yuè",
+       "",
+       "yǒu",
+       "hěn",
+       "duō",
+       "yóu",
+       "kè",
+       "lái",
+       "zhèr",
+       "",
+       "wánr",
+       "",
+       "",
+       "zuì",
+       "duō",
+       "de",
+       "shí",
+       "hou",
+       "shì",
+       "píng",
+       "shí",
+       "de",
+       "sān",
+       "bèi",
+       ""
+      ],
+      "ghiChuBienDieu": "有 đọc thành thanh 2 khi đứng trước thanh 3 (很).",
+      "viet": "Mỗi năm vào tháng bảy, tháng tám có rất nhiều du khách đến đây chơi, lúc đông nhất gấp ba ngày thường."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：今年咱们公司的收入怎么样？B：___。",
+      "pinyin": [
+       "",
+       "",
+       "jīn",
+       "nián",
+       "zán",
+       "men",
+       "gōng",
+       "sī",
+       "de",
+       "shōu",
+       "rù",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "倍",
+     "mau": {
+      "trung": "很不错，是去年的两倍。",
+      "pinyin": [
+       "hěn",
+       "bù",
+       "cuò",
+       "",
+       "shì",
+       "qù",
+       "nián",
+       "de",
+       "liǎng",
+       "bèi",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (错).",
+      "viet": "Rất tốt, gấp đôi năm ngoái."
+     }
+    }
+   ]
+  },
+  {
+   "ten": {
+    "trung": "值得",
+    "viet": "Đáng"
+   },
+   "mau": "值得 + động từ / mệnh đề; (不)值得",
+   "giaiThich": "Động từ 值得: làm việc gì đó có giá trị, có kết quả tốt (đáng làm).",
+   "viDu": [
+    {
+     "trung": "您看看这个，不管从价格方面看，还是从质量上看，都是值得考虑的。",
+     "pinyin": [
+      "nín",
+      "kàn",
+      "kan",
+      "zhè",
+      "ge",
+      "",
+      "bù",
+      "guǎn",
+      "cóng",
+      "jià",
+      "gé",
+      "fāng",
+      "miàn",
+      "kàn",
+      "",
+      "hái",
+      "shì",
+      "cóng",
+      "zhì",
+      "liàng",
+      "shang",
+      "kàn",
+      "",
+      "dōu",
+      "shì",
+      "zhí",
+      "de",
+      "kǎo",
+      "lǜ",
+      "de",
+      ""
+     ],
+     "viet": "Anh xem cái này, dù xét về giá hay chất lượng thì đều đáng cân nhắc."
+    },
+    {
+     "trung": "你应该改改自己的脾气，别总是为一点儿小事生气，不值得。",
+     "pinyin": [
+      "nǐ",
+      "yīng",
+      "gāi",
+      "gǎi",
+      "gai",
+      "zì",
+      "jǐ",
+      "de",
+      "pí",
+      "qi",
+      "",
+      "bié",
+      "zǒng",
+      "shì",
+      "wèi",
+      "yī",
+      "diǎnr",
+      "",
+      "xiǎo",
+      "shì",
+      "shēng",
+      "qì",
+      "",
+      "bù",
+      "zhí",
+      "de",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (点).",
+     "viet": "Bạn nên sửa tính đi, đừng lúc nào cũng nổi giận vì chuyện nhỏ, không đáng."
+    },
+    {
+     "trung": "我们总是很容易看到一个人的缺点，但是别忘了，他身上的优点更值得我们去发现、去学习。",
+     "pinyin": [
+      "wǒ",
+      "men",
+      "zǒng",
+      "shì",
+      "hěn",
+      "róng",
+      "yì",
+      "kàn",
+      "dào",
+      "yī",
+      "ge",
+      "rén",
+      "de",
+      "quē",
+      "diǎn",
+      "",
+      "dàn",
+      "shì",
+      "bié",
+      "wàng",
+      "le",
+      "",
+      "tā",
+      "shēn",
+      "shang",
+      "de",
+      "yōu",
+      "diǎn",
+      "gèng",
+      "zhí",
+      "de",
+      "wǒ",
+      "men",
+      "qù",
+      "fā",
+      "xiàn",
+      "",
+      "qù",
+      "xué",
+      "xí",
+      ""
+     ],
+     "viet": "Chúng ta luôn dễ thấy khuyết điểm của một người, nhưng đừng quên ưu điểm của họ càng đáng để ta phát hiện và học hỏi."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "这件衣服___。",
+      "pinyin": [
+       "zhè",
+       "jiàn",
+       "yī",
+       "fu",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "值得",
+     "mau": {
+      "trung": "这件衣服质量好，价格也不贵，值得买。",
+      "pinyin": [
+       "zhè",
+       "jiàn",
+       "yī",
+       "fu",
+       "zhì",
+       "liàng",
+       "hǎo",
+       "",
+       "jià",
+       "gé",
+       "yě",
+       "bù",
+       "guì",
+       "",
+       "zhí",
+       "de",
+       "mǎi",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (贵).",
+      "viet": "Cái áo này chất lượng tốt, giá cũng không đắt, đáng mua."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：你觉得这个办法怎么样？会有效果吗？B：___。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "jué",
+       "de",
+       "zhè",
+       "ge",
+       "bàn",
+       "fǎ",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "huì",
+       "yǒu",
+       "xiào",
+       "guǒ",
+       "ma",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "法 đọc thành thanh 2 khi đứng trước thanh 3 (怎)."
+     },
+     "goiY": "值得",
+     "mau": {
+      "trung": "我觉得值得试一试。",
+      "pinyin": [
+       "wǒ",
+       "jué",
+       "de",
+       "zhí",
+       "de",
+       "shì",
+       "yī",
+       "shì",
+       ""
+      ],
+      "ghiChuBienDieu": "一 trong 试一试 đọc nhẹ (thanh nhẹ).",
+      "viet": "Tôi thấy đáng thử."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：你学法律一定很辛苦很累吧？B：是，不过___。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "xué",
+       "fǎ",
+       "lǜ",
+       "yī",
+       "dìng",
+       "hěn",
+       "xīn",
+       "kǔ",
+       "hěn",
+       "lèi",
+       "ba",
+       "",
+       "",
+       "",
+       "shì",
+       "",
+       "bù",
+       "guò",
+       "",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (定). 不 đọc thành bú vì đứng trước thanh 4 (过). 苦 đọc thành thanh 2 khi đứng trước thanh 3 (很)."
+     },
+     "goiY": "值得",
+     "mau": {
+      "trung": "是，不过我觉得很值得。",
+      "pinyin": [
+       "shì",
+       "",
+       "bù",
+       "guò",
+       "wǒ",
+       "jué",
+       "de",
+       "hěn",
+       "zhí",
+       "de",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (过).",
+      "viet": "Đúng vậy, nhưng tôi thấy rất đáng."
+     }
+    }
+   ]
+  },
+  {
+   "ten": {
+    "trung": "其中",
+    "viet": "Trong đó"
+   },
+   "mau": "……，其中……",
+   "giaiThich": "Danh từ 其中: trong số đó, trong cái đó (chỉ phạm vi đã nói ở trước).",
+   "viDu": [
+    {
+     "trung": "我们不仅要会读书，还要会选择其中的好书来读。",
+     "pinyin": [
+      "wǒ",
+      "men",
+      "bù",
+      "jǐn",
+      "yào",
+      "huì",
+      "dú",
+      "shū",
+      "",
+      "hái",
+      "yào",
+      "huì",
+      "xuǎn",
+      "zé",
+      "qí",
+      "zhōng",
+      "de",
+      "hǎo",
+      "shū",
+      "lái",
+      "dú",
+      ""
+     ],
+     "viet": "Chúng ta không những phải biết đọc sách mà còn phải biết chọn sách hay trong đó để đọc."
+    },
+    {
+     "trung": "虽然妻子工作很忙，但是她忙在其中也乐在其中。",
+     "pinyin": [
+      "suī",
+      "rán",
+      "qī",
+      "zi",
+      "gōng",
+      "zuò",
+      "hěn",
+      "máng",
+      "",
+      "dàn",
+      "shì",
+      "tā",
+      "máng",
+      "zài",
+      "qí",
+      "zhōng",
+      "yě",
+      "lè",
+      "zài",
+      "qí",
+      "zhōng",
+      ""
+     ],
+     "viet": "Tuy công việc của vợ tôi rất bận, nhưng cô ấy bận mà vẫn vui."
+    },
+    {
+     "trung": "一些图书还有打折活动，其中，小说7.5折，地图8折，留学考试用书6折。",
+     "pinyin": [
+      "yī",
+      "xiē",
+      "tú",
+      "shū",
+      "hái",
+      "yǒu",
+      "dǎ",
+      "zhé",
+      "huó",
+      "dòng",
+      "",
+      "qí",
+      "zhōng",
+      "",
+      "xiǎo",
+      "shuō",
+      "qī",
+      "",
+      "wǔ",
+      "zhé",
+      "",
+      "dì",
+      "tú",
+      "bā",
+      "zhé",
+      "",
+      "liú",
+      "xué",
+      "kǎo",
+      "shì",
+      "yòng",
+      "shū",
+      "liù",
+      "zhé",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (些). 有 đọc thành thanh 2 khi đứng trước thanh 3 (打).",
+     "viet": "Một số sách còn giảm giá, trong đó tiểu thuyết còn 75% giá, bản đồ còn 80%, sách luyện thi du học còn 60%."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "很多人能取得成功，___。",
+      "pinyin": [
+       "hěn",
+       "duō",
+       "rén",
+       "néng",
+       "qǔ",
+       "dé",
+       "chéng",
+       "gōng",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "其中",
+     "mau": {
+      "trung": "很多人能取得成功，其中最重要的原因是努力。",
+      "pinyin": [
+       "hěn",
+       "duō",
+       "rén",
+       "néng",
+       "qǔ",
+       "dé",
+       "chéng",
+       "gōng",
+       "",
+       "qí",
+       "zhōng",
+       "zuì",
+       "zhòng",
+       "yào",
+       "de",
+       "yuán",
+       "yīn",
+       "shì",
+       "nǔ",
+       "lì",
+       ""
+      ],
+      "viet": "Nhiều người thành công được, trong đó nguyên nhân quan trọng nhất là sự cố gắng."
+     }
+    },
+    {
+     "de": {
+      "trung": "我有很多爱好，___。",
+      "pinyin": [
+       "wǒ",
+       "yǒu",
+       "hěn",
+       "duō",
+       "ài",
+       "hào",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "我有很: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu."
+     },
+     "goiY": "其中",
+     "mau": {
+      "trung": "我有很多爱好，其中我最喜欢的是游泳。",
+      "pinyin": [
+       "wǒ",
+       "yǒu",
+       "hěn",
+       "duō",
+       "ài",
+       "hào",
+       "",
+       "qí",
+       "zhōng",
+       "wǒ",
+       "zuì",
+       "xǐ",
+       "huan",
+       "de",
+       "shì",
+       "yóu",
+       "yǒng",
+       ""
+      ],
+      "ghiChuBienDieu": "我有很: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+      "viet": "Tôi có nhiều sở thích, trong đó tôi thích nhất là bơi."
+     }
+    },
+    {
+     "de": {
+      "trung": "虽然联系老同学聚会比较麻烦，___。",
+      "pinyin": [
+       "suī",
+       "rán",
+       "lián",
+       "xì",
+       "lǎo",
+       "tóng",
+       "xué",
+       "jù",
+       "huì",
+       "bǐ",
+       "jiào",
+       "má",
+       "fan",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "其中",
+     "mau": {
+      "trung": "虽然联系老同学聚会比较麻烦，但是我觉得乐在其中。",
+      "pinyin": [
+       "suī",
+       "rán",
+       "lián",
+       "xì",
+       "lǎo",
+       "tóng",
+       "xué",
+       "jù",
+       "huì",
+       "bǐ",
+       "jiào",
+       "má",
+       "fan",
+       "",
+       "dàn",
+       "shì",
+       "wǒ",
+       "jué",
+       "de",
+       "lè",
+       "zài",
+       "qí",
+       "zhōng",
+       ""
+      ],
+      "viet": "Tuy liên lạc bạn cũ để họp lớp khá phiền, nhưng tôi thấy vui khi làm việc đó."
+     }
+    }
+   ]
+  },
+  {
+   "ten": {
+    "trung": "（在）……下",
+    "viet": "Trong điều kiện…, nhờ…"
+   },
+   "mau": "(在) + (định ngữ) + danh từ / động từ hai âm tiết + 下",
+   "giaiThich": "Phần ở giữa cấu trúc (在)……下 thường là danh từ hoặc động từ hai âm tiết có định ngữ đi trước, chỉ điều kiện hoặc hoàn cảnh (trong tình huống…, dưới sự…, nhờ sự…).",
+   "viDu": [
+    {
+     "trung": "一般情况下，你花的钱越多，买的东西也就越好。",
+     "pinyin": [
+      "yī",
+      "bān",
+      "qíng",
+      "kuàng",
+      "xia",
+      "",
+      "nǐ",
+      "huā",
+      "de",
+      "qián",
+      "yuè",
+      "duō",
+      "",
+      "mǎi",
+      "de",
+      "dōng",
+      "xi",
+      "yě",
+      "jiù",
+      "yuè",
+      "hǎo",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (般).",
+     "viet": "Thông thường, bạn tiêu càng nhiều tiền thì đồ mua được càng tốt."
+    },
+    {
+     "trung": "在冬天比较冷的情况下，吃碗热面条会让人觉得很舒服。",
+     "pinyin": [
+      "zài",
+      "dōng",
+      "tiān",
+      "bǐ",
+      "jiào",
+      "lěng",
+      "de",
+      "qíng",
+      "kuàng",
+      "xia",
+      "",
+      "chī",
+      "wǎn",
+      "rè",
+      "miàn",
+      "tiáo",
+      "huì",
+      "ràng",
+      "rén",
+      "jué",
+      "de",
+      "hěn",
+      "shū",
+      "fu",
+      ""
+     ],
+     "viet": "Khi mùa đông khá lạnh, ăn bát mì nóng sẽ thấy rất dễ chịu."
+    },
+    {
+     "trung": "在老师和同学们的帮助下，他的汉语提高得非常快。",
+     "pinyin": [
+      "zài",
+      "lǎo",
+      "shī",
+      "hé",
+      "tóng",
+      "xué",
+      "men",
+      "de",
+      "bāng",
+      "zhù",
+      "xia",
+      "",
+      "tā",
+      "de",
+      "Hàn",
+      "yǔ",
+      "tí",
+      "gāo",
+      "de",
+      "fēi",
+      "cháng",
+      "kuài",
+      ""
+     ],
+     "viet": "Nhờ sự giúp đỡ của thầy cô và bạn bè, tiếng Trung của anh ấy tiến bộ rất nhanh."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "考试时别紧张，___。",
+      "pinyin": [
+       "kǎo",
+       "shì",
+       "shí",
+       "bié",
+       "jǐn",
+       "zhāng",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "在……下",
+     "mau": {
+      "trung": "考试时别紧张，在紧张的情况下很容易出错。",
+      "pinyin": [
+       "kǎo",
+       "shì",
+       "shí",
+       "bié",
+       "jǐn",
+       "zhāng",
+       "",
+       "zài",
+       "jǐn",
+       "zhāng",
+       "de",
+       "qíng",
+       "kuàng",
+       "xia",
+       "hěn",
+       "róng",
+       "yì",
+       "chū",
+       "cuò",
+       ""
+      ],
+      "viet": "Lúc thi đừng căng thẳng, trong lúc căng thẳng rất dễ làm sai."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：我今年已经换了三次工作了。B：___。",
+      "pinyin": [
+       "",
+       "",
+       "wǒ",
+       "jīn",
+       "nián",
+       "yǐ",
+       "jīng",
+       "huàn",
+       "le",
+       "sān",
+       "cì",
+       "gōng",
+       "zuò",
+       "le",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "……下",
+     "mau": {
+      "trung": "一般情况下，经常换工作不一定好。",
+      "pinyin": [
+       "yī",
+       "bān",
+       "qíng",
+       "kuàng",
+       "xia",
+       "",
+       "jīng",
+       "cháng",
+       "huàn",
+       "gōng",
+       "zuò",
+       "bù",
+       "yī",
+       "dìng",
+       "hǎo",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (般). 一 đọc thành yí vì đứng trước thanh 4 (定).",
+      "viet": "Thông thường, hay đổi việc chưa chắc đã tốt."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：游戏教学不仅让学生学到了知识，更重要的是提供了快乐的学习环境。B：是啊，___。",
+      "pinyin": [
+       "",
+       "",
+       "yóu",
+       "xì",
+       "jiào",
+       "xué",
+       "bù",
+       "jǐn",
+       "ràng",
+       "xué",
+       "sheng",
+       "xué",
+       "dào",
+       "le",
+       "zhī",
+       "shi",
+       "",
+       "gèng",
+       "zhòng",
+       "yào",
+       "de",
+       "shì",
+       "tí",
+       "gōng",
+       "le",
+       "kuài",
+       "lè",
+       "de",
+       "xué",
+       "xí",
+       "huán",
+       "jìng",
+       "",
+       "",
+       "",
+       "shì",
+       "a",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "在……下",
+     "mau": {
+      "trung": "是啊，在这样的环境下，学生们都很喜欢学习。",
+      "pinyin": [
+       "shì",
+       "a",
+       "",
+       "zài",
+       "zhè",
+       "yàng",
+       "de",
+       "huán",
+       "jìng",
+       "xia",
+       "",
+       "xué",
+       "sheng",
+       "men",
+       "dōu",
+       "hěn",
+       "xǐ",
+       "huan",
+       "xué",
+       "xí",
+       ""
+      ],
+      "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (喜).",
+      "viet": "Đúng vậy, trong môi trường như thế, học sinh đều rất thích học."
+     }
+    }
+   ]
+  }
+ ],
+ "soSanh": [
+  {
+   "tu": [
+    "值得",
+    "值"
+   ],
+   "tuCoPinyin": [
+    {
+     "trung": "值得",
+     "pinyin": [
+      "zhí",
+      "de"
+     ]
+    },
+    {
+     "trung": "值",
+     "pinyin": [
+      "zhí"
+     ]
+    }
+   ],
+   "sauNguPhap": 3,
+   "giong": "Đều có thể nói làm việc gì đó có ý nghĩa, có giá trị (đáng).",
+   "viDuGiong": [
+    {
+     "trung": "这个调查对今后的工作很有用，花再多时间也值得/值。",
+     "pinyin": [
+      "zhè",
+      "ge",
+      "diào",
+      "chá",
+      "duì",
+      "jīn",
+      "hòu",
+      "de",
+      "gōng",
+      "zuò",
+      "hěn",
+      "yǒu",
+      "yòng",
+      "",
+      "huā",
+      "zài",
+      "duō",
+      "shí",
+      "jiān",
+      "yě",
+      "zhí",
+      "de",
+      "",
+      "zhí",
+      ""
+     ],
+     "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (有).",
+     "viet": "Cuộc khảo sát này rất có ích cho công việc sau này, tốn bao nhiêu thời gian cũng đáng."
+    }
+   ],
+   "khac": [
+    {
+     "y": "Với nghĩa trên: 值得 là động từ, phía sau có thể có động từ hoặc mệnh đề; 值 là tính từ, phía sau thường không có thành phần khác.",
+     "viDu": [
+      {
+       "trung": "别生气了，咱们不值得为这么点儿小事生气。",
+       "pinyin": [
+        "bié",
+        "shēng",
+        "qì",
+        "le",
+        "",
+        "zán",
+        "men",
+        "bù",
+        "zhí",
+        "de",
+        "wèi",
+        "zhè",
+        "me",
+        "diǎnr",
+        "",
+        "xiǎo",
+        "shì",
+        "shēng",
+        "qì",
+        ""
+       ],
+       "viet": "Đừng giận nữa, mình không đáng nổi giận vì chút chuyện nhỏ này."
+      },
+      {
+       "trung": "为这么点儿小事生气，一点儿也不值。",
+       "pinyin": [
+        "wèi",
+        "zhè",
+        "me",
+        "diǎnr",
+        "",
+        "xiǎo",
+        "shì",
+        "shēng",
+        "qì",
+        "",
+        "yī",
+        "diǎnr",
+        "",
+        "yě",
+        "bù",
+        "zhí",
+        ""
+       ],
+       "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (点).",
+       "viet": "Nổi giận vì chút chuyện nhỏ này chẳng đáng chút nào."
+      }
+     ]
+    },
+    {
+     "y": "Đều làm động từ được nhưng nghĩa khác: 值得 là giá tiền tương xứng, đáng (làm gì), phía sau thêm động từ; 值 là món hàng đáng giá bao nhiêu, phía sau thêm số tiền.",
+     "viDu": [
+      {
+       "trung": "这个沙发价钱不贵，质量又好，值得买。",
+       "pinyin": [
+        "zhè",
+        "ge",
+        "shā",
+        "fā",
+        "jià",
+        "qian",
+        "bù",
+        "guì",
+        "",
+        "zhì",
+        "liàng",
+        "yòu",
+        "hǎo",
+        "",
+        "zhí",
+        "de",
+        "mǎi",
+        ""
+       ],
+       "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (贵).",
+       "viet": "Chiếc sofa này giá không đắt, chất lượng lại tốt, đáng mua."
+      },
+      {
+       "trung": "这个手机值五千块。",
+       "pinyin": [
+        "zhè",
+        "ge",
+        "shǒu",
+        "jī",
+        "zhí",
+        "wǔ",
+        "qiān",
+        "kuài",
+        ""
+       ],
+       "viet": "Chiếc điện thoại này đáng giá năm nghìn tệ."
+      }
+     ]
+    }
+   ],
+   "baiTap": [
+    {
+     "cau": {
+      "trung": "花了两个小时看这么个没意思的电影，你说___吗？",
+      "pinyin": [
+       "huā",
+       "le",
+       "liǎng",
+       "ge",
+       "xiǎo",
+       "shí",
+       "kàn",
+       "zhè",
+       "me",
+       "ge",
+       "méi",
+       "yì",
+       "si",
+       "de",
+       "diàn",
+       "yǐng",
+       "",
+       "nǐ",
+       "shuō",
+       "",
+       "",
+       "",
+       "ma",
+       ""
+      ]
+     },
+     "dapAn": [
+      true,
+      true
+     ]
+    },
+    {
+     "cau": {
+      "trung": "这本书___一看。",
+      "pinyin": [
+       "zhè",
+       "běn",
+       "shū",
+       "",
+       "",
+       "",
+       "yī",
+       "kàn",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (看)."
+     },
+     "dapAn": [
+      true,
+      false
+     ]
+    },
+    {
+     "cau": {
+      "trung": "这瓶葡萄酒___一千块。",
+      "pinyin": [
+       "zhè",
+       "píng",
+       "pú",
+       "tao",
+       "jiǔ",
+       "",
+       "",
+       "",
+       "yī",
+       "qiān",
+       "kuài",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (千)."
+     },
+     "dapAn": [
+      false,
+      true
+     ]
+    },
+    {
+     "cau": {
+      "trung": "这个问题___大家注意。",
+      "pinyin": [
+       "zhè",
+       "ge",
+       "wèn",
+       "tí",
+       "",
+       "",
+       "",
+       "dà",
+       "jiā",
+       "zhù",
+       "yì",
+       ""
+      ]
+     },
+     "dapAn": [
+      true,
+      false
+     ]
+    },
+    {
+     "cau": {
+      "trung": "一件毛衣不___花两千块钱。",
+      "pinyin": [
+       "yī",
+       "jiàn",
+       "máo",
+       "yī",
+       "bù",
+       "",
+       "",
+       "",
+       "huā",
+       "liǎng",
+       "qiān",
+       "kuài",
+       "qián",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (件)."
+     },
+     "dapAn": [
+      true,
+      false
+     ]
+    }
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo bài khoá",
+   "cau": [
+    {
+     "hoi": {
+      "trung": "昨天晚上李进为什么没接张远的电话？",
+      "pinyin": [
+       "zuó",
+       "tiān",
+       "wǎn",
+       "shang",
+       "Lǐ",
+       "Jìn",
+       "wèi",
+       "shén",
+       "me",
+       "méi",
+       "jiē",
+       "Zhāng",
+       "Yuǎn",
+       "de",
+       "diàn",
+       "huà",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "因为他陪妻子去买东西，把手机忘在家里了。",
+      "pinyin": [
+       "yīn",
+       "wèi",
+       "tā",
+       "péi",
+       "qī",
+       "zi",
+       "qù",
+       "mǎi",
+       "dōng",
+       "xi",
+       "",
+       "bǎ",
+       "shǒu",
+       "jī",
+       "wàng",
+       "zài",
+       "jiā",
+       "li",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "把 đọc thành thanh 2 khi đứng trước thanh 3 (手).",
+      "viet": "Vì anh ấy đi mua đồ với vợ, để quên điện thoại ở nhà."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "李进夫妻俩都买什么了？",
+      "pinyin": [
+       "Lǐ",
+       "Jìn",
+       "fū",
+       "qī",
+       "liǎ",
+       "dōu",
+       "mǎi",
+       "shén",
+       "me",
+       "le",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "买了一条裤子、一件衬衫、两双袜子。",
+      "pinyin": [
+       "mǎi",
+       "le",
+       "yī",
+       "tiáo",
+       "kù",
+       "zi",
+       "",
+       "yī",
+       "jiàn",
+       "chèn",
+       "shān",
+       "",
+       "liǎng",
+       "shuāng",
+       "wà",
+       "zi",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (条). 一 đọc thành yí vì đứng trước thanh 4 (件).",
+      "viet": "Mua một chiếc quần, một chiếc áo sơ mi, hai đôi tất."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "昨天西红柿多少钱一斤？今天呢？",
+      "pinyin": [
+       "zuó",
+       "tiān",
+       "xī",
+       "hóng",
+       "shì",
+       "duō",
+       "shao",
+       "qián",
+       "yī",
+       "jīn",
+       "",
+       "jīn",
+       "tiān",
+       "ne",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (斤)."
+     },
+     "mau": {
+      "trung": "昨天三块五一斤，今天七块钱一斤。",
+      "pinyin": [
+       "zuó",
+       "tiān",
+       "sān",
+       "kuài",
+       "wǔ",
+       "yī",
+       "jīn",
+       "",
+       "jīn",
+       "tiān",
+       "qī",
+       "kuài",
+       "qián",
+       "yī",
+       "jīn",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (斤). 一 đọc thành yì vì đứng trước thanh 1 (斤).",
+      "viet": "Hôm qua ba tệ rưỡi một cân, hôm nay bảy tệ một cân."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "王静买的西红柿怎么样？",
+      "pinyin": [
+       "Wáng",
+       "Jìng",
+       "mǎi",
+       "de",
+       "xī",
+       "hóng",
+       "shì",
+       "zěn",
+       "me",
+       "yàng",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "是“绿色”的，很新鲜，对皮肤有好处。",
+      "pinyin": [
+       "shì",
+       "",
+       "lǜ",
+       "sè",
+       "",
+       "de",
+       "",
+       "hěn",
+       "xīn",
+       "xiān",
+       "",
+       "duì",
+       "pí",
+       "fū",
+       "yǒu",
+       "hǎo",
+       "chù",
+       ""
+      ],
+      "ghiChuBienDieu": "有 đọc thành thanh 2 khi đứng trước thanh 3 (好).",
+      "viet": "Là loại \"sạch\", rất tươi, tốt cho da."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "李进想买什么样的行李箱？花了多少钱买的？",
+      "pinyin": [
+       "Lǐ",
+       "Jìn",
+       "xiǎng",
+       "mǎi",
+       "shén",
+       "me",
+       "yàng",
+       "de",
+       "xíng",
+       "li",
+       "xiāng",
+       "",
+       "huā",
+       "le",
+       "duō",
+       "shao",
+       "qián",
+       "mǎi",
+       "de",
+       ""
+      ],
+      "ghiChuBienDieu": "想 đọc thành thanh 2 khi đứng trước thanh 3 (买)."
+     },
+     "mau": {
+      "trung": "他想买一个轻一点儿的，花了999块。",
+      "pinyin": [
+       "tā",
+       "xiǎng",
+       "mǎi",
+       "yī",
+       "ge",
+       "qīng",
+       "yī",
+       "diǎnr",
+       "",
+       "de",
+       "",
+       "huā",
+       "le",
+       "jiǔbǎijiǔshíjiǔ",
+       "",
+       "",
+       "kuài",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (点). 想 đọc thành thanh 2 khi đứng trước thanh 3 (买).",
+      "viet": "Anh ấy muốn mua cái nhẹ hơn chút, tốn 999 tệ."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "这个店的售后服务怎么样？",
+      "pinyin": [
+       "zhè",
+       "ge",
+       "diàn",
+       "de",
+       "shòu",
+       "hòu",
+       "fú",
+       "wù",
+       "zěn",
+       "me",
+       "yàng",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "一年内负责免费修理。",
+      "pinyin": [
+       "yī",
+       "nián",
+       "nèi",
+       "fù",
+       "zé",
+       "miǎn",
+       "fèi",
+       "xiū",
+       "lǐ",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (年).",
+      "viet": "Trong một năm được sửa chữa miễn phí."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "书店今天有什么活动？请介绍一下。",
+      "pinyin": [
+       "shū",
+       "diàn",
+       "jīn",
+       "tiān",
+       "yǒu",
+       "shén",
+       "me",
+       "huó",
+       "dòng",
+       "",
+       "qǐng",
+       "jiè",
+       "shào",
+       "yī",
+       "xià",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (下)."
+     },
+     "mau": {
+      "trung": "举行“购书送好礼”活动：满100元送笔记本，满200元送词典，一些书还打折。",
+      "pinyin": [
+       "jǔ",
+       "xíng",
+       "",
+       "gòu",
+       "shū",
+       "sòng",
+       "hǎo",
+       "lǐ",
+       "",
+       "huó",
+       "dòng",
+       "",
+       "mǎn",
+       "yībǎi",
+       "",
+       "",
+       "yuán",
+       "sòng",
+       "bǐ",
+       "jì",
+       "běn",
+       "",
+       "mǎn",
+       "èrbǎi",
+       "",
+       "",
+       "yuán",
+       "sòng",
+       "cí",
+       "diǎn",
+       "",
+       "yī",
+       "xiē",
+       "shū",
+       "hái",
+       "dǎ",
+       "zhé",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (些). 好 đọc thành thanh 2 khi đứng trước thanh 3 (礼).",
+      "viet": "Tổ chức chương trình \"mua sách tặng quà\": đủ 100 tệ tặng sổ, đủ 200 tệ tặng từ điển, một số sách còn giảm giá."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "怎么才能免费办会员卡？",
+      "pinyin": [
+       "zěn",
+       "me",
+       "cái",
+       "néng",
+       "miǎn",
+       "fèi",
+       "bàn",
+       "huì",
+       "yuán",
+       "kǎ",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "购书满500元就可以免费办会员卡。",
+      "pinyin": [
+       "gòu",
+       "shū",
+       "mǎn",
+       "wǔbǎi",
+       "",
+       "",
+       "yuán",
+       "jiù",
+       "kě",
+       "yǐ",
+       "miǎn",
+       "fèi",
+       "bàn",
+       "huì",
+       "yuán",
+       "kǎ",
+       ""
+      ],
+      "ghiChuBienDieu": "满 đọc thành thanh 2 khi đứng trước thanh 3 (5). 可以免: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+      "viet": "Mua sách đủ 500 tệ là được làm thẻ hội viên miễn phí."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "“一分钱一分货”是什么意思？",
+      "pinyin": [
+       "",
+       "yī",
+       "fēn",
+       "qián",
+       "yī",
+       "fēn",
+       "huò",
+       "",
+       "shì",
+       "shén",
+       "me",
+       "yì",
+       "si",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (分). 一 đọc thành yì vì đứng trước thanh 1 (分)."
+     },
+     "mau": {
+      "trung": "意思是东西的质量和价格有很大的关系，花的钱越多，买的东西就越好。",
+      "pinyin": [
+       "yì",
+       "si",
+       "shì",
+       "dōng",
+       "xi",
+       "de",
+       "zhì",
+       "liàng",
+       "hé",
+       "jià",
+       "gé",
+       "yǒu",
+       "hěn",
+       "dà",
+       "de",
+       "guān",
+       "xi",
+       "",
+       "huā",
+       "de",
+       "qián",
+       "yuè",
+       "duō",
+       "",
+       "mǎi",
+       "de",
+       "dōng",
+       "xi",
+       "jiù",
+       "yuè",
+       "hǎo",
+       ""
+      ],
+      "ghiChuBienDieu": "有 đọc thành thanh 2 khi đứng trước thanh 3 (很).",
+      "viet": "Nghĩa là chất lượng và giá cả có quan hệ mật thiết, tiêu càng nhiều tiền thì đồ càng tốt."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "一般什么时候商场会降价？",
+      "pinyin": [
+       "yī",
+       "bān",
+       "shén",
+       "me",
+       "shí",
+       "hou",
+       "shāng",
+       "chǎng",
+       "huì",
+       "jiàng",
+       "jià",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (般)."
+     },
+     "mau": {
+      "trung": "换季的时候和节日的时候。",
+      "pinyin": [
+       "huàn",
+       "jì",
+       "de",
+       "shí",
+       "hou",
+       "hé",
+       "jié",
+       "rì",
+       "de",
+       "shí",
+       "hou",
+       ""
+      ],
+      "viet": "Lúc giao mùa và vào ngày lễ."
+     }
+    }
+   ]
+  },
+  {
+   "loai": "ke-lai",
+   "tieuDe": "Kể lại bài khoá (đóng vai nhân vật)",
+   "cau": [
+    {
+     "cau": {
+      "trung": "昨天晚上妻子让我陪她去超市买果汁。……",
+      "pinyin": [
+       "zuó",
+       "tiān",
+       "wǎn",
+       "shang",
+       "qī",
+       "zi",
+       "ràng",
+       "wǒ",
+       "péi",
+       "tā",
+       "qù",
+       "chāo",
+       "shì",
+       "mǎi",
+       "guǒ",
+       "zhī",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "买 đọc thành thanh 2 khi đứng trước thanh 3 (果)."
+     },
+     "nhan": "Bài khoá 1 · vai Lý Tiến"
+    },
+    {
+     "cau": {
+      "trung": "今天我买了两斤西红柿，……",
+      "pinyin": [
+       "jīn",
+       "tiān",
+       "wǒ",
+       "mǎi",
+       "le",
+       "liǎng",
+       "jīn",
+       "xī",
+       "hóng",
+       "shì",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (买)."
+     },
+     "nhan": "Bài khoá 2 · vai Vương Tĩnh"
+    },
+    {
+     "cau": {
+      "trung": "我想买个轻一点儿的行李箱，……",
+      "pinyin": [
+       "wǒ",
+       "xiǎng",
+       "mǎi",
+       "ge",
+       "qīng",
+       "yī",
+       "diǎnr",
+       "",
+       "de",
+       "xíng",
+       "li",
+       "xiāng",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (点). 我想买: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu."
+     },
+     "nhan": "Bài khoá 3 · vai Lý Tiến"
+    }
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [
+      {
+       "trung": "支持",
+       "pinyin": [
+        "zhī",
+        "chí"
+       ]
+      },
+      {
+       "trung": "打扰",
+       "pinyin": [
+        "dǎ",
+        "rǎo"
+       ]
+      },
+      {
+       "trung": "皮肤",
+       "pinyin": [
+        "pí",
+        "fū"
+       ]
+      },
+      {
+       "trung": "百分之",
+       "pinyin": [
+        "bǎi",
+        "fēn",
+        "zhī"
+       ]
+      },
+      {
+       "trung": "售货员",
+       "pinyin": [
+        "shòu",
+        "huò",
+        "yuán"
+       ]
+      }
+     ],
+     "cau": [
+      {
+       "trung": "喂，孙阿姨吗？我是小周。不好意思这么晚___您。",
+       "pinyin": [
+        "wèi",
+        "",
+        "Sūn",
+        "ā",
+        "yí",
+        "ma",
+        "",
+        "wǒ",
+        "shì",
+        "xiǎo",
+        "Zhōu",
+        "",
+        "bù",
+        "hǎo",
+        "yì",
+        "si",
+        "zhè",
+        "me",
+        "wǎn",
+        "",
+        "",
+        "",
+        "nín",
+        ""
+       ],
+       "dapAn": "打扰",
+       "viet": "Alô, dì Tôn phải không ạ? Cháu là Tiểu Chu. Xin lỗi muộn thế này còn làm phiền dì."
+      },
+      {
+       "trung": "谢谢大家这一年来对我的___和帮助，能和大家一起工作，我感到非常高兴。",
+       "pinyin": [
+        "xiè",
+        "xie",
+        "dà",
+        "jiā",
+        "zhè",
+        "yī",
+        "nián",
+        "lái",
+        "duì",
+        "wǒ",
+        "de",
+        "",
+        "",
+        "",
+        "hé",
+        "bāng",
+        "zhù",
+        "",
+        "néng",
+        "hé",
+        "dà",
+        "jiā",
+        "yī",
+        "qǐ",
+        "gōng",
+        "zuò",
+        "",
+        "wǒ",
+        "gǎn",
+        "dào",
+        "fēi",
+        "cháng",
+        "gāo",
+        "xìng",
+        ""
+       ],
+       "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (年). 一 đọc thành yì vì đứng trước thanh 3 (起). 我 đọc thành thanh 2 khi đứng trước thanh 3 (感).",
+       "dapAn": "支持",
+       "viet": "Cảm ơn mọi người đã ủng hộ và giúp đỡ tôi suốt một năm qua, được làm việc cùng mọi người tôi rất vui."
+      },
+      {
+       "trung": "王小姐在商场买裙子。她从试衣间出来后，___说：“您穿这条裙子有点儿大。”",
+       "pinyin": [
+        "Wáng",
+        "xiǎo",
+        "jiě",
+        "zài",
+        "shāng",
+        "chǎng",
+        "mǎi",
+        "qún",
+        "zi",
+        "",
+        "tā",
+        "cóng",
+        "shì",
+        "yī",
+        "jiān",
+        "chū",
+        "lai",
+        "hòu",
+        "",
+        "",
+        "",
+        "",
+        "shuō",
+        "",
+        "",
+        "nín",
+        "chuān",
+        "zhè",
+        "tiáo",
+        "qún",
+        "zi",
+        "yǒu",
+        "diǎnr",
+        "",
+        "dà",
+        "",
+        ""
+       ],
+       "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (姐). 场 đọc thành thanh 2 khi đứng trước thanh 3 (买). 有 đọc thành thanh 2 khi đứng trước thanh 3 (点).",
+       "dapAn": "售货员",
+       "viet": "Cô Vương mua váy ở trung tâm thương mại. Cô ấy ra khỏi phòng thử, nhân viên bán hàng nói: \"Chị mặc chiếc váy này hơi rộng.\""
+      },
+      {
+       "trung": "我们调查的近七千名上班族中，有___六十四的人经常加班。",
+       "pinyin": [
+        "wǒ",
+        "men",
+        "diào",
+        "chá",
+        "de",
+        "jìn",
+        "qī",
+        "qiān",
+        "míng",
+        "shàng",
+        "bān",
+        "zú",
+        "zhōng",
+        "",
+        "yǒu",
+        "",
+        "",
+        "",
+        "liù",
+        "shí",
+        "sì",
+        "de",
+        "rén",
+        "jīng",
+        "cháng",
+        "jiā",
+        "bān",
+        ""
+       ],
+       "dapAn": "百分之",
+       "viet": "Trong gần bảy nghìn người đi làm chúng tôi khảo sát, 64% thường xuyên tăng ca."
+      },
+      {
+       "trung": "这种水不仅很好喝，用它来洗脸对___也很有好处，所以价格要比其他水贵一些。",
+       "pinyin": [
+        "zhè",
+        "zhǒng",
+        "shuǐ",
+        "bù",
+        "jǐn",
+        "hěn",
+        "hǎo",
+        "hē",
+        "",
+        "yòng",
+        "tā",
+        "lái",
+        "xǐ",
+        "liǎn",
+        "duì",
+        "",
+        "",
+        "",
+        "yě",
+        "hěn",
+        "yǒu",
+        "hǎo",
+        "chù",
+        "",
+        "suǒ",
+        "yǐ",
+        "jià",
+        "gé",
+        "yào",
+        "bǐ",
+        "qí",
+        "tā",
+        "shuǐ",
+        "guì",
+        "yī",
+        "xiē",
+        ""
+       ],
+       "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (些). 种 đọc thành thanh 2 khi đứng trước thanh 3 (水). 仅很好: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu. 洗 đọc thành thanh 2 khi đứng trước thanh 3 (脸). 也很有好: có 4 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu. 所 đọc thành thanh 2 khi đứng trước thanh 3 (以).",
+       "dapAn": "皮肤",
+       "viet": "Loại nước này không chỉ ngon mà rửa mặt cũng tốt cho da, nên giá đắt hơn các loại nước khác một chút."
+      }
+     ]
+    },
+    {
+     "tu": [
+      {
+       "trung": "轻",
+       "pinyin": [
+        "qīng"
+       ]
+      },
+      {
+       "trung": "内",
+       "pinyin": [
+        "nèi"
+       ]
+      },
+      {
+       "trung": "尝",
+       "pinyin": [
+        "cháng"
+       ]
+      },
+      {
+       "trung": "满",
+       "pinyin": [
+        "mǎn"
+       ]
+      },
+      {
+       "trung": "各",
+       "pinyin": [
+        "gè"
+       ]
+      }
+     ],
+     "cau": [
+      {
+       "trung": "A：你___了吗？这次蛋糕做得怎么样？B：很好吃，没想到你水平提高了这么多。",
+       "pinyin": [
+        "",
+        "",
+        "nǐ",
+        "",
+        "",
+        "",
+        "le",
+        "ma",
+        "",
+        "zhè",
+        "cì",
+        "dàn",
+        "gāo",
+        "zuò",
+        "de",
+        "zěn",
+        "me",
+        "yàng",
+        "",
+        "",
+        "",
+        "hěn",
+        "hǎo",
+        "chī",
+        "",
+        "méi",
+        "xiǎng",
+        "dào",
+        "nǐ",
+        "shuǐ",
+        "píng",
+        "tí",
+        "gāo",
+        "le",
+        "zhè",
+        "me",
+        "duō",
+        ""
+       ],
+       "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (好). 你 đọc thành thanh 2 khi đứng trước thanh 3 (水).",
+       "dapAn": "尝",
+       "viet": "A: Bạn nếm chưa? Bánh lần này làm thế nào? B: Rất ngon, không ngờ tay nghề bạn tiến bộ nhiều thế."
+      },
+      {
+       "trung": "A：计划书你看了没？B：看了，___方面都介绍得挺不错。",
+       "pinyin": [
+        "",
+        "",
+        "jì",
+        "huà",
+        "shū",
+        "nǐ",
+        "kàn",
+        "le",
+        "méi",
+        "",
+        "",
+        "",
+        "kàn",
+        "le",
+        "",
+        "",
+        "",
+        "",
+        "fāng",
+        "miàn",
+        "dōu",
+        "jiè",
+        "shào",
+        "de",
+        "tǐng",
+        "bù",
+        "cuò",
+        ""
+       ],
+       "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (错).",
+       "dapAn": "各",
+       "viet": "A: Bạn xem bản kế hoạch chưa? B: Xem rồi, các mặt đều giới thiệu khá tốt."
+      },
+      {
+       "trung": "A：这个纸箱里面是酒，麻烦您搬的时候___一点儿。B：好的，我会注意的。",
+       "pinyin": [
+        "",
+        "",
+        "zhè",
+        "ge",
+        "zhǐ",
+        "xiāng",
+        "lǐ",
+        "miàn",
+        "shì",
+        "jiǔ",
+        "",
+        "má",
+        "fan",
+        "nín",
+        "bān",
+        "de",
+        "shí",
+        "hou",
+        "",
+        "",
+        "",
+        "yī",
+        "diǎnr",
+        "",
+        "",
+        "",
+        "",
+        "hǎo",
+        "de",
+        "",
+        "wǒ",
+        "huì",
+        "zhù",
+        "yì",
+        "de",
+        ""
+       ],
+       "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (点).",
+       "dapAn": "轻",
+       "viet": "A: Trong thùng giấy này là rượu, phiền anh lúc chuyển nhẹ tay một chút. B: Vâng, tôi sẽ chú ý."
+      },
+      {
+       "trung": "A：现在买沙发，能免费送货上门吗？B：可以，我们三日___给您送到。",
+       "pinyin": [
+        "",
+        "",
+        "xiàn",
+        "zài",
+        "mǎi",
+        "shā",
+        "fā",
+        "",
+        "néng",
+        "miǎn",
+        "fèi",
+        "sòng",
+        "huò",
+        "shàng",
+        "mén",
+        "ma",
+        "",
+        "",
+        "",
+        "kě",
+        "yǐ",
+        "",
+        "wǒ",
+        "men",
+        "sān",
+        "rì",
+        "",
+        "",
+        "",
+        "gěi",
+        "nín",
+        "sòng",
+        "dào",
+        ""
+       ],
+       "ghiChuBienDieu": "可 đọc thành thanh 2 khi đứng trước thanh 3 (以).",
+       "dapAn": "内",
+       "viet": "A: Bây giờ mua sofa có được giao hàng tận nhà miễn phí không? B: Được, trong vòng ba ngày chúng tôi giao đến."
+      },
+      {
+       "trung": "A：今天购物___四百元的顾客可以免费获得一份小礼物。B：咱们已经买了三百八十多了，再买两双袜子就够了。",
+       "pinyin": [
+        "",
+        "",
+        "jīn",
+        "tiān",
+        "gòu",
+        "wù",
+        "",
+        "",
+        "",
+        "sì",
+        "bǎi",
+        "yuán",
+        "de",
+        "gù",
+        "kè",
+        "kě",
+        "yǐ",
+        "miǎn",
+        "fèi",
+        "huò",
+        "dé",
+        "yī",
+        "fèn",
+        "xiǎo",
+        "lǐ",
+        "wù",
+        "",
+        "",
+        "",
+        "zán",
+        "men",
+        "yǐ",
+        "jīng",
+        "mǎi",
+        "le",
+        "sān",
+        "bǎi",
+        "bā",
+        "shí",
+        "duō",
+        "le",
+        "",
+        "zài",
+        "mǎi",
+        "liǎng",
+        "shuāng",
+        "wà",
+        "zi",
+        "jiù",
+        "gòu",
+        "le",
+        ""
+       ],
+       "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (份). 可以免: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu. 小 đọc thành thanh 2 khi đứng trước thanh 3 (礼). 买 đọc thành thanh 2 khi đứng trước thanh 3 (两).",
+       "dapAn": "满",
+       "viet": "A: Hôm nay khách mua đủ bốn trăm tệ được nhận miễn phí một món quà nhỏ. B: Mình đã mua hơn ba trăm tám mươi rồi, mua thêm hai đôi tất là đủ."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "moRong": {
+  "chu": "其",
+  "tu": [
+   {
+    "trung": "其次",
+    "pinyin": [
+     "qí",
+     "cì"
+    ]
+   },
+   {
+    "trung": "其中",
+    "pinyin": [
+     "qí",
+     "zhōng"
+    ]
+   },
+   {
+    "trung": "其实",
+    "pinyin": [
+     "qí",
+     "shí"
+    ]
+   },
+   {
+    "trung": "其他",
+    "pinyin": [
+     "qí",
+     "tā"
+    ]
+   },
+   {
+    "trung": "尤其",
+    "pinyin": [
+     "yóu",
+     "qí"
+    ]
+   }
+  ],
+  "viDu": [
+   {
+    "trung": "A：能谈谈你为什么会选择这份工作吗？B：首先，我对这份工作很感兴趣，其次，我学的也是这个专业，比较熟悉。",
+    "pinyin": [
+     "",
+     "",
+     "néng",
+     "tán",
+     "tan",
+     "nǐ",
+     "wèi",
+     "shén",
+     "me",
+     "huì",
+     "xuǎn",
+     "zé",
+     "zhè",
+     "fèn",
+     "gōng",
+     "zuò",
+     "ma",
+     "",
+     "",
+     "",
+     "shǒu",
+     "xiān",
+     "",
+     "wǒ",
+     "duì",
+     "zhè",
+     "fèn",
+     "gōng",
+     "zuò",
+     "hěn",
+     "gǎn",
+     "xìng",
+     "qù",
+     "",
+     "qí",
+     "cì",
+     "",
+     "wǒ",
+     "xué",
+     "de",
+     "yě",
+     "shì",
+     "zhè",
+     "ge",
+     "zhuān",
+     "yè",
+     "",
+     "bǐ",
+     "jiào",
+     "shú",
+     "xi",
+     ""
+    ],
+    "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (感).",
+    "viet": "A: Bạn có thể nói vì sao chọn công việc này không? B: Trước hết, tôi rất hứng thú với công việc này; thứ hai, tôi cũng học đúng chuyên ngành này, khá quen thuộc."
+   },
+   {
+    "trung": "这个电影讲的是一个浪漫的爱情故事，但是我觉得其中人与动物之间的友谊更感人，给我的印象更深。",
+    "pinyin": [
+     "zhè",
+     "ge",
+     "diàn",
+     "yǐng",
+     "jiǎng",
+     "de",
+     "shì",
+     "yī",
+     "ge",
+     "làng",
+     "màn",
+     "de",
+     "ài",
+     "qíng",
+     "gù",
+     "shi",
+     "",
+     "dàn",
+     "shì",
+     "wǒ",
+     "jué",
+     "de",
+     "qí",
+     "zhōng",
+     "rén",
+     "yǔ",
+     "dòng",
+     "wù",
+     "zhī",
+     "jiān",
+     "de",
+     "yǒu",
+     "yì",
+     "gèng",
+     "gǎn",
+     "rén",
+     "",
+     "gěi",
+     "wǒ",
+     "de",
+     "yìn",
+     "xiàng",
+     "gèng",
+     "shēn",
+     ""
+    ],
+    "ghiChuBienDieu": "影 đọc thành thanh 2 khi đứng trước thanh 3 (讲). 给 đọc thành thanh 2 khi đứng trước thanh 3 (我).",
+    "viet": "Bộ phim kể một câu chuyện tình lãng mạn, nhưng tôi thấy tình bạn giữa người và động vật trong đó cảm động hơn, để lại ấn tượng sâu hơn."
+   },
+   {
+    "trung": "生活中有这样两种人：一种总是看别人怎么生活，另一种喜欢生活给别人看。其实，各人有各人的生活，不用羡慕别人。",
+    "pinyin": [
+     "shēng",
+     "huó",
+     "zhōng",
+     "yǒu",
+     "zhè",
+     "yàng",
+     "liǎng",
+     "zhǒng",
+     "rén",
+     "",
+     "yī",
+     "zhǒng",
+     "zǒng",
+     "shì",
+     "kàn",
+     "bié",
+     "rén",
+     "zěn",
+     "me",
+     "shēng",
+     "huó",
+     "",
+     "lìng",
+     "yī",
+     "zhǒng",
+     "xǐ",
+     "huan",
+     "shēng",
+     "huó",
+     "gěi",
+     "bié",
+     "rén",
+     "kàn",
+     "",
+     "qí",
+     "shí",
+     "",
+     "gè",
+     "rén",
+     "yǒu",
+     "gè",
+     "rén",
+     "de",
+     "shēng",
+     "huó",
+     "",
+     "bù",
+     "yòng",
+     "xiàn",
+     "mù",
+     "bié",
+     "rén",
+     ""
+    ],
+    "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (种). 一 đọc thành yì vì đứng trước thanh 3 (种). 不 đọc thành bú vì đứng trước thanh 4 (用). 两 đọc thành thanh 2 khi đứng trước thanh 3 (种). 种 đọc thành thanh 2 khi đứng trước thanh 3 (总). 种 đọc thành thanh 2 khi đứng trước thanh 3 (喜).",
+    "viet": "Trong cuộc sống có hai kiểu người: một kiểu luôn nhìn xem người khác sống thế nào, một kiểu thích sống cho người khác xem. Thật ra mỗi người có cuộc sống riêng, không cần ngưỡng mộ người khác."
+   },
+   {
+    "trung": "A：饭店的工作，我想请你来负责，你看有问题没？B：对不起，我最近在忙另一件事，您还是考虑其他人吧。",
+    "pinyin": [
+     "",
+     "",
+     "fàn",
+     "diàn",
+     "de",
+     "gōng",
+     "zuò",
+     "",
+     "wǒ",
+     "xiǎng",
+     "qǐng",
+     "nǐ",
+     "lái",
+     "fù",
+     "zé",
+     "",
+     "nǐ",
+     "kàn",
+     "yǒu",
+     "wèn",
+     "tí",
+     "méi",
+     "",
+     "",
+     "",
+     "duì",
+     "bu",
+     "qǐ",
+     "",
+     "wǒ",
+     "zuì",
+     "jìn",
+     "zài",
+     "máng",
+     "lìng",
+     "yī",
+     "jiàn",
+     "shì",
+     "",
+     "nín",
+     "hái",
+     "shi",
+     "kǎo",
+     "lǜ",
+     "qí",
+     "tā",
+     "rén",
+     "ba",
+     ""
+    ],
+    "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (件). 我想请你: có 4 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+    "viet": "A: Việc ở nhà hàng tôi muốn nhờ cậu phụ trách, có vấn đề gì không? B: Xin lỗi, dạo này tôi đang bận việc khác, anh cân nhắc người khác thì hơn."
+   },
+   {
+    "trung": "不管做什么事情，都要注意方法，学习尤其是这样。如果方法对了，就会取得很好的效果；如果方法错了，不管你怎么努力，也很难取得成功。",
+    "pinyin": [
+     "bù",
+     "guǎn",
+     "zuò",
+     "shén",
+     "me",
+     "shì",
+     "qing",
+     "",
+     "dōu",
+     "yào",
+     "zhù",
+     "yì",
+     "fāng",
+     "fǎ",
+     "",
+     "xué",
+     "xí",
+     "yóu",
+     "qí",
+     "shì",
+     "zhè",
+     "yàng",
+     "",
+     "rú",
+     "guǒ",
+     "fāng",
+     "fǎ",
+     "duì",
+     "le",
+     "",
+     "jiù",
+     "huì",
+     "qǔ",
+     "dé",
+     "hěn",
+     "hǎo",
+     "de",
+     "xiào",
+     "guǒ",
+     "",
+     "rú",
+     "guǒ",
+     "fāng",
+     "fǎ",
+     "cuò",
+     "le",
+     "",
+     "bù",
+     "guǎn",
+     "nǐ",
+     "zěn",
+     "me",
+     "nǔ",
+     "lì",
+     "",
+     "yě",
+     "hěn",
+     "nán",
+     "qǔ",
+     "dé",
+     "chéng",
+     "gōng",
+     ""
+    ],
+    "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (好). 管你怎: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu. 也 đọc thành thanh 2 khi đứng trước thanh 3 (很).",
+    "viet": "Làm việc gì cũng phải chú ý phương pháp, việc học càng như vậy. Phương pháp đúng thì sẽ có hiệu quả tốt; phương pháp sai thì dù cố gắng đến đâu cũng khó thành công."
+   }
+  ],
+  "chuCoPinyin": {
+   "trung": "其",
+   "pinyin": [
+    "qí"
+   ]
+  },
+  "baiTap": {
+   "tu": [
+    {
+     "trung": "其次",
+     "pinyin": [
+      "qí",
+      "cì"
+     ]
+    },
+    {
+     "trung": "其中",
+     "pinyin": [
+      "qí",
+      "zhōng"
+     ]
+    },
+    {
+     "trung": "其实",
+     "pinyin": [
+      "qí",
+      "shí"
+     ]
+    },
+    {
+     "trung": "其他",
+     "pinyin": [
+      "qí",
+      "tā"
+     ]
+    },
+    {
+     "trung": "尤其",
+     "pinyin": [
+      "yóu",
+      "qí"
+     ]
+    }
+   ],
+   "cau": [
+    {
+     "trung": "小时候，大家都说我长得像我妈，___是眼睛和鼻子。",
+     "pinyin": [
+      "xiǎo",
+      "shí",
+      "hou",
+      "",
+      "dà",
+      "jiā",
+      "dōu",
+      "shuō",
+      "wǒ",
+      "zhǎng",
+      "de",
+      "xiàng",
+      "wǒ",
+      "mā",
+      "",
+      "",
+      "",
+      "",
+      "shì",
+      "yǎn",
+      "jing",
+      "hé",
+      "bí",
+      "zi",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (长).",
+     "dapAn": "尤其",
+     "viet": "Hồi nhỏ ai cũng nói tôi giống mẹ, nhất là đôi mắt và cái mũi."
+    },
+    {
+     "trung": "他和弟弟虽然是同一天出生的，但是他们俩除了长得很像外，几乎再找不到___共同点。",
+     "pinyin": [
+      "tā",
+      "hé",
+      "dì",
+      "di",
+      "suī",
+      "rán",
+      "shì",
+      "tóng",
+      "yī",
+      "tiān",
+      "chū",
+      "shēng",
+      "de",
+      "",
+      "dàn",
+      "shì",
+      "tā",
+      "men",
+      "liǎ",
+      "chú",
+      "le",
+      "zhǎng",
+      "de",
+      "hěn",
+      "xiàng",
+      "wài",
+      "",
+      "jī",
+      "hū",
+      "zài",
+      "zhǎo",
+      "bu",
+      "dào",
+      "",
+      "",
+      "",
+      "gòng",
+      "tóng",
+      "diǎn",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (天). 不 đọc thành bú vì đứng trước thanh 4 (到).",
+     "dapAn": "其他",
+     "viet": "Anh ấy và em trai tuy sinh cùng một ngày, nhưng ngoài việc trông rất giống nhau thì gần như không tìm được điểm chung nào khác."
+    },
+    {
+     "trung": "为了找到最美丽的地方，有些人总是不停地去找，却从不注意身边的地方。___，如果他能停下来，也许就会发现最美的地方就在身边。",
+     "pinyin": [
+      "wèi",
+      "le",
+      "zhǎo",
+      "dào",
+      "zuì",
+      "měi",
+      "lì",
+      "de",
+      "dì",
+      "fang",
+      "",
+      "yǒu",
+      "xiē",
+      "rén",
+      "zǒng",
+      "shì",
+      "bù",
+      "tíng",
+      "de",
+      "qù",
+      "zhǎo",
+      "",
+      "què",
+      "cóng",
+      "bù",
+      "zhù",
+      "yì",
+      "shēn",
+      "biān",
+      "de",
+      "dì",
+      "fang",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "rú",
+      "guǒ",
+      "tā",
+      "néng",
+      "tíng",
+      "xia",
+      "lai",
+      "",
+      "yě",
+      "xǔ",
+      "jiù",
+      "huì",
+      "fā",
+      "xiàn",
+      "zuì",
+      "měi",
+      "de",
+      "dì",
+      "fang",
+      "jiù",
+      "zài",
+      "shēn",
+      "biān",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (注). 也 đọc thành thanh 2 khi đứng trước thanh 3 (许).",
+     "dapAn": "其实",
+     "viet": "Để tìm nơi đẹp nhất, có người cứ đi tìm mãi mà chẳng bao giờ để ý những nơi bên cạnh. Thật ra, nếu dừng lại, có lẽ họ sẽ thấy nơi đẹp nhất ở ngay bên mình."
+    },
+    {
+     "trung": "大学生毕业前找工作时，首先，要知道自己想干什么；___，还要知道自己能干什么。",
+     "pinyin": [
+      "dà",
+      "xué",
+      "shēng",
+      "bì",
+      "yè",
+      "qián",
+      "zhǎo",
+      "gōng",
+      "zuò",
+      "shí",
+      "",
+      "shǒu",
+      "xiān",
+      "",
+      "yào",
+      "zhī",
+      "dào",
+      "zì",
+      "jǐ",
+      "xiǎng",
+      "gàn",
+      "shén",
+      "me",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "hái",
+      "yào",
+      "zhī",
+      "dào",
+      "zì",
+      "jǐ",
+      "néng",
+      "gàn",
+      "shén",
+      "me",
+      ""
+     ],
+     "ghiChuBienDieu": "己 đọc thành thanh 2 khi đứng trước thanh 3 (想).",
+     "dapAn": "其次",
+     "viet": "Sinh viên tìm việc trước khi tốt nghiệp, trước hết phải biết mình muốn làm gì; thứ hai còn phải biết mình làm được gì."
+    },
+    {
+     "trung": "8小时内，共有1620个女人经过这面镜子，___1/3的人花很短的时间看镜子中的自己；而经过镜子的600个男人，差不多每个人都会照镜子，大多数还会看看四周，看有没有被人注意。",
+     "pinyin": [
+      "bā",
+      "xiǎo",
+      "shí",
+      "nèi",
+      "",
+      "gòng",
+      "yǒu",
+      "yīqiānliùbǎi'èrshí",
+      "",
+      "",
+      "",
+      "ge",
+      "nǚ",
+      "rén",
+      "jīng",
+      "guò",
+      "zhè",
+      "miàn",
+      "jìng",
+      "zi",
+      "",
+      "",
+      "",
+      "",
+      "sānfēnzhīyī",
+      "",
+      "",
+      "de",
+      "rén",
+      "huā",
+      "hěn",
+      "duǎn",
+      "de",
+      "shí",
+      "jiān",
+      "kàn",
+      "jìng",
+      "zi",
+      "zhōng",
+      "de",
+      "zì",
+      "jǐ",
+      "",
+      "ér",
+      "jīng",
+      "guò",
+      "jìng",
+      "zi",
+      "de",
+      "liùbǎi",
+      "",
+      "",
+      "ge",
+      "nán",
+      "rén",
+      "",
+      "chà",
+      "bu",
+      "duō",
+      "měi",
+      "ge",
+      "rén",
+      "dōu",
+      "huì",
+      "zhào",
+      "jìng",
+      "zi",
+      "",
+      "dà",
+      "duō",
+      "shù",
+      "hái",
+      "huì",
+      "kàn",
+      "kan",
+      "sì",
+      "zhōu",
+      "",
+      "kàn",
+      "yǒu",
+      "méi",
+      "yǒu",
+      "bèi",
+      "rén",
+      "zhù",
+      "yì",
+      ""
+     ],
+     "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (短).",
+     "dapAn": "其中",
+     "viet": "Trong 8 tiếng có 1620 phụ nữ đi qua tấm gương này, trong đó 1/3 dành chút thời gian ngắm mình trong gương; còn 600 đàn ông đi qua thì gần như ai cũng soi gương, phần lớn còn nhìn quanh xem có bị ai để ý không."
+    }
+   ]
+  }
+ },
+ "vanDung": {
+  "tieuDe": "Hỏi nhau về thói quen mua sắm",
+  "viDu": [
+   {
+    "trung": "你会货比三家吗？",
+    "pinyin": [
+     "nǐ",
+     "huì",
+     "huò",
+     "bǐ",
+     "sān",
+     "jiā",
+     "ma",
+     ""
+    ],
+    "viet": "Bạn có so giá ở vài cửa hàng trước khi mua không?"
+   },
+   {
+    "trung": "你喜欢自己选还是售货员为你介绍？",
+    "pinyin": [
+     "nǐ",
+     "xǐ",
+     "huan",
+     "zì",
+     "jǐ",
+     "xuǎn",
+     "hái",
+     "shì",
+     "shòu",
+     "huò",
+     "yuán",
+     "wèi",
+     "nǐ",
+     "jiè",
+     "shào",
+     ""
+    ],
+    "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (喜). 己 đọc thành thanh 2 khi đứng trước thanh 3 (选).",
+    "viet": "Bạn thích tự chọn hay để nhân viên bán hàng giới thiệu?"
+   },
+   {
+    "trung": "你只看自己想买的吗？",
+    "pinyin": [
+     "nǐ",
+     "zhǐ",
+     "kàn",
+     "zì",
+     "jǐ",
+     "xiǎng",
+     "mǎi",
+     "de",
+     "ma",
+     ""
+    ],
+    "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (只). 己想买: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+    "viet": "Bạn chỉ xem thứ mình muốn mua thôi à?"
+   },
+   {
+    "trung": "你相信“一分钱一分货”吗？为什么？",
+    "pinyin": [
+     "nǐ",
+     "xiāng",
+     "xìn",
+     "",
+     "yī",
+     "fēn",
+     "qián",
+     "yī",
+     "fēn",
+     "huò",
+     "",
+     "ma",
+     "",
+     "wèi",
+     "shén",
+     "me",
+     ""
+    ],
+    "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (分). 一 đọc thành yì vì đứng trước thanh 1 (分).",
+    "viet": "Bạn có tin \"tiền nào của nấy\" không? Vì sao?"
+   },
+   {
+    "trung": "你喜欢“购物送好礼”还是打折活动？",
+    "pinyin": [
+     "nǐ",
+     "xǐ",
+     "huan",
+     "",
+     "gòu",
+     "wù",
+     "sòng",
+     "hǎo",
+     "lǐ",
+     "",
+     "hái",
+     "shì",
+     "dǎ",
+     "zhé",
+     "huó",
+     "dòng",
+     ""
+    ],
+    "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (喜). 好 đọc thành thanh 2 khi đứng trước thanh 3 (礼).",
+    "viet": "Bạn thích chương trình \"mua hàng tặng quà\" hay giảm giá?"
+   },
+   {
+    "trung": "价格、服务、质量，哪个最重要？为什么？",
+    "pinyin": [
+     "jià",
+     "gé",
+     "",
+     "fú",
+     "wù",
+     "",
+     "zhì",
+     "liàng",
+     "",
+     "nǎ",
+     "ge",
+     "zuì",
+     "zhòng",
+     "yào",
+     "",
+     "wèi",
+     "shén",
+     "me",
+     ""
+    ],
+    "viet": "Giá cả, dịch vụ, chất lượng, cái nào quan trọng nhất? Vì sao?"
+   }
+  ],
+  "cauTruc": [
+   {
+    "trung": "售货员热情地为我介绍",
+    "pinyin": [
+     "shòu",
+     "huò",
+     "yuán",
+     "rè",
+     "qíng",
+     "de",
+     "wèi",
+     "wǒ",
+     "jiè",
+     "shào"
+    ],
+    "viet": "nhân viên nhiệt tình giới thiệu cho tôi"
+   },
+   {
+    "trung": "不希望被别人打扰",
+    "pinyin": [
+     "bù",
+     "xī",
+     "wàng",
+     "bèi",
+     "bié",
+     "rén",
+     "dǎ",
+     "rǎo"
+    ],
+    "ghiChuBienDieu": "打 đọc thành thanh 2 khi đứng trước thanh 3 (扰).",
+    "viet": "không muốn bị người khác làm phiền"
+   },
+   {
+    "trung": "从价格方面看",
+    "pinyin": [
+     "cóng",
+     "jià",
+     "gé",
+     "fāng",
+     "miàn",
+     "kàn"
+    ],
+    "viet": "xét về mặt giá cả"
+   },
+   {
+    "trung": "从质量上看",
+    "pinyin": [
+     "cóng",
+     "zhì",
+     "liàng",
+     "shang",
+     "kàn"
+    ],
+    "viet": "xét về chất lượng"
+   },
+   {
+    "trung": "值得考虑",
+    "pinyin": [
+     "zhí",
+     "de",
+     "kǎo",
+     "lǜ"
+    ],
+    "viet": "đáng cân nhắc"
+   },
+   {
+    "trung": "负责免费修理",
+    "pinyin": [
+     "fù",
+     "zé",
+     "miǎn",
+     "fèi",
+     "xiū",
+     "lǐ"
+    ],
+    "viet": "sửa chữa miễn phí"
+   },
+   {
+    "trung": "免费办会员卡",
+    "pinyin": [
+     "miǎn",
+     "fèi",
+     "bàn",
+     "huì",
+     "yuán",
+     "kǎ"
+    ],
+    "viet": "làm thẻ hội viên miễn phí"
+   },
+   {
+    "trung": "一分钱一分货",
+    "pinyin": [
+     "yī",
+     "fēn",
+     "qián",
+     "yī",
+     "fēn",
+     "huò"
+    ],
+    "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (分). 一 đọc thành yì vì đứng trước thanh 1 (分).",
+    "viet": "tiền nào của nấy"
+   }
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": {
+   "trung": "绿色食品",
+   "viet": "Thực phẩm xanh"
+  },
+  "noiDung": "Thực phẩm xanh (绿色食品) chủ yếu là thực phẩm mà trong toàn bộ quá trình sản xuất không bị ô nhiễm, ăn an toàn. Lô thực phẩm xanh đầu tiên của Trung Quốc được bán ra thị trường vào dịp Đại hội Thể thao châu Á 1990 tổ chức ở Bắc Kinh và lập tức được người dân đón nhận. Giá thực phẩm xanh thường cao hơn thực phẩm thông thường, nhưng tốt cho sức khoẻ và có ý nghĩa lớn đối với việc bảo vệ môi trường. Trong bài khoá 2, người bán gọi cà chua đắt hơn là loại \"绿色\" chính theo nghĩa này.",
+  "cau": [
+   {
+    "trung": "绿色食品",
+    "pinyin": [
+     "lǜ",
+     "sè",
+     "shí",
+     "pǐn"
+    ]
+   },
+   {
+    "trung": "一分钱一分货",
+    "pinyin": [
+     "yī",
+     "fēn",
+     "qián",
+     "yī",
+     "fēn",
+     "huò"
+    ],
+    "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (分). 一 đọc thành yì vì đứng trước thanh 1 (分)."
+   }
+  ]
+ },
+ "tuBoSung2025": [
+  {
+   "trung": "不便",
+   "pinyin": [
+    "bù",
+    "biàn"
+   ],
+   "idTuVung": "tu-1046",
+   "capHsk": 4,
+   "viet": "bất tiện"
+  },
+  {
+   "trung": "低价",
+   "pinyin": [
+    "dī",
+    "jià"
+   ],
+   "idTuVung": "tu-1157",
+   "capHsk": 4,
+   "viet": "giá thấp, giá rẻ"
+  },
+  {
+   "trung": "多数",
+   "pinyin": [
+    "duō",
+    "shù"
+   ],
+   "idTuVung": "tu-1179",
+   "capHsk": 4,
+   "viet": "đa số"
+  },
+  {
+   "trung": "费",
+   "pinyin": [
+    "fèi"
+   ],
+   "idTuVung": "tu-1199",
+   "capHsk": 4,
+   "viet": "phí, chi phí; tốn"
+  },
+  {
+   "trung": "感人",
+   "pinyin": [
+    "gǎn",
+    "rén"
+   ],
+   "idTuVung": "tu-1232",
+   "capHsk": 4,
+   "viet": "cảm động, xúc động"
+  },
+  {
+   "trung": "会员",
+   "pinyin": [
+    "huì",
+    "yuán"
+   ],
+   "idTuVung": "tu-1306",
+   "capHsk": 4,
+   "viet": "hội viên, thành viên"
+  },
+  {
+   "trung": "货",
+   "pinyin": [
+    "huò"
+   ],
+   "idTuVung": "tu-1309",
+   "capHsk": 4,
+   "viet": "hàng hóa"
+  },
+  {
+   "trung": "降价",
+   "pinyin": [
+    "jiàng",
+    "jià"
+   ],
+   "idTuVung": "tu-1332",
+   "capHsk": 4,
+   "viet": "giảm giá, hạ giá"
+  },
+  {
+   "trung": "教学",
+   "pinyin": [
+    "jiào",
+    "xué"
+   ],
+   "idTuVung": "tu-1353",
+   "capHsk": 4,
+   "viet": "giảng dạy, dạy học"
+  },
+  {
+   "trung": "价钱",
+   "pinyin": [
+    "jià",
+    "qián"
+   ],
+   "idTuVung": "tu-1356",
+   "capHsk": 4,
+   "viet": "giá, giá tiền"
+  },
+  {
+   "trung": "今后",
+   "pinyin": [
+    "jīn",
+    "hòu"
+   ],
+   "idTuVung": "tu-1395",
+   "capHsk": 4,
+   "viet": "sau này, từ nay về sau"
+  },
+  {
+   "trung": "两",
+   "pinyin": [
+    "liǎng"
+   ],
+   "idTuVung": "tu-0111",
+   "capHsk": 1,
+   "viet": "hai; cả hai"
+  },
+  {
+   "trung": "毛衣",
+   "pinyin": [
+    "máo",
+    "yī"
+   ],
+   "idTuVung": "tu-1498",
+   "capHsk": 4,
+   "viet": "áo len"
+  },
+  {
+   "trung": "取得",
+   "pinyin": [
+    "qǔ",
+    "dé"
+   ],
+   "idTuVung": "tu-1601",
+   "capHsk": 4,
+   "viet": "giành được, đạt được"
+  },
+  {
+   "trung": "上门",
+   "pinyin": [
+    "shàng",
+    "mén"
+   ],
+   "idTuVung": "tu-1630",
+   "capHsk": 4,
+   "viet": "đến tận nhà, tới cửa"
+  },
+  {
+   "trung": "食品",
+   "pinyin": [
+    "shí",
+    "pǐn"
+   ],
+   "idTuVung": "tu-1664",
+   "capHsk": 4,
+   "viet": "thực phẩm"
+  },
+  {
+   "trung": "图",
+   "pinyin": [
+    "tú"
+   ],
+   "idTuVung": "tu-1752",
+   "capHsk": 4,
+   "viet": "hình, tranh, bản đồ"
+  },
+  {
+   "trung": "鲜",
+   "pinyin": [
+    "xiān"
+   ],
+   "idTuVung": "tu-1791",
+   "capHsk": 4,
+   "viet": "tươi; tươi sáng"
+  },
+  {
+   "trung": "修",
+   "pinyin": [
+    "xiū"
+   ],
+   "idTuVung": "tu-1832",
+   "capHsk": 4,
+   "viet": "sửa; xây dựng"
+  },
+  {
+   "trung": "值",
+   "pinyin": [
+    "zhí"
+   ],
+   "idTuVung": "tu-1938",
+   "capHsk": 4,
+   "viet": "đáng (giá); trực (ban)"
+  },
+  {
+   "trung": "快餐",
+   "pinyin": [
+    "kuài",
+    "cān"
+   ],
+   "idTuVung": "tu-1442",
+   "capHsk": 4,
+   "viet": "đồ ăn nhanh"
+  },
+  {
+   "trung": "零食",
+   "pinyin": [
+    "líng",
+    "shí"
+   ],
+   "idTuVung": "tu-1476",
+   "capHsk": 4,
+   "viet": "đồ ăn vặt"
+  },
+  {
+   "trung": "馒头",
+   "pinyin": [
+    "mán",
+    "tou"
+   ],
+   "idTuVung": "tu-1496",
+   "capHsk": 4,
+   "viet": "bánh bao không nhân, màn thầu"
+  },
+  {
+   "trung": "汽水",
+   "pinyin": [
+    "qì",
+    "shuǐ"
+   ],
+   "idTuVung": "tu-1587",
+   "capHsk": 4,
+   "viet": "nước ngọt có ga"
+  },
+  {
+   "trung": "食物",
+   "pinyin": [
+    "shí",
+    "wù"
+   ],
+   "idTuVung": "tu-1672",
+   "capHsk": 4,
+   "viet": "thức ăn, đồ ăn"
+  },
+  {
+   "trung": "酸奶",
+   "pinyin": [
+    "suān",
+    "nǎi"
+   ],
+   "idTuVung": "tu-1706",
+   "capHsk": 4,
+   "viet": "sữa chua"
+  },
+  {
+   "trung": "外套",
+   "pinyin": [
+    "wài",
+    "tào"
+   ],
+   "idTuVung": "tu-1760",
+   "capHsk": 4,
+   "viet": "áo khoác"
+  },
+  {
+   "trung": "晚餐",
+   "pinyin": [
+    "wǎn",
+    "cān"
+   ],
+   "idTuVung": "tu-1762",
+   "capHsk": 4,
+   "viet": "bữa tối"
+  },
+  {
+   "trung": "月饼",
+   "pinyin": [
+    "yuè",
+    "bing"
+   ],
+   "idTuVung": "tu-1903",
+   "capHsk": 4,
+   "viet": "bánh trung thu"
+  },
+  {
+   "trung": "早餐",
+   "pinyin": [
+    "zǎo",
+    "cān"
+   ],
+   "idTuVung": "tu-1917",
+   "capHsk": 4,
+   "viet": "bữa sáng"
+  }
+ ],
+ "baiTap": {
+  "nghe": {
+   "nhom": [
+    {
+     "tieuDe": "第一部分",
+     "kieu": "dung-sai-cau",
+     "huongDan": "判断对错。",
+     "viDu": [
+      {
+       "dong": [
+        [
+         [
+          "我想去办个信用卡，今天下午你有时间吗？陪我去一趟银行？",
+          ""
+         ]
+        ],
+        [
+         [
+          "★他打算下午去银行。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "dung"
+      },
+      {
+       "dong": [
+        [
+         [
+          "现在我很少看电视，其中一个原因是，广告太多了，不管什么时间，也不管什么节目，只要你打开电视，总能看到那么多的广告，浪费我的时间。",
+          ""
+         ]
+        ],
+        [
+         [
+          "★他喜欢看电视广告。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "sai"
+      }
+     ],
+     "cau": [
+      {
+       "so": 1,
+       "dong": [
+        [
+         [
+          "★他想买面包。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "sai",
+       "loi": [
+        "对不起，先生，那种蛋糕已经卖完了，不过，您可以尝一下这种面包，味道也不错。"
+       ]
+      },
+      {
+       "so": 2,
+       "dong": [
+        [
+         [
+          "★她想买些西红柿。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "sai",
+       "loi": [
+        "哥，一会儿你洗完车，顺便去一趟超市好吗？帮我买点香蕉，再买几斤苹果。"
+       ]
+      },
+      {
+       "so": 3,
+       "dong": [
+        [
+         [
+          "★他们在参加招聘会。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "sai",
+       "loi": [
+        "您是要参加招聘会吗？这件就挺适合的，很正式。您可以试一试，试衣间在这边。"
+       ]
+      },
+      {
+       "so": 4,
+       "dong": [
+        [
+         [
+          "★现在的房子很贵。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "dung",
+       "loi": [
+        "该不该买房子，这是个值得认真考虑的问题。因为已经很高的房价将来可能会降下来，但也有可能会变得更高。"
+       ]
+      },
+      {
+       "so": 5,
+       "dong": [
+        [
+         [
+          "★他想周日去买电脑。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "dung",
+       "loi": [
+        "家里的电脑太旧了，正好公司发了一万元奖金，我想星期天去买台电脑，你不会不同意吧？"
+       ]
+      }
+     ],
+     "am": "bt-06-1"
+    },
+    {
+     "tieuDe": "第二部分",
+     "kieu": "chon",
+     "huongDan": "请选出正确答案。",
+     "viDu": {
+      "dong": [
+       [
+        [
+         "女：该加油了，去机场的路上有加油站吗？",
+         ""
+        ]
+       ],
+       [
+        [
+         "男：有，你放心吧。",
+         ""
+        ]
+       ],
+       [
+        [
+         "问：男的主要是什么意思？",
+         ""
+        ]
+       ]
+      ],
+      "luaChon": [
+       {
+        "ma": "A",
+        "chu": [
+         [
+          "去机场",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "B",
+        "chu": [
+         [
+          "快到了",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "C",
+        "chu": [
+         [
+          "油是满的",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "D",
+        "chu": [
+         [
+          "有加油站",
+          ""
+         ]
+        ]
+       }
+      ],
+      "dapAn": "D"
+     },
+     "cau": [
+      {
+       "so": 6,
+       "dong": [],
+       "dapAn": "D",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "请假",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "唱歌",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "散步",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "买东西",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "天都这么晚了，你还出去干什么？",
+        "我们明天去上海旅游，我要去买一个轻一点的行李箱。",
+        "问：男的现在要去做什么？"
+       ]
+      },
+      {
+       "so": 7,
+       "dong": [],
+       "dapAn": "B",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "老师",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "售货员",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "律师",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "出租车司机",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "我们店的衬衫和裤子现在都在打折，您看有什么需要的？",
+        "这条裤子有蓝色的吗？找一条我试试。",
+        "问：男的最可能是做什么的？"
+       ]
+      },
+      {
+       "so": 8,
+       "dong": [],
+       "dapAn": "A",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "家具店",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "体育馆",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "图书馆",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "洗手间",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "现在买沙发能免费送货上门吗？",
+        "可以，请您留个电话，我们三日内给您送到。",
+        "问：他们最可能在哪儿？"
+       ]
+      },
+      {
+       "so": 9,
+       "dong": [],
+       "dapAn": "C",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "西红柿和香蕉",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "香蕉和葡萄",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "西红柿和葡萄",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "西红柿和苹果",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "你好，一共多少钱？",
+        "两斤西红柿，一斤葡萄，一共是……",
+        "问：女的买什么了？"
+       ]
+      },
+      {
+       "so": 10,
+       "dong": [],
+       "dapAn": "A",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "300元",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "500元",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "700元",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "1000元",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "这双鞋多少钱？",
+        "原价一千，现在打三折，很便宜。",
+        "问：这双鞋现在卖多少钱？"
+       ]
+      },
+      {
+       "so": 11,
+       "dong": [],
+       "dapAn": "B",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "逛街",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "加班",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "打球",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "买礼物",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "下班陪我去逛街怎么样？最近许多商场在打折，我想去买条裙子。",
+        "今天不行，公司加班，星期六再去吧。",
+        "问：男的要做什么？"
+       ]
+      },
+      {
+       "so": 12,
+       "dong": [],
+       "dapAn": "C",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "在做生意",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "去旅游了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "去逛街了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "衣服旧了",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "小黄又去逛街了？买什么东西了？",
+        "今天是母亲节，好多商店都在打折，我给我妈买了两件衣服。",
+        "问：关于女的，可以知道什么？"
+       ]
+      }
+     ],
+     "am": "bt-06-2"
+    },
+    {
+     "tieuDe": "第三部分",
+     "kieu": "chon",
+     "huongDan": "请选出正确答案。",
+     "viDu": {
+      "dong": [
+       [
+        [
+         "男：把这个材料复印5份，一会儿拿到会议室发给大家。",
+         ""
+        ]
+       ],
+       [
+        [
+         "女：好的。会议是下午三点吗？",
+         ""
+        ]
+       ],
+       [
+        [
+         "男：改了。三点半，推迟了半个小时。",
+         ""
+        ]
+       ],
+       [
+        [
+         "女：好，602会议室没变吧？",
+         ""
+        ]
+       ],
+       [
+        [
+         "男：对，没变。",
+         ""
+        ]
+       ],
+       [
+        [
+         "问：会议几点开始？",
+         ""
+        ]
+       ]
+      ],
+      "luaChon": [
+       {
+        "ma": "A",
+        "chu": [
+         [
+          "两点",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "B",
+        "chu": [
+         [
+          "3点",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "C",
+        "chu": [
+         [
+          "15：30",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "D",
+        "chu": [
+         [
+          "18：00",
+          ""
+         ]
+        ]
+       }
+      ],
+      "dapAn": "C"
+     },
+     "cau": [
+      {
+       "so": 13,
+       "dong": [],
+       "dapAn": "D",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "她变胖了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "衣服太贵",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "想买黄的",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "再试试白的",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "你穿这件衣服看起来又高又瘦，很漂亮。",
+        "真的呀，太好了。你说我穿哪个颜色更好呢？",
+        "你穿这个黄色的就挺好，不过白的也不错。",
+        "那我再试试白的，两个比较一下。",
+        "问：女的是什么意思？"
+       ]
+      },
+      {
+       "so": 14,
+       "dong": [],
+       "dapAn": "D",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "医生",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "老师",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "售货员",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "运动员",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "小王，你也来商场购物啊？",
+        "我要买个行李箱，您要买什么？",
+        "今天休息，所以过来逛逛。你买行李箱要去哪儿？",
+        "我周末要去外地比赛。",
+        "问：男的最可能是做什么的？"
+       ]
+      },
+      {
+       "so": 15,
+       "dong": [],
+       "dapAn": "A",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "天气很冷",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "电梯坏了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "女的去买东西",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "他们在逛街",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "外面挺冷的，你把大衣穿上吧。",
+        "不用，我就去楼下超市买果汁，马上就回来。",
+        "你顺便再买两瓶牛奶吧。",
+        "没问题。",
+        "问：根据对话，可以知道什么？"
+       ],
+       "chacChan": false,
+       "lyDo": "Hội thoại nói rõ \"bên ngoài khá lạnh\" nên chọn A; nếu người đi siêu thị là người nữ thì C cũng đúng (máy không phân biệt được giọng)."
+      },
+      {
+       "so": 16,
+       "dong": [],
+       "dapAn": "B",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "不好看",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "不好用",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "很便宜",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "很好用",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "你在做什么呢？",
+        "我上网呢，想买个新的笔记本电脑。",
+        "你那台电脑是该换了。",
+        "用了两年多了，现在特别慢，太不好用了。",
+        "问：女的觉得那台电脑怎么样？"
+       ]
+      },
+      {
+       "so": 17,
+       "dong": [],
+       "dapAn": "D",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "西红柿",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "蛋糕",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "鸡蛋",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "面条",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "中午吃西红柿鸡蛋面怎么样？",
+        "好啊，不过冰箱里好像没有面条了。",
+        "那我们现在去超市买。",
+        "好的。",
+        "问：他们中午想吃什么？"
+       ]
+      },
+      {
+       "so": 18,
+       "dong": [],
+       "dapAn": "A",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "衣服在打折",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "男的是律师",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "顾客不满意",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "裙子卖完了",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "现在我们店内的衣服都打八折，您看看有没有喜欢的。",
+        "这条裙子不错，还有别的颜色吗？",
+        "还有红色和黑色，您皮肤好，这几个颜色都适合您。",
+        "给我拿条红色中号的，我试试。",
+        "问：根据对话，下列哪个正确？"
+       ]
+      },
+      {
+       "so": 19,
+       "dong": [],
+       "dapAn": "D",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "冰箱",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "电视",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "空调",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "洗衣机",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "王先生，您放心，只要是在我们店购买的洗衣机，一年内出现任何质量问题，我们都会免费给您修理。这是保修卡，使用中遇到什么问题，您可以通过上面的电话联系我们。",
+        "问：王先生在买什么？"
+       ]
+      },
+      {
+       "so": 20,
+       "dong": [],
+       "dapAn": "C",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "一个月",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "半年",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "一年",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "两年",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "（同上一段话）",
+        "问：保修期是多长时间？"
+       ]
+      },
+      {
+       "so": 21,
+       "dong": [],
+       "dapAn": "A",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "很高兴",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "很难过",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "不感兴趣",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "很有礼貌",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "我昨天和同事去逛街，看到一个我一直想要的包，我笑着对同事说：“就是它，终于被我找到了！”我拿起包就问售货员：“这个包怎么卖？”这时旁边一个帅哥很客气地对我说：“你喜欢这个包？”我说：“是。”他笑着说：“可是这是我的包。”",
+        "问：看到那个包，说话人怎么样？"
+       ]
+      },
+      {
+       "so": 22,
+       "dong": [],
+       "dapAn": "D",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "商店的",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "同事的",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "售货员的",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "一位顾客的",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "（同上一段话）",
+        "问：那个包是谁的？"
+       ]
+      }
+     ],
+     "am": "bt-06-3"
+    }
+   ],
+   "loiNghe": {
+    "1": [
+     "对不起，先生，那种蛋糕已经卖完了，不过，您可以尝一下这种面包，味道也不错。"
+    ],
+    "2": [
+     "哥，一会儿你洗完车，顺便去一趟超市好吗？帮我买点香蕉，再买几斤苹果。"
+    ],
+    "3": [
+     "您是要参加招聘会吗？这件就挺适合的，很正式。您可以试一试，试衣间在这边。"
+    ],
+    "4": [
+     "该不该买房子，这是个值得认真考虑的问题。因为已经很高的房价将来可能会降下来，但也有可能会变得更高。"
+    ],
+    "5": [
+     "家里的电脑太旧了，正好公司发了一万元奖金，我想星期天去买台电脑，你不会不同意吧？"
+    ],
+    "6": [
+     "天都这么晚了，你还出去干什么？",
+     "我们明天去上海旅游，我要去买一个轻一点的行李箱。",
+     "问：男的现在要去做什么？"
+    ],
+    "7": [
+     "我们店的衬衫和裤子现在都在打折，您看有什么需要的？",
+     "这条裤子有蓝色的吗？找一条我试试。",
+     "问：男的最可能是做什么的？"
+    ],
+    "8": [
+     "现在买沙发能免费送货上门吗？",
+     "可以，请您留个电话，我们三日内给您送到。",
+     "问：他们最可能在哪儿？"
+    ],
+    "9": [
+     "你好，一共多少钱？",
+     "两斤西红柿，一斤葡萄，一共是……",
+     "问：女的买什么了？"
+    ],
+    "10": [
+     "这双鞋多少钱？",
+     "原价一千，现在打三折，很便宜。",
+     "问：这双鞋现在卖多少钱？"
+    ],
+    "11": [
+     "下班陪我去逛街怎么样？最近许多商场在打折，我想去买条裙子。",
+     "今天不行，公司加班，星期六再去吧。",
+     "问：男的要做什么？"
+    ],
+    "12": [
+     "小黄又去逛街了？买什么东西了？",
+     "今天是母亲节，好多商店都在打折，我给我妈买了两件衣服。",
+     "问：关于女的，可以知道什么？"
+    ],
+    "13": [
+     "你穿这件衣服看起来又高又瘦，很漂亮。",
+     "真的呀，太好了。你说我穿哪个颜色更好呢？",
+     "你穿这个黄色的就挺好，不过白的也不错。",
+     "那我再试试白的，两个比较一下。",
+     "问：女的是什么意思？"
+    ],
+    "14": [
+     "小王，你也来商场购物啊？",
+     "我要买个行李箱，您要买什么？",
+     "今天休息，所以过来逛逛。你买行李箱要去哪儿？",
+     "我周末要去外地比赛。",
+     "问：男的最可能是做什么的？"
+    ],
+    "15": [
+     "外面挺冷的，你把大衣穿上吧。",
+     "不用，我就去楼下超市买果汁，马上就回来。",
+     "你顺便再买两瓶牛奶吧。",
+     "没问题。",
+     "问：根据对话，可以知道什么？"
+    ],
+    "16": [
+     "你在做什么呢？",
+     "我上网呢，想买个新的笔记本电脑。",
+     "你那台电脑是该换了。",
+     "用了两年多了，现在特别慢，太不好用了。",
+     "问：女的觉得那台电脑怎么样？"
+    ],
+    "17": [
+     "中午吃西红柿鸡蛋面怎么样？",
+     "好啊，不过冰箱里好像没有面条了。",
+     "那我们现在去超市买。",
+     "好的。",
+     "问：他们中午想吃什么？"
+    ],
+    "18": [
+     "现在我们店内的衣服都打八折，您看看有没有喜欢的。",
+     "这条裙子不错，还有别的颜色吗？",
+     "还有红色和黑色，您皮肤好，这几个颜色都适合您。",
+     "给我拿条红色中号的，我试试。",
+     "问：根据对话，下列哪个正确？"
+    ],
+    "19": [
+     "王先生，您放心，只要是在我们店购买的洗衣机，一年内出现任何质量问题，我们都会免费给您修理。这是保修卡，使用中遇到什么问题，您可以通过上面的电话联系我们。",
+     "问：王先生在买什么？"
+    ],
+    "20": [
+     "（同上一段话）",
+     "问：保修期是多长时间？"
+    ],
+    "21": [
+     "我昨天和同事去逛街，看到一个我一直想要的包，我笑着对同事说：“就是它，终于被我找到了！”我拿起包就问售货员：“这个包怎么卖？”这时旁边一个帅哥很客气地对我说：“你喜欢这个包？”我说：“是。”他笑着说：“可是这是我的包。”",
+     "问：看到那个包，说话人怎么样？"
+    ],
+    "22": [
+     "（同上一段话）",
+     "问：那个包是谁的？"
+    ]
+   },
+   "am": [
+    "bt-06-1",
+    "bt-06-2",
+    "bt-06-3"
+   ]
+  },
+  "doc": {
+   "nhom": [
+    {
+     "tieuDe": "第一部分",
+     "kieu": "dien-tu",
+     "huongDan": "选词填空。",
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": [
+        [
+         "情况",
+         ""
+        ]
+       ]
+      },
+      {
+       "ma": "B",
+       "chu": [
+        [
+         "获得",
+         ""
+        ]
+       ]
+      },
+      {
+       "ma": "C",
+       "chu": [
+        [
+         "举办",
+         ""
+        ]
+       ]
+      },
+      {
+       "ma": "D",
+       "chu": [
+        [
+         "坚持",
+         ""
+        ]
+       ]
+      },
+      {
+       "ma": "E",
+       "chu": [
+        [
+         "所有",
+         ""
+        ]
+       ]
+      }
+     ],
+     "viDu": {
+      "dong": [
+       [
+        [
+         "她每天都",
+         ""
+        ],
+        [
+         "__",
+         "D"
+        ],
+        [
+         "走路上下班，所以身体一直很不错。",
+         ""
+        ]
+       ]
+      ],
+      "luaChon": [],
+      "dapAn": "D"
+     },
+     "cau": [
+      {
+       "so": 23,
+       "dong": [
+        [
+         [
+          "你应该学会说“不”，而不是",
+          ""
+         ],
+         [
+          "__",
+          ""
+         ],
+         [
+          "的要求都接受。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "E"
+      },
+      {
+       "so": 24,
+       "dong": [
+        [
+         [
+          "没想到她第一次参加比赛就",
+          ""
+         ],
+         [
+          "__",
+          ""
+         ],
+         [
+          "了这么大的成功。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "B"
+      },
+      {
+       "so": 25,
+       "dong": [
+        [
+         [
+          "您说的这个",
+          ""
+         ],
+         [
+          "__",
+          ""
+         ],
+         [
+          "很重要，我们今天就安排人去调查。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "A"
+      },
+      {
+       "so": 26,
+       "dong": [
+        [
+         [
+          "我们学校经常会",
+          ""
+         ],
+         [
+          "__",
+          ""
+         ],
+         [
+          "一些活动来丰富学生们的生活。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "C"
+      }
+     ]
+    },
+    {
+     "tieuDe": "第一部分",
+     "kieu": "dien-tu",
+     "huongDan": "选词填空。",
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": [
+        [
+         "支持",
+         ""
+        ]
+       ]
+      },
+      {
+       "ma": "B",
+       "chu": [
+        [
+         "方面",
+         ""
+        ]
+       ]
+      },
+      {
+       "ma": "C",
+       "chu": [
+        [
+         "温度",
+         ""
+        ]
+       ]
+      },
+      {
+       "ma": "D",
+       "chu": [
+        [
+         "竟然",
+         ""
+        ]
+       ]
+      },
+      {
+       "ma": "E",
+       "chu": [
+        [
+         "小说",
+         ""
+        ]
+       ]
+      }
+     ],
+     "viDu": {
+      "dong": [
+       [
+        [
+         "A：今天真冷啊，好像白天最高",
+         ""
+        ],
+        [
+         "__",
+         "C"
+        ],
+        [
+         "才2℃。",
+         ""
+        ]
+       ],
+       [
+        [
+         "B：刚才电视里说明天更冷。",
+         ""
+        ]
+       ]
+      ],
+      "luaChon": [],
+      "dapAn": "C"
+     },
+     "cau": [
+      {
+       "so": 27,
+       "dong": [
+        [
+         [
+          "A：呀，你的这个行李箱",
+          ""
+         ],
+         [
+          "__",
+          ""
+         ],
+         [
+          "跟我的完全一样。",
+          ""
+         ]
+        ],
+        [
+         [
+          "B：那是我去年夏天买的，你是什么时候买的？",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "D"
+      },
+      {
+       "so": 28,
+       "dong": [
+        [
+         [
+          "A：这本",
+          ""
+         ],
+         [
+          "__",
+          ""
+         ],
+         [
+          "很有意思，我差不多明天就能看完，后天见面时就可以还你。",
+          ""
+         ]
+        ],
+        [
+         [
+          "B：不着急，你慢慢看，周末给我吧。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "E"
+      },
+      {
+       "so": 29,
+       "dong": [
+        [
+         [
+          "A：王教授，感谢您对我们工作的",
+          ""
+         ],
+         [
+          "__",
+          ""
+         ],
+         [
+          "。",
+          ""
+         ]
+        ],
+        [
+         [
+          "B：别客气，这是我应该做的。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "A"
+      },
+      {
+       "so": 30,
+       "dong": [
+        [
+         [
+          "A：你有没有李律师的电话？我想问他几个法律",
+          ""
+         ],
+         [
+          "__",
+          ""
+         ],
+         [
+          "的问题。",
+          ""
+         ]
+        ],
+        [
+         [
+          "B：有，我发到你手机上，你直接跟他联系就可以。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "B"
+      }
+     ]
+    },
+    {
+     "tieuDe": "第二部分",
+     "kieu": "sap-xep-doan",
+     "huongDan": "排列顺序。",
+     "viDu": {
+      "dong": [],
+      "luaChon": [
+       {
+        "ma": "A",
+        "chu": [
+         [
+          "可是今天起晚了",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "B",
+        "chu": [
+         [
+          "平时我骑自行车上下班",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "C",
+        "chu": [
+         [
+          "所以就打车来公司",
+          ""
+         ]
+        ]
+       }
+      ],
+      "dapAn": "BAC"
+     },
+     "cau": [
+      {
+       "so": 31,
+       "dong": [],
+       "dapAn": "CAB",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "现在只卖300块",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "原价是现在的两倍多呢，我找一件您试试吧",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "这种裙子今年非常流行，质量很好",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 32,
+       "dong": [],
+       "dapAn": "CAB",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "他是我大学时的同学",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "毕业后我们就再也没联系过",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "没想到中午我去取护照时竟然遇到他了",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 33,
+       "dong": [],
+       "dapAn": "BAC",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "但是他很诚实",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "小关的脾气有时候是有点儿差",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "是个值得相信的人",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 34,
+       "dong": [],
+       "dapAn": "BAC",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "这种情况下，就需要及时交流",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "两个人在一起，总会遇到问题",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "如果不这样的话，关系就可能会越来越远",
+           ""
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tieuDe": "第三部分",
+     "kieu": "chon",
+     "huongDan": "请选出正确答案。",
+     "viDu": {
+      "dong": [
+       [
+        [
+         "她很活泼，说话很有趣，总能给我们带来快乐，我们都很喜欢和她在一起。",
+         ""
+        ]
+       ],
+       [
+        [
+         "★她是个什么样的人？",
+         ""
+        ]
+       ]
+      ],
+      "luaChon": [
+       {
+        "ma": "A",
+        "chu": [
+         [
+          "幽默",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "B",
+        "chu": [
+         [
+          "马虎",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "C",
+        "chu": [
+         [
+          "骄傲",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "D",
+        "chu": [
+         [
+          "害羞",
+          ""
+         ]
+        ]
+       }
+      ],
+      "dapAn": "A"
+     },
+     "doanVan": [
+      {
+       "tu": 40,
+       "den": 41,
+       "dong": [
+        [
+         [
+          "顾客朋友们，本超市现举行“购物送好礼”活动，购物满100元即可获得可乐一瓶，满500元可获得葡萄酒一瓶。另外，还有水果打折活动，其中，苹果9折，葡萄8折，香蕉、西瓜6折。欢迎选购！祝您购物愉快！",
+          ""
+         ]
+        ]
+       ],
+       "hinh": []
+      },
+      {
+       "tu": 42,
+       "den": 43,
+       "dong": [
+        [
+         [
+          "你卖的东西可不可以比别人卖的价格高？这主要要看东西的质量。如果质量比别人的好，那么价格比别人的贵一点儿也没关系。另外，环境和服务水平也很重要。质量完全一样的东西，但如果环境和服务更好，那么即使贵一点儿，大家也能接受。",
+          ""
+         ]
+        ]
+       ],
+       "hinh": []
+      }
+     ],
+     "cau": [
+      {
+       "so": 35,
+       "dong": [
+        [
+         [
+          "实际上，售货员太热情地为顾客介绍这、介绍那，会让我觉得极不舒服。许多人在逛商场时喜欢自己看、自己选，而不愿意总是被别人打扰。",
+          ""
+         ]
+        ],
+        [
+         [
+          "★“我”在逛商场时：",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "B",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "觉得无聊",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "喜欢自己选",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "很少考虑价格",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "喜欢售货员介绍",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 36,
+       "dong": [
+        [
+         [
+          "做生意讲的是“一分钱一分货”，意思是说货物的质量和价格有很大的关系，所以人们经常说“便宜没好货，好货不便宜”。",
+          ""
+         ]
+        ],
+        [
+         [
+          "★一般情况下，贵的东西：",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "D",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "广告多",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "赚得多",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "不好卖",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "质量好",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 37,
+       "dong": [
+        [
+         [
+          "每到换季或者节假日的时候，各大商场都会举办一些打折活动来吸引顾客。这样人们就能花很少的钱买到质量不错的东西，有时一样的东西甚至能比平时少花一半的钱。",
+          ""
+         ]
+        ],
+        [
+         [
+          "★商场举办活动是为了：",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "B",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "检查质量",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "吸引顾客",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "举行招聘会",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "提高服务水平",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 38,
+       "dong": [
+        [
+         [
+          "如果一个星期内发现有任何质量问题，我们都可以免费为您换，但是购物小票一定要留好。如果没有购物小票，我们是没法给您换的。",
+          ""
+         ]
+        ],
+        [
+         [
+          "★说话人提醒他：",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "B",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "看购物小票",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "留着购物小票",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "一个月以内换",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "东西不能换",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 39,
+       "dong": [
+        [
+         [
+          "小姐，这些菜是绿色食品，不仅很好吃，而且对身体也很有好处，所以价格要比其他菜贵一些。",
+          ""
+         ]
+        ],
+        [
+         [
+          "★这些菜的特点是：",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "D",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "干净",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "便宜",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "味道不太好",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "对身体好",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 40,
+       "dong": [
+        [
+         [
+          "★购物满100元能获得什么礼物？",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "C",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "西红柿",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "葡萄酒",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "可乐",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "西瓜",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 41,
+       "dong": [
+        [
+         [
+          "★根据这段话，可以知道：",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "C",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "超市生意很好",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "葡萄酒半价",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "有些水果打折",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "饮料免费",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 42,
+       "dong": [
+        [
+         [
+          "★这段话主要想说明，质量好的东西可以：",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "A",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "卖得贵",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "卖得快",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "用得久",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "很流行",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 43,
+       "dong": [
+        [
+         [
+          "★质量相同的东西，怎样能卖更高的价格？",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "D",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "做广告",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "送礼物",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "免费试用",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "提高服务水平",
+           ""
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "loiNghe": {}
+  },
+  "viet": {
+   "nhom": [
+    {
+     "tieuDe": "第一部分",
+     "kieu": "sap-xep-tu",
+     "huongDan": "完成句子。",
+     "viDu": {
+      "manh": [
+       "那座桥",
+       "800年的",
+       "历史",
+       "有",
+       "了"
+      ],
+      "dapAn": [
+       "那座桥有800年的历史了。"
+      ]
+     },
+     "cau": [
+      {
+       "so": 44,
+       "manh": [
+        "这双袜子",
+        "给我的",
+        "是",
+        "弟弟"
+       ],
+       "dapAn": [
+        "这双袜子是弟弟给我的。"
+       ]
+      },
+      {
+       "so": 45,
+       "manh": [
+        "水",
+        "瓶子",
+        "的",
+        "满了",
+        "里"
+       ],
+       "dapAn": [
+        "瓶子里的水满了。"
+       ]
+      },
+      {
+       "so": 46,
+       "manh": [
+        "饮料",
+        "火车上",
+        "不提供",
+        "免费的"
+       ],
+       "dapAn": [
+        "火车上不提供免费的饮料。"
+       ]
+      },
+      {
+       "so": 47,
+       "manh": [
+        "举行",
+        "这次电影艺术节",
+        "北京",
+        "会",
+        "在"
+       ],
+       "dapAn": [
+        "这次电影艺术节会在北京举行。"
+       ]
+      },
+      {
+       "so": 48,
+       "manh": [
+        "对",
+        "非常感谢您",
+        "理解和支持",
+        "我们工作的"
+       ],
+       "dapAn": [
+        "非常感谢您对我们工作的理解和支持。"
+       ]
+      }
+     ]
+    },
+    {
+     "tieuDe": "第二部分",
+     "kieu": "viet-hinh",
+     "huongDan": "看图，用词造句。",
+     "viDu": {
+      "hinh": "bai-06/bt-p60-vd.webp",
+      "tuGoiY": "乒乓球",
+      "thamKhao": [
+       "她很喜欢打乒乓球。"
+      ]
+     },
+     "cau": [
+      {
+       "so": 49,
+       "hinh": "bai-06/bt-p60-49.webp",
+       "tuGoiY": "尝",
+       "thamKhao": [
+        "她正在尝自己做的菜。"
+       ]
+      },
+      {
+       "so": 50,
+       "hinh": "bai-06/bt-p60-50.webp",
+       "tuGoiY": "轻",
+       "thamKhao": [
+        "这个盒子很轻，一点儿也不重。"
+       ]
+      }
+     ]
+    }
+   ],
+   "loiNghe": {}
+  }
+ },
+ "canKiemTra": [
+  "Bản dịch tiếng Việt, giải thích ngữ pháp, đáp án mẫu là bản nháp của Claude, chưa có người duyệt.",
+  "Pinyin chép tay từ sách (đã đối chiếu tự động với từ điển); ghi chú biến điệu do máy sinh theo quy tắc.",
+  "Nghĩa Việt của từ mới là nghĩa theo ngữ cảnh bài; sách theo chuẩn HSK 2009, app đánh dấu từ thuộc HSK 2025.",
+  "Đáp án phần khởi động do Claude suy ra, sách không in đáp án."
+ ],
+ "chuHanBai": [
+  {
+   "chu": "汁",
+   "tu": {
+    "trung": "果汁",
+    "pinyin": [
+     "guǒ",
+     "zhī"
+    ],
+    "viet": "nước hoa quả"
+   }
+  },
+  {
+   "chu": "货",
+   "tu": {
+    "trung": "售货员",
+    "pinyin": [
+     "shòu",
+     "huò",
+     "yuán"
+    ],
+    "viet": "nhân viên bán hàng"
+   }
+  },
+  {
+   "chu": "袜",
+   "tu": {
+    "trung": "袜子",
+    "pinyin": [
+     "wà",
+     "zi"
+    ],
+    "viet": "tất, vớ"
+   }
+  },
+  {
+   "chu": "扰",
+   "tu": {
+    "trung": "打扰",
+    "pinyin": [
+     "dǎ",
+     "rǎo"
+    ],
+    "viet": "làm phiền, quấy rầy"
+   }
+  },
+  {
+   "chu": "竟",
+   "tu": {
+    "trung": "竟然",
+    "pinyin": [
+     "jìng",
+     "rán"
+    ],
+    "viet": "thế mà, không ngờ"
+   }
+  },
+  {
+   "chu": "柿",
+   "tu": {
+    "trung": "西红柿",
+    "pinyin": [
+     "xī",
+     "hóng",
+     "shì"
+    ],
+    "viet": "cà chua"
+   }
+  },
+  {
+   "chu": "之",
+   "tu": {
+    "trung": "百分之",
+    "pinyin": [
+     "bǎi",
+     "fēn",
+     "zhī"
+    ],
+    "viet": "phần trăm"
+   }
+  },
+  {
+   "chu": "倍",
+   "tu": {
+    "trung": "倍",
+    "pinyin": [
+     "bèi"
+    ],
+    "viet": "lần (gấp bao nhiêu lần)"
+   }
+  },
+  {
+   "chu": "皮",
+   "tu": {
+    "trung": "皮肤",
+    "pinyin": [
+     "pí",
+     "fū"
+    ],
+    "viet": "da"
+   }
+  },
+  {
+   "chu": "肤",
+   "tu": {
+    "trung": "皮肤",
+    "pinyin": [
+     "pí",
+     "fū"
+    ],
+    "viet": "da"
+   }
+  },
+  {
+   "chu": "值",
+   "tu": {
+    "trung": "值得",
+    "pinyin": [
+     "zhí",
+     "de"
+    ],
+    "viet": "đáng"
+   }
+  },
+  {
+   "chu": "免",
+   "tu": {
+    "trung": "免费",
+    "pinyin": [
+     "miǎn",
+     "fèi"
+    ],
+    "viet": "miễn phí"
+   }
+  },
+  {
+   "chu": "修",
+   "tu": {
+    "trung": "修理",
+    "pinyin": [
+     "xiū",
+     "lǐ"
+    ],
+    "viet": "sửa chữa"
+   }
+  },
+  {
+   "chu": "举",
+   "tu": {
+    "trung": "举行",
+    "pinyin": [
+     "jǔ",
+     "xíng"
+    ],
+    "viet": "tổ chức (cuộc họp, sự kiện)"
+   }
+  },
+  {
+   "chu": "获",
+   "tu": {
+    "trung": "获得",
+    "pinyin": [
+     "huò",
+     "dé"
+    ],
+    "viet": "nhận được, giành được"
+   }
+  },
+  {
+   "chu": "况",
+   "tu": {
+    "trung": "情况",
+    "pinyin": [
+     "qíng",
+     "kuàng"
+    ],
+    "viet": "tình hình, tình huống"
+   }
+  },
+  {
+   "chu": "例",
+   "tu": {
+    "trung": "例如",
+    "pinyin": [
+     "lì",
+     "rú"
+    ],
+    "viet": "ví dụ như"
+   }
+  },
+  {
+   "chu": "降",
+   "tu": {
+    "trung": "降低",
+    "pinyin": [
+     "jiàng",
+     "dī"
+    ],
+    "viet": "hạ thấp, giảm"
+   }
+  },
+  {
+   "chu": "低",
+   "tu": {
+    "trung": "降低",
+    "pinyin": [
+     "jiàng",
+     "dī"
+    ],
+    "viet": "hạ thấp, giảm"
+   }
+  },
+  {
+   "chu": "取",
+   "tu": {
+    "trung": "取得",
+    "pinyin": [
+     "qǔ",
+     "dé"
+    ],
+    "viet": "giành được, đạt được"
+   }
+  },
+  {
+   "chu": "食",
+   "tu": {
+    "trung": "食品",
+    "pinyin": [
+     "shí",
+     "pǐn"
+    ],
+    "viet": "thực phẩm"
+   }
+  },
+  {
+   "chu": "餐",
+   "tu": {
+    "trung": "快餐",
+    "pinyin": [
+     "kuài",
+     "cān"
+    ],
+    "viet": "đồ ăn nhanh"
+   }
+  },
+  {
+   "chu": "馒",
+   "tu": {
+    "trung": "馒头",
+    "pinyin": [
+     "mán",
+     "tou"
+    ],
+    "viet": "bánh bao không nhân, màn thầu"
+   }
+  },
+  {
+   "chu": "酸",
+   "tu": {
+    "trung": "酸奶",
+    "pinyin": [
+     "suān",
+     "nǎi"
+    ],
+    "viet": "sữa chua"
+   }
+  },
+  {
+   "chu": "套",
+   "tu": {
+    "trung": "外套",
+    "pinyin": [
+     "wài",
+     "tào"
+    ],
+    "viet": "áo khoác"
+   }
+  },
+  {
+   "chu": "饼",
+   "tu": {
+    "trung": "月饼",
+    "pinyin": [
+     "yuè",
+     "bing"
+    ],
+    "viet": "bánh trung thu"
+   }
+  }
+ ]
+}

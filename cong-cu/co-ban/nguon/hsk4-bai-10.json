@@ -1,0 +1,339 @@
+{
+ "_ghiChu": "Chép tay từ HSK标准教程4（上）, bài 10 (trang sách 116–128 = trang PDF 128–140). Pinyin theo 拼音课文 của sách, thanh GỐC. Bản dịch Việt, giải thích ngữ pháp, đáp án mẫu là bản nháp của Claude. Đáp án khởi động suy từ ảnh. Bài tập 不过—但是 câu 4: Claude chấm 但是 sai vì đây là lời gợi ý nhẹ nhàng (sách không in đáp án). Bỏ: khởi động 2 (bảng tự chọn).",
+ "bai": 10,
+ "quyen": "上",
+ "ten": ["幸福的标准", "xìng fú de biāo zhǔn", "Tiêu chuẩn của hạnh phúc"],
+ "trangPdf": [128, 140],
+ "khoiDong": {
+  "tieuDe": "Ghép từ với ảnh",
+  "trang": 128,
+  "anh": ["A", "B", "C", "D", "E", "F"],
+  "khung": {
+   "A": [0.220, 0.209, 0.436, 0.312],
+   "B": [0.463, 0.209, 0.677, 0.312],
+   "C": [0.703, 0.209, 0.919, 0.312],
+   "D": [0.220, 0.338, 0.436, 0.440],
+   "E": [0.463, 0.338, 0.677, 0.440],
+   "F": [0.703, 0.338, 0.919, 0.440]
+  },
+  "tu": [
+   ["兴奋", "xīng fèn", "F"],
+   ["硕士", "shuò shì", "A"],
+   ["困", "kùn", "E"],
+   ["翻译", "fān yì", "B"],
+   ["拉", "lā", "D"],
+   ["躺", "tǎng", "C"]
+  ]
+ },
+ "hoiThoai": [
+  {
+   "am": "10-1",
+   "boiCanh": ["孙月和王静聊王静的生活情况", "Sūn Yuè hé Wáng Jìng liáo Wáng Jìng de shēng huó qíng kuàng", "Tôn Nguyệt và Vương Tĩnh nói chuyện về cuộc sống của Vương Tĩnh"],
+   "cau": [
+    ["孙月", "礼拜天有空儿吗？陪我去逛街怎么样？我想去给丈夫买个生日礼物。", "lǐ bài tiān yǒu kòngr _ ma péi wǒ qù guàng jiē zěn me yàng wǒ xiǎng qù gěi zhàng fu mǎi ge shēng rì lǐ wù", "Chủ nhật cậu rảnh không? Đi dạo phố với mình nhé? Mình muốn mua quà sinh nhật cho chồng."],
+    ["王静", "我可能去不了，最近事情多。", "wǒ kě néng qù bu liǎo zuì jìn shì qing duō", "Chắc mình không đi được, dạo này nhiều việc."],
+    ["孙月", "你最近是不是工作特别忙？", "nǐ zuì jìn shì bu shì gōng zuò tè bié máng", "Dạo này công việc của cậu bận lắm à?"],
+    ["王静", "我现在上有老，下有小。除了工作以外，家里还有母亲和儿子需要照顾。", "wǒ xiàn zài shàng yǒu lǎo xià yǒu xiǎo chú le gōng zuò yǐ wài jiā li hái yǒu mǔ qīn hé ér zi xū yào zhào gù", "Giờ mình trên có già, dưới có trẻ. Ngoài công việc, ở nhà còn mẹ và con trai cần chăm sóc."],
+    ["孙月", "真是辛苦啊！你最近脸色不太好，是不是哪儿不舒服？要注意身体啊。", "zhēn shì xīn kǔ a nǐ zuì jìn liǎn sè bù tài hǎo shì bu shì nǎr _ bù shū fu yào zhù yì shēn tǐ a", "Vất vả thật! Dạo này sắc mặt cậu không tốt lắm, có chỗ nào không khoẻ không? Phải chú ý sức khoẻ đấy."],
+    ["王静", "没事儿，谢谢！不过现在我很幸福，因为在母亲面前我可以做一个永远长不大的孩子；在孩子面前我又是个能照顾他的母亲，这让我有了努力的方向。", "méi shìr _ xiè xie bù guò xiàn zài wǒ hěn xìng fú yīn wèi zài mǔ qīn miàn qián wǒ kě yǐ zuò yī ge yǒng yuǎn zhǎng bu dà de hái zi zài hái zi miàn qián wǒ yòu shì ge néng zhào gù tā de mǔ qīn zhè ràng wǒ yǒu le nǔ lì de fāng xiàng", "Không sao, cảm ơn cậu! Có điều bây giờ mình rất hạnh phúc, vì trước mặt mẹ mình được làm đứa trẻ mãi không lớn; trước mặt con mình lại là người mẹ chăm sóc được con, điều này cho mình hướng để cố gắng."]
+   ],
+   "tuMoi": [
+    ["礼拜天", "lǐ bài tiān", "danh từ", "chủ nhật"],
+    ["空儿", "kòngr _", "danh từ", "thời gian rảnh"],
+    ["母亲", "mǔ qīn", "danh từ", "mẹ"],
+    ["不过", "bù guò", "liên từ", "nhưng, có điều"],
+    ["永远", "yǒng yuǎn", "phó từ", "mãi mãi"],
+    ["方向", "fāng xiàng", "danh từ", "phương hướng"]
+   ]
+  },
+  {
+   "am": "10-2",
+   "boiCanh": ["高老师和李老师在谈幸福", "Gāo lǎo shī hé Lǐ lǎo shī zài tán xìng fú", "Cô Cao và thầy Lý nói chuyện về hạnh phúc"],
+   "cau": [
+    ["高老师", "你看人家王老师，刚来这儿工作三年就当了教授，还有个好妻子，真让人羡慕！", "nǐ kàn rén jia Wáng lǎo shī gāng lái zhèr _ gōng zuò sān nián jiù dāng le jiào shòu hái yǒu ge hǎo qī zi zhēn ràng rén xiàn mù", "Thầy xem thầy Vương kìa, mới đến đây làm ba năm đã thành giáo sư, lại có vợ tốt, thật đáng ngưỡng mộ!"],
+    ["李老师", "其实，你在别人眼中也是很幸福的，只是你自己没有发现。", "qí shí nǐ zài bié rén yǎn zhōng yě shì hěn xìng fú de zhǐ shì nǐ zì jǐ méi yǒu fā xiàn", "Thật ra trong mắt người khác cô cũng rất hạnh phúc, chỉ là cô không nhận ra thôi."],
+    ["高老师", "是吗？我哪能跟王老师比啊？", "shì ma wǒ nǎ néng gēn Wáng lǎo shī bǐ a", "Thế à? Tôi sao so được với thầy Vương?"],
+    ["李老师", "你有一个漂亮的女儿，还那么优秀，硕士毕业后就当了翻译。", "nǐ yǒu yī ge piào liang de nǚ ér hái nà me yōu xiù shuò shì bì yè hòu jiù dāng le fān yì", "Cô có cô con gái xinh xắn, lại giỏi giang, tốt nghiệp thạc sĩ xong là làm phiên dịch."],
+    ["高老师", "我女儿确实不错，记得她刚拿到第一个月工资时，就兴奋地拉着我和她爸俩去商场，给我们买礼物，那时我和她爸心里别提多美了！", "wǒ nǚ ér què shí bù cuò jì de tā gāng ná dào dì yī ge yuè gōng zī shí jiù xīng fèn de lā zhe wǒ hé tā bà liǎ qù shāng chǎng gěi wǒ men mǎi lǐ wù nà shí wǒ hé tā bà xīn li bié tí duō měi le", "Con gái tôi đúng là giỏi, nhớ hồi vừa nhận tháng lương đầu, nó hớn hở kéo cả tôi và bố nó đi trung tâm thương mại mua quà, lúc đó vợ chồng tôi sướng không tả nổi!"],
+    ["李老师", "所以说每个人有每个人的生活，不用羡慕别人。你羡慕别人的时候，他们可能也正在羡慕你呢。", "suǒ yǐ shuō měi ge rén yǒu měi ge rén de shēng huó bù yòng xiàn mù bié rén nǐ xiàn mù bié rén de shí hou tā men kě néng yě zhèng zài xiàn mù nǐ ne", "Thế nên mới nói mỗi người có cuộc sống riêng, không cần ngưỡng mộ người khác. Lúc cô ngưỡng mộ người ta, có khi người ta cũng đang ngưỡng mộ cô đấy."]
+   ],
+   "tuMoi": [
+    ["优秀", "yōu xiù", "tính từ", "ưu tú, xuất sắc"],
+    ["硕士", "shuò shì", "danh từ", "thạc sĩ"],
+    ["翻译", "fān yì", "danh từ", "phiên dịch viên"],
+    ["确实", "què shí", "phó từ", "quả thật, đúng là"],
+    ["兴奋", "xīng fèn", "tính từ", "hào hứng, phấn khích"],
+    ["拉", "lā", "động từ", "kéo"]
+   ]
+  },
+  {
+   "am": "10-3",
+   "boiCanh": ["小雨和小夏聊找工作的事情", "Xiǎo yǔ hé xiǎo Xià liáo zhǎo gōng zuò de shì qing", "Tiểu Vũ và Tiểu Hạ nói chuyện tìm việc"],
+   "cau": [
+    ["小雨", "时间过得真快，马上就要毕业了。毕业后你打算做什么？", "shí jiān guò de zhēn kuài mǎ shàng jiù yào bì yè le bì yè hòu nǐ dǎ suàn zuò shén me", "Thời gian trôi nhanh thật, sắp tốt nghiệp rồi. Tốt nghiệp xong cậu định làm gì?"],
+    ["小夏", "我还没想好呢，正想听听你的建议。你觉得在选择职业时，收入重要吗？", "wǒ hái méi xiǎng hǎo ne zhèng xiǎng tīng ting nǐ de jiàn yì nǐ jué de zài xuǎn zé zhí yè shí shōu rù zhòng yào ma", "Mình chưa nghĩ ra, đang muốn nghe góp ý của cậu. Cậu thấy khi chọn nghề, thu nhập có quan trọng không?"],
+    ["小雨", "在我看来，赚钱多少不是最重要的，兴趣才是关键。只有做自己喜欢的事，才会觉得幸福，将来也会有更好的发展。", "zài wǒ kàn lái zhuàn qián duō shao bù shì zuì zhòng yào de xìng qù cái shì guān jiàn zhǐ yǒu zuò zì jǐ xǐ huan de shì cái huì jué de xìng fú jiāng lái yě huì yǒu gèng hǎo de fā zhǎn", "Theo mình, kiếm được nhiều hay ít không phải quan trọng nhất, hứng thú mới là then chốt. Chỉ khi làm việc mình thích mới thấy hạnh phúc, sau này cũng phát triển tốt hơn."],
+    ["小夏", "我也这么想。如果我带着热情去做自己喜欢的工作，就不会感到累。不过，现在什么东西都那么贵，生活压力太大了，没有钱也不会过得幸福啊！", "wǒ yě zhè me xiǎng rú guǒ wǒ dài zhe rè qíng qù zuò zì jǐ xǐ huan de gōng zuò jiù bù huì gǎn dào lèi bù guò xiàn zài shén me dōng xi dōu nà me guì shēng huó yā lì tài dà le méi yǒu qián yě bù huì guò de xìng fú a", "Mình cũng nghĩ thế. Nếu làm việc mình thích với sự nhiệt tình thì sẽ không thấy mệt. Có điều bây giờ cái gì cũng đắt, áp lực cuộc sống lớn quá, không có tiền cũng chẳng sống hạnh phúc được!"],
+    ["小雨", "幸福其实很简单，它不是只要有钱就能买到的。我觉得工作结束回家后，洗个热水澡，然后躺在床上看看书、听听音乐，困了睡睡觉，就很幸福。", "xìng fú qí shí hěn jiǎn dān tā bù shì zhǐ yào yǒu qián jiù néng mǎi dào de wǒ jué de gōng zuò jié shù huí jiā hòu xǐ ge rè shuǐ zǎo rán hòu tǎng zài chuáng shang kàn kan shū tīng ting yīn yuè kùn le shuì shui jiào jiù hěn xìng fú", "Hạnh phúc thật ra rất đơn giản, không phải cứ có tiền là mua được. Mình thấy đi làm về, tắm nước nóng, rồi nằm trên giường đọc sách, nghe nhạc, buồn ngủ thì ngủ, thế là hạnh phúc rồi."],
+    ["小夏", "你说的也对。如果能找到一份自己既感兴趣，收入又不错的工作，那就最好了。", "nǐ shuō de yě duì rú guǒ néng zhǎo dào yī fèn zì jǐ jì gǎn xìng qù shōu rù yòu bù cuò de gōng zuò nà jiù zuì hǎo le", "Cậu nói cũng đúng. Nếu tìm được việc vừa mình thích, thu nhập lại khá thì tốt nhất."]
+   ],
+   "tuMoi": [
+    ["建议", "jiàn yì", "danh từ", "kiến nghị, góp ý"],
+    ["职业", "zhí yè", "danh từ", "nghề nghiệp"],
+    ["关键", "guān jiàn", "danh từ", "then chốt, mấu chốt"],
+    ["将来", "jiāng lái", "danh từ", "tương lai"],
+    ["发展", "fā zhǎn", "động từ", "phát triển"],
+    ["躺", "tǎng", "động từ", "nằm"],
+    ["困", "kùn", "tính từ", "buồn ngủ"]
+   ]
+  },
+  {
+   "am": "10-4",
+   "doanVan": true,
+   "dauDoan": [0],
+   "cau": [
+    ["", "有的人希望穿得再好一些，房子再大一些，认为经济条件越好人就越幸福。", "yǒu de rén xī wàng chuān de zài hǎo yī xiē fáng zi zài dà yī xiē rèn wéi jīng jì tiáo jiàn yuè hǎo rén jiù yuè xìng fú", "Có người mong mặc đẹp hơn nữa, nhà to hơn nữa, cho rằng điều kiện kinh tế càng tốt thì người ta càng hạnh phúc."],
+    ["", "其实有很多富人过得并不愉快，而有些穷人却过得很快乐。", "qí shí yǒu hěn duō fù rén guò de bìng bù yú kuài ér yǒu xiē qióng rén què guò de hěn kuài lè", "Thật ra nhiều người giàu sống chẳng vui vẻ gì, còn có người nghèo lại sống rất vui."],
+    ["", "有钱不一定幸福，因为很多东西都是不能用钱买到的，例如时间、感情、生活经历等。", "yǒu qián bù yī dìng xìng fú yīn wèi hěn duō dōng xi dōu shì bù néng yòng qián mǎi dào de lì rú shí jiān gǎn qíng shēng huó jīng lì děng", "Có tiền chưa chắc hạnh phúc, vì nhiều thứ không mua được bằng tiền, như thời gian, tình cảm, trải nghiệm sống…"],
+    ["", "但是，从另外一个方面看，如果没钱，也很难过得幸福。", "dàn shì cóng lìng wài yī ge fāng miàn kàn rú guǒ méi qián yě hěn nán guò de xìng fú", "Nhưng nhìn ở mặt khác, nếu không có tiền cũng khó sống hạnh phúc."],
+    ["", "当你生病了，如果由于缺钱而不能及时去看医生，你的健康都很难得到保证，就更别说幸福了。", "dāng nǐ shēng bìng le rú guǒ yóu yú quē qián ér bù néng jí shí qù kàn yī shēng nǐ de jiàn kāng dōu hěn nán dé dào bǎo zhèng jiù gèng bié shuō xìng fú le", "Khi bạn ốm, nếu vì thiếu tiền mà không đi khám kịp thời thì sức khoẻ còn khó đảm bảo, nói gì đến hạnh phúc."]
+   ],
+   "tuMoi": [
+    ["经济", "jīng jì", "danh từ", "kinh tế"],
+    ["条件", "tiáo jiàn", "danh từ", "điều kiện"],
+    ["富", "fù", "tính từ", "giàu"],
+    ["穷", "qióng", "tính từ", "nghèo"],
+    ["等", "děng", "trợ từ", "vân vân"],
+    ["由于", "yóu yú", "liên từ", "do, vì"]
+   ]
+  },
+  {
+   "am": "10-5",
+   "doanVan": true,
+   "dauDoan": [0],
+   "cau": [
+    ["", "什么是幸福？有的人认为，工资高、能赚钱就是幸福；有的人认为，心情放松、身体健康才是幸福；也有人认为，能帮助别人就是一种幸福。", "shén me shì xìng fú yǒu de rén rèn wéi gōng zī gāo néng zhuàn qián jiù shì xìng fú yǒu de rén rèn wéi xīn qíng fàng sōng shēn tǐ jiàn kāng cái shì xìng fú yě yǒu rén rèn wéi néng bāng zhù bié rén jiù shì yī zhǒng xìng fú", "Hạnh phúc là gì? Có người cho rằng lương cao, kiếm được tiền là hạnh phúc; có người cho rằng tâm trạng thoải mái, cơ thể khoẻ mạnh mới là hạnh phúc; cũng có người cho rằng giúp được người khác là một kiểu hạnh phúc."],
+    ["", "还有人说，小时候幸福是一件东西，比如一块橡皮、一块糖，得到了就很幸福；长大后幸福是一种态度，生活的态度决定了我们幸福感的高低。", "hái yǒu rén shuō xiǎo shí hou xìng fú shì yī jiàn dōng xi bǐ rú yī kuài xiàng pí yī kuài táng dé dào le jiù hěn xìng fú zhǎng dà hòu xìng fú shì yī zhǒng tài dù shēng huó de tài dù jué dìng le wǒ men xìng fú gǎn de gāo dī", "Còn có người nói, hồi nhỏ hạnh phúc là một món đồ, như một cục tẩy, một viên kẹo, có được là thấy hạnh phúc; lớn lên hạnh phúc là một thái độ, thái độ sống quyết định ta thấy hạnh phúc nhiều hay ít."],
+    ["", "那怎样才算是真正的幸福？", "nà zěn yàng cái suàn shì zhēn zhèng de xìng fú", "Vậy thế nào mới là hạnh phúc thật sự?"],
+    ["", "其实，幸福并没有一个标准答案，每个人对幸福都有不同的理解。", "qí shí xìng fú bìng méi yǒu yī ge biāo zhǔn dá àn měi ge rén duì xìng fú dōu yǒu bù tóng de lǐ jiě", "Thật ra hạnh phúc chẳng có đáp án chuẩn nào, mỗi người hiểu hạnh phúc một khác."],
+    ["", "不管你认为幸福是什么，只要你用心去找，就一定能发现它。", "bù guǎn nǐ rèn wéi xìng fú shì shén me zhǐ yào nǐ yòng xīn qù zhǎo jiù yī dìng néng fā xiàn tā", "Dù bạn nghĩ hạnh phúc là gì, chỉ cần để tâm tìm kiếm, nhất định sẽ thấy nó."]
+   ],
+   "tuMoi": [
+    ["比如", "bǐ rú", "động từ", "ví dụ như"],
+    ["橡皮", "xiàng pí", "danh từ", "cục tẩy, cao su"],
+    ["糖", "táng", "danh từ", "đường, kẹo"],
+    ["低", "dī", "tính từ", "thấp"],
+    ["答案", "dá àn", "danh từ", "đáp án, câu trả lời"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["不过", "Nhưng, có điều; chỉ"],
+   "mau": "A，不过 B (liên từ); 不过 + số lượng (phó từ)",
+   "giaiThich": "不过 làm liên từ: đứng đầu vế sau, biểu thị chuyển ý, bổ sung hoặc điều chỉnh ý của vế trước (có điều, nhưng). Làm phó từ: nghĩa là 仅仅 (chỉ, chẳng qua), nhấn mạnh ít, nhỏ.",
+   "viDu": [
+    ["我现在上有老，下有小。除了工作以外，家里还有母亲和儿子需要照顾。不过现在我很幸福。", "wǒ xiàn zài shàng yǒu lǎo xià yǒu xiǎo chú le gōng zuò yǐ wài jiā li hái yǒu mǔ qīn hé ér zi xū yào zhào gù bù guò xiàn zài wǒ hěn xìng fú", "Giờ tôi trên có già, dưới có trẻ. Ngoài công việc, ở nhà còn mẹ và con trai cần chăm sóc. Có điều bây giờ tôi rất hạnh phúc."],
+    ["你再早来一会儿就好了，那辆车刚开走，你只能等下一辆了。不过也不用多长时间，估计十几分钟就来了。", "nǐ zài zǎo lái yī huìr _ jiù hǎo le nà liàng chē gāng kāi zǒu nǐ zhǐ néng děng xià yī liàng le bù guò yě bù yòng duō cháng shí jiān gū jì shí jǐ fēn zhōng jiù lái le", "Bạn đến sớm chút nữa thì tốt, chuyến xe đó vừa chạy, bạn chỉ còn cách đợi chuyến sau. Có điều cũng không lâu đâu, chắc mười mấy phút là có."],
+    ["我们不过谈了点儿工作方面的问题，别的都没谈。", "wǒ men bù guò tán le diǎnr _ gōng zuò fāng miàn de wèn tí bié de dōu méi tán", "Chúng tôi chỉ bàn chút chuyện công việc thôi, không nói gì khác."],
+    ["A：没有你的帮助，我们肯定不能按时完成任务，真是太谢谢你了。B：你太客气了，我不过是给了些建议，这一切都是你们辛苦努力的结果。", "méi yǒu nǐ de bāng zhù wǒ men kěn dìng bù néng àn shí wán chéng rèn wu zhēn shì tài xiè xie nǐ le nǐ tài kè qi le wǒ bù guò shì gěi le xiē jiàn yì zhè yī qiè dōu shì nǐ men xīn kǔ nǔ lì de jié guǒ", "A: Không có bạn giúp chắc chắn chúng tôi không hoàn thành đúng hạn, cảm ơn bạn nhiều lắm. B: Bạn khách sáo quá, tôi chẳng qua góp vài ý thôi, tất cả là kết quả các bạn vất vả cố gắng."]
+   ],
+   "luyen": [
+    ["这么漂亮的衣服___，买一件吧。", "zhè me piào liang de yī fu _ mǎi yī jiàn ba", "不过", "这么漂亮的衣服不过一百块，买一件吧。", "zhè me piào liang de yī fu bù guò yī bǎi kuài mǎi yī jiàn ba", "Cái áo đẹp thế này chỉ có một trăm tệ, mua một cái đi."],
+    ["A：中午吃西红柿鸡蛋面怎么样？B：可以，___。", "zhōng wǔ chī xī hóng shì jī dàn miàn zěn me yàng kě yǐ _", "不过", "可以，不过我不想吃太多。", "kě yǐ bù guò wǒ bù xiǎng chī tài duō", "Được, có điều tôi không muốn ăn nhiều quá."],
+    ["A：你知道怎么去世界公园吗？我明天要去那儿附近办点儿事。B：我对那儿也不太熟悉，___。", "nǐ zhī dào zěn me qù Shì jiè gōng yuán ma wǒ míng tiān yào qù nàr _ fù jìn bàn diǎnr _ shì wǒ duì nàr _ yě bù tài shú xi _", "不过", "我对那儿也不太熟悉，不过你可以上网查一下。", "wǒ duì nàr _ yě bù tài shú xi bù guò nǐ kě yǐ shàng wǎng chá yī xià", "Tôi cũng không rành chỗ đó lắm, có điều bạn có thể lên mạng tra thử."]
+   ]
+  },
+  {
+   "ten": ["确实", "Quả thật, đúng là"],
+   "mau": "确实 + động từ / tính từ",
+   "giaiThich": "Phó từ 确实 khẳng định tính chân thật của tình hình khách quan (quả thật, đúng là).",
+   "viDu": [
+    ["爱情确实是结婚的重要原因，但仅有爱情是不够的。", "ài qíng què shí shì jié hūn de zhòng yào yuán yīn dàn jǐn yǒu ài qíng shì bù gòu de", "Tình yêu quả thật là lý do quan trọng để kết hôn, nhưng chỉ có tình yêu thì không đủ."],
+    ["A：好几年没见，你还是这么爱开玩笑，我哪儿有你说的那么年轻。B：我说的是真的，你确实比以前更年轻、更漂亮了。", "hǎo jǐ nián méi jiàn nǐ hái shì zhè me ài kāi wán xiào wǒ nǎr _ yǒu nǐ shuō de nà me nián qīng wǒ shuō de shì zhēn de nǐ què shí bǐ yǐ qián gèng nián qīng gèng piào liang le", "A: Mấy năm không gặp, cậu vẫn thích đùa thế, tôi đâu trẻ như cậu nói. B: Tôi nói thật đấy, cậu đúng là trẻ hơn, đẹp hơn trước."],
+    ["我女儿确实不错，记得她刚拿到第一个月工资时，就兴奋地拉着我和她爸俩去商场，给我们买礼物，那时我和她爸心里别提多美了！", "wǒ nǚ ér què shí bù cuò jì de tā gāng ná dào dì yī ge yuè gōng zī shí jiù xīng fèn de lā zhe wǒ hé tā bà liǎ qù shāng chǎng gěi wǒ men mǎi lǐ wù nà shí wǒ hé tā bà xīn li bié tí duō měi le", "Con gái tôi đúng là giỏi, nhớ hồi vừa nhận tháng lương đầu, nó hớn hở kéo cả tôi và bố nó đi trung tâm thương mại mua quà, lúc đó vợ chồng tôi sướng không tả nổi!"]
+   ],
+   "luyen": [
+    ["A：终于爬上来了，累死我了，这山太高了！B：___。", "zhōng yú pá shang lai le lèi sǐ wǒ le zhè shān tài gāo le _", "确实", "这山确实很高，不过上面的景色真美。", "zhè shān què shí hěn gāo bù guò shàng miàn de jǐng sè zhēn měi", "Núi này đúng là cao, có điều cảnh trên này đẹp thật."],
+    ["A：教室里太热了，把窗户打开吧。B：___。", "jiào shì li tài rè le bǎ chuāng hu dǎ kāi ba _", "确实", "确实有点儿热，我去开窗户。", "què shí yǒu diǎnr _ rè wǒ qù kāi chuāng hu", "Đúng là hơi nóng, để tôi đi mở cửa sổ."],
+    ["有一句歌词是这样写的：“我能想到最浪漫的事，就是和你一起慢慢变老。”世界那么大，两个人相识已经不容易，还要互相了解、互相喜欢，一起生活，一直到生命的最后，___。", "yǒu yī jù gē cí shì zhè yàng xiě de wǒ néng xiǎng dào zuì làng màn de shì jiù shì hé nǐ yī qǐ màn màn biàn lǎo shì jiè nà me dà liǎng ge rén xiāng shí yǐ jīng bù róng yì hái yào hù xiāng liǎo jiě hù xiāng xǐ huan yī qǐ shēng huó yī zhí dào shēng mìng de zuì hòu _", "确实", "这确实是一件最浪漫的事。", "zhè què shí shì yī jiàn zuì làng màn de shì", "…đó quả thật là điều lãng mạn nhất."]
+   ]
+  },
+  {
+   "ten": ["在……看来", "Theo… thì, với… mà nói"],
+   "mau": "在 + người + 看来，……",
+   "giaiThich": "在……看来 là thành phần chen vào câu, báo hiệu phía sau là ý kiến, quan điểm của người được nhắc tới (theo tôi thì…, theo nhiều người thì…).",
+   "viDu": [
+    ["在很多人看来，听流行音乐仅仅是年轻人的爱好，其实现在不少中老年人对流行歌曲也很感兴趣。", "zài hěn duō rén kàn lái tīng liú xíng yīn yuè jǐn jǐn shì nián qīng rén de ài hào qí shí xiàn zài bù shǎo zhōng lǎo nián rén duì liú xíng gē qǔ yě hěn gǎn xìng qù", "Nhiều người cho rằng nghe nhạc thịnh hành chỉ là sở thích của người trẻ, thật ra giờ không ít người trung niên và cao tuổi cũng thích nhạc thịnh hành."],
+    ["在我看来，比赛结果并不是最重要的，在参加比赛的过程中使自己获得提高更重要。", "zài wǒ kàn lái bǐ sài jié guǒ bìng bù shì zuì zhòng yào de zài cān jiā bǐ sài de guò chéng zhōng shǐ zì jǐ huò dé tí gāo gèng zhòng yào", "Theo tôi, kết quả thi đấu không phải quan trọng nhất, tiến bộ trong quá trình thi đấu mới quan trọng hơn."],
+    ["A：你觉得在选择职业时，收入重要吗？B：在我看来，赚钱多少不是最重要的，兴趣才是关键。", "nǐ jué de zài xuǎn zé zhí yè shí shōu rù zhòng yào ma zài wǒ kàn lái zhuàn qián duō shao bù shì zuì zhòng yào de xìng qù cái shì guān jiàn", "A: Bạn thấy khi chọn nghề, thu nhập có quan trọng không? B: Theo tôi, kiếm nhiều hay ít không phải quan trọng nhất, hứng thú mới là then chốt."]
+   ],
+   "luyen": [
+    ["有人说时间就是金钱，___。", "yǒu rén shuō shí jiān jiù shì jīn qián _", "在……看来", "有人说时间就是金钱，在我看来，时间比金钱更重要。", "yǒu rén shuō shí jiān jiù shì jīn qián zài wǒ kàn lái shí jiān bǐ jīn qián gèng zhòng yào", "Có người nói thời gian là tiền bạc, theo tôi thời gian quan trọng hơn tiền bạc."],
+    ["邓亚萍是中国的乒乓球运动员，她的身高只有一米五五，___。", "Dèng Yà píng shì Zhōng guó de pīng pāng qiú yùn dòng yuán tā de shēn gāo zhǐ yǒu yī mǐ wǔ wǔ _", "在……看来", "邓亚萍是中国的乒乓球运动员，她的身高只有一米五五，在很多人看来，她不适合打乒乓球，可是她后来成了世界有名的运动员。", "Dèng Yà píng shì Zhōng guó de pīng pāng qiú yùn dòng yuán tā de shēn gāo zhǐ yǒu yī mǐ wǔ wǔ zài hěn duō rén kàn lái tā bù shì hé dǎ pīng pāng qiú kě shì tā hòu lái chéng le shì jiè yǒu míng de yùn dòng yuán", "Đặng Á Bình là vận động viên bóng bàn Trung Quốc, cao chỉ một mét năm lăm; nhiều người cho rằng cô không hợp chơi bóng bàn, nhưng sau này cô thành vận động viên nổi tiếng thế giới."],
+    ["A：你觉得男人和女人在性格上有什么区别？B：___。", "nǐ jué de nán rén hé nǚ rén zài xìng gé shang yǒu shén me qū bié _", "在……看来", "在我看来，女人比男人更喜欢交流。", "zài wǒ kàn lái nǚ rén bǐ nán rén gèng xǐ huan jiāo liú", "Theo tôi, phụ nữ thích trò chuyện hơn đàn ông."]
+   ]
+  },
+  {
+   "ten": ["由于", "Do, vì"],
+   "mau": "由于 + mệnh đề，(所以)……; 由于 + cụm danh từ，……",
+   "giaiThich": "由于 làm liên từ: chỉ nguyên nhân, theo sau là một mệnh đề, thường ở vế đầu của câu ghép. Làm giới từ: cũng chỉ nguyên nhân, theo sau là cụm danh từ. Mang sắc thái trang trọng hơn 因为.",
+   "viDu": [
+    ["今年春节他们本来打算出国去逛逛，但是由于家里的老人突然生病了，所以他们只好放弃了这个计划。", "jīn nián chūn jié tā men běn lái dǎ suàn chū guó qù guàng guang dàn shì yóu yú jiā li de lǎo rén tū rán shēng bìng le suǒ yǐ tā men zhǐ hǎo fàng qì le zhè ge jì huà", "Tết năm nay họ vốn định ra nước ngoài chơi, nhưng do người già trong nhà đột nhiên ốm nên đành bỏ kế hoạch."],
+    ["当你生病了，如果由于缺钱而不能及时去看医生，你的健康都很难得到保证，就更别说幸福了。", "dāng nǐ shēng bìng le rú guǒ yóu yú quē qián ér bù néng jí shí qù kàn yī shēng nǐ de jiàn kāng dōu hěn nán dé dào bǎo zhèng jiù gèng bié shuō xìng fú le", "Khi bạn ốm, nếu vì thiếu tiền mà không đi khám kịp thời thì sức khoẻ còn khó đảm bảo, nói gì đến hạnh phúc."],
+    ["由于种种原因，我们不得不改变原来的计划。", "yóu yú zhǒng zhǒng yuán yīn wǒ men bù dé bù gǎi biàn yuán lái de jì huà", "Do nhiều nguyên nhân, chúng tôi buộc phải thay đổi kế hoạch ban đầu."],
+    ["由于工作的需要，我去年十月去了趟上海，跟一家公司去谈生意。", "yóu yú gōng zuò de xū yào wǒ qù nián shí yuè qù le tàng Shàng hǎi gēn yī jiā gōng sī qù tán shēng yi", "Do yêu cầu công việc, tháng mười năm ngoái tôi đi Thượng Hải một chuyến để đàm phán với một công ty."]
+   ],
+   "luyen": [
+    ["___，今天考得不怎么样。", "_ jīn tiān kǎo de bù zěn me yàng", "由于", "由于昨天晚上没睡好，今天考得不怎么样。", "yóu yú zuó tiān wǎn shang méi shuì hǎo jīn tiān kǎo de bù zěn me yàng", "Do tối qua ngủ không ngon, hôm nay thi không tốt lắm."],
+    ["___，这次活动的举办时间不得不改到下周。", "_ zhè cì huó dòng de jǔ bàn shí jiān bù dé bù gǎi dào xià zhōu", "由于", "由于天气原因，这次活动的举办时间不得不改到下周。", "yóu yú tiān qì yuán yīn zhè cì huó dòng de jǔ bàn shí jiān bù dé bù gǎi dào xià zhōu", "Do thời tiết, hoạt động lần này buộc phải dời sang tuần sau."],
+    ["A：飞机怎么还没起飞？B：___。", "fēi jī zěn me hái méi qǐ fēi _", "由于", "由于天气不好，飞机要晚点一个小时。", "yóu yú tiān qì bù hǎo fēi jī yào wǎn diǎn yī ge xiǎo shí", "Do thời tiết xấu, máy bay sẽ trễ một tiếng."]
+   ]
+  },
+  {
+   "ten": ["比如", "Ví dụ như"],
+   "mau": "……，比如 A、B……",
+   "giaiThich": "Động từ 比如 dùng để dẫn ra ví dụ minh hoạ cho một sự vật hay tình huống vừa nói (ví dụ như, chẳng hạn).",
+   "viDu": [
+    ["还有人说，小时候幸福是一件东西，比如一块橡皮、一块糖，得到了就很幸福。", "hái yǒu rén shuō xiǎo shí hou xìng fú shì yī jiàn dōng xi bǐ rú yī kuài xiàng pí yī kuài táng dé dào le jiù hěn xìng fú", "Còn có người nói hồi nhỏ hạnh phúc là một món đồ, như một cục tẩy, một viên kẹo, có được là hạnh phúc."],
+    ["每个人都有自己特别感兴趣的东西，比如，作家爱写小说，画家爱画画儿。我们只有了解了自己的兴趣爱好后，才能更好地发展自己。", "měi ge rén dōu yǒu zì jǐ tè bié gǎn xìng qù de dōng xi bǐ rú zuò jiā ài xiě xiǎo shuō huà jiā ài huà huàr _ wǒ men zhǐ yǒu liǎo jiě le zì jǐ de xìng qù ài hào hòu cái néng gèng hǎo de fā zhǎn zì jǐ", "Ai cũng có điều mình đặc biệt thích, ví dụ nhà văn thích viết tiểu thuyết, hoạ sĩ thích vẽ tranh. Chỉ khi hiểu sở thích của mình, ta mới phát triển bản thân tốt hơn."],
+    ["旅游前最好做个计划，比如要去几个地方，怎么坐车，带哪些东西，一共要玩儿多少天等。把这些都提前想好，旅游时才会更轻松。", "lǚ yóu qián zuì hǎo zuò ge jì huà bǐ rú yào qù jǐ ge dì fang zěn me zuò chē dài nǎ xiē dōng xi yī gòng yào wánr _ duō shao tiān děng bǎ zhè xiē dōu tí qián xiǎng hǎo lǚ yóu shí cái huì gèng qīng sōng", "Trước khi đi du lịch tốt nhất nên lập kế hoạch, ví dụ đi mấy nơi, đi xe gì, mang theo gì, chơi tổng cộng bao nhiêu ngày… Nghĩ trước những điều này thì lúc đi sẽ nhẹ nhàng hơn."]
+   ],
+   "luyen": [
+    ["有时候，质量很好的东西也会很便宜。___。", "yǒu shí hou zhì liàng hěn hǎo de dōng xi yě huì hěn pián yi _", "比如", "比如春天来了，冬天的衣服就会打折。", "bǐ rú chūn tiān lái le dōng tiān de yī fu jiù huì dǎ zhé", "Ví dụ mùa xuân đến thì quần áo mùa đông sẽ giảm giá."],
+    ["刚到一个新环境，有很多种方法来使自己快一点儿适应。___。", "gāng dào yī ge xīn huán jìng yǒu hěn duō zhǒng fāng fǎ lái shǐ zì jǐ kuài yī diǎnr _ shì yìng _", "比如", "比如多交朋友，多与别人交流。", "bǐ rú duō jiāo péng you duō yǔ bié rén jiāo liú", "Ví dụ kết thêm bạn, giao lưu nhiều với người khác."],
+    ["在汉语里，我们把“海”、“江”、“河”这些字左边的部分叫作“三点水”。如果一个字中有这个部分，说明这个字的意思可能和水有关系。这样的汉字还有很多，___。", "zài Hàn yǔ li wǒ men bǎ hǎi jiāng hé zhè xiē zì zuǒ biān de bù fen jiào zuò sān diǎn shuǐ rú guǒ yī ge zì zhōng yǒu zhè ge bù fen shuō míng zhè ge zì de yì si kě néng hé shuǐ yǒu guān xi zhè yàng de Hàn zì hái yǒu hěn duō _", "比如", "比如“洗”、“游”、“汗”。", "bǐ rú xǐ yóu hàn", "Ví dụ chữ 洗 (rửa), 游 (bơi), 汗 (mồ hôi) — đều có bộ thuỷ 氵."]
+   ]
+  }
+ ],
+ "soSanh": [
+  {
+   "tu": ["不过", "但是"],
+   "sauNguPhap": 1,
+   "giong": "Đều chỉ chuyển ý, đứng đầu vế sau của câu.",
+   "viDuGiong": [
+    ["我本来想当律师，不过/但是后来我发现自己对新闻更感兴趣。", "wǒ běn lái xiǎng dāng lǜ shī bù guò dàn shì hòu lái wǒ fā xiàn zì jǐ duì xīn wén gèng gǎn xìng qù", "Tôi vốn muốn làm luật sư, nhưng sau phát hiện mình thích báo chí hơn."]
+   ],
+   "khac": [
+    {
+     "y": "Với nghĩa trên, 不过 hay dùng khi góp ý nhẹ nhàng hoặc từ chối khéo, thiên về khẩu ngữ; 但是 có giọng chuyển ý mạnh hơn.",
+     "viDu": [
+      ["对不起，先生，那种蛋糕已经卖完了，不过，您可以尝一下这种饼干，味道也很不错。", "duì bu qǐ xiān sheng nà zhǒng dàn gāo yǐ jīng mài wán le bù guò nín kě yǐ cháng yī xià zhè zhǒng bǐng gān wèi dào yě hěn bù cuò", "Xin lỗi anh, loại bánh đó hết rồi, có điều anh có thể nếm thử loại bánh quy này, cũng ngon lắm."],
+      ["别人的方法也许很有效，但是并不一定适合你。", "bié rén de fāng fǎ yě xǔ hěn yǒu xiào dàn shì bìng bù yī dìng shì hé nǐ", "Cách của người khác có thể rất hiệu quả, nhưng chưa chắc hợp với bạn."]
+     ]
+    },
+    {
+     "y": "不过 còn làm phó từ, nghĩa là \"chỉ\", phía sau thường là con số; 但是 không có cách dùng này.",
+     "viDu": [
+      ["去年我不过50公斤，今年怎么这么胖了？", "qù nián wǒ bù guò wǔshí gōng jīn jīn nián zěn me zhè me pàng le", "Năm ngoái tôi chỉ có 50 ký, sao năm nay béo thế?"]
+     ]
+    }
+   ],
+   "baiTap": [
+    ["每天喝一点儿葡萄酒，对身体是有好处的。___不能喝太多。", "měi tiān hē yī diǎnr _ pú tao jiǔ duì shēn tǐ shì yǒu hǎo chù de _ bù néng hē tài duō", [true, true]],
+    ["他结婚的时候___20岁。", "tā jié hūn de shí hou _ èrshí suì", [true, false]],
+    ["大部分人每天晚上至少应该睡7个小时，___这个标准并不适合每一个人。", "dà bù fen rén měi tiān wǎn shang zhì shǎo yīng gāi shuì qī ge xiǎo shí _ zhè ge biāo zhǔn bìng bù shì hé měi yī ge rén", [true, true]],
+    ["对不起，先生，我们店的刷卡机坏了，只能用现金。___商场附近有家银行，您出了门右转，走到头儿就能看到。", "duì bu qǐ xiān sheng wǒ men diàn de shuā kǎ jī huài le zhǐ néng yòng xiàn jīn _ shāng chǎng fù jìn yǒu jiā yín háng nín chū le mén yòu zhuǎn zǒu dào tóur _ jiù néng kàn dào", [true, false]],
+    ["这次亲戚来北京___住两三天，就让他来家里住吧，不用住宾馆了。", "zhè cì qīn qi lái Běi jīng _ zhù liǎng sān tiān jiù ràng tā lái jiā li zhù ba bù yòng zhù bīn guǎn le", [true, false]]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo bài khoá",
+   "cau": [
+    ["孙月让王静陪她去做什么？王静为什么去不了？", "Sūn Yuè ràng Wáng Jìng péi tā qù zuò shén me Wáng Jìng wèi shén me qù bu liǎo", "让她陪自己去给丈夫买生日礼物。因为王静最近事情多，要照顾母亲和儿子。", "ràng tā péi zì jǐ qù gěi zhàng fu mǎi shēng rì lǐ wù yīn wèi Wáng Jìng zuì jìn shì qing duō yào zhào gù mǔ qīn hé ér zi", "Rủ đi cùng mua quà sinh nhật cho chồng. Vì dạo này Vương Tĩnh nhiều việc, phải chăm mẹ và con trai."],
+    ["王静为什么很辛苦？她为什么也觉得很幸福？", "Wáng Jìng wèi shén me hěn xīn kǔ tā wèi shén me yě jué de hěn xìng fú", "因为她上有老，下有小，除了工作还要照顾家人。她觉得在母亲面前可以做孩子，在孩子面前是母亲，这让她有了努力的方向。", "yīn wèi tā shàng yǒu lǎo xià yǒu xiǎo chú le gōng zuò hái yào zhào gù jiā rén tā jué de zài mǔ qīn miàn qián kě yǐ zuò hái zi zài hái zi miàn qián shì mǔ qīn zhè ràng tā yǒu le nǔ lì de fāng xiàng", "Vì trên có già dưới có trẻ, ngoài công việc còn chăm người nhà. Cô thấy trước mặt mẹ được làm con, trước mặt con là mẹ, điều đó cho cô hướng để cố gắng."],
+    ["高老师为什么羡慕王老师？", "Gāo lǎo shī wèi shén me xiàn mù Wáng lǎo shī", "因为王老师刚来工作三年就当了教授，还有个好妻子。", "yīn wèi Wáng lǎo shī gāng lái gōng zuò sān nián jiù dāng le jiào shòu hái yǒu ge hǎo qī zi", "Vì thầy Vương mới làm ba năm đã thành giáo sư, lại có vợ tốt."],
+    ["为什么说高老师在别人眼中也是很幸福的？", "wèi shén me shuō Gāo lǎo shī zài bié rén yǎn zhōng yě shì hěn xìng fú de", "因为她有一个漂亮、优秀的女儿，硕士毕业后当了翻译，还给他们买礼物。", "yīn wèi tā yǒu yī ge piào liang yōu xiù de nǚ ér shuò shì bì yè hòu dāng le fān yì hái gěi tā men mǎi lǐ wù", "Vì cô có cô con gái xinh xắn, giỏi giang, tốt nghiệp thạc sĩ làm phiên dịch, còn mua quà cho bố mẹ."],
+    ["小雨对选择职业有什么建议？", "Xiǎo yǔ duì xuǎn zé zhí yè yǒu shén me jiàn yì", "赚钱多少不是最重要的，兴趣才是关键。", "zhuàn qián duō shao bù shì zuì zhòng yào de xìng qù cái shì guān jiàn", "Kiếm nhiều hay ít không phải quan trọng nhất, hứng thú mới là then chốt."],
+    ["在小雨看来，什么是幸福？小夏呢？", "zài Xiǎo yǔ kàn lái shén me shì xìng fú xiǎo Xià ne", "小雨觉得下班回家洗个热水澡，躺在床上看看书、听听音乐就很幸福；小夏觉得没有钱也不会过得幸福。", "Xiǎo yǔ jué de xià bān huí jiā xǐ ge rè shuǐ zǎo tǎng zài chuáng shang kàn kan shū tīng ting yīn yuè jiù hěn xìng fú xiǎo Xià jué de méi yǒu qián yě bù huì guò de xìng fú", "Tiểu Vũ thấy đi làm về tắm nước nóng, nằm đọc sách nghe nhạc là hạnh phúc; Tiểu Hạ thấy không có tiền cũng chẳng hạnh phúc được."],
+    ["为什么说有钱不一定幸福？哪些东西是不能用钱买到的？", "wèi shén me shuō yǒu qián bù yī dìng xìng fú nǎ xiē dōng xi shì bù néng yòng qián mǎi dào de", "因为很多富人过得并不愉快。时间、感情、生活经历等是不能用钱买到的。", "yīn wèi hěn duō fù rén guò de bìng bù yú kuài shí jiān gǎn qíng shēng huó jīng lì děng shì bù néng yòng qián mǎi dào de", "Vì nhiều người giàu sống chẳng vui. Thời gian, tình cảm, trải nghiệm sống… không mua được bằng tiền."],
+    ["为什么说没钱也很难过得幸福？", "wèi shén me shuō méi qián yě hěn nán guò de xìng fú", "因为生病了如果缺钱不能及时看医生，健康都很难得到保证。", "yīn wèi shēng bìng le rú guǒ quē qián bù néng jí shí kàn yī shēng jiàn kāng dōu hěn nán dé dào bǎo zhèng", "Vì khi ốm mà thiếu tiền không đi khám kịp thời thì sức khoẻ còn khó đảm bảo."],
+    ["关于幸福，人们有哪些不同的看法？", "guān yú xìng fú rén men yǒu nǎ xiē bù tóng de kàn fǎ", "有人认为工资高就是幸福，有人认为身体健康才是幸福，也有人认为能帮助别人就是幸福。", "yǒu rén rèn wéi gōng zī gāo jiù shì xìng fú yǒu rén rèn wéi shēn tǐ jiàn kāng cái shì xìng fú yě yǒu rén rèn wéi néng bāng zhù bié rén jiù shì xìng fú", "Có người cho lương cao là hạnh phúc, có người cho khoẻ mạnh mới là hạnh phúc, cũng có người cho giúp được người khác là hạnh phúc."],
+    ["怎样才算是真正的幸福？", "zěn yàng cái suàn shì zhēn zhèng de xìng fú", "幸福没有标准答案，只要用心去找，就一定能发现它。", "xìng fú méi yǒu biāo zhǔn dá àn zhǐ yào yòng xīn qù zhǎo jiù yī dìng néng fā xiàn tā", "Hạnh phúc không có đáp án chuẩn, chỉ cần để tâm tìm là nhất định sẽ thấy."]
+   ]
+  },
+  {
+   "loai": "ke-lai",
+   "tieuDe": "Kể lại bài khoá (đóng vai nhân vật)",
+   "cau": [
+    ["孙月让我礼拜天陪她去逛街，……", "Sūn Yuè ràng wǒ lǐ bài tiān péi tā qù guàng jiē _", "Bài khoá 1 · vai Vương Tĩnh"],
+    ["王老师刚来这儿工作三年就当了教授，……", "Wáng lǎo shī gāng lái zhèr _ gōng zuò sān nián jiù dāng le jiào shòu _", "Bài khoá 2 · vai thầy Lý"],
+    ["在选择职业时，将来的发展比收入更重要。……", "zài xuǎn zé zhí yè shí jiāng lái de fā zhǎn bǐ shōu rù gèng zhòng yào _", "Bài khoá 3 · vai Tiểu Vũ"]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": ["低", "困", "拉", "永远", "建议"],
+     "cau": [
+      ["一个不知道自己缺点的人，___都不会想要去改变。", "yī ge bù zhī dào zì jǐ quē diǎn de rén _ dōu bù huì xiǎng yào qù gǎi biàn", "永远", "Người không biết khuyết điểm của mình sẽ mãi mãi không muốn thay đổi."],
+      ["他们两个人打球的水平差不多，很难分出高___。", "tā men liǎng ge rén dǎ qiú de shuǐ píng chà bu duō hěn nán fēn chū gāo _", "低", "Trình độ chơi bóng của hai người gần như nhau, khó phân cao thấp."],
+      ["我刚学会开车，水平一般，还经常走错路。朋友___我平时多开车出去走走，熟悉一下道路情况，这样慢慢就好了。", "wǒ gāng xué huì kāi chē shuǐ píng yī bān hái jīng cháng zǒu cuò lù péng you _ wǒ píng shí duō kāi chē chū qu zǒu zou shú xi yī xià dào lù qíng kuàng zhè yàng màn màn jiù hǎo le", "建议", "Tôi mới biết lái xe, trình độ bình thường, còn hay đi nhầm đường. Bạn khuyên tôi ngày thường lái xe ra ngoài nhiều, làm quen đường sá, dần dần sẽ ổn."],
+      ["解决问题时，一个人的知识常常是不够的，所以人与人之间需要交流。在交流过程中，一方面，丰富了知识，提高了能力，另一方面，又___近了人们之间的距离。", "jiě jué wèn tí shí yī ge rén de zhī shi cháng cháng shì bù gòu de suǒ yǐ rén yǔ rén zhī jiān xū yào jiāo liú zài jiāo liú guò chéng zhōng yī fāng miàn fēng fù le zhī shi tí gāo le néng lì lìng yī fāng miàn yòu _ jìn le rén men zhī jiān de jù lí", "拉", "Khi giải quyết vấn đề, kiến thức của một người thường không đủ, nên người với người cần giao lưu. Trong quá trình giao lưu, một mặt làm giàu kiến thức, nâng cao năng lực, mặt khác lại kéo gần khoảng cách giữa mọi người."],
+      ["人比动物聪明，但动物仍然有很多值得人学习的地方。拿狮子来说，它们___的时候才睡觉，饿的时候才吃东西，永远不为昨天的事烦恼，也不为明天的事担心。", "rén bǐ dòng wù cōng míng dàn dòng wù réng rán yǒu hěn duō zhí de rén xué xí de dì fang ná shī zi lái shuō tā men _ de shí hou cái shuì jiào è de shí hou cái chī dōng xi yǒng yuǎn bù wèi zuó tiān de shì fán nǎo yě bù wèi míng tiān de shì dān xīn", "困", "Người thông minh hơn động vật, nhưng động vật vẫn có nhiều điều đáng học. Lấy sư tử làm ví dụ: buồn ngủ mới ngủ, đói mới ăn, không bao giờ phiền muộn vì chuyện hôm qua, cũng không lo chuyện ngày mai."]
+     ]
+    },
+    {
+     "tu": ["空儿", "答案", "礼拜天", "关键", "躺"],
+     "cau": [
+      ["A：你最近忙吗？哪天有___？B：干什么？又想让我陪你去逛街呀？", "nǐ zuì jìn máng ma nǎ tiān yǒu _ gàn shén me yòu xiǎng ràng wǒ péi nǐ qù guàng jiē ya", "空儿", "A: Dạo này bạn bận không? Hôm nào rảnh? B: Làm gì thế? Lại muốn tôi đi dạo phố cùng à?"],
+      ["A：___我们去学校的体育馆打网球吧？B：好啊，不过周末人会不会很多？", "_ wǒ men qù xué xiào de tǐ yù guǎn dǎ wǎng qiú ba hǎo a bù guò zhōu mò rén huì bu huì hěn duō", "礼拜天", "A: Chủ nhật mình đến nhà thi đấu của trường chơi tennis nhé? B: Được, có điều cuối tuần có đông người không?"],
+      ["A：房间里这么暗，怎么不开灯呀？你身体不舒服？B：没有，我本来___在沙发上看书，结果睡着了。", "fáng jiān li zhè me àn zěn me bù kāi dēng ya nǐ shēn tǐ bù shū fu méi yǒu wǒ běn lái _ zài shā fā shang kàn shū jié guǒ shuì zháo le", "躺", "A: Phòng tối thế, sao không bật đèn? Bạn không khoẻ à? B: Không, tôi định nằm trên sofa đọc sách, kết quả ngủ quên mất."],
+      ["A：很多女孩子都希望找一个个子高的男朋友，你呢？B：高矮没太大关系，___是我得喜欢他、爱他。", "hěn duō nǚ hái zi dōu xī wàng zhǎo yī ge gè zi gāo de nán péng you nǐ ne gāo ǎi méi tài dà guān xi _ shì wǒ děi xǐ huan tā ài tā", "关键", "A: Nhiều cô gái mong tìm bạn trai cao, còn bạn? B: Cao thấp không quan trọng lắm, mấu chốt là tôi phải thích anh ấy, yêu anh ấy."],
+      ["A：怎么了？什么事这么不高兴？B：别提了，今天考试写___写到最后，发现少了一个，又来不及改了。", "zěn me le shén me shì zhè me bù gāo xìng bié tí le jīn tiān kǎo shì xiě _ xiě dào zuì hòu fā xiàn shǎo le yī ge yòu lái bu jí gǎi le", "答案", "A: Sao thế? Chuyện gì mà buồn vậy? B: Đừng nhắc nữa, hôm nay thi điền đáp án đến cuối mới phát hiện thiếu một câu, không kịp sửa."]
+     ]
+    }
+   ]
+  }
+ ],
+ "moRong": {
+  "chu": "经",
+  "tu": [["经济", "jīng jì"], ["经验", "jīng yàn"], ["经历", "jīng lì"]],
+  "viDu": [
+   ["每个人在工作、学习、经济上都或多或少会有压力。有压力不一定是坏事，关键是要知道怎样做才能给自己减压。看电影、听音乐，还有跟朋友一起聊天儿、散步等，都是非常有效的办法。", "měi ge rén zài gōng zuò xué xí jīng jì shang dōu huò duō huò shǎo huì yǒu yā lì yǒu yā lì bù yī dìng shì huài shì guān jiàn shì yào zhī dào zěn yàng zuò cái néng gěi zì jǐ jiǎn yā kàn diàn yǐng tīng yīn yuè hái yǒu gēn péng you yī qǐ liáo tiānr _ sàn bù děng dōu shì fēi cháng yǒu xiào de bàn fǎ", "Ai cũng ít nhiều có áp lực về công việc, học tập, kinh tế. Có áp lực chưa chắc là xấu, mấu chốt là biết cách giảm áp lực cho mình. Xem phim, nghe nhạc, trò chuyện, đi dạo với bạn bè… đều là cách rất hiệu quả."],
+   ["有家广告公司正在招聘高级经理，要求是艺术专业毕业，有两年以上工作经验。我觉得你的条件挺适合的，可以去试试。", "yǒu jiā guǎng gào gōng sī zhèng zài zhāo pìn gāo jí jīng lǐ yāo qiú shì yì shù zhuān yè bì yè yǒu liǎng nián yǐ shàng gōng zuò jīng yàn wǒ jué de nǐ de tiáo jiàn tǐng shì hé de kě yǐ qù shì shi", "Có công ty quảng cáo đang tuyển quản lý cấp cao, yêu cầu tốt nghiệp ngành nghệ thuật, có trên hai năm kinh nghiệm. Tôi thấy điều kiện của bạn khá phù hợp, có thể thử."],
+   ["人一生中会遇到很多事情，或者愉快，或者伤心，都只能由自己去经历。生活是自己在过，别人说什么不重要，自己感觉快乐就行了。", "rén yī shēng zhōng huì yù dào hěn duō shì qing huò zhě yú kuài huò zhě shāng xīn dōu zhǐ néng yóu zì jǐ qù jīng lì shēng huó shì zì jǐ zài guò bié rén shuō shén me bù zhòng yào zì jǐ gǎn jué kuài lè jiù xíng le", "Đời người gặp nhiều chuyện, vui có buồn có, đều chỉ có thể tự mình trải qua. Cuộc sống là của mình, người khác nói gì không quan trọng, mình thấy vui là được."]
+  ],
+  "baiTap": {
+   "tu": ["经济", "经验", "经历"],
+   "cau": [
+    ["取得成功的人都___过许多失败，他们和普通人的区别是，他们坚持了下来，正是这种坚持，使他们从失败走向了成功。", "qǔ dé chéng gōng de rén dōu _ guo xǔ duō shī bài tā men hé pǔ tōng rén de qū bié shì tā men jiān chí le xia lai zhèng shì zhè zhǒng jiān chí shǐ tā men cóng shī bài zǒu xiàng le chéng gōng", "经历", "Người thành công đều đã trải qua nhiều thất bại, khác người bình thường ở chỗ họ kiên trì đến cùng, chính sự kiên trì ấy đưa họ từ thất bại đến thành công."],
+    ["我哥哥今年26岁，现在正在读硕士研究生，学的是___法专业。我觉得他不但能力强，而且脾气好，将来一定能找到一份很好的工作。", "wǒ gē ge jīn nián èrshíliù suì xiàn zài zhèng zài dú shuò shì yán jiū shēng xué de shì _ fǎ zhuān yè wǒ jué de tā bù dàn néng lì qiáng ér qiě pí qi hǎo jiāng lái yī dìng néng zhǎo dào yī fèn hěn hǎo de gōng zuò", "经济", "Anh tôi năm nay 26 tuổi, đang học thạc sĩ ngành luật kinh tế. Tôi thấy anh ấy không những giỏi mà tính tình còn tốt, sau này nhất định tìm được việc rất tốt."],
+    ["我们长大的过程，就是解决一个又一个问题，在失败中慢慢积累___，在成功中慢慢获得信心的过程。", "wǒ men zhǎng dà de guò chéng jiù shì jiě jué yī ge yòu yī ge wèn tí zài shī bài zhōng màn màn jī lěi _ zài chéng gōng zhōng màn màn huò dé xìn xīn de guò chéng", "经验", "Quá trình trưởng thành là giải quyết hết vấn đề này đến vấn đề khác, tích luỹ kinh nghiệm từ thất bại, có thêm tự tin từ thành công."]
+   ]
+  }
+ },
+ "vanDung": {
+  "tieuDe": "Hỏi nhau về hạnh phúc",
+  "viDu": [
+   ["", "对你来说，幸福的标准是什么？", "duì nǐ lái shuō xìng fú de biāo zhǔn shì shén me", "Với bạn, tiêu chuẩn hạnh phúc là gì?"],
+   ["", "你认为怎样才能获得幸福？", "nǐ rèn wéi zěn yàng cái néng huò dé xìng fú", "Bạn nghĩ làm thế nào mới có được hạnh phúc?"],
+   ["", "你羡慕谁？羡慕他/她什么？", "nǐ xiàn mù shéi xiàn mù tā tā shén me", "Bạn ngưỡng mộ ai? Ngưỡng mộ điều gì ở người đó?"],
+   ["", "你什么时候会感到幸福？", "nǐ shén me shí hou huì gǎn dào xìng fú", "Khi nào bạn thấy hạnh phúc?"],
+   ["", "猜猜“身在福中不知福”是什么意思。", "cāi cai shēn zài fú zhōng bù zhī fú shì shén me yì si", "Đoán xem câu \"ở trong phúc mà không biết phúc\" nghĩa là gì."]
+  ],
+  "cauTruc": [
+   ["上有老，下有小", "shàng yǒu lǎo xià yǒu xiǎo", "trên có già, dưới có trẻ"],
+   ["努力的方向", "nǔ lì de fāng xiàng", "hướng để cố gắng"],
+   ["真让人羡慕", "zhēn ràng rén xiàn mù", "thật đáng ngưỡng mộ"],
+   ["确实不错", "què shí bù cuò", "đúng là tốt"],
+   ["在我看来", "zài wǒ kàn lái", "theo tôi"],
+   ["其实很简单", "qí shí hěn jiǎn dān", "thật ra rất đơn giản"],
+   ["有钱不一定幸福", "yǒu qián bù yī dìng xìng fú", "có tiền chưa chắc hạnh phúc"],
+   ["并没有一个标准答案", "bìng méi yǒu yī ge biāo zhǔn dá àn", "chẳng có đáp án chuẩn nào"]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": ["知足常乐", "Biết đủ thì luôn vui"],
+  "noiDung": "Tiếng Trung có thành ngữ \"知足常乐\" (âm Hán Việt: tri túc thường lạc), nói đơn giản là biết hài lòng thì mới vui vẻ. Cảnh giới cao nhất của đời người là tâm trạng vui vẻ; tiền bạc không phải mục tiêu duy nhất, còn nhiều thứ quan trọng hơn: một cơ thể khoẻ mạnh, một người thương hiểu mình, một gia đình ấm áp hạnh phúc, một công việc mình yêu thích, những thứ này đều không mua được bằng tiền. Biết đủ thì luôn vui sẽ khiến mỗi ngày của bạn đều rạng rỡ như nắng xuân.",
+  "cau": [
+   ["知足常乐", "zhī zú cháng lè"],
+   ["身在福中不知福", "shēn zài fú zhōng bù zhī fú"]
+  ]
+ }
+}

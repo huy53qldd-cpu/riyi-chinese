@@ -1,0 +1,575 @@
+{
+ "_ghiChu": "Luyện thêm HSK 2 lấy từ sách bài tập 'HSK 2 Workbook' của SayMei (saymei.app, tải miễn phí, chủ dự án cung cấp; quyết định 18.86). Sách SayMei có 12 bài, nhân vật riêng (林浩, 小雨, 美琳老师), không có phần nghe; mỗi bài SayMei được gắn vào bài 新HSK教程2 đã dạy xong điểm ngữ pháp đó. Chọn lọc: từ vựng (chọn nghĩa, chọn từ điền, chọn pinyin), ngữ pháp (điền, viết lại, sửa câu), đọc hiểu (đoạn văn + câu hỏi), sắp xếp câu, ba bài ôn tập. Bỏ: phần nói theo cặp, chép chữ, viết tự do. Đáp án theo phần đáp án của sách; Claude dịch sang tiếng Việt (sách dịch tiếng Anh). File này không có pinyin: chạy cong-cu/sinh-pinyin-luyen-them.py để sinh hsk2-luyen-them.json.",
+ "6": [
+  {"loai": "chon", "tieuDe": "SayMei bài 1 · Chọn nghĩa của từ", "cau": [
+   ["丈夫", ["vợ", "chồng", "cậu bé"], "B", "丈夫: chồng"],
+   ["眼睛", ["mắt", "tay", "đầu"], "A", "眼睛: mắt"],
+   ["小时候", ["sinh nhật", "hồi nhỏ", "bản thân"], "B", "小时候: hồi nhỏ"]
+  ]},
+  {"loai": "chon-tu-dien", "tieuDe": "SayMei bài 1 · Chọn từ điền (thừa một từ)", "tu": ["介绍", "位", "生日", "自己"], "cau": [
+   ["我来___一下，这是我奶奶。", "介绍", "Để tôi giới thiệu một chút, đây là bà tôi."],
+   ["这___是我的汉语老师。", "位", "Vị này là thầy giáo tiếng Trung của tôi."],
+   ["今天是我妻子的___。", "生日", "Hôm nay là sinh nhật vợ tôi."]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 1 · Chọn pinyin đúng", "anPinyin": true, "cau": [
+   ["个子", ["gèzi", "gēzǐ", "kèzi"], "A", "个子 gèzi: vóc dáng, chiều cao"],
+   ["快乐", ["kuàilè", "kuàilě", "guàilè"], "A", "快乐 kuàilè: vui vẻ"]
+  ]},
+  {"loai": "chon-tu-dien", "tieuDe": "SayMei bài 1 · Điền 是 hoặc 的 (câu 是……的)", "tu": ["是", "的"], "cau": [
+   ["她___在上海认识她丈夫的。", "是", "Cô ấy quen chồng ở Thượng Hải."],
+   ["爷爷是昨天到北京___。", "的", "Ông đến Bắc Kinh hôm qua."],
+   ["这本书你是在哪儿买___？", "的", "Quyển sách này bạn mua ở đâu?"]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 1 · Viết lại bằng tính từ lặp lại, bỏ 很", "cau": [
+   ["这个房间很小。", "这个房间小小的。", "Căn phòng này nhỏ xíu."],
+   ["那个男孩儿的个子很高。", "那个男孩儿的个子高高的。", "Cậu bé kia cao ráo."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 1 · Sửa câu sai", "cau": [
+   ["他们是坐火车来。", "他们是坐火车来的。", "Họ đến bằng tàu hoả. (thiếu 的 cuối câu 是……的)"],
+   ["她的手非常小小的。", "她的手小小的。", "Tay cô ấy nhỏ nhắn. (tính từ lặp không đi với 非常, 很)"],
+   ["他个子高高。", "他个子高高的。", "Anh ấy cao ráo. (tính từ lặp làm vị ngữ cần 的)"]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 1 · Đọc hiểu: Gia đình Lâm Hạo", "doan": [
+   ["今天我给小雨介绍我的家人。", "Hôm nay tôi giới thiệu gia đình mình với Tiểu Vũ."],
+   ["这位是我爷爷，他个子高高的。", "Đây là ông tôi, ông cao ráo."],
+   ["我奶奶是北京人，她和爷爷是在火车上认识的。", "Bà tôi là người Bắc Kinh, bà và ông quen nhau trên tàu hoả."],
+   ["我从小喜欢听他们说话。", "Từ nhỏ tôi đã thích nghe ông bà nói chuyện."],
+   ["我的小妹妹今年八岁，个子小小的。", "Em gái út của tôi năm nay tám tuổi, nhỏ nhắn."]
+  ], "cau": [
+   ["林浩的奶奶是哪儿人？", ["北京人", "上海人", "南京人"], "A", "Bà của Lâm Hạo là người ở đâu? — Người Bắc Kinh."],
+   ["爷爷和奶奶是在哪儿认识的？", ["在大学", "在火车上", "在公司"], "B", "Ông bà quen nhau ở đâu? — Trên tàu hoả."],
+   ["林浩的妹妹多大？", ["七岁", "八岁", "十八岁"], "B", "Em gái Lâm Hạo bao nhiêu tuổi? — Tám tuổi."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 1 · Sắp xếp thành câu", "cau": [
+   ["的 / 个子 / 高高的 / 男孩儿 / 那个", "那个男孩儿的个子高高的。", "Cậu bé kia cao ráo."],
+   ["是 / 去年 / 我丈夫 / 来中国 / 的", "我丈夫是去年来中国的。", "Chồng tôi sang Trung Quốc năm ngoái."],
+   ["喜欢 / 我 / 从小 / 看书", "我从小喜欢看书。", "Từ nhỏ tôi đã thích đọc sách."]
+  ]}
+ ],
+ "8": [
+  {"loai": "chon", "tieuDe": "SayMei bài 2 · Chọn nghĩa của từ", "cau": [
+   ["本子", ["vở", "bút", "cặp sách"], "A", "本子: vở"],
+   ["商场", ["bến xe", "trung tâm thương mại", "quán ăn"], "B", "商场: trung tâm thương mại"],
+   ["坏", ["dài", "hỏng", "xanh lá"], "B", "坏: hỏng"]
+  ]},
+  {"loai": "chon-tu-dien", "tieuDe": "SayMei bài 2 · Chọn lượng từ điền (thừa một từ)", "tu": ["条", "包", "本", "个"], "cau": [
+   ["两___裤子", "条", "hai cái quần"],
+   ["一___茶", "包", "một gói trà"],
+   ["三___书", "本", "ba quyển sách"]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 2 · Chọn pinyin đúng", "anPinyin": true, "cau": [
+   ["颜色", ["yánsè", "yānsè", "yǎnsè"], "A", "颜色 yánsè: màu sắc"],
+   ["绿色", ["lùsè", "lǜsè", "lǚsè"], "B", "绿色 lǜsè: màu xanh lá"]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 2 · Câu so sánh với 比 (sau 比 B không dùng 很)", "cau": [
+   ["这块手表比那块贵___。", ["两百块", "非常", "很"], "A", "Chiếc đồng hồ này đắt hơn chiếc kia hai trăm tệ."],
+   ["白色的本子比黑色的便宜___。", ["很", "多了", "太"], "B", "Vở trắng rẻ hơn vở đen nhiều."],
+   ["我姐姐___我大三岁。", ["比", "很", "是"], "A", "Chị tôi lớn hơn tôi ba tuổi."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 2 · Trả lời bằng cụm 的, không lặp danh từ", "cau": [
+   ["这是谁的笔？（我）", "这是我的。", "Cái bút này của ai? — Của tôi."],
+   ["你喜欢哪条裤子？（黑色）", "我喜欢黑色的。", "Bạn thích cái quần nào? — Tôi thích cái màu đen."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 2 · Sửa câu sai", "cau": [
+   ["我买了两个裤子。", "我买了两条裤子。", "Tôi mua hai cái quần. (quần dùng lượng từ 条)"],
+   ["我的手表比你的很贵。", "我的手表比你的贵。", "Đồng hồ của tôi đắt hơn của bạn. (câu 比 không dùng 很)"],
+   ["红色是我的，黑色的是你的。", "红色的是我的，黑色的是你的。", "Cái màu đỏ là của tôi, cái màu đen là của bạn."]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 2 · Đọc hiểu: Cô Mỹ Lâm đi mua đồ cho lớp", "doan": [
+   ["星期天，美琳老师去商场给学生买本子和笔。", "Chủ nhật, cô Mỹ Lâm đi trung tâm thương mại mua vở và bút cho học sinh."],
+   ["红色的本子十块一个，绿色的比红色的便宜两块，她买了二十个绿色的。", "Vở màu đỏ mười tệ một quyển, vở xanh rẻ hơn vở đỏ hai tệ, cô mua hai mươi quyển màu xanh."],
+   ["她还买了一包黑色的笔。", "Cô còn mua một gói bút màu đen."],
+   ["她花了两百多块钱。", "Cô tiêu hết hơn hai trăm tệ."]
+  ], "cau": [
+   ["绿色的本子多少钱一个？", ["十块", "八块", "两块"], "B", "Vở màu xanh bao nhiêu tiền một quyển? — Tám tệ."],
+   ["美琳老师买了几个本子？", ["十个", "两个", "二十个"], "C", "Cô Mỹ Lâm mua mấy quyển vở? — Hai mươi quyển."],
+   ["她买的笔是什么颜色的？", ["黑色的", "白色的", "红色的"], "A", "Bút cô mua màu gì? — Màu đen."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 2 · Dùng 比 ghép thành câu, phần chênh lệch đặt cuối", "cau": [
+   ["哥哥 / 我 / 高 / 多了", "哥哥比我高多了。", "Anh trai cao hơn tôi nhiều."],
+   ["这个书包 / 那个 / 贵 / 五十块", "这个书包比那个贵五十块。", "Cái cặp này đắt hơn cái kia năm mươi tệ."],
+   ["今天 / 昨天 / 冷 / 一点儿", "今天比昨天冷一点儿。", "Hôm nay lạnh hơn hôm qua một chút."]
+  ]}
+ ],
+ "10": [
+  {"loai": "chon", "tieuDe": "SayMei bài 3 · Chọn nghĩa của từ", "cau": [
+   ["洗手间", ["nhà bếp", "nhà vệ sinh", "phòng học"], "B", "洗手间: nhà vệ sinh"],
+   ["拿", ["đợi", "gọi món", "cầm, lấy"], "C", "拿: cầm, lấy"],
+   ["不好意思", ["xin lỗi, làm phiền", "cảm ơn", "không ngon"], "A", "不好意思: xin lỗi, ngại quá"]
+  ]},
+  {"loai": "chon-tu-dien", "tieuDe": "SayMei bài 3 · Chọn từ điền (thừa một từ)", "tu": ["点", "等", "拿", "一会儿"], "cau": [
+   ["我们___菜吧。", "点", "Chúng ta gọi món đi."],
+   ["你去___两个杯子，好吗？", "拿", "Bạn đi lấy hai cái cốc nhé?"],
+   ["请___我一会儿。", "等", "Làm ơn đợi tôi một lát."]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 3 · Chọn pinyin đúng", "anPinyin": true, "cau": [
+   ["奶茶", ["nǎichá", "nàichá", "nǎichà"], "A", "奶茶 nǎichá: trà sữa"],
+   ["咖啡", ["kāfēi", "kǎfēi", "gāfēi"], "A", "咖啡 kāfēi: cà phê"]
+  ]},
+  {"loai": "chon-tu-dien", "tieuDe": "SayMei bài 3 · Điền 还是 hoặc 吗 (câu hỏi lựa chọn với 还是 không có 吗)", "tu": ["还是", "吗"], "cau": [
+   ["你吃肉___吃鱼？", "还是", "Bạn ăn thịt hay ăn cá?"],
+   ["你喜欢喝绿茶___？", "吗", "Bạn có thích uống trà xanh không?"],
+   ["这个是你的___你丈夫的？", "还是", "Cái này của chị hay của chồng chị?"]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 3 · Trả lời bằng 完了 (rồi) hoặc 还没……完 (chưa)", "cau": [
+   ["你看完那本书了吗？（看完了）", "我看完了。", "Bạn đọc xong quyển sách đó chưa? — Tôi đọc xong rồi."],
+   ["你喝完奶茶了吗？（还没有）", "我还没喝完。", "Bạn uống hết trà sữa chưa? — Tôi vẫn chưa uống hết."],
+   ["他做完菜了吗？（做完了）", "他做完了。", "Anh ấy nấu xong chưa? — Anh ấy nấu xong rồi."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 3 · Sửa câu sai", "cau": [
+   ["我还没吃完了。", "我还没吃完。", "Tôi vẫn chưa ăn xong. (câu 没 không dùng 了)"],
+   ["我完了看这本书。", "我看完这本书了。", "Tôi đọc xong quyển sách này rồi. (完 đặt sau động từ)"]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 3 · Đọc hiểu: Đợi Tiểu Vũ", "doan": [
+   ["早上，林浩在一家饭馆等小雨。", "Buổi sáng, Lâm Hạo đợi Tiểu Vũ ở một quán ăn."],
+   ["他问：“你喝咖啡还是奶茶？”", "Cậu hỏi: \"Cậu uống cà phê hay trà sữa?\""],
+   ["小雨说：“奶茶。不好意思，请等一会儿，我去一下洗手间。”", "Tiểu Vũ nói: \"Trà sữa. Ngại quá, đợi mình một lát, mình đi nhà vệ sinh chút.\""],
+   ["林浩点了两个奶茶。", "Lâm Hạo gọi hai cốc trà sữa."],
+   ["他们喝完奶茶，去上课了。", "Uống xong trà sữa, hai bạn đi học."]
+  ], "cau": [
+   ["林浩在哪儿等小雨？", ["饭馆", "商场", "学校"], "A", "Lâm Hạo đợi Tiểu Vũ ở đâu? — Ở quán ăn."],
+   ["小雨想喝什么？", ["咖啡", "绿茶", "奶茶"], "C", "Tiểu Vũ muốn uống gì? — Trà sữa."],
+   ["他们喝完奶茶做什么了？", ["去上课了", "去饭馆了", "回家了"], "A", "Uống xong trà sữa họ làm gì? — Đi học."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 3 · Sắp xếp thành câu hỏi", "cau": [
+   ["他 / 医生 / 是 / 还是 / 老师", "他是医生还是老师？", "Anh ấy là bác sĩ hay giáo viên?"],
+   ["你们 / 还是 / 星期六去 / 星期天去", "你们星期六去还是星期天去？", "Các bạn đi thứ Bảy hay Chủ nhật?"],
+   ["你 / 了 / 吃完 / 吗 / 饭", "你吃完饭了吗？", "Bạn ăn cơm xong chưa?"]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 8 · Chọn nghĩa của từ", "cau": [
+   ["记得", ["quên", "nhớ", "viết"], "B", "记得: nhớ"],
+   ["准备", ["chuẩn bị", "bắt đầu", "dạy"], "A", "准备: chuẩn bị"],
+   ["题", ["từ", "nghĩa", "câu hỏi (trong bài thi)"], "C", "题: câu hỏi, bài tập"]
+  ]},
+  {"loai": "chon-tu-dien", "tieuDe": "SayMei bài 8 · Chọn từ điền (thừa một từ)", "tu": ["开学", "忘", "班", "词"], "cau": [
+   ["我们___有十二个学生。", "班", "Lớp chúng tôi có mười hai học sinh."],
+   ["对不起，我___了你的名字。", "忘", "Xin lỗi, tôi quên tên bạn rồi."],
+   ["下个星期一___，我要买新书包。", "开学", "Thứ Hai tuần sau khai giảng, tôi phải mua cặp mới."]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 8 · Chọn pinyin đúng", "anPinyin": true, "cau": [
+   ["考试", ["kǎoshì", "kāoshí"], "A", "考试 kǎoshì: thi"],
+   ["高中", ["gàozhōng", "gāozhōng"], "B", "高中 gāozhōng: cấp ba"]
+  ]},
+  {"loai": "chon-tu-dien", "tieuDe": "SayMei bài 8 · Điền 已经 hoặc 快要 (giữ 了 cuối câu)", "tu": ["已经", "快要"], "cau": [
+   ["我___吃饭了，不想吃了。", "已经", "Tôi ăn rồi, không muốn ăn nữa."],
+   ["___考试了，他每天都在准备。", "快要", "Sắp thi rồi, ngày nào cậu ấy cũng ôn bài."],
+   ["林浩___回家了，你明天再给他打电话吧。", "已经", "Lâm Hạo về nhà rồi, mai bạn gọi lại cho cậu ấy nhé."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 8 · Ghép động từ với bổ ngữ kết quả rồi viết câu", "cau": [
+   ["他 / 写 + 错 / 了 / 两个字", "他写错了两个字。", "Cậu ấy viết sai hai chữ."],
+   ["我 / 没 / 看 + 懂 / 这个题", "我没看懂这个题。", "Tôi đọc không hiểu bài này."],
+   ["你 / 做 + 完 / 了 / 吗", "你做完了吗？", "Bạn làm xong chưa?"]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 8 · Sửa câu sai", "cau": [
+   ["快要考试。", "快要考试了。", "Sắp thi rồi. (快要 đi với 了 cuối câu)"],
+   ["我不看懂这个词。", "我没看懂这个词。", "Tôi đọc không hiểu từ này. (bổ ngữ kết quả phủ định bằng 没)"]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 8 · Đọc hiểu: Tin nhắn trước kỳ thi (对 = đúng, 不对 = sai)", "doan": [
+   ["小雨，快要考试了！", "Tiểu Vũ ơi, sắp thi rồi!"],
+   ["我已经看完了第一课到第八课，但是有的词我忘了。", "Mình đã xem hết từ bài một đến bài tám, nhưng có từ mình quên rồi."],
+   ["今天老师说的那个题，我没听懂。你听懂了吗？", "Bài hôm nay thầy giảng mình nghe không hiểu. Cậu có hiểu không?"],
+   ["明天早上八点，我们在教室见吧。林浩", "Tám giờ sáng mai gặp nhau ở lớp nhé. Lâm Hạo"]
+  ], "cau": [
+   ["考试已经开始了。", ["对", "不对"], "B", "Kỳ thi đã bắt đầu rồi. — Sai (sắp thi)."],
+   ["林浩看完了八课。", ["对", "不对"], "A", "Lâm Hạo đã xem hết tám bài. — Đúng."],
+   ["林浩听懂了老师说的题。", ["对", "不对"], "B", "Lâm Hạo hiểu bài thầy giảng. — Sai."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 8 · Trả lời bằng từ trong ngoặc", "cau": [
+   ["什么时候考试？（快要）", "快要考试了。", "Khi nào thi? — Sắp thi rồi."],
+   ["你听懂了吗？（没）", "我没听懂。", "Bạn nghe hiểu không? — Tôi nghe không hiểu."]
+  ]}
+ ],
+ "11": [
+  {"loai": "chon", "tieuDe": "SayMei bài 7 · Chọn nghĩa của từ", "cau": [
+   ["跳舞", ["bơi", "nhảy múa", "đá"], "B", "跳舞: nhảy múa"],
+   ["爱好", ["sở thích", "thể thao", "quả bóng"], "A", "爱好: sở thích"],
+   ["有意思", ["chán", "chậm", "thú vị"], "C", "有意思: thú vị"]
+  ]},
+  {"loai": "chon-tu-dien", "tieuDe": "SayMei bài 7 · Chọn từ điền (thừa một từ)", "tu": ["踢", "画", "游泳", "经常"], "cau": [
+   ["星期六我和朋友去___足球。", "踢", "Thứ Bảy tôi đi đá bóng với bạn."],
+   ["陈小雨很会___猫和狗。", "画", "Trần Tiểu Vũ vẽ chó mèo rất giỏi."],
+   ["今天很热，我想去___。", "游泳", "Hôm nay nóng quá, tôi muốn đi bơi."]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 7 · Chọn pinyin đúng", "anPinyin": true, "cau": [
+   ["运动", ["yùndòng", "yǔndōng"], "A", "运动 yùndòng: thể thao, vận động"],
+   ["慢", ["mán", "màn"], "B", "慢 màn: chậm"]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 7 · Chọn câu đúng (động từ + 得 + tính từ)", "cau": [
+   ["哪个句子对？", ["小雨画得很好。", "小雨画很好得。"], "A", "Tiểu Vũ vẽ rất đẹp."],
+   ["哪个句子对？", ["我不游得快。", "我游得不快。"], "B", "Tôi bơi không nhanh. (phủ định đặt 不 trước tính từ)"],
+   ["哪个句子对？", ["林浩足球踢得很好。", "林浩踢得足球很好。"], "A", "Lâm Hạo đá bóng rất giỏi. (tân ngữ đưa lên trước động từ)"]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 7 · Sắp xếp: 有时, 一起, 最 đứng sau người, trước động từ", "cau": [
+   ["有时 / 他 / 篮球 / 打", "他有时打篮球。", "Thỉnh thoảng anh ấy chơi bóng rổ."],
+   ["一起 / 我们 / 跳舞 / 每天", "我们每天一起跳舞。", "Ngày nào chúng tôi cũng nhảy cùng nhau."],
+   ["最 / 喜欢 / 小雨 / 游泳", "小雨最喜欢游泳。", "Tiểu Vũ thích bơi nhất."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 7 · Sửa câu sai", "cau": [
+   ["他说汉语得很好。", "他汉语说得很好。", "Anh ấy nói tiếng Trung rất giỏi. (hoặc 他说汉语说得很好。)"],
+   ["我们踢足球一起。", "我们一起踢足球。", "Chúng tôi cùng đá bóng. (一起 đứng trước động từ)"]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 7 · Đọc hiểu: Thứ Bảy ở bể bơi", "doan": [
+   ["星期六，林浩和陈小雨一起去游泳。", "Thứ Bảy, Lâm Hạo và Trần Tiểu Vũ cùng đi bơi."],
+   ["林浩游得很快，小雨游得有点儿慢。", "Lâm Hạo bơi rất nhanh, Tiểu Vũ bơi hơi chậm."],
+   ["小雨说：“我最喜欢跳舞，游泳有时没意思。”", "Tiểu Vũ nói: \"Mình thích nhảy nhất, bơi đôi khi chán lắm.\""],
+   ["下午，他们去打篮球。小雨打得很好。", "Buổi chiều, họ đi chơi bóng rổ. Tiểu Vũ chơi rất giỏi."],
+   ["林浩说：“你打得比我好！”", "Lâm Hạo nói: \"Cậu chơi giỏi hơn mình!\""]
+  ], "cau": [
+   ["谁游得快？", ["林浩", "陈小雨", "美琳"], "A", "Ai bơi nhanh? — Lâm Hạo."],
+   ["小雨最喜欢什么？", ["游泳", "跳舞", "跑步"], "B", "Tiểu Vũ thích gì nhất? — Nhảy múa."],
+   ["下午他们做什么？", ["踢足球", "打篮球", "去跑步"], "B", "Buổi chiều họ làm gì? — Chơi bóng rổ."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 7 · Đặt câu: động từ + 得 + 很 + tính từ", "cau": [
+   ["我妈妈 / 画 / 好", "我妈妈画得很好。", "Mẹ tôi vẽ rất đẹp."],
+   ["林浩 / 说 / 慢", "林浩说得很慢。", "Lâm Hạo nói rất chậm."]
+  ]}
+ ],
+ "12": [
+  {"loai": "chon", "tieuDe": "SayMei bài 4 · Chọn nghĩa của từ", "cau": [
+   ["公交车", ["tàu hoả", "xe buýt", "máy bay"], "B", "公交车: xe buýt"],
+   ["旁边", ["bên cạnh", "phía sau", "phía trước"], "A", "旁边: bên cạnh"],
+   ["门口", ["cửa, cổng", "con đường", "bến xe"], "A", "门口: cửa, cổng"]
+  ]},
+  {"loai": "chon-tu-dien", "tieuDe": "SayMei bài 4 · Chọn từ trái nghĩa (thừa một từ)", "tu": ["远", "右边", "后面", "走路"], "cau": [
+   ["近 ↔ ___", "远", "gần ↔ xa"],
+   ["左边 ↔ ___", "右边", "bên trái ↔ bên phải"],
+   ["前面 ↔ ___", "后面", "phía trước ↔ phía sau"]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 4 · Chọn pinyin đúng", "anPinyin": true, "cau": [
+   ["打车", ["dǎchē", "dàchē", "dǎché"], "A", "打车 dǎchē: đi taxi"],
+   ["车站", ["chēzhàn", "chēzhǎn", "cèzhàn"], "A", "车站 chēzhàn: bến xe"]
+  ]},
+  {"loai": "chon-tu-dien", "tieuDe": "SayMei bài 4 · Điền 离 hoặc 从", "tu": ["离", "从"], "cau": [
+   ["车站___这儿不太远。", "离", "Bến xe cách đây không xa lắm."],
+   ["你___哪儿来？", "从", "Bạn từ đâu đến?"],
+   ["饭馆___商场很近。", "离", "Quán ăn rất gần trung tâm thương mại."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 4 · Chỉ đường: 从 + nơi + 往 + hướng + 走", "cau": [
+   ["车站 / 前", "从车站往前走。", "Từ bến xe đi thẳng về phía trước."],
+   ["这儿 / 右", "从这儿往右走。", "Từ đây rẽ phải."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 4 · Sửa câu sai", "cau": [
+   ["洗手间在左边饭馆。", "洗手间在饭馆左边。", "Nhà vệ sinh ở bên trái quán ăn. (nơi chốn đứng trước từ chỉ phương hướng)"],
+   ["往右从门口走。", "从门口往右走。", "Từ cửa rẽ phải. (从 đứng trước 往)"]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 4 · Đọc hiểu: Cô Mỹ Lâm chỉ đường", "doan": [
+   ["小雨想去书店买书。", "Tiểu Vũ muốn đến hiệu sách mua sách."],
+   ["美琳老师说：“书店离学校不远，可以走路去。”", "Cô Mỹ Lâm nói: \"Hiệu sách cách trường không xa, có thể đi bộ.\""],
+   ["“从学校门口往右走，到车站再往左走。书店在一家饭馆旁边。”", "\"Từ cổng trường rẽ phải, đến bến xe thì rẽ trái. Hiệu sách ở cạnh một quán ăn.\""],
+   ["小雨走了十五分钟，路上还买了一个奶茶。", "Tiểu Vũ đi mười lăm phút, trên đường còn mua một cốc trà sữa."]
+  ], "cau": [
+   ["书店离学校远吗？", ["很远", "不远", "要打车"], "B", "Hiệu sách có xa trường không? — Không xa."],
+   ["从学校门口往哪儿走？", ["往右", "往左", "往前"], "A", "Từ cổng trường đi hướng nào? — Rẽ phải."],
+   ["书店在哪儿？", ["车站后面", "学校里", "饭馆旁边"], "C", "Hiệu sách ở đâu? — Cạnh quán ăn."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 4 · Dùng 离 đặt câu", "cau": [
+   ["公司 / 地铁站 / 不远", "公司离地铁站不远。", "Công ty cách ga tàu điện ngầm không xa."],
+   ["你家 / 学校 / 远 / 吗", "你家离学校远吗？", "Nhà bạn có xa trường không?"],
+   ["医院 / 这儿 / 很近", "医院离这儿很近。", "Bệnh viện rất gần đây."]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 11 · Chọn nghĩa của từ", "cau": [
+   ["阴", ["nóng", "âm u, nhiều mây", "quang đãng"], "B", "阴: âm u"],
+   ["鸟", ["mèo", "chó", "chim"], "C", "鸟: chim"],
+   ["这样", ["như thế này", "như thế kia", "nhiều như vậy"], "A", "这样: như thế này"]
+  ]},
+  {"loai": "chon-tu-dien", "tieuDe": "SayMei bài 11 · Chọn từ điền (thừa một từ)", "tu": ["这么", "这样", "正在", "阴"], "cau": [
+   ["你看，林浩___跑步呢。", "正在", "Bạn xem, Lâm Hạo đang chạy bộ kìa."],
+   ["今天怎么___热！", "这么", "Sao hôm nay nóng thế!"],
+   ["我觉得___不好，我们再想想吧。", "这样", "Tôi thấy như vậy không ổn, chúng ta nghĩ thêm đã."]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 11 · Chọn pinyin đúng", "anPinyin": true, "cau": [
+   ["那么", ["nàme", "nāme"], "A", "那么 nàme: như thế, đến thế"],
+   ["这样", ["zhéyáng", "zhèyàng"], "B", "这样 zhèyàng: như thế này"]
+  ]},
+  {"loai": "chon-tu-dien", "tieuDe": "SayMei bài 11 · Điền 正在 (đang diễn ra) hoặc 着 (trạng thái kéo dài)", "tu": ["正在", "着"], "cau": [
+   ["别说话了，林浩___看书呢。", "正在", "Đừng nói chuyện nữa, Lâm Hạo đang đọc sách."],
+   ["她在门口站___，等我们。", "着", "Cô ấy đứng ở cửa đợi chúng ta."],
+   ["我给他打电话的时候，他___吃饭。", "正在", "Lúc tôi gọi điện, anh ấy đang ăn cơm."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 11 · So sánh: A 没有 B 那么 + tính từ", "cau": [
+   ["我的房间 / 你的房间 / 大", "我的房间没有你的房间那么大。", "Phòng tôi không rộng bằng phòng bạn."],
+   ["这家酒店 / 那家酒店 / 贵", "这家酒店没有那家酒店那么贵。", "Khách sạn này không đắt bằng khách sạn kia."],
+   ["上海 / 北京 / 冷（hỏi bằng 有……吗）", "上海有北京那么冷吗？", "Thượng Hải có lạnh bằng Bắc Kinh không?"]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 11 · Sửa câu sai", "cau": [
+   ["这个月不比上个月那么忙。", "这个月没有上个月那么忙。", "Tháng này không bận bằng tháng trước."],
+   ["他们正在跳舞着。", "他们正在跳舞呢。", "Họ đang nhảy. (正在 đi với 呢, không đi với 着)"]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 11 · Đọc hiểu: Mưa ở hiệu sách", "doan": [
+   ["下午四点，外面正在下雨呢。", "Bốn giờ chiều, bên ngoài đang mưa."],
+   ["林浩在书店门口站着，等雨小一点儿。", "Lâm Hạo đứng ở cửa hiệu sách, đợi mưa nhỏ bớt."],
+   ["书店里有很多人正在看书。", "Trong hiệu sách có nhiều người đang đọc sách."],
+   ["陈小雨打电话说：“我这儿是晴天！没有你那儿那么冷。”", "Trần Tiểu Vũ gọi điện nói: \"Chỗ mình trời nắng! Không lạnh bằng chỗ cậu.\""],
+   ["林浩说：“那我也去你那儿吧！”", "Lâm Hạo nói: \"Vậy mình cũng sang chỗ cậu!\""]
+  ], "cau": [
+   ["林浩在哪儿？", ["书店门口", "教室里", "小雨家"], "A", "Lâm Hạo ở đâu? — Ở cửa hiệu sách."],
+   ["书店里的人正在做什么？", ["喝茶", "看书", "打电话"], "B", "Người trong hiệu sách đang làm gì? — Đọc sách."],
+   ["小雨那儿天气怎么样？", ["下雨", "阴天", "晴天"], "C", "Chỗ Tiểu Vũ thời tiết thế nào? — Trời nắng."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 11 · Tả cảnh bằng 正在……呢 (đang làm) hoặc 着 (trạng thái)", "cau": [
+   ["小雨 / 洗衣服（đang làm）", "小雨正在洗衣服呢。", "Tiểu Vũ đang giặt quần áo."],
+   ["门 / 开（trạng thái）", "门开着。", "Cửa đang mở."]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei · Ôn tập A (bài 1–4) · Chọn câu trả lời phù hợp", "cau": [
+   ["你喝红茶还是咖啡？", ["我喝咖啡。", "是的。", "我吃完了。"], "A", "Bạn uống hồng trà hay cà phê? — Tôi uống cà phê."],
+   ["地铁站离这儿远吗？", ["往右走。", "不远，走路五分钟。", "红色的。"], "B", "Ga tàu điện ngầm có xa đây không? — Không xa, đi bộ năm phút."],
+   ["这位是谁？", ["是我丈夫。", "是红色的。", "是在大学。"], "A", "Vị này là ai? — Là chồng tôi."]
+  ]},
+  {"loai": "chon-tu-dien", "tieuDe": "SayMei · Ôn tập A · Chọn từ điền (thừa một từ)", "tu": ["比", "离", "完", "条"], "cau": [
+   ["我买了一___黑色的裤子。", "条", "Tôi mua một cái quần đen."],
+   ["这个饭馆___我家很近。", "离", "Quán ăn này rất gần nhà tôi."],
+   ["小雨___林浩小两岁。", "比", "Tiểu Vũ nhỏ hơn Lâm Hạo hai tuổi."]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei · Ôn tập A · Đọc đoạn ngắn rồi trả lời", "cau": [
+   ["林浩今天没坐地铁，他是打车来的。他家离公司很远。林浩今天是怎么来的？", ["坐地铁", "打车", "走路"], "B", "Hôm nay Lâm Hạo không đi tàu điện ngầm, cậu đi taxi. Nhà cậu xa công ty. — Đi taxi."],
+   ["我有两个书包，红色的比黑色的大一点儿。我喜欢红色的。哪个书包大？", ["红色的", "黑色的", "白色的"], "A", "Tôi có hai cái cặp, cái đỏ to hơn cái đen một chút. Tôi thích cái đỏ. — Cái màu đỏ."]
+  ]}
+ ],
+ "13": [
+  {"loai": "chon", "tieuDe": "SayMei bài 10 · Chọn nghĩa của từ", "cau": [
+   ["舒服", ["dễ chịu, khoẻ", "mệt", "đau"], "A", "舒服: dễ chịu"],
+   ["药店", ["khách sạn", "hiệu thuốc", "bệnh viện"], "B", "药店: hiệu thuốc"],
+   ["告诉", ["giúp", "cười", "nói cho biết"], "C", "告诉: nói cho biết"]
+  ]},
+  {"loai": "chon-tu-dien", "tieuDe": "SayMei bài 10 · Chọn từ điền (thừa một từ)", "tu": ["疼", "累", "药", "笑"], "cau": [
+   ["我今天工作了十个小时，很___。", "累", "Hôm nay tôi làm việc mười tiếng, mệt lắm."],
+   ["他头___，不想吃饭。", "疼", "Anh ấy đau đầu, không muốn ăn."],
+   ["医生说，这个___一天吃三次。", "药", "Bác sĩ nói thuốc này ngày uống ba lần."]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 10 · Chọn pinyin đúng", "anPinyin": true, "cau": [
+   ["帮忙", ["bāngmáng", "bàngmāng"], "A", "帮忙 bāngmáng: giúp đỡ"],
+   ["别", ["biē", "bié"], "B", "别 bié: đừng"]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 10 · Khuyên nhẹ nhàng bằng 别 + động từ (+ 了)", "cau": [
+   ["你身体不舒服，还要去上班。", "别去上班了。", "Bạn không khỏe mà vẫn muốn đi làm. — Đừng đi làm nữa."],
+   ["外面很冷，他想出去。", "别出去了。", "Bên ngoài lạnh, anh ấy muốn ra ngoài. — Đừng ra ngoài nữa."],
+   ["现在很晚了，你还在看手机。", "别看手机了。", "Muộn rồi mà bạn vẫn xem điện thoại. — Đừng xem điện thoại nữa."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 10 · Sắp xếp: 让 / 叫 / 帮 / 告诉 + người + việc", "cau": [
+   ["妈妈 / 我 / 叫 / 回家吃饭", "妈妈叫我回家吃饭。", "Mẹ gọi tôi về nhà ăn cơm."],
+   ["小雨 / 美琳老师 / 帮 / 开门", "小雨帮美琳老师开门。", "Tiểu Vũ mở cửa giúp cô Mỹ Lâm."],
+   ["请 / 他 / 告诉 / 明天不上课", "请告诉他明天不上课。", "Làm ơn báo cho anh ấy mai không có tiết học."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 10 · Sửa câu sai", "cau": [
+   ["你能帮忙我吗？", "你能帮我吗？", "Bạn giúp tôi được không? (帮忙 không mang tân ngữ chỉ người)"],
+   ["老师让写我名字。", "老师让我写名字。", "Thầy bảo tôi viết tên. (người đứng ngay sau 让)"]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 10 · Đọc hiểu: Sau trận bóng đá (对 = đúng, 不对 = sai)", "doan": [
+   ["林浩踢了三个小时足球，现在头很疼，身体也很累。", "Lâm Hạo đá bóng ba tiếng, giờ đau đầu, người cũng rất mệt."],
+   ["美琳老师说：“别踢了，回家休息吧！”", "Cô Mỹ Lâm nói: \"Đừng đá nữa, về nhà nghỉ đi!\""],
+   ["她让小雨帮林浩拿书包，还告诉他：“明天别来上课了。”", "Cô bảo Tiểu Vũ cầm cặp giúp Lâm Hạo, còn dặn cậu: \"Mai đừng đến lớp nữa.\""],
+   ["林浩笑了：“谢谢老师！”", "Lâm Hạo cười: \"Em cảm ơn cô!\""]
+  ], "cau": [
+   ["林浩打了三个小时篮球。", ["对", "不对"], "B", "Lâm Hạo chơi bóng rổ ba tiếng. — Sai (cậu đá bóng)."],
+   ["林浩身体很累。", ["对", "不对"], "A", "Lâm Hạo rất mệt. — Đúng."],
+   ["美琳老师让林浩明天来上课。", ["对", "不对"], "B", "Cô Mỹ Lâm bảo Lâm Hạo mai đến lớp. — Sai."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 10 · Thuật lại lời nói bằng từ trong ngoặc", "cau": [
+   ["妈妈：“早一点儿睡觉。”（叫）", "妈妈叫我早一点儿睡觉。", "Mẹ bảo tôi đi ngủ sớm một chút."],
+   ["老师：“明天考试。”（告诉）", "老师告诉我们明天考试。", "Thầy báo với chúng tôi mai thi."]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 12 · Chọn nghĩa của từ", "cau": [
+   ["事情", ["việc, chuyện", "lý do", "câu chuyện"], "A", "事情: việc, chuyện"],
+   ["上网", ["lên lớp", "lên mạng", "lên tầng"], "B", "上网: lên mạng"],
+   ["不错", ["sai", "không đúng", "khá tốt"], "C", "不错: khá tốt, không tồi"]
+  ]},
+  {"loai": "chon-tu-dien", "tieuDe": "SayMei bài 12 · Chọn từ điền (thừa một từ)", "tu": ["跟", "每", "网上", "事情"], "cau": [
+   ["我___个星期六都去游泳。", "每", "Thứ Bảy nào tôi cũng đi bơi."],
+   ["我想___你一起去书店。", "跟", "Tôi muốn cùng bạn đi hiệu sách."],
+   ["___有很多中文书，你可以在家看。", "网上", "Trên mạng có nhiều sách tiếng Trung, bạn có thể đọc ở nhà."]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 12 · Chọn pinyin đúng", "anPinyin": true, "cau": [
+   ["虽然", ["suīrán", "suírǎn"], "A", "虽然 suīrán: tuy"],
+   ["所以", ["suóyī", "suǒyǐ"], "B", "所以 suǒyǐ: cho nên"]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 12 · Điền cặp 因为……所以…… (lý do) hoặc 虽然……但是…… (tương phản)", "cau": [
+   ["___他很累，___他还在工作。", "虽然他很累，但是他还在工作。", "Tuy anh ấy rất mệt, nhưng vẫn đang làm việc."],
+   ["___明天考试，___我今天不上网了。", "因为明天考试，所以我今天不上网了。", "Vì mai thi nên hôm nay tôi không lên mạng."],
+   ["___汉字很多，___我很喜欢写。", "虽然汉字很多，但是我很喜欢写。", "Tuy chữ Hán rất nhiều, nhưng tôi rất thích viết."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 12 · Ghép hai việc bằng 一……就……", "cau": [
+   ["我到机场 / 给你打电话", "我一到机场就给你打电话。", "Tôi vừa đến sân bay là gọi cho bạn ngay."],
+   ["小雨下课 / 去游泳", "小雨一下课就去游泳。", "Tiểu Vũ vừa tan học là đi bơi."],
+   ["我起床 / 喝水", "我一起床就喝水。", "Tôi vừa dậy là uống nước."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 12 · Sửa câu sai (得 sau động từ, 地 trước động từ)", "cau": [
+   ["她说汉语说地很好。", "她说汉语说得很好。", "Cô ấy nói tiếng Trung rất giỏi."],
+   ["他慢慢得走进来了。", "他慢慢地走进来了。", "Anh ấy chậm rãi bước vào."]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 12 · Đọc hiểu: Sao không nghe máy? (对 = đúng, 不对 = sai)", "doan": [
+   ["昨天晚上，林浩给小雨打了三次电话，但是她没听见。", "Tối qua Lâm Hạo gọi cho Tiểu Vũ ba lần, nhưng cô không nghe thấy."],
+   ["今天林浩问：“你为什么不回电话？”", "Hôm nay Lâm Hạo hỏi: \"Sao cậu không gọi lại?\""],
+   ["小雨笑着说：“因为我一吃完饭就睡觉了，所以没听见。”", "Tiểu Vũ cười nói: \"Vì mình ăn xong là đi ngủ luôn nên không nghe thấy.\""],
+   ["“虽然睡得很早，但是我今天还很累啊！”", "\"Tuy ngủ rất sớm, nhưng hôm nay mình vẫn mệt lắm!\""]
+  ], "cau": [
+   ["林浩给小雨打了两次电话。", ["对", "不对"], "B", "Lâm Hạo gọi cho Tiểu Vũ hai lần. — Sai (ba lần)."],
+   ["小雨吃完饭就睡觉了。", ["对", "不对"], "A", "Tiểu Vũ ăn xong là đi ngủ. — Đúng."],
+   ["小雨今天不累。", ["对", "不对"], "B", "Hôm nay Tiểu Vũ không mệt. — Sai."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 12 · Trả lời bằng 因为……所以…… với lý do trong ngoặc", "cau": [
+   ["你为什么学汉语？（想去中国旅游）", "因为我想去中国旅游，所以学汉语。", "Vì tôi muốn đi du lịch Trung Quốc nên học tiếng Trung."],
+   ["他为什么这么高兴？（考试考得很好）", "因为他考试考得很好，所以这么高兴。", "Vì anh ấy thi rất tốt nên vui thế."]
+  ]}
+ ],
+ "14": [
+  {"loai": "chon", "tieuDe": "SayMei bài 5 · Chọn nghĩa của từ", "cau": [
+   ["楼", ["toà nhà, tầng", "căn phòng", "giường"], "A", "楼: toà nhà, tầng"],
+   ["打开", ["rửa", "mở ra", "dọn nhà"], "B", "打开: mở ra"],
+   ["外面", ["bên trong", "bên ngoài", "bên dưới"], "B", "外面: bên ngoài"]
+  ]},
+  {"loai": "chon-tu-dien", "tieuDe": "SayMei bài 5 · Chọn từ điền (thừa một từ)", "tu": ["间", "洗", "动", "门"], "cau": [
+   ["这___房间是我的。", "间", "Căn phòng này là của tôi."],
+   ["我去___手，你等我一下。", "洗", "Tôi đi rửa tay, bạn đợi tôi một chút."],
+   ["小猫在睡觉，你不要___。", "动", "Mèo con đang ngủ, bạn đừng động vào."]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 5 · Chọn pinyin đúng", "anPinyin": true, "cau": [
+   ["床", ["chuáng", "chuǎng", "zhuáng"], "A", "床 chuáng: giường"],
+   ["里面", ["lǐmiàn", "lìmiàn", "lǐmián"], "A", "里面 lǐmiàn: bên trong"]
+  ]},
+  {"loai": "chon-tu-dien", "tieuDe": "SayMei bài 5 · Điền 着 hoặc 有 (nơi chốn + động từ + 着 + vật / nơi chốn + 有 + vật)", "tu": ["着", "有"], "cau": [
+   ["楼下站___两位老师。", "着", "Dưới nhà có hai thầy cô đang đứng."],
+   ["外面___很多人。", "有", "Bên ngoài có rất nhiều người."],
+   ["本子上写___我的名字。", "着", "Trên vở có viết tên tôi."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 5 · Vật + 在 + nơi chốn + 上面 / 下面 / 里面 / 外面", "cau": [
+   ["小猫 / 床 / 上面", "小猫在床上面。", "Mèo con ở trên giường."],
+   ["林浩 / 门 / 外面", "林浩在门外面。", "Lâm Hạo ở ngoài cửa."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 5 · Sửa câu sai", "cau": [
+   ["我的笔在上面桌子。", "我的笔在桌子上面。", "Bút của tôi ở trên bàn. (nơi chốn đứng trước 上面)"],
+   ["椅子上坐一个小孩儿。", "椅子上坐着一个小孩儿。", "Trên ghế có một đứa bé đang ngồi. (thiếu 着)"]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 5 · Đọc hiểu: Ngày Tiểu Vũ chuyển nhà", "doan": [
+   ["星期六，林浩去小雨的新家。", "Thứ Bảy, Lâm Hạo đến nhà mới của Tiểu Vũ."],
+   ["她家在八楼，门开着，外面站着几个小孩儿。", "Nhà cô ở tầng tám, cửa đang mở, bên ngoài có mấy đứa trẻ đứng."],
+   ["房间里面有很多东西，床上有两个大包。", "Trong phòng có nhiều đồ, trên giường có hai cái túi to."],
+   ["小雨打开一包红茶，说：“你坐，我去洗杯子。”", "Tiểu Vũ mở một gói hồng trà, nói: \"Cậu ngồi đi, mình đi rửa cốc.\""]
+  ], "cau": [
+   ["小雨家在几楼？", ["六楼", "八楼", "十楼"], "B", "Nhà Tiểu Vũ ở tầng mấy? — Tầng tám."],
+   ["外面站着谁？", ["几个小孩儿", "美琳老师", "小雨的爷爷"], "A", "Bên ngoài ai đang đứng? — Mấy đứa trẻ."],
+   ["小雨打开了什么？", ["一个门", "一包红茶", "一个书包"], "B", "Tiểu Vũ mở cái gì? — Một gói hồng trà."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 5 · Đặt câu: nơi chốn + động từ + 着 + người/vật", "cau": [
+   ["椅子上 / 坐 / 一个男孩儿", "椅子上坐着一个男孩儿。", "Trên ghế có một cậu bé đang ngồi."],
+   ["床上 / 睡 / 一只小猫", "床上睡着一只小猫。", "Trên giường có một con mèo con đang ngủ."],
+   ["车站旁边 / 站 / 很多人", "车站旁边站着很多人。", "Cạnh bến xe có rất nhiều người đang đứng."]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 6 · Chọn nghĩa của từ", "cau": [
+   ["出门", ["ra khỏi nhà", "đi vào", "đi lên"], "A", "出门: ra khỏi nhà"],
+   ["回去", ["quay lại đây", "quay về đó", "qua đây"], "B", "回去: quay về (rời chỗ người nói)"],
+   ["起来", ["đi xuống", "đứng dậy, thức dậy", "đi vào"], "B", "起来: đứng dậy, thức dậy"]
+  ]},
+  {"loai": "chon-tu-dien", "tieuDe": "SayMei bài 6 · Chọn từ điền (thừa một từ)", "tu": ["进来", "下来", "回来", "出去"], "cau": [
+   ["外面下雨了，我们不___了。", "出去", "Bên ngoài mưa rồi, chúng ta không ra ngoài nữa."],
+   ["妈妈去上海了，下个星期___。", "回来", "Mẹ đi Thượng Hải rồi, tuần sau về."],
+   ["林浩，你___一下，我在房间里。", "进来", "Lâm Hạo, vào đây một chút, mình ở trong phòng."]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 6 · Chọn pinyin đúng", "anPinyin": true, "cau": [
+   ["过来", ["guòlái", "guōlái", "guólài"], "A", "过来 guòlái: qua đây"],
+   ["进去", ["jìnqù", "jīnqù", "jìnqū"], "A", "进去 jìnqù: đi vào"]
+  ]},
+  {"loai": "chon-tu-dien", "tieuDe": "SayMei bài 6 · Điền 来 (về phía người nói) hoặc 去 (rời xa người nói)", "tu": ["来", "去"], "cau": [
+   ["（我在家）你几点回___？", "来", "(Tôi đang ở nhà) Mấy giờ bạn về?"],
+   ["（我们在外面）商场开门了，我们进___看看吧。", "去", "(Chúng tôi ở ngoài) Trung tâm thương mại mở cửa rồi, mình vào xem đi."],
+   ["（我在车站）公交车来了，你快过___！", "来", "(Tôi ở bến xe) Xe buýt đến rồi, bạn qua đây mau!"]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 6 · Động từ + bổ ngữ xu hướng: ghép thành câu", "cau": [
+   ["奶奶 / 坐 / 起来 / 了", "奶奶坐起来了。", "Bà ngồi dậy rồi."],
+   ["林浩 / 走 / 出去 / 了", "林浩走出去了。", "Lâm Hạo đi ra ngoài rồi."],
+   ["小猫 / 跑 / 下来 / 了", "小猫跑下来了。", "Mèo con chạy xuống rồi."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 6 · Sửa câu sai", "cau": [
+   ["他进来跑了。", "他跑进来了。", "Anh ấy chạy vào. (bổ ngữ xu hướng đứng sau động từ)"],
+   ["他没走进来了。", "他没走进来。", "Anh ấy không đi vào. (câu 没 không dùng 了)"]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 6 · Đọc hiểu: Tiểu Vũ đến muộn", "doan": [
+   ["今天小雨八点起来，八点半出门。", "Hôm nay Tiểu Vũ tám giờ dậy, tám rưỡi ra khỏi nhà."],
+   ["到学校的时候，大家都在上课。", "Lúc đến trường, mọi người đều đang học."],
+   ["她不好意思进去，在门口站着。", "Cô ngại không dám vào, đứng ở cửa."],
+   ["美琳老师看见了，说：“小雨，进来吧！”", "Cô Mỹ Lâm nhìn thấy, nói: \"Tiểu Vũ, vào đi!\""],
+   ["小雨走进去，坐下来了。", "Tiểu Vũ đi vào, ngồi xuống."]
+  ], "cau": [
+   ["小雨几点出门？", ["八点", "八点半", "九点"], "B", "Tiểu Vũ ra khỏi nhà lúc mấy giờ? — Tám rưỡi."],
+   ["小雨在门口做什么？", ["站着", "上课", "喝茶"], "A", "Tiểu Vũ làm gì ở cửa? — Đứng đó."],
+   ["美琳老师说什么？", ["你出去吧", "进来吧", "回家吧"], "B", "Cô Mỹ Lâm nói gì? — Vào đi."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 6 · Sắp xếp thành câu", "cau": [
+   ["林浩 / 上去 / 跑 / 了", "林浩跑上去了。", "Lâm Hạo chạy lên rồi."],
+   ["我们 / 过去 / 走 / 吧", "我们走过去吧。", "Chúng ta đi bộ qua đó đi."],
+   ["学生 / 起来 / 站 / 都 / 了", "学生都站起来了。", "Học sinh đều đứng dậy cả rồi."]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei · Ôn tập B (bài 5–8) · Chọn câu trả lời phù hợp", "cau": [
+   ["老师在吗？", ["他已经出去了。", "他跑得很快。", "他有时打球。"], "A", "Thầy có ở đây không? — Thầy ra ngoài rồi."],
+   ["我的书在哪儿？", ["快要考试了。", "在床上面。", "我没听懂。"], "B", "Sách của tôi đâu? — Ở trên giường."],
+   ["外面很冷，你进来吧。", ["好，谢谢！", "我最喜欢足球。", "我写错了。"], "A", "Bên ngoài lạnh, bạn vào đi. — Được, cảm ơn!"]
+  ]},
+  {"loai": "chon-tu-dien", "tieuDe": "SayMei · Ôn tập B · Chọn từ điền (thừa một từ)", "tu": ["着", "起来", "得", "懂"], "cau": [
+   ["门开___，你进来吧。", "着", "Cửa đang mở, bạn vào đi."],
+   ["老师进来了，学生们都站___了。", "起来", "Thầy vào rồi, học sinh đều đứng dậy."],
+   ["他说得太快，我没听___。", "懂", "Anh ấy nói nhanh quá, tôi nghe không hiểu."]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei · Ôn tập B · Đọc đoạn ngắn rồi trả lời", "cau": [
+   ["我家在五楼。我的房间不大，床上面有很多书。我经常在床上看书。我经常在哪儿看书？", ["楼下", "床上", "教室"], "B", "Nhà tôi ở tầng năm. Phòng tôi không lớn, trên giường có nhiều sách. Tôi hay đọc sách trên giường. — Trên giường."],
+   ["林浩的爱好是踢足球，他踢得很好。星期六他经常和朋友一起踢。林浩星期几踢足球？", ["星期五", "星期六", "星期天"], "B", "Sở thích của Lâm Hạo là đá bóng, cậu đá rất giỏi. Thứ Bảy cậu hay đá cùng bạn bè. — Thứ Bảy."]
+  ]}
+ ],
+ "15": [
+  {"loai": "chon", "tieuDe": "SayMei bài 9 · Chọn nghĩa của từ", "cau": [
+   ["门票", ["vé máy bay", "vé vào cửa", "cái cửa"], "B", "门票: vé vào cửa"],
+   ["希望", ["gửi", "bay", "hy vọng"], "C", "希望: hy vọng, mong"],
+   ["外国", ["nước ngoài", "quê nhà", "sân bay"], "A", "外国: nước ngoài"]
+  ]},
+  {"loai": "chon-tu-dien", "tieuDe": "SayMei bài 9 · Chọn từ điền (thừa một từ)", "tu": ["酒店", "送", "旅游", "周"], "cau": [
+   ["这家___很好，我们住三天吧。", "酒店", "Khách sạn này tốt, chúng ta ở ba ngày nhé."],
+   ["朋友要坐飞机走了，我去机场___他。", "送", "Bạn tôi sắp bay đi, tôi ra sân bay tiễn anh ấy."],
+   ["我很喜欢___，去过上海和北京。", "旅游", "Tôi rất thích du lịch, đã đến Thượng Hải và Bắc Kinh."]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 9 · Chọn pinyin đúng", "anPinyin": true, "cau": [
+   ["过年", ["guònián", "guōniǎn"], "A", "过年 guònián: ăn Tết"],
+   ["飞", ["fěi", "fēi"], "B", "飞 fēi: bay"]
+  ]},
+  {"loai": "chon-tu-dien", "tieuDe": "SayMei bài 9 · Điền 过 hoặc 次", "tu": ["过", "次"], "cau": [
+   ["他没坐___飞机。", "过", "Anh ấy chưa từng đi máy bay."],
+   ["我来过三___这家酒店。", "次", "Tôi đã đến khách sạn này ba lần."],
+   ["你看___这个电影吗？", "过", "Bạn đã xem bộ phim này chưa?"]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 9 · Nối hai phần bằng từ trong ngoặc (的时候 đặt cuối vế chỉ thời gian)", "cau": [
+   ["我 / 你们玩得很高兴（希望）", "我希望你们玩得很高兴。", "Tôi mong các bạn chơi vui vẻ."],
+   ["他 / 下周去上海（可能）", "他可能下周去上海。", "Có lẽ tuần sau anh ấy đi Thượng Hải. (cũng được: 他下周可能去上海。)"],
+   ["坐飞机 / 我喜欢看书（的时候）", "坐飞机的时候，我喜欢看书。", "Lúc đi máy bay, tôi thích đọc sách."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 9 · Sửa câu sai", "cau": [
+   ["我没去过了上海。", "我没去过上海。", "Tôi chưa từng đến Thượng Hải. (没……过 không dùng 了)"],
+   ["的时候下雨，我在家。", "下雨的时候，我在家。", "Lúc trời mưa, tôi ở nhà. (的时候 đặt sau)"]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei bài 9 · Đọc hiểu: Bưu thiếp từ Bắc Kinh", "doan": [
+   ["美琳老师：我现在在北京的酒店里。", "Cô Mỹ Lâm: em đang ở khách sạn tại Bắc Kinh."],
+   ["这是我第一次来北京！", "Đây là lần đầu em đến Bắc Kinh!"],
+   ["昨天我们去玩了一天，门票都不贵。", "Hôm qua bọn em đi chơi cả ngày, vé vào cửa đều không đắt."],
+   ["北京菜我吃过三次了，非常好吃。", "Món Bắc Kinh em đã ăn ba lần rồi, ngon lắm."],
+   ["下周可能会很冷。我希望明年还能来。小雨", "Tuần sau có lẽ sẽ rất lạnh. Em mong sang năm lại được đến. Tiểu Vũ"]
+  ], "cau": [
+   ["小雨现在在哪儿？", ["机场", "酒店", "教室"], "B", "Tiểu Vũ đang ở đâu? — Ở khách sạn."],
+   ["这是小雨第几次来北京？", ["第一次", "第二次", "第三次"], "A", "Đây là lần thứ mấy Tiểu Vũ đến Bắc Kinh? — Lần đầu."],
+   ["下周天气可能怎么样？", ["很热", "下雨", "很冷"], "C", "Tuần sau thời tiết có thể thế nào? — Rất lạnh."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei bài 9 · Trả lời bằng 过 (và 次 nếu có số lần)", "cau": [
+   ["你看过这个电影吗？（三次）", "我看过三次。", "Bạn xem phim này chưa? — Tôi xem ba lần rồi."],
+   ["你出过国吗？（没）", "我没出过国。", "Bạn ra nước ngoài bao giờ chưa? — Tôi chưa ra nước ngoài bao giờ."]
+  ]},
+  {"loai": "chon", "tieuDe": "SayMei · Ôn tập C (bài 9–12) · Chọn câu trả lời phù hợp", "cau": [
+   ["你去过上海吗？", ["去过，我去过两次。", "别去了。", "今天是晴天。"], "A", "Bạn đến Thượng Hải chưa? — Rồi, tôi đến hai lần."],
+   ["你身体怎么样？", ["我希望明年去。", "我头疼，有点儿累。", "我一下课就去。"], "B", "Sức khoẻ bạn thế nào? — Tôi đau đầu, hơi mệt."],
+   ["你为什么没来上课？", ["他正在看书呢。", "我去过北京。", "因为我身体不舒服。"], "C", "Sao bạn không đi học? — Vì tôi không khỏe."]
+  ]},
+  {"loai": "chon-tu-dien", "tieuDe": "SayMei · Ôn tập C · Chọn từ điền (thừa một từ)", "tu": ["让", "那么", "过", "就"], "cau": [
+   ["我没吃___这个菜。", "过", "Tôi chưa từng ăn món này."],
+   ["医生___他多喝水。", "让", "Bác sĩ bảo anh ấy uống nhiều nước."],
+   ["林浩一下课___去踢足球。", "就", "Lâm Hạo vừa tan học là đi đá bóng."]
+  ]},
+  {"loai": "tra-loi-tu-do", "tieuDe": "SayMei · Ôn tập C · Sắp xếp thành câu", "cau": [
+   ["没有 / 北京 / 上海 / 那么 / 冷", "上海没有北京那么冷。", "Thượng Hải không lạnh bằng Bắc Kinh."],
+   ["别 / 了 / 你 / 手机 / 看", "你别看手机了。", "Bạn đừng xem điện thoại nữa."]
+  ]}
+ ]
+}

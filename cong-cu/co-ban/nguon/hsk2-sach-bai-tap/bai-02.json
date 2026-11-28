@@ -1,0 +1,304 @@
+{
+ "bai": 2,
+ "trang": [
+  13,
+  22
+ ],
+ "anhCat": {
+  "bt-02-d1-A": [
+   18,
+   0.225,
+   0.26,
+   0.437,
+   0.346
+  ],
+  "bt-02-d1-B": [
+   18,
+   0.63,
+   0.259,
+   0.843,
+   0.346
+  ],
+  "bt-02-d1-C": [
+   18,
+   0.224,
+   0.379,
+   0.437,
+   0.466
+  ],
+  "bt-02-d1-D": [
+   18,
+   0.708,
+   0.375,
+   0.787,
+   0.47
+  ]
+ },
+ "nhom": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Mở rộng từ: 公交车 + 车站 → 公交站, 火车 + 车站 → 火车站, 下 + 次 → 下次. Điền từ mới vào câu",
+   "tu": [
+    "公交站",
+    "火车站",
+    "下次"
+   ],
+   "cau": [
+    [
+     "我们还是___再去饭店吃饭吧。",
+     "下次",
+     "Thôi để lần sau chúng ta lại đi nhà hàng ăn nhé."
+    ],
+    [
+     "前边有个___，我们去看一下有没有到学校的车。",
+     "公交站",
+     "Phía trước có một trạm xe buýt, chúng ta ra xem có xe đến trường không."
+    ],
+    [
+     "我们的火车是十点的，现在九点多了，打车去___吧。",
+     "火车站",
+     "Tàu của chúng ta lúc mười giờ, giờ đã hơn chín giờ rồi, đi taxi ra ga tàu đi."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+   "hinh": [
+    "bt-02-d1-A",
+    "bt-02-d1-B",
+    "bt-02-d1-C",
+    "bt-02-d1-D"
+   ],
+   "cau": [
+    [
+     "我和朋友去看电影了，是她买的票。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "A",
+     "Tôi và bạn đi xem phim, vé là cô ấy mua. (tranh cô gái cầm bắp rang và ly nước ở rạp phim)"
+    ],
+    [
+     "这是我们的教室，但学生们都去外边玩了。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "B",
+     "Đây là phòng học của chúng tôi, nhưng học sinh đều ra ngoài chơi rồi. (tranh phòng học không có người)"
+    ],
+    [
+     "这家饭店的菜都不贵，一个菜十多块钱，还很好吃。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "C",
+     "Món ở nhà hàng này đều không đắt, một món hơn mười đồng, lại còn ngon. (tranh mẹ con ăn ở nhà hàng)"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+   "tu": [
+    "万",
+    "远",
+    "教室",
+    "车站",
+    "完"
+   ],
+   "cau": [
+    [
+     "下课了，但外边下雨了，我还是在___里看书吧。",
+     "教室",
+     "Tan học rồi, nhưng bên ngoài mưa, thôi mình ở trong lớp đọc sách vậy."
+    ],
+    [
+     "那个___没有到北京大学的公交车。",
+     "车站",
+     "Bến xe đó không có xe buýt đến Đại học Bắc Kinh."
+    ],
+    [
+     "女：我让一雪来接我们吧。男：一雪家有点儿___，别让她来接我们了。",
+     "远",
+     "Nữ: Để mình bảo Nhất Tuyết đến đón chúng ta nhé. Nam: Nhà Nhất Tuyết hơi xa, đừng bảo chị ấy đến đón nữa."
+    ],
+    [
+     "男：你们学校有多少学生？女：有一___多名中国学生，还有两千多名外国学生。",
+     "万",
+     "Nam: Trường các bạn có bao nhiêu sinh viên? Nữ: Có hơn một vạn (mười nghìn) sinh viên Trung Quốc, còn có hơn hai nghìn sinh viên nước ngoài."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+   "chung": [
+    "我去找几个人过来帮忙。",
+    "他五岁多了。",
+    "天气不好，我们还是在家看电视吧。",
+    "我没事，你别过来了。",
+    "他出去了，一会儿就回来。"
+   ],
+   "cau": [
+    [
+     "小王说你生病了，我下班后就去看你。",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "D",
+     "Tiểu Vương nói bạn bị ốm, tan làm mình sẽ đến thăm bạn. — Mình không sao, bạn đừng qua nữa."
+    ],
+    [
+     "王老师，你儿子几岁了？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "B",
+     "Thầy Vương, con trai thầy mấy tuổi rồi? — Cháu hơn năm tuổi rồi."
+    ],
+    [
+     "今天星期天，我们去看电影吧。",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "C",
+     "Hôm nay Chủ nhật, chúng ta đi xem phim đi. — Thời tiết không tốt, thôi chúng ta ở nhà xem tivi."
+    ],
+    [
+     "今天工作太多了。",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "A",
+     "Hôm nay việc nhiều quá. — Để tôi đi tìm mấy người qua giúp."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+   "cau": [
+    [
+     "我今年要去外国上大学，我妈有个朋友在那儿工作，她让我有事就给她的朋友打电话。他要到外国做什么？",
+     [
+      "找朋友",
+      "上大学",
+      "打电话"
+     ],
+     "B",
+     "Năm nay tôi sẽ ra nước ngoài học đại học, mẹ tôi có một người bạn làm việc ở đó, mẹ bảo có việc gì thì gọi cho bạn của mẹ. — Anh ấy ra nước ngoài để học đại học."
+    ],
+    [
+     "我在网上认识了一个外国朋友。他九月要来北京学中文，他说到时候来西安找我玩。外国朋友来北京做什么？",
+     [
+      "旅游",
+      "找朋友",
+      "学中文"
+     ],
+     "C",
+     "Tôi quen một người bạn nước ngoài trên mạng. Tháng Chín bạn ấy sẽ đến Bắc Kinh học tiếng Trung, bạn ấy nói lúc đó sẽ đến Tây An chơi với tôi. — Bạn ấy đến Bắc Kinh để học tiếng Trung."
+    ],
+    [
+     "下雪天不好打车，但坐公交车太冷。爸爸说：“你还是去学开车吧，开车上下班就不会冷了。”爸爸让他：",
+     [
+      "开车上班",
+      "打车上学",
+      "坐公交车上班"
+     ],
+     "A",
+     "Trời tuyết khó bắt taxi, mà đi xe buýt thì lạnh quá. Bố nói: “Con đi học lái xe đi, lái xe đi làm sẽ không lạnh nữa.” — Bố bảo anh ấy lái xe đi làm."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+   "luaChonThuong": true,
+   "cau": [
+    [
+     "很远：远 = ？ + 元",
+     [
+      "A 攵",
+      "B 辶",
+      "C 刂",
+      "D 十"
+     ],
+     "B",
+     "远 = 辶 + 元"
+    ],
+    [
+     "教室：教 = 孝 + ？",
+     [
+      "A 攵",
+      "B 辶",
+      "C 刂",
+      "D 十"
+     ],
+     "A",
+     "教 = 孝 + 攵"
+    ],
+    [
+     "别去：别 = 另 + ？",
+     [
+      "A 攵",
+      "B 辶",
+      "C 刂",
+      "D 十"
+     ],
+     "C",
+     "别 = 另 + 刂"
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+   "cau": [
+    [
+     "我是在（___）上买的电影票。",
+     "我是在网上买的电影票。",
+     "Tôi mua vé xem phim trên mạng.",
+     "Chữ cần viết đọc là wǎng"
+    ],
+    [
+     "王老师在那（___）教室上课。",
+     "王老师在那间教室上课。",
+     "Thầy Vương dạy ở phòng học kia.",
+     "Chữ cần viết đọc là jiān"
+    ],
+    [
+     "我们下次再过（___）看电影吧。",
+     "我们下次再过来看电影吧。",
+     "Lần sau chúng ta lại qua đây xem phim nhé.",
+     "Chữ cần viết đọc là lái"
+    ]
+   ]
+  }
+ ]
+}

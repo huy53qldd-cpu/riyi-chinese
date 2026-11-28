@@ -1,0 +1,1445 @@
+{
+ "_ghiChu": "Khung theo 新HSK教程3 bài 8 (trang sách 67–75): tên bài, từ mới, tên riêng, điểm ngữ pháp; chữ dễ nhầm, chữ đa âm, cụm từ theo sách bài tập. Bài khoá, ví dụ, bài tập, giải thích do Claude soạn.",
+ "bai": 8,
+ "ten": [
+  "今天我出院了",
+  "jīn tiān wǒ chū yuàn le",
+  "Hôm nay tôi ra viện rồi"
+ ],
+ "hoiThoai": [
+  {
+   "boiCanh": [
+    "晚上，李文在学校的体育馆遇到了陈天中。",
+    "wǎn shang Lǐ Wén zài xué xiào de tǐ yù guǎn yù dào le Chén Tiān zhōng",
+    "Buổi tối, Lý Văn gặp Trần Thiên Trung ở nhà thi đấu của trường."
+   ],
+   "cauHoi": [
+    [
+     "陈天中为什么每天来跑步？",
+     "Chén Tiān zhōng wèi shén me měi tiān lái pǎo bù",
+     [
+      [
+       "他想参加比赛",
+       "tā xiǎng cān jiā bǐ sài"
+      ],
+      [
+       "他胖了好几斤",
+       "tā pàng le hǎo jǐ jīn"
+      ],
+      [
+       "他喜欢体育馆",
+       "tā xǐ huan tǐ yù guǎn"
+      ]
+     ],
+     "B"
+    ],
+    [
+     "李文请陈天中星期几来打羽毛球？",
+     "Lǐ Wén qǐng Chén Tiān zhōng xīng qī jǐ lái dǎ yǔ máo qiú",
+     [
+      [
+       "星期六",
+       "xīng qī liù"
+      ],
+      [
+       "星期天",
+       "xīng qī tiān"
+      ],
+      [
+       "星期五",
+       "xīng qī wǔ"
+      ]
+     ],
+     "A"
+    ]
+   ],
+   "cau": [
+    [
+     "李文",
+     "天中，你也在这儿啊！最近常在体育馆看到你。",
+     "Tiān zhōng nǐ yě zài zhèr _ a zuì jìn cháng zài tǐ yù guǎn kàn dào nǐ",
+     "Thiên Trung, cậu cũng ở đây à! Dạo này hay thấy cậu ở nhà thi đấu."
+    ],
+    [
+     "陈天中",
+     "是啊，我每天晚饭以后都来跑半个小时步。",
+     "shì a wǒ měi tiān wǎn fàn yǐ hòu dōu lái pǎo bàn ge xiǎo shí bù",
+     "Ừ, ngày nào ăn tối xong mình cũng đến chạy nửa tiếng."
+    ],
+    [
+     "李文",
+     "这个习惯真不错。你以前不是不太喜欢运动吗？",
+     "zhè ge xí guàn zhēn bù cuò nǐ yǐ qián bù shì bù tài xǐ huan yùn dòng ma",
+     "Thói quen này hay thật. Trước đây cậu chẳng phải không thích vận động lắm sao?"
+    ],
+    [
+     "陈天中",
+     "放假的时候我吃得太多，胖了好几斤。再胖下去就不健康了。",
+     "fàng jià de shí hou wǒ chī de tài duō pàng le hǎo jǐ jīn zài pàng xià qù jiù bù jiàn kāng le",
+     "Hồi nghỉ mình ăn nhiều quá, béo lên mấy cân. Cứ béo thêm nữa thì không khoẻ mạnh đâu."
+    ],
+    [
+     "李文",
+     "一个人跑步有点儿没意思。我们几个同学每个星期六下午都在这儿打羽毛球，你也来吧。",
+     "yī ge rén pǎo bù yǒu diǎnr _ méi yì si wǒ men jǐ ge tóng xué měi ge xīng qī liù xià wǔ dōu zài zhèr _ dǎ yǔ máo qiú nǐ yě lái ba",
+     "Chạy bộ một mình hơi chán. Mấy đứa bọn mình chiều thứ bảy nào cũng chơi cầu lông ở đây, cậu cũng đến nhé."
+    ],
+    [
+     "陈天中",
+     "可是我羽毛球打得不怎么样，你们会不会觉得没意思？",
+     "kě shì wǒ yǔ máo qiú dǎ de bù zěn me yàng nǐ men huì bù huì jué de méi yì si",
+     "Nhưng mình chơi cầu lông chẳng ra sao, các cậu có thấy chán không?"
+    ],
+    [
+     "李文",
+     "没关系，我们的水平也一般。多打几次就好了。",
+     "méi guān xi wǒ men de shuǐ píng yě yī bān duō dǎ jǐ cì jiù hǎo le",
+     "Không sao, trình độ bọn mình cũng bình thường thôi. Chơi nhiều lần là ổn."
+    ],
+    [
+     "陈天中",
+     "好！我会一直打下去的。那星期六下午见！",
+     "hǎo wǒ huì yī zhí dǎ xià qù de nà xīng qī liù xià wǔ jiàn",
+     "Được! Mình sẽ chơi tiếp mãi. Vậy chiều thứ bảy gặp nhé!"
+    ],
+    [
+     "李文",
+     "星期六见！以后我们可以常常一起运动。",
+     "xīng qī liù jiàn yǐ hòu wǒ men kě yǐ cháng cháng yī qǐ yùn dòng",
+     "Thứ bảy gặp! Sau này chúng mình có thể thường xuyên cùng vận động."
+    ]
+   ],
+   "tuMoi": [
+    [
+     "最近",
+     "zuì jìn",
+     "danh từ",
+     "dạo này, gần đây"
+    ],
+    [
+     "常",
+     "cháng",
+     "phó từ",
+     "thường, hay"
+    ],
+    [
+     "体育馆",
+     "tǐ yù guǎn",
+     "danh từ",
+     "nhà thi đấu, nhà tập thể thao"
+    ],
+    [
+     "习惯",
+     "xí guàn",
+     "danh từ / động từ",
+     "thói quen; quen với"
+    ],
+    [
+     "胖",
+     "pàng",
+     "tính từ",
+     "béo, mập"
+    ],
+    [
+     "健康",
+     "jiàn kāng",
+     "tính từ",
+     "khoẻ mạnh, lành mạnh"
+    ],
+    [
+     "以后",
+     "yǐ hòu",
+     "danh từ",
+     "sau khi; sau này"
+    ],
+    [
+     "羽毛球",
+     "yǔ máo qiú",
+     "danh từ",
+     "cầu lông"
+    ]
+   ],
+   "tenRieng": [
+    [
+     "李文",
+     "Lǐ Wén",
+     "Lý Văn"
+    ],
+    [
+     "陈天中",
+     "Chén Tiān zhōng",
+     "Trần Thiên Trung"
+    ]
+   ]
+  },
+  {
+   "boiCanh": [
+    "上课以前，安妮发现陈天中好像不太舒服。",
+    "shàng kè yǐ qián Ān nī fā xiàn Chén Tiān zhōng hǎo xiàng bù tài shū fu",
+    "Trước giờ học, Annie thấy Trần Thiên Trung hình như không được khoẻ."
+   ],
+   "cauHoi": [
+    [
+     "陈天中哪儿不舒服？",
+     "Chén Tiān zhōng nǎr _ bù shū fu",
+     [
+      [
+       "头",
+       "tóu"
+      ],
+      [
+       "耳朵",
+       "ěr duo"
+      ],
+      [
+       "腿",
+       "tuǐ"
+      ]
+     ],
+     "B"
+    ],
+    [
+     "陈天中下课以后打算做什么？",
+     "Chén Tiān zhōng xià kè yǐ hòu dǎ suàn zuò shén me",
+     [
+      [
+       "去医院",
+       "qù yī yuàn"
+      ],
+      [
+       "回宿舍休息",
+       "huí sù shè xiū xi"
+      ],
+      [
+       "去体育馆",
+       "qù tǐ yù guǎn"
+      ]
+     ],
+     "B"
+    ]
+   ],
+   "cau": [
+    [
+     "安妮",
+     "天中，你怎么了？今天怎么一句话都不说？",
+     "Tiān zhōng nǐ zěn me le jīn tiān zěn me yī jù huà dōu bù shuō",
+     "Thiên Trung, cậu sao thế? Sao hôm nay chẳng nói câu nào vậy?"
+    ],
+    [
+     "陈天中",
+     "昨天晚上我洗了个澡就睡觉了，没关窗户。今天早上起床以后，耳朵就有点儿疼。",
+     "zuó tiān wǎn shang wǒ xǐ le ge zǎo jiù shuì jiào le méi guān chuāng hu jīn tiān zǎo shang qǐ chuáng yǐ hòu ěr duo jiù yǒu diǎnr _ téng",
+     "Tối qua mình tắm xong là đi ngủ luôn, không đóng cửa sổ. Sáng nay ngủ dậy thì tai hơi đau."
+    ],
+    [
+     "安妮",
+     "是不是感冒了？你发烧吗？",
+     "shì bù shì gǎn mào le nǐ fā shāo ma",
+     "Có phải bị cảm rồi không? Cậu có sốt không?"
+    ],
+    [
+     "陈天中",
+     "头有点儿热，可能发低烧了。",
+     "tóu yǒu diǎnr _ rè kě néng fā dī shāo le",
+     "Đầu hơi nóng, có lẽ sốt nhẹ rồi."
+    ],
+    [
+     "安妮",
+     "那你别上课了，我送你去医院吧。",
+     "nà nǐ bié shàng kè le wǒ sòng nǐ qù yī yuàn ba",
+     "Vậy cậu đừng học nữa, mình đưa cậu đi bệnh viện nhé."
+    ],
+    [
+     "陈天中",
+     "不用，下了课我回宿舍多喝点儿热水，睡两个小时觉就好了。",
+     "bù yòng xià le kè wǒ huí sù shè duō hē diǎnr _ rè shuǐ shuì liǎng ge xiǎo shí jiào jiù hǎo le",
+     "Không cần đâu, tan học mình về ký túc xá uống nhiều nước nóng một chút, ngủ hai tiếng là khỏi."
+    ],
+    [
+     "安妮",
+     "好吧。你要注意休息，如果晚上还发烧，就给我打电话，我们一起去医院。",
+     "hǎo ba nǐ yào zhù yì xiū xi rú guǒ wǎn shang hái fā shāo jiù gěi wǒ dǎ diàn huà wǒ men yī qǐ qù yī yuàn",
+     "Thôi được. Cậu phải chú ý nghỉ ngơi, nếu tối vẫn còn sốt thì gọi điện cho mình, chúng mình cùng đi bệnh viện."
+    ],
+    [
+     "陈天中",
+     "谢谢你这么关心我。",
+     "xiè xie nǐ zhè me guān xīn wǒ",
+     "Cảm ơn cậu đã quan tâm mình như vậy."
+    ],
+    [
+     "安妮",
+     "不客气。天冷了，以后睡觉以前别忘了关窗户。",
+     "bù kè qi tiān lěng le yǐ hòu shuì jiào yǐ qián bié wàng le guān chuāng hu",
+     "Không có gì. Trời lạnh rồi, sau này trước khi ngủ đừng quên đóng cửa sổ nhé."
+    ]
+   ],
+   "tuMoi": [
+    [
+     "耳朵",
+     "ěr duo",
+     "danh từ",
+     "tai"
+    ],
+    [
+     "感冒",
+     "gǎn mào",
+     "động từ / danh từ",
+     "bị cảm; bệnh cảm"
+    ],
+    [
+     "发烧",
+     "fā shāo",
+     "động từ",
+     "sốt, bị sốt"
+    ],
+    [
+     "低",
+     "dī",
+     "tính từ",
+     "thấp"
+    ],
+    [
+     "关心",
+     "guān xīn",
+     "động từ",
+     "quan tâm"
+    ],
+    [
+     "注意",
+     "zhù yì",
+     "động từ",
+     "chú ý, để ý"
+    ]
+   ],
+   "tenRieng": [
+    [
+     "安妮",
+     "Ān nī",
+     "Annie"
+    ]
+   ]
+  },
+  {
+   "boiCanh": [
+    "陈天中住院了，安妮到医院看他。",
+    "Chén Tiān zhōng zhù yuàn le Ān nī dào yī yuàn kàn tā",
+    "Trần Thiên Trung phải nằm viện, Annie đến bệnh viện thăm cậu ấy."
+   ],
+   "cauHoi": [
+    [
+     "陈天中来中国多长时间了？",
+     "Chén Tiān zhōng lái Zhōng guó duō cháng shí jiān le",
+     [
+      [
+       "一年",
+       "yī nián"
+      ],
+      [
+       "差不多两年",
+       "chà bù duō liǎng nián"
+      ],
+      [
+       "三年多",
+       "sān nián duō"
+      ]
+     ],
+     "B"
+    ],
+    [
+     "医生说陈天中什么时候再做一个检查？",
+     "yī shēng shuō Chén Tiān zhōng shén me shí hou zài zuò yī ge jiǎn chá",
+     [
+      [
+       "今天下午",
+       "jīn tiān xià wǔ"
+      ],
+      [
+       "明天",
+       "míng tiān"
+      ],
+      [
+       "下个星期",
+       "xià ge xīng qī"
+      ]
+     ],
+     "B"
+    ]
+   ],
+   "cau": [
+    [
+     "安妮",
+     "天中，老师说你住院了，我和同学们都很担心。怎么这么突然？",
+     "Tiān zhōng lǎo shī shuō nǐ zhù yuàn le wǒ hé tóng xué men dōu hěn dān xīn zěn me zhè me tū rán",
+     "Thiên Trung, cô giáo nói cậu nằm viện, mình và các bạn đều rất lo. Sao đột ngột thế?"
+    ],
+    [
+     "陈天中",
+     "我的腿疼了一个多星期，医生说要住几天院，做个检查。",
+     "wǒ de tuǐ téng le yī ge duō xīng qī yī shēng shuō yào zhù jǐ tiān yuàn zuò ge jiǎn chá",
+     "Chân mình đau hơn một tuần rồi, bác sĩ bảo phải nằm viện mấy hôm để làm kiểm tra."
+    ],
+    [
+     "安妮",
+     "你还在看书呢！你这个样子，一点儿也不像病人。",
+     "nǐ hái zài kàn shū ne nǐ zhè ge yàng zi yī diǎnr _ yě bù xiàng bìng rén",
+     "Cậu vẫn đang đọc sách cơ à! Trông cậu thế này chẳng giống người bệnh chút nào."
+    ],
+    [
+     "陈天中",
+     "我平时很少生病。来中国差不多两年了，这是我第一次住院。",
+     "wǒ píng shí hěn shǎo shēng bìng lái Zhōng guó chà bù duō liǎng nián le zhè shì wǒ dì yī cì zhù yuàn",
+     "Bình thường mình rất ít ốm. Đến Trung Quốc gần hai năm rồi, đây là lần đầu mình nằm viện."
+    ],
+    [
+     "安妮",
+     "医生来过了吗？他怎么说？",
+     "yī shēng lái guo le ma tā zěn me shuō",
+     "Bác sĩ đến chưa? Bác sĩ nói sao?"
+    ],
+    [
+     "陈天中",
+     "医生走了半个小时了。他说可能是跑步跑得太多了，明天还得再做一个检查。",
+     "yī shēng zǒu le bàn ge xiǎo shí le tā shuō kě néng shì pǎo bù pǎo de tài duō le míng tiān hái děi zài zuò yī ge jiǎn chá",
+     "Bác sĩ đi được nửa tiếng rồi. Bác sĩ nói có thể là do chạy bộ nhiều quá, mai còn phải làm thêm một kiểm tra nữa."
+    ],
+    [
+     "安妮",
+     "那你这几天别着急，好好休息。我给你带了一些水果。",
+     "nà nǐ zhè jǐ tiān bié zháo jí hǎo hǎo xiū xi wǒ gěi nǐ dài le yī xiē shuǐ guǒ",
+     "Vậy mấy hôm nay cậu đừng sốt ruột, nghỉ ngơi cho tốt. Mình mang cho cậu ít hoa quả đây."
+    ],
+    [
+     "陈天中",
+     "谢谢！一个人在这儿真没意思，你来了，我开心多了。",
+     "xiè xie yī ge rén zài zhèr _ zhēn méi yì si nǐ lái le wǒ kāi xīn duō le",
+     "Cảm ơn cậu! Ở đây một mình chán thật, cậu đến là mình vui hơn nhiều rồi."
+    ],
+    [
+     "安妮",
+     "那我明天下课以后再来看你。",
+     "nà wǒ míng tiān xià kè yǐ hòu zài lái kàn nǐ",
+     "Vậy mai tan học mình lại đến thăm cậu."
+    ]
+   ],
+   "tuMoi": [
+    [
+     "突然",
+     "tū rán",
+     "tính từ",
+     "đột ngột, bất ngờ"
+    ],
+    [
+     "住院",
+     "zhù yuàn",
+     "động từ",
+     "nằm viện"
+    ],
+    [
+     "担心",
+     "dān xīn",
+     "động từ",
+     "lo lắng, lo"
+    ],
+    [
+     "腿",
+     "tuǐ",
+     "danh từ",
+     "chân (phần từ hông xuống bàn chân)"
+    ],
+    [
+     "病人",
+     "bìng rén",
+     "danh từ",
+     "người bệnh, bệnh nhân"
+    ],
+    [
+     "差不多",
+     "chà bù duō",
+     "phó từ / tính từ",
+     "gần, khoảng; gần giống nhau"
+    ],
+    [
+     "得",
+     "děi",
+     "động từ năng nguyện",
+     "phải, cần phải"
+    ],
+    [
+     "开心",
+     "kāi xīn",
+     "tính từ",
+     "vui vẻ, vui"
+    ]
+   ]
+  },
+  {
+   "doanVan": true,
+   "dauDoan": [
+    0,
+    5
+   ],
+   "boiCanh": [
+    "出院以后，陈天中在家里休息。",
+    "chū yuàn yǐ hòu Chén Tiān zhōng zài jiā li xiū xi",
+    "Sau khi ra viện, Trần Thiên Trung nghỉ ngơi ở nhà."
+   ],
+   "cauHoi": [
+    [
+     "陈天中在医院住了一个星期。",
+     "Chén Tiān zhōng zài yī yuàn zhù le yī ge xīng qī",
+     [
+      [
+       "对",
+       "duì"
+      ],
+      [
+       "错",
+       "cuò"
+      ]
+     ],
+     "B"
+    ],
+    [
+     "黄色的药要睡觉前吃。",
+     "huáng sè de yào yào shuì jiào qián chī",
+     [
+      [
+       "对",
+       "duì"
+      ],
+      [
+       "错",
+       "cuò"
+      ]
+     ],
+     "A"
+    ],
+    [
+     "医生说这个月不能做什么？",
+     "yī shēng shuō zhè ge yuè bù néng zuò shén me",
+     [
+      [
+       "吃水果",
+       "chī shuǐ guǒ"
+      ],
+      [
+       "跑步",
+       "pǎo bù"
+      ],
+      [
+       "洗澡",
+       "xǐ zǎo"
+      ]
+     ],
+     "B"
+    ],
+    [
+     "陈天中出院多长时间了？",
+     "Chén Tiān zhōng chū yuàn duō cháng shí jiān le",
+     [
+      [
+       "一个小时",
+       "yī ge xiǎo shí"
+      ],
+      [
+       "两个小时",
+       "liǎng ge xiǎo shí"
+      ],
+      [
+       "三个小时",
+       "sān ge xiǎo shí"
+      ]
+     ],
+     "C"
+    ]
+   ],
+   "cau": [
+    [
+     "",
+     "在医院住了五天以后，今天我出院了。",
+     "zài yī yuàn zhù le wǔ tiān yǐ hòu jīn tiān wǒ chū yuàn le",
+     "Sau năm ngày nằm viện, hôm nay tôi được ra viện."
+    ],
+    [
+     "",
+     "医生说我的腿没有大问题，只是运动太多了。",
+     "yī shēng shuō wǒ de tuǐ méi yǒu dà wèn tí zhǐ shì yùn dòng tài duō le",
+     "Bác sĩ nói chân tôi không có vấn đề gì lớn, chỉ là vận động nhiều quá."
+    ],
+    [
+     "",
+     "出院前，他给我开了两种药：白色的药每天早饭后吃一次，黄色的药每天睡觉前吃一次。",
+     "chū yuàn qián tā gěi wǒ kāi le liǎng zhǒng yào bái sè de yào měi tiān zǎo fàn hòu chī yī cì huáng sè de yào měi tiān shuì jiào qián chī yī cì",
+     "Trước khi ra viện, bác sĩ kê cho tôi hai loại thuốc: thuốc màu trắng mỗi ngày uống một lần sau bữa sáng, thuốc màu vàng mỗi ngày uống một lần trước khi ngủ."
+    ],
+    [
+     "",
+     "他还告诉我一个好方法：每天晚上用热水洗个澡，腿会舒服很多。",
+     "tā hái gào su wǒ yī ge hǎo fāng fǎ měi tiān wǎn shang yòng rè shuǐ xǐ ge zǎo tuǐ huì shū fu hěn duō",
+     "Bác sĩ còn chỉ cho tôi một cách hay: tối nào cũng tắm nước nóng thì chân sẽ dễ chịu hơn nhiều."
+    ],
+    [
+     "",
+     "这个月不能跑步，其他的运动也要少做。",
+     "zhè ge yuè bù néng pǎo bù qí tā de yùn dòng yě yào shǎo zuò",
+     "Tháng này không được chạy bộ, các môn vận động khác cũng phải tập ít thôi."
+    ],
+    [
+     "",
+     "医生说的话，我都记在心里了。",
+     "yī shēng shuō de huà wǒ dōu jì zài xīn lǐ le",
+     "Những lời bác sĩ dặn, tôi đều ghi nhớ trong lòng."
+    ],
+    [
+     "",
+     "我出院已经三个小时了，李文和安妮都给我发了信息，问我的腿怎么样了。",
+     "wǒ chū yuàn yǐ jīng sān ge xiǎo shí le Lǐ Wén hé Ān nī dōu gěi wǒ fā le xìn xī wèn wǒ de tuǐ zěn me yàng le",
+     "Tôi ra viện được ba tiếng rồi, Lý Văn và Annie đều nhắn tin hỏi chân tôi thế nào rồi."
+    ],
+    [
+     "",
+     "我希望下个月能跟他们一起去体育馆打羽毛球。",
+     "wǒ xī wàng xià ge yuè néng gēn tā men yī qǐ qù tǐ yù guǎn dǎ yǔ máo qiú",
+     "Tôi mong tháng sau có thể cùng các bạn ấy đến nhà thi đấu chơi cầu lông."
+    ]
+   ],
+   "tuMoi": [
+    [
+     "出院",
+     "chū yuàn",
+     "động từ",
+     "ra viện, xuất viện"
+    ],
+    [
+     "开",
+     "kāi",
+     "động từ",
+     "kê (đơn thuốc)"
+    ],
+    [
+     "种",
+     "zhǒng",
+     "lượng từ",
+     "loại, kiểu"
+    ],
+    [
+     "方法",
+     "fāng fǎ",
+     "danh từ",
+     "cách, phương pháp"
+    ],
+    [
+     "其他",
+     "qí tā",
+     "đại từ",
+     "khác, những cái khác"
+    ],
+    [
+     "心里",
+     "xīn lǐ",
+     "danh từ",
+     "trong lòng, trong đầu"
+    ]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": [
+    "趋向补语的引申用法（1）",
+    "Bổ ngữ xu hướng dùng theo nghĩa mở rộng (1): 下去 – tiếp tục"
+   ],
+   "mau": "Động từ / tính từ + 下去",
+   "giaiThich": "下去 vốn chỉ hướng \"đi xuống\". Ở đây nó dùng theo nghĩa mở rộng: một hành động hay trạng thái ĐÃ bắt đầu rồi còn tiếp tục kéo dài, giống \"… tiếp\", \"… mãi\" trong tiếng Việt. Sau động từ: 打下去 (chơi tiếp), 学下去 (học tiếp). Sau tính từ thì nói trạng thái đó còn kéo dài thêm, hay đi với 再: 再胖下去 (cứ béo thêm nữa). Nói không muốn tiếp tục thì dùng 不想 / 不能 + động từ + 下去.",
+   "viDu": [
+    [
+     "再胖下去就不健康了。",
+     "zài pàng xià qù jiù bù jiàn kāng le",
+     "Cứ béo thêm nữa thì không khoẻ mạnh đâu."
+    ],
+    [
+     "老师，您说下去，我们都在听。",
+     "lǎo shī nín shuō xià qù wǒ men dōu zài tīng",
+     "Thưa thầy, thầy cứ nói tiếp, chúng em đều đang nghe."
+    ],
+    [
+     "如果天气再冷下去，我们就不去爬山了。",
+     "rú guǒ tiān qì zài lěng xià qù wǒ men jiù bù qù pá shān le",
+     "Nếu trời còn lạnh thêm nữa thì chúng ta không đi leo núi nữa."
+    ]
+   ],
+   "luyen": [
+    [
+     "A：这本书你看完了吗？B：还没有，太没意思了，我不想___。",
+     "zhè běn shū nǐ kàn wán le ma hái méi yǒu tài méi yì si le wǒ bù xiǎng _",
+     "Không muốn đọc tiếp",
+     "A：这本书你看完了吗？B：还没有，太没意思了，我不想看下去了。",
+     "zhè běn shū nǐ kàn wán le ma hái méi yǒu tài méi yì si le wǒ bù xiǎng kàn xià qù le",
+     "A: Cuốn sách này cậu đọc xong chưa? B: Chưa, chán quá, mình không muốn đọc tiếp nữa."
+    ],
+    [
+     "A：你学汉语学了多长时间了？B：两年了，我打算一直___。",
+     "nǐ xué Hàn yǔ xué le duō cháng shí jiān le liǎng nián le wǒ dǎ suàn yī zhí _",
+     "Học tiếp mãi",
+     "A：你学汉语学了多长时间了？B：两年了，我打算一直学下去。",
+     "nǐ xué Hàn yǔ xué le duō cháng shí jiān le liǎng nián le wǒ dǎ suàn yī zhí xué xià qù",
+     "A: Bạn học tiếng Hán bao lâu rồi? B: Hai năm rồi, mình định học tiếp mãi."
+    ],
+    [
+     "A：最近天天下雨。B：是啊，如果再___，我们就不能去公园了。",
+     "zuì jìn tiān tiān xià yǔ shì a rú guǒ zài _ wǒ men jiù bù néng qù gōng yuán le",
+     "Mưa tiếp",
+     "A：最近天天下雨。B：是啊，如果再下下去，我们就不能去公园了。",
+     "zuì jìn tiān tiān xià yǔ shì a rú guǒ zài xià xià qù wǒ men jiù bù néng qù gōng yuán le",
+     "A: Dạo này ngày nào cũng mưa. B: Ừ, nếu cứ mưa tiếp thì mình không đi công viên được."
+    ]
+   ]
+  },
+  {
+   "ten": [
+    "离合词（2）",
+    "Từ ly hợp (2): bổ ngữ chen vào giữa"
+   ],
+   "mau": "Phần động từ + 了 / 过 / bổ ngữ (thời lượng, số lần, 完…) + phần tân ngữ",
+   "giaiThich": "Từ ly hợp như 跑步, 睡觉, 洗澡, 游泳, 下课, 住院 vốn có cấu tạo \"động từ + tân ngữ\", nên phía sau không mang thêm tân ngữ nữa. Khi câu có 了, 过 hoặc bổ ngữ (thời lượng, số lần, 完…) thì những thành phần này thường chen vào GIỮA hai chữ: 跑半个小时步, 洗了个澡, 住几天院, 下了课, 游完泳. Không nói 睡觉两个小时. Cũng có thể lặp lại động từ: 睡觉睡了两个小时, 跑步跑得太多.",
+   "viDu": [
+    [
+     "我每天晚饭以后都来跑半个小时步。",
+     "wǒ měi tiān wǎn fàn yǐ hòu dōu lái pǎo bàn ge xiǎo shí bù",
+     "Ngày nào ăn tối xong tôi cũng đến chạy nửa tiếng."
+    ],
+    [
+     "昨天晚上我洗了个澡就睡觉了。",
+     "zuó tiān wǎn shang wǒ xǐ le ge zǎo jiù shuì jiào le",
+     "Tối qua tôi tắm xong là đi ngủ luôn."
+    ],
+    [
+     "医生说要住几天院，做个检查。",
+     "yī shēng shuō yào zhù jǐ tiān yuàn zuò ge jiǎn chá",
+     "Bác sĩ bảo phải nằm viện mấy hôm để làm kiểm tra."
+    ]
+   ],
+   "luyen": [
+    [
+     "A：你昨天睡得好吗？B：不太好，我只___。",
+     "nǐ zuó tiān shuì de hǎo ma bù tài hǎo wǒ zhǐ _",
+     "睡觉 + 五个小时",
+     "A：你昨天睡得好吗？B：不太好，我只睡了五个小时觉。",
+     "nǐ zuó tiān shuì de hǎo ma bù tài hǎo wǒ zhǐ shuì le wǔ ge xiǎo shí jiào",
+     "A: Hôm qua bạn ngủ ngon không? B: Không ngon lắm, mình chỉ ngủ được năm tiếng."
+    ],
+    [
+     "A：你昨天去游泳了吗？B：去了，我___。",
+     "nǐ zuó tiān qù yóu yǒng le ma qù le wǒ _",
+     "游泳 + 一个小时",
+     "A：你昨天去游泳了吗？B：去了，我游了一个小时泳。",
+     "nǐ zuó tiān qù yóu yǒng le ma qù le wǒ yóu le yī ge xiǎo shí yǒng",
+     "A: Hôm qua bạn có đi bơi không? B: Có, mình bơi một tiếng."
+    ],
+    [
+     "A：我们什么时候去吃饭？B：___就去吧。",
+     "wǒ men shén me shí hou qù chī fàn _ jiù qù ba",
+     "下课 + 了",
+     "A：我们什么时候去吃饭？B：下了课就去吧。",
+     "wǒ men shén me shí hou qù chī fàn xià le kè jiù qù ba",
+     "A: Khi nào chúng mình đi ăn? B: Tan học là đi luôn nhé."
+    ]
+   ]
+  },
+  {
+   "ten": [
+    "时量补语（2）",
+    "Bổ ngữ thời lượng (2): đã … được bao lâu"
+   ],
+   "mau": "Động từ không kéo dài + (tân ngữ) + khoảng thời gian + 了",
+   "giaiThich": "Bổ ngữ thời lượng đứng sau động từ, thường cho biết hành động kéo dài bao lâu (跑半个小时). Nhưng có những động từ xảy ra xong ngay, không kéo dài được, như 来, 走, 到, 出院, 结婚. Với các động từ này, khoảng thời gian phía sau cho biết TỪ LÚC hành động xong ĐẾN BÂY GIỜ đã bao lâu, giống \"đã … được …\" trong tiếng Việt. Ví dụ 来中国两年了 là \"đến Trung Quốc được hai năm rồi\", không phải \"đi đường mất hai năm\". Cuối câu thường có 了.",
+   "viDu": [
+    [
+     "我来中国差不多两年了。",
+     "wǒ lái Zhōng guó chà bù duō liǎng nián le",
+     "Tôi đến Trung Quốc được gần hai năm rồi."
+    ],
+    [
+     "医生走了半个小时了。",
+     "yī shēng zǒu le bàn ge xiǎo shí le",
+     "Bác sĩ đi được nửa tiếng rồi."
+    ],
+    [
+     "我出院已经三个小时了。",
+     "wǒ chū yuàn yǐ jīng sān ge xiǎo shí le",
+     "Tôi ra viện được ba tiếng rồi."
+    ]
+   ],
+   "luyen": [
+    [
+     "A：你哥哥结婚多长时间了？B：他___。",
+     "nǐ gē ge jié hūn duō cháng shí jiān le tā _",
+     "Kết hôn được ba năm",
+     "A：你哥哥结婚多长时间了？B：他结婚三年了。",
+     "nǐ gē ge jié hūn duō cháng shí jiān le tā jié hūn sān nián le",
+     "A: Anh trai bạn cưới được bao lâu rồi? B: Anh ấy cưới được ba năm rồi."
+    ],
+    [
+     "A：李文在家吗？B：不在，他___。",
+     "Lǐ Wén zài jiā ma bù zài tā _",
+     "Ra ngoài được một tiếng",
+     "A：李文在家吗？B：不在，他出去一个小时了。",
+     "Lǐ Wén zài jiā ma bù zài tā chū qù yī ge xiǎo shí le",
+     "A: Lý Văn có nhà không? B: Không có, cậu ấy ra ngoài được một tiếng rồi."
+    ],
+    [
+     "A：你去过长城吗？B：还没有，我___，还没去过。",
+     "nǐ qù guo Cháng chéng ma hái méi yǒu wǒ _ hái méi qù guo",
+     "Đến Bắc Kinh được một tuần",
+     "A：你去过长城吗？B：还没有，我到北京一个星期了，还没去过。",
+     "nǐ qù guo Cháng chéng ma hái méi yǒu wǒ dào Běi jīng yī ge xīng qī le hái méi qù guo",
+     "A: Bạn đi Vạn Lý Trường Thành chưa? B: Chưa, mình đến Bắc Kinh được một tuần rồi mà vẫn chưa đi."
+    ]
+   ]
+  },
+  {
+   "ten": [
+    "固定格式“……以前/以后/前/后”",
+    "Mẫu cố định ……以前/以后/前/后: trước / sau (một thời điểm, sự việc)"
+   ],
+   "mau": "Thời gian / sự việc + 以前 (前)；Thời gian / sự việc + 以后 (后)",
+   "giaiThich": "以前/前 nghĩa là \"trước\", 以后/后 nghĩa là \"sau\", nhưng phải đặt SAU mốc thời gian hoặc sự việc, ngược với tiếng Việt: \"trước khi ngủ\" là 睡觉以前 hoặc 睡觉前, \"sau bữa sáng\" là 早饭以后 hoặc 早饭后. Dạng một chữ 前/后 ngắn gọn hơn, hay gặp trong lời dặn, lời viết (饭后吃). Khi đứng một mình đầu câu, 以前 nghĩa là \"trước đây\", 以后 nghĩa là \"sau này\".",
+   "viDu": [
+    [
+     "白色的药每天早饭后吃一次。",
+     "bái sè de yào měi tiān zǎo fàn hòu chī yī cì",
+     "Thuốc màu trắng mỗi ngày uống một lần sau bữa sáng."
+    ],
+    [
+     "睡觉以前别忘了关窗户。",
+     "shuì jiào yǐ qián bié wàng le guān chuāng hu",
+     "Trước khi ngủ đừng quên đóng cửa sổ."
+    ],
+    [
+     "下课以后我们一起去体育馆吧。",
+     "xià kè yǐ hòu wǒ men yī qǐ qù tǐ yù guǎn ba",
+     "Tan học chúng mình cùng đến nhà thi đấu nhé."
+    ]
+   ],
+   "luyen": [
+    [
+     "A：这种药什么时候吃？B：___吃。",
+     "zhè zhǒng yào shén me shí hou chī _ chī",
+     "Sau bữa ăn",
+     "A：这种药什么时候吃？B：饭后吃。",
+     "zhè zhǒng yào shén me shí hou chī fàn hòu chī",
+     "A: Thuốc này uống lúc nào? B: Uống sau bữa ăn."
+    ],
+    [
+     "A：你什么时候给我打电话？B：___，我就给你打电话。",
+     "nǐ shén me shí hou gěi wǒ dǎ diàn huà _ wǒ jiù gěi nǐ dǎ diàn huà",
+     "Sau khi về đến nhà",
+     "A：你什么时候给我打电话？B：到家以后，我就给你打电话。",
+     "nǐ shén me shí hou gěi wǒ dǎ diàn huà dào jiā yǐ hòu wǒ jiù gěi nǐ dǎ diàn huà",
+     "A: Khi nào cậu gọi điện cho mình? B: Về đến nhà là mình gọi cho cậu."
+    ],
+    [
+     "A：___，你要先洗手。B：好的，妈妈。",
+     "_ nǐ yào xiān xǐ shǒu hǎo de mā ma",
+     "Trước khi ăn cơm",
+     "A：吃饭以前，你要先洗手。B：好的，妈妈。",
+     "chī fàn yǐ qián nǐ yào xiān xǐ shǒu hǎo de mā ma",
+     "A: Trước khi ăn cơm, con phải rửa tay đã. B: Vâng ạ, mẹ."
+    ]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [
+      [
+       "习惯",
+       "xí guàn"
+      ],
+      [
+       "担心",
+       "dān xīn"
+      ],
+      [
+       "突然",
+       "tū rán"
+      ],
+      [
+       "健康",
+       "jiàn kāng"
+      ],
+      [
+       "方法",
+       "fāng fǎ"
+      ]
+     ],
+     "cau": [
+      [
+       "每天早上跑步是一个好___。",
+       "měi tiān zǎo shang pǎo bù shì yī ge hǎo _",
+       "习惯",
+       "Mỗi sáng chạy bộ là một thói quen tốt."
+      ],
+      [
+       "你别___，我的病不重，过两天就好了。",
+       "nǐ bié _ wǒ de bìng bù zhòng guò liǎng tiān jiù hǎo le",
+       "担心",
+       "Cậu đừng lo, bệnh mình không nặng, vài hôm là khỏi."
+      ],
+      [
+       "我们正在上课，教室里的灯___不亮了。",
+       "wǒ men zhèng zài shàng kè jiào shì li de dēng _ bù liàng le",
+       "突然",
+       "Chúng tôi đang học thì đèn trong lớp đột nhiên tắt."
+      ],
+      [
+       "多运动、早睡早起，身体才会___。",
+       "duō yùn dòng zǎo shuì zǎo qǐ shēn tǐ cái huì _",
+       "健康",
+       "Vận động nhiều, ngủ sớm dậy sớm thì cơ thể mới khoẻ mạnh."
+      ],
+      [
+       "学汉语有很多好___，比如每天听一点儿中文歌。",
+       "xué Hàn yǔ yǒu hěn duō hǎo _ bǐ rú měi tiān tīng yī diǎnr _ Zhōng wén gē",
+       "方法",
+       "Học tiếng Hán có nhiều cách hay, ví dụ mỗi ngày nghe một chút bài hát tiếng Trung."
+      ]
+     ]
+    },
+    {
+     "tu": [
+      [
+       "注意",
+       "zhù yì"
+      ],
+      [
+       "其他",
+       "qí tā"
+      ],
+      [
+       "关心",
+       "guān xīn"
+      ],
+      [
+       "差不多",
+       "chà bù duō"
+      ],
+      [
+       "最近",
+       "zuì jìn"
+      ]
+     ],
+     "cau": [
+      [
+       "过马路的时候要___车。",
+       "guò mǎ lù de shí hou yào _ chē",
+       "注意",
+       "Khi qua đường phải chú ý xe cộ."
+      ],
+      [
+       "这家店的面条很好吃，___的菜都一般。",
+       "zhè jiā diàn de miàn tiáo hěn hǎo chī _ de cài dōu yī bān",
+       "其他",
+       "Mì của quán này rất ngon, các món khác đều bình thường."
+      ],
+      [
+       "老师很___学生，常常问我们学习累不累。",
+       "lǎo shī hěn _ xué sheng cháng cháng wèn wǒ men xué xí lèi bù lèi",
+       "关心",
+       "Cô giáo rất quan tâm học sinh, hay hỏi chúng tôi học có mệt không."
+      ],
+      [
+       "A：从学校走到医院要多长时间？B：___二十分钟。",
+       "cóng xué xiào zǒu dào yī yuàn yào duō cháng shí jiān _ èr shí fēn zhōng",
+       "差不多",
+       "A: Từ trường đi bộ đến bệnh viện mất bao lâu? B: Khoảng hai mươi phút."
+      ],
+      [
+       "好久没见了，你___怎么样？",
+       "hǎo jiǔ méi jiàn le nǐ _ zěn me yàng",
+       "最近",
+       "Lâu lắm không gặp, dạo này cậu thế nào?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Chọn câu trả lời thích hợp (A–E)",
+   "chung": [
+    [
+     "好像发烧了，头也有点儿疼。",
+     "hǎo xiàng fā shāo le tóu yě yǒu diǎnr _ téng"
+    ],
+    [
+     "我每天晚上都去体育馆打羽毛球。",
+     "wǒ měi tiān wǎn shang dōu qù tǐ yù guǎn dǎ yǔ máo qiú"
+    ],
+    [
+     "差不多一个星期了，明天就能出院。",
+     "chà bù duō yī ge xīng qī le míng tiān jiù néng chū yuàn"
+    ],
+    [
+     "一天三次，饭后吃。",
+     "yī tiān sān cì fàn hòu chī"
+    ],
+    [
+     "别担心，他已经好多了。",
+     "bié dān xīn tā yǐ jīng hǎo duō le"
+    ]
+   ],
+   "cau": [
+    [
+     "你怎么了？看起来不太舒服。",
+     "nǐ zěn me le kàn qǐ lái bù tài shū fu",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "A",
+     "Cậu sao thế? Trông có vẻ không khoẻ lắm. — Hình như mình sốt rồi, đầu cũng hơi đau."
+    ],
+    [
+     "这种药怎么吃？",
+     "zhè zhǒng yào zěn me chī",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "D",
+     "Thuốc này uống thế nào? — Một ngày ba lần, uống sau bữa ăn."
+    ],
+    [
+     "你住院多长时间了？",
+     "nǐ zhù yuàn duō cháng shí jiān le",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "C",
+     "Cậu nằm viện bao lâu rồi? — Gần một tuần rồi, mai là được ra viện."
+    ],
+    [
+     "你最近怎么瘦了？",
+     "nǐ zuì jìn zěn me shòu le",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "B",
+     "Dạo này sao cậu gầy đi thế? — Tối nào mình cũng đến nhà thi đấu chơi cầu lông."
+    ],
+    [
+     "天中的腿怎么样了？我很担心他。",
+     "Tiān zhōng de tuǐ zěn me yàng le wǒ hěn dān xīn tā",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "E",
+     "Chân Thiên Trung thế nào rồi? Mình lo cho cậu ấy quá. — Đừng lo, cậu ấy đã đỡ nhiều rồi."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc đoạn văn, chọn đáp án đúng",
+   "cau": [
+    [
+     "我朋友以前很少运动，最近胖了好几斤。现在他每天早上都去公园跑半个小时步。★他为什么开始跑步？",
+     "wǒ péng you yǐ qián hěn shǎo yùn dòng zuì jìn pàng le hǎo jǐ jīn xiàn zài tā měi tiān zǎo shang dōu qù gōng yuán pǎo bàn ge xiǎo shí bù tā wèi shén me kāi shǐ pǎo bù",
+     [
+      [
+       "他胖了",
+       "tā pàng le"
+      ],
+      [
+       "他生病了",
+       "tā shēng bìng le"
+      ],
+      [
+       "他喜欢公园",
+       "tā xǐ huan gōng yuán"
+      ]
+     ],
+     "A",
+     "Trước đây bạn tôi rất ít vận động, gần đây béo lên mấy cân. Bây giờ sáng nào cậu ấy cũng ra công viên chạy nửa tiếng. ★ Vì sao cậu ấy bắt đầu chạy bộ?"
+    ],
+    [
+     "王医生特别关心病人。每次病人出院以前，她都会告诉他们吃药的方法和要注意的事。★王医生是一个什么样的医生？",
+     "Wáng yī shēng tè bié guān xīn bìng rén měi cì bìng rén chū yuàn yǐ qián tā dōu huì gào su tā men chī yào de fāng fǎ hé yào zhù yì de shì Wáng yī shēng shì yī ge shén me yàng de yī shēng",
+     [
+      [
+       "很忙的",
+       "hěn máng de"
+      ],
+      [
+       "很关心病人的",
+       "hěn guān xīn bìng rén de"
+      ],
+      [
+       "很年轻的",
+       "hěn nián qīng de"
+      ]
+     ],
+     "B",
+     "Bác sĩ Vương rất quan tâm người bệnh. Lần nào có người bệnh sắp ra viện, bà ấy cũng dặn họ cách uống thuốc và những điều cần chú ý. ★ Bác sĩ Vương là bác sĩ như thế nào?"
+    ],
+    [
+     "小李感冒了，头疼，还发低烧。医生给他开了药，让他多喝水，在家休息两天。★医生让小李做什么？",
+     "Xiǎo Lǐ gǎn mào le tóu téng hái fā dī shāo yī shēng gěi tā kāi le yào ràng tā duō hē shuǐ zài jiā xiū xi liǎng tiān yī shēng ràng Xiǎo Lǐ zuò shén me",
+     [
+      [
+       "去上班",
+       "qù shàng bān"
+      ],
+      [
+       "住院",
+       "zhù yuàn"
+      ],
+      [
+       "在家休息",
+       "zài jiā xiū xi"
+      ]
+     ],
+     "C",
+     "Tiểu Lý bị cảm, đau đầu, còn sốt nhẹ. Bác sĩ kê thuốc cho cậu ấy, bảo uống nhiều nước, ở nhà nghỉ hai hôm. ★ Bác sĩ bảo Tiểu Lý làm gì?"
+    ],
+    [
+     "我妈妈每天晚上十点就睡觉，早上六点起床。她说早睡早起是一个好习惯，对身体好。★妈妈觉得什么是好习惯？",
+     "wǒ mā ma měi tiān wǎn shang shí diǎn jiù shuì jiào zǎo shang liù diǎn qǐ chuáng tā shuō zǎo shuì zǎo qǐ shì yī ge hǎo xí guàn duì shēn tǐ hǎo mā ma jué de shén me shì hǎo xí guàn",
+     [
+      [
+       "早睡早起",
+       "zǎo shuì zǎo qǐ"
+      ],
+      [
+       "晚上跑步",
+       "wǎn shang pǎo bù"
+      ],
+      [
+       "多吃水果",
+       "duō chī shuǐ guǒ"
+      ]
+     ],
+     "A",
+     "Mẹ tôi tối nào mười giờ cũng đi ngủ, sáu giờ sáng dậy. Mẹ nói ngủ sớm dậy sớm là thói quen tốt, có lợi cho sức khoẻ. ★ Mẹ cho rằng thói quen tốt là gì?"
+    ],
+    [
+     "我哥哥去年去上海工作了。他到上海已经一年多了，可是还没去过那儿的公园。★哥哥在上海多长时间了？",
+     "wǒ gē ge qù nián qù Shàng hǎi gōng zuò le tā dào Shàng hǎi yǐ jīng yī nián duō le kě shì hái méi qù guo nàr _ de gōng yuán gē ge zài Shàng hǎi duō cháng shí jiān le",
+     [
+      [
+       "不到一年",
+       "bù dào yī nián"
+      ],
+      [
+       "一年多",
+       "yī nián duō"
+      ],
+      [
+       "两年多",
+       "liǎng nián duō"
+      ]
+     ],
+     "B",
+     "Năm ngoái anh trai tôi đến Thượng Hải làm việc. Anh ấy đến Thượng Hải được hơn một năm rồi mà vẫn chưa đi công viên ở đó. ★ Anh trai ở Thượng Hải bao lâu rồi?"
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    [
+     "陈天中为什么每天去体育馆跑步？",
+     "Chén Tiān zhōng wèi shén me měi tiān qù tǐ yù guǎn pǎo bù",
+     "因为他放假的时候胖了好几斤。",
+     "yīn wèi tā fàng jià de shí hou pàng le hǎo jǐ jīn",
+     "Vì hồi nghỉ cậu ấy béo lên mấy cân."
+    ],
+    [
+     "陈天中的耳朵为什么疼？",
+     "Chén Tiān zhōng de ěr duo wèi shén me téng",
+     "因为他昨天晚上洗了澡，没关窗户就睡觉了。",
+     "yīn wèi tā zuó tiān wǎn shang xǐ le zǎo méi guān chuāng hu jiù shuì jiào le",
+     "Vì tối qua cậu ấy tắm xong không đóng cửa sổ đã đi ngủ."
+    ],
+    [
+     "陈天中来中国多长时间了？",
+     "Chén Tiān zhōng lái Zhōng guó duō cháng shí jiān le",
+     "他来中国差不多两年了。",
+     "tā lái Zhōng guó chà bù duō liǎng nián le",
+     "Cậu ấy đến Trung Quốc được gần hai năm rồi."
+    ],
+    [
+     "医生说陈天中的腿为什么疼？",
+     "yī shēng shuō Chén Tiān zhōng de tuǐ wèi shén me téng",
+     "医生说可能是他跑步跑得太多了。",
+     "yī shēng shuō kě néng shì tā pǎo bù pǎo de tài duō le",
+     "Bác sĩ nói có thể là do cậu ấy chạy bộ nhiều quá."
+    ],
+    [
+     "白色的药应该怎么吃？",
+     "bái sè de yào yīng gāi zěn me chī",
+     "每天早饭后吃一次。",
+     "měi tiān zǎo fàn hòu chī yī cì",
+     "Mỗi ngày uống một lần sau bữa sáng."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ cho sẵn đặt câu",
+   "cau": [
+    [
+     "用“下去”造句。",
+     "yòng xià qù zào jù",
+     "这个电影太有意思了，我想一直看下去。",
+     "zhè ge diàn yǐng tài yǒu yì si le wǒ xiǎng yī zhí kàn xià qù",
+     "Bộ phim này hay quá, tôi muốn xem tiếp mãi."
+    ],
+    [
+     "用“睡觉”和“八个小时”造句。",
+     "yòng shuì jiào hé bā ge xiǎo shí zào jù",
+     "我每天晚上睡八个小时觉。",
+     "wǒ měi tiān wǎn shang shuì bā ge xiǎo shí jiào",
+     "Tối nào tôi cũng ngủ tám tiếng."
+    ],
+    [
+     "用“来中国”和“已经”造句。",
+     "yòng lái Zhōng guó hé yǐ jīng zào jù",
+     "我来中国已经一年了。",
+     "wǒ lái Zhōng guó yǐ jīng yī nián le",
+     "Tôi đến Trung Quốc được một năm rồi."
+    ],
+    [
+     "用“以后”造句。",
+     "yòng yǐ hòu zào jù",
+     "下班以后，我常常去体育馆打羽毛球。",
+     "xià bān yǐ hòu wǒ cháng cháng qù tǐ yù guǎn dǎ yǔ máo qiú",
+     "Tan làm, tôi hay đến nhà thi đấu chơi cầu lông."
+    ]
+   ]
+  }
+ ],
+ "vanDung": {
+  "tieuDe": "Đóng vai: đi khám bệnh, hỏi bác sĩ cách uống thuốc",
+  "viDu": [
+   [
+    "B",
+    "你哪儿不舒服？",
+    "nǐ nǎr _ bù shū fu",
+    "Em thấy khó chịu ở đâu?"
+   ],
+   [
+    "A",
+    "我感冒了，头疼，还有点儿发烧。",
+    "wǒ gǎn mào le tóu téng hái yǒu diǎnr _ fā shāo",
+    "Em bị cảm, đau đầu, còn hơi sốt ạ."
+   ],
+   [
+    "B",
+    "什么时候开始的？",
+    "shén me shí hou kāi shǐ de",
+    "Bắt đầu từ khi nào?"
+   ],
+   [
+    "A",
+    "昨天下午开始的，到现在差不多一天了。",
+    "zuó tiān xià wǔ kāi shǐ de dào xiàn zài chà bù duō yī tiān le",
+    "Từ chiều hôm qua ạ, đến giờ gần một ngày rồi."
+   ],
+   [
+    "B",
+    "我给你开点儿药。这种药一天吃三次，饭后吃。",
+    "wǒ gěi nǐ kāi diǎnr _ yào zhè zhǒng yào yī tiān chī sān cì fàn hòu chī",
+    "Tôi kê cho em ít thuốc. Thuốc này một ngày uống ba lần, sau bữa ăn."
+   ],
+   [
+    "A",
+    "好的。我还要注意什么？",
+    "hǎo de wǒ hái yào zhù yì shén me",
+    "Vâng. Em còn phải chú ý gì nữa ạ?"
+   ],
+   [
+    "B",
+    "多喝水，多休息，这几天别去游泳了。",
+    "duō hē shuǐ duō xiū xi zhè jǐ tiān bié qù yóu yǒng le",
+    "Uống nhiều nước, nghỉ ngơi nhiều, mấy hôm nay đừng đi bơi nữa."
+   ],
+   [
+    "A",
+    "知道了，谢谢医生！",
+    "zhī dào le xiè xie yī shēng",
+    "Em biết rồi ạ, cảm ơn bác sĩ!"
+   ]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": [
+   "看病先挂号",
+   "Khám bệnh ở Trung Quốc: đăng ký khám (挂号) trước"
+  ],
+  "noiDung": "Ở Trung Quốc, đến bệnh viện khám bệnh thì việc đầu tiên là 挂号 (guà hào): đăng ký khám, chọn khoa và lấy số thứ tự, sau đó chờ gọi tên mới vào gặp bác sĩ. Ngày nay nhiều bệnh viện cho đăng ký trước qua điện thoại hoặc ứng dụng trên điện thoại di động. Khám xong, bác sĩ kê đơn (开药), người bệnh trả tiền rồi đến quầy thuốc của bệnh viện để lấy thuốc. Nhiều bệnh viện ở Trung Quốc có cả khoa Đông y (中医) bên cạnh Tây y (西医).",
+  "cau": [
+   [
+    "挂号",
+    "guà hào"
+   ],
+   [
+    "看病",
+    "kàn bìng"
+   ],
+   [
+    "中医",
+    "zhōng yī"
+   ]
+  ]
+ },
+ "chuHanSach": {
+  "hinhGan": [
+   {
+    "chu": [
+     [
+      "休",
+      "xiū",
+      "nghỉ"
+     ],
+     [
+      "体",
+      "tǐ",
+      "thân thể"
+     ]
+    ],
+    "phanBiet": "Hai chữ đều có bộ nhân đứng 亻 bên trái. 休 bên phải là 木 (cây); 体 bên phải là 本, tức 木 có thêm một nét ngang ngắn ở phía dưới. Mẹo nhớ: 休 là người dựa vào gốc cây để nghỉ (休息); 体 có thêm một nét ngang, nghĩ đến \"thân thể\" (身体).",
+    "viDu": [
+     [
+      "休息",
+      "xiū xi",
+      "nghỉ ngơi"
+     ],
+     [
+      "身体",
+      "shēn tǐ",
+      "cơ thể, sức khoẻ"
+     ],
+     [
+      "体育馆",
+      "tǐ yù guǎn",
+      "nhà thi đấu"
+     ],
+     [
+      "跑完步要休息一下，对身体好。",
+      "pǎo wán bù yào xiū xi yī xià duì shēn tǐ hǎo",
+      "Chạy xong nên nghỉ một chút, tốt cho cơ thể."
+     ]
+    ]
+   }
+  ],
+  "daAm": [
+   {
+    "chu": "教",
+    "am": [
+     [
+      "jiào",
+      "dạy (trong từ ghép, danh từ)",
+      "教室",
+      "jiào shì",
+      "phòng học"
+     ],
+     [
+      "jiāo",
+      "dạy (động từ đứng một mình, có người/việc theo sau)",
+      "教你",
+      "jiāo nǐ",
+      "dạy bạn"
+     ]
+    ]
+   }
+  ]
+ },
+ "cumTu": [
+  [
+   "注意身体健康",
+   "zhù yì shēn tǐ jiàn kāng",
+   "chú ý giữ gìn sức khoẻ"
+  ],
+  [
+   "好习惯",
+   "hǎo xí guàn",
+   "thói quen tốt"
+  ],
+  [
+   "坏习惯",
+   "huài xí guàn",
+   "thói quen xấu"
+  ],
+  [
+   "胖了好几斤",
+   "pàng le hǎo jǐ jīn",
+   "béo lên mấy cân"
+  ],
+  [
+   "发高烧",
+   "fā gāo shāo",
+   "sốt cao"
+  ],
+  [
+   "发低烧",
+   "fā dī shāo",
+   "sốt nhẹ"
+  ],
+  [
+   "牙疼",
+   "yá téng",
+   "đau răng"
+  ],
+  [
+   "疼极了",
+   "téng jí le",
+   "đau quá, đau kinh khủng"
+  ],
+  [
+   "生病住院",
+   "shēng bìng zhù yuàn",
+   "ốm phải nằm viện"
+  ],
+  [
+   "开点儿药",
+   "kāi diǎnr _ yào",
+   "kê ít thuốc"
+  ],
+  [
+   "几种方法",
+   "jǐ zhǒng fāng fǎ",
+   "mấy cách, vài phương pháp"
+  ],
+  [
+   "开心一点儿",
+   "kāi xīn yī diǎnr _",
+   "vui lên một chút"
+  ]
+ ]
+}

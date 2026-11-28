@@ -1,0 +1,1480 @@
+{
+ "_ghiChu": "Khung theo 新HSK教程3 bài 11 (trang sách 95–103): tên bài, từ mới, tên riêng, điểm ngữ pháp; chữ dễ nhầm, chữ đa âm, cụm từ theo sách bài tập. Bài khoá, ví dụ, bài tập, giải thích do Claude soạn.",
+ "bai": 11,
+ "ten": [
+  "看来我没办法解决这个问题",
+  "kàn lái wǒ méi bàn fǎ jiě jué zhè ge wèn tí",
+  "Xem ra tôi không có cách nào giải quyết vấn đề này"
+ ],
+ "hoiThoai": [
+  {
+   "boiCanh": [
+    "早上，在办公室里，王一雪问杨同乐会议的事。",
+    "zǎo shang zài bàn gōng shì li Wáng Yī xuě wèn Yáng Tóng lè huì yì de shì",
+    "Buổi sáng, trong văn phòng, Vương Nhất Tuyết hỏi Dương Đồng Lạc chuyện cuộc họp."
+   ],
+   "cauHoi": [
+    [
+     "后天的会议几点开始？",
+     "hòu tiān de huì yì jǐ diǎn kāi shǐ",
+     [
+      [
+       "下午两点",
+       "xià wǔ liǎng diǎn"
+      ],
+      [
+       "上午十点",
+       "shàng wǔ shí diǎn"
+      ],
+      [
+       "下午三点",
+       "xià wǔ sān diǎn"
+      ]
+     ],
+     "B"
+    ],
+    [
+     "王一雪下午要用谁的电脑？",
+     "Wáng Yī xuě xià wǔ yào yòng shéi de diàn nǎo",
+     [
+      [
+       "自己的笔记本电脑",
+       "zì jǐ de bǐ jì běn diàn nǎo"
+      ],
+      [
+       "杨同乐的电脑",
+       "Yáng Tóng lè de diàn nǎo"
+      ],
+      [
+       "经理的电脑",
+       "jīng lǐ de diàn nǎo"
+      ]
+     ],
+     "B"
+    ]
+   ],
+   "cau": [
+    [
+     "王一雪",
+     "同乐，明天下午的会议还开吗？",
+     "Tóng lè míng tiān xià wǔ de huì yì hái kāi ma",
+     "Đồng Lạc, cuộc họp chiều mai vẫn họp chứ?"
+    ],
+    [
+     "杨同乐",
+     "不开了。经理明天不在公司，后天再开会。",
+     "bù kāi le jīng lǐ míng tiān bù zài gōng sī hòu tiān zài kāi huì",
+     "Không họp nữa. Mai giám đốc không có ở công ty, ngày kia mới họp."
+    ],
+    [
+     "王一雪",
+     "后天上午还是下午？",
+     "hòu tiān shàng wǔ hái shi xià wǔ",
+     "Sáng hay chiều ngày kia?"
+    ],
+    [
+     "杨同乐",
+     "上午十点。地点也换了，在三楼的第二会议室。",
+     "shàng wǔ shí diǎn dì diǎn yě huàn le zài sān lóu de dì èr huì yì shì",
+     "Mười giờ sáng. Địa điểm cũng đổi rồi, ở phòng họp số hai trên tầng ba."
+    ],
+    [
+     "王一雪",
+     "大家都知道了吗？",
+     "dà jiā dōu zhī dào le ma",
+     "Mọi người biết cả chưa?"
+    ],
+    [
+     "杨同乐",
+     "还不知道，我现在就给大家发邮件。",
+     "hái bù zhī dào wǒ xiàn zài jiù gěi dà jiā fā yóu jiàn",
+     "Chưa biết, tôi gửi email cho mọi người ngay bây giờ."
+    ],
+    [
+     "王一雪",
+     "经理让我在会上说说上个月的工作，我要好好准备一下。",
+     "jīng lǐ ràng wǒ zài huì shang shuō shuo shàng ge yuè de gōng zuò wǒ yào hǎo hǎo zhǔn bèi yī xià",
+     "Giám đốc bảo tôi trình bày về công việc tháng trước trong cuộc họp, tôi phải chuẩn bị kỹ một chút."
+    ],
+    [
+     "杨同乐",
+     "你今天准备还是明天准备？明天我有时间，可以帮你。",
+     "nǐ jīn tiān zhǔn bèi hái shi míng tiān zhǔn bèi míng tiān wǒ yǒu shí jiān kě yǐ bāng nǐ",
+     "Chị chuẩn bị hôm nay hay ngày mai? Mai tôi rảnh, có thể giúp chị."
+    ],
+    [
+     "王一雪",
+     "今天下午就准备吧。我的笔记本电脑在家里，用你的电脑或者公司的电脑都行。",
+     "jīn tiān xià wǔ jiù zhǔn bèi ba wǒ de bǐ jì běn diàn nǎo zài jiā li yòng nǐ de diàn nǎo huò zhě gōng sī de diàn nǎo dōu xíng",
+     "Chuẩn bị luôn chiều nay đi. Laptop của tôi để ở nhà, dùng máy của cậu hoặc máy của công ty đều được."
+    ],
+    [
+     "杨同乐",
+     "用我的吧，我下午不用电脑。邮件发好了，你看一下。",
+     "yòng wǒ de ba wǒ xià wǔ bù yòng diàn nǎo yóu jiàn fā hǎo le nǐ kàn yī xià",
+     "Dùng của tôi đi, chiều tôi không dùng máy tính. Email gửi xong rồi, chị xem nhé."
+    ],
+    [
+     "王一雪",
+     "收到了，谢谢你！",
+     "shōu dào le xiè xie nǐ",
+     "Nhận được rồi, cảm ơn cậu!"
+    ]
+   ],
+   "tuMoi": [
+    [
+     "会议",
+     "huì yì",
+     "danh từ",
+     "cuộc họp, hội nghị"
+    ],
+    [
+     "经理",
+     "jīng lǐ",
+     "danh từ",
+     "giám đốc, quản lý"
+    ],
+    [
+     "开会",
+     "kāi huì",
+     "động từ",
+     "họp, mở cuộc họp"
+    ],
+    [
+     "后天",
+     "hòu tiān",
+     "danh từ",
+     "ngày kia"
+    ],
+    [
+     "地点",
+     "dì diǎn",
+     "danh từ",
+     "địa điểm"
+    ],
+    [
+     "室",
+     "shì",
+     "danh từ",
+     "phòng (会议室 phòng họp, 办公室 văn phòng)"
+    ],
+    [
+     "发",
+     "fā",
+     "động từ",
+     "gửi (email, tin nhắn)"
+    ],
+    [
+     "笔记本电脑",
+     "bǐ jì běn diàn nǎo",
+     "danh từ",
+     "máy tính xách tay, laptop (nói gọn: 笔记本)"
+    ],
+    [
+     "或者",
+     "huò zhě",
+     "liên từ",
+     "hoặc, hay là (trong câu trần thuật)"
+    ]
+   ],
+   "tenRieng": [
+    [
+     "王一雪",
+     "Wáng Yī xuě",
+     "Vương Nhất Tuyết"
+    ],
+    [
+     "杨同乐",
+     "Yáng Tóng lè",
+     "Dương Đồng Lạc (đồng nghiệp của Vương Nhất Tuyết)"
+    ]
+   ]
+  },
+  {
+   "boiCanh": [
+    "后天上午，开会以前，杨同乐在会议室帮王一雪准备电脑。",
+    "hòu tiān shàng wǔ kāi huì yǐ qián Yáng Tóng lè zài huì yì shì bāng Wáng Yī xuě zhǔn bèi diàn nǎo",
+    "Sáng ngày kia, trước giờ họp, Dương Đồng Lạc giúp Vương Nhất Tuyết chuẩn bị máy tính trong phòng họp."
+   ],
+   "cauHoi": [
+    [
+     "电脑有什么问题？",
+     "diàn nǎo yǒu shén me wèn tí",
+     [
+      [
+       "没有声音",
+       "méi yǒu shēng yīn"
+      ],
+      [
+       "打不开",
+       "dǎ bù kāi"
+      ],
+      [
+       "声音太大",
+       "shēng yīn tài dà"
+      ]
+     ],
+     "A"
+    ],
+    [
+     "最后他们用了哪个电脑？",
+     "zuì hòu tā men yòng le nǎ ge diàn nǎo",
+     [
+      [
+       "杨同乐的电脑",
+       "Yáng Tóng lè de diàn nǎo"
+      ],
+      [
+       "会议室的电脑",
+       "huì yì shì de diàn nǎo"
+      ],
+      [
+       "别人的电脑",
+       "bié rén de diàn nǎo"
+      ]
+     ],
+     "B"
+    ]
+   ],
+   "cau": [
+    [
+     "杨同乐",
+     "一雪，我把电脑拿来了，你要用的东西都在里面。",
+     "Yī xuě wǒ bǎ diàn nǎo ná lái le nǐ yào yòng de dōng xi dōu zài lǐ miàn",
+     "Nhất Tuyết, tôi mang máy tính đến rồi, những thứ chị cần dùng đều ở trong đó."
+    ],
+    [
+     "王一雪",
+     "谢谢！可是电脑怎么没有声音？",
+     "xiè xie kě shì diàn nǎo zěn me méi yǒu shēng yīn",
+     "Cảm ơn! Nhưng sao máy tính không có tiếng?"
+    ],
+    [
+     "杨同乐",
+     "是不是声音开得太小了？",
+     "shì bù shì shēng yīn kāi de tài xiǎo le",
+     "Có phải chị để âm lượng nhỏ quá không?"
+    ],
+    [
+     "王一雪",
+     "不是，我已经开到最大了，还是听不见。",
+     "bù shì wǒ yǐ jīng kāi dào zuì dà le hái shi tīng bù jiàn",
+     "Không phải, tôi đã vặn to hết cỡ rồi mà vẫn không nghe thấy."
+    ],
+    [
+     "杨同乐",
+     "我换一个耳机试试……还是没有声音，看来是电脑的问题。",
+     "wǒ huàn yī ge ěr jī shì shi _ hái shi méi yǒu shēng yīn kàn lái shì diàn nǎo de wèn tí",
+     "Để tôi thử đổi tai nghe khác… vẫn không có tiếng, xem ra là máy tính có vấn đề."
+    ],
+    [
+     "王一雪",
+     "还有十分钟就开会了，你有办法解决吗？",
+     "hái yǒu shí fēn zhōng jiù kāi huì le nǐ yǒu bàn fǎ jiě jué ma",
+     "Còn mười phút nữa là họp rồi, cậu có cách nào giải quyết không?"
+    ],
+    [
+     "杨同乐",
+     "这个问题我解决不了，只能找别人来看看了。",
+     "zhè ge wèn tí wǒ jiě jué bù liǎo zhǐ néng zhǎo bié rén lái kàn kan le",
+     "Vấn đề này tôi không giải quyết được, chỉ còn cách tìm người khác đến xem thôi."
+    ],
+    [
+     "王一雪",
+     "没时间了。我们把东西放到会议室的电脑上，用那个电脑吧。",
+     "méi shí jiān le wǒ men bǎ dōng xi fàng dào huì yì shì de diàn nǎo shang yòng nà ge diàn nǎo ba",
+     "Không kịp nữa rồi. Mình chuyển đồ sang máy tính của phòng họp, dùng máy đó đi."
+    ],
+    [
+     "杨同乐",
+     "好办法！我现在就去把会议室的电脑打开。",
+     "hǎo bàn fǎ wǒ xiàn zài jiù qù bǎ huì yì shì de diàn nǎo dǎ kāi",
+     "Cách hay đấy! Tôi đi bật máy tính phòng họp ngay đây."
+    ],
+    [
+     "王一雪",
+     "好，开完会我们再找人来看你的电脑。",
+     "hǎo kāi wán huì wǒ men zài zhǎo rén lái kàn nǐ de diàn nǎo",
+     "Được, họp xong mình sẽ tìm người đến xem máy của cậu."
+    ]
+   ],
+   "tuMoi": [
+    [
+     "声音",
+     "shēng yīn",
+     "danh từ",
+     "âm thanh, tiếng"
+    ],
+    [
+     "看来",
+     "kàn lái",
+     "động từ",
+     "xem ra, có vẻ như"
+    ],
+    [
+     "办法",
+     "bàn fǎ",
+     "danh từ",
+     "cách, biện pháp"
+    ],
+    [
+     "解决",
+     "jiě jué",
+     "động từ",
+     "giải quyết"
+    ],
+    [
+     "只能",
+     "zhǐ néng",
+     "cụm từ",
+     "chỉ có thể, đành phải"
+    ],
+    [
+     "别人",
+     "bié rén",
+     "đại từ",
+     "người khác"
+    ]
+   ]
+  },
+  {
+   "boiCanh": [
+    "中午，王一雪还在办公室工作，杨同乐来找她去吃饭。",
+    "zhōng wǔ Wáng Yī xuě hái zài bàn gōng shì gōng zuò Yáng Tóng lè lái zhǎo tā qù chī fàn",
+    "Buổi trưa, Vương Nhất Tuyết vẫn đang làm việc trong văn phòng, Dương Đồng Lạc đến rủ chị đi ăn."
+   ],
+   "cauHoi": [
+    [
+     "老张今天为什么没来上班？",
+     "Lǎo Zhāng jīn tiān wèi shén me méi lái shàng bān",
+     [
+      [
+       "他生病了",
+       "tā shēng bìng le"
+      ],
+      [
+       "他孩子生病了",
+       "tā hái zi shēng bìng le"
+      ],
+      [
+       "他去休假了",
+       "tā qù xiū jià le"
+      ]
+     ],
+     "B"
+    ],
+    [
+     "杨同乐下午为什么能帮王一雪？",
+     "Yáng Tóng lè xià wǔ wèi shén me néng bāng Wáng Yī xuě",
+     [
+      [
+       "他的工作做完了",
+       "tā de gōng zuò zuò wán le"
+      ],
+      [
+       "他今天休假",
+       "tā jīn tiān xiū jià"
+      ],
+      [
+       "经理让他帮忙",
+       "jīng lǐ ràng tā bāng máng"
+      ]
+     ],
+     "A"
+    ]
+   ],
+   "cau": [
+    [
+     "杨同乐",
+     "一雪，都十二点半了，你怎么还不去吃饭？",
+     "Yī xuě dōu shí èr diǎn bàn le nǐ zěn me hái bù qù chī fàn",
+     "Nhất Tuyết, mười hai rưỡi rồi, sao chị còn chưa đi ăn?"
+    ],
+    [
+     "王一雪",
+     "老张今天请假了，他的工作也要我来做。",
+     "Lǎo Zhāng jīn tiān qǐng jià le tā de gōng zuò yě yào wǒ lái zuò",
+     "Hôm nay anh Trương xin nghỉ, việc của anh ấy tôi cũng phải làm."
+    ],
+    [
+     "杨同乐",
+     "老张怎么了？",
+     "Lǎo Zhāng zěn me le",
+     "Anh Trương làm sao vậy?"
+    ],
+    [
+     "王一雪",
+     "他孩子生病了，他要带孩子去医院。",
+     "tā hái zi shēng bìng le tā yào dài hái zi qù yī yuàn",
+     "Con anh ấy bị ốm, anh ấy phải đưa con đi bệnh viện."
+    ],
+    [
+     "杨同乐",
+     "这个星期有三个同事休假，办公室里的人越来越少了。",
+     "zhè ge xīng qī yǒu sān ge tóng shì xiū jià bàn gōng shì li de rén yuè lái yuè shǎo le",
+     "Tuần này có ba đồng nghiệp nghỉ phép, người trong văn phòng càng ngày càng ít."
+    ],
+    [
+     "王一雪",
+     "是啊。经理让我们下班以前把这些东西发到他的邮箱里，我怕做不完。",
+     "shì a jīng lǐ ràng wǒ men xià bān yǐ qián bǎ zhè xiē dōng xi fā dào tā de yóu xiāng li wǒ pà zuò bù wán",
+     "Đúng vậy. Giám đốc bảo trước giờ tan làm phải gửi mấy thứ này vào hộp thư của ông ấy, tôi sợ làm không xong."
+    ],
+    [
+     "杨同乐",
+     "别着急，饭还是要吃的。你先去吃饭，回来我帮你做一半。",
+     "bié zháo jí fàn hái shi yào chī de nǐ xiān qù chī fàn huí lái wǒ bāng nǐ zuò yī bàn",
+     "Đừng vội, cơm thì vẫn phải ăn chứ. Chị cứ đi ăn trước, về tôi làm giúp chị một nửa."
+    ],
+    [
+     "王一雪",
+     "你自己的工作不忙吗？",
+     "nǐ zì jǐ de gōng zuò bù máng ma",
+     "Việc của cậu không bận à?"
+    ],
+    [
+     "杨同乐",
+     "我上午就把工作做完了，下午没什么事。",
+     "wǒ shàng wǔ jiù bǎ gōng zuò zuò wán le xià wǔ méi shén me shì",
+     "Buổi sáng tôi đã làm xong việc rồi, chiều không có việc gì."
+    ],
+    [
+     "王一雪",
+     "太谢谢你了！那我们一起去吃饭吧。",
+     "tài xiè xie nǐ le nà wǒ men yī qǐ qù chī fàn ba",
+     "Cảm ơn cậu nhiều lắm! Vậy mình cùng đi ăn thôi."
+    ]
+   ],
+   "tuMoi": [
+    [
+     "请假",
+     "qǐng jià",
+     "động từ",
+     "xin nghỉ (phép)"
+    ],
+    [
+     "同事",
+     "tóng shì",
+     "danh từ",
+     "đồng nghiệp"
+    ],
+    [
+     "休假",
+     "xiū jià",
+     "động từ",
+     "nghỉ phép"
+    ],
+    [
+     "怕",
+     "pà",
+     "động từ",
+     "sợ; e rằng"
+    ],
+    [
+     "邮箱",
+     "yóu xiāng",
+     "danh từ",
+     "hộp thư (email); hòm thư"
+    ]
+   ],
+   "tenRieng": [
+    [
+     "老张",
+     "Lǎo Zhāng",
+     "anh Trương (Lão Trương, đồng nghiệp)"
+    ]
+   ]
+  },
+  {
+   "doanVan": true,
+   "dauDoan": [
+    0,
+    4
+   ],
+   "boiCanh": [
+    "晚上，王一雪在家里写日记。",
+    "wǎn shang Wáng Yī xuě zài jiā li xiě rì jì",
+    "Buổi tối, Vương Nhất Tuyết ở nhà viết nhật ký."
+   ],
+   "cauHoi": [
+    [
+     "经理问王一雪愿不愿意去上海工作。",
+     "jīng lǐ wèn Wáng Yī xuě yuàn bù yuàn yì qù Shàng hǎi gōng zuò",
+     [
+      [
+       "对",
+       "duì"
+      ],
+      [
+       "错",
+       "cuò"
+      ]
+     ],
+     "A"
+    ],
+    [
+     "王一雪觉得在上海学不到新东西。",
+     "Wáng Yī xuě jué de zài Shàng hǎi xué bù dào xīn dōng xi",
+     [
+      [
+       "对",
+       "duì"
+      ],
+      [
+       "错",
+       "cuò"
+      ]
+     ],
+     "B"
+    ],
+    [
+     "王一雪为什么不去上海工作？",
+     "Wáng Yī xuě wèi shén me bù qù Shàng hǎi gōng zuò",
+     [
+      [
+       "上海太远了",
+       "Shàng hǎi tài yuǎn le"
+      ],
+      [
+       "不想离开家人",
+       "bù xiǎng lí kāi jiā rén"
+      ],
+      [
+       "不喜欢大城市",
+       "bù xǐ huan dà chéng shì"
+      ]
+     ],
+     "B"
+    ],
+    [
+     "对王一雪来说，什么更重要？",
+     "duì Wáng Yī xuě lái shuō shén me gèng zhòng yào",
+     [
+      [
+       "工作",
+       "gōng zuò"
+      ],
+      [
+       "一家人在一起生活",
+       "yī jiā rén zài yī qǐ shēng huó"
+      ],
+      [
+       "学新东西",
+       "xué xīn dōng xi"
+      ]
+     ],
+     "B"
+    ]
+   ],
+   "cau": [
+    [
+     "",
+     "今天经理找我说，公司在上海有一个新的工作机会，问我愿不愿意去。",
+     "jīn tiān jīng lǐ zhǎo wǒ shuō gōng sī zài Shàng hǎi yǒu yī ge xīn de gōng zuò jī huì wèn wǒ yuàn bù yuàn yì qù",
+     "Hôm nay giám đốc gặp tôi, nói công ty có một cơ hội công việc mới ở Thượng Hải, hỏi tôi có muốn đi không."
+    ],
+    [
+     "",
+     "上海是一个很大的城市，在那儿工作，我能学到很多新东西。",
+     "Shàng hǎi shì yī ge hěn dà de chéng shì zài nàr _ gōng zuò wǒ néng xué dào hěn duō xīn dōng xi",
+     "Thượng Hải là một thành phố rất lớn, làm việc ở đó tôi có thể học được nhiều điều mới."
+    ],
+    [
+     "",
+     "可是去了上海，我就要离开北京，离开我的家。",
+     "kě shì qù le Shàng hǎi wǒ jiù yào lí kāi Běi jīng lí kāi wǒ de jiā",
+     "Nhưng đi Thượng Hải thì tôi phải rời Bắc Kinh, rời xa gia đình mình."
+    ],
+    [
+     "",
+     "刘明每天都很忙，小雪和小明放学回家，最想见的就是妈妈。",
+     "Liú Míng měi tiān dōu hěn máng Xiǎo xuě hé Xiǎo míng fàng xué huí jiā zuì xiǎng jiàn de jiù shì mā ma",
+     "Lưu Minh ngày nào cũng bận, Tiểu Tuyết và Tiểu Minh tan học về nhà, người muốn gặp nhất chính là mẹ."
+    ],
+    [
+     "",
+     "我想了很久，觉得不应该为一个工作离开家人。",
+     "wǒ xiǎng le hěn jiǔ jué de bù yīng gāi wèi yī ge gōng zuò lí kāi jiā rén",
+     "Tôi nghĩ rất lâu, thấy không nên vì một công việc mà rời xa người nhà."
+    ],
+    [
+     "",
+     "对我来说，工作很重要，可是一家人在一起生活更重要。",
+     "duì wǒ lái shuō gōng zuò hěn zhòng yào kě shì yī jiā rén zài yī qǐ shēng huó gèng zhòng yào",
+     "Đối với tôi, công việc rất quan trọng, nhưng cả nhà được sống bên nhau còn quan trọng hơn."
+    ],
+    [
+     "",
+     "明天我就告诉经理：我可以去上海开几天会或学习几天，但是不能去那儿工作。",
+     "míng tiān wǒ jiù gào su jīng lǐ wǒ kě yǐ qù Shàng hǎi kāi jǐ tiān huì huò xué xí jǐ tiān dàn shì bù néng qù nàr _ gōng zuò",
+     "Ngày mai tôi sẽ nói với giám đốc: tôi có thể đi Thượng Hải họp vài ngày hoặc học vài ngày, nhưng không thể sang đó làm việc."
+    ],
+    [
+     "",
+     "以后一定还会有别的机会。",
+     "yǐ hòu yī dìng hái huì yǒu bié de jī huì",
+     "Sau này chắc chắn sẽ còn cơ hội khác."
+    ]
+   ],
+   "tuMoi": [
+    [
+     "愿意",
+     "yuàn yì",
+     "động từ năng nguyện",
+     "bằng lòng, muốn, sẵn lòng"
+    ],
+    [
+     "城市",
+     "chéng shì",
+     "danh từ",
+     "thành phố"
+    ],
+    [
+     "离开",
+     "lí kāi",
+     "động từ",
+     "rời khỏi, rời xa"
+    ],
+    [
+     "机会",
+     "jī huì",
+     "danh từ",
+     "cơ hội"
+    ],
+    [
+     "生活",
+     "shēng huó",
+     "danh từ / động từ",
+     "cuộc sống; sống"
+    ],
+    [
+     "为",
+     "wèi",
+     "giới từ",
+     "vì, cho"
+    ],
+    [
+     "或",
+     "huò",
+     "liên từ",
+     "hoặc (cách nói gọn của 或者, hay dùng trong văn viết)"
+    ]
+   ],
+   "tenRieng": [
+    [
+     "刘明",
+     "Liú Míng",
+     "Lưu Minh (chồng của Vương Nhất Tuyết)"
+    ],
+    [
+     "小雪",
+     "Xiǎo xuě",
+     "Tiểu Tuyết (Lưu Tiểu Tuyết, con gái của hai người)"
+    ],
+    [
+     "小明",
+     "Xiǎo míng",
+     "Tiểu Minh (con của hai người)"
+    ]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": [
+    "“还是”和“或者”",
+    "还是 và 或者: hai cách nói \"hay / hoặc\""
+   ],
+   "mau": "A 还是 B？(câu hỏi lựa chọn) ｜ A 或者 B (câu trần thuật)",
+   "giaiThich": "Cả hai đều dịch là \"hay\", \"hoặc\" nhưng dùng khác nhau. 还是 dùng trong câu HỎI lựa chọn: đưa ra hai hay nhiều khả năng để người nghe chọn một; cuối câu không thêm 吗. 或者 dùng trong câu TRẦN THUẬT: nói rằng cái này hay cái kia đều được, không dùng để hỏi. Mẹo nhớ: hỏi để người khác chọn → 还是; tự nói ra các khả năng → 或者. 或 là cách nói gọn của 或者, hay gặp trong văn viết.",
+   "viDu": [
+    [
+     "你喝茶还是喝咖啡？",
+     "nǐ hē chá hái shi hē kā fēi",
+     "Bạn uống trà hay uống cà phê?"
+    ],
+    [
+     "用你的电脑或者公司的电脑都行。",
+     "yòng nǐ de diàn nǎo huò zhě gōng sī de diàn nǎo dōu xíng",
+     "Dùng máy tính của cậu hoặc của công ty đều được."
+    ],
+    [
+     "周末我常常去跑步或者游泳。",
+     "zhōu mò wǒ cháng cháng qù pǎo bù huò zhě yóu yǒng",
+     "Cuối tuần tôi hay đi chạy bộ hoặc bơi."
+    ]
+   ],
+   "luyen": [
+    [
+     "A：___？B：我坐地铁去。",
+     "_ wǒ zuò dì tiě qù",
+     "Hỏi lựa chọn bằng 还是",
+     "A：你坐地铁去还是打车去？B：我坐地铁去。",
+     "nǐ zuò dì tiě qù hái shi dǎ chē qù wǒ zuò dì tiě qù",
+     "A: Cậu đi tàu điện ngầm hay đi taxi? B: Mình đi tàu điện ngầm."
+    ],
+    [
+     "A：我们什么时候去看电影？B：___，我都有时间。",
+     "wǒ men shén me shí hou qù kàn diàn yǐng _ wǒ dōu yǒu shí jiān",
+     "Đưa ra hai khả năng bằng 或者",
+     "A：我们什么时候去看电影？B：今天晚上或者明天晚上，我都有时间。",
+     "wǒ men shén me shí hou qù kàn diàn yǐng jīn tiān wǎn shang huò zhě míng tiān wǎn shang wǒ dōu yǒu shí jiān",
+     "A: Khi nào mình đi xem phim? B: Tối nay hoặc tối mai, lúc nào mình cũng rảnh."
+    ],
+    [
+     "A：你想吃米饭还是面条？B：___。",
+     "nǐ xiǎng chī mǐ fàn hái shi miàn tiáo _",
+     "Trả lời: cái nào cũng được",
+     "A：你想吃米饭还是面条？B：米饭或者面条都可以。",
+     "nǐ xiǎng chī mǐ fàn hái shi miàn tiáo mǐ fàn huò zhě miàn tiáo dōu kě yǐ",
+     "A: Bạn muốn ăn cơm hay mì? B: Cơm hay mì đều được."
+    ]
+   ]
+  },
+  {
+   "ten": [
+    "固定短语“看来”",
+    "Cụm cố định 看来: xem ra, có vẻ như"
+   ],
+   "mau": "(Tình huống thấy được)，看来 + kết luận / phỏng đoán",
+   "giaiThich": "Sau khi quan sát hoặc suy nghĩ về một tình huống, người nói dùng 看来 để đưa ra nhận định, giống \"xem ra\", \"có vẻ như\", \"chắc là\" trong tiếng Việt. Phía trước thường là căn cứ (điều nhìn thấy, nghe thấy), phía sau 看来 là kết luận. Đây là phỏng đoán dựa trên tình huống, không phải điều đã chắc chắn.",
+   "viDu": [
+    [
+     "我换了耳机也没有声音，看来是电脑的问题。",
+     "wǒ huàn le ěr jī yě méi yǒu shēng yīn kàn lái shì diàn nǎo de wèn tí",
+     "Tôi đổi tai nghe rồi vẫn không có tiếng, xem ra là do máy tính."
+    ],
+    [
+     "天这么黑，看来要下雨了。",
+     "tiān zhè me hēi kàn lái yào xià yǔ le",
+     "Trời tối thế này, xem ra sắp mưa rồi."
+    ],
+    [
+     "他的办公室没有人，看来他已经下班了。",
+     "tā de bàn gōng shì méi yǒu rén kàn lái tā yǐ jīng xià bān le",
+     "Văn phòng anh ấy không có ai, có vẻ anh ấy tan làm rồi."
+    ]
+   ],
+   "luyen": [
+    [
+     "A：小王今天又没来上班。B：___。",
+     "Xiǎo Wáng jīn tiān yòu méi lái shàng bān _",
+     "Đoán: chắc anh ấy ốm",
+     "A：小王今天又没来上班。B：看来他生病了。",
+     "Xiǎo Wáng jīn tiān yòu méi lái shàng bān kàn lái tā shēng bìng le",
+     "A: Hôm nay Tiểu Vương lại không đi làm. B: Xem ra anh ấy bị ốm rồi."
+    ],
+    [
+     "A：这家饭店门口有很多人在等。B：___。",
+     "zhè jiā fàn diàn mén kǒu yǒu hěn duō rén zài děng _",
+     "Đoán: món ăn ở đây ngon",
+     "A：这家饭店门口有很多人在等。B：看来这家饭店的菜很好吃。",
+     "zhè jiā fàn diàn mén kǒu yǒu hěn duō rén zài děng kàn lái zhè jiā fàn diàn de cài hěn hǎo chī",
+     "A: Trước cửa nhà hàng này có rất nhiều người đang chờ. B: Xem ra đồ ăn ở đây rất ngon."
+    ],
+    [
+     "A：这个问题我们想了一个下午了。B：___。",
+     "zhè ge wèn tí wǒ men xiǎng le yī ge xià wǔ le _",
+     "Kết luận: đành nhờ người khác",
+     "A：这个问题我们想了一个下午了。B：看来我们只能请别人帮忙了。",
+     "zhè ge wèn tí wǒ men xiǎng le yī ge xià wǔ le kàn lái wǒ men zhǐ néng qǐng bié rén bāng máng le",
+     "A: Vấn đề này chúng ta nghĩ cả buổi chiều rồi. B: Xem ra chúng ta đành nhờ người khác giúp thôi."
+    ]
+   ]
+  },
+  {
+   "ten": [
+    "“把”字句（3）",
+    "Câu chữ 把 (3): tác động làm đối tượng có kết quả"
+   ],
+   "mau": "Chủ ngữ + 把 + tân ngữ (đã xác định) + động từ + bổ ngữ kết quả (完 / 好 / 干净 …)",
+   "giaiThich": "Dạng câu 把 này nói rằng hành động tác động lên một người hoặc vật đã xác định và tạo ra một kết quả. Tân ngữ sau 把 phải là thứ cả hai bên đều biết (这些工作, 会议室的电脑…). Sau động từ phải có bổ ngữ kết quả như 完 (xong), 好 (xong xuôi, ổn), 干净 (sạch); không để động từ đứng trơn. Phủ định đặt 没 trước 把: 我还没把作业写完. Tiếng Việt nói \"làm xong việc này\", còn tiếng Trung đưa \"việc này\" lên trước động từ bằng 把.",
+   "viDu": [
+    [
+     "下班以前，我要把这些工作做完。",
+     "xià bān yǐ qián wǒ yào bǎ zhè xiē gōng zuò zuò wán",
+     "Trước giờ tan làm, tôi phải làm xong những việc này."
+    ],
+    [
+     "杨同乐已经把电脑准备好了。",
+     "Yáng Tóng lè yǐ jīng bǎ diàn nǎo zhǔn bèi hǎo le",
+     "Dương Đồng Lạc đã chuẩn bị xong máy tính rồi."
+    ],
+    [
+     "他还没把房间打扫干净。",
+     "tā hái méi bǎ fáng jiān dǎ sǎo gān jìng",
+     "Cậu ấy vẫn chưa dọn sạch phòng."
+    ]
+   ],
+   "luyen": [
+    [
+     "A：作业写了吗？B：___，现在可以出去玩吗？",
+     "zuò yè xiě le ma _ xiàn zài kě yǐ chū qù wán ma",
+     "Đã làm xong (把…写完)",
+     "A：作业写了吗？B：我已经把作业写完了，现在可以出去玩吗？",
+     "zuò yè xiě le ma wǒ yǐ jīng bǎ zuò yè xiě wán le xiàn zài kě yǐ chū qù wán ma",
+     "A: Làm bài tập chưa? B: Con làm xong bài tập rồi, bây giờ con ra ngoài chơi được không?"
+    ],
+    [
+     "A：开会的东西准备得怎么样了？B：___，再等我十分钟。",
+     "kāi huì de dōng xi zhǔn bèi de zěn me yàng le _ zài děng wǒ shí fēn zhōng",
+     "Chưa chuẩn bị xong (没把…好)",
+     "A：开会的东西准备得怎么样了？B：我还没把电脑准备好，再等我十分钟。",
+     "kāi huì de dōng xi zhǔn bèi de zěn me yàng le wǒ hái méi bǎ diàn nǎo zhǔn bèi hǎo zài děng wǒ shí fēn zhōng",
+     "A: Đồ cho cuộc họp chuẩn bị đến đâu rồi? B: Tôi chưa chuẩn bị xong máy tính, đợi tôi thêm mười phút."
+    ],
+    [
+     "A：吃饭以前要做什么？B：___。",
+     "chī fàn yǐ qián yào zuò shén me _",
+     "Rửa sạch tay",
+     "A：吃饭以前要做什么？B：要把手洗干净。",
+     "chī fàn yǐ qián yào zuò shén me yào bǎ shǒu xǐ gān jìng",
+     "A: Trước khi ăn cơm phải làm gì? B: Phải rửa tay sạch sẽ."
+    ]
+   ]
+  },
+  {
+   "ten": [
+    "固定格式“对……来说”",
+    "Mẫu cố định 对……来说: đối với … mà nói"
+   ],
+   "mau": "对 + người / nhóm người + 来说，nhận định / cảm nhận",
+   "giaiThich": "Dùng để nói rõ ý kiến, cảm nhận hay tình huống ở phía sau là từ góc nhìn của ai, giống \"đối với … (mà nói)\", \"với … thì\" trong tiếng Việt. Giữa 对 và 来说 là người hoặc nhóm người; cả cụm thường đứng đầu câu, sau đó là dấu phẩy.",
+   "viDu": [
+    [
+     "对我来说，一家人在一起生活更重要。",
+     "duì wǒ lái shuō yī jiā rén zài yī qǐ shēng huó gèng zhòng yào",
+     "Đối với tôi, cả nhà sống bên nhau quan trọng hơn."
+    ],
+    [
+     "对老人来说，身体健康最重要。",
+     "duì lǎo rén lái shuō shēn tǐ jiàn kāng zuì zhòng yào",
+     "Với người già, sức khoẻ là quan trọng nhất."
+    ],
+    [
+     "对他来说，这个问题不难。",
+     "duì tā lái shuō zhè ge wèn tí bù nán",
+     "Đối với anh ấy, vấn đề này không khó."
+    ]
+   ],
+   "luyen": [
+    [
+     "A：你觉得汉语难吗？B：___。",
+     "nǐ jué de Hàn yǔ nán ma _",
+     "Đối với tôi, chữ Hán khó nhất",
+     "A：你觉得汉语难吗？B：对我来说，汉字最难。",
+     "nǐ jué de Hàn yǔ nán ma duì wǒ lái shuō Hàn zì zuì nán",
+     "A: Bạn thấy tiếng Trung khó không? B: Đối với tôi, chữ Hán là khó nhất."
+    ],
+    [
+     "A：找工作的时候，你最想要什么？B：___。",
+     "zhǎo gōng zuò de shí hou nǐ zuì xiǎng yào shén me _",
+     "Đối với tôi, điều gì quan trọng nhất",
+     "A：找工作的时候，你最想要什么？B：对我来说，离家近最重要。",
+     "zhǎo gōng zuò de shí hou nǐ zuì xiǎng yào shén me duì wǒ lái shuō lí jiā jìn zuì zhòng yào",
+     "A: Khi tìm việc, bạn mong muốn điều gì nhất? B: Đối với tôi, gần nhà là quan trọng nhất."
+    ],
+    [
+     "A：我觉得这个问题太难了。B：___，你去问问他吧。",
+     "wǒ jué de zhè ge wèn tí tài nán le _ nǐ qù wèn wen tā ba",
+     "Với anh ấy thì không khó",
+     "A：我觉得这个问题太难了。B：对他来说，这个问题不难，你去问问他吧。",
+     "wǒ jué de zhè ge wèn tí tài nán le duì tā lái shuō zhè ge wèn tí bù nán nǐ qù wèn wen tā ba",
+     "A: Mình thấy vấn đề này khó quá. B: Với anh ấy thì vấn đề này không khó, cậu đi hỏi anh ấy đi."
+    ]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [
+      [
+       "经理",
+       "jīng lǐ"
+      ],
+      [
+       "后天",
+       "hòu tiān"
+      ],
+      [
+       "地点",
+       "dì diǎn"
+      ],
+      [
+       "解决",
+       "jiě jué"
+      ],
+      [
+       "声音",
+       "shēng yīn"
+      ]
+     ],
+     "cau": [
+      [
+       "今天是星期三，___是星期五。",
+       "jīn tiān shì xīng qī sān _ shì xīng qī wǔ",
+       "后天",
+       "Hôm nay là thứ tư, ngày kia là thứ sáu."
+      ],
+      [
+       "你说话的___太小了，我听不清楚。",
+       "nǐ shuō huà de _ tài xiǎo le wǒ tīng bù qīng chu",
+       "声音",
+       "Giọng bạn nói nhỏ quá, tôi nghe không rõ."
+      ],
+      [
+       "我们的___今天去上海开会了，下星期才回来。",
+       "wǒ men de _ jīn tiān qù Shàng hǎi kāi huì le xià xīng qī cái huí lái",
+       "经理",
+       "Giám đốc của chúng tôi hôm nay đi Thượng Hải họp, tuần sau mới về."
+      ],
+      [
+       "这个问题太难了，我一个人___不了。",
+       "zhè ge wèn tí tài nán le wǒ yī ge rén _ bù liǎo",
+       "解决",
+       "Vấn đề này khó quá, một mình tôi không giải quyết được."
+      ],
+      [
+       "明天见面的时间和___，我一会儿发给你。",
+       "míng tiān jiàn miàn de shí jiān hé _ wǒ yī huìr _ fā gěi nǐ",
+       "地点",
+       "Thời gian và địa điểm gặp nhau ngày mai, lát nữa tôi gửi cho bạn."
+      ]
+     ]
+    },
+    {
+     "tu": [
+      [
+       "愿意",
+       "yuàn yì"
+      ],
+      [
+       "机会",
+       "jī huì"
+      ],
+      [
+       "请假",
+       "qǐng jià"
+      ],
+      [
+       "怕",
+       "pà"
+      ],
+      [
+       "别人",
+       "bié rén"
+      ]
+     ],
+     "cau": [
+      [
+       "我身体不舒服，想跟经理___，回家休息。",
+       "wǒ shēn tǐ bù shū fu xiǎng gēn jīng lǐ _ huí jiā xiū xi",
+       "请假",
+       "Tôi thấy không khoẻ, muốn xin giám đốc nghỉ để về nhà nghỉ ngơi."
+      ],
+      [
+       "这是一个去北京学习的好___，你一定要去。",
+       "zhè shì yī ge qù Běi jīng xué xí de hǎo _ nǐ yī dìng yào qù",
+       "机会",
+       "Đây là một cơ hội tốt để đi Bắc Kinh học, bạn nhất định phải đi."
+      ],
+      [
+       "他___狗，看见狗就跑。",
+       "tā _ gǒu kàn jiàn gǒu jiù pǎo",
+       "怕",
+       "Cậu ấy sợ chó, cứ thấy chó là chạy."
+      ],
+      [
+       "周末我去爬山，你___跟我一起去吗？",
+       "zhōu mò wǒ qù pá shān nǐ _ gēn wǒ yī qǐ qù ma",
+       "愿意",
+       "Cuối tuần tôi đi leo núi, bạn có muốn đi cùng tôi không?"
+      ],
+      [
+       "这件事你自己做，别让___帮你。",
+       "zhè jiàn shì nǐ zì jǐ zuò bié ràng _ bāng nǐ",
+       "别人",
+       "Việc này em tự làm, đừng để người khác làm giúp."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Chọn câu trả lời thích hợp (A–E)",
+   "chung": [
+    [
+     "用我的或者用公司的都可以。",
+     "yòng wǒ de huò zhě yòng gōng sī de dōu kě yǐ"
+    ],
+    [
+     "他孩子生病了，他请假了。",
+     "tā hái zi shēng bìng le tā qǐng jià le"
+    ],
+    [
+     "改到后天上午十点了。",
+     "gǎi dào hòu tiān shàng wǔ shí diǎn le"
+    ],
+    [
+     "我也不知道，看来只能找别人来看看了。",
+     "wǒ yě bù zhī dào kàn lái zhǐ néng zhǎo bié rén lái kàn kan le"
+    ],
+    [
+     "不愿意，我不想离开家人。",
+     "bù yuàn yì wǒ bù xiǎng lí kāi jiā rén"
+    ]
+   ],
+   "cau": [
+    [
+     "会议改到什么时候了？",
+     "huì yì gǎi dào shén me shí hou le",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "C",
+     "Cuộc họp dời sang lúc nào rồi? — Dời sang mười giờ sáng ngày kia rồi."
+    ],
+    [
+     "开会的时候我用谁的电脑？",
+     "kāi huì de shí hou wǒ yòng shéi de diàn nǎo",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "A",
+     "Lúc họp tôi dùng máy tính của ai? — Dùng của tôi hoặc của công ty đều được."
+    ],
+    [
+     "老张今天怎么没来？",
+     "Lǎo Zhāng jīn tiān zěn me méi lái",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "B",
+     "Sao hôm nay anh Trương không đến? — Con anh ấy ốm, anh ấy xin nghỉ rồi."
+    ],
+    [
+     "你愿意去别的城市工作吗？",
+     "nǐ yuàn yì qù bié de chéng shì gōng zuò ma",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "E",
+     "Bạn có muốn đến thành phố khác làm việc không? — Không muốn, tôi không muốn rời xa gia đình."
+    ],
+    [
+     "电脑怎么没有声音了？",
+     "diàn nǎo zěn me méi yǒu shēng yīn le",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "D",
+     "Sao máy tính lại mất tiếng rồi? — Tôi cũng không biết, xem ra chỉ có thể tìm người khác đến xem thôi."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc đoạn văn, chọn đáp án đúng",
+   "cau": [
+    [
+     "小王的电脑坏了，他自己检查了一个下午，还是没找到问题在哪儿。最后他只能给同事打电话，请同事来帮忙。★小王解决电脑的问题了吗？",
+     "Xiǎo Wáng de diàn nǎo huài le tā zì jǐ jiǎn chá le yī ge xià wǔ hái shi méi zhǎo dào wèn tí zài nǎr _ zuì hòu tā zhǐ néng gěi tóng shì dǎ diàn huà qǐng tóng shì lái bāng máng Xiǎo Wáng jiě jué diàn nǎo de wèn tí le ma",
+     [
+      [
+       "解决了",
+       "jiě jué le"
+      ],
+      [
+       "没解决，要请同事帮忙",
+       "méi jiě jué yào qǐng tóng shì bāng máng"
+      ],
+      [
+       "同事的电脑也坏了",
+       "tóng shì de diàn nǎo yě huài le"
+      ]
+     ],
+     "B",
+     "Máy tính của Tiểu Vương bị hỏng, cậu ấy tự kiểm tra cả buổi chiều mà vẫn không tìm ra lỗi ở đâu. Cuối cùng cậu ấy đành gọi điện nhờ đồng nghiệp đến giúp. ★ Tiểu Vương đã giải quyết được vấn đề máy tính chưa?"
+    ],
+    [
+     "这个星期经理去上海了，所以星期三的会议不开了，下星期一上午再开。★会议什么时候开？",
+     "zhè ge xīng qī jīng lǐ qù Shàng hǎi le suǒ yǐ xīng qī sān de huì yì bù kāi le xià xīng qī yī shàng wǔ zài kāi huì yì shén me shí hou kāi",
+     [
+      [
+       "这个星期三",
+       "zhè ge xīng qī sān"
+      ],
+      [
+       "这个星期五",
+       "zhè ge xīng qī wǔ"
+      ],
+      [
+       "下星期一上午",
+       "xià xīng qī yī shàng wǔ"
+      ]
+     ],
+     "C",
+     "Tuần này giám đốc đi Thượng Hải, nên cuộc họp thứ tư không họp nữa, sáng thứ hai tuần sau mới họp. ★ Khi nào họp?"
+    ],
+    [
+     "我妹妹今年找工作，北京的一家公司想让她去，可是她不愿意离开家，最后在我们的城市找了一个工作。★妹妹现在在哪儿工作？",
+     "wǒ mèi mei jīn nián zhǎo gōng zuò Běi jīng de yī jiā gōng sī xiǎng ràng tā qù kě shì tā bù yuàn yì lí kāi jiā zuì hòu zài wǒ men de chéng shì zhǎo le yī ge gōng zuò mèi mei xiàn zài zài nǎr _ gōng zuò",
+     [
+      [
+       "北京",
+       "Běi jīng"
+      ],
+      [
+       "自己家的城市",
+       "zì jǐ jiā de chéng shì"
+      ],
+      [
+       "上海",
+       "Shàng hǎi"
+      ]
+     ],
+     "B",
+     "Năm nay em gái tôi tìm việc, một công ty ở Bắc Kinh muốn nhận em ấy, nhưng em ấy không muốn rời nhà, cuối cùng tìm được việc ở thành phố của chúng tôi. ★ Bây giờ em gái làm việc ở đâu?"
+    ],
+    [
+     "对很多年轻人来说，找工作的时候，开心最重要。可是对我爸爸来说，工作离家近最重要，因为他想每天早点儿回家跟我们一起吃饭。★对爸爸来说，找工作什么最重要？",
+     "duì hěn duō nián qīng rén lái shuō zhǎo gōng zuò de shí hou kāi xīn zuì zhòng yào kě shì duì wǒ bà ba lái shuō gōng zuò lí jiā jìn zuì zhòng yào yīn wèi tā xiǎng měi tiān zǎo diǎnr _ huí jiā gēn wǒ men yī qǐ chī fàn duì bà ba lái shuō zhǎo gōng zuò shén me zuì zhòng yào",
+     [
+      [
+       "钱多",
+       "qián duō"
+      ],
+      [
+       "离家近",
+       "lí jiā jìn"
+      ],
+      [
+       "工作开心",
+       "gōng zuò kāi xīn"
+      ]
+     ],
+     "B",
+     "Đối với nhiều người trẻ, khi tìm việc thì vui vẻ là quan trọng nhất. Nhưng đối với bố tôi, chỗ làm gần nhà là quan trọng nhất, vì bố muốn ngày nào cũng về nhà sớm ăn cơm cùng chúng tôi. ★ Đối với bố, khi tìm việc điều gì quan trọng nhất?"
+    ],
+    [
+     "明天上午的会议很重要，大家都不能请假。开会以前，请大家把自己的笔记本电脑准备好。★开会以前，大家要做什么？",
+     "míng tiān shàng wǔ de huì yì hěn zhòng yào dà jiā dōu bù néng qǐng jià kāi huì yǐ qián qǐng dà jiā bǎ zì jǐ de bǐ jì běn diàn nǎo zhǔn bèi hǎo kāi huì yǐ qián dà jiā yào zuò shén me",
+     [
+      [
+       "请假",
+       "qǐng jià"
+      ],
+      [
+       "准备好电脑",
+       "zhǔn bèi hǎo diàn nǎo"
+      ],
+      [
+       "发邮件",
+       "fā yóu jiàn"
+      ]
+     ],
+     "B",
+     "Cuộc họp sáng mai rất quan trọng, mọi người đều không được xin nghỉ. Trước khi họp, mọi người hãy chuẩn bị sẵn laptop của mình. ★ Trước khi họp, mọi người phải làm gì?"
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    [
+     "为什么明天不开会了？",
+     "wèi shén me míng tiān bù kāi huì le",
+     "因为经理明天不在公司。",
+     "yīn wèi jīng lǐ míng tiān bù zài gōng sī",
+     "Vì ngày mai giám đốc không có ở công ty."
+    ],
+    [
+     "开会以前，电脑出了什么问题？",
+     "kāi huì yǐ qián diàn nǎo chū le shén me wèn tí",
+     "电脑没有声音。",
+     "diàn nǎo méi yǒu shēng yīn",
+     "Máy tính không có tiếng."
+    ],
+    [
+     "最后他们用了哪个电脑？",
+     "zuì hòu tā men yòng le nǎ ge diàn nǎo",
+     "他们用了会议室的电脑。",
+     "tā men yòng le huì yì shì de diàn nǎo",
+     "Họ dùng máy tính của phòng họp."
+    ],
+    [
+     "老张为什么请假？",
+     "Lǎo Zhāng wèi shén me qǐng jià",
+     "因为他孩子生病了，他要带孩子去医院。",
+     "yīn wèi tā hái zi shēng bìng le tā yào dài hái zi qù yī yuàn",
+     "Vì con anh ấy bị ốm, anh ấy phải đưa con đi bệnh viện."
+    ],
+    [
+     "王一雪为什么不想去上海工作？",
+     "Wáng Yī xuě wèi shén me bù xiǎng qù Shàng hǎi gōng zuò",
+     "因为她不想离开家人。",
+     "yīn wèi tā bù xiǎng lí kāi jiā rén",
+     "Vì chị ấy không muốn rời xa gia đình."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ cho sẵn đặt câu",
+   "cau": [
+    [
+     "用“还是”问一个问题。",
+     "yòng hái shi wèn yī ge wèn tí",
+     "你周末想去爬山还是去看电影？",
+     "nǐ zhōu mò xiǎng qù pá shān hái shi qù kàn diàn yǐng",
+     "Cuối tuần bạn muốn đi leo núi hay đi xem phim?"
+    ],
+    [
+     "用“看来”说一句话。",
+     "yòng kàn lái shuō yī jù huà",
+     "教室里一个人都没有，看来大家都去吃饭了。",
+     "jiào shì li yī ge rén dōu méi yǒu kàn lái dà jiā dōu qù chī fàn le",
+     "Trong lớp không có một ai, xem ra mọi người đi ăn cả rồi."
+    ],
+    [
+     "用“把”和“完”造句。",
+     "yòng bǎ hé wán zào jù",
+     "我要先把作业写完再看电视。",
+     "wǒ yào xiān bǎ zuò yè xiě wán zài kàn diàn shì",
+     "Tôi phải làm xong bài tập trước rồi mới xem tivi."
+    ],
+    [
+     "用“对”和“来说”造句。",
+     "yòng duì hé lái shuō zào jù",
+     "对我来说，每天跑步是一件快乐的事。",
+     "duì wǒ lái shuō měi tiān pǎo bù shì yī jiàn kuài lè de shì",
+     "Đối với tôi, chạy bộ mỗi ngày là một việc vui."
+    ]
+   ]
+  }
+ ],
+ "vanDung": {
+  "tieuDe": "Đóng vai: gọi điện xin nghỉ phép với giám đốc",
+  "viDu": [
+   [
+    "A",
+    "经理，您好！我想跟您请一天假。",
+    "jīng lǐ nín hǎo wǒ xiǎng gēn nín qǐng yī tiān jià",
+    "Chào giám đốc! Tôi muốn xin anh nghỉ một ngày."
+   ],
+   [
+    "B",
+    "怎么了？身体不舒服吗？",
+    "zěn me le shēn tǐ bù shū fu ma",
+    "Sao vậy? Không khoẻ à?"
+   ],
+   [
+    "A",
+    "不是我，是我女儿生病了，我要带她去医院。",
+    "bù shì wǒ shì wǒ nǚ ér shēng bìng le wǒ yào dài tā qù yī yuàn",
+    "Không phải tôi, con gái tôi bị ốm, tôi phải đưa cháu đi bệnh viện."
+   ],
+   [
+    "B",
+    "好，你去吧。明天的会议你能来吗？",
+    "hǎo nǐ qù ba míng tiān de huì yì nǐ néng lái ma",
+    "Được, cô đi đi. Cuộc họp ngày mai cô đến được không?"
+   ],
+   [
+    "A",
+    "如果女儿好一点儿了，我明天就来上班。",
+    "rú guǒ nǚ ér hǎo yī diǎnr _ le wǒ míng tiān jiù lái shàng bān",
+    "Nếu con gái đỡ hơn thì mai tôi sẽ đi làm."
+   ],
+   [
+    "B",
+    "行。你把今天的工作发到同事的邮箱里吧。",
+    "xíng nǐ bǎ jīn tiān de gōng zuò fā dào tóng shì de yóu xiāng li ba",
+    "Được. Cô gửi việc hôm nay vào hộp thư của đồng nghiệp nhé."
+   ],
+   [
+    "A",
+    "好的，我现在就发。谢谢经理！",
+    "hǎo de wǒ xiàn zài jiù fā xiè xie jīng lǐ",
+    "Vâng, tôi gửi ngay đây. Cảm ơn giám đốc!"
+   ],
+   [
+    "B",
+    "不客气，别着急，路上小心。",
+    "bù kè qi bié zháo jí lù shang xiǎo xīn",
+    "Không có gì, đừng lo lắng, đi đường cẩn thận."
+   ]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": [
+   "年假和请假",
+   "Nghỉ phép năm và xin nghỉ ở nơi làm việc Trung Quốc"
+  ],
+  "noiDung": "Ở Trung Quốc, người lao động đã làm việc liên tục đủ một năm trở lên được hưởng nghỉ phép năm có lương (年假). Theo quy định về nghỉ phép năm ban hành năm 2008, số ngày phép tính theo tổng số năm đã đi làm: dưới 10 năm được 5 ngày, từ 10 đến dưới 20 năm được 10 ngày, từ 20 năm trở lên được 15 ngày. Ngoài phép năm, khi ốm thì xin nghỉ ốm (请病假), khi có việc riêng thì xin nghỉ việc riêng (请事假). Nhiều người ghép phép năm với các kỳ nghỉ lễ dài như Quốc khánh để có thời gian đi du lịch hoặc về quê.",
+  "cau": [
+   [
+    "年假",
+    "nián jià"
+   ],
+   [
+    "请病假",
+    "qǐng bìng jià"
+   ],
+   [
+    "请事假",
+    "qǐng shì jià"
+   ]
+  ]
+ },
+ "chuHanSach": {
+  "hinhGan": [
+   {
+    "chu": [
+     [
+      "轻",
+      "qīng",
+      "nhẹ; trẻ (年轻)"
+     ],
+     [
+      "经",
+      "jīng",
+      "kinh, trải qua"
+     ]
+    ],
+    "phanBiet": "Hai chữ có phần bên phải giống hệt nhau, chỉ khác bộ bên trái: 轻 có bộ 车 (xe), 经 có bộ 纟 (sợi tơ). Âm đọc cũng gần nhau: qīng và jīng, cùng vần, khác phụ âm đầu. Mẹo nhớ: xe (车) nhẹ thì chạy nhanh → 轻 là \"nhẹ\".",
+    "viDu": [
+     [
+      "年轻",
+      "nián qīng",
+      "trẻ"
+     ],
+     [
+      "经常",
+      "jīng cháng",
+      "thường xuyên"
+     ],
+     [
+      "经理",
+      "jīng lǐ",
+      "giám đốc, quản lý"
+     ],
+     [
+      "我们的经理很年轻。",
+      "wǒ men de jīng lǐ hěn nián qīng",
+      "Giám đốc của chúng tôi rất trẻ."
+     ]
+    ]
+   }
+  ],
+  "daAm": [
+   {
+    "chu": "地",
+    "am": [
+     [
+      "dì",
+      "đất; chỗ, nơi",
+      "地铁",
+      "dì tiě",
+      "tàu điện ngầm"
+     ],
+     [
+      "de",
+      "trợ từ đứng trước động từ, nối trạng ngữ với động từ (đọc nhẹ)",
+      "慢慢地走",
+      "màn màn de zǒu",
+      "đi chầm chậm"
+     ]
+    ]
+   }
+  ]
+ },
+ "cumTu": [
+  [
+   "会议室",
+   "huì yì shì",
+   "phòng họp"
+  ],
+  [
+   "笔记本电脑",
+   "bǐ jì běn diàn nǎo",
+   "máy tính xách tay, laptop"
+  ],
+  [
+   "写一封邮件",
+   "xiě yī fēng yóu jiàn",
+   "viết một email"
+  ],
+  [
+   "发邮件",
+   "fā yóu jiàn",
+   "gửi email"
+  ],
+  [
+   "解决问题",
+   "jiě jué wèn tí",
+   "giải quyết vấn đề"
+  ],
+  [
+   "请病假",
+   "qǐng bìng jià",
+   "xin nghỉ ốm"
+  ],
+  [
+   "请事假",
+   "qǐng shì jià",
+   "xin nghỉ việc riêng"
+  ],
+  [
+   "休两天假",
+   "xiū liǎng tiān jià",
+   "nghỉ phép hai ngày"
+  ],
+  [
+   "上下班",
+   "shàng xià bān",
+   "đi làm và tan làm"
+  ],
+  [
+   "公司同事",
+   "gōng sī tóng shì",
+   "đồng nghiệp ở công ty"
+  ],
+  [
+   "一名经理",
+   "yī míng jīng lǐ",
+   "một giám đốc / quản lý"
+  ],
+  [
+   "一个机会",
+   "yī ge jī huì",
+   "một cơ hội"
+  ]
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "bai": 3,
+ "trang": [
+  23,
+  32
+ ],
+ "anhCat": {
+  "bt-03-d1-A": [
+   28,
+   0.233,
+   0.254,
+   0.447,
+   0.341
+  ],
+  "bt-03-d1-B": [
+   28,
+   0.642,
+   0.252,
+   0.856,
+   0.34
+  ],
+  "bt-03-d1-C": [
+   28,
+   0.232,
+   0.374,
+   0.447,
+   0.462
+  ],
+  "bt-03-d1-D": [
+   28,
+   0.72,
+   0.37,
+   0.801,
+   0.464
+  ]
+ },
+ "nhom": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Mở rộng từ: 书 + 桌子 → 书桌, 洗 + 公交车 → 洗车, 回来 + 中国 → 回国. Điền từ mới vào câu",
+   "tu": [
+    "书桌",
+    "洗车",
+    "回国"
+   ],
+   "cau": [
+    [
+     "明天有雨，你别去___了。",
+     "洗车",
+     "Mai có mưa, bạn đừng đi rửa xe nữa."
+    ],
+    [
+     "我的___是在网上买的。",
+     "书桌",
+     "Bàn học của tôi mua trên mạng."
+    ],
+    [
+     "安妮有点儿事，她明天要___。",
+     "回国",
+     "Annie có chút việc, mai cô ấy phải về nước."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+   "hinh": [
+    "bt-03-d1-A",
+    "bt-03-d1-B",
+    "bt-03-d1-C",
+    "bt-03-d1-D"
+   ],
+   "cau": [
+    [
+     "去洗洗手吧，洗完手来吃饭。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "B",
+     "Đi rửa tay đi, rửa tay xong thì đến ăn cơm. (tranh rửa tay ở bồn)"
+    ],
+    [
+     "不到五点，她就做完工作了。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "A",
+     "Chưa đến năm giờ cô ấy đã làm xong việc. (tranh cô gái vươn vai bên máy tính)"
+    ],
+    [
+     "这家饭店的菜很不错，你看看想吃什么。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "C",
+     "Món ở nhà hàng này rất ngon, bạn xem muốn ăn gì. (tranh hai người xem thực đơn ở nhà hàng)"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+   "tu": [
+    "每",
+    "自己",
+    "这么",
+    "出去",
+    "完"
+   ],
+   "cau": [
+    [
+     "学校里___间教室都有学生在上课。",
+     "每",
+     "Mỗi phòng học trong trường đều có học sinh đang học."
+    ],
+    [
+     "这几天工作忙，我都是早上七点多___，晚上八点多回来的。",
+     "出去",
+     "Mấy hôm nay công việc bận, sáng nào tôi cũng hơn bảy giờ ra khỏi nhà, tối hơn tám giờ mới về."
+    ],
+    [
+     "女：在我们学校，二十多块钱就能看个电影。男：学校电影院的电影票___便宜啊！",
+     "这么",
+     "Nữ: Ở trường mình, hơn hai mươi đồng là xem được một bộ phim. Nam: Vé xem phim ở rạp của trường rẻ thế cơ à!"
+    ],
+    [
+     "男：今天接你吗？女：今天下班后我___回去，你别来接我了。",
+     "自己",
+     "Nam: Hôm nay có đón em không? Nữ: Hôm nay tan làm em tự về, anh đừng đến đón nữa."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+   "chung": [
+    "她去医院看病了。",
+    "我这个星期工作太多了。",
+    "给我吧，我去洗一洗。",
+    "是的，今天的菜非常好吃。",
+    "他出去了，一会儿就回来。"
+   ],
+   "cau": [
+    [
+     "你们都吃好了吗？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "D",
+     "Các bạn ăn xong cả chưa? — Rồi, món hôm nay rất ngon."
+    ],
+    [
+     "家月为什么没有来上课？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "A",
+     "Sao Gia Nguyệt không đến lớp? — Cô ấy đi bệnh viện khám bệnh rồi."
+    ],
+    [
+     "你看，我今天买了这么多苹果。",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "C",
+     "Bạn xem, hôm nay mình mua nhiều táo thế này. — Đưa mình, mình đi rửa."
+    ],
+    [
+     "你为什么每天都这么晚回来啊？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "B",
+     "Sao ngày nào bạn cũng về muộn thế? — Tuần này mình nhiều việc quá."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+   "cau": [
+    [
+     "我这几天看完了一本书。这本书很不错，我想给我的学生们介绍一下，让他们也看看。他想让谁看看那本书？",
+     [
+      "朋友",
+      "学生",
+      "老师"
+     ],
+     "B",
+     "Mấy hôm nay tôi đọc xong một cuốn sách. Cuốn này rất hay, tôi muốn giới thiệu cho học sinh của mình để các em cũng đọc. — Anh ấy muốn học sinh đọc."
+    ],
+    [
+     "我买了这个星期六的电影票，想和女朋友一起去看电影，但她公司有事，我就和同学去看电影了。他是和谁一起看的电影？",
+     [
+      "自己",
+      "同学",
+      "女朋友"
+     ],
+     "B",
+     "Tôi mua vé xem phim thứ Bảy này, định đi xem cùng bạn gái, nhưng công ty cô ấy có việc nên tôi đi xem với bạn học. — Anh ấy xem phim cùng bạn học."
+    ],
+    [
+     "我是和朋友一起来北京旅游的。昨天我们到北京大学看了看。北京大学很大，人也很多。网上说有三千多名外国学生在这里学习。他到北京大学做什么？",
+     [
+      "旅游",
+      "学习",
+      "看朋友"
+     ],
+     "A",
+     "Tôi cùng bạn đến Bắc Kinh du lịch. Hôm qua chúng tôi đến Đại học Bắc Kinh xem một chút. Trường rất rộng, người cũng đông. Trên mạng nói có hơn ba nghìn sinh viên nước ngoài học ở đây. — Anh ấy đến đó để du lịch (tham quan)."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+   "luaChonThuong": true,
+   "cau": [
+    [
+     "送你：送 = ？ + 关",
+     [
+      "A 辶",
+      "B 宀",
+      "C 氵",
+      "D 十"
+     ],
+     "A",
+     "送 = 辶 + 关"
+    ],
+    [
+     "洗手：洗 = ？ + 先",
+     [
+      "A 辶",
+      "B 宀",
+      "C 氵",
+      "D 十"
+     ],
+     "C",
+     "洗 = 氵 + 先"
+    ],
+    [
+     "写完：完 = ？ + 元",
+     [
+      "A 辶",
+      "B 宀",
+      "C 氵",
+      "D 十"
+     ],
+     "B",
+     "完 = 宀 + 元"
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+   "cau": [
+    [
+     "你今天（___）什么来晚了？",
+     "你今天为什么来晚了？",
+     "Hôm nay sao bạn đến muộn?",
+     "Chữ cần viết đọc là wèi"
+    ],
+    [
+     "外边（___）么热，我们还是回去吧。",
+     "外边这么热，我们还是回去吧。",
+     "Bên ngoài nóng thế này, thôi chúng ta về đi.",
+     "Chữ cần viết đọc là zhè"
+    ],
+    [
+     "这个电影很（___）错，你也可以看看。",
+     "这个电影很不错，你也可以看看。",
+     "Bộ phim này rất hay, bạn cũng có thể xem thử.",
+     "Chữ cần viết đọc là bù (ở đây đọc biến điệu bú)"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,328 @@
+{
+ "_ghiChu": "Chép tay từ HSK标准教程4（下）, bài 12 (trang sách 15–27 = trang PDF 28–40). Pinyin theo 拼音课文 của sách, thanh GỐC. Bản dịch Việt, giải thích ngữ pháp, đáp án mẫu là bản nháp của Claude. Đáp án khởi động suy từ ảnh. Bỏ: khởi động 2 (ảnh đồ tái chế). Bài tập 对于—关于 câu 3–5 sách để trống, Claude tự chấm; câu 3 Claude chấm 关于 sai nhưng CHƯA CHẮC.",
+ "bai": 12,
+ "quyen": "下",
+ "ten": ["用心发现世界", "yòng xīn fā xiàn shì jiè", "Dùng tấm lòng khám phá thế giới"],
+ "trangPdf": [28, 40],
+ "khoiDong": {
+  "tieuDe": "Ghép từ với ảnh",
+  "trang": 28,
+  "anh": ["A", "B", "C", "D", "E", "F"],
+  "khung": {
+   "A": [0.212, 0.226, 0.427, 0.328],
+   "B": [0.453, 0.226, 0.668, 0.328],
+   "C": [0.696, 0.226, 0.912, 0.328],
+   "D": [0.212, 0.354, 0.427, 0.456],
+   "E": [0.453, 0.354, 0.668, 0.456],
+   "F": [0.696, 0.354, 0.912, 0.456]
+  },
+  "tu": [
+   ["盐", "yán", "A"],
+   ["友好", "yǒu hǎo", "C"],
+   ["相反", "xiāng fǎn", "D"],
+   ["叶子", "yè zi", "B"],
+   ["教育", "jiào yù", "F"],
+   ["商量", "shāng liang", "E"]
+  ]
+ },
+ "hoiThoai": [
+  {
+   "am": "12-1",
+   "boiCanh": ["王经理做生意遇到了困难", "Wáng jīng lǐ zuò shēng yi yù dào le kùn nan", "Giám đốc Vương làm ăn gặp khó khăn"],
+   "cau": [
+    ["王经理", "听说这次生意你到现在还没谈成。", "tīng shuō zhè cì shēng yi nǐ dào xiàn zài hái méi tán chéng", "Nghe nói vụ làm ăn lần này đến giờ anh vẫn chưa bàn xong."],
+    ["马经理", "按我以前的经验，早应该谈成了，这次我也不知道哪儿出了问题。", "àn wǒ yǐ qián de jīng yàn zǎo yīng gāi tán chéng le zhè cì wǒ yě bù zhī dào nǎr _ chū le wèn tí", "Theo kinh nghiệm trước đây của tôi thì lẽ ra đã xong từ lâu, lần này tôi cũng không biết trục trặc ở đâu."],
+    ["王经理", "有句话叫“规定和经验是死的，人是活的”。当“规定”和“经验”不能解决问题时，建议你改变一下自己的态度和想法。", "yǒu jù huà jiào guī dìng hé jīng yàn shì sǐ de rén shì huó de dāng guī dìng hé jīng yàn bù néng jiě jué wèn tí shí jiàn yì nǐ gǎi biàn yī xià zì jǐ de tài du hé xiǎng fǎ", "Có câu \"quy định và kinh nghiệm là chết, con người là sống\". Khi \"quy định\" và \"kinh nghiệm\" không giải quyết được vấn đề, tôi khuyên anh thay đổi thái độ và cách nghĩ của mình."],
+    ["马经理", "很多时候，我都习惯根据过去的经验做事，可惜，经验不是全部都是对的。", "hěn duō shí hou wǒ dōu xí guàn gēn jù guò qù de jīng yàn zuò shì kě xī jīng yàn bù shì quán bù dōu shì duì de", "Nhiều lúc tôi quen làm việc theo kinh nghiệm cũ, tiếc là kinh nghiệm không phải cái gì cũng đúng."],
+    ["王经理", "遇到不能解决的问题时，我们应该试着走走以前从来没走过的路，也许这样就能找到解决问题的方法了。", "yù dào bù néng jiě jué de wèn tí shí wǒ men yīng gāi shì zhe zǒu zou yǐ qián cóng lái méi zǒu guo de lù yě xǔ zhè yàng jiù néng zhǎo dào jiě jué wèn tí de fāng fǎ le", "Gặp vấn đề không giải quyết được, ta nên thử đi những con đường trước giờ chưa từng đi, có lẽ như vậy sẽ tìm ra cách giải quyết."],
+    ["马经理", "好，我再跟同事商量商量，希望能及时发现问题，并且准确地找到解决问题的方法。", "hǎo wǒ zài gēn tóng shì shāng liang shāng liang xī wàng néng jí shí fā xiàn wèn tí bìng qiě zhǔn què de zhǎo dào jiě jué wèn tí de fāng fǎ", "Được, tôi sẽ bàn thêm với đồng nghiệp, mong kịp thời phát hiện vấn đề và tìm đúng cách giải quyết."]
+   ],
+   "tuMoi": [
+    ["规定", "guī dìng", "danh từ", "quy định"],
+    ["死", "sǐ", "tính từ", "cứng nhắc, chết (không linh hoạt)"],
+    ["可惜", "kě xī", "tính từ", "đáng tiếc, tiếc là"],
+    ["全部", "quán bù", "danh từ", "toàn bộ, tất cả"],
+    ["也许", "yě xǔ", "phó từ", "có lẽ"],
+    ["商量", "shāng liang", "động từ", "bàn bạc, thương lượng"],
+    ["并且", "bìng qiě", "liên từ", "và, hơn nữa"]
+   ]
+  },
+  {
+   "am": "12-2",
+   "boiCanh": ["高老师告诉女儿洗衣服的方法", "Gāo lǎo shī gào su nǚ ér xǐ yī fu de fāng fǎ", "Cô Cao chỉ con gái cách giặt quần áo"],
+   "cau": [
+    ["女儿", "妈，您看我刚买的裤子，洗完以后颜色怎么变得这么难看呢？", "mā nín kàn wǒ gāng mǎi de kù zi xǐ wán yǐ hòu yán sè zěn me biàn de zhè me nán kàn ne", "Mẹ ơi, mẹ xem cái quần con mới mua này, giặt xong sao màu xấu thế?"],
+    ["高老师", "看来是掉颜色了，你洗的时候在水里加点儿盐就不会这样了。", "kàn lái shì diào yán sè le nǐ xǐ de shí hou zài shuǐ li jiā diǎnr _ yán jiù bù huì zhè yàng le", "Xem ra là bị phai màu rồi, lúc giặt con cho chút muối vào nước thì sẽ không bị thế."],
+    ["女儿", "放盐？！盐不是用来做饭的吗？难道它还能让衣服不掉颜色？", "fàng yán yán bù shì yòng lái zuò fàn de ma nán dào tā hái néng ràng yī fu bù diào yán sè", "Cho muối á?! Muối chẳng phải dùng để nấu ăn sao? Lẽ nào nó còn giúp quần áo không phai màu?"],
+    ["高老师", "当然。有些衣服第一次洗的时候会掉颜色，其实，有很多方法可以解决这个问题。在水里加勺盐再洗是最简单的方法。用盐水来洗新衣服，这样穿得再久、洗的次数再多，衣服也不容易掉颜色。", "dāng rán yǒu xiē yī fu dì yī cì xǐ de shí hou huì diào yán sè qí shí yǒu hěn duō fāng fǎ kě yǐ jiě jué zhè ge wèn tí zài shuǐ li jiā sháo yán zài xǐ shì zuì jiǎn dān de fāng fǎ yòng yán shuǐ lái xǐ xīn yī fu zhè yàng chuān de zài jiǔ xǐ de cì shù zài duō yī fu yě bù róng yì diào yán sè", "Tất nhiên. Có những quần áo giặt lần đầu sẽ phai màu, thật ra có nhiều cách giải quyết. Cho một thìa muối vào nước rồi giặt là cách đơn giản nhất. Giặt quần áo mới bằng nước muối thì mặc lâu đến mấy, giặt nhiều lần đến mấy cũng khó phai màu."],
+    ["女儿", "我第一次听说盐有保护衣服颜色的作用，生活中还真有不少课本上无法学到的知识。", "wǒ dì yī cì tīng shuō yán yǒu bǎo hù yī fu yán sè de zuò yòng shēng huó zhōng hái zhēn yǒu bù shǎo kè běn shang wú fǎ xué dào de zhī shi", "Lần đầu con nghe nói muối có tác dụng giữ màu quần áo, trong cuộc sống quả thật có nhiều kiến thức sách vở không dạy được."],
+    ["高老师", "实际上，很多问题的答案都可以从生活中找到。但这需要你用眼睛去发现，用心去总结。", "shí jì shang hěn duō wèn tí de dá àn dōu kě yǐ cóng shēng huó zhōng zhǎo dào dàn zhè xū yào nǐ yòng yǎn jing qù fā xiàn yòng xīn qù zǒng jié", "Thật ra, đáp án của nhiều vấn đề đều tìm được trong cuộc sống. Nhưng điều đó cần con dùng mắt để phát hiện, dùng tâm để đúc kết."]
+   ],
+   "tuMoi": [
+    ["盐", "yán", "danh từ", "muối"],
+    ["勺", "sháo", "danh từ", "cái thìa; một thìa"],
+    ["保护", "bǎo hù", "động từ", "bảo vệ, giữ gìn"],
+    ["作用", "zuò yòng", "danh từ", "tác dụng"],
+    ["无法", "wú fǎ", "động từ", "không thể, không có cách nào"],
+    ["无", "wú", "động từ", "không có"]
+   ]
+  },
+  {
+   "am": "12-3",
+   "boiCanh": ["高老师学习王教授的教育方法", "Gāo lǎo shī xué xí Wáng jiào shòu de jiào yù fāng fǎ", "Cô Cao học cách giáo dục của giáo sư Vương"],
+   "cau": [
+    ["高老师", "王教授，今天听完您的这节课，我终于明白为什么您的课那么受学生欢迎了。", "Wáng jiào shòu jīn tiān tīng wán nín de zhè jié kè wǒ zhōng yú míng bai wèi shén me nín de kè nà me shòu xué sheng huān yíng le", "Giáo sư Vương, hôm nay nghe xong tiết học của thầy, cuối cùng tôi đã hiểu vì sao giờ học của thầy được học trò yêu thích đến vậy."],
+    ["王教授", "谢谢！您能详细谈谈对我的课的看法吗？", "xiè xie nín néng xiáng xì tán tan duì wǒ de kè de kàn fǎ ma", "Cảm ơn! Cô có thể nói kỹ hơn nhận xét về giờ dạy của tôi không?"],
+    ["高老师", "我发现您对学生特别了解，而且总是能用最简单的方法把复杂的问题解释清楚，让每个学生都能听懂，这一点真是值得我们好好儿学习。", "wǒ fā xiàn nín duì xué sheng tè bié liǎo jiě ér qiě zǒng shì néng yòng zuì jiǎn dān de fāng fǎ bǎ fù zá de wèn tí jiě shì qīng chu ràng měi ge xué sheng dōu néng tīng dǒng zhè yī diǎn zhēn shì zhí de wǒ men hǎo hǎor _ xué xí", "Tôi thấy thầy rất hiểu học trò, lại luôn dùng cách đơn giản nhất để giải thích rõ vấn đề phức tạp, để học trò nào cũng hiểu, điểm này thật đáng để chúng tôi học hỏi."],
+    ["王教授", "哪里哪里，这只是因为我对每个学生的能力水平比较了解。", "nǎ li nǎ li zhè zhǐ shì yīn wèi wǒ duì měi ge xué sheng de néng lì shuǐ píng bǐ jiào liǎo jiě", "Đâu có đâu có, chỉ là vì tôi khá hiểu năng lực, trình độ của từng học trò thôi."],
+    ["高老师", "那您认为对于老师来说，什么是最难做到的？", "nà nín rèn wéi duì yú lǎo shī lái shuō shén me shì zuì nán zuò dào de", "Vậy thầy cho rằng với giáo viên, điều gì khó làm được nhất?"],
+    ["王教授", "世界上没有完全相同的叶子，同样地，世界上也没有完全一样的人。所以，在教育学生时，要根据学生的特点选择不同的方法，我想这应该是最不容易做到的。", "shì jiè shang méi yǒu wán quán xiāng tóng de yè zi tóng yàng de shì jiè shang yě méi yǒu wán quán yī yàng de rén suǒ yǐ zài jiào yù xué sheng shí yào gēn jù xué sheng de tè diǎn xuǎn zé bù tóng de fāng fǎ wǒ xiǎng zhè yīng gāi shì zuì bù róng yì zuò dào de", "Trên đời không có chiếc lá nào giống hệt nhau, cũng vậy, trên đời không có hai người hoàn toàn giống nhau. Vì thế khi dạy học trò phải tuỳ đặc điểm của từng em mà chọn cách khác nhau, tôi nghĩ đó là điều khó làm được nhất."]
+   ],
+   "tuMoi": [
+    ["节", "jié", "lượng từ", "tiết (học)"],
+    ["详细", "xiáng xì", "tính từ", "tỉ mỉ, chi tiết"],
+    ["解释", "jiě shì", "động từ", "giải thích"],
+    ["对于", "duì yú", "giới từ", "đối với"],
+    ["叶子", "yè zi", "danh từ", "lá cây"],
+    ["教育", "jiào yù", "động từ", "giáo dục"]
+   ]
+  },
+  {
+   "am": "12-4",
+   "doanVan": true,
+   "dauDoan": [0],
+   "cau": [
+    ["", "人人都会使用语言，但是怎么用语言把话说好却是一门艺术。", "rén rén dōu huì shǐ yòng yǔ yán dàn shì zěn me yòng yǔ yán bǎ huà shuō hǎo què shì yī mén yì shù", "Ai cũng biết dùng ngôn ngữ, nhưng dùng ngôn ngữ thế nào để nói cho hay lại là một nghệ thuật."],
+    ["", "看一个人怎么说话，往往可以比较准确地判断出他是一个什么样的人。", "kàn yī ge rén zěn me shuō huà wǎng wǎng kě yǐ bǐ jiào zhǔn què de pàn duàn chū tā shì yī ge shén me yàng de rén", "Nhìn cách một người nói chuyện, thường có thể đoán khá chính xác người đó là người thế nào."],
+    ["", "有的人心里怎么想，嘴上就怎么说，即使是别人的缺点，他也会直接说出来，这样的人虽然很诚实，但是可能会引起别人的误会；", "yǒu de rén xīn li zěn me xiǎng zuǐ shang jiù zěn me shuō jí shǐ shì bié rén de quē diǎn tā yě huì zhí jiē shuō chu lai zhè yàng de rén suī rán hěn chéng shí dàn shì kě néng huì yǐn qǐ bié rén de wù huì", "Có người nghĩ sao nói vậy, dù là khuyết điểm của người khác cũng nói thẳng ra, người như thế tuy thật thà nhưng có thể gây hiểu lầm;"],
+    ["", "有的人虽然也看到了别人的缺点，但却不会直接指出来，而是通过别的方法来提醒，让他认识到自己的缺点，这样的人会让人觉得更友好。", "yǒu de rén suī rán yě kàn dào le bié rén de quē diǎn dàn què bù huì zhí jiē zhǐ chu lai ér shì tōng guò bié de fāng fǎ lái tí xǐng ràng tā rèn shi dào zì jǐ de quē diǎn zhè yàng de rén huì ràng rén jué de gèng yǒu hǎo", "có người tuy cũng thấy khuyết điểm của người khác nhưng không chỉ thẳng ra, mà nhắc nhở bằng cách khác để người kia tự nhận ra khuyết điểm, người như thế khiến người ta thấy thân thiện hơn."]
+   ],
+   "tuMoi": [
+    ["使用", "shǐ yòng", "động từ", "sử dụng"],
+    ["语言", "yǔ yán", "danh từ", "ngôn ngữ"],
+    ["直接", "zhí jiē", "tính từ", "trực tiếp, thẳng"],
+    ["引起", "yǐn qǐ", "động từ", "gây ra, dẫn đến"],
+    ["误会", "wù huì", "danh từ", "sự hiểu lầm"],
+    ["友好", "yǒu hǎo", "tính từ", "thân thiện, hữu hảo"]
+   ]
+  },
+  {
+   "am": "12-5",
+   "doanVan": true,
+   "dauDoan": [0],
+   "cau": [
+    ["", "无论做什么事情，都要注意方法，学习尤其是这样。", "wú lùn zuò shén me shì qing dōu yào zhù yì fāng fǎ xué xí yóu qí shì zhè yàng", "Làm việc gì cũng phải chú ý phương pháp, học tập càng như vậy."],
+    ["", "使用正确的方法，我们做起事来能“事半功倍”，也就是说，能节约时间，用较少的力气，取得更好的效果。", "shǐ yòng zhèng què de fāng fǎ wǒ men zuò qi shì lai néng shì bàn gōng bèi yě jiù shì shuō néng jié yuē shí jiān yòng jiào shǎo de lì qi qǔ dé gèng hǎo de xiào guǒ", "Dùng đúng phương pháp, ta làm việc sẽ \"công ít lợi nhiều\", tức là tiết kiệm thời gian, dùng ít sức hơn mà đạt hiệu quả tốt hơn."],
+    ["", "相反，如果方法不对，可能花五倍甚至十倍的时间都不能完成任务，结果变成了“事倍功半”。", "xiāng fǎn rú guǒ fāng fǎ bù duì kě néng huā wǔ bèi shèn zhì shí bèi de shí jiān dōu bù néng wán chéng rèn wu jié guǒ biàn chéng le shì bèi gōng bàn", "Ngược lại, nếu phương pháp không đúng, có thể bỏ ra gấp năm thậm chí gấp mười thời gian vẫn không xong nhiệm vụ, thành ra \"công nhiều lợi ít\"."],
+    ["", "有一点需要提醒大家，别人的方法也许很有效，但是并不一定适合自己。", "yǒu yī diǎn xū yào tí xǐng dà jiā bié rén de fāng fǎ yě xǔ hěn yǒu xiào dàn shì bìng bù yī dìng shì hé zì jǐ", "Có một điểm cần nhắc mọi người: cách của người khác có thể rất hiệu quả, nhưng chưa chắc hợp với mình."],
+    ["", "因此，我们应该在听取别人意见的同时，仔细考虑一下，再根据不同的情况选择不同的方法，这样才能达到最好的效果。", "yīn cǐ wǒ men yīng gāi zài tīng qǔ bié rén yì jiàn de tóng shí zǐ xì kǎo lǜ yī xià zài gēn jù bù tóng de qíng kuàng xuǎn zé bù tóng de fāng fǎ zhè yàng cái néng dá dào zuì hǎo de xiào guǒ", "Vì vậy, khi nghe ý kiến người khác, ta nên đồng thời suy nghĩ kỹ, rồi tuỳ tình hình mà chọn cách khác nhau, như vậy mới đạt hiệu quả tốt nhất."]
+   ],
+   "tuMoi": [
+    ["事半功倍", "shì bàn gōng bèi", "thành ngữ", "công ít lợi nhiều (làm nửa công được gấp đôi kết quả)", "boSung"],
+    ["节约", "jié yuē", "động từ", "tiết kiệm"],
+    ["力气", "lì qi", "danh từ", "sức lực"],
+    ["相反", "xiāng fǎn", "liên từ", "ngược lại"],
+    ["任务", "rèn wu", "danh từ", "nhiệm vụ"],
+    ["意见", "yì jiàn", "danh từ", "ý kiến"],
+    ["仔细", "zǐ xì", "tính từ", "cẩn thận, kỹ lưỡng"],
+    ["达到", "dá dào", "động từ", "đạt được", "boSung"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["并且", "Và, hơn nữa"],
+   "mau": "A，并且 B",
+   "giaiThich": "并且 là liên từ, nối các động từ hoặc tính từ song song, biểu thị nhiều hành động diễn ra cùng lúc hoặc nhiều tính chất cùng tồn tại. Cũng có thể nối câu, biểu thị ý tiến thêm một bước.",
+   "viDu": [
+    ["他做事很认真，并且有丰富的经验，让他负责很合适。", "tā zuò shì hěn rèn zhēn bìng qiě yǒu fēng fù de jīng yàn ràng tā fù zé hěn hé shì", "Anh ấy làm việc rất cẩn thận, lại có nhiều kinh nghiệm, để anh ấy phụ trách là rất hợp."],
+    ["这种植物开的花比普通的花大很多，并且特别漂亮。", "zhè zhǒng zhí wù kāi de huā bǐ pǔ tōng de huā dà hěn duō bìng qiě tè bié piào liang", "Hoa của loại cây này to hơn hoa thường nhiều, lại đặc biệt đẹp."],
+    ["这房子家具全，电视、空调、冰箱都很新，并且价格也便宜，真的很值得考虑。", "zhè fáng zi jiā jù quán diàn shì kōng tiáo bīng xiāng dōu hěn xīn bìng qiě jià gé yě pián yi zhēn de hěn zhí de kǎo lǜ", "Căn nhà này đủ đồ đạc, tivi, điều hoà, tủ lạnh đều mới, giá lại rẻ, thật đáng cân nhắc."],
+    ["好，我再跟同事商量商量，希望能及时发现问题，并且准确地找到解决问题的方法。", "hǎo wǒ zài gēn tóng shì shāng liang shāng liang xī wàng néng jí shí fā xiàn wèn tí bìng qiě zhǔn què de zhǎo dào jiě jué wèn tí de fāng fǎ", "Được, tôi sẽ bàn thêm với đồng nghiệp, mong kịp thời phát hiện vấn đề và tìm đúng cách giải quyết."]
+   ],
+   "luyen": [
+    ["___，所以我们只好留在家里了。", "_ suǒ yǐ wǒ men zhǐ hǎo liú zài jiā li le", "并且", "今天刮大风，并且下着大雨，所以我们只好留在家里了。", "jīn tiān guā dà fēng bìng qiě xià zhe dà yǔ suǒ yǐ wǒ men zhǐ hǎo liú zài jiā li le", "Hôm nay gió to, lại mưa lớn, nên chúng tôi đành ở nhà."],
+    ["很多人都选择坐地铁上下班，___。", "hěn duō rén dōu xuǎn zé zuò dì tiě shàng xià bān _", "并且", "很多人都选择坐地铁上下班，因为地铁又快又便宜，并且不会堵车。", "hěn duō rén dōu xuǎn zé zuò dì tiě shàng xià bān yīn wèi dì tiě yòu kuài yòu pián yi bìng qiě bù huì dǔ chē", "Nhiều người chọn đi tàu điện ngầm đi làm, vì tàu vừa nhanh vừa rẻ, lại không bị tắc đường."],
+    ["___，最后就一定能获得成功。", "_ zuì hòu jiù yī dìng néng huò dé chéng gōng", "并且", "只要你有明确的目标，并且一直坚持努力，最后就一定能获得成功。", "zhǐ yào nǐ yǒu míng què de mù biāo bìng qiě yī zhí jiān chí nǔ lì zuì hòu jiù yī dìng néng huò dé chéng gōng", "Chỉ cần bạn có mục tiêu rõ ràng và luôn kiên trì cố gắng, cuối cùng nhất định sẽ thành công."]
+   ]
+  },
+  {
+   "ten": ["再……也……", "Dù … đến mấy cũng …"],
+   "mau": "再 + động từ/tính từ/câu，也……",
+   "giaiThich": "Cấu trúc \"再……也……\" thường dùng trong câu giả thiết nhượng bộ. Sau 再 có thể là động từ, tính từ, câu…, mang nghĩa \"即使, 无论怎么\" (dù… đến mấy).",
+   "viDu": [
+    ["事情已经发生了，你再后悔也无法改变，别伤心了。", "shì qing yǐ jīng fā shēng le nǐ zài hòu huǐ yě wú fǎ gǎi biàn bié shāng xīn le", "Chuyện đã xảy ra rồi, bạn có hối hận đến mấy cũng không thay đổi được, đừng buồn nữa."],
+    ["用盐水来洗新衣服，这样穿得再久、洗的次数再多，衣服也不容易掉颜色。", "yòng yán shuǐ lái xǐ xīn yī fu zhè yàng chuān de zài jiǔ xǐ de cì shù zài duō yī fu yě bù róng yì diào yán sè", "Giặt quần áo mới bằng nước muối thì mặc lâu đến mấy, giặt nhiều lần đến mấy cũng khó phai màu."],
+    ["如果我们有什么看法或者意见，不管别人再怎么不同意、不支持，也应该说出来，让别人知道我们的想法和态度。", "rú guǒ wǒ men yǒu shén me kàn fǎ huò zhě yì jiàn bù guǎn bié rén zài zěn me bù tóng yì bù zhī chí yě yīng gāi shuō chu lai ràng bié rén zhī dào wǒ men de xiǎng fǎ hé tài du", "Nếu ta có quan điểm hay ý kiến gì, thì dù người khác không đồng ý, không ủng hộ đến đâu cũng nên nói ra, để người khác biết suy nghĩ và thái độ của mình."]
+   ],
+   "luyen": [
+    ["如果一个人不积极、不努力，___。", "rú guǒ yī ge rén bù jī jí bù nǔ lì _", "再……也……", "如果一个人不积极、不努力，他再聪明也很难成功。", "rú guǒ yī ge rén bù jī jí bù nǔ lì tā zài cōng ming yě hěn nán chéng gōng", "Nếu một người không tích cực, không cố gắng, thì thông minh đến mấy cũng khó thành công."],
+    ["同学们只要平时认真学习，___。", "tóng xué men zhǐ yào píng shí rèn zhēn xué xí _", "再……也……", "同学们只要平时认真学习，考试再难也不用担心。", "tóng xué men zhǐ yào píng shí rèn zhēn xué xí kǎo shì zài nán yě bù yòng dān xīn", "Các em chỉ cần ngày thường học chăm, thì bài thi khó đến mấy cũng không phải lo."],
+    ["有些事情过去了就过去了，不要后悔，___。", "yǒu xiē shì qing guò qù le jiù guò qù le bù yào hòu huǐ _", "再……也……", "有些事情过去了就过去了，不要后悔，你再后悔也没有用。", "yǒu xiē shì qing guò qù le jiù guò qù le bù yào hòu huǐ nǐ zài hòu huǐ yě méi yǒu yòng", "Có những chuyện qua rồi thì cho qua, đừng hối hận, hối hận đến mấy cũng vô ích."]
+   ]
+  },
+  {
+   "ten": ["对于", "Đối với"],
+   "mau": "对于 + đối tượng（，chủ ngữ + vị ngữ）/ chủ ngữ + 对于 + đối tượng + vị ngữ",
+   "giaiThich": "对于 là giới từ, giới thiệu đối tượng mà một thái độ hay tình huống nào đó liên quan tới. \"对于……\" có thể đứng trước hoặc sau chủ ngữ.",
+   "viDu": [
+    ["对于这件事，我跟大家的看法不同。", "duì yú zhè jiàn shì wǒ gēn dà jiā de kàn fǎ bù tóng", "Đối với việc này, cách nhìn của tôi khác mọi người."],
+    ["对于中国人来说，春节是一年之中最重要的节日，春节的时候人们会举行各种各样的迎新年活动。", "duì yú Zhōng guó rén lái shuō Chūn jié shì yī nián zhī zhōng zuì zhòng yào de jié rì Chūn jié de shí hou rén men huì jǔ xíng gè zhǒng gè yàng de yíng xīn nián huó dòng", "Đối với người Trung Quốc, Tết là ngày lễ quan trọng nhất trong năm, dịp Tết mọi người tổ chức đủ loại hoạt động đón năm mới."],
+    ["那您认为对于老师来说，什么是最难做到的？", "nà nín rèn wéi duì yú lǎo shī lái shuō shén me shì zuì nán zuò dào de", "Vậy thầy cho rằng với giáo viên, điều gì khó làm được nhất?"]
+   ],
+   "luyen": [
+    ["___，她都非常认真。", "_ tā dōu fēi cháng rèn zhēn", "对于", "对于每一件工作，她都非常认真。", "duì yú měi yī jiàn gōng zuò tā dōu fēi cháng rèn zhēn", "Đối với mỗi việc được giao, cô ấy đều rất nghiêm túc."],
+    ["___，他们很难做出决定。", "_ tā men hěn nán zuò chū jué dìng", "对于", "对于这个问题，他们很难做出决定。", "duì yú zhè ge wèn tí tā men hěn nán zuò chū jué dìng", "Đối với vấn đề này, họ rất khó quyết định."],
+    ["___，这个阅读题有点儿难。", "_ zhè ge yuè dú tí yǒu diǎnr _ nán", "对于", "对于刚开始学汉语的人来说，这个阅读题有点儿难。", "duì yú gāng kāi shǐ xué Hàn yǔ de rén lái shuō zhè ge yuè dú tí yǒu diǎnr _ nán", "Đối với người mới học tiếng Trung, bài đọc này hơi khó."]
+   ]
+  },
+  {
+   "ten": ["名量词重叠", "Lặp danh từ / lượng từ (AA)"],
+   "mau": "AA（人人、天天、件件、本本、年年…）= mỗi, mọi",
+   "giaiThich": "Danh từ hoặc lượng từ lặp lại theo dạng \"AA\" mang nghĩa \"每\" (mỗi, mọi). Sau khi lặp, nó có thể làm chủ ngữ, định ngữ của chủ ngữ hoặc trạng ngữ, nhưng không làm tân ngữ hay định ngữ của tân ngữ; phía sau thường có 都.",
+   "viDu": [
+    ["人人都会使用语言，但是怎么用语言把话说好却是一门艺术。", "rén rén dōu huì shǐ yòng yǔ yán dàn shì zěn me yòng yǔ yán bǎ huà shuō hǎo què shì yī mén yì shù", "Ai cũng biết dùng ngôn ngữ, nhưng dùng ngôn ngữ thế nào để nói cho hay lại là một nghệ thuật."],
+    ["白先生天天都去那家咖啡馆坐一会儿，因为他觉得，工作了一天，只有安静的地方才能让他得到放松。", "Bái xiān sheng tiān tiān dōu qù nà jiā kā fēi guǎn zuò yī huìr _ yīn wèi tā jué de gōng zuò le yī tiān zhǐ yǒu ān jìng de dì fang cái néng ràng tā dé dào fàng sōng", "Ông Bạch ngày nào cũng tới quán cà phê đó ngồi một lúc, vì ông thấy làm việc cả ngày rồi, chỉ có chỗ yên tĩnh mới giúp ông thư giãn."],
+    ["做好小事是完成大事的第一步，因此，件件小事都应该被看成是一次学习的机会。", "zuò hǎo xiǎo shì shì wán chéng dà shì de dì yī bù yīn cǐ jiàn jiàn xiǎo shì dōu yīng gāi bèi kàn chéng shì yī cì xué xí de jī huì", "Làm tốt việc nhỏ là bước đầu để hoàn thành việc lớn, vì vậy mỗi việc nhỏ đều nên được coi là một cơ hội học hỏi."]
+   ],
+   "luyen": [
+    ["___，就都可以变得越来越优秀。", "_ jiù dōu kě yǐ biàn de yuè lái yuè yōu xiù", "人人", "人人只要努力学习，就都可以变得越来越优秀。", "rén rén zhǐ yào nǔ lì xué xí jiù dōu kě yǐ biàn de yuè lái yuè yōu xiù", "Ai chỉ cần chăm chỉ học tập thì đều có thể ngày càng giỏi hơn."],
+    ["这个作家的语言很幽默，___。", "zhè ge zuò jiā de yǔ yán hěn yōu mò _", "本本", "这个作家的语言很幽默，他写的书本本都很受欢迎。", "zhè ge zuò jiā de yǔ yán hěn yōu mò tā xiě de shū běn běn dōu hěn shòu huān yíng", "Ngôn ngữ của nhà văn này rất hài hước, cuốn sách nào ông viết cũng được yêu thích."],
+    ["___，这为找工作的毕业生提供了很多机会。", "_ zhè wèi zhǎo gōng zuò de bì yè shēng tí gōng le hěn duō jī huì", "年年", "很多大公司年年都举办招聘会，这为找工作的毕业生提供了很多机会。", "hěn duō dà gōng sī nián nián dōu jǔ bàn zhāo pìn huì zhè wèi zhǎo gōng zuò de bì yè shēng tí gōng le hěn duō jī huì", "Nhiều công ty lớn năm nào cũng tổ chức hội chợ tuyển dụng, tạo nhiều cơ hội cho sinh viên mới ra trường tìm việc."]
+   ]
+  },
+  {
+   "ten": ["相反", "Ngược lại; trái ngược"],
+   "mau": "A，相反，B（liên từ）；A 和 B 相反 / 相反的 + danh từ（tính từ）",
+   "giaiThich": "相反 làm liên từ: đứng đầu hoặc giữa câu sau, biểu thị chuyển ý hoặc tiến thêm một bước. 相反 làm tính từ: biểu thị hai mặt của sự vật đối lập, bài xích nhau; có thể làm vị ngữ hoặc bổ nghĩa cho danh từ, khi bổ nghĩa cho danh từ thì phía sau phải có 的.",
+   "viDu": [
+    ["如果还是使用以前的办法，不但不能解决任何问题，相反，会使问题变得更复杂。", "rú guǒ hái shi shǐ yòng yǐ qián de bàn fǎ bù dàn bù néng jiě jué rèn hé wèn tí xiāng fǎn huì shǐ wèn tí biàn de gèng fù zá", "Nếu vẫn dùng cách cũ thì không những chẳng giải quyết được vấn đề gì, ngược lại còn khiến vấn đề phức tạp hơn."],
+    ["使用正确的方法，我们做起事来能“事半功倍”……相反，如果方法不对，可能花五倍甚至十倍的时间都不能完成任务，结果变成了“事倍功半”。", "shǐ yòng zhèng què de fāng fǎ wǒ men zuò qi shì lai néng shì bàn gōng bèi _ xiāng fǎn rú guǒ fāng fǎ bù duì kě néng huā wǔ bèi shèn zhì shí bèi de shí jiān dōu bù néng wán chéng rèn wu jié guǒ biàn chéng le shì bèi gōng bàn", "Dùng đúng phương pháp, ta làm việc sẽ \"công ít lợi nhiều\"… Ngược lại, nếu phương pháp không đúng, có thể bỏ ra gấp năm thậm chí gấp mười thời gian vẫn không xong nhiệm vụ, thành ra \"công nhiều lợi ít\"."],
+    ["调查结果和他们想的几乎完全相反，他们不得不改变原来的计划。", "diào chá jié guǒ hé tā men xiǎng de jī hū wán quán xiāng fǎn tā men bù dé bù gǎi biàn yuán lái de jì huà", "Kết quả điều tra gần như trái ngược hoàn toàn với điều họ nghĩ, họ buộc phải thay đổi kế hoạch ban đầu."],
+    ["我本来以为任务能顺利完成，没想到事情正好向相反的方向发展。", "wǒ běn lái yǐ wéi rèn wu néng shùn lì wán chéng méi xiǎng dào shì qing zhèng hǎo xiàng xiāng fǎn de fāng xiàng fā zhǎn", "Tôi vốn tưởng nhiệm vụ sẽ hoàn thành suôn sẻ, không ngờ sự việc lại phát triển theo hướng ngược lại."]
+   ],
+   "luyen": [
+    ["一个正确的选择，往往是成功的开始，___。", "yī ge zhèng què de xuǎn zé wǎng wǎng shì chéng gōng de kāi shǐ _", "相反", "一个正确的选择，往往是成功的开始，相反，一个错误的选择可能会让你失败。", "yī ge zhèng què de xuǎn zé wǎng wǎng shì chéng gōng de kāi shǐ xiāng fǎn yī ge cuò wù de xuǎn zé kě néng huì ràng nǐ shī bài", "Một lựa chọn đúng thường là khởi đầu của thành công, ngược lại, một lựa chọn sai có thể khiến bạn thất bại."],
+    ["姐姐非常安静，很少说话，___。", "jiě jie fēi cháng ān jìng hěn shǎo shuō huà _", "相反", "姐姐非常安静，很少说话，相反，妹妹却特别活泼，很爱说话。", "jiě jie fēi cháng ān jìng hěn shǎo shuō huà xiāng fǎn mèi mei què tè bié huó pō hěn ài shuō huà", "Chị rất trầm lặng, ít nói, ngược lại em gái thì cực kỳ hoạt bát, rất thích nói."],
+    ["老年人总是喜欢回忆自己的过去，___。", "lǎo nián rén zǒng shì xǐ huan huí yì zì jǐ de guò qù _", "相反", "老年人总是喜欢回忆自己的过去，相反，年轻人更喜欢考虑自己的将来。", "lǎo nián rén zǒng shì xǐ huan huí yì zì jǐ de guò qù xiāng fǎn nián qīng rén gèng xǐ huan kǎo lǜ zì jǐ de jiāng lái", "Người già hay thích nhớ lại quá khứ, ngược lại người trẻ thích nghĩ về tương lai hơn."]
+   ]
+  }
+ ],
+ "soSanh": [
+  {
+   "tu": ["对于", "关于"],
+   "sauNguPhap": 3,
+   "giong": "Đều là giới từ, nhưng nghĩa và cách dùng khác nhau (sách chỉ nêu điểm khác).",
+   "viDuGiong": [
+    ["对于/关于这个问题，你应该再认真地考虑一下。", "duì yú guān yú zhè ge wèn tí nǐ yīng gāi zài rèn zhēn de kǎo lǜ yī xià", "Về vấn đề này, bạn nên suy nghĩ kỹ thêm một chút."]
+   ],
+   "khac": [
+    {"y": "对于 nhấn vào ĐỐI TƯỢNG, thường là đối tượng chịu tác động của động từ, hoặc sự vật mà tình huống liên quan tới; 关于 nhấn vào PHẠM VI, giới thiệu sự việc được nói tới.", "viDu": [["对于这次调查计划，经理特别满意。", "duì yú zhè cì diào chá jì huà jīng lǐ tè bié mǎn yì", "Đối với kế hoạch điều tra lần này, giám đốc đặc biệt hài lòng."], ["关于这次调查计划，经理说有很多不清楚的地方。", "guān yú zhè cì diào chá jì huà jīng lǐ shuō yǒu hěn duō bù qīng chu de dì fang", "Về kế hoạch điều tra lần này, giám đốc nói còn nhiều chỗ chưa rõ."]]},
+    {"y": "对于 đặt được trước hoặc sau chủ ngữ; 关于 chỉ đặt trước chủ ngữ.", "viDu": [["对于每个需要帮助的人，他都会热情、耐心地提供帮助。", "duì yú měi ge xū yào bāng zhù de rén tā dōu huì rè qíng nài xīn de tí gōng bāng zhù", "Đối với mỗi người cần giúp, anh ấy đều nhiệt tình, kiên nhẫn giúp đỡ."], ["他对于每个需要帮助的人都会热情、耐心地提供帮助。", "tā duì yú měi ge xū yào bāng zhù de rén dōu huì rè qíng nài xīn de tí gōng bāng zhù", "Anh ấy đối với mỗi người cần giúp đều nhiệt tình, kiên nhẫn giúp đỡ."], ["关于什么是幸福，每个人都有自己不同的看法。", "guān yú shén me shì xìng fú měi ge rén dōu yǒu zì jǐ bù tóng de kàn fǎ", "Về chuyện thế nào là hạnh phúc, mỗi người đều có cách nhìn riêng."]]},
+    {"y": "\"关于……\" có thể làm tên sách hoặc tên bài viết, 对于 không dùng như vậy.", "viDu": [["《关于中国经济的几个问题》", "guān yú Zhōng guó jīng jì de jǐ ge wèn tí", "\"Bàn về mấy vấn đề của kinh tế Trung Quốc\""]]}
+   ],
+   "baiTap": [
+    ["___这个问题，你应该再认真地考虑一下。", "_ zhè ge wèn tí nǐ yīng gāi zài rèn zhēn de kǎo lǜ yī xià", [true, true]],
+    ["___这方面的情况，大家最好上网去查一查。", "_ zhè fāng miàn de qíng kuàng dà jiā zuì hǎo shàng wǎng qù chá yī chá", [false, true]],
+    ["___怎样提高中文阅读能力，这一学习方法实践证明是有效的。", "_ zěn yàng tí gāo Zhōng wén yuè dú néng lì zhè yī xué xí fāng fǎ shí jiàn zhèng míng shì yǒu xiào de", [true, false]],
+    ["现在人们___自然环境越来越注意保护了。", "xiàn zài rén men _ zì rán huán jìng yuè lái yuè zhù yì bǎo hù le", [true, false]],
+    ["昨天在报纸上看到一篇___这位明星的新闻，才知道她竟然还只是一位在校大学生。", "zuó tiān zài bào zhǐ shang kàn dào yī piān _ zhè wèi míng xīng de xīn wén cái zhī dào tā jìng rán hái zhǐ shì yī wèi zài xiào dà xué shēng", [false, true]]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo bài khoá",
+   "cau": [
+    ["说说你认为经验有没有用，为什么。", "shuō shuo nǐ rèn wéi jīng yàn yǒu méi yǒu yòng wèi shén me", "经验有用，但不是全部都是对的。当经验不能解决问题时，应该改变自己的态度和想法。", "jīng yàn yǒu yòng dàn bù shì quán bù dōu shì duì de dāng jīng yàn bù néng jiě jué wèn tí shí yīng gāi gǎi biàn zì jǐ de tài du hé xiǎng fǎ", "Kinh nghiệm có ích, nhưng không phải cái gì cũng đúng. Khi kinh nghiệm không giải quyết được vấn đề thì nên đổi thái độ và cách nghĩ."],
+    ["要是工作或学习遇到困难，你可能用什么方法去解决？", "yào shi gōng zuò huò xué xí yù dào kùn nan nǐ kě néng yòng shén me fāng fǎ qù jiě jué", "我会跟同事或同学商量商量，试着用以前没用过的方法去解决。", "wǒ huì gēn tóng shì huò tóng xué shāng liang shāng liang shì zhe yòng yǐ qián méi yòng guo de fāng fǎ qù jiě jué", "Tôi sẽ bàn với đồng nghiệp hoặc bạn học, thử giải quyết bằng cách trước giờ chưa dùng."],
+    ["哪种方法可以保护衣服不掉颜色？说说你知道的别的方法。", "nǎ zhǒng fāng fǎ kě yǐ bǎo hù yī fu bù diào yán sè shuō shuo nǐ zhī dào de bié de fāng fǎ", "在水里加勺盐再洗。另外，用冷水洗、不在太阳下晒，也可以保护衣服的颜色。", "zài shuǐ li jiā sháo yán zài xǐ lìng wài yòng lěng shuǐ xǐ bù zài tài yáng xià shài yě kě yǐ bǎo hù yī fu de yán sè", "Cho một thìa muối vào nước rồi giặt. Ngoài ra, giặt nước lạnh, không phơi dưới nắng gắt cũng giữ được màu quần áo."],
+    ["举例说明你从生活中还学到了哪些课本上学不到的知识。", "jǔ lì shuō míng nǐ cóng shēng huó zhōng hái xué dào le nǎ xiē kè běn shang xué bu dào de zhī shi", "比如，我从妈妈那儿学会了做饭，还知道了怎么选新鲜的水果。", "bǐ rú wǒ cóng mā ma nàr _ xué huì le zuò fàn hái zhī dào le zěn me xuǎn xīn xiān de shuǐ guǒ", "Ví dụ, tôi học nấu ăn từ mẹ, còn biết cách chọn hoa quả tươi."],
+    ["高老师认为王教授上课成功有哪些方面的原因？", "Gāo lǎo shī rèn wéi Wáng jiào shòu shàng kè chéng gōng yǒu nǎ xiē fāng miàn de yuán yīn", "他对学生特别了解，而且总是能用最简单的方法把复杂的问题解释清楚，让每个学生都能听懂。", "tā duì xué sheng tè bié liǎo jiě ér qiě zǒng shì néng yòng zuì jiǎn dān de fāng fǎ bǎ fù zá de wèn tí jiě shì qīng chu ràng měi ge xué sheng dōu néng tīng dǒng", "Thầy rất hiểu học trò, lại luôn giải thích rõ vấn đề phức tạp bằng cách đơn giản nhất, để em nào cũng hiểu."],
+    ["从“世界上没有完全相同的叶子”这句话，你可以学到什么？", "cóng shì jiè shang méi yǒu wán quán xiāng tóng de yè zi zhè jù huà nǐ kě yǐ xué dào shén me", "每个人都不一样，所以做事要根据不同的特点选择不同的方法。", "měi ge rén dōu bù yī yàng suǒ yǐ zuò shì yào gēn jù bù tóng de tè diǎn xuǎn zé bù tóng de fāng fǎ", "Mỗi người mỗi khác, nên làm việc phải tuỳ đặc điểm mà chọn cách khác nhau."],
+    ["课文中提到了几种说话方式？你喜欢哪一种？为什么？", "kè wén zhōng tí dào le jǐ zhǒng shuō huà fāng shì nǐ xǐ huan nǎ yī zhǒng wèi shén me", "提到了两种。我喜欢第二种，因为这样不容易引起误会，让人觉得更友好。", "tí dào le liǎng zhǒng wǒ xǐ huan dì èr zhǒng yīn wèi zhè yàng bù róng yì yǐn qǐ wù huì ràng rén jué de gèng yǒu hǎo", "Nhắc đến hai cách. Tôi thích cách thứ hai, vì như vậy khó gây hiểu lầm, khiến người ta thấy thân thiện hơn."],
+    ["根据课文，你可以知道人们的说话方式可能和什么有关系？", "gēn jù kè wén nǐ kě yǐ zhī dào rén men de shuō huà fāng shì kě néng hé shén me yǒu guān xi", "和一个人的性格有关系。", "hé yī ge rén de xìng gé yǒu guān xi", "Liên quan đến tính cách của mỗi người."],
+    ["你认为你的学习方法是“事半功倍”还是“事倍功半”？", "nǐ rèn wéi nǐ de xué xí fāng fǎ shì shì bàn gōng bèi hái shi shì bèi gōng bàn", "我觉得是“事半功倍”，因为我能用较少的时间取得比较好的效果。", "wǒ jué de shì shì bàn gōng bèi yīn wèi wǒ néng yòng jiào shǎo de shí jiān qǔ dé bǐ jiào hǎo de xiào guǒ", "Tôi thấy là \"công ít lợi nhiều\", vì tôi dùng ít thời gian mà đạt kết quả khá tốt."],
+    ["对于别人的意见，什么态度是正确的？", "duì yú bié rén de yì jiàn shén me tài du shì zhèng què de", "应该在听取别人意见的同时，仔细考虑一下，再根据不同的情况选择不同的方法。", "yīng gāi zài tīng qǔ bié rén yì jiàn de tóng shí zǐ xì kǎo lǜ yī xià zài gēn jù bù tóng de qíng kuàng xuǎn zé bù tóng de fāng fǎ", "Nên vừa nghe ý kiến người khác vừa suy nghĩ kỹ, rồi tuỳ tình hình mà chọn cách khác nhau."]
+   ]
+  },
+  {
+   "loai": "ke-lai",
+   "tieuDe": "Kể lại bài khoá (đóng vai nhân vật)",
+   "cau": [
+    ["其实，规定和经验不完全是正确的。……", "qí shí guī dìng hé jīng yàn bù wán quán shì zhèng què de _", "Bài khoá 1 · vai giám đốc Vương"],
+    ["知识不是只在课本上，还在生活中。……", "zhī shi bù shì zhǐ zài kè běn shang hái zài shēng huó zhōng _", "Bài khoá 2 · vai cô Cao"],
+    ["世界上没有完全相同的两片叶子，学生也是这样。……", "shì jiè shang méi yǒu wán quán xiāng tóng de liǎng piàn yè zi xué sheng yě shì zhè yàng _", "Bài khoá 3 · vai giáo sư Vương"]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": ["引起", "也许", "仔细", "作用", "可惜"],
+     "cau": [
+      ["她表示要放弃这个去国外留学的机会，同学们都觉得很___。", "tā biǎo shì yào fàng qì zhè ge qù guó wài liú xué de jī huì tóng xué men dōu jué de hěn _", "可惜", "Cô ấy nói sẽ bỏ cơ hội du học nước ngoài này, các bạn đều thấy rất tiếc."],
+      ["如果你觉得心烦，可以吃点儿蛋糕或者巧克力，这些甜的东西___会给你带来好心情。", "rú guǒ nǐ jué de xīn fán kě yǐ chī diǎnr _ dàn gāo huò zhě qiǎo kè lì zhè xiē tián de dōng xi _ huì gěi nǐ dài lái hǎo xīn qíng", "也许", "Nếu thấy bực bội, bạn có thể ăn chút bánh ngọt hay sô-cô-la, mấy thứ ngọt này có lẽ sẽ cho bạn tâm trạng tốt."],
+      ["现在网上银行的___越来越大。有了它，网上购物就方便多了，还可以在网上交水费、电费等。", "xiàn zài wǎng shang yín háng de _ yuè lái yuè dà yǒu le tā wǎng shang gòu wù jiù fāng biàn duō le hái kě yǐ zài wǎng shang jiāo shuǐ fèi diàn fèi děng", "作用", "Giờ ngân hàng trực tuyến ngày càng có tác dụng lớn. Có nó, mua sắm trên mạng tiện hơn nhiều, còn đóng được tiền nước, tiền điện… trên mạng."],
+      ["你现在做出的每一个决定都有可能影响到你的将来。所以，做决定之前最好___考虑一下。", "nǐ xiàn zài zuò chū de měi yī ge jué dìng dōu yǒu kě néng yǐng xiǎng dào nǐ de jiāng lái suǒ yǐ zuò jué dìng zhī qián zuì hǎo _ kǎo lǜ yī xià", "仔细", "Mỗi quyết định bạn đưa ra bây giờ đều có thể ảnh hưởng tới tương lai. Vì thế trước khi quyết định tốt nhất nên suy nghĩ kỹ."],
+      ["事情的原因和结果往往是互相联系的。一定的原因会___一定的结果，有时候一件事情的结果可能又是另外一件事情的原因。", "shì qing de yuán yīn hé jié guǒ wǎng wǎng shì hù xiāng lián xì de yī dìng de yuán yīn huì _ yī dìng de jié guǒ yǒu shí hou yī jiàn shì qing de jié guǒ kě néng yòu shì lìng wài yī jiàn shì qing de yuán yīn", "引起", "Nguyên nhân và kết quả của sự việc thường liên hệ với nhau. Nguyên nhân nhất định sẽ dẫn đến kết quả nhất định, có khi kết quả của việc này lại là nguyên nhân của việc khác."]
+     ]
+    },
+    {
+     "tu": ["详细", "解释", "商量", "力气", "直接"],
+     "cau": [
+      ["A：咱们在这儿休息一会儿吧，我没___爬了。B：一看就知道你不经常锻炼。", "zán men zài zhèr _ xiū xi yī huìr _ ba wǒ méi _ pá le yī kàn jiù zhī dào nǐ bù jīng cháng duàn liàn", "力气", "A: Mình nghỉ ở đây một lát đi, tôi hết sức leo rồi. B: Nhìn là biết bạn không hay tập thể dục."],
+      ["A：刚才手机没电了，听说你打电话找我了，有什么事吗？B：大家在教室___晚会节目的事情呢，就差你了。", "gāng cái shǒu jī méi diàn le tīng shuō nǐ dǎ diàn huà zhǎo wǒ le yǒu shén me shì ma dà jiā zài jiào shì _ wǎn huì jié mù de shì qing ne jiù chà nǐ le", "商量", "A: Lúc nãy điện thoại hết pin, nghe nói bạn gọi tìm tôi, có chuyện gì thế? B: Mọi người đang bàn tiết mục văn nghệ trong lớp, chỉ thiếu mỗi bạn."],
+      ["A：经理，新的计划发您信箱了，您看了吗？B：内容太简单，不够___，明天我们得再开会商量商量。", "jīng lǐ xīn de jì huà fā nín xìn xiāng le nín kàn le ma nèi róng tài jiǎn dān bù gòu _ míng tiān wǒ men děi zài kāi huì shāng liang shāng liang", "详细", "A: Giám đốc, kế hoạch mới đã gửi vào hộp thư của anh, anh xem chưa? B: Nội dung đơn giản quá, chưa đủ chi tiết, mai chúng ta phải họp bàn lại."],
+      ["A：你有没有李律师的电话号码？我想问他几个法律方面的问题。B：有，我发到你手机上，你___跟他联系就行。", "nǐ yǒu méi yǒu Lǐ lǜ shī de diàn huà hào mǎ wǒ xiǎng wèn tā jǐ ge fǎ lǜ fāng miàn de wèn tí yǒu wǒ fā dào nǐ shǒu jī shang nǐ _ gēn tā lián xì jiù xíng", "直接", "A: Bạn có số điện thoại luật sư Lý không? Tôi muốn hỏi ông ấy vài vấn đề pháp luật. B: Có, tôi gửi vào điện thoại bạn, bạn liên hệ thẳng với ông ấy là được."],
+      ["A：怎么样？事情解决了吧？B：对，我向那位顾客___了这次不能及时送货的原因，她表示可以理解。", "zěn me yàng shì qing jiě jué le ba duì wǒ xiàng nà wèi gù kè _ le zhè cì bù néng jí shí sòng huò de yuán yīn tā biǎo shì kě yǐ lǐ jiě", "解释", "A: Sao rồi? Chuyện giải quyết xong chứ? B: Rồi, tôi đã giải thích với vị khách đó lý do lần này không giao hàng kịp, cô ấy nói có thể thông cảm."]
+     ]
+    }
+   ]
+  }
+ ],
+ "moRong": {
+  "chu": "用",
+  "tu": [["信用卡", "xìn yòng kǎ"], ["作用", "zuò yòng"], ["使用", "shǐ yòng"]],
+  "viDu": [
+   ["有些年轻人申请了信用卡，但在购物时却没有考虑自己的经济能力，最后不能按时还银行的钱。", "yǒu xiē nián qīng rén shēn qǐng le xìn yòng kǎ dàn zài gòu wù shí què méi yǒu kǎo lǜ zì jǐ de jīng jì néng lì zuì hòu bù néng àn shí huán yín háng de qián", "Có những người trẻ làm thẻ tín dụng, nhưng khi mua sắm lại không tính đến khả năng tài chính của mình, cuối cùng không trả tiền ngân hàng đúng hạn được."],
+   ["有些故事不仅能给人带来快乐，还有教育的作用，能使人们重新认识到一些问题。", "yǒu xiē gù shi bù jǐn néng gěi rén dài lái kuài lè hái yǒu jiào yù de zuò yòng néng shǐ rén men chóng xīn rèn shi dào yī xiē wèn tí", "Có những câu chuyện không chỉ mang lại niềm vui mà còn có tác dụng giáo dục, giúp người ta nhận thức lại một số vấn đề."],
+   ["医生提醒人们，在使用感冒药之前，一定要仔细阅读说明书。", "yī shēng tí xǐng rén men zài shǐ yòng gǎn mào yào zhī qián yī dìng yào zǐ xì yuè dú shuō míng shū", "Bác sĩ nhắc mọi người, trước khi dùng thuốc cảm nhất định phải đọc kỹ hướng dẫn sử dụng."]
+  ],
+  "baiTap": {
+   "tu": ["信用卡", "作用", "使用"],
+   "cau": [
+    ["很多葡萄酒的瓶子都是深色的，这是因为太阳光会让酒的味道发生改变，而深色酒瓶能起到保护___。", "hěn duō pú tao jiǔ de píng zi dōu shì shēn sè de zhè shì yīn wèi tài yáng guāng huì ràng jiǔ de wèi dào fā shēng gǎi biàn ér shēn sè jiǔ píng néng qǐ dào bǎo hù _", "作用", "Nhiều chai rượu vang có màu sẫm, vì ánh nắng sẽ làm thay đổi mùi vị rượu, còn chai màu sẫm có tác dụng bảo vệ."],
+    ["A：我的钱包怎么不见了？钱和___都在里面呢。B：你先别着急，仔细回忆一下，你最后在哪儿用过它？", "wǒ de qián bāo zěn me bù jiàn le qián hé _ dōu zài lǐ miàn ne nǐ xiān bié zháo jí zǐ xì huí yì yī xià nǐ zuì hòu zài nǎr _ yòng guo tā", "信用卡", "A: Sao ví của tôi biến mất rồi? Tiền và thẻ tín dụng đều ở trong đó. B: Bạn đừng cuống, nhớ kỹ lại xem lần cuối dùng nó ở đâu?"],
+    ["新闻往往___数字来说明问题，所以这些数字必须是准确的，只有这样，才能证明新闻的“真”，才是对读者负责。", "xīn wén wǎng wǎng _ shù zì lái shuō míng wèn tí suǒ yǐ zhè xiē shù zì bì xū shì zhǔn què de zhǐ yǒu zhè yàng cái néng zhèng míng xīn wén de zhēn cái shì duì dú zhě fù zé", "使用", "Tin tức thường dùng con số để nói rõ vấn đề, nên những con số đó phải chính xác, chỉ như vậy mới chứng minh được tính \"thật\" của tin tức, mới là có trách nhiệm với người đọc."]
+   ]
+  }
+ },
+ "vanDung": {
+  "tieuDe": "Hỏi nhau về cách nói chuyện, giới thiệu cách làm \"công ít lợi nhiều\" của bạn",
+  "viDu": [
+   ["", "你认为自己会说话吗？能把话说好吗？", "nǐ rèn wéi zì jǐ huì shuō huà ma néng bǎ huà shuō hǎo ma", "Bạn có cho rằng mình khéo nói không? Nói có hay không?"],
+   ["", "要是让你在一个很大的晚会上讲话，你会紧张吗？为什么？", "yào shi ràng nǐ zài yī ge hěn dà de wǎn huì shang jiǎng huà nǐ huì jǐn zhāng ma wèi shén me", "Nếu bạn phải phát biểu ở một buổi tiệc rất lớn, bạn có hồi hộp không? Vì sao?"],
+   ["", "面对别人的缺点，你会怎么帮他指出？", "miàn duì bié rén de quē diǎn nǐ huì zěn me bāng tā zhǐ chū", "Trước khuyết điểm của người khác, bạn sẽ chỉ ra giúp họ thế nào?"],
+   ["", "如果你不同意别人的意见，你会怎么办？", "rú guǒ nǐ bù tóng yì bié rén de yì jiàn nǐ huì zěn me bàn", "Nếu bạn không đồng ý ý kiến người khác, bạn sẽ làm gì?"],
+   ["", "你用过哪些事半功倍的好方法？", "nǐ yòng guo nǎ xiē shì bàn gōng bèi de hǎo fāng fǎ", "Bạn từng dùng những cách hay nào \"công ít lợi nhiều\"?"]
+  ],
+  "cauTruc": [
+   ["规定和经验是死的", "guī dìng hé jīng yàn shì sǐ de", "quy định và kinh nghiệm là cứng nhắc"],
+   ["用心去总结", "yòng xīn qù zǒng jié", "dùng tâm để đúc kết"],
+   ["用最简单的方法", "yòng zuì jiǎn dān de fāng fǎ", "dùng cách đơn giản nhất"],
+   ["根据不同的特点", "gēn jù bù tóng de tè diǎn", "tuỳ theo đặc điểm khác nhau"],
+   ["比较准确地判断", "bǐ jiào zhǔn què de pàn duàn", "phán đoán khá chính xác"],
+   ["引起别人的误会", "yǐn qǐ bié rén de wù huì", "gây hiểu lầm cho người khác"],
+   ["用较少的力气", "yòng jiào shǎo de lì qi", "dùng ít sức hơn"],
+   ["达到最好的效果", "dá dào zuì hǎo de xiào guǒ", "đạt hiệu quả tốt nhất"]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": ["孔子“因材施教”", "Khổng Tử dạy học theo năng lực từng người"],
+  "noiDung": "Khổng Tử (551–479 trước Công nguyên) là nhà giáo dục và nhà tư tưởng nổi tiếng thời cổ đại Trung Quốc. Tư tưởng và phương pháp dạy học của ông ảnh hưởng sâu xa đến nền giáo dục Trung Quốc, \"因材施教\" (âm Hán Việt: nhân tài thi giáo, tức dạy theo năng lực, tính cách của từng người) là một trong số đó. Khổng Tử có hai học trò, một người tên Tử Lộ, một người tên Nhiễm Hữu. Hai người lần lượt hỏi thầy cùng một câu: \"Nghe được một ý kiến đúng, có nên làm ngay không?\", nhưng Khổng Tử trả lời mỗi người một khác. Tử Lộ làm việc thường suy nghĩ chưa kỹ, nên Khổng Tử bảo anh bàn với cha và anh trai trước đã; Nhiễm Hữu làm việc hay do dự, nên Khổng Tử khuyến khích anh làm ngay. Câu chuyện cho thấy thầy giáo nên dựa vào đặc điểm và năng lực của học trò mà chọn cách dạy khác nhau, như vậy mới giúp học trò phát huy sở trường, bù đắp chỗ còn thiếu.",
+  "cau": [["孔子", "Kǒng zǐ"], ["因材施教", "yīn cái shī jiào"]]
+ }
+}

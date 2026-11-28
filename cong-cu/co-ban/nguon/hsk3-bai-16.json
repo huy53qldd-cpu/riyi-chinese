@@ -1,0 +1,325 @@
+{
+ "_ghiChu": "Khung theo 新HSK教程3 bài 16 (trang sách 144–153): tên bài, từ mới, tên riêng, điểm ngữ pháp; chữ dễ nhầm, chữ đa âm, cụm từ theo sách bài tập. Bài khoá, ví dụ, bài tập, giải thích do Claude soạn.",
+ "bai": 16,
+ "ten": ["我听说有的熊猫出国了", "wǒ tīng shuō yǒu de xióng māo chū guó le", "Tôi nghe nói có những con gấu trúc đã ra nước ngoài"],
+ "hoiThoai": [
+  {
+   "boiCanh": ["星期六上午，王一雪带刘小雪去一家小动物店看小猫。", "xīng qī liù shàng wǔ Wáng Yī xuě dài Liú Xiǎo xuě qù yī jiā xiǎo dòng wù diàn kàn xiǎo māo", "Sáng thứ bảy, Vương Nhất Tuyết dẫn Lưu Tiểu Tuyết đến một cửa hàng thú nhỏ xem mèo con."],
+   "cauHoi": [
+    ["小猫刚来店里的时候是什么样的？", "xiǎo māo gāng lái diàn li de shí hou shì shén me yàng de", [["特别脏", "tè bié zāng"], ["特别白", "tè bié bái"], ["特别大", "tè bié dà"]], "A"],
+    ["王一雪为什么不让小雪养小猫？", "Wáng Yī xuě wèi shén me bù ràng Xiǎo xuě yǎng xiǎo māo", [["小猫太贵了", "xiǎo māo tài guì le"], ["小雪没有时间照顾它", "Xiǎo xuě méi yǒu shí jiān zhào gù tā"], ["小猫不认得小雪", "xiǎo māo bù rèn de Xiǎo xuě"]], "B"]
+   ],
+   "cau": [
+    ["刘小雪", "妈妈，您看，那只白色的小猫真可爱！", "mā ma nín kàn nà zhī bái sè de xiǎo māo zhēn kě ài", "Mẹ ơi, mẹ xem kìa, con mèo con màu trắng kia đáng yêu quá!"],
+    ["服务员", "它是两个月前来我们店的，现在大家都很喜欢它。", "tā shì liǎng ge yuè qián lái wǒ men diàn de xiàn zài dà jiā dōu hěn xǐ huan tā", "Nó đến cửa hàng chị từ hai tháng trước, giờ ai cũng quý nó."],
+    ["刘小雪", "它刚来的时候也这么白吗？", "tā gāng lái de shí hou yě zhè me bái ma", "Lúc mới đến nó cũng trắng thế này ạ?"],
+    ["服务员", "不是。刚来的时候它特别脏，脸上、脚上都是黑的，我们给它洗了好几次。", "bù shì gāng lái de shí hou tā tè bié zāng liǎn shang jiǎo shang dōu shì hēi de wǒ men gěi tā xǐ le hǎo jǐ cì", "Không đâu. Lúc mới đến nó bẩn lắm, mặt mũi chân cẳng đen nhẻm, bọn chị phải tắm cho nó mấy lần."],
+    ["王一雪", "你们把它照顾得真好，现在它干干净净的。", "nǐ men bǎ tā zhào gù de zhēn hǎo xiàn zài tā gān gān jìng jìng de", "Các em chăm nó khéo thật, giờ nó sạch sẽ tinh tươm."],
+    ["服务员", "是啊。它每天一会儿在椅子上睡觉，一会儿跑到我们脚边玩，大家都叫它“小可爱”。", "shì a tā měi tiān yī huìr _ zài yǐ zi shang shuì jiào yī huìr _ pǎo dào wǒ men jiǎo biān wán dà jiā dōu jiào tā xiǎo kě ài", "Vâng ạ. Ngày nào nó cũng lúc thì nằm ngủ trên ghế, lúc thì chạy lại chân bọn em chơi, mọi người đều gọi nó là \"bé cưng\"."],
+    ["刘小雪", "它认得你吗？", "tā rèn de nǐ ma", "Nó có nhận ra chị không ạ?"],
+    ["服务员", "认得。我每天早上一开门，它好像知道是我来了，马上就跑过来。", "rèn de wǒ měi tiān zǎo shang yī kāi mén tā hǎo xiàng zhī dào shì wǒ lái le mǎ shàng jiù pǎo guò lái", "Có chứ. Sáng nào chị vừa mở cửa, nó cứ như biết là chị đến, chạy ra ngay."],
+    ["刘小雪", "妈妈，我们也养一只小猫吧，我会好好照顾它的。", "mā ma wǒ men yě yǎng yī zhī xiǎo māo ba wǒ huì hǎo hǎo zhào gù tā de", "Mẹ ơi, nhà mình cũng nuôi một con mèo con đi, con sẽ chăm nó cẩn thận."],
+    ["王一雪", "你每天要上学，周末还要上课，哪儿有时间照顾它？", "nǐ měi tiān yào shàng xué zhōu mò hái yào shàng kè nǎr _ yǒu shí jiān zhào gù tā", "Ngày nào con cũng phải đi học, cuối tuần còn đi học thêm, lấy đâu ra thời gian chăm nó?"],
+    ["刘小雪", "好吧。那我们周末去看别的动物，可以吗？", "hǎo ba nà wǒ men zhōu mò qù kàn bié de dòng wù kě yǐ ma", "Thôi được ạ. Vậy cuối tuần mình đi xem các con vật khác, được không mẹ?"],
+    ["王一雪", "可以。这个周末我带你和弟弟去动物园，那里的动物可多了。", "kě yǐ zhè ge zhōu mò wǒ dài nǐ hé dì di qù dòng wù yuán nà lǐ de dòng wù kě duō le", "Được. Cuối tuần này mẹ dẫn con với em đi vườn thú, ở đó nhiều con vật lắm."]
+   ],
+   "tuMoi": [
+    ["可爱", "kě ài", "tính từ", "đáng yêu, dễ thương"],
+    ["脏", "zāng", "tính từ", "bẩn"],
+    ["脚", "jiǎo", "danh từ", "chân, bàn chân"],
+    ["照顾", "zhào gù", "động từ", "chăm sóc, trông nom"],
+    ["一会儿", "yī huìr _", "phó từ", "(一会儿……，一会儿……) lúc thì … lúc thì …"],
+    ["认得", "rèn de", "động từ", "nhận ra, biết (người, vật đã gặp)"],
+    ["好像", "hǎo xiàng", "động từ", "hình như, dường như, giống như"],
+    ["周末", "zhōu mò", "danh từ", "cuối tuần"],
+    ["动物", "dòng wù", "danh từ", "động vật, con vật"],
+    ["动物园", "dòng wù yuán", "danh từ", "vườn thú, sở thú"]
+   ],
+   "tenRieng": [
+    ["王一雪", "Wáng Yī xuě", "Vương Nhất Tuyết (mẹ của Tiểu Tuyết và Tiểu Minh)"],
+    ["刘小雪", "Liú Xiǎo xuě", "Lưu Tiểu Tuyết (con gái của Vương Nhất Tuyết)"]
+   ]
+  },
+  {
+   "boiCanh": ["星期天，王一雪带孩子们去北京动物园，他们边走边聊。", "xīng qī tiān Wáng Yī xuě dài hái zi men qù Běi jīng Dòng wù yuán tā men biān zǒu biān liáo", "Chủ nhật, Vương Nhất Tuyết dẫn các con đi Vườn thú Bắc Kinh, mấy mẹ con vừa đi vừa trò chuyện."],
+   "cauHoi": [
+    ["大熊猫跟猫有关系吗？", "dà xióng māo gēn māo yǒu guān xi ma", [["有很大的关系", "yǒu hěn dà de guān xi"], ["没什么关系", "méi shén me guān xi"], ["大熊猫是一种猫", "dà xióng māo shì yī zhǒng māo"]], "B"],
+    ["野生大熊猫生活在哪儿？", "yě shēng dà xióng māo shēng huó zài nǎr _", [["中国的一些大山里", "Zhōng guó de yī xiē dà shān li"], ["外国的动物园里", "wài guó de dòng wù yuán li"], ["全世界很多地方", "quán shì jiè hěn duō dì fang"]], "A"]
+   ],
+   "cau": [
+    ["刘小明", "妈妈，我们先去看大熊猫吧！我最喜欢大熊猫了。", "mā ma wǒ men xiān qù kàn dà xióng māo ba wǒ zuì xǐ huan dà xióng māo le", "Mẹ ơi, mình đi xem gấu trúc trước đi! Con thích gấu trúc nhất."],
+    ["王一雪", "好，就在前边。你们知道吗？大熊猫是中国的国宝。", "hǎo jiù zài qián bian nǐ men zhī dào ma dà xióng māo shì Zhōng guó de guó bǎo", "Ừ, ở ngay phía trước. Các con có biết không? Gấu trúc là quốc bảo của Trung Quốc đấy."],
+    ["刘小明", "知道！可是我觉得“熊猫”这个名字很奇怪，它是熊还是猫呢？", "zhī dào kě shì wǒ jué de xióng māo zhè ge míng zi hěn qí guài tā shì xióng hái shi māo ne", "Con biết! Nhưng con thấy cái tên \"熊猫\" (gấu mèo) lạ lắm, nó là gấu hay là mèo ạ?"],
+    ["王一雪", "其实它跟猫没什么关系，它是一种熊。", "qí shí tā gēn māo méi shén me guān xi tā shì yī zhǒng xióng", "Thật ra nó chẳng liên quan gì đến mèo cả, nó là một loài gấu."],
+    ["刘小雪", "我在书上看过，大熊猫最爱吃竹子。", "wǒ zài shū shang kàn guo dà xióng māo zuì ài chī zhú zi", "Con đọc trong sách rồi, gấu trúc thích ăn tre nhất."],
+    ["刘小明", "它们只吃竹子吗？肉也不吃？", "tā men zhǐ chī zhú zi ma ròu yě bù chī", "Chúng chỉ ăn tre thôi ạ? Thịt cũng không ăn à?"],
+    ["王一雪", "也会吃一点儿别的东西，不过吃得最多的还是竹子。", "yě huì chī yī diǎnr _ bié de dōng xi bù guò chī de zuì duō de hái shi zhú zi", "Chúng cũng ăn một ít thứ khác, nhưng ăn nhiều nhất vẫn là tre."],
+    ["刘小雪", "妈妈，全世界哪些地方有野生大熊猫？", "mā ma quán shì jiè nǎ xiē dì fang yǒu yě shēng dà xióng māo", "Mẹ ơi, trên khắp thế giới những nơi nào có gấu trúc hoang dã ạ?"],
+    ["王一雪", "野生大熊猫只生活在中国的一些大山里。", "yě shēng dà xióng māo zhǐ shēng huó zài Zhōng guó de yī xiē dà shān li", "Gấu trúc hoang dã chỉ sống trong một số vùng núi lớn ở Trung Quốc thôi."],
+    ["刘小明", "那外国的动物园里有大熊猫吗？", "nà wài guó de dòng wù yuán li yǒu dà xióng māo ma", "Thế vườn thú ở nước ngoài có gấu trúc không ạ?"],
+    ["王一雪", "有。我听说有的大熊猫出国了，住在外国的动物园里。关于大熊猫的事情还有很多，回家我找本书给你们看。", "yǒu wǒ tīng shuō yǒu de dà xióng māo chū guó le zhù zài wài guó de dòng wù yuán li guān yú dà xióng māo de shì qing hái yǒu hěn duō huí jiā wǒ zhǎo běn shū gěi nǐ men kàn", "Có. Mẹ nghe nói có những con gấu trúc đã ra nước ngoài, sống ở vườn thú bên đó. Chuyện về gấu trúc còn nhiều lắm, về nhà mẹ tìm sách cho các con đọc."],
+    ["刘小雪", "弟弟，你的问题可真多啊！", "dì di nǐ de wèn tí kě zhēn duō a", "Em ơi, em hỏi nhiều thật đấy!"]
+   ],
+   "tuMoi": [
+    ["大熊猫", "dà xióng māo", "danh từ", "gấu trúc lớn, gấu trúc"],
+    ["国宝", "guó bǎo", "danh từ", "quốc bảo, báu vật quốc gia"],
+    ["奇怪", "qí guài", "tính từ", "lạ, kỳ lạ"],
+    ["其实", "qí shí", "phó từ", "thật ra, kỳ thực"],
+    ["竹子", "zhú zi", "danh từ", "cây tre, cây trúc"],
+    ["全", "quán", "tính từ", "toàn, cả, khắp (全世界: khắp thế giới)"],
+    ["野生", "yě shēng", "tính từ", "hoang dã, mọc / sống tự nhiên"],
+    ["关于", "guān yú", "giới từ", "về, liên quan đến"]
+   ],
+   "tenRieng": [
+    ["刘小明", "Liú Xiǎo míng", "Lưu Tiểu Minh (em trai của Tiểu Tuyết)"],
+    ["北京动物园", "Běi jīng Dòng wù yuán", "Vườn thú Bắc Kinh"]
+   ]
+  },
+  {
+   "boiCanh": ["到了熊猫馆，孩子们一下子跑到了最前面。", "dào le xióng māo guǎn hái zi men yī xià zi pǎo dào le zuì qián miàn", "Đến khu gấu trúc, bọn trẻ lập tức chạy lên tận phía trước."],
+   "cauHoi": [
+    ["大熊猫为什么每天要花很长时间吃东西？", "dà xióng māo wèi shén me měi tiān yào huā hěn cháng shí jiān chī dōng xi", [["竹子特别好吃", "zhú zi tè bié hǎo chī"], ["吃竹子不容易吃饱", "chī zhú zi bù róng yì chī bǎo"], ["它们不喜欢睡觉", "tā men bù xǐ huan shuì jiào"]], "B"],
+    ["身边那只大熊猫可能在做什么？", "shēn biān nà zhī dà xióng māo kě néng zài zuò shén me", [["吃竹子", "chī zhú zi"], ["照照片", "zhào zhào piàn"], ["睡觉", "shuì jiào"]], "C"]
+   ],
+   "cau": [
+    ["刘小雪", "快看！那只大熊猫一会儿坐着吃竹子，一会儿在地上走来走去，真可爱！", "kuài kàn nà zhī dà xióng māo yī huìr _ zuò zhe chī zhú zi yī huìr _ zài dì shang zǒu lái zǒu qù zhēn kě ài", "Nhìn kìa! Con gấu trúc kia lúc thì ngồi ăn tre, lúc thì đi tới đi lui dưới đất, đáng yêu quá!"],
+    ["刘小明", "它都吃了半天了，怎么还在吃？还没吃饱吗？", "tā dōu chī le bàn tiān le zěn me hái zài chī hái méi chī bǎo ma", "Nó ăn cả buổi rồi, sao vẫn còn ăn? Vẫn chưa no ạ?"],
+    ["王一雪", "一般来说，大熊猫每天要花很长时间吃东西，因为吃竹子不容易吃饱。", "yī bān lái shuō dà xióng māo měi tiān yào huā hěn cháng shí jiān chī dōng xi yīn wèi chī zhú zi bù róng yì chī bǎo", "Nói chung gấu trúc mỗi ngày phải dành rất nhiều thời gian để ăn, vì ăn tre khó no."],
+    ["刘小明", "你们看，它张着嘴，好像在对我们笑呢！", "nǐ men kàn tā zhāng zhe zuǐ hǎo xiàng zài duì wǒ men xiào ne", "Mọi người xem, nó đang há miệng, hình như đang cười với mình kìa!"],
+    ["刘小雪", "它身边那只怎么一动不动？是在睡觉吗？", "tā shēn biān nà zhī zěn me yī dòng bù dòng shì zài shuì jiào ma", "Con bên cạnh nó sao cứ nằm im thế? Đang ngủ ạ?"],
+    ["王一雪", "它的脸对着里面，我也看不清楚，可能睡着了吧。", "tā de liǎn duì zhe lǐ miàn wǒ yě kàn bù qīng chu kě néng shuì zháo le ba", "Mặt nó quay vào trong, mẹ cũng không nhìn rõ, chắc là ngủ rồi."],
+    ["刘小明", "吃了睡，睡了吃，大熊猫的生活真舒服！", "chī le shuì shuì le chī dà xióng māo de shēng huó zhēn shū fu", "Ăn xong ngủ, ngủ dậy ăn, cuộc sống của gấu trúc sướng thật!"],
+    ["刘小雪", "妈妈，您给我照张照片吧，后面要有这两只大熊猫。", "mā ma nín gěi wǒ zhào zhāng zhào piàn ba hòu miàn yào yǒu zhè liǎng zhī dà xióng māo", "Mẹ ơi, mẹ chụp cho con một tấm ảnh đi, phía sau phải có hai con gấu trúc này nhé."],
+    ["王一雪", "好，你往左边站一点儿，笑一笑。", "hǎo nǐ wǎng zuǒ bian zhàn yī diǎnr _ xiào yī xiào", "Được, con đứng lùi sang trái một chút, cười lên nào."],
+    ["刘小雪", "好了吗？让我看看。照得真好！", "hǎo le ma ràng wǒ kàn kan zhào de zhēn hǎo", "Xong chưa ạ? Cho con xem với. Chụp đẹp quá!"]
+   ],
+   "tuMoi": [
+    ["半天", "bàn tiān", "số lượng từ", "nửa ngày; một lúc lâu, cả buổi"],
+    ["饱", "bǎo", "tính từ", "no"],
+    ["张", "zhāng", "động từ", "mở, há (miệng)"],
+    ["嘴", "zuǐ", "danh từ", "miệng, mồm"],
+    ["身边", "shēn biān", "danh từ", "bên cạnh, bên mình"],
+    ["脸", "liǎn", "danh từ", "mặt, khuôn mặt"]
+   ]
+  },
+  {
+   "doanVan": true,
+   "dauDoan": [0, 3, 6],
+   "boiCanh": ["王一雪在日记里写下了今天去动物园的事。", "Wáng Yī xuě zài rì jì li xiě xià le jīn tiān qù dòng wù yuán de shì", "Vương Nhất Tuyết ghi lại chuyện đi vườn thú hôm nay vào nhật ký."],
+   "cauHoi": [
+    ["游客们最喜爱的动物是大熊猫。", "yóu kè men zuì xǐ ài de dòng wù shì dà xióng māo", [["对", "duì"], ["错", "cuò"]], "A"],
+    ["小雪比小明多照了几张照片？", "Xiǎo xuě bǐ Xiǎo míng duō zhào le jǐ zhāng zhào piàn", [["五张", "wǔ zhāng"], ["十张", "shí zhāng"], ["二十张", "èr shí zhāng"]], "B"],
+    ["他们为什么看大熊猫看得很清楚？", "tā men wèi shén me kàn dà xióng māo kàn de hěn qīng chu", [["熊猫馆里人很少", "xióng māo guǎn li rén hěn shǎo"], ["他们带了相机", "tā men dài le xiàng jī"], ["他们比别的游客早到", "tā men bǐ bié de yóu kè zǎo dào"]], "C"],
+    ["他们比平时晚回家多长时间？", "tā men bǐ píng shí wǎn huí jiā duō cháng shí jiān", [["一个多小时", "yī ge duō xiǎo shí"], ["半个小时", "bàn ge xiǎo shí"], ["两个多小时", "liǎng ge duō xiǎo shí"]], "A"]
+   ],
+   "cau": [
+    ["", "今天是星期天，我带小雪和小明去了北京动物园。", "jīn tiān shì xīng qī tiān wǒ dài Xiǎo xuě hé Xiǎo míng qù le Běi jīng Dòng wù yuán", "Hôm nay chủ nhật, tôi dẫn Tiểu Tuyết và Tiểu Minh đi Vườn thú Bắc Kinh."],
+    ["", "北京动物园很大，里面有很多种动物，不但孩子喜欢来，大人也喜欢来。", "Běi jīng Dòng wù yuán hěn dà lǐ miàn yǒu hěn duō zhǒng dòng wù bù dàn hái zi xǐ huan lái dà ren yě xǐ huan lái", "Vườn thú Bắc Kinh rất rộng, trong đó có rất nhiều loài vật, không chỉ trẻ con thích đến mà người lớn cũng thích."],
+    ["", "不过，游客们最喜爱的动物还是大熊猫，熊猫馆前面的人总是最多。", "bù guò yóu kè men zuì xǐ ài de dòng wù hái shi dà xióng māo xióng māo guǎn qián miàn de rén zǒng shì zuì duō", "Nhưng con vật du khách yêu thích nhất vẫn là gấu trúc, trước khu gấu trúc lúc nào cũng đông người nhất."],
+    ["", "我们比别的游客早到了半个小时，所以看得很清楚。", "wǒ men bǐ bié de yóu kè zǎo dào le bàn ge xiǎo shí suǒ yǐ kàn de hěn qīng chu", "Chúng tôi đến sớm hơn các du khách khác nửa tiếng nên xem được rất rõ."],
+    ["", "小雪照了二十多张照片，比小明多照了十张。", "Xiǎo xuě zhào le èr shí duō zhāng zhào piàn bǐ Xiǎo míng duō zhào le shí zhāng", "Tiểu Tuyết chụp hơn hai mươi tấm ảnh, nhiều hơn Tiểu Minh mười tấm."],
+    ["", "小明问了我很多关于大熊猫的问题，有的我也回答不了。", "Xiǎo míng wèn le wǒ hěn duō guān yú dà xióng māo de wèn tí yǒu de wǒ yě huí dá bù liǎo", "Tiểu Minh hỏi tôi rất nhiều câu về gấu trúc, có câu chính tôi cũng không trả lời được."],
+    ["", "孩子们玩得太高兴了，我们五点才离开动物园，比平时晚回家一个多小时。", "hái zi men wán de tài gāo xìng le wǒ men wǔ diǎn cái lí kāi dòng wù yuán bǐ píng shí wǎn huí jiā yī ge duō xiǎo shí", "Bọn trẻ chơi vui quá, năm giờ chúng tôi mới rời vườn thú, về nhà muộn hơn mọi khi hơn một tiếng."],
+    ["", "回家的路上，两个孩子说，下次还要来看大熊猫。", "huí jiā de lù shang liǎng ge hái zi shuō xià cì hái yào lái kàn dà xióng māo", "Trên đường về, hai đứa nói lần sau còn muốn đến xem gấu trúc nữa."]
+   ],
+   "tuMoi": [
+    ["大人", "dà ren", "danh từ", "người lớn"],
+    ["喜爱", "xǐ ài", "động từ", "yêu thích, quý mến"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["并列复句“一会儿……，一会儿……”", "Câu ghép song song 一会儿……，一会儿……: lúc thì … lúc thì …"],
+   "mau": "(Chủ ngữ) + 一会儿 + A，一会儿 + B",
+   "giaiThich": "Dùng để tả nhiều hành động thay nhau xảy ra trong thời gian ngắn, hoặc hai trạng thái trái ngược thay đổi liên tục, giống \"lúc thì … lúc thì …\", \"chốc thì … chốc lại …\" trong tiếng Việt. Sau 一会儿 có thể là động từ (一会儿跑，一会儿跳) hoặc tính từ (一会儿冷，一会儿热). Chủ ngữ đặt trước 一会儿 thứ nhất.",
+   "viDu": [
+    ["那只大熊猫一会儿坐着吃竹子，一会儿在地上走来走去。", "nà zhī dà xióng māo yī huìr _ zuò zhe chī zhú zi yī huìr _ zài dì shang zǒu lái zǒu qù", "Con gấu trúc kia lúc thì ngồi ăn tre, lúc thì đi tới đi lui dưới đất."],
+    ["这几天天气一会儿冷，一会儿热，大家要注意身体。", "zhè jǐ tiān tiān qì yī huìr _ lěng yī huìr _ rè dà jiā yào zhù yì shēn tǐ", "Mấy hôm nay trời lúc lạnh lúc nóng, mọi người phải giữ gìn sức khoẻ."],
+    ["他一会儿看手机，一会儿看门口，好像在等人。", "tā yī huìr _ kàn shǒu jī yī huìr _ kàn mén kǒu hǎo xiàng zài děng rén", "Anh ấy lúc thì nhìn điện thoại, lúc thì nhìn ra cửa, hình như đang đợi ai."]
+   ],
+   "luyen": [
+    ["A：你弟弟在家做什么呢？B：他___，忙得很。", "nǐ dì di zài jiā zuò shén me ne tā _ máng de hěn", "Lúc xem TV, lúc chơi trò chơi", "A：你弟弟在家做什么呢？B：他一会儿看电视，一会儿玩游戏，忙得很。", "nǐ dì di zài jiā zuò shén me ne tā yī huìr _ kàn diàn shì yī huìr _ wán yóu xì máng de hěn", "A: Em trai bạn ở nhà làm gì thế? B: Nó lúc thì xem TV, lúc thì chơi trò chơi, bận lắm."],
+    ["A：最近天气怎么样？B：___，我都不知道该穿什么了。", "zuì jìn tiān qì zěn me yàng _ wǒ dōu bù zhī dào gāi chuān shén me le", "Lúc gió lúc mưa", "A：最近天气怎么样？B：一会儿刮风，一会儿下雨，我都不知道该穿什么了。", "zuì jìn tiān qì zěn me yàng yī huìr _ guā fēng yī huìr _ xià yǔ wǒ dōu bù zhī dào gāi chuān shén me le", "A: Dạo này thời tiết thế nào? B: Lúc thì gió, lúc thì mưa, mình chẳng biết nên mặc gì nữa."],
+    ["A：你家的小猫在做什么？B：它___，可爱极了。", "nǐ jiā de xiǎo māo zài zuò shén me tā _ kě ài jí le", "Lúc ngủ trên ghế, lúc chạy lại chân mình", "A：你家的小猫在做什么？B：它一会儿在椅子上睡觉，一会儿跑到我脚边玩，可爱极了。", "nǐ jiā de xiǎo māo zài zuò shén me tā yī huìr _ zài yǐ zi shang shuì jiào yī huìr _ pǎo dào wǒ jiǎo biān wán kě ài jí le", "A: Mèo nhà bạn đang làm gì thế? B: Nó lúc thì ngủ trên ghế, lúc thì chạy lại chân mình chơi, đáng yêu cực kỳ."]
+   ]
+  },
+  {
+   "ten": ["介词“关于”", "Giới từ 关于: về, liên quan đến (nêu chủ đề)"],
+   "mau": "关于 + danh từ / cụm từ，…；关于 + danh từ / cụm từ + 的 + danh từ",
+   "giaiThich": "关于 đặt trước danh từ hoặc cụm từ để nêu CHỦ ĐỀ, sự việc được nói tới, giống \"về …\", \"liên quan đến …\" trong tiếng Việt. Có hai cách dùng chính: (1) đặt ở đầu câu, sau đó có dấu phẩy: 关于这次旅游，… (Về chuyến du lịch lần này, …); khi làm trạng ngữ, cụm 关于 thường đứng TRƯỚC chủ ngữ. (2) kết hợp với 的 để bổ nghĩa cho danh từ: 关于大熊猫的书 (sách về gấu trúc).",
+   "viDu": [
+    ["关于大熊猫的事情还有很多。", "guān yú dà xióng māo de shì qing hái yǒu hěn duō", "Chuyện về gấu trúc còn nhiều lắm."],
+    ["关于这次旅游，大家还有什么问题吗？", "guān yú zhè cì lǚ yóu dà jiā hái yǒu shén me wèn tí ma", "Về chuyến du lịch lần này, mọi người còn câu hỏi gì không?"],
+    ["我想找几本关于动物的书给孩子看。", "wǒ xiǎng zhǎo jǐ běn guān yú dòng wù de shū gěi hái zi kàn", "Tôi muốn tìm mấy cuốn sách về động vật cho con đọc."]
+   ],
+   "luyen": [
+    ["A：你在看什么书？B：一本___的书。", "nǐ zài kàn shén me shū yī běn _ de shū", "Sách về gấu trúc", "A：你在看什么书？B：一本关于大熊猫的书。", "nǐ zài kàn shén me shū yī běn guān yú dà xióng māo de shū", "A: Bạn đang đọc sách gì thế? B: Một cuốn sách về gấu trúc."],
+    ["A：___，你还有什么问题？B：我想知道几点出发。", "_ nǐ hái yǒu shén me wèn tí wǒ xiǎng zhī dào jǐ diǎn chū fā", "Về chuyến du lịch ngày mai", "A：关于明天去旅游的事，你还有什么问题？B：我想知道几点出发。", "guān yú míng tiān qù lǚ yóu de shì nǐ hái yǒu shén me wèn tí wǒ xiǎng zhī dào jǐ diǎn chū fā", "A: Về chuyện đi du lịch ngày mai, bạn còn thắc mắc gì không? B: Mình muốn biết mấy giờ xuất phát."]
+   ]
+  },
+  {
+   "ten": ["固定短语“一般来说”", "Cụm cố định 一般来说: nói chung, thông thường"],
+   "mau": "一般来说，+ câu",
+   "giaiThich": "一般来说 là cụm cố định, nghĩa là \"trong đa số trường hợp thì như vậy\", giống \"nói chung\", \"thông thường\" trong tiếng Việt. Thường đứng ĐẦU câu, sau nó có dấu phẩy. Dùng khi nói một điều đúng với phần lớn trường hợp, có thể có ngoại lệ.",
+   "viDu": [
+    ["一般来说，大熊猫每天要花很长时间吃东西。", "yī bān lái shuō dà xióng māo měi tiān yào huā hěn cháng shí jiān chī dōng xi", "Nói chung, mỗi ngày gấu trúc phải dành rất nhiều thời gian để ăn."],
+    ["一般来说，周末去动物园的人比较多。", "yī bān lái shuō zhōu mò qù dòng wù yuán de rén bǐ jiào duō", "Thông thường, cuối tuần người đi vườn thú khá đông."],
+    ["一般来说，小孩子都喜欢小动物。", "yī bān lái shuō xiǎo hái zi dōu xǐ huan xiǎo dòng wù", "Nói chung, trẻ con đều thích các con vật nhỏ."]
+   ],
+   "luyen": [
+    ["A：这家店几点关门？B：___，周末晚一点儿。", "zhè jiā diàn jǐ diǎn guān mén _ zhōu mò wǎn yī diǎnr _", "Thông thường 10 giờ tối", "A：这家店几点关门？B：一般来说，晚上十点关门，周末晚一点儿。", "zhè jiā diàn jǐ diǎn guān mén yī bān lái shuō wǎn shang shí diǎn guān mén zhōu mò wǎn yī diǎnr _", "A: Cửa hàng này mấy giờ đóng cửa? B: Thông thường mười giờ tối, cuối tuần muộn hơn một chút."],
+    ["A：从这儿到机场要多长时间？B：___。", "cóng zhèr _ dào jī chǎng yào duō cháng shí jiān _", "Nói chung đi tàu điện ngầm một tiếng", "A：从这儿到机场要多长时间？B：一般来说，坐地铁一个小时就到了。", "cóng zhèr _ dào jī chǎng yào duō cháng shí jiān yī bān lái shuō zuò dì tiě yī ge xiǎo shí jiù dào le", "A: Từ đây ra sân bay mất bao lâu? B: Nói chung đi tàu điện ngầm một tiếng là tới."]
+   ]
+  },
+  {
+   "ten": ["比较句（11）", "Câu so sánh (11): A 比 B + 多 / 少 / 早 / 晚 + động từ + số lượng"],
+   "mau": "A + 比 + B + 多 / 少 / 早 / 晚 + động từ (+ 了) + số lượng",
+   "giaiThich": "Khi vị ngữ của câu so sánh 比 là một động từ thông thường, muốn nói A và B chênh nhau BAO NHIÊU về số lượng hay thời gian thì đặt 多 (nhiều hơn), 少 (ít hơn), 早 (sớm hơn), 晚 (muộn hơn) TRƯỚC động từ, còn con số chênh lệch đặt SAU động từ. Ví dụ: 我比他早到了十分钟 (tôi đến sớm hơn anh ấy mười phút). Lưu ý thứ tự khác tiếng Việt: tiếng Việt nói \"đến sớm hơn\", nhưng tiếng Trung nói 早到 (sớm + đến); không nói 我比他到早十分钟.",
+   "viDu": [
+    ["我们比别的游客早到了半个小时。", "wǒ men bǐ bié de yóu kè zǎo dào le bàn ge xiǎo shí", "Chúng tôi đến sớm hơn các du khách khác nửa tiếng."],
+    ["姐姐比我多照了十张照片。", "jiě jie bǐ wǒ duō zhào le shí zhāng zhào piàn", "Chị chụp nhiều hơn tôi mười tấm ảnh."],
+    ["今天我比平时晚起了一个小时。", "jīn tiān wǒ bǐ píng shí wǎn qǐ le yī ge xiǎo shí", "Hôm nay tôi dậy muộn hơn mọi ngày một tiếng."]
+   ],
+   "luyen": [
+    ["A：你们俩谁喝的水多？B：___。", "nǐ men liǎ shéi hē de shuǐ duō _", "Mình uống nhiều hơn bạn ấy hai cốc", "A：你们俩谁喝的水多？B：我比他多喝了两杯。", "nǐ men liǎ shéi hē de shuǐ duō wǒ bǐ tā duō hē le liǎng bēi", "A: Hai bạn ai uống nhiều nước hơn? B: Mình uống nhiều hơn bạn ấy hai cốc."],
+    ["A：这个月你花钱多吗？B：不多，___。", "zhè ge yuè nǐ huā qián duō ma bù duō _", "Tiêu ít hơn tháng trước năm trăm tệ", "A：这个月你花钱多吗？B：不多，这个月比上个月少花了五百块。", "zhè ge yuè nǐ huā qián duō ma bù duō zhè ge yuè bǐ shàng ge yuè shǎo huā le wǔ bǎi kuài", "A: Tháng này bạn tiêu nhiều tiền không? B: Không nhiều, tháng này tiêu ít hơn tháng trước năm trăm tệ."],
+    ["A：你昨天几点到家的？B：昨天工作太多，___。", "nǐ zuó tiān jǐ diǎn dào jiā de zuó tiān gōng zuò tài duō _", "Về muộn hơn mọi ngày hai tiếng", "A：你昨天几点到家的？B：昨天工作太多，我比平时晚回家两个小时。", "nǐ zuó tiān jǐ diǎn dào jiā de zuó tiān gōng zuò tài duō wǒ bǐ píng shí wǎn huí jiā liǎng ge xiǎo shí", "A: Hôm qua mấy giờ bạn về đến nhà? B: Hôm qua nhiều việc quá, mình về muộn hơn mọi ngày hai tiếng."]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [["脏", "zāng"], ["照顾", "zhào gù"], ["认得", "rèn de"], ["奇怪", "qí guài"], ["饱", "bǎo"]],
+     "cau": [
+      ["你的鞋怎么这么___？快去洗一洗。", "nǐ de xié zěn me zhè me _ kuài qù xǐ yī xǐ", "脏", "Giày của con sao bẩn thế? Mau đi rửa đi."],
+      ["爸爸妈妈工作很忙，平时是奶奶___我和妹妹。", "bà ba mā ma gōng zuò hěn máng píng shí shì nǎi nai _ wǒ hé mèi mei", "照顾", "Bố mẹ bận việc lắm, ngày thường bà chăm sóc tôi và em gái."],
+      ["我们十年没见了，你还___我吗？", "wǒ men shí nián méi jiàn le nǐ hái _ wǒ ma", "认得", "Chúng mình mười năm không gặp rồi, bạn còn nhận ra mình không?"],
+      ["他今天一句话也不说，真___。", "tā jīn tiān yī jù huà yě bù shuō zhēn _", "奇怪", "Hôm nay anh ấy chẳng nói câu nào, lạ thật."],
+      ["我已经吃___了，一点儿也吃不下了。", "wǒ yǐ jīng chī _ le yī diǎnr _ yě chī bù xià le", "饱", "Tôi ăn no rồi, không ăn thêm được chút nào nữa."]
+     ]
+    },
+    {
+     "tu": [["一会儿", "yī huìr _"], ["好像", "hǎo xiàng"], ["其实", "qí shí"], ["关于", "guān yú"], ["半天", "bàn tiān"]],
+     "cau": [
+      ["天黑了，___要下雨了，你带上伞吧。", "tiān hēi le _ yào xià yǔ le nǐ dài shang sǎn ba", "好像", "Trời tối sầm rồi, hình như sắp mưa, bạn mang ô theo đi."],
+      ["大家都觉得这道题很难，___一点儿也不难。", "dà jiā dōu jué de zhè dào tí hěn nán _ yī diǎnr _ yě bù nán", "其实", "Ai cũng thấy câu này khó, thật ra chẳng khó chút nào."],
+      ["他最近在看一本___野生动物的书。", "tā zuì jìn zài kàn yī běn _ yě shēng dòng wù de shū", "关于", "Dạo này anh ấy đang đọc một cuốn sách về động vật hoang dã."],
+      ["我找了___，还是没找到我的手机。", "wǒ zhǎo le _ hái shi méi zhǎo dào wǒ de shǒu jī", "半天", "Tôi tìm cả buổi mà vẫn không thấy điện thoại đâu."],
+      ["妹妹___哭，一会儿笑，真像个小孩子。", "mèi mei _ kū yī huìr _ xiào zhēn xiàng ge xiǎo hái zi", "一会儿", "Em gái lúc thì khóc, lúc thì cười, đúng là trẻ con."]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Chọn câu trả lời thích hợp (A–E)",
+   "chung": [
+    ["其实它不是猫，是一种熊。", "qí shí tā bù shì māo shì yī zhǒng xióng"],
+    ["一般来说，早上八点开门。", "yī bān lái shuō zǎo shang bā diǎn kāi mén"],
+    ["它吃饱了，现在正在睡觉呢。", "tā chī bǎo le xiàn zài zhèng zài shuì jiào ne"],
+    ["认得，它一看见我就跑过来。", "rèn de tā yī kàn jiàn wǒ jiù pǎo guò lái"],
+    ["我比他多吃了两个。", "wǒ bǐ tā duō chī le liǎng ge"]
+   ],
+   "cau": [
+    ["大熊猫是猫吗？", "dà xióng māo shì māo ma", ["A", "B", "C", "D", "E"], "A", "Gấu trúc có phải là mèo không? — Thật ra nó không phải mèo, mà là một loài gấu."],
+    ["动物园几点开门？", "dòng wù yuán jǐ diǎn kāi mén", ["A", "B", "C", "D", "E"], "B", "Vườn thú mấy giờ mở cửa? — Thông thường tám giờ sáng mở cửa."],
+    ["你家的小狗认得你吗？", "nǐ jiā de xiǎo gǒu rèn de nǐ ma", ["A", "B", "C", "D", "E"], "D", "Con chó nhà bạn có nhận ra bạn không? — Có chứ, vừa thấy mình là nó chạy lại ngay."],
+    ["你们俩谁吃的饺子多？", "nǐ men liǎ shéi chī de jiǎo zi duō", ["A", "B", "C", "D", "E"], "E", "Hai bạn ai ăn nhiều sủi cảo hơn? — Mình ăn nhiều hơn bạn ấy hai cái."],
+    ["那只大熊猫怎么不吃竹子了？", "nà zhī dà xióng māo zěn me bù chī zhú zi le", ["A", "B", "C", "D", "E"], "C", "Con gấu trúc kia sao không ăn tre nữa? — Nó no rồi, giờ đang ngủ đấy."]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc đoạn văn, chọn đáp án đúng",
+   "cau": [
+    ["我家有一只小狗，特别可爱。我在家的时候，它一会儿跑到我脚边，一会儿跳到椅子上，玩得可高兴了。★这只小狗怎么样？", "wǒ jiā yǒu yī zhī xiǎo gǒu tè bié kě ài wǒ zài jiā de shí hou tā yī huìr _ pǎo dào wǒ jiǎo biān yī huìr _ tiào dào yǐ zi shang wán de kě gāo xìng le zhè zhī xiǎo gǒu zěn me yàng", [["很可爱", "hěn kě ài"], ["很脏", "hěn zāng"], ["不爱玩", "bù ài wán"]], "A", "Nhà tôi có một con chó nhỏ, đáng yêu lắm. Lúc tôi ở nhà, nó lúc thì chạy lại chân tôi, lúc thì nhảy lên ghế, chơi vui ra trò. ★ Con chó nhỏ này thế nào?"],
+    ["一般来说，大熊猫每天要吃很多竹子。不过动物园里的大熊猫有时候也吃一些水果。★关于动物园里的大熊猫，可以知道什么？", "yī bān lái shuō dà xióng māo měi tiān yào chī hěn duō zhú zi bù guò dòng wù yuán li de dà xióng māo yǒu shí hou yě chī yī xiē shuǐ guǒ guān yú dòng wù yuán li de dà xióng māo kě yǐ zhī dào shén me", [["只吃竹子", "zhǐ chī zhú zi"], ["有时候也吃水果", "yǒu shí hou yě chī shuǐ guǒ"], ["不喜欢吃竹子", "bù xǐ huan chī zhú zi"]], "B", "Nói chung mỗi ngày gấu trúc phải ăn rất nhiều tre. Nhưng gấu trúc trong vườn thú đôi khi cũng ăn một ít hoa quả. ★ Về gấu trúc trong vườn thú, có thể biết điều gì?"],
+    ["这个周末我和哥哥去爬山。我比哥哥早到了二十分钟，在山下等了他半天。★谁先到的？", "zhè ge zhōu mò wǒ hé gē ge qù pá shān wǒ bǐ gē ge zǎo dào le èr shí fēn zhōng zài shān xià děng le tā bàn tiān shéi xiān dào de", [["哥哥", "gē ge"], ["他们一起到的", "tā men yī qǐ dào de"], ["我", "wǒ"]], "C", "Cuối tuần này tôi với anh trai đi leo núi. Tôi đến sớm hơn anh hai mươi phút, đứng dưới chân núi đợi anh mãi. ★ Ai đến trước?"],
+    ["昨天我去朋友家玩。她家的猫好像不认得我了，一看见我就跑。其实上个月我还去过她家呢。★关于那只猫，可以知道什么？", "zuó tiān wǒ qù péng you jiā wán tā jiā de māo hǎo xiàng bù rèn de wǒ le yī kàn jiàn wǒ jiù pǎo qí shí shàng ge yuè wǒ hái qù guo tā jiā ne guān yú nà zhī māo kě yǐ zhī dào shén me", [["好像不认得我了", "hǎo xiàng bù rèn de wǒ le"], ["很喜欢我", "hěn xǐ huan wǒ"], ["上个月来过我家", "shàng ge yuè lái guo wǒ jiā"]], "A", "Hôm qua tôi sang nhà bạn chơi. Con mèo nhà bạn ấy hình như không nhận ra tôi nữa, vừa thấy tôi là chạy mất. Thật ra tháng trước tôi còn đến nhà bạn ấy cơ. ★ Về con mèo đó, có thể biết điều gì?"],
+    ["关于明天去动物园的事，老师说早上七点半在学校门口见面，大家别晚到。★明天他们在哪儿见面？", "guān yú míng tiān qù dòng wù yuán de shì lǎo shī shuō zǎo shang qī diǎn bàn zài xué xiào mén kǒu jiàn miàn dà jiā bié wǎn dào míng tiān tā men zài nǎr _ jiàn miàn", [["动物园门口", "dòng wù yuán mén kǒu"], ["学校门口", "xué xiào mén kǒu"], ["老师家", "lǎo shī jiā"]], "B", "Về chuyện mai đi vườn thú, cô giáo nói bảy rưỡi sáng gặp nhau ở cổng trường, mọi người đừng đến muộn. ★ Ngày mai họ gặp nhau ở đâu?"]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    ["小猫刚来店里的时候是什么样的？", "xiǎo māo gāng lái diàn li de shí hou shì shén me yàng de", "它刚来的时候特别脏，脸上、脚上都是黑的。", "tā gāng lái de shí hou tè bié zāng liǎn shang jiǎo shang dōu shì hēi de", "Lúc mới đến nó bẩn lắm, mặt mũi chân cẳng đen nhẻm."],
+    ["大熊猫跟猫有什么关系？", "dà xióng māo gēn māo yǒu shén me guān xi", "其实它跟猫没什么关系，它是一种熊。", "qí shí tā gēn māo méi shén me guān xi tā shì yī zhǒng xióng", "Thật ra nó chẳng liên quan gì đến mèo, nó là một loài gấu."],
+    ["野生大熊猫生活在哪儿？", "yě shēng dà xióng māo shēng huó zài nǎr _", "野生大熊猫只生活在中国的一些大山里。", "yě shēng dà xióng māo zhǐ shēng huó zài Zhōng guó de yī xiē dà shān li", "Gấu trúc hoang dã chỉ sống trong một số vùng núi lớn ở Trung Quốc."],
+    ["大熊猫为什么每天要花很长时间吃东西？", "dà xióng māo wèi shén me měi tiān yào huā hěn cháng shí jiān chī dōng xi", "因为吃竹子不容易吃饱。", "yīn wèi chī zhú zi bù róng yì chī bǎo", "Vì ăn tre khó no."],
+    ["小雪比小明多照了几张照片？", "Xiǎo xuě bǐ Xiǎo míng duō zhào le jǐ zhāng zhào piàn", "她比小明多照了十张照片。", "tā bǐ Xiǎo míng duō zhào le shí zhāng zhào piàn", "Cô bé chụp nhiều hơn Tiểu Minh mười tấm ảnh."]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ cho sẵn đặt câu",
+   "cau": [
+    ["用两个“一会儿”造句。", "yòng liǎng ge yī huìr _ zào jù", "我的小狗一会儿跑到门口，一会儿跑到我身边，好像在等人。", "wǒ de xiǎo gǒu yī huìr _ pǎo dào mén kǒu yī huìr _ pǎo dào wǒ shēn biān hǎo xiàng zài děng rén", "Con chó nhỏ của tôi lúc thì chạy ra cửa, lúc thì chạy lại bên tôi, hình như đang đợi ai."],
+    ["用“关于”造句。", "yòng guān yú zào jù", "我昨天看了一个关于野生动物的电影。", "wǒ zuó tiān kàn le yī ge guān yú yě shēng dòng wù de diàn yǐng", "Hôm qua tôi xem một bộ phim về động vật hoang dã."],
+    ["用“一般来说”造句。", "yòng yī bān lái shuō zào jù", "一般来说，小猫一天要睡很长时间。", "yī bān lái shuō xiǎo māo yī tiān yào shuì hěn cháng shí jiān", "Nói chung mèo con mỗi ngày ngủ rất nhiều."],
+    ["用“比”和“早”造句。", "yòng bǐ hé zǎo zào jù", "今天我比妹妹早起了二十分钟。", "jīn tiān wǒ bǐ mèi mei zǎo qǐ le èr shí fēn zhōng", "Hôm nay tôi dậy sớm hơn em gái hai mươi phút."]
+   ]
+  }
+ ],
+ "vanDung": {
+  "tieuDe": "Đóng vai: kể cho bạn nghe về con vật nhà mình nuôi",
+  "viDu": [
+   ["A", "你家养动物吗？", "nǐ jiā yǎng dòng wù ma", "Nhà bạn có nuôi con gì không?"],
+   ["B", "养了一只小狗，已经三岁了。", "yǎng le yī zhī xiǎo gǒu yǐ jīng sān suì le", "Nhà mình nuôi một con chó nhỏ, ba tuổi rồi."],
+   ["A", "它长什么样？", "tā zhǎng shén me yàng", "Nó trông thế nào?"],
+   ["B", "它是黄色的，眼睛大大的，可爱极了。", "tā shì huáng sè de yǎn jing dà dà de kě ài jí le", "Nó màu vàng, mắt to tròn, đáng yêu cực kỳ."],
+   ["A", "它认得你吗？", "tā rèn de nǐ ma", "Nó có nhận ra bạn không?"],
+   ["B", "当然认得！我一回家，它就跑到我身边，一会儿跳，一会儿叫。", "dāng rán rèn de wǒ yī huí jiā tā jiù pǎo dào wǒ shēn biān yī huìr _ tiào yī huìr _ jiào", "Tất nhiên rồi! Mình vừa về nhà là nó chạy lại bên mình, lúc thì nhảy, lúc thì sủa."],
+   ["A", "平时谁照顾它呢？", "píng shí shéi zhào gù tā ne", "Ngày thường ai chăm nó?"],
+   ["B", "一般来说，平时妈妈照顾它，周末我带它出去玩。", "yī bān lái shuō píng shí mā ma zhào gù tā zhōu mò wǒ dài tā chū qù wán", "Thường thì ngày thường mẹ mình chăm nó, cuối tuần mình dẫn nó ra ngoài chơi."]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": ["大熊猫：中国的国宝", "Gấu trúc: \"quốc bảo\" của Trung Quốc"],
+  "noiDung": "Người Trung Quốc gọi gấu trúc lớn (大熊猫) là \"quốc bảo\" (国宝). Gấu trúc hoang dã chỉ sống ở Trung Quốc, trong rừng núi thuộc các tỉnh Tứ Xuyên, Thiểm Tây và Cam Túc. Tuy thuộc họ gấu và vẫn có thể ăn thịt, nhưng thức ăn chính của chúng gần như toàn là tre, trúc, nên mỗi ngày chúng phải dành rất nhiều thời gian để ăn. Trung Quốc cho một số vườn thú nước ngoài mượn gấu trúc theo các chương trình hợp tác nghiên cứu và bảo tồn, vì thế ở nhiều nước cũng có thể xem gấu trúc. Ngoài ra, ở Trung Quốc có bộ sách khoa học thiếu nhi rất nổi tiếng tên 《十万个为什么》 (Mười vạn câu hỏi vì sao); người ta hay gọi đùa đứa trẻ hỏi không ngừng là \"十万个为什么\".",
+  "cau": [["国宝", "guó bǎo"], ["大熊猫", "dà xióng māo"], ["十万个为什么", "shí wàn ge wèi shén me"]]
+ },
+ "chuHanSach": {
+  "hinhGan": [
+   {
+    "chu": [["能", "néng", "có thể"], ["熊", "xióng", "gấu"]],
+    "phanBiet": "熊 chính là chữ 能 thêm bốn chấm (灬) ở dưới. Không có bốn chấm là 能 (néng, có thể); có bốn chấm là 熊 (xióng, con gấu). Mẹo nhớ: con gấu có bốn chân, nên chữ 熊 có bốn chấm ở dưới.",
+    "viDu": [
+     ["能不能", "néng bù néng", "có thể … không"],
+     ["大熊猫", "dà xióng māo", "gấu trúc"],
+     ["你能帮我照顾小猫吗？", "nǐ néng bāng wǒ zhào gù xiǎo māo ma", "Bạn có thể giúp mình chăm mèo con không?"],
+     ["那只大熊猫正在吃竹子。", "nà zhī dà xióng māo zhèng zài chī zhú zi", "Con gấu trúc kia đang ăn tre."]
+    ]
+   }
+  ],
+  "daAm": [
+   {
+    "chu": "长",
+    "am": [
+     ["cháng", "dài; lâu", "很长", "hěn cháng", "rất dài, rất lâu"],
+     ["zhǎng", "lớn lên; mọc; người đứng đầu", "长大", "zhǎng dà", "lớn lên"]
+    ]
+   }
+  ]
+ },
+ "cumTu": [
+  ["国宝大熊猫", "guó bǎo dà xióng māo", "gấu trúc, quốc bảo (của Trung Quốc)"],
+  ["喜爱小动物", "xǐ ài xiǎo dòng wù", "yêu thích các con vật nhỏ"],
+  ["野生动物", "yě shēng dòng wù", "động vật hoang dã"],
+  ["养猫", "yǎng māo", "nuôi mèo"],
+  ["一只猫", "yī zhī māo", "một con mèo"],
+  ["一头牛", "yī tóu niú", "một con bò"],
+  ["一只狗", "yī zhī gǒu", "một con chó"],
+  ["一条狗", "yī tiáo gǒu", "một con chó"],
+  ["一只大熊猫", "yī zhī dà xióng māo", "một con gấu trúc"],
+  ["张嘴", "zhāng zuǐ", "há miệng"],
+  ["脸上很脏", "liǎn shang hěn zāng", "mặt mũi lấm bẩn"],
+  ["黄牛", "huáng niú", "bò vàng (bò ta)"],
+  ["可爱的小鸡", "kě ài de xiǎo jī", "chú gà con đáng yêu"]
+ ]
+}

@@ -1,0 +1,219 @@
+{
+ "_ghiChu": "Chép tay từ 新HSK教程2 (外研社 2026), bài 11, trang sách 93–101 (trang PDF 108–116). Khởi động 2 (tự tìm động từ tả ảnh) không đưa vào. Pinyin thanh GỐC (不太 bú tài → bù; 一会儿 yíhuìr → yī huìr). Dịch Việt, đáp án mẫu, đáp án khởi động, văn hoá do Claude làm.",
+ "bai": 11,
+ "ten": ["我最喜欢吃中国菜", "wǒ zuì xǐ huan chī Zhōng guó cài", "Tôi thích ăn món Trung Quốc nhất"],
+ "khoiDong": {
+  "tieuDe": "Chọn ảnh tương ứng với từ",
+  "trang": 108,
+  "anh": ["A", "B", "C", "D"],
+  "khung": {"A": [0.152, 0.536, 0.325, 0.652], "B": [0.341, 0.536, 0.515, 0.652], "C": [0.531, 0.536, 0.705, 0.652], "D": [0.721, 0.536, 0.895, 0.652]},
+  "tu": [["疼", "téng", "D"], ["药", "yào", "C"], ["药店", "yào diàn", "A"], ["路上", "lù shang", "B"]]
+ },
+ "hoiThoai": [
+  {
+   "am": "11-1",
+   "boiCanh": ["在教室，王一飞和白家月在聊天儿。", "zài jiào shì Wáng Yī fēi hé Bái Jiā yuè zài liáo tiānr _", "Trong lớp học, Vương Nhất Phi và Bạch Gia Nguyệt đang trò chuyện."],
+   "cauHoi": [
+    ["白家月现在在哪儿？", "Bái Jiā yuè xiàn zài zài nǎr _", [["医院", "yī yuàn"], ["家里", "jiā li"], ["教室", "jiào shì"]], "C"],
+    ["王一飞现在去做什么？", "Wáng Yī fēi xiàn zài qù zuò shén me", [["开车", "kāi chē"], ["回家", "huí jiā"], ["找医生", "zhǎo yī shēng"]], "A"]
+   ],
+   "cau": [
+    ["王一飞", "家月，都下课了，你怎么还不回家？", "Jiā yuè dōu xià kè le nǐ zěn me hái bù huí jiā", "Gia Nguyệt, tan học rồi, sao em còn chưa về nhà?"],
+    ["白家月", "我头疼，不太舒服。", "wǒ tóu téng bù tài shū fu", "Em đau đầu, hơi khó chịu ạ."],
+    ["王一飞", "你这几天经常头疼，去医院看看吧。", "nǐ zhè jǐ tiān jīng cháng tóu téng qù yī yuàn kàn kan ba", "Mấy hôm nay em hay bị đau đầu, đi bệnh viện khám xem."],
+    ["白家月", "我想休息一下，现在不能动，一动就疼。", "wǒ xiǎng xiū xi yī xià xiàn zài bù néng dòng yī dòng jiù téng", "Em muốn nghỉ một chút, giờ không cử động được, động vào là đau."],
+    ["王一飞", "那你在这儿坐着，我去开车，一会儿送你去医院。", "nà nǐ zài zhèr _ zuò zhe wǒ qù kāi chē yī huìr _ sòng nǐ qù yī yuàn", "Vậy em ngồi đây, cô đi lấy xe, lát nữa đưa em đi bệnh viện."],
+    ["白家月", "谢谢王老师。", "xiè xie Wáng lǎo shī", "Em cảm ơn cô Vương."]
+   ],
+   "tuMoi": [
+    ["头", "tóu", "danh từ", "đầu"],
+    ["疼", "téng", "tính từ", "đau"],
+    ["经常", "jīng cháng", "phó từ", "thường, hay"],
+    ["动", "dòng", "động từ", "động, cử động"],
+    ["着", "zhe", "trợ từ", "(sau động từ: hành động, trạng thái đang tiếp diễn)"]
+   ],
+   "tenRieng": [
+    ["王一飞", "Wáng Yī fēi", "Vương Nhất Phi (cô giáo của Gia Nguyệt và Annie)"]
+   ]
+  },
+  {
+   "am": "11-3",
+   "boiCanh": ["在王一飞车里，王一飞和白家月在聊天儿，李文打来一个电话。", "zài Wáng Yī fēi chē li Wáng Yī fēi hé Bái Jiā yuè zài liáo tiānr _ Lǐ Wén dǎ lái yī ge diàn huà", "Trong xe của Vương Nhất Phi, hai cô trò đang trò chuyện thì Lý Văn gọi điện tới."],
+   "cauHoi": [
+    ["王一飞在做什么？", "Wáng Yī fēi zài zuò shén me", [["开车", "kāi chē"], ["看病", "kàn bìng"], ["接电话", "jiē diàn huà"]], "A"],
+    ["今天天气怎么样？", "jīn tiān tiān qì zěn me yàng", [["很好", "hěn hǎo"], ["下雨", "xià yǔ"], ["下雪", "xià xuě"]], "C"]
+   ],
+   "cau": [
+    ["王一飞", "现在路上车多，还下着雪，我开慢一点儿。", "xiàn zài lù shang chē duō hái xià zhe xuě wǒ kāi màn yī diǎnr _", "Giờ trên đường nhiều xe, lại đang có tuyết, cô lái chậm một chút."],
+    ["白家月", "没问题，现在头没那么疼了。", "méi wèn tí xiàn zài tóu méi nà me téng le", "Không sao ạ, giờ em đỡ đau đầu rồi."],
+    ["王一飞", "好。李文来电话了，你帮我接一下。", "hǎo Lǐ Wén lái diàn huà le nǐ bāng wǒ jiē yī xià", "Được. Lý Văn gọi điện, em nghe giúp cô nhé."],
+    ["白家月", "喂，李文，王老师开着车呢，你找她有事吗？", "wèi Lǐ Wén Wáng lǎo shī kāi zhe chē ne nǐ zhǎo tā yǒu shì ma", "A lô, Lý Văn, cô Vương đang lái xe, cậu tìm cô có việc gì không?"],
+    ["李文", "没什么事。今天雪这么大，你们开车去哪儿啊？", "méi shén me shì jīn tiān xuě zhè me dà nǐ men kāi chē qù nǎr _ a", "Không có việc gì quan trọng. Hôm nay tuyết to thế, các cậu lái xe đi đâu vậy?"],
+    ["白家月", "去医院，我头有点儿疼。", "qù yī yuàn wǒ tóu yǒu diǎnr _ téng", "Đi bệnh viện, mình hơi đau đầu."],
+    ["李文", "那我一会儿去看看你。", "nà wǒ yī huìr _ qù kàn kan nǐ", "Vậy lát nữa mình đến thăm cậu."]
+   ],
+   "tuMoi": [
+    ["路上", "lù shang", "danh từ", "trên đường; dọc đường"],
+    ["慢", "màn", "tính từ", "chậm"]
+   ]
+  },
+  {
+   "am": "11-5",
+   "boiCanh": ["在房间，李文来看望白家月。", "zài fáng jiān Lǐ Wén lái kàn wàng Bái Jiā yuè", "Trong phòng, Lý Văn đến thăm Bạch Gia Nguyệt."],
+   "cauHoi": [
+    ["白家月现在怎么样了？", "Bái Jiā yuè xiàn zài zěn me yàng le", [["不想吃饭", "bù xiǎng chī fàn"], ["身体不舒服", "shēn tǐ bù shū fu"], ["头不那么疼了", "tóu bù nà me téng le"]], "C"],
+    ["王一飞现在要做什么？", "Wáng Yī fēi xiàn zài yào zuò shén me", [["去买药", "qù mǎi yào"], ["找医生", "zhǎo yī shēng"], ["去做菜", "qù zuò cài"]], "C"]
+   ],
+   "cau": [
+    ["白家月", "李文，快请进！", "Lǐ Wén kuài qǐng jìn", "Lý Văn, mời vào!"],
+    ["李文", "家月，你怎么样了？头还疼吗？", "Jiā yuè nǐ zěn me yàng le tóu hái téng ma", "Gia Nguyệt, cậu thấy thế nào rồi? Đầu còn đau không?"],
+    ["白家月", "不那么疼了。医生开了一些药，吃完就好多了。", "bù nà me téng le yī shēng kāi le yī xiē yào chī wán jiù hǎo duō le", "Không đau lắm nữa. Bác sĩ kê ít thuốc, uống xong đỡ nhiều rồi. (开 ở đây là kê đơn)"],
+    ["李文", "那就好！", "nà jiù hǎo", "Vậy thì tốt!"],
+    ["王一飞", "家月，你想不想吃点儿东西？", "Jiā yuè nǐ xiǎng bu xiǎng chī diǎnr _ dōng xi", "Gia Nguyệt, em có muốn ăn chút gì không?"],
+    ["李文", "吃点儿吧，身体不舒服时更要好好吃饭。", "chī diǎnr _ ba shēn tǐ bù shū fu shí gèng yào hǎo hǎo chī fàn", "Ăn một chút đi, lúc người không khỏe càng phải ăn uống tử tế."],
+    ["白家月", "吃点儿什么呢？", "chī diǎnr _ shén me ne", "Ăn gì bây giờ nhỉ?"],
+    ["王一飞", "你最喜欢吃中国菜，我做几个中国菜吧。", "nǐ zuì xǐ huan chī Zhōng guó cài wǒ zuò jǐ ge Zhōng guó cài ba", "Em thích món Trung Quốc nhất, cô nấu mấy món Trung Quốc nhé."],
+    ["白家月", "好的，谢谢王老师。", "hǎo de xiè xie Wáng lǎo shī", "Vâng, em cảm ơn cô Vương."]
+   ],
+   "tuMoi": [
+    ["进", "jìn", "động từ", "vào"],
+    ["药", "yào", "danh từ", "thuốc"],
+    ["身体", "shēn tǐ", "danh từ", "cơ thể, sức khoẻ"],
+    ["时", "shí", "danh từ", "lúc, khi"],
+    ["最", "zuì", "phó từ", "nhất"]
+   ]
+  },
+  {
+   "am": "11-7",
+   "doanVan": true,
+   "dauDoan": [0],
+   "boiCanh": ["在房间，白家月在写日记。", "zài fáng jiān Bái Jiā yuè zài xiě rì jì", "Trong phòng, Bạch Gia Nguyệt đang viết nhật ký."],
+   "cauHoi": [
+    ["这几天天气不好，所以白家月生病了。", "zhè jǐ tiān tiān qì bù hǎo suǒ yǐ Bái Jiā yuè shēng bìng le", [["对", "duì"], ["错", "cuò"]], "B"],
+    ["因为头疼，所以白家月自己去了医院。", "yīn wèi tóu téng suǒ yǐ Bái Jiā yuè zì jǐ qù le yī yuàn", [["对", "duì"], ["错", "cuò"]], "B"],
+    ["白家月是在哪儿买的药？", "Bái Jiā yuè shì zài nǎr _ mǎi de yào", [["医院", "yī yuàn"], ["药店", "yào diàn"], ["商店", "shāng diàn"]], "B"],
+    ["现在白家月要做什么？", "xiàn zài Bái Jiā yuè yào zuò shén me", [["睡觉", "shuì jiào"], ["去看李文", "qù kàn Lǐ Wén"], ["送王老师", "sòng Wáng lǎo shī"]], "A"]
+   ],
+   "cau": [
+    ["", "我这几天经常头疼，从药店买了点儿药，没去医院。", "wǒ zhè jǐ tiān jīng cháng tóu téng cóng yào diàn mǎi le diǎnr _ yào méi qù yī yuàn", "Mấy hôm nay mình hay bị đau đầu, mua ít thuốc ở hiệu thuốc, không đi bệnh viện."],
+    ["", "今天下课后，王老师看我不舒服，就送我去医院了。", "jīn tiān xià kè hòu Wáng lǎo shī kàn wǒ bù shū fu jiù sòng wǒ qù yī yuàn le", "Hôm nay tan học, cô Vương thấy mình không khỏe liền đưa mình đi bệnh viện."],
+    ["", "从医院回来，李文也来看我了。", "cóng yī yuàn huí lái Lǐ Wén yě lái kàn wǒ le", "Từ bệnh viện về, Lý Văn cũng đến thăm mình."],
+    ["", "现在他们都回去了，我也要睡觉了。", "xiàn zài tā men dōu huí qù le wǒ yě yào shuì jiào le", "Giờ mọi người về cả rồi, mình cũng đi ngủ đây."]
+   ],
+   "tuMoi": [
+    ["药店", "yào diàn", "danh từ", "hiệu thuốc"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["动态助词“着”（1）", "Trợ từ động thái 着 (1): đang …, … sẵn"],
+   "mau": "Động từ + 着; phủ định: 没(有) + động từ + 着",
+   "giaiThich": "着 đặt sau động từ, cho biết hành động hoặc trạng thái đang kéo dài (ngồi đó, cửa đang mở). Phủ định thêm 没(有) trước động từ.",
+   "viDu": [
+    ["那你在这儿坐着。", "nà nǐ zài zhèr _ zuò zhe", "Vậy em cứ ngồi đây."],
+    ["教室的门开着。", "jiào shì de mén kāi zhe", "Cửa lớp đang mở."],
+    ["教室的门没开着。", "jiào shì de mén méi kāi zhe", "Cửa lớp không mở."]
+   ],
+   "luyen": [
+    ["A：你看见我的手机了吗？B：别找了，我___呢。", "nǐ kàn jiàn wǒ de shǒu jī le ma bié zhǎo le wǒ _ ne", "Đang cầm", "A：你看见我的手机了吗？B：别找了，我拿着呢。", "nǐ kàn jiàn wǒ de shǒu jī le ma bié zhǎo le wǒ ná zhe ne", "A: Bạn có thấy điện thoại của tôi không? B: Đừng tìm nữa, tôi đang cầm đây."],
+    ["A：小雪回来了吗？B：回来了，在她的房间___呢。", "Xiǎo xuě huí lái le ma huí lái le zài tā de fáng jiān _ ne", "Đang nằm nghỉ", "A：小雪回来了吗？B：回来了，在她的房间躺着呢。", "Xiǎo xuě huí lái le ma huí lái le zài tā de fáng jiān tǎng zhe ne", "A: Tiểu Tuyết về chưa? B: Về rồi, đang nằm trong phòng."],
+    ["A：房间的门___，但是刘爷爷没在里边。B：他出去了吧？我给他打个电话。", "fáng jiān de mén _ dàn shì Liú yé ye méi zài lǐ bian tā chū qù le ba wǒ gěi tā dǎ ge diàn huà", "Cửa đang mở", "A：房间的门开着，但是刘爷爷没在里边。B：他出去了吧？我给他打个电话。", "fáng jiān de mén kāi zhe dàn shì Liú yé ye méi zài lǐ bian tā chū qù le ba wǒ gěi tā dǎ ge diàn huà", "A: Cửa phòng đang mở, nhưng ông Lưu không có trong đó. B: Chắc ông ra ngoài rồi? Để tôi gọi điện cho ông."]
+   ]
+  },
+  {
+   "ten": ["动态助词“着”（2）", "Trợ từ động thái 着 (2): có tân ngữ, câu hỏi"],
+   "mau": "Động từ + 着 + tân ngữ; câu hỏi: … 吗 / … 没有 / động từ + 没 + động từ + 着",
+   "giaiThich": "Khi có tân ngữ, tân ngữ đặt SAU 着 (下着雪, 穿着白色的裤子). Câu hỏi có ba kiểu: thêm 吗; thêm 没有; động từ + 没 + động từ + 着.",
+   "viDu": [
+    ["现在路上车多，还下着雪，我开慢一点儿。", "xiàn zài lù shang chē duō hái xià zhe xuě wǒ kāi màn yī diǎnr _", "Giờ đường đông xe, lại đang có tuyết, tôi lái chậm một chút."],
+    ["她穿着白色的裤子。", "tā chuān zhe bái sè de kù zi", "Cô ấy mặc quần trắng."],
+    ["陈天中没拿着咖啡。", "Chén Tiān zhōng méi ná zhe kā fēi", "Trần Thiên Trung không cầm cà phê."],
+    ["白家月坐着没有？", "Bái Jiā yuè zuò zhe méi yǒu", "Bạch Gia Nguyệt có đang ngồi không?"],
+    ["她拿没拿着手机？", "tā ná méi ná zhe shǒu jī", "Cô ấy có cầm điện thoại không?"]
+   ],
+   "luyen": [
+    ["A：安妮，你看见我了吗？我穿着___。B：看见了，你快过来吧。", "Ān nī nǐ kàn jiàn wǒ le ma wǒ chuān zhe _ kàn jiàn le nǐ kuài guò lái ba", "Tả quần áo", "A：安妮，你看见我了吗？我穿着红色的衣服。B：看见了，你快过来吧。", "Ān nī nǐ kàn jiàn wǒ le ma wǒ chuān zhe hóng sè de yī fu kàn jiàn le nǐ kuài guò lái ba", "A: Annie, cậu thấy mình chưa? Mình mặc áo đỏ. B: Thấy rồi, cậu qua đây nhanh đi."],
+    ["A：外边___，你别出去跑步了。B：好吧，那就在家运动运动。", "wài bian _ nǐ bié chū qù pǎo bù le hǎo ba nà jiù zài jiā yùn dòng yùn dòng", "Bên ngoài đang mưa", "A：外边下着雨，你别出去跑步了。B：好吧，那就在家运动运动。", "wài bian xià zhe yǔ nǐ bié chū qù pǎo bù le hǎo ba nà jiù zài jiā yùn dòng yùn dòng", "A: Bên ngoài đang mưa, bạn đừng ra ngoài chạy bộ nữa. B: Thôi được, vậy tập ở nhà."],
+    ["A：小明，电视___？B：没有，我们都没看电视。", "Xiǎo míng diàn shì _ méi yǒu wǒ men dōu méi kàn diàn shì", "Hỏi tivi có đang bật", "A：小明，电视开着吗？B：没有，我们都没看电视。", "Xiǎo míng diàn shì kāi zhe ma méi yǒu wǒ men dōu méi kàn diàn shì", "A: Tiểu Minh, tivi đang bật à? B: Không ạ, chúng con đều không xem tivi."]
+   ]
+  },
+  {
+   "ten": ["程度副词“最”", "Phó từ chỉ mức độ 最: nhất"],
+   "mau": "最 + tính từ / động từ tâm lý (喜欢, 想…)",
+   "giaiThich": "最 đặt trước tính từ hoặc động từ chỉ tâm lý, cho biết đặc điểm nào đó vượt hơn tất cả người, vật cùng loại. Tiếng Việt đặt \"nhất\" ở sau: 最高 = cao nhất.",
+   "viDu": [
+    ["你最喜欢吃中国菜。", "nǐ zuì xǐ huan chī Zhōng guó cài", "Em thích ăn món Trung Quốc nhất."],
+    ["在我们家，爸爸最高。", "zài wǒ men jiā bà ba zuì gāo", "Nhà tôi, bố cao nhất."],
+    ["你们班谁说中文说得最好？", "nǐ men bān shéi shuō Zhōng wén shuō de zuì hǎo", "Lớp bạn ai nói tiếng Trung giỏi nhất?"]
+   ],
+   "luyen": [
+    ["A：你来过这家饭馆吗？B：来过，这里的鱼做得___。", "nǐ lái guo zhè jiā fàn guǎn ma lái guo zhè lǐ de yú zuò de _", "Ngon nhất", "A：你来过这家饭馆吗？B：来过，这里的鱼做得最好。", "nǐ lái guo zhè jiā fàn guǎn ma lái guo zhè lǐ de yú zuò de zuì hǎo", "A: Bạn đến quán này bao giờ chưa? B: Đến rồi, cá ở đây làm ngon nhất."],
+    ["A：你最想去哪儿旅游？B：我___。", "nǐ zuì xiǎng qù nǎr _ lǚ yóu wǒ _", "Trả lời", "A：你最想去哪儿旅游？B：我最想去西安旅游。", "nǐ zuì xiǎng qù nǎr _ lǚ yóu wǒ zuì xiǎng qù Xī ān lǚ yóu", "A: Bạn muốn đi du lịch ở đâu nhất? B: Tôi muốn đi Tây An nhất."],
+    ["A：你最喜欢什么颜色？B：我___。", "nǐ zuì xǐ huan shén me yán sè wǒ _", "Trả lời", "A：你最喜欢什么颜色？B：我最喜欢绿色。", "nǐ zuì xǐ huan shén me yán sè wǒ zuì xǐ huan lǜ sè", "A: Bạn thích màu gì nhất? B: Tôi thích màu xanh lá nhất."]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [["经常", "jīng cháng"], ["慢", "màn"], ["时", "shí"], ["身体", "shēn tǐ"], ["路上", "lù shang"]],
+     "cau": [
+      ["___车多人多，你慢点儿开。", "_ chē duō rén duō nǐ màn diǎnr _ kāi", "路上", "Trên đường đông xe đông người, bạn lái chậm thôi."],
+      ["他今天___不舒服，所以没来上课。", "tā jīn tiān _ bù shū fu suǒ yǐ méi lái shàng kè", "身体", "Hôm nay anh ấy không khỏe nên không đến lớp."],
+      ["我游泳游得很___，但我跑步跑得很快。", "wǒ yóu yǒng yóu de hěn _ dàn wǒ pǎo bù pǎo de hěn kuài", "慢", "Tôi bơi rất chậm, nhưng chạy bộ rất nhanh."],
+      ["A：星期天我___跟朋友去踢球。B：我也喜欢踢球，下次叫我一起去吧。", "Xīng qī tiān wǒ _ gēn péng you qù tī qiú wǒ yě xǐ huan tī qiú xià cì jiào wǒ yī qǐ qù ba", "经常", "A: Chủ nhật tôi hay đi đá bóng với bạn. B: Tôi cũng thích đá bóng, lần sau gọi tôi đi cùng nhé."],
+      ["A：昨天雪太大，公交车开得很慢。B：是啊，我到家___都快9点了。", "zuó tiān xuě tài dà gōng jiāo chē kāi de hěn màn shì a wǒ dào jiā _ dōu kuài jiǔ diǎn le", "时", "A: Hôm qua tuyết to quá, xe buýt chạy rất chậm. B: Đúng thế, lúc tôi về đến nhà đã gần 9 giờ."]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    ["白家月为什么不回家？", "Bái Jiā yuè wèi shén me bù huí jiā", "因为她头疼，不太舒服。", "yīn wèi tā tóu téng bù tài shū fu", "Vì cô ấy đau đầu, không được khỏe."],
+    ["白家月现在能不能动？为什么？", "Bái Jiā yuè xiàn zài néng bu néng dòng wèi shén me", "不能动，因为一动就疼。", "bù néng dòng yīn wèi yī dòng jiù téng", "Không cử động được, vì động vào là đau."],
+    ["王一飞为什么要开慢一点儿？", "Wáng Yī fēi wèi shén me yào kāi màn yī diǎnr _", "因为路上车多，还下着雪。", "yīn wèi lù shang chē duō hái xià zhe xuě", "Vì trên đường đông xe, lại đang có tuyết."],
+    ["李文一会儿要做什么？", "Lǐ Wén yī huìr _ yào zuò shén me", "他要去看看白家月。", "tā yào qù kàn kan Bái Jiā yuè", "Cậu ấy sẽ đến thăm Bạch Gia Nguyệt."],
+    ["白家月为什么头不那么疼了？", "Bái Jiā yuè wèi shén me tóu bù nà me téng le", "因为她吃了医生开的药。", "yīn wèi tā chī le yī shēng kāi de yào", "Vì cô ấy đã uống thuốc bác sĩ kê."],
+    ["李文让白家月做什么？", "Lǐ Wén ràng Bái Jiā yuè zuò shén me", "他让白家月吃点儿东西。", "tā ràng Bái Jiā yuè chī diǎnr _ dōng xi", "Cậu ấy bảo Gia Nguyệt ăn chút gì đó."]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ và ngữ pháp mới của bài để tả tranh",
+   "cau": [
+    ["他是我的老师，也是我___好的朋友。", "tā shì wǒ de lǎo shī yě shì wǒ _ hǎo de péng you", "他是我的老师，也是我最好的朋友。", "tā shì wǒ de lǎo shī yě shì wǒ zuì hǎo de péng you", "Anh ấy là thầy giáo của tôi, cũng là người bạn thân nhất của tôi.", "ta-tranh-1"],
+    ["这是离我家最近的___，我不舒服时就来这儿买药。", "zhè shì lí wǒ jiā zuì jìn de _ wǒ bù shū fu shí jiù lái zhèr _ mǎi yào", "这是离我家最近的药店，我不舒服时就来这儿买药。", "zhè shì lí wǒ jiā zuì jìn de yào diàn wǒ bù shū fu shí jiù lái zhèr _ mǎi yào", "Đây là hiệu thuốc gần nhà tôi nhất, lúc không khỏe tôi đến đây mua thuốc.", "ta-tranh-2"],
+    ["他生病了，___。", "tā shēng bìng le _", "他生病了，头很疼。", "tā shēng bìng le tóu hěn téng", "Anh ấy bị ốm, đau đầu lắm.", "ta-tranh-3"],
+    ["看完电影，她还在那里___。", "kàn wán diàn yǐng tā hái zài nà lǐ _", "看完电影，她还在那里坐着。", "kàn wán diàn yǐng tā hái zài nà lǐ zuò zhe", "Xem phim xong, cô bé vẫn còn ngồi đó.", "ta-tranh-4"]
+   ]
+  }
+ ],
+ "anhCat": {
+  "ta-tranh-1": [115, 0.148, 0.590, 0.475, 0.713],
+  "ta-tranh-2": [115, 0.512, 0.590, 0.838, 0.713],
+  "ta-tranh-3": [115, 0.148, 0.798, 0.475, 0.919],
+  "ta-tranh-4": [115, 0.512, 0.798, 0.838, 0.919]
+ },
+ "vanDung": {
+  "tieuDe": "Đóng vai: bác sĩ và người bệnh",
+  "viDu": [
+   ["A", "你哪里不舒服？", "nǐ nǎ lǐ bù shū fu", "Anh/chị khó chịu ở đâu?"],
+   ["B", "头疼，不能动，一动就疼。", "tóu téng bù néng dòng yī dòng jiù téng", "Đau đầu, không cử động được, động vào là đau."],
+   ["A", "什么时候开始疼的？", "shén me shí hou kāi shǐ téng de", "Bắt đầu đau từ lúc nào?"],
+   ["B", "昨天晚上开始疼的。", "zuó tiān wǎn shang kāi shǐ téng de", "Từ tối hôm qua."],
+   ["A", "吃过药没有？", "chī guo yào méi yǒu", "Đã uống thuốc chưa?"],
+   ["B", "吃过了，是从药店买的药。", "chī guo le shì cóng yào diàn mǎi de yào", "Uống rồi, thuốc mua ở hiệu thuốc."]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": ["中国人喝热水的习惯", "Thói quen uống nước nóng của người Trung Quốc"],
+  "noiDung": "Nhiều người Trung Quốc có thói quen uống nước ấm hoặc nước nóng, kể cả vào mùa hè. Khi ai đó bị ốm, cảm, đau bụng, người ta thường khuyên 多喝热水 (uống nhiều nước nóng vào). Ở nhà ga, trường học, cơ quan thường có máy nước nóng để mọi người lấy nước uống.",
+  "cau": [["多喝热水", "duō hē rè shuǐ"]]
+ }
+}

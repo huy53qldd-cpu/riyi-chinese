@@ -1,0 +1,8271 @@
+{
+ "loai": "bai-co-ban",
+ "version": 1,
+ "cap": 4,
+ "bai": 1,
+ "quyen": "上",
+ "capNhatLuc": "2026-11-28",
+ "nguon": "HSK标准教程 4 (上), bài 1: bài khoá, ngữ pháp, từ vựng, bài tập sách bài tập.",
+ "ten": {
+  "trung": "简单的爱情",
+  "pinyin": [
+   "jiǎn",
+   "dān",
+   "de",
+   "ài",
+   "qíng"
+  ],
+  "viet": "Tình yêu giản dị"
+ },
+ "buoi": [
+  {
+   "so": 1,
+   "ten": "Từ vựng",
+   "moTa": "Từ mới của bài, nghĩa theo ngữ cảnh, nhãn HSK 2025, câu kiểm tra"
+  },
+  {
+   "so": 2,
+   "ten": "Ngữ pháp",
+   "moTa": "Các điểm ngữ pháp, câu tự luyện, so sánh từ gần nghĩa, câu kiểm tra"
+  },
+  {
+   "so": 3,
+   "ten": "Chữ Hán",
+   "moTa": "Chữ HSK 4 mới của bài, tập viết, câu kiểm tra"
+  },
+  {
+   "so": 4,
+   "ten": "Bài khoá",
+   "moTa": "Khởi động, nghe và đọc năm bài khoá"
+  },
+  {
+   "so": 5,
+   "ten": "Luyện tập",
+   "moTa": "Bài tập sách bài tập, chọn từ điền, trả lời, kể lại"
+  },
+  {
+   "so": 6,
+   "ten": "Ôn tập",
+   "moTa": "Kiểm tra nhanh nghĩa, mở rộng từ, vận dụng, văn hoá"
+  }
+ ],
+ "khoiDong": {
+  "tieuDe": "Ghép tên phim với áp phích",
+  "anh": [
+   "khoi-dong-A",
+   "khoi-dong-B",
+   "khoi-dong-C",
+   "khoi-dong-D",
+   "khoi-dong-E",
+   "khoi-dong-F"
+  ],
+  "tu": [
+   {
+    "trung": "西雅图未眠夜",
+    "pinyin": [
+     "Xī",
+     "yǎ",
+     "tú",
+     "Wèi",
+     "Mián",
+     "Yè"
+    ],
+    "dapAn": "D"
+   },
+   {
+    "trung": "诺丁山",
+    "pinyin": [
+     "Nuò",
+     "dīng",
+     "shān"
+    ],
+    "dapAn": "E"
+   },
+   {
+    "trung": "当男人爱上女人",
+    "pinyin": [
+     "Dāng",
+     "Nán",
+     "rén",
+     "Ài",
+     "shang",
+     "Nǚ",
+     "rén"
+    ],
+    "dapAn": "B"
+   },
+   {
+    "trung": "罗马假日",
+    "pinyin": [
+     "Luó",
+     "mǎ",
+     "Jià",
+     "rì"
+    ],
+    "dapAn": "A"
+   },
+   {
+    "trung": "罗密欧与朱丽叶",
+    "pinyin": [
+     "Luó",
+     "mì",
+     "ōu",
+     "Yǔ",
+     "Zhū",
+     "lì",
+     "yè"
+    ],
+    "dapAn": "F"
+   },
+   {
+    "trung": "泰坦尼克号",
+    "pinyin": [
+     "Tài",
+     "tǎn",
+     "ní",
+     "kè",
+     "Hào"
+    ],
+    "dapAn": "C"
+   }
+  ]
+ },
+ "hoiThoai": [
+  {
+   "so": 1,
+   "am": "01-1",
+   "boiCanh": {
+    "trung": "孙月和王静聊王静的男朋友",
+    "pinyin": [
+     "Sūn",
+     "Yuè",
+     "hé",
+     "Wáng",
+     "Jìng",
+     "liáo",
+     "Wáng",
+     "Jìng",
+     "de",
+     "nán",
+     "péng",
+     "you"
+    ],
+    "viet": "Tôn Nguyệt và Vương Tĩnh nói chuyện về bạn trai của Vương Tĩnh"
+   },
+   "cau": [
+    {
+     "trung": "听说你男朋友李进跟你是一个学校的，是你同学吗？",
+     "pinyin": [
+      "tīng",
+      "shuō",
+      "nǐ",
+      "nán",
+      "péng",
+      "you",
+      "Lǐ",
+      "Jìn",
+      "gēn",
+      "nǐ",
+      "shì",
+      "yī",
+      "ge",
+      "xué",
+      "xiào",
+      "de",
+      "",
+      "shì",
+      "nǐ",
+      "tóng",
+      "xué",
+      "ma",
+      ""
+     ],
+     "nguoi": "孙月",
+     "viet": "Nghe nói bạn trai cậu là Lý Tiến học cùng trường với cậu, là bạn học của cậu à?",
+     "nguoiPinyin": [
+      "Sūn",
+      "Yuè"
+     ]
+    },
+    {
+     "trung": "是的，他学的是新闻，我学的是法律，我和他不是一个班。",
+     "pinyin": [
+      "shì",
+      "de",
+      "",
+      "tā",
+      "xué",
+      "de",
+      "shì",
+      "xīn",
+      "wén",
+      "",
+      "wǒ",
+      "xué",
+      "de",
+      "shì",
+      "fǎ",
+      "lǜ",
+      "",
+      "wǒ",
+      "hé",
+      "tā",
+      "bù",
+      "shì",
+      "yī",
+      "ge",
+      "bān",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (是).",
+     "nguoi": "王静",
+     "viet": "Đúng vậy, anh ấy học báo chí, mình học luật, mình với anh ấy không cùng lớp.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Jìng"
+     ]
+    },
+    {
+     "trung": "那你们俩是怎么认识的？",
+     "pinyin": [
+      "nà",
+      "nǐ",
+      "men",
+      "liǎ",
+      "shì",
+      "zěn",
+      "me",
+      "rèn",
+      "shi",
+      "de",
+      ""
+     ],
+     "nguoi": "孙月",
+     "viet": "Thế hai người quen nhau thế nào?",
+     "nguoiPinyin": [
+      "Sūn",
+      "Yuè"
+     ]
+    },
+    {
+     "trung": "我们是在一次足球比赛中认识的。我们班跟他们班比赛，他一个人踢进两个球，我对他印象很深，后来就慢慢熟悉了。",
+     "pinyin": [
+      "wǒ",
+      "men",
+      "shì",
+      "zài",
+      "yī",
+      "cì",
+      "zú",
+      "qiú",
+      "bǐ",
+      "sài",
+      "zhōng",
+      "rèn",
+      "shi",
+      "de",
+      "",
+      "wǒ",
+      "men",
+      "bān",
+      "gēn",
+      "tā",
+      "men",
+      "bān",
+      "bǐ",
+      "sài",
+      "",
+      "tā",
+      "yī",
+      "ge",
+      "rén",
+      "tī",
+      "jìn",
+      "liǎng",
+      "ge",
+      "qiú",
+      "",
+      "wǒ",
+      "duì",
+      "tā",
+      "yìn",
+      "xiàng",
+      "hěn",
+      "shēn",
+      "",
+      "hòu",
+      "lái",
+      "jiù",
+      "màn",
+      "màn",
+      "shú",
+      "xi",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (次).",
+     "nguoi": "王静",
+     "viet": "Bọn mình quen nhau trong một trận bóng đá. Lớp mình đấu với lớp anh ấy, một mình anh ấy ghi hai bàn, mình có ấn tượng rất sâu về anh ấy, về sau thì dần dần thân quen.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Jìng"
+     ]
+    },
+    {
+     "trung": "你为什么喜欢他？",
+     "pinyin": [
+      "nǐ",
+      "wèi",
+      "shén",
+      "me",
+      "xǐ",
+      "huan",
+      "tā",
+      ""
+     ],
+     "nguoi": "孙月",
+     "viet": "Sao cậu lại thích anh ấy?",
+     "nguoiPinyin": [
+      "Sūn",
+      "Yuè"
+     ]
+    },
+    {
+     "trung": "他不仅足球踢得好，性格也不错。",
+     "pinyin": [
+      "tā",
+      "bù",
+      "jǐn",
+      "zú",
+      "qiú",
+      "tī",
+      "de",
+      "hǎo",
+      "",
+      "xìng",
+      "gé",
+      "yě",
+      "bù",
+      "cuò",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (错).",
+     "nguoi": "王静",
+     "viet": "Anh ấy không những đá bóng giỏi mà tính cách cũng tốt.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Jìng"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "法律",
+     "pinyin": [
+      "fǎ",
+      "lǜ"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "pháp luật, luật",
+     "idTuVung": "tu-1187",
+     "capHsk": 4
+    },
+    {
+     "trung": "俩",
+     "pinyin": [
+      "liǎ"
+     ],
+     "tuLoai": "số lượng từ",
+     "viet": "hai (người), cả hai",
+     "idTuVung": "tu-1460",
+     "capHsk": 4
+    },
+    {
+     "trung": "印象",
+     "pinyin": [
+      "yìn",
+      "xiàng"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "ấn tượng",
+     "idTuVung": "tu-1873",
+     "capHsk": 4
+    },
+    {
+     "trung": "深",
+     "pinyin": [
+      "shēn"
+     ],
+     "tuLoai": "tính từ",
+     "viet": "sâu, sâu sắc",
+     "idTuVung": "tu-1641",
+     "capHsk": 4
+    },
+    {
+     "trung": "熟悉",
+     "pinyin": [
+      "shú",
+      "xi"
+     ],
+     "tuLoai": "động từ",
+     "viet": "quen thuộc, hiểu rõ",
+     "idTuVung": "tu-1701",
+     "capHsk": 4
+    },
+    {
+     "trung": "不仅",
+     "pinyin": [
+      "bù",
+      "jǐn"
+     ],
+     "tuLoai": "liên từ",
+     "viet": "không những, không chỉ",
+     "idTuVung": "tu-1054",
+     "capHsk": 4
+    },
+    {
+     "trung": "性格",
+     "pinyin": [
+      "xìng",
+      "gé"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "tính cách",
+     "idTuVung": "tu-1823",
+     "capHsk": 4
+    }
+   ],
+   "tenRieng": [
+    {
+     "trung": "孙月",
+     "pinyin": [
+      "Sūn",
+      "Yuè"
+     ],
+     "viet": "Tôn Nguyệt (tên người)"
+    },
+    {
+     "trung": "王静",
+     "pinyin": [
+      "Wáng",
+      "Jìng"
+     ],
+     "viet": "Vương Tĩnh (tên người)"
+    },
+    {
+     "trung": "李进",
+     "pinyin": [
+      "Lǐ",
+      "Jìn"
+     ],
+     "viet": "Lý Tiến (tên người)"
+    }
+   ]
+  },
+  {
+   "so": 2,
+   "am": "01-2",
+   "boiCanh": {
+    "trung": "王静跟李老师聊她要结婚的事情",
+    "pinyin": [
+     "Wáng",
+     "Jìng",
+     "gēn",
+     "Lǐ",
+     "lǎo",
+     "shī",
+     "liáo",
+     "tā",
+     "yào",
+     "jié",
+     "hūn",
+     "de",
+     "shì",
+     "qing"
+    ],
+    "ghiChuBienDieu": "李 đọc thành thanh 2 khi đứng trước thanh 3 (老).",
+    "viet": "Vương Tĩnh nói chuyện với thầy Lý về việc mình sắp kết hôn"
+   },
+   "cau": [
+    {
+     "trung": "李老师，我下个月5号就要结婚了。",
+     "pinyin": [
+      "Lǐ",
+      "lǎo",
+      "shī",
+      "",
+      "wǒ",
+      "xià",
+      "ge",
+      "yuè",
+      "wǔ",
+      "hào",
+      "jiù",
+      "yào",
+      "jié",
+      "hūn",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "李 đọc thành thanh 2 khi đứng trước thanh 3 (老).",
+     "nguoi": "王静",
+     "viet": "Thầy Lý ơi, ngày 5 tháng sau em kết hôn rồi ạ.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Jìng"
+     ]
+    },
+    {
+     "trung": "你是在开玩笑吧？你们不是才认识一个月？",
+     "pinyin": [
+      "nǐ",
+      "shì",
+      "zài",
+      "kāi",
+      "wán",
+      "xiào",
+      "ba",
+      "",
+      "nǐ",
+      "men",
+      "bù",
+      "shì",
+      "cái",
+      "rèn",
+      "shi",
+      "yī",
+      "ge",
+      "yuè",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (是).",
+     "nguoi": "李老师",
+     "viet": "Em đang đùa phải không? Chẳng phải hai em mới quen nhau một tháng sao?",
+     "nguoiPinyin": [
+      "Lǐ",
+      "lǎo",
+      "shī"
+     ]
+    },
+    {
+     "trung": "虽然我们认识的时间不长，但我从来没这么快乐过。",
+     "pinyin": [
+      "suī",
+      "rán",
+      "wǒ",
+      "men",
+      "rèn",
+      "shi",
+      "de",
+      "shí",
+      "jiān",
+      "bù",
+      "cháng",
+      "",
+      "dàn",
+      "wǒ",
+      "cóng",
+      "lái",
+      "méi",
+      "zhè",
+      "me",
+      "kuài",
+      "lè",
+      "guo",
+      ""
+     ],
+     "nguoi": "王静",
+     "viet": "Tuy bọn em quen nhau chưa lâu, nhưng em chưa bao giờ vui như thế này.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Jìng"
+     ]
+    },
+    {
+     "trung": "两个人在一起，最好能有共同的兴趣和爱好。",
+     "pinyin": [
+      "liǎng",
+      "ge",
+      "rén",
+      "zài",
+      "yī",
+      "qǐ",
+      "",
+      "zuì",
+      "hǎo",
+      "néng",
+      "yǒu",
+      "gòng",
+      "tóng",
+      "de",
+      "xìng",
+      "qù",
+      "hé",
+      "ài",
+      "hào",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (起).",
+     "nguoi": "李老师",
+     "viet": "Hai người ở bên nhau thì tốt nhất nên có chung sở thích.",
+     "nguoiPinyin": [
+      "Lǐ",
+      "lǎo",
+      "shī"
+     ]
+    },
+    {
+     "trung": "我们有很多共同的爱好，经常一起打球、唱歌、做菜。",
+     "pinyin": [
+      "wǒ",
+      "men",
+      "yǒu",
+      "hěn",
+      "duō",
+      "gòng",
+      "tóng",
+      "de",
+      "ài",
+      "hào",
+      "",
+      "jīng",
+      "cháng",
+      "yī",
+      "qǐ",
+      "dǎ",
+      "qiú",
+      "",
+      "chàng",
+      "gē",
+      "",
+      "zuò",
+      "cài",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (起). 有 đọc thành thanh 2 khi đứng trước thanh 3 (很). 起 đọc thành thanh 2 khi đứng trước thanh 3 (打).",
+     "nguoi": "王静",
+     "viet": "Bọn em có nhiều sở thích chung, thường cùng nhau chơi bóng, hát, nấu ăn.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Jìng"
+     ]
+    },
+    {
+     "trung": "看来你真的找到适合你的人了。祝你们幸福！",
+     "pinyin": [
+      "kàn",
+      "lái",
+      "nǐ",
+      "zhēn",
+      "de",
+      "zhǎo",
+      "dào",
+      "shì",
+      "hé",
+      "nǐ",
+      "de",
+      "rén",
+      "le",
+      "",
+      "zhù",
+      "nǐ",
+      "men",
+      "xìng",
+      "fú",
+      ""
+     ],
+     "nguoi": "李老师",
+     "viet": "Xem ra em thật sự đã tìm được người hợp với mình rồi. Chúc hai em hạnh phúc!",
+     "nguoiPinyin": [
+      "Lǐ",
+      "lǎo",
+      "shī"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "开玩笑",
+     "pinyin": [
+      "kāi",
+      "wán",
+      "xiào"
+     ],
+     "tuLoai": "động từ",
+     "viet": "nói đùa, đùa",
+     "idTuVung": "tu-1419",
+     "capHsk": 4
+    },
+    {
+     "trung": "从来",
+     "pinyin": [
+      "cóng",
+      "lái"
+     ],
+     "tuLoai": "phó từ",
+     "viet": "từ trước đến nay",
+     "idTuVung": "tu-1103",
+     "capHsk": 4
+    },
+    {
+     "trung": "最好",
+     "pinyin": [
+      "zuì",
+      "hǎo"
+     ],
+     "tuLoai": "phó từ",
+     "viet": "tốt nhất là",
+     "idTuVung": "tu-0996",
+     "capHsk": 3
+    },
+    {
+     "trung": "共同",
+     "pinyin": [
+      "gòng",
+      "tóng"
+     ],
+     "tuLoai": "tính từ",
+     "viet": "chung, cùng",
+     "idTuVung": "tu-1258",
+     "capHsk": 4
+    },
+    {
+     "trung": "适合",
+     "pinyin": [
+      "shì",
+      "hé"
+     ],
+     "tuLoai": "động từ",
+     "viet": "phù hợp, hợp với",
+     "idTuVung": "tu-1659",
+     "capHsk": 4
+    },
+    {
+     "trung": "幸福",
+     "pinyin": [
+      "xìng",
+      "fú"
+     ],
+     "tuLoai": "tính từ",
+     "viet": "hạnh phúc",
+     "idTuVung": "tu-1822",
+     "capHsk": 4
+    }
+   ],
+   "tenRieng": [
+    {
+     "trung": "李",
+     "pinyin": [
+      "Lǐ"
+     ],
+     "viet": "Lý (họ)"
+    }
+   ]
+  },
+  {
+   "so": 3,
+   "am": "01-3",
+   "boiCanh": {
+    "trung": "高老师和李老师聊结婚后的生活",
+    "pinyin": [
+     "Gāo",
+     "lǎo",
+     "shī",
+     "hé",
+     "Lǐ",
+     "lǎo",
+     "shī",
+     "liáo",
+     "jié",
+     "hūn",
+     "hòu",
+     "de",
+     "shēng",
+     "huó"
+    ],
+    "ghiChuBienDieu": "李 đọc thành thanh 2 khi đứng trước thanh 3 (老).",
+    "viet": "Cô Cao và thầy Lý nói chuyện về cuộc sống sau khi kết hôn"
+   },
+   "cau": [
+    {
+     "trung": "听说您跟妻子结婚快二十年了？",
+     "pinyin": [
+      "tīng",
+      "shuō",
+      "nín",
+      "gēn",
+      "qī",
+      "zi",
+      "jié",
+      "hūn",
+      "kuài",
+      "èr",
+      "shí",
+      "nián",
+      "le",
+      ""
+     ],
+     "nguoi": "高老师",
+     "viet": "Nghe nói thầy với vợ cưới nhau sắp được hai mươi năm rồi?",
+     "nguoiPinyin": [
+      "Gāo",
+      "lǎo",
+      "shī"
+     ]
+    },
+    {
+     "trung": "到6月9号，我们就结婚二十年了。这么多年，我们的生活一直挺幸福的。",
+     "pinyin": [
+      "dào",
+      "liù",
+      "yuè",
+      "jiǔ",
+      "hào",
+      "",
+      "wǒ",
+      "men",
+      "jiù",
+      "jié",
+      "hūn",
+      "èr",
+      "shí",
+      "nián",
+      "le",
+      "",
+      "zhè",
+      "me",
+      "duō",
+      "nián",
+      "",
+      "wǒ",
+      "men",
+      "de",
+      "shēng",
+      "huó",
+      "yī",
+      "zhí",
+      "tǐng",
+      "xìng",
+      "fú",
+      "de",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (直).",
+     "nguoi": "李老师",
+     "viet": "Đến ngày 9 tháng 6 là chúng tôi cưới nhau tròn hai mươi năm. Bấy nhiêu năm, cuộc sống của chúng tôi lúc nào cũng khá hạnh phúc.",
+     "nguoiPinyin": [
+      "Lǐ",
+      "lǎo",
+      "shī"
+     ]
+    },
+    {
+     "trung": "我和丈夫刚结婚的时候，每天都觉得很新鲜，在一起有说不完的话。但是现在……",
+     "pinyin": [
+      "wǒ",
+      "hé",
+      "zhàng",
+      "fu",
+      "gāng",
+      "jié",
+      "hūn",
+      "de",
+      "shí",
+      "hou",
+      "",
+      "měi",
+      "tiān",
+      "dōu",
+      "jué",
+      "de",
+      "hěn",
+      "xīn",
+      "xiān",
+      "",
+      "zài",
+      "yī",
+      "qǐ",
+      "yǒu",
+      "shuō",
+      "bu",
+      "wán",
+      "de",
+      "huà",
+      "",
+      "dàn",
+      "shì",
+      "xiàn",
+      "zài",
+      "",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (起). 起 đọc thành thanh 2 khi đứng trước thanh 3 (有).",
+     "nguoi": "高老师",
+     "viet": "Hồi tôi với chồng mới cưới, ngày nào cũng thấy mới mẻ, ở bên nhau nói mãi không hết chuyện. Nhưng bây giờ thì……",
+     "nguoiPinyin": [
+      "Gāo",
+      "lǎo",
+      "shī"
+     ]
+    },
+    {
+     "trung": "两个人共同生活，只有浪漫和新鲜感是不够的。",
+     "pinyin": [
+      "liǎng",
+      "ge",
+      "rén",
+      "gòng",
+      "tóng",
+      "shēng",
+      "huó",
+      "",
+      "zhǐ",
+      "yǒu",
+      "làng",
+      "màn",
+      "hé",
+      "xīn",
+      "xiān",
+      "gǎn",
+      "shì",
+      "bù",
+      "gòu",
+      "de",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (够). 只 đọc thành thanh 2 khi đứng trước thanh 3 (有).",
+     "nguoi": "李老师",
+     "viet": "Hai người chung sống, chỉ có lãng mạn và cảm giác mới mẻ thì không đủ.",
+     "nguoiPinyin": [
+      "Lǐ",
+      "lǎo",
+      "shī"
+     ]
+    },
+    {
+     "trung": "您说的对！我现在每天看到的都是他的缺点。",
+     "pinyin": [
+      "nín",
+      "shuō",
+      "de",
+      "duì",
+      "",
+      "wǒ",
+      "xiàn",
+      "zài",
+      "měi",
+      "tiān",
+      "kàn",
+      "dào",
+      "de",
+      "dōu",
+      "shì",
+      "tā",
+      "de",
+      "quē",
+      "diǎn",
+      ""
+     ],
+     "nguoi": "高老师",
+     "viet": "Thầy nói đúng! Bây giờ ngày nào tôi cũng chỉ thấy khuyết điểm của anh ấy.",
+     "nguoiPinyin": [
+      "Gāo",
+      "lǎo",
+      "shī"
+     ]
+    },
+    {
+     "trung": "两个人在一起时间长了，就会有很多问题。只有接受了他的缺点，你们才能更好地一起生活。",
+     "pinyin": [
+      "liǎng",
+      "ge",
+      "rén",
+      "zài",
+      "yī",
+      "qǐ",
+      "shí",
+      "jiān",
+      "cháng",
+      "le",
+      "",
+      "jiù",
+      "huì",
+      "yǒu",
+      "hěn",
+      "duō",
+      "wèn",
+      "tí",
+      "",
+      "zhǐ",
+      "yǒu",
+      "jiē",
+      "shòu",
+      "le",
+      "tā",
+      "de",
+      "quē",
+      "diǎn",
+      "",
+      "nǐ",
+      "men",
+      "cái",
+      "néng",
+      "gèng",
+      "hǎo",
+      "de",
+      "yī",
+      "qǐ",
+      "shēng",
+      "huó",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (起). 一 đọc thành yì vì đứng trước thanh 3 (起). 有 đọc thành thanh 2 khi đứng trước thanh 3 (很). 只 đọc thành thanh 2 khi đứng trước thanh 3 (有).",
+     "nguoi": "李老师",
+     "viet": "Hai người ở bên nhau lâu thì sẽ nảy sinh nhiều vấn đề. Chỉ khi chấp nhận khuyết điểm của anh ấy, hai người mới sống với nhau tốt hơn được.",
+     "nguoiPinyin": [
+      "Lǐ",
+      "lǎo",
+      "shī"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "生活",
+     "pinyin": [
+      "shēng",
+      "huó"
+     ],
+     "tuLoai": "danh từ / động từ",
+     "viet": "cuộc sống; sống",
+     "idTuVung": "tu-0829",
+     "capHsk": 3
+    },
+    {
+     "trung": "刚",
+     "pinyin": [
+      "gāng"
+     ],
+     "tuLoai": "phó từ",
+     "viet": "vừa mới",
+     "idTuVung": "tu-0639",
+     "capHsk": 3
+    },
+    {
+     "trung": "浪漫",
+     "pinyin": [
+      "làng",
+      "màn"
+     ],
+     "tuLoai": "tính từ",
+     "viet": "lãng mạn",
+     "idTuVung": "tu-1454",
+     "capHsk": 4
+    },
+    {
+     "trung": "够",
+     "pinyin": [
+      "gòu"
+     ],
+     "tuLoai": "động từ",
+     "viet": "đủ",
+     "idTuVung": "tu-1260",
+     "capHsk": 4
+    },
+    {
+     "trung": "缺点",
+     "pinyin": [
+      "quē",
+      "diǎn"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "khuyết điểm, nhược điểm",
+     "idTuVung": "tu-1604",
+     "capHsk": 4
+    },
+    {
+     "trung": "接受",
+     "pinyin": [
+      "jiē",
+      "shòu"
+     ],
+     "tuLoai": "động từ",
+     "viet": "chấp nhận, tiếp nhận",
+     "idTuVung": "tu-1374",
+     "capHsk": 4
+    }
+   ],
+   "tenRieng": [
+    {
+     "trung": "高",
+     "pinyin": [
+      "Gāo"
+     ],
+     "viet": "Cao (họ)"
+    }
+   ]
+  },
+  {
+   "so": 4,
+   "am": "01-4",
+   "doanVan": true,
+   "dauDoan": [
+    0
+   ],
+   "cau": [
+    {
+     "trung": "很多女孩子羡慕浪漫的爱情。",
+     "pinyin": [
+      "hěn",
+      "duō",
+      "nǚ",
+      "hái",
+      "zi",
+      "xiàn",
+      "mù",
+      "làng",
+      "màn",
+      "de",
+      "ài",
+      "qíng",
+      ""
+     ],
+     "viet": "Nhiều cô gái ngưỡng mộ tình yêu lãng mạn."
+    },
+    {
+     "trung": "那什么是浪漫呢？",
+     "pinyin": [
+      "nà",
+      "shén",
+      "me",
+      "shì",
+      "làng",
+      "màn",
+      "ne",
+      ""
+     ],
+     "viet": "Vậy lãng mạn là gì?"
+    },
+    {
+     "trung": "年轻人说：浪漫是她想要月亮时，你不会给她星星；",
+     "pinyin": [
+      "nián",
+      "qīng",
+      "rén",
+      "shuō",
+      "",
+      "làng",
+      "màn",
+      "shì",
+      "tā",
+      "xiǎng",
+      "yào",
+      "yuè",
+      "liang",
+      "shí",
+      "",
+      "nǐ",
+      "bù",
+      "huì",
+      "gěi",
+      "tā",
+      "xīng",
+      "xing",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (会).",
+     "viet": "Người trẻ nói: lãng mạn là khi cô ấy muốn mặt trăng, anh sẽ không đưa cô ấy ngôi sao;"
+    },
+    {
+     "trung": "中年人说：浪漫是即使晚上加班到零点，到家时，自己家里也还亮着灯；",
+     "pinyin": [
+      "zhōng",
+      "nián",
+      "rén",
+      "shuō",
+      "",
+      "làng",
+      "màn",
+      "shì",
+      "jí",
+      "shǐ",
+      "wǎn",
+      "shang",
+      "jiā",
+      "bān",
+      "dào",
+      "líng",
+      "diǎn",
+      "",
+      "dào",
+      "jiā",
+      "shí",
+      "",
+      "zì",
+      "jǐ",
+      "jiā",
+      "li",
+      "yě",
+      "hái",
+      "liàng",
+      "zhe",
+      "dēng",
+      ""
+     ],
+     "ghiChuBienDieu": "使 đọc thành thanh 2 khi đứng trước thanh 3 (晚).",
+     "viet": "Người trung niên nói: lãng mạn là dù tối tăng ca đến nửa đêm, lúc về tới nơi, nhà mình vẫn còn sáng đèn;"
+    },
+    {
+     "trung": "老年人说：浪漫其实就像歌中唱的那样，“我能想到最浪漫的事，就是和你一起慢慢变老。”",
+     "pinyin": [
+      "lǎo",
+      "nián",
+      "rén",
+      "shuō",
+      "",
+      "làng",
+      "màn",
+      "qí",
+      "shí",
+      "jiù",
+      "xiàng",
+      "gē",
+      "zhōng",
+      "chàng",
+      "de",
+      "nà",
+      "yàng",
+      "",
+      "",
+      "wǒ",
+      "néng",
+      "xiǎng",
+      "dào",
+      "zuì",
+      "làng",
+      "màn",
+      "de",
+      "shì",
+      "",
+      "jiù",
+      "shì",
+      "hé",
+      "nǐ",
+      "yī",
+      "qǐ",
+      "màn",
+      "màn",
+      "biàn",
+      "lǎo",
+      "",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (起).",
+     "viet": "Người già nói: lãng mạn thật ra giống như lời bài hát: “Điều lãng mạn nhất anh nghĩ ra được là cùng em từ từ già đi.”"
+    },
+    {
+     "trung": "其实，让我们感动的，就是生活中简单的爱情。",
+     "pinyin": [
+      "qí",
+      "shí",
+      "",
+      "ràng",
+      "wǒ",
+      "men",
+      "gǎn",
+      "dòng",
+      "de",
+      "",
+      "jiù",
+      "shì",
+      "shēng",
+      "huó",
+      "zhōng",
+      "jiǎn",
+      "dān",
+      "de",
+      "ài",
+      "qíng",
+      ""
+     ],
+     "viet": "Thật ra, điều khiến chúng ta cảm động chính là tình yêu giản dị trong cuộc sống."
+    },
+    {
+     "trung": "有时候，简单就是最大的幸福。",
+     "pinyin": [
+      "yǒu",
+      "shí",
+      "hou",
+      "",
+      "jiǎn",
+      "dān",
+      "jiù",
+      "shì",
+      "zuì",
+      "dà",
+      "de",
+      "xìng",
+      "fú",
+      ""
+     ],
+     "viet": "Có khi, giản dị chính là hạnh phúc lớn nhất."
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "羡慕",
+     "pinyin": [
+      "xiàn",
+      "mù"
+     ],
+     "tuLoai": "động từ",
+     "viet": "ngưỡng mộ, hâm mộ",
+     "idTuVung": "tu-1803",
+     "capHsk": 4
+    },
+    {
+     "trung": "爱情",
+     "pinyin": [
+      "ài",
+      "qíng"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "tình yêu (nam nữ)",
+     "idTuVung": "tu-1002",
+     "capHsk": 4
+    },
+    {
+     "trung": "星星",
+     "pinyin": [
+      "xīng",
+      "xing"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "ngôi sao",
+     "boSung": true,
+     "idTuVung": "tu-1824",
+     "capHsk": 4
+    },
+    {
+     "trung": "即使",
+     "pinyin": [
+      "jí",
+      "shǐ"
+     ],
+     "tuLoai": "liên từ",
+     "viet": "cho dù, ngay cả khi",
+     "idTuVung": "tu-1403",
+     "capHsk": 4
+    },
+    {
+     "trung": "加班",
+     "pinyin": [
+      "jiā",
+      "bān"
+     ],
+     "tuLoai": "động từ",
+     "viet": "tăng ca, làm thêm giờ",
+     "idTuVung": "tu-1322",
+     "capHsk": 4
+    },
+    {
+     "trung": "亮",
+     "pinyin": [
+      "liàng"
+     ],
+     "tuLoai": "động từ",
+     "viet": "sáng, bật sáng",
+     "boSung": true,
+     "idTuVung": "tu-1464",
+     "capHsk": 4
+    },
+    {
+     "trung": "感动",
+     "pinyin": [
+      "gǎn",
+      "dòng"
+     ],
+     "tuLoai": "động từ",
+     "viet": "cảm động, xúc động",
+     "idTuVung": "tu-1225",
+     "capHsk": 4
+    }
+   ]
+  },
+  {
+   "so": 5,
+   "am": "01-5",
+   "doanVan": true,
+   "dauDoan": [
+    0,
+    2
+   ],
+   "cau": [
+    {
+     "trung": "说到结婚，人们就会很自然地想起爱情。",
+     "pinyin": [
+      "shuō",
+      "dào",
+      "jié",
+      "hūn",
+      "",
+      "rén",
+      "men",
+      "jiù",
+      "huì",
+      "hěn",
+      "zì",
+      "rán",
+      "de",
+      "xiǎng",
+      "qǐ",
+      "ài",
+      "qíng",
+      ""
+     ],
+     "ghiChuBienDieu": "想 đọc thành thanh 2 khi đứng trước thanh 3 (起).",
+     "viet": "Nói đến kết hôn, người ta sẽ tự nhiên nghĩ ngay đến tình yêu."
+    },
+    {
+     "trung": "爱情是结婚的重要原因，但两个人共同生活，不仅需要浪漫的爱情，更需要性格上互相吸引。",
+     "pinyin": [
+      "ài",
+      "qíng",
+      "shì",
+      "jié",
+      "hūn",
+      "de",
+      "zhòng",
+      "yào",
+      "yuán",
+      "yīn",
+      "",
+      "dàn",
+      "liǎng",
+      "ge",
+      "rén",
+      "gòng",
+      "tóng",
+      "shēng",
+      "huó",
+      "",
+      "bù",
+      "jǐn",
+      "xū",
+      "yào",
+      "làng",
+      "màn",
+      "de",
+      "ài",
+      "qíng",
+      "",
+      "gèng",
+      "xū",
+      "yào",
+      "xìng",
+      "gé",
+      "shang",
+      "hù",
+      "xiāng",
+      "xī",
+      "yǐn",
+      ""
+     ],
+     "viet": "Tình yêu là lý do quan trọng để kết hôn, nhưng hai người chung sống không chỉ cần tình yêu lãng mạn mà càng cần thu hút lẫn nhau về tính cách."
+    },
+    {
+     "trung": "我丈夫是个很幽默的人。",
+     "pinyin": [
+      "wǒ",
+      "zhàng",
+      "fu",
+      "shì",
+      "ge",
+      "hěn",
+      "yōu",
+      "mò",
+      "de",
+      "rén",
+      ""
+     ],
+     "viet": "Chồng tôi là người rất hài hước."
+    },
+    {
+     "trung": "即使是很普通的事情，从他嘴里说出来也会变得很有意思。",
+     "pinyin": [
+      "jí",
+      "shǐ",
+      "shì",
+      "hěn",
+      "pǔ",
+      "tōng",
+      "de",
+      "shì",
+      "qing",
+      "",
+      "cóng",
+      "tā",
+      "zuǐ",
+      "li",
+      "shuō",
+      "chu",
+      "lai",
+      "yě",
+      "huì",
+      "biàn",
+      "de",
+      "hěn",
+      "yǒu",
+      "yì",
+      "si",
+      ""
+     ],
+     "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (普). 很 đọc thành thanh 2 khi đứng trước thanh 3 (有).",
+     "viet": "Ngay cả chuyện rất bình thường, từ miệng anh ấy nói ra cũng trở nên rất thú vị."
+    },
+    {
+     "trung": "在我难过的时候，他总是有办法让我高兴起来。",
+     "pinyin": [
+      "zài",
+      "wǒ",
+      "nán",
+      "guò",
+      "de",
+      "shí",
+      "hou",
+      "",
+      "tā",
+      "zǒng",
+      "shì",
+      "yǒu",
+      "bàn",
+      "fǎ",
+      "ràng",
+      "wǒ",
+      "gāo",
+      "xìng",
+      "qi",
+      "lai",
+      ""
+     ],
+     "viet": "Những lúc tôi buồn, anh ấy luôn có cách làm tôi vui lên."
+    },
+    {
+     "trung": "而且他的脾气也不错，结婚快十年了，我们俩几乎没因为什么事红过脸，很多人都特别羡慕我们。",
+     "pinyin": [
+      "ér",
+      "qiě",
+      "tā",
+      "de",
+      "pí",
+      "qi",
+      "yě",
+      "bù",
+      "cuò",
+      "",
+      "jié",
+      "hūn",
+      "kuài",
+      "shí",
+      "nián",
+      "le",
+      "",
+      "wǒ",
+      "men",
+      "liǎ",
+      "jī",
+      "hū",
+      "méi",
+      "yīn",
+      "wèi",
+      "shén",
+      "me",
+      "shì",
+      "hóng",
+      "guo",
+      "liǎn",
+      "",
+      "hěn",
+      "duō",
+      "rén",
+      "dōu",
+      "tè",
+      "bié",
+      "xiàn",
+      "mù",
+      "wǒ",
+      "men",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (错).",
+     "viet": "Hơn nữa tính khí anh ấy cũng tốt, cưới nhau gần mười năm, hai chúng tôi hầu như chưa từng to tiếng vì chuyện gì, nhiều người rất ngưỡng mộ chúng tôi."
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "自然",
+     "pinyin": [
+      "zì",
+      "rán"
+     ],
+     "tuLoai": "phó từ",
+     "viet": "tự nhiên, đương nhiên",
+     "idTuVung": "tu-1980",
+     "capHsk": 4
+    },
+    {
+     "trung": "原因",
+     "pinyin": [
+      "yuán",
+      "yīn"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "nguyên nhân, lý do",
+     "idTuVung": "tu-1899",
+     "capHsk": 4
+    },
+    {
+     "trung": "互相",
+     "pinyin": [
+      "hù",
+      "xiāng"
+     ],
+     "tuLoai": "phó từ",
+     "viet": "lẫn nhau",
+     "idTuVung": "tu-1318",
+     "capHsk": 4
+    },
+    {
+     "trung": "吸引",
+     "pinyin": [
+      "xī",
+      "yǐn"
+     ],
+     "tuLoai": "động từ",
+     "viet": "thu hút, hấp dẫn",
+     "idTuVung": "tu-1835",
+     "capHsk": 4
+    },
+    {
+     "trung": "幽默",
+     "pinyin": [
+      "yōu",
+      "mò"
+     ],
+     "tuLoai": "tính từ",
+     "viet": "hài hước",
+     "idTuVung": "tu-1885",
+     "capHsk": 4
+    },
+    {
+     "trung": "脾气",
+     "pinyin": [
+      "pí",
+      "qi"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "tính khí, tính nết",
+     "idTuVung": "tu-1556",
+     "capHsk": 4
+    }
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": {
+    "trung": "不仅……也/还/而且……",
+    "viet": "Không những… mà còn…"
+   },
+   "mau": "不仅 A，也 / 还 / 而且 B",
+   "giaiThich": "不仅 là liên từ, đứng ở vế đầu; vế sau thường có 也, 还 hoặc 而且 đi kèm, nghĩa là ngoài điều ở vế đầu còn thêm một điều nữa (tăng tiến). Hai vế CÙNG chủ ngữ: 不仅 đứng SAU chủ ngữ. Hai vế KHÁC chủ ngữ: 不仅 đứng TRƯỚC chủ ngữ của vế đầu. Gần giống \"không những… mà còn…\" của tiếng Việt.",
+   "viDu": [
+    {
+     "trung": "他不仅足球踢得好，性格也不错。",
+     "pinyin": [
+      "tā",
+      "bù",
+      "jǐn",
+      "zú",
+      "qiú",
+      "tī",
+      "de",
+      "hǎo",
+      "",
+      "xìng",
+      "gé",
+      "yě",
+      "bù",
+      "cuò",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (错).",
+     "viet": "Anh ấy không những đá bóng giỏi mà tính cách cũng tốt."
+    },
+    {
+     "trung": "小时候，他经常生病，所以每天都去跑步锻炼身体。谁也没有想到，长大以后，他不仅身体健康，还成了一名长跑运动员。",
+     "pinyin": [
+      "xiǎo",
+      "shí",
+      "hou",
+      "",
+      "tā",
+      "jīng",
+      "cháng",
+      "shēng",
+      "bìng",
+      "",
+      "suǒ",
+      "yǐ",
+      "měi",
+      "tiān",
+      "dōu",
+      "qù",
+      "pǎo",
+      "bù",
+      "duàn",
+      "liàn",
+      "shēn",
+      "tǐ",
+      "",
+      "shéi",
+      "yě",
+      "méi",
+      "yǒu",
+      "xiǎng",
+      "dào",
+      "",
+      "zhǎng",
+      "dà",
+      "yǐ",
+      "hòu",
+      "",
+      "tā",
+      "bù",
+      "jǐn",
+      "shēn",
+      "tǐ",
+      "jiàn",
+      "kāng",
+      "",
+      "hái",
+      "chéng",
+      "le",
+      "yī",
+      "míng",
+      "cháng",
+      "pǎo",
+      "yùn",
+      "dòng",
+      "yuán",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (名). 所以每: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu. 有 đọc thành thanh 2 khi đứng trước thanh 3 (想).",
+     "viet": "Hồi nhỏ cậu ấy hay ốm nên ngày nào cũng chạy bộ rèn luyện sức khoẻ. Không ai ngờ lớn lên cậu ấy không những khoẻ mạnh mà còn trở thành vận động viên chạy đường dài."
+    },
+    {
+     "trung": "我打算去云南玩儿，听说那边不仅很美，而且人也非常热情。",
+     "pinyin": [
+      "wǒ",
+      "dǎ",
+      "suàn",
+      "qù",
+      "Yún",
+      "nán",
+      "wánr",
+      "",
+      "",
+      "tīng",
+      "shuō",
+      "nà",
+      "biān",
+      "bù",
+      "jǐn",
+      "hěn",
+      "měi",
+      "",
+      "ér",
+      "qiě",
+      "rén",
+      "yě",
+      "fēi",
+      "cháng",
+      "rè",
+      "qíng",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (打). 仅很美: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "viet": "Tôi định đi Vân Nam chơi, nghe nói bên đó không những rất đẹp mà người cũng rất nhiệt tình."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "李老师不仅喜欢看电影，___。",
+      "pinyin": [
+       "Lǐ",
+       "lǎo",
+       "shī",
+       "bù",
+       "jǐn",
+       "xǐ",
+       "huan",
+       "kàn",
+       "diàn",
+       "yǐng",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "李 đọc thành thanh 2 khi đứng trước thanh 3 (老). 仅 đọc thành thanh 2 khi đứng trước thanh 3 (喜)."
+     },
+     "goiY": "也",
+     "mau": {
+      "trung": "李老师不仅喜欢看电影，也喜欢听音乐。",
+      "pinyin": [
+       "Lǐ",
+       "lǎo",
+       "shī",
+       "bù",
+       "jǐn",
+       "xǐ",
+       "huan",
+       "kàn",
+       "diàn",
+       "yǐng",
+       "",
+       "yě",
+       "xǐ",
+       "huan",
+       "tīng",
+       "yīn",
+       "yuè",
+       ""
+      ],
+      "ghiChuBienDieu": "李 đọc thành thanh 2 khi đứng trước thanh 3 (老). 仅 đọc thành thanh 2 khi đứng trước thanh 3 (喜). 也 đọc thành thanh 2 khi đứng trước thanh 3 (喜).",
+      "viet": "Thầy Lý không những thích xem phim mà còn thích nghe nhạc."
+     }
+    },
+    {
+     "de": {
+      "trung": "他___，还喜欢游泳。",
+      "pinyin": [
+       "tā",
+       "",
+       "",
+       "",
+       "",
+       "hái",
+       "xǐ",
+       "huan",
+       "yóu",
+       "yǒng",
+       ""
+      ]
+     },
+     "goiY": "不仅",
+     "mau": {
+      "trung": "他不仅喜欢跑步，还喜欢游泳。",
+      "pinyin": [
+       "tā",
+       "bù",
+       "jǐn",
+       "xǐ",
+       "huan",
+       "pǎo",
+       "bù",
+       "",
+       "hái",
+       "xǐ",
+       "huan",
+       "yóu",
+       "yǒng",
+       ""
+      ],
+      "ghiChuBienDieu": "仅 đọc thành thanh 2 khi đứng trước thanh 3 (喜).",
+      "viet": "Anh ấy không những thích chạy bộ mà còn thích bơi."
+     }
+    },
+    {
+     "de": {
+      "trung": "不仅我会做中国菜，___。",
+      "pinyin": [
+       "bù",
+       "jǐn",
+       "wǒ",
+       "huì",
+       "zuò",
+       "Zhōng",
+       "guó",
+       "cài",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "仅 đọc thành thanh 2 khi đứng trước thanh 3 (我)."
+     },
+     "goiY": "而且",
+     "mau": {
+      "trung": "不仅我会做中国菜，而且我妈妈也会做。",
+      "pinyin": [
+       "bù",
+       "jǐn",
+       "wǒ",
+       "huì",
+       "zuò",
+       "Zhōng",
+       "guó",
+       "cài",
+       "",
+       "ér",
+       "qiě",
+       "wǒ",
+       "mā",
+       "ma",
+       "yě",
+       "huì",
+       "zuò",
+       ""
+      ],
+      "ghiChuBienDieu": "仅 đọc thành thanh 2 khi đứng trước thanh 3 (我). 且 đọc thành thanh 2 khi đứng trước thanh 3 (我).",
+      "viet": "Không chỉ tôi biết nấu món Trung Quốc mà mẹ tôi cũng biết nấu."
+     }
+    }
+   ]
+  },
+  {
+   "ten": {
+    "trung": "从来",
+    "viet": "Từ trước đến nay (chưa bao giờ)"
+   },
+   "mau": "从来 + 不 / 没(有)……(过)",
+   "giaiThich": "Phó từ 从来: từ trước tới nay vẫn luôn như vậy. Thường dùng trong câu phủ định: 从来不 + động từ (xưa nay không bao giờ làm, nói về thói quen), 从来没(有) + động từ + 过 (xưa nay chưa từng xảy ra). Câu khẳng định thường nói 从来都……",
+   "viDu": [
+    {
+     "trung": "老张这个人开会从来不迟到。今天到现在还没来，可能是有什么事情，你打个电话问问他吧。",
+     "pinyin": [
+      "lǎo",
+      "Zhāng",
+      "zhè",
+      "ge",
+      "rén",
+      "kāi",
+      "huì",
+      "cóng",
+      "lái",
+      "bù",
+      "chí",
+      "dào",
+      "",
+      "jīn",
+      "tiān",
+      "dào",
+      "xiàn",
+      "zài",
+      "hái",
+      "méi",
+      "lái",
+      "",
+      "kě",
+      "néng",
+      "shì",
+      "yǒu",
+      "shén",
+      "me",
+      "shì",
+      "qing",
+      "",
+      "nǐ",
+      "dǎ",
+      "ge",
+      "diàn",
+      "huà",
+      "wèn",
+      "wen",
+      "tā",
+      "ba",
+      ""
+     ],
+     "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (打).",
+     "viet": "Anh Trương họp chưa bao giờ đến muộn. Hôm nay đến giờ vẫn chưa tới, có lẽ có việc gì đó, cậu gọi điện hỏi anh ấy xem."
+    },
+    {
+     "trung": "虽然我们认识的时间不长，但我从来没这么快乐过。",
+     "pinyin": [
+      "suī",
+      "rán",
+      "wǒ",
+      "men",
+      "rèn",
+      "shi",
+      "de",
+      "shí",
+      "jiān",
+      "bù",
+      "cháng",
+      "",
+      "dàn",
+      "wǒ",
+      "cóng",
+      "lái",
+      "méi",
+      "zhè",
+      "me",
+      "kuài",
+      "lè",
+      "guo",
+      ""
+     ],
+     "viet": "Tuy chúng tôi quen nhau chưa lâu, nhưng tôi chưa bao giờ vui như thế này."
+    },
+    {
+     "trung": "这家面馆儿从来只卖一种东西：牛肉面。因为面做得很好吃，而且不贵，很多新客人变成了老客人，老客人又带来更多新客人。",
+     "pinyin": [
+      "zhè",
+      "jiā",
+      "miàn",
+      "guǎnr",
+      "",
+      "cóng",
+      "lái",
+      "zhǐ",
+      "mài",
+      "yī",
+      "zhǒng",
+      "dōng",
+      "xi",
+      "",
+      "niú",
+      "ròu",
+      "miàn",
+      "",
+      "yīn",
+      "wèi",
+      "miàn",
+      "zuò",
+      "de",
+      "hěn",
+      "hǎo",
+      "chī",
+      "",
+      "ér",
+      "qiě",
+      "bù",
+      "guì",
+      "",
+      "hěn",
+      "duō",
+      "xīn",
+      "kè",
+      "rén",
+      "biàn",
+      "chéng",
+      "le",
+      "lǎo",
+      "kè",
+      "rén",
+      "",
+      "lǎo",
+      "kè",
+      "rén",
+      "yòu",
+      "dài",
+      "lái",
+      "gèng",
+      "duō",
+      "xīn",
+      "kè",
+      "rén",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (种). 不 đọc thành bú vì đứng trước thanh 4 (贵). 很 đọc thành thanh 2 khi đứng trước thanh 3 (好).",
+     "viet": "Quán mì này xưa nay chỉ bán một món: mì bò. Vì mì nấu ngon lại không đắt, nhiều khách mới thành khách quen, khách quen lại dẫn thêm nhiều khách mới."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "很多人一回家就把门一关，___，住了几年还不知道邻居姓什么。",
+      "pinyin": [
+       "hěn",
+       "duō",
+       "rén",
+       "yī",
+       "huí",
+       "jiā",
+       "jiù",
+       "bǎ",
+       "mén",
+       "yī",
+       "guān",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "zhù",
+       "le",
+       "jǐ",
+       "nián",
+       "hái",
+       "bù",
+       "zhī",
+       "dào",
+       "lín",
+       "jū",
+       "xìng",
+       "shén",
+       "me",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (回). 一 đọc thành yì vì đứng trước thanh 1 (关)."
+     },
+     "goiY": "从来不",
+     "mau": {
+      "trung": "很多人一回家就把门一关，从来不跟邻居说话，住了几年还不知道邻居姓什么。",
+      "pinyin": [
+       "hěn",
+       "duō",
+       "rén",
+       "yī",
+       "huí",
+       "jiā",
+       "jiù",
+       "bǎ",
+       "mén",
+       "yī",
+       "guān",
+       "",
+       "cóng",
+       "lái",
+       "bù",
+       "gēn",
+       "lín",
+       "jū",
+       "shuō",
+       "huà",
+       "",
+       "zhù",
+       "le",
+       "jǐ",
+       "nián",
+       "hái",
+       "bù",
+       "zhī",
+       "dào",
+       "lín",
+       "jū",
+       "xìng",
+       "shén",
+       "me",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (回). 一 đọc thành yì vì đứng trước thanh 1 (关).",
+      "viet": "Nhiều người cứ về nhà là đóng cửa lại, chẳng bao giờ nói chuyện với hàng xóm, ở mấy năm vẫn không biết hàng xóm họ gì."
+     }
+    },
+    {
+     "de": {
+      "trung": "我经常在电梯里遇到她，可能她也在这座大楼里上班。但是我们___。",
+      "pinyin": [
+       "wǒ",
+       "jīng",
+       "cháng",
+       "zài",
+       "diàn",
+       "tī",
+       "li",
+       "yù",
+       "dào",
+       "tā",
+       "",
+       "kě",
+       "néng",
+       "tā",
+       "yě",
+       "zài",
+       "zhè",
+       "zuò",
+       "dà",
+       "lóu",
+       "li",
+       "shàng",
+       "bān",
+       "",
+       "dàn",
+       "shì",
+       "wǒ",
+       "men",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "从来没",
+     "mau": {
+      "trung": "我经常在电梯里遇到她，可能她也在这座大楼里上班。但是我们从来没说过话。",
+      "pinyin": [
+       "wǒ",
+       "jīng",
+       "cháng",
+       "zài",
+       "diàn",
+       "tī",
+       "li",
+       "yù",
+       "dào",
+       "tā",
+       "",
+       "kě",
+       "néng",
+       "tā",
+       "yě",
+       "zài",
+       "zhè",
+       "zuò",
+       "dà",
+       "lóu",
+       "li",
+       "shàng",
+       "bān",
+       "",
+       "dàn",
+       "shì",
+       "wǒ",
+       "men",
+       "cóng",
+       "lái",
+       "méi",
+       "shuō",
+       "guo",
+       "huà",
+       ""
+      ],
+      "viet": "Tôi hay gặp cô ấy trong thang máy, có lẽ cô ấy cũng làm ở toà nhà này. Nhưng chúng tôi chưa từng nói chuyện với nhau."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：你丈夫说话真有意思！B：___。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "zhàng",
+       "fu",
+       "shuō",
+       "huà",
+       "zhēn",
+       "yǒu",
+       "yì",
+       "si",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "从来都",
+     "mau": {
+      "trung": "是啊，他说话从来都很幽默。",
+      "pinyin": [
+       "shì",
+       "a",
+       "",
+       "tā",
+       "shuō",
+       "huà",
+       "cóng",
+       "lái",
+       "dōu",
+       "hěn",
+       "yōu",
+       "mò",
+       ""
+      ],
+      "viet": "Đúng vậy, anh ấy nói chuyện xưa nay đều rất hài hước."
+     }
+    }
+   ]
+  },
+  {
+   "ten": {
+    "trung": "刚",
+    "viet": "Vừa mới"
+   },
+   "mau": "Chủ ngữ + 刚 + động từ",
+   "giaiThich": "Phó từ 刚: hành động hoặc sự việc xảy ra cách đây không lâu. Đứng sau chủ ngữ, trước động từ.",
+   "viDu": [
+    {
+     "trung": "我上午刚借的那本书，怎么找不到了？",
+     "pinyin": [
+      "wǒ",
+      "shàng",
+      "wǔ",
+      "gāng",
+      "jiè",
+      "de",
+      "nà",
+      "běn",
+      "shū",
+      "",
+      "zěn",
+      "me",
+      "zhǎo",
+      "bu",
+      "dào",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (到).",
+     "viet": "Cuốn sách tôi vừa mượn sáng nay sao lại không tìm thấy nữa?"
+    },
+    {
+     "trung": "A：我刚从会议室过来，怎么一个人也没有？B：对不起，今天的会议改到明天上午了。",
+     "pinyin": [
+      "",
+      "",
+      "wǒ",
+      "gāng",
+      "cóng",
+      "huì",
+      "yì",
+      "shì",
+      "guò",
+      "lai",
+      "",
+      "zěn",
+      "me",
+      "yī",
+      "ge",
+      "rén",
+      "yě",
+      "méi",
+      "yǒu",
+      "",
+      "",
+      "",
+      "duì",
+      "bu",
+      "qǐ",
+      "",
+      "jīn",
+      "tiān",
+      "de",
+      "huì",
+      "yì",
+      "gǎi",
+      "dào",
+      "míng",
+      "tiān",
+      "shàng",
+      "wǔ",
+      "le",
+      ""
+     ],
+     "viet": "A: Tôi vừa từ phòng họp qua, sao chẳng có ai cả? B: Xin lỗi, cuộc họp hôm nay dời sang sáng mai rồi."
+    },
+    {
+     "trung": "我和丈夫刚结婚的时候，每天都觉得很新鲜，在一起有说不完的话。",
+     "pinyin": [
+      "wǒ",
+      "hé",
+      "zhàng",
+      "fu",
+      "gāng",
+      "jié",
+      "hūn",
+      "de",
+      "shí",
+      "hou",
+      "",
+      "měi",
+      "tiān",
+      "dōu",
+      "jué",
+      "de",
+      "hěn",
+      "xīn",
+      "xiān",
+      "",
+      "zài",
+      "yī",
+      "qǐ",
+      "yǒu",
+      "shuō",
+      "bu",
+      "wán",
+      "de",
+      "huà",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (起). 起 đọc thành thanh 2 khi đứng trước thanh 3 (有).",
+     "viet": "Hồi tôi với chồng mới cưới, ngày nào cũng thấy mới mẻ, ở bên nhau nói mãi không hết chuyện."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "A：你们俩认识很久了吧？B：___。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "men",
+       "liǎ",
+       "rèn",
+       "shi",
+       "hěn",
+       "jiǔ",
+       "le",
+       "ba",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (久)."
+     },
+     "goiY": "刚",
+     "mau": {
+      "trung": "没有，我们刚认识一个月。",
+      "pinyin": [
+       "méi",
+       "yǒu",
+       "",
+       "wǒ",
+       "men",
+       "gāng",
+       "rèn",
+       "shi",
+       "yī",
+       "ge",
+       "yuè",
+       ""
+      ],
+      "viet": "Đâu có, bọn tôi mới quen nhau được một tháng."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：你对这儿的生活习惯了吗？B：___，现在好多了。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "duì",
+       "zhèr",
+       "",
+       "de",
+       "shēng",
+       "huó",
+       "xí",
+       "guàn",
+       "le",
+       "ma",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "xiàn",
+       "zài",
+       "hǎo",
+       "duō",
+       "le",
+       ""
+      ]
+     },
+     "goiY": "刚",
+     "mau": {
+      "trung": "刚来的时候不太习惯，现在好多了。",
+      "pinyin": [
+       "gāng",
+       "lái",
+       "de",
+       "shí",
+       "hou",
+       "bù",
+       "tài",
+       "xí",
+       "guàn",
+       "",
+       "xiàn",
+       "zài",
+       "hǎo",
+       "duō",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (太).",
+      "viet": "Lúc mới đến thì chưa quen lắm, bây giờ đỡ nhiều rồi."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：他汉语说得怎么样？B：___。",
+      "pinyin": [
+       "",
+       "",
+       "tā",
+       "Hàn",
+       "yǔ",
+       "shuō",
+       "de",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "刚",
+     "mau": {
+      "trung": "他刚学了半年，说得还不太好。",
+      "pinyin": [
+       "tā",
+       "gāng",
+       "xué",
+       "le",
+       "bàn",
+       "nián",
+       "",
+       "shuō",
+       "de",
+       "hái",
+       "bù",
+       "tài",
+       "hǎo",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (太).",
+      "viet": "Cậu ấy mới học được nửa năm, nói còn chưa tốt lắm."
+     }
+    }
+   ]
+  },
+  {
+   "ten": {
+    "trung": "即使……也……",
+    "viet": "Cho dù… cũng…"
+   },
+   "mau": "即使 A，也 B",
+   "giaiThich": "Liên từ 即使 đứng ở vế đầu, vế sau thường có 也. Thường dùng để giả định nhượng bộ: cho dù có điều kiện A thì kết quả B vẫn không đổi; cũng có thể nói về việc đã xảy ra. 即使 đứng trước hay sau chủ ngữ của vế đầu đều được.",
+   "viDu": [
+    {
+     "trung": "你应该多回家看看老人，即使只是跟他们吃吃饭、聊聊天，他们也会觉得很幸福。",
+     "pinyin": [
+      "nǐ",
+      "yīng",
+      "gāi",
+      "duō",
+      "huí",
+      "jiā",
+      "kàn",
+      "kan",
+      "lǎo",
+      "rén",
+      "",
+      "jí",
+      "shǐ",
+      "zhǐ",
+      "shì",
+      "gēn",
+      "tā",
+      "men",
+      "chī",
+      "chi",
+      "fàn",
+      "",
+      "liáo",
+      "liao",
+      "tiān",
+      "",
+      "tā",
+      "men",
+      "yě",
+      "huì",
+      "jué",
+      "de",
+      "hěn",
+      "xìng",
+      "fú",
+      ""
+     ],
+     "ghiChuBienDieu": "使 đọc thành thanh 2 khi đứng trước thanh 3 (只).",
+     "viet": "Bạn nên về nhà thăm bố mẹ nhiều hơn, cho dù chỉ là ăn bữa cơm, trò chuyện với họ, họ cũng thấy rất hạnh phúc."
+    },
+    {
+     "trung": "大部分人每天晚上最少应该睡7个小时，但有些人即使只睡5个小时也没问题。",
+     "pinyin": [
+      "dà",
+      "bù",
+      "fen",
+      "rén",
+      "měi",
+      "tiān",
+      "wǎn",
+      "shang",
+      "zuì",
+      "shǎo",
+      "yīng",
+      "gāi",
+      "shuì",
+      "qī",
+      "ge",
+      "xiǎo",
+      "shí",
+      "",
+      "dàn",
+      "yǒu",
+      "xiē",
+      "rén",
+      "jí",
+      "shǐ",
+      "zhǐ",
+      "shuì",
+      "wǔ",
+      "ge",
+      "xiǎo",
+      "shí",
+      "yě",
+      "méi",
+      "wèn",
+      "tí",
+      ""
+     ],
+     "ghiChuBienDieu": "使 đọc thành thanh 2 khi đứng trước thanh 3 (只).",
+     "viet": "Phần lớn mọi người mỗi tối nên ngủ ít nhất 7 tiếng, nhưng có người dù chỉ ngủ 5 tiếng cũng không sao."
+    },
+    {
+     "trung": "浪漫是即使晚上加班到零点，到家时，自己家里也还亮着灯。",
+     "pinyin": [
+      "làng",
+      "màn",
+      "shì",
+      "jí",
+      "shǐ",
+      "wǎn",
+      "shang",
+      "jiā",
+      "bān",
+      "dào",
+      "líng",
+      "diǎn",
+      "",
+      "dào",
+      "jiā",
+      "shí",
+      "",
+      "zì",
+      "jǐ",
+      "jiā",
+      "li",
+      "yě",
+      "hái",
+      "liàng",
+      "zhe",
+      "dēng",
+      ""
+     ],
+     "ghiChuBienDieu": "使 đọc thành thanh 2 khi đứng trước thanh 3 (晚).",
+     "viet": "Lãng mạn là dù tối tăng ca đến nửa đêm, lúc về tới nơi, nhà mình vẫn còn sáng đèn."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "A：你丈夫工作真忙！B：是啊！他即使星期天，___。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "zhàng",
+       "fu",
+       "gōng",
+       "zuò",
+       "zhēn",
+       "máng",
+       "",
+       "",
+       "",
+       "shì",
+       "a",
+       "",
+       "tā",
+       "jí",
+       "shǐ",
+       "xīng",
+       "qī",
+       "tiān",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "也",
+     "mau": {
+      "trung": "是啊！他即使星期天，也要去公司加班。",
+      "pinyin": [
+       "shì",
+       "a",
+       "",
+       "tā",
+       "jí",
+       "shǐ",
+       "xīng",
+       "qī",
+       "tiān",
+       "",
+       "yě",
+       "yào",
+       "qù",
+       "gōng",
+       "sī",
+       "jiā",
+       "bān",
+       ""
+      ],
+      "viet": "Đúng vậy! Anh ấy dù là chủ nhật cũng phải đến công ty tăng ca."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：你身体怎么这么好啊？B：___，也会每天锻炼身体。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "shēn",
+       "tǐ",
+       "zěn",
+       "me",
+       "zhè",
+       "me",
+       "hǎo",
+       "a",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "yě",
+       "huì",
+       "měi",
+       "tiān",
+       "duàn",
+       "liàn",
+       "shēn",
+       "tǐ",
+       ""
+      ],
+      "ghiChuBienDieu": "体 đọc thành thanh 2 khi đứng trước thanh 3 (怎)."
+     },
+     "goiY": "即使",
+     "mau": {
+      "trung": "即使工作很忙，我也会每天锻炼身体。",
+      "pinyin": [
+       "jí",
+       "shǐ",
+       "gōng",
+       "zuò",
+       "hěn",
+       "máng",
+       "",
+       "wǒ",
+       "yě",
+       "huì",
+       "měi",
+       "tiān",
+       "duàn",
+       "liàn",
+       "shēn",
+       "tǐ",
+       ""
+      ],
+      "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (也).",
+      "viet": "Cho dù công việc bận, tôi cũng tập thể dục mỗi ngày."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：你一定要跟他结婚吗？B：当然！___。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "yī",
+       "dìng",
+       "yào",
+       "gēn",
+       "tā",
+       "jié",
+       "hūn",
+       "ma",
+       "",
+       "",
+       "",
+       "dāng",
+       "rán",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (定)."
+     },
+     "goiY": "即使……也……",
+     "mau": {
+      "trung": "当然！即使父母不同意，我也要跟他结婚。",
+      "pinyin": [
+       "dāng",
+       "rán",
+       "",
+       "jí",
+       "shǐ",
+       "fù",
+       "mǔ",
+       "bù",
+       "tóng",
+       "yì",
+       "",
+       "wǒ",
+       "yě",
+       "yào",
+       "gēn",
+       "tā",
+       "jié",
+       "hūn",
+       ""
+      ],
+      "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (也).",
+      "viet": "Tất nhiên! Cho dù bố mẹ không đồng ý, em cũng sẽ cưới anh ấy."
+     }
+    }
+   ]
+  },
+  {
+   "ten": {
+    "trung": "（在）……上",
+    "viet": "Về mặt…, trong phạm vi…"
+   },
+   "mau": "(在) + danh từ + 上",
+   "giaiThich": "上 là danh từ phương vị, đặt sau danh từ khác. Ngoài nghĩa \"trên bề mặt vật\", còn chỉ \"trong một phạm vi\" hoặc \"về một mặt nào đó\", gần giống \"về mặt…\" trong tiếng Việt.",
+   "viDu": [
+    {
+     "trung": "今天的作业是复习生词，明天课上听写。",
+     "pinyin": [
+      "jīn",
+      "tiān",
+      "de",
+      "zuò",
+      "yè",
+      "shì",
+      "fù",
+      "xí",
+      "shēng",
+      "cí",
+      "",
+      "míng",
+      "tiān",
+      "kè",
+      "shang",
+      "tīng",
+      "xiě",
+      ""
+     ],
+     "viet": "Bài tập hôm nay là ôn từ mới, ngày mai trên lớp sẽ nghe viết."
+    },
+    {
+     "trung": "来北方好几年了吧？你觉得北方和南方在饮食上有什么不同？",
+     "pinyin": [
+      "lái",
+      "běi",
+      "fāng",
+      "hǎo",
+      "jǐ",
+      "nián",
+      "le",
+      "ba",
+      "",
+      "nǐ",
+      "jué",
+      "de",
+      "běi",
+      "fāng",
+      "hé",
+      "nán",
+      "fāng",
+      "zài",
+      "yǐn",
+      "shí",
+      "shang",
+      "yǒu",
+      "shén",
+      "me",
+      "bù",
+      "tóng",
+      ""
+     ],
+     "ghiChuBienDieu": "好 đọc thành thanh 2 khi đứng trước thanh 3 (几).",
+     "viet": "Đến miền Bắc mấy năm rồi nhỉ? Bạn thấy miền Bắc và miền Nam khác nhau thế nào về mặt ăn uống?"
+    },
+    {
+     "trung": "两个人共同生活，不仅需要浪漫的爱情，更需要性格上互相吸引。",
+     "pinyin": [
+      "liǎng",
+      "ge",
+      "rén",
+      "gòng",
+      "tóng",
+      "shēng",
+      "huó",
+      "",
+      "bù",
+      "jǐn",
+      "xū",
+      "yào",
+      "làng",
+      "màn",
+      "de",
+      "ài",
+      "qíng",
+      "",
+      "gèng",
+      "xū",
+      "yào",
+      "xìng",
+      "gé",
+      "shang",
+      "hù",
+      "xiāng",
+      "xī",
+      "yǐn",
+      ""
+     ],
+     "viet": "Hai người chung sống không chỉ cần tình yêu lãng mạn mà càng cần thu hút lẫn nhau về tính cách."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "A：你在这儿学习、生活都还好吧？B：___。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "zài",
+       "zhèr",
+       "",
+       "xué",
+       "xí",
+       "",
+       "shēng",
+       "huó",
+       "dōu",
+       "hái",
+       "hǎo",
+       "ba",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "……上",
+     "mau": {
+      "trung": "学习上没什么问题，生活上还有点儿不习惯。",
+      "pinyin": [
+       "xué",
+       "xí",
+       "shang",
+       "méi",
+       "shén",
+       "me",
+       "wèn",
+       "tí",
+       "",
+       "shēng",
+       "huó",
+       "shang",
+       "hái",
+       "yǒu",
+       "diǎnr",
+       "",
+       "bù",
+       "xí",
+       "guàn",
+       ""
+      ],
+      "ghiChuBienDieu": "有 đọc thành thanh 2 khi đứng trước thanh 3 (点).",
+      "viet": "Về học tập thì không có vấn đề gì, về sinh hoạt thì vẫn hơi chưa quen."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：你觉得这件事情应该怎么解决？B：___。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "jué",
+       "de",
+       "zhè",
+       "jiàn",
+       "shì",
+       "qing",
+       "yīng",
+       "gāi",
+       "zěn",
+       "me",
+       "jiě",
+       "jué",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "……上",
+     "mau": {
+      "trung": "我觉得在这个问题上，我们应该先听听大家的意见。",
+      "pinyin": [
+       "wǒ",
+       "jué",
+       "de",
+       "zài",
+       "zhè",
+       "ge",
+       "wèn",
+       "tí",
+       "shang",
+       "",
+       "wǒ",
+       "men",
+       "yīng",
+       "gāi",
+       "xiān",
+       "tīng",
+       "ting",
+       "dà",
+       "jiā",
+       "de",
+       "yì",
+       "jiàn",
+       ""
+      ],
+      "viet": "Tôi nghĩ về vấn đề này, chúng ta nên nghe ý kiến của mọi người trước."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：老张这个人怎么样？B：___。",
+      "pinyin": [
+       "",
+       "",
+       "lǎo",
+       "Zhāng",
+       "zhè",
+       "ge",
+       "rén",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "……上",
+     "mau": {
+      "trung": "他在工作上很认真，在生活上也很关心别人。",
+      "pinyin": [
+       "tā",
+       "zài",
+       "gōng",
+       "zuò",
+       "shang",
+       "hěn",
+       "rèn",
+       "zhēn",
+       "",
+       "zài",
+       "shēng",
+       "huó",
+       "shang",
+       "yě",
+       "hěn",
+       "guān",
+       "xīn",
+       "bié",
+       "rén",
+       ""
+      ],
+      "ghiChuBienDieu": "也 đọc thành thanh 2 khi đứng trước thanh 3 (很).",
+      "viet": "Anh ấy về công việc thì rất chăm chỉ, trong cuộc sống cũng rất quan tâm người khác."
+     }
+    }
+   ]
+  }
+ ],
+ "soSanh": [
+  {
+   "tu": [
+    "刚",
+    "刚才"
+   ],
+   "tuCoPinyin": [
+    {
+     "trung": "刚",
+     "pinyin": [
+      "gāng"
+     ]
+    },
+    {
+     "trung": "刚才",
+     "pinyin": [
+      "gāng",
+      "cái"
+     ]
+    }
+   ],
+   "sauNguPhap": 3,
+   "giong": "Cả hai đều chỉ hành động, sự việc xảy ra cách đây không lâu, đều làm trạng ngữ được.",
+   "viDuGiong": [
+    {
+     "trung": "你叔叔刚/刚才打电话来说给你发了个电子邮件。",
+     "pinyin": [
+      "nǐ",
+      "shū",
+      "shu",
+      "gāng",
+      "",
+      "gāng",
+      "cái",
+      "dǎ",
+      "diàn",
+      "huà",
+      "lái",
+      "shuō",
+      "gěi",
+      "nǐ",
+      "fā",
+      "le",
+      "ge",
+      "diàn",
+      "zǐ",
+      "yóu",
+      "jiàn",
+      ""
+     ],
+     "ghiChuBienDieu": "给 đọc thành thanh 2 khi đứng trước thanh 3 (你).",
+     "viet": "Chú của bạn vừa gọi điện đến nói đã gửi cho bạn một email."
+    }
+   ],
+   "khac": [
+    {
+     "y": "刚 là phó từ, chỉ đứng sau chủ ngữ, trước động từ; 刚才 là danh từ chỉ thời gian, đứng trước hoặc sau chủ ngữ đều được.",
+     "viDu": [
+      {
+       "trung": "我刚看了邮箱，没有新邮件。",
+       "pinyin": [
+        "wǒ",
+        "gāng",
+        "kàn",
+        "le",
+        "yóu",
+        "xiāng",
+        "",
+        "méi",
+        "yǒu",
+        "xīn",
+        "yóu",
+        "jiàn",
+        ""
+       ],
+       "viet": "Tôi vừa xem hộp thư, không có thư mới."
+      },
+      {
+       "trung": "我刚才去洗手间了，你给我打电话了？",
+       "pinyin": [
+        "wǒ",
+        "gāng",
+        "cái",
+        "qù",
+        "xǐ",
+        "shǒu",
+        "jiān",
+        "le",
+        "",
+        "nǐ",
+        "gěi",
+        "wǒ",
+        "dǎ",
+        "diàn",
+        "huà",
+        "le",
+        ""
+       ],
+       "ghiChuBienDieu": "洗 đọc thành thanh 2 khi đứng trước thanh 3 (手). 你给我打: có 4 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+       "viet": "Lúc nãy tôi đi vệ sinh, bạn gọi cho tôi à?"
+      },
+      {
+       "trung": "刚才我去洗手间了，你给我打电话了？",
+       "pinyin": [
+        "gāng",
+        "cái",
+        "wǒ",
+        "qù",
+        "xǐ",
+        "shǒu",
+        "jiān",
+        "le",
+        "",
+        "nǐ",
+        "gěi",
+        "wǒ",
+        "dǎ",
+        "diàn",
+        "huà",
+        "le",
+        ""
+       ],
+       "ghiChuBienDieu": "洗 đọc thành thanh 2 khi đứng trước thanh 3 (手). 你给我打: có 4 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+       "viet": "Lúc nãy tôi đi vệ sinh, bạn gọi cho tôi à?"
+      }
+     ]
+    },
+    {
+     "y": "Trước 刚 có thể có từ chỉ thời gian; trước 刚才 thì không.",
+     "viDu": [
+      {
+       "trung": "我上个月刚结婚，正准备和我先生一起出去旅游。",
+       "pinyin": [
+        "wǒ",
+        "shàng",
+        "ge",
+        "yuè",
+        "gāng",
+        "jié",
+        "hūn",
+        "",
+        "zhèng",
+        "zhǔn",
+        "bèi",
+        "hé",
+        "wǒ",
+        "xiān",
+        "sheng",
+        "yī",
+        "qǐ",
+        "chū",
+        "qu",
+        "lǚ",
+        "yóu",
+        ""
+       ],
+       "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (起).",
+       "viet": "Tôi mới cưới tháng trước, đang chuẩn bị cùng chồng đi du lịch."
+      }
+     ]
+    },
+    {
+     "y": "Câu dùng 刚, sau động từ có thể có từ chỉ khoảng thời gian; câu dùng 刚才 thì không.",
+     "viDu": [
+      {
+       "trung": "他刚来一会儿。",
+       "pinyin": [
+        "tā",
+        "gāng",
+        "lái",
+        "yī",
+        "huìr",
+        "",
+        ""
+       ],
+       "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (会).",
+       "viet": "Anh ấy mới đến được một lúc."
+      }
+     ]
+    },
+    {
+     "y": "Sau 刚才 có thể dùng từ phủ định; sau 刚 thì không.",
+     "viDu": [
+      {
+       "trung": "你为什么刚才不说，现在才说？",
+       "pinyin": [
+        "nǐ",
+        "wèi",
+        "shén",
+        "me",
+        "gāng",
+        "cái",
+        "bù",
+        "shuō",
+        "",
+        "xiàn",
+        "zài",
+        "cái",
+        "shuō",
+        ""
+       ],
+       "viet": "Sao lúc nãy bạn không nói, bây giờ mới nói?"
+      }
+     ]
+    }
+   ],
+   "baiTap": [
+    {
+     "cau": {
+      "trung": "我___给妈妈打了一个电话。",
+      "pinyin": [
+       "wǒ",
+       "",
+       "",
+       "",
+       "gěi",
+       "mā",
+       "ma",
+       "dǎ",
+       "le",
+       "yī",
+       "ge",
+       "diàn",
+       "huà",
+       ""
+      ]
+     },
+     "dapAn": [
+      true,
+      true
+     ]
+    },
+    {
+     "cau": {
+      "trung": "我昨天___到，有点儿累，想休息休息。",
+      "pinyin": [
+       "wǒ",
+       "zuó",
+       "tiān",
+       "",
+       "",
+       "",
+       "dào",
+       "",
+       "yǒu",
+       "diǎnr",
+       "",
+       "lèi",
+       "",
+       "xiǎng",
+       "xiū",
+       "xi",
+       "xiū",
+       "xi",
+       ""
+      ],
+      "ghiChuBienDieu": "有 đọc thành thanh 2 khi đứng trước thanh 3 (点)."
+     },
+     "dapAn": [
+      true,
+      false
+     ]
+    },
+    {
+     "cau": {
+      "trung": "你___不在办公室，我把东西给你同事了。",
+      "pinyin": [
+       "nǐ",
+       "",
+       "",
+       "",
+       "bù",
+       "zài",
+       "bàn",
+       "gōng",
+       "shì",
+       "",
+       "wǒ",
+       "bǎ",
+       "dōng",
+       "xi",
+       "gěi",
+       "nǐ",
+       "tóng",
+       "shì",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (在). 我 đọc thành thanh 2 khi đứng trước thanh 3 (把). 给 đọc thành thanh 2 khi đứng trước thanh 3 (你)."
+     },
+     "dapAn": [
+      false,
+      true
+     ]
+    },
+    {
+     "cau": {
+      "trung": "不好意思，___我太忙了，没时间跟你说话。",
+      "pinyin": [
+       "bù",
+       "hǎo",
+       "yì",
+       "si",
+       "",
+       "",
+       "",
+       "",
+       "wǒ",
+       "tài",
+       "máng",
+       "le",
+       "",
+       "méi",
+       "shí",
+       "jiān",
+       "gēn",
+       "nǐ",
+       "shuō",
+       "huà",
+       ""
+      ]
+     },
+     "dapAn": [
+      false,
+      true
+     ]
+    },
+    {
+     "cau": {
+      "trung": "我___搬来一个星期，对这儿的环境还不太熟悉。",
+      "pinyin": [
+       "wǒ",
+       "",
+       "",
+       "",
+       "bān",
+       "lái",
+       "yī",
+       "ge",
+       "xīng",
+       "qī",
+       "",
+       "duì",
+       "zhèr",
+       "",
+       "de",
+       "huán",
+       "jìng",
+       "hái",
+       "bù",
+       "tài",
+       "shú",
+       "xi",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (太)."
+     },
+     "dapAn": [
+      true,
+      false
+     ]
+    }
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo bài khoá",
+   "cau": [
+    {
+     "hoi": {
+      "trung": "王静跟李进是怎么认识的？",
+      "pinyin": [
+       "Wáng",
+       "Jìng",
+       "gēn",
+       "Lǐ",
+       "Jìn",
+       "shì",
+       "zěn",
+       "me",
+       "rèn",
+       "shi",
+       "de",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "他们是在一次足球比赛中认识的。",
+      "pinyin": [
+       "tā",
+       "men",
+       "shì",
+       "zài",
+       "yī",
+       "cì",
+       "zú",
+       "qiú",
+       "bǐ",
+       "sài",
+       "zhōng",
+       "rèn",
+       "shi",
+       "de",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (次).",
+      "viet": "Họ quen nhau trong một trận bóng đá."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "王静为什么喜欢李进？",
+      "pinyin": [
+       "Wáng",
+       "Jìng",
+       "wèi",
+       "shén",
+       "me",
+       "xǐ",
+       "huan",
+       "Lǐ",
+       "Jìn",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "因为李进不仅足球踢得好，性格也不错。",
+      "pinyin": [
+       "yīn",
+       "wèi",
+       "Lǐ",
+       "Jìn",
+       "bù",
+       "jǐn",
+       "zú",
+       "qiú",
+       "tī",
+       "de",
+       "hǎo",
+       "",
+       "xìng",
+       "gé",
+       "yě",
+       "bù",
+       "cuò",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (错).",
+      "viet": "Vì Lý Tiến không những đá bóng giỏi mà tính cách cũng tốt."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "王静什么时候结婚？她跟李进认识多长时间了？",
+      "pinyin": [
+       "Wáng",
+       "Jìng",
+       "shén",
+       "me",
+       "shí",
+       "hou",
+       "jié",
+       "hūn",
+       "",
+       "tā",
+       "gēn",
+       "Lǐ",
+       "Jìn",
+       "rèn",
+       "shi",
+       "duō",
+       "cháng",
+       "shí",
+       "jiān",
+       "le",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "她下个月5号结婚，她跟李进才认识一个月。",
+      "pinyin": [
+       "tā",
+       "xià",
+       "ge",
+       "yuè",
+       "wǔ",
+       "hào",
+       "jié",
+       "hūn",
+       "",
+       "tā",
+       "gēn",
+       "Lǐ",
+       "Jìn",
+       "cái",
+       "rèn",
+       "shi",
+       "yī",
+       "ge",
+       "yuè",
+       ""
+      ],
+      "viet": "Cô ấy cưới vào ngày 5 tháng sau, mới quen Lý Tiến được một tháng."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "王静和李进有哪些共同的爱好？",
+      "pinyin": [
+       "Wáng",
+       "Jìng",
+       "hé",
+       "Lǐ",
+       "Jìn",
+       "yǒu",
+       "nǎ",
+       "xiē",
+       "gòng",
+       "tóng",
+       "de",
+       "ài",
+       "hào",
+       ""
+      ],
+      "ghiChuBienDieu": "有 đọc thành thanh 2 khi đứng trước thanh 3 (哪)."
+     },
+     "mau": {
+      "trung": "他们都喜欢打球、唱歌、做菜。",
+      "pinyin": [
+       "tā",
+       "men",
+       "dōu",
+       "xǐ",
+       "huan",
+       "dǎ",
+       "qiú",
+       "",
+       "chàng",
+       "gē",
+       "",
+       "zuò",
+       "cài",
+       ""
+      ],
+      "viet": "Họ đều thích chơi bóng, hát và nấu ăn."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "李老师和爱人的关系怎么样？高老师呢？",
+      "pinyin": [
+       "Lǐ",
+       "lǎo",
+       "shī",
+       "hé",
+       "ài",
+       "ren",
+       "de",
+       "guān",
+       "xi",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "Gāo",
+       "lǎo",
+       "shī",
+       "ne",
+       ""
+      ],
+      "ghiChuBienDieu": "李 đọc thành thanh 2 khi đứng trước thanh 3 (老)."
+     },
+     "mau": {
+      "trung": "李老师和妻子的生活一直挺幸福的；高老师现在每天看到的都是丈夫的缺点。",
+      "pinyin": [
+       "Lǐ",
+       "lǎo",
+       "shī",
+       "hé",
+       "qī",
+       "zi",
+       "de",
+       "shēng",
+       "huó",
+       "yī",
+       "zhí",
+       "tǐng",
+       "xìng",
+       "fú",
+       "de",
+       "",
+       "Gāo",
+       "lǎo",
+       "shī",
+       "xiàn",
+       "zài",
+       "měi",
+       "tiān",
+       "kàn",
+       "dào",
+       "de",
+       "dōu",
+       "shì",
+       "zhàng",
+       "fu",
+       "de",
+       "quē",
+       "diǎn",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (直). 李 đọc thành thanh 2 khi đứng trước thanh 3 (老).",
+      "viet": "Thầy Lý và vợ sống với nhau luôn khá hạnh phúc; còn cô Cao bây giờ ngày nào cũng chỉ thấy khuyết điểm của chồng."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "丈夫和妻子两个人怎样才能很好地生活在一起？",
+      "pinyin": [
+       "zhàng",
+       "fu",
+       "hé",
+       "qī",
+       "zi",
+       "liǎng",
+       "ge",
+       "rén",
+       "zěn",
+       "yàng",
+       "cái",
+       "néng",
+       "hěn",
+       "hǎo",
+       "de",
+       "shēng",
+       "huó",
+       "zài",
+       "yī",
+       "qǐ",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (起). 很 đọc thành thanh 2 khi đứng trước thanh 3 (好)."
+     },
+     "mau": {
+      "trung": "只有接受了对方的缺点，两个人才能更好地一起生活。",
+      "pinyin": [
+       "zhǐ",
+       "yǒu",
+       "jiē",
+       "shòu",
+       "le",
+       "duì",
+       "fāng",
+       "de",
+       "quē",
+       "diǎn",
+       "",
+       "liǎng",
+       "ge",
+       "rén",
+       "cái",
+       "néng",
+       "gèng",
+       "hǎo",
+       "de",
+       "yī",
+       "qǐ",
+       "shēng",
+       "huó",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (起). 只 đọc thành thanh 2 khi đứng trước thanh 3 (有).",
+      "viet": "Chỉ khi chấp nhận khuyết điểm của nhau, hai người mới sống với nhau tốt hơn được."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "关于浪漫，年轻人、中年人、老年人有什么不同的看法？",
+      "pinyin": [
+       "guān",
+       "yú",
+       "làng",
+       "màn",
+       "",
+       "nián",
+       "qīng",
+       "rén",
+       "",
+       "zhōng",
+       "nián",
+       "rén",
+       "",
+       "lǎo",
+       "nián",
+       "rén",
+       "yǒu",
+       "shén",
+       "me",
+       "bù",
+       "tóng",
+       "de",
+       "kàn",
+       "fǎ",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "年轻人觉得浪漫是她想要月亮时，你不会给她星星；中年人觉得浪漫是加班到很晚，家里还亮着灯；老年人觉得浪漫是和你一起慢慢变老。",
+      "pinyin": [
+       "nián",
+       "qīng",
+       "rén",
+       "jué",
+       "de",
+       "làng",
+       "màn",
+       "shì",
+       "tā",
+       "xiǎng",
+       "yào",
+       "yuè",
+       "liang",
+       "shí",
+       "",
+       "nǐ",
+       "bù",
+       "huì",
+       "gěi",
+       "tā",
+       "xīng",
+       "xing",
+       "",
+       "zhōng",
+       "nián",
+       "rén",
+       "jué",
+       "de",
+       "làng",
+       "màn",
+       "shì",
+       "jiā",
+       "bān",
+       "dào",
+       "hěn",
+       "wǎn",
+       "",
+       "jiā",
+       "li",
+       "hái",
+       "liàng",
+       "zhe",
+       "dēng",
+       "",
+       "lǎo",
+       "nián",
+       "rén",
+       "jué",
+       "de",
+       "làng",
+       "màn",
+       "shì",
+       "hé",
+       "nǐ",
+       "yī",
+       "qǐ",
+       "màn",
+       "màn",
+       "biàn",
+       "lǎo",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (会). 一 đọc thành yì vì đứng trước thanh 3 (起). 很 đọc thành thanh 2 khi đứng trước thanh 3 (晚).",
+      "viet": "Người trẻ thấy lãng mạn là khi cô ấy muốn mặt trăng, anh không đưa ngôi sao; người trung niên thấy lãng mạn là tăng ca muộn về nhà vẫn sáng đèn; người già thấy lãng mạn là cùng nhau từ từ già đi."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "什么样的爱情让人感动？",
+      "pinyin": [
+       "shén",
+       "me",
+       "yàng",
+       "de",
+       "ài",
+       "qíng",
+       "ràng",
+       "rén",
+       "gǎn",
+       "dòng",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "生活中简单的爱情让人感动。",
+      "pinyin": [
+       "shēng",
+       "huó",
+       "zhōng",
+       "jiǎn",
+       "dān",
+       "de",
+       "ài",
+       "qíng",
+       "ràng",
+       "rén",
+       "gǎn",
+       "dòng",
+       ""
+      ],
+      "viet": "Tình yêu giản dị trong cuộc sống khiến người ta cảm động."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "爱情跟结婚是什么关系？",
+      "pinyin": [
+       "ài",
+       "qíng",
+       "gēn",
+       "jié",
+       "hūn",
+       "shì",
+       "shén",
+       "me",
+       "guān",
+       "xi",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "爱情是结婚的重要原因，但共同生活还需要性格上互相吸引。",
+      "pinyin": [
+       "ài",
+       "qíng",
+       "shì",
+       "jié",
+       "hūn",
+       "de",
+       "zhòng",
+       "yào",
+       "yuán",
+       "yīn",
+       "",
+       "dàn",
+       "gòng",
+       "tóng",
+       "shēng",
+       "huó",
+       "hái",
+       "xū",
+       "yào",
+       "xìng",
+       "gé",
+       "shang",
+       "hù",
+       "xiāng",
+       "xī",
+       "yǐn",
+       ""
+      ],
+      "viet": "Tình yêu là lý do quan trọng để kết hôn, nhưng chung sống còn cần thu hút nhau về tính cách."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "“我”的丈夫是个什么样的人？",
+      "pinyin": [
+       "",
+       "wǒ",
+       "",
+       "de",
+       "zhàng",
+       "fu",
+       "shì",
+       "ge",
+       "shén",
+       "me",
+       "yàng",
+       "de",
+       "rén",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "他是个很幽默的人，脾气也不错。",
+      "pinyin": [
+       "tā",
+       "shì",
+       "ge",
+       "hěn",
+       "yōu",
+       "mò",
+       "de",
+       "rén",
+       "",
+       "pí",
+       "qi",
+       "yě",
+       "bù",
+       "cuò",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (错).",
+      "viet": "Anh ấy là người rất hài hước, tính khí cũng tốt."
+     }
+    }
+   ]
+  },
+  {
+   "loai": "ke-lai",
+   "tieuDe": "Kể lại bài khoá (đóng vai nhân vật)",
+   "cau": [
+    {
+     "cau": {
+      "trung": "我叫王静，我的男朋友叫李进。……",
+      "pinyin": [
+       "wǒ",
+       "jiào",
+       "Wáng",
+       "Jìng",
+       "",
+       "wǒ",
+       "de",
+       "nán",
+       "péng",
+       "you",
+       "jiào",
+       "Lǐ",
+       "Jìn",
+       "",
+       "",
+       ""
+      ]
+     },
+     "nhan": "Bài khoá 1 · vai Vương Tĩnh"
+    },
+    {
+     "cau": {
+      "trung": "我下个月5号就要结婚了，……",
+      "pinyin": [
+       "wǒ",
+       "xià",
+       "ge",
+       "yuè",
+       "wǔ",
+       "hào",
+       "jiù",
+       "yào",
+       "jié",
+       "hūn",
+       "le",
+       "",
+       "",
+       ""
+      ]
+     },
+     "nhan": "Bài khoá 2 · vai Vương Tĩnh"
+    },
+    {
+     "cau": {
+      "trung": "我和丈夫刚结婚的时候，……",
+      "pinyin": [
+       "wǒ",
+       "hé",
+       "zhàng",
+       "fu",
+       "gāng",
+       "jié",
+       "hūn",
+       "de",
+       "shí",
+       "hou",
+       "",
+       "",
+       ""
+      ]
+     },
+     "nhan": "Bài khoá 3 · vai cô Cao"
+    }
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [
+      {
+       "trung": "印象",
+       "pinyin": [
+        "yìn",
+        "xiàng"
+       ]
+      },
+      {
+       "trung": "接受",
+       "pinyin": [
+        "jiē",
+        "shòu"
+       ]
+      },
+      {
+       "trung": "熟悉",
+       "pinyin": [
+        "shú",
+        "xi"
+       ]
+      },
+      {
+       "trung": "共同",
+       "pinyin": [
+        "gòng",
+        "tóng"
+       ]
+      },
+      {
+       "trung": "吸引",
+       "pinyin": [
+        "xī",
+        "yǐn"
+       ]
+      }
+     ],
+     "cau": [
+      {
+       "trung": "他们两个人___努力，终于完成了工作。",
+       "pinyin": [
+        "tā",
+        "men",
+        "liǎng",
+        "ge",
+        "rén",
+        "",
+        "",
+        "",
+        "nǔ",
+        "lì",
+        "",
+        "zhōng",
+        "yú",
+        "wán",
+        "chéng",
+        "le",
+        "gōng",
+        "zuò",
+        ""
+       ],
+       "dapAn": "共同",
+       "viet": "Hai người họ cùng nhau cố gắng, cuối cùng đã hoàn thành công việc."
+      },
+      {
+       "trung": "那个地方特别漂亮，每年都会___很多国内外的游客。",
+       "pinyin": [
+        "nà",
+        "ge",
+        "dì",
+        "fang",
+        "tè",
+        "bié",
+        "piào",
+        "liang",
+        "",
+        "měi",
+        "nián",
+        "dōu",
+        "huì",
+        "",
+        "",
+        "",
+        "hěn",
+        "duō",
+        "guó",
+        "nèi",
+        "wài",
+        "de",
+        "yóu",
+        "kè",
+        ""
+       ],
+       "dapAn": "吸引",
+       "viet": "Nơi đó rất đẹp, năm nào cũng thu hút nhiều du khách trong và ngoài nước."
+      },
+      {
+       "trung": "在我的___中，他一直是个很幽默的人。",
+       "pinyin": [
+        "zài",
+        "wǒ",
+        "de",
+        "",
+        "",
+        "",
+        "zhōng",
+        "",
+        "tā",
+        "yī",
+        "zhí",
+        "shì",
+        "ge",
+        "hěn",
+        "yōu",
+        "mò",
+        "de",
+        "rén",
+        ""
+       ],
+       "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (直).",
+       "dapAn": "印象",
+       "viet": "Trong ấn tượng của tôi, anh ấy luôn là người rất hài hước."
+      },
+      {
+       "trung": "我是一个南方人，很难___每天吃面条。",
+       "pinyin": [
+        "wǒ",
+        "shì",
+        "yī",
+        "ge",
+        "nán",
+        "fāng",
+        "rén",
+        "",
+        "hěn",
+        "nán",
+        "",
+        "",
+        "",
+        "měi",
+        "tiān",
+        "chī",
+        "miàn",
+        "tiáo",
+        ""
+       ],
+       "dapAn": "接受",
+       "viet": "Tôi là người miền Nam, khó chấp nhận ngày nào cũng ăn mì."
+      },
+      {
+       "trung": "这个事你最好先问一下李老师，这方面他比我___。",
+       "pinyin": [
+        "zhè",
+        "ge",
+        "shì",
+        "nǐ",
+        "zuì",
+        "hǎo",
+        "xiān",
+        "wèn",
+        "yī",
+        "xià",
+        "Lǐ",
+        "lǎo",
+        "shī",
+        "",
+        "zhè",
+        "fāng",
+        "miàn",
+        "tā",
+        "bǐ",
+        "wǒ",
+        "",
+        "",
+        "",
+        ""
+       ],
+       "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (下). 李 đọc thành thanh 2 khi đứng trước thanh 3 (老). 比 đọc thành thanh 2 khi đứng trước thanh 3 (我).",
+       "dapAn": "熟悉",
+       "viet": "Việc này tốt nhất bạn hỏi thầy Lý trước, mảng này thầy ấy rành hơn tôi."
+      }
+     ]
+    },
+    {
+     "tu": [
+      {
+       "trung": "脾气",
+       "pinyin": [
+        "pí",
+        "qi"
+       ]
+      },
+      {
+       "trung": "从来",
+       "pinyin": [
+        "cóng",
+        "lái"
+       ]
+      },
+      {
+       "trung": "感动",
+       "pinyin": [
+        "gǎn",
+        "dòng"
+       ]
+      },
+      {
+       "trung": "羡慕",
+       "pinyin": [
+        "xiàn",
+        "mù"
+       ]
+      },
+      {
+       "trung": "开玩笑",
+       "pinyin": [
+        "kāi",
+        "wán",
+        "xiào"
+       ]
+      }
+     ],
+     "cau": [
+      {
+       "trung": "A：下个星期的游泳比赛你参加吗？B：你别跟我___了，我没学过游泳，怎么参加比赛啊？",
+       "pinyin": [
+        "",
+        "",
+        "xià",
+        "ge",
+        "xīng",
+        "qī",
+        "de",
+        "yóu",
+        "yǒng",
+        "bǐ",
+        "sài",
+        "nǐ",
+        "cān",
+        "jiā",
+        "ma",
+        "",
+        "",
+        "",
+        "nǐ",
+        "bié",
+        "gēn",
+        "wǒ",
+        "",
+        "",
+        "",
+        "le",
+        "",
+        "wǒ",
+        "méi",
+        "xué",
+        "guo",
+        "yóu",
+        "yǒng",
+        "",
+        "zěn",
+        "me",
+        "cān",
+        "jiā",
+        "bǐ",
+        "sài",
+        "a",
+        ""
+       ],
+       "ghiChuBienDieu": "泳 đọc thành thanh 2 khi đứng trước thanh 3 (比).",
+       "dapAn": "开玩笑",
+       "viet": "A: Cuộc thi bơi tuần sau cậu có tham gia không? B: Đừng đùa tớ, tớ chưa học bơi bao giờ, thi kiểu gì?"
+      },
+      {
+       "trung": "A：小李这个人怎么样？B：他虽然___很大，但工作很认真。",
+       "pinyin": [
+        "",
+        "",
+        "xiǎo",
+        "Lǐ",
+        "zhè",
+        "ge",
+        "rén",
+        "zěn",
+        "me",
+        "yàng",
+        "",
+        "",
+        "",
+        "tā",
+        "suī",
+        "rán",
+        "",
+        "",
+        "",
+        "hěn",
+        "dà",
+        "",
+        "dàn",
+        "gōng",
+        "zuò",
+        "hěn",
+        "rèn",
+        "zhēn",
+        ""
+       ],
+       "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (李).",
+       "dapAn": "脾气",
+       "viet": "A: Cậu Lý là người thế nào? B: Cậu ấy tuy nóng tính nhưng làm việc rất nghiêm túc."
+      },
+      {
+       "trung": "A：真___你，找了个那么漂亮的女朋友！B：她不仅长得漂亮，也很聪明。",
+       "pinyin": [
+        "",
+        "",
+        "zhēn",
+        "",
+        "",
+        "",
+        "nǐ",
+        "",
+        "zhǎo",
+        "le",
+        "ge",
+        "nà",
+        "me",
+        "piào",
+        "liang",
+        "de",
+        "nǚ",
+        "péng",
+        "you",
+        "",
+        "",
+        "",
+        "tā",
+        "bù",
+        "jǐn",
+        "zhǎng",
+        "de",
+        "piào",
+        "liang",
+        "",
+        "yě",
+        "hěn",
+        "cōng",
+        "míng",
+        ""
+       ],
+       "ghiChuBienDieu": "仅 đọc thành thanh 2 khi đứng trước thanh 3 (长). 也 đọc thành thanh 2 khi đứng trước thanh 3 (很).",
+       "dapAn": "羡慕",
+       "viet": "A: Ghen tị với cậu thật, tìm được cô bạn gái xinh thế! B: Cô ấy không chỉ xinh mà còn thông minh."
+      },
+      {
+       "trung": "A：都这么晚了，他怎么还没到？B：他以前___不迟到，今天是怎么了？",
+       "pinyin": [
+        "",
+        "",
+        "dōu",
+        "zhè",
+        "me",
+        "wǎn",
+        "le",
+        "",
+        "tā",
+        "zěn",
+        "me",
+        "hái",
+        "méi",
+        "dào",
+        "",
+        "",
+        "",
+        "tā",
+        "yǐ",
+        "qián",
+        "",
+        "",
+        "",
+        "bù",
+        "chí",
+        "dào",
+        "",
+        "jīn",
+        "tiān",
+        "shì",
+        "zěn",
+        "me",
+        "le",
+        ""
+       ],
+       "dapAn": "从来",
+       "viet": "A: Muộn thế này rồi, sao anh ấy vẫn chưa tới? B: Trước giờ anh ấy chưa từng đến muộn, hôm nay sao vậy nhỉ?"
+      },
+      {
+       "trung": "A：这个电影讲了一个爱情故事，很浪漫，让人特别___。B：你们女孩子就是喜欢看这种电影。",
+       "pinyin": [
+        "",
+        "",
+        "zhè",
+        "ge",
+        "diàn",
+        "yǐng",
+        "jiǎng",
+        "le",
+        "yī",
+        "ge",
+        "ài",
+        "qíng",
+        "gù",
+        "shi",
+        "",
+        "hěn",
+        "làng",
+        "màn",
+        "",
+        "ràng",
+        "rén",
+        "tè",
+        "bié",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "nǐ",
+        "men",
+        "nǚ",
+        "hái",
+        "zi",
+        "jiù",
+        "shì",
+        "xǐ",
+        "huan",
+        "kàn",
+        "zhè",
+        "zhǒng",
+        "diàn",
+        "yǐng",
+        ""
+       ],
+       "ghiChuBienDieu": "影 đọc thành thanh 2 khi đứng trước thanh 3 (讲).",
+       "dapAn": "感动",
+       "viet": "A: Phim này kể một câu chuyện tình rất lãng mạn, xem cảm động lắm. B: Con gái các cậu đúng là thích xem loại phim này."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "moRong": {
+  "chu": "感",
+  "tu": [
+   {
+    "trung": "感到",
+    "pinyin": [
+     "gǎn",
+     "dào"
+    ]
+   },
+   {
+    "trung": "感动",
+    "pinyin": [
+     "gǎn",
+     "dòng"
+    ]
+   },
+   {
+    "trung": "感冒",
+    "pinyin": [
+     "gǎn",
+     "mào"
+    ]
+   },
+   {
+    "trung": "感兴趣",
+    "pinyin": [
+     "gǎn",
+     "xìng",
+     "qù"
+    ]
+   }
+  ],
+  "viDu": [
+   {
+    "trung": "他的话让我感到事情有点儿不对。",
+    "pinyin": [
+     "tā",
+     "de",
+     "huà",
+     "ràng",
+     "wǒ",
+     "gǎn",
+     "dào",
+     "shì",
+     "qing",
+     "yǒu",
+     "diǎnr",
+     "",
+     "bù",
+     "duì",
+     ""
+    ],
+    "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (对). 我 đọc thành thanh 2 khi đứng trước thanh 3 (感). 有 đọc thành thanh 2 khi đứng trước thanh 3 (点).",
+    "viet": "Lời anh ấy khiến tôi cảm thấy sự việc có gì đó không ổn."
+   },
+   {
+    "trung": "这部电影讲的是一个浪漫的爱情故事，很多人都被感动得哭了。",
+    "pinyin": [
+     "zhè",
+     "bù",
+     "diàn",
+     "yǐng",
+     "jiǎng",
+     "de",
+     "shì",
+     "yī",
+     "ge",
+     "làng",
+     "màn",
+     "de",
+     "ài",
+     "qíng",
+     "gù",
+     "shi",
+     "",
+     "hěn",
+     "duō",
+     "rén",
+     "dōu",
+     "bèi",
+     "gǎn",
+     "dòng",
+     "de",
+     "kū",
+     "le",
+     ""
+    ],
+    "ghiChuBienDieu": "影 đọc thành thanh 2 khi đứng trước thanh 3 (讲).",
+    "viet": "Bộ phim này kể về một câu chuyện tình lãng mạn, nhiều người xúc động đến phát khóc."
+   },
+   {
+    "trung": "A：怎么了？生病了？B：有点儿发烧，还有点儿头疼，可能是感冒了。",
+    "pinyin": [
+     "",
+     "",
+     "zěn",
+     "me",
+     "le",
+     "",
+     "shēng",
+     "bìng",
+     "le",
+     "",
+     "",
+     "",
+     "yǒu",
+     "diǎnr",
+     "",
+     "fā",
+     "shāo",
+     "",
+     "hái",
+     "yǒu",
+     "diǎnr",
+     "",
+     "tóu",
+     "téng",
+     "",
+     "kě",
+     "néng",
+     "shì",
+     "gǎn",
+     "mào",
+     "le",
+     ""
+    ],
+    "ghiChuBienDieu": "有 đọc thành thanh 2 khi đứng trước thanh 3 (点). 有 đọc thành thanh 2 khi đứng trước thanh 3 (点).",
+    "viet": "A: Sao thế? Ốm à? B: Hơi sốt, lại hơi đau đầu, chắc là bị cảm rồi."
+   },
+   {
+    "trung": "很多留学生到中国学习汉语，是因为他们对中国文化感兴趣。",
+    "pinyin": [
+     "hěn",
+     "duō",
+     "liú",
+     "xué",
+     "shēng",
+     "dào",
+     "Zhōng",
+     "guó",
+     "xué",
+     "xí",
+     "Hàn",
+     "yǔ",
+     "",
+     "shì",
+     "yīn",
+     "wèi",
+     "tā",
+     "men",
+     "duì",
+     "Zhōng",
+     "guó",
+     "wén",
+     "huà",
+     "gǎn",
+     "xìng",
+     "qù",
+     ""
+    ],
+    "viet": "Nhiều du học sinh sang Trung Quốc học tiếng Trung vì họ có hứng thú với văn hoá Trung Quốc."
+   }
+  ],
+  "chuCoPinyin": {
+   "trung": "感",
+   "pinyin": [
+    "gǎn"
+   ]
+  },
+  "baiTap": {
+   "tu": [
+    {
+     "trung": "感到",
+     "pinyin": [
+      "gǎn",
+      "dào"
+     ]
+    },
+    {
+     "trung": "感动",
+     "pinyin": [
+      "gǎn",
+      "dòng"
+     ]
+    },
+    {
+     "trung": "感冒",
+     "pinyin": [
+      "gǎn",
+      "mào"
+     ]
+    },
+    {
+     "trung": "感兴趣",
+     "pinyin": [
+      "gǎn",
+      "xìng",
+      "qù"
+     ]
+    }
+   ],
+   "cau": [
+    {
+     "trung": "A：我___了，明天想请一天假。B：没问题。你最好去医院看一下。",
+     "pinyin": [
+      "",
+      "",
+      "wǒ",
+      "",
+      "",
+      "",
+      "le",
+      "",
+      "míng",
+      "tiān",
+      "xiǎng",
+      "qǐng",
+      "yī",
+      "tiān",
+      "jià",
+      "",
+      "",
+      "",
+      "méi",
+      "wèn",
+      "tí",
+      "",
+      "nǐ",
+      "zuì",
+      "hǎo",
+      "qù",
+      "yī",
+      "yuàn",
+      "kàn",
+      "yī",
+      "xià",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (天). 一 đọc thành yí vì đứng trước thanh 4 (下). 想 đọc thành thanh 2 khi đứng trước thanh 3 (请).",
+     "dapAn": "感冒",
+     "viet": "A: Tôi bị cảm rồi, mai muốn xin nghỉ một ngày. B: Không vấn đề gì. Tốt nhất bạn nên đi viện khám."
+    },
+    {
+     "trung": "张老师上课的时候经常讲一些有趣的故事，让这些一年级的学生们对历史越来越___了。",
+     "pinyin": [
+      "Zhāng",
+      "lǎo",
+      "shī",
+      "shàng",
+      "kè",
+      "de",
+      "shí",
+      "hou",
+      "jīng",
+      "cháng",
+      "jiǎng",
+      "yī",
+      "xiē",
+      "yǒu",
+      "qù",
+      "de",
+      "gù",
+      "shi",
+      "",
+      "ràng",
+      "zhè",
+      "xiē",
+      "yī",
+      "nián",
+      "jí",
+      "de",
+      "xué",
+      "sheng",
+      "men",
+      "duì",
+      "lì",
+      "shǐ",
+      "yuè",
+      "lái",
+      "yuè",
+      "",
+      "",
+      "",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (些). 一 đọc thành yì vì đứng trước thanh 2 (年).",
+     "dapAn": "感兴趣",
+     "viet": "Thầy Trương lúc lên lớp hay kể chuyện thú vị, khiến học sinh lớp một ngày càng hứng thú với lịch sử."
+    },
+    {
+     "trung": "等车的时候，我随便买了张报纸，看了没几页，就看到一个小故事，虽然不长，但是让我很___。",
+     "pinyin": [
+      "děng",
+      "chē",
+      "de",
+      "shí",
+      "hou",
+      "",
+      "wǒ",
+      "suí",
+      "biàn",
+      "mǎi",
+      "le",
+      "zhāng",
+      "bào",
+      "zhǐ",
+      "",
+      "kàn",
+      "le",
+      "méi",
+      "jǐ",
+      "yè",
+      "",
+      "jiù",
+      "kàn",
+      "dào",
+      "yī",
+      "ge",
+      "xiǎo",
+      "gù",
+      "shi",
+      "",
+      "suī",
+      "rán",
+      "bù",
+      "cháng",
+      "",
+      "dàn",
+      "shì",
+      "ràng",
+      "wǒ",
+      "hěn",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (很).",
+     "dapAn": "感动",
+     "viet": "Lúc chờ xe, tôi mua đại tờ báo, đọc chưa được mấy trang đã thấy một câu chuyện nhỏ, tuy không dài nhưng khiến tôi rất cảm động."
+    },
+    {
+     "trung": "当你帮助别人时，不但会让别人___被关心，你自己也会更快乐。",
+     "pinyin": [
+      "dāng",
+      "nǐ",
+      "bāng",
+      "zhù",
+      "bié",
+      "rén",
+      "shí",
+      "",
+      "bù",
+      "dàn",
+      "huì",
+      "ràng",
+      "bié",
+      "rén",
+      "",
+      "",
+      "",
+      "bèi",
+      "guān",
+      "xīn",
+      "",
+      "nǐ",
+      "zì",
+      "jǐ",
+      "yě",
+      "huì",
+      "gèng",
+      "kuài",
+      "lè",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (但). 己 đọc thành thanh 2 khi đứng trước thanh 3 (也).",
+     "dapAn": "感到",
+     "viet": "Khi bạn giúp người khác, không chỉ khiến họ cảm thấy được quan tâm, mà bản thân bạn cũng vui hơn."
+    }
+   ]
+  }
+ },
+ "vanDung": {
+  "tieuDe": "Hỏi nhau chuyện tình cảm, kể một chuyện tình",
+  "viDu": [
+   {
+    "trung": "你有男/女朋友吗？",
+    "pinyin": [
+     "nǐ",
+     "yǒu",
+     "nán",
+     "",
+     "nǚ",
+     "péng",
+     "you",
+     "ma",
+     ""
+    ],
+    "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (有).",
+    "viet": "Bạn có bạn trai/bạn gái chưa?"
+   },
+   {
+    "trung": "你们俩是怎么认识的？",
+    "pinyin": [
+     "nǐ",
+     "men",
+     "liǎ",
+     "shì",
+     "zěn",
+     "me",
+     "rèn",
+     "shi",
+     "de",
+     ""
+    ],
+    "viet": "Hai bạn quen nhau thế nào?"
+   },
+   {
+    "trung": "你们在一起多长时间了？",
+    "pinyin": [
+     "nǐ",
+     "men",
+     "zài",
+     "yī",
+     "qǐ",
+     "duō",
+     "cháng",
+     "shí",
+     "jiān",
+     "le",
+     ""
+    ],
+    "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (起).",
+    "viet": "Hai bạn bên nhau bao lâu rồi?"
+   },
+   {
+    "trung": "你为什么喜欢他/她？",
+    "pinyin": [
+     "nǐ",
+     "wèi",
+     "shén",
+     "me",
+     "xǐ",
+     "huan",
+     "tā",
+     "",
+     "tā",
+     ""
+    ],
+    "viet": "Vì sao bạn thích anh ấy/cô ấy?"
+   },
+   {
+    "trung": "你理想中的男/女朋友是什么样的？",
+    "pinyin": [
+     "nǐ",
+     "lǐ",
+     "xiǎng",
+     "zhōng",
+     "de",
+     "nán",
+     "",
+     "nǚ",
+     "péng",
+     "you",
+     "shì",
+     "shén",
+     "me",
+     "yàng",
+     "de",
+     ""
+    ],
+    "ghiChuBienDieu": "你理想: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+    "viet": "Bạn trai/bạn gái lý tưởng của bạn như thế nào?"
+   },
+   {
+    "trung": "如果你喜欢一个人，你打算怎么做？",
+    "pinyin": [
+     "rú",
+     "guǒ",
+     "nǐ",
+     "xǐ",
+     "huan",
+     "yī",
+     "ge",
+     "rén",
+     "",
+     "nǐ",
+     "dǎ",
+     "suàn",
+     "zěn",
+     "me",
+     "zuò",
+     ""
+    ],
+    "ghiChuBienDieu": "果你喜: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu. 你 đọc thành thanh 2 khi đứng trước thanh 3 (打).",
+    "viet": "Nếu thích một người, bạn định làm thế nào?"
+   }
+  ],
+  "cauTruc": [
+   {
+    "trung": "对他/她印象很深",
+    "pinyin": [
+     "duì",
+     "tā",
+     "",
+     "tā",
+     "yìn",
+     "xiàng",
+     "hěn",
+     "shēn"
+    ],
+    "viet": "có ấn tượng sâu sắc về anh ấy/cô ấy"
+   },
+   {
+    "trung": "而且性格也不错",
+    "pinyin": [
+     "ér",
+     "qiě",
+     "xìng",
+     "gé",
+     "yě",
+     "bù",
+     "cuò"
+    ],
+    "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (错).",
+    "viet": "hơn nữa tính cách cũng tốt"
+   },
+   {
+    "trung": "从来没有这么快乐过",
+    "pinyin": [
+     "cóng",
+     "lái",
+     "méi",
+     "yǒu",
+     "zhè",
+     "me",
+     "kuài",
+     "lè",
+     "guo"
+    ],
+    "viet": "chưa bao giờ vui như thế"
+   },
+   {
+    "trung": "共同的兴趣和爱好",
+    "pinyin": [
+     "gòng",
+     "tóng",
+     "de",
+     "xìng",
+     "qù",
+     "hé",
+     "ài",
+     "hào"
+    ],
+    "viet": "sở thích chung"
+   },
+   {
+    "trung": "接受他/她的缺点",
+    "pinyin": [
+     "jiē",
+     "shòu",
+     "tā",
+     "",
+     "tā",
+     "de",
+     "quē",
+     "diǎn"
+    ],
+    "viet": "chấp nhận khuyết điểm của anh ấy/cô ấy"
+   },
+   {
+    "trung": "羡慕浪漫的爱情",
+    "pinyin": [
+     "xiàn",
+     "mù",
+     "làng",
+     "màn",
+     "de",
+     "ài",
+     "qíng"
+    ],
+    "viet": "ngưỡng mộ tình yêu lãng mạn"
+   },
+   {
+    "trung": "在性格上互相吸引",
+    "pinyin": [
+     "zài",
+     "xìng",
+     "gé",
+     "shang",
+     "hù",
+     "xiāng",
+     "xī",
+     "yǐn"
+    ],
+    "viet": "thu hút nhau về tính cách"
+   },
+   {
+    "trung": "最大的幸福",
+    "pinyin": [
+     "zuì",
+     "dà",
+     "de",
+     "xìng",
+     "fú"
+    ],
+    "viet": "hạnh phúc lớn nhất"
+   }
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": {
+   "trung": "中国的情人节——七夕节",
+   "viet": "Lễ Thất Tịch, ngày lễ tình nhân của Trung Quốc"
+  },
+  "noiDung": "Ngày 7 tháng 7 âm lịch là lễ Thất Tịch (七夕节), ngày lễ truyền thống của người Hán. Người tham gia chủ yếu là các cô gái trẻ, hoạt động chính là \"cầu khéo tay\" (乞巧): xâu kim may vá, làm đồ thủ công nhỏ, bày hoa quả, nên ngày này còn gọi là \"lễ cầu xảo\" hay \"ngày của con gái\". Lễ bắt nguồn từ chuyện tình Ngưu Lang – Chức Nữ, là ngày lễ truyền thống lãng mạn nhất, được xem là \"ngày lễ tình nhân của Trung Quốc\". Ở Việt Nam, tích Ngưu Lang – Chức Nữ cũng rất quen thuộc qua hình ảnh mưa ngâu tháng Bảy.",
+  "cau": [
+   {
+    "trung": "七夕节",
+    "pinyin": [
+     "qī",
+     "xī",
+     "jié"
+    ]
+   },
+   {
+    "trung": "乞巧节",
+    "pinyin": [
+     "qǐ",
+     "qiǎo",
+     "jié"
+    ],
+    "ghiChuBienDieu": "乞 đọc thành thanh 2 khi đứng trước thanh 3 (巧)."
+   },
+   {
+    "trung": "牛郎织女",
+    "pinyin": [
+     "Niú",
+     "láng",
+     "Zhī",
+     "nǚ"
+    ]
+   }
+  ]
+ },
+ "tuBoSung2025": [
+  {
+   "trung": "啊",
+   "pinyin": [
+    "a"
+   ],
+   "idTuVung": "tu-0301",
+   "capHsk": 2,
+   "viet": "(trợ từ cuối câu) nhé, à, nhỉ; a, ồ"
+  },
+  {
+   "trung": "对方",
+   "pinyin": [
+    "duì",
+    "fāng"
+   ],
+   "idTuVung": "tu-1171",
+   "capHsk": 4,
+   "viet": "đối phương, phía bên kia"
+  },
+  {
+   "trung": "感",
+   "pinyin": [
+    "gǎn"
+   ],
+   "idTuVung": "tu-1222",
+   "capHsk": 4,
+   "viet": "cảm giác, cảm (hậu tố: cảm giác ...)"
+  },
+  {
+   "trung": "共",
+   "pinyin": [
+    "gòng"
+   ],
+   "idTuVung": "tu-1250",
+   "capHsk": 4,
+   "viet": "tổng cộng; cùng"
+  },
+  {
+   "trung": "假日",
+   "pinyin": [
+    "jià",
+    "rì"
+   ],
+   "idTuVung": "tu-1358",
+   "capHsk": 4,
+   "viet": "ngày nghỉ"
+  },
+  {
+   "trung": "仅",
+   "pinyin": [
+    "jǐn"
+   ],
+   "idTuVung": "tu-1381",
+   "capHsk": 4,
+   "viet": "chỉ"
+  },
+  {
+   "trung": "老年",
+   "pinyin": [
+    "lǎo",
+    "nián"
+   ],
+   "idTuVung": "tu-1457",
+   "capHsk": 4,
+   "viet": "tuổi già, người cao tuổi"
+  },
+  {
+   "trung": "熟",
+   "pinyin": [
+    "shú"
+   ],
+   "idTuVung": "tu-1689",
+   "capHsk": 4,
+   "viet": "chín; quen, thạo"
+  },
+  {
+   "trung": "吸",
+   "pinyin": [
+    "xī"
+   ],
+   "idTuVung": "tu-1788",
+   "capHsk": 4,
+   "viet": "hít, hút"
+  },
+  {
+   "trung": "夜",
+   "pinyin": [
+    "yè"
+   ],
+   "idTuVung": "tu-1861",
+   "capHsk": 4,
+   "viet": "đêm; đêm (lượng từ)"
+  },
+  {
+   "trung": "中年",
+   "pinyin": [
+    "zhōng",
+    "nián"
+   ],
+   "idTuVung": "tu-1961",
+   "capHsk": 4,
+   "viet": "trung niên"
+  },
+  {
+   "trung": "爱心",
+   "pinyin": [
+    "ài",
+    "xīn"
+   ],
+   "idTuVung": "tu-1003",
+   "capHsk": 4,
+   "viet": "lòng nhân ái, tấm lòng yêu thương"
+  },
+  {
+   "trung": "多样",
+   "pinyin": [
+    "duō",
+    "yàng"
+   ],
+   "idTuVung": "tu-1180",
+   "capHsk": 4,
+   "viet": "đa dạng"
+  },
+  {
+   "trung": "感受",
+   "pinyin": [
+    "gǎn",
+    "shòu"
+   ],
+   "idTuVung": "tu-1234",
+   "capHsk": 4,
+   "viet": "cảm nhận; cảm xúc"
+  },
+  {
+   "trung": "基本",
+   "pinyin": [
+    "jī",
+    "běn"
+   ],
+   "idTuVung": "tu-1366",
+   "capHsk": 4,
+   "viet": "cơ bản"
+  },
+  {
+   "trung": "梦想",
+   "pinyin": [
+    "mèng",
+    "xiǎng"
+   ],
+   "idTuVung": "tu-1506",
+   "capHsk": 4,
+   "viet": "ước mơ; mơ ước"
+  },
+  {
+   "trung": "内心",
+   "pinyin": [
+    "nèi",
+    "xīn"
+   ],
+   "idTuVung": "tu-1530",
+   "capHsk": 4,
+   "viet": "nội tâm, trong lòng"
+  },
+  {
+   "trung": "身份证",
+   "pinyin": [
+    "shēn",
+    "fèn",
+    "zhèng"
+   ],
+   "idTuVung": "tu-1642",
+   "capHsk": 4,
+   "viet": "chứng minh thư, thẻ căn cước"
+  },
+  {
+   "trung": "小组",
+   "pinyin": [
+    "xiǎo",
+    "zǔ"
+   ],
+   "idTuVung": "tu-1813",
+   "capHsk": 4,
+   "viet": "nhóm, tổ"
+  },
+  {
+   "trung": "细心",
+   "pinyin": [
+    "xì",
+    "xīn"
+   ],
+   "idTuVung": "tu-1834",
+   "capHsk": 4,
+   "viet": "cẩn thận, tỉ mỉ"
+  },
+  {
+   "trung": "友情",
+   "pinyin": [
+    "yǒu",
+    "qíng"
+   ],
+   "idTuVung": "tu-1887",
+   "capHsk": 4,
+   "viet": "tình bạn"
+  },
+  {
+   "trung": "最终",
+   "pinyin": [
+    "zuì",
+    "zhōng"
+   ],
+   "idTuVung": "tu-1988",
+   "capHsk": 4,
+   "viet": "cuối cùng"
+  }
+ ],
+ "baiTap": {
+  "nghe": {
+   "nhom": [
+    {
+     "tieuDe": "第一部分",
+     "kieu": "dung-sai-cau",
+     "huongDan": "判断对错。",
+     "viDu": [
+      {
+       "dong": [
+        [
+         [
+          "我想去办个信用卡，今天下午你有时间吗？陪我去一趟银行？",
+          ""
+         ]
+        ],
+        [
+         [
+          "★他打算下午去银行。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "dung"
+      },
+      {
+       "dong": [
+        [
+         [
+          "现在我很少看电视，其中一个原因是，广告太多了，不管什么时间，也不管什么节目，只要你打开电视，总能看到那么多的广告，浪费我的时间。",
+          ""
+         ]
+        ],
+        [
+         [
+          "★他喜欢看电视广告。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "sai"
+      }
+     ],
+     "cau": [
+      {
+       "so": 1,
+       "dong": [
+        [
+         [
+          "★他们俩是在公司认识的。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "sai",
+       "loi": [
+        "我和他是在朋友家里认识的，虽然第一次见面的时候没怎么聊天，但是他给我的印象很深。后来我们进了同一家公司，每天一起工作，才慢慢熟悉起来。"
+       ]
+      },
+      {
+       "so": 2,
+       "dong": [
+        [
+         [
+          "★妻子希望丈夫天天送她礼物。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "sai",
+       "loi": [
+        "妻子们大多都希望自己的丈夫能记住他们是哪天结婚的，而且能在每年的那一天看到丈夫送她的礼物。"
+       ]
+      },
+      {
+       "so": 3,
+       "dong": [
+        [
+         [
+          "★踢足球需要球员们一起努力。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "dung",
+       "loi": [
+        "踢足球不是一个人的运动，即使你踢得很好，没有其他球员的努力，比赛也不会好看。"
+       ]
+      },
+      {
+       "so": 4,
+       "dong": [
+        [
+         [
+          "★爱情不需要浪漫。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "sai",
+       "loi": [
+        "怎么样才能找到适合自己的人？两个人共同生活不仅需要浪漫的爱情，更需要性格上互相吸引。最重要的是，两个人都要想着好好照顾家人。"
+       ]
+      },
+      {
+       "so": 5,
+       "dong": [
+        [
+         [
+          "★不要总是羡慕别人。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "dung",
+       "loi": [
+        "我们总是羡慕别人有个好工作，有个好妻子，但是常常忘记了自己已经有的幸福。其实，我们在很多人眼里也是幸福的，只是我们没有发现。"
+       ]
+      }
+     ],
+     "am": "bt-01-1"
+    },
+    {
+     "tieuDe": "第二部分",
+     "kieu": "chon",
+     "huongDan": "请选出正确答案。",
+     "viDu": {
+      "dong": [
+       [
+        [
+         "女：该加油了，去机场的路上有加油站吗？",
+         ""
+        ]
+       ],
+       [
+        [
+         "男：有，你放心吧。",
+         ""
+        ]
+       ],
+       [
+        [
+         "问：男的主要是什么意思？",
+         ""
+        ]
+       ]
+      ],
+      "luaChon": [
+       {
+        "ma": "A",
+        "chu": [
+         [
+          "去机场",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "B",
+        "chu": [
+         [
+          "快到了",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "C",
+        "chu": [
+         [
+          "油是满的",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "D",
+        "chu": [
+         [
+          "有加油站",
+          ""
+         ]
+        ]
+       }
+      ],
+      "dapAn": "D"
+     },
+     "cau": [
+      {
+       "so": 6,
+       "dong": [],
+       "dapAn": "D",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "丈夫和妻子",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "妈妈和儿子",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "爸爸和女儿",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "姐姐和弟弟",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "什么时候让我们见见你的女朋友？",
+        "没问题，姐，我们正想下个周末请家里人一起吃个饭呢。",
+        "问：说话人是什么关系？"
+       ]
+      },
+      {
+       "so": 7,
+       "dong": [],
+       "dapAn": "B",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "很感动",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "很突然",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "很高兴",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "很满意",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "王老师，我下个月十号就要结婚了。",
+        "你不是在开玩笑吧？你们才认识一个月呀。",
+        "问：女的觉得怎么样？"
+       ]
+      },
+      {
+       "so": 8,
+       "dong": [],
+       "dapAn": "A",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "很幽默",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "很难过",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "很奇怪",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "很简单",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "我希望我的男朋友又高又帅，还要非常幽默。",
+        "你说的是我吗？",
+        "问：根据对话，可以知道男的怎么样？"
+       ],
+       "chacChan": false,
+       "lyDo": "Máy nghe được câu đáp \"你说的是我吗？\" (anh nói đùa nhận mình là người như thế) nên chọn \"rất hài hước\"; có một đoạn máy không nghe rõ."
+      },
+      {
+       "so": 9,
+       "dong": [],
+       "dapAn": "C",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "聪明",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "爱干净",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "可爱",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "漂亮",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "小李，我给你介绍个女朋友吧，说说你有什么要求。",
+        "我呀，喜欢可爱的女孩子，漂亮不漂亮没关系。",
+        "问：男的觉得哪种女孩子比较好？"
+       ]
+      },
+      {
+       "so": 10,
+       "dong": [],
+       "dapAn": "C",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "性格",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "爱情",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "电影",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "工作",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "这个电影讲了一个爱情故事，很浪漫，特别让人感动。",
+        "你们女孩子就是喜欢看这种电影。",
+        "问：他们在说什么？"
+       ]
+      },
+      {
+       "so": 11,
+       "dong": [],
+       "dapAn": "D",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "更瘦了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "更黑了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "更热情了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "更好看了",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "好几年没见，你还是这么爱开玩笑？",
+        "没有，我说的是真的，你真的比以前更年轻更漂亮了。",
+        "问：男的觉得女的怎么样？"
+       ]
+      },
+      {
+       "so": 12,
+       "dong": [],
+       "dapAn": "D",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "旅游",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "体育",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "法律",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "数学",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "你家里怎么有这么多关于法律的书？你大学学的就是法律吗？",
+        "哪儿啊？我大学读的是数学，只是我最近对法律特别感兴趣。",
+        "问：女的上大学时是学什么的？"
+       ]
+      }
+     ],
+     "am": "bt-01-2"
+    },
+    {
+     "tieuDe": "第三部分",
+     "kieu": "chon",
+     "huongDan": "请选出正确答案。",
+     "viDu": {
+      "dong": [
+       [
+        [
+         "男：把这个材料复印5份，一会儿拿到会议室发给大家。",
+         ""
+        ]
+       ],
+       [
+        [
+         "女：好的。会议是下午三点吗？",
+         ""
+        ]
+       ],
+       [
+        [
+         "男：改了。三点半，推迟了半个小时。",
+         ""
+        ]
+       ],
+       [
+        [
+         "女：好，602会议室没变吧？",
+         ""
+        ]
+       ],
+       [
+        [
+         "男：对，没变。",
+         ""
+        ]
+       ],
+       [
+        [
+         "问：会议几点开始？",
+         ""
+        ]
+       ]
+      ],
+      "luaChon": [
+       {
+        "ma": "A",
+        "chu": [
+         [
+          "两点",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "B",
+        "chu": [
+         [
+          "3点",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "C",
+        "chu": [
+         [
+          "15：30",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "D",
+        "chu": [
+         [
+          "18：00",
+          ""
+         ]
+        ]
+       }
+      ],
+      "dapAn": "C"
+     },
+     "cau": [
+      {
+       "so": 13,
+       "dong": [],
+       "dapAn": "A",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "看电影",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "买票",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "去学校",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "见朋友",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "明天的电影你想不想看？",
+        "我当然想看，可是票早就卖完了。",
+        "我朋友多给了我一张，那到时候一起去吧。",
+        "真的吗？你不是在开玩笑吧？",
+        "怎么会呢？明晚七点南门见。",
+        "问：明天晚上他们要去干什么？"
+       ]
+      },
+      {
+       "so": 14,
+       "dong": [],
+       "dapAn": "C",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "今天",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "7号",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "星期六",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "10号",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "你最近忙吗？哪天有时间？",
+        "怎么了？又想让我陪你吃饭呀？",
+        "我的笔记本电脑太旧了，我想买个新的。",
+        "那……号周六我和你去看看。",
+        "问：男的哪天有时间？"
+       ],
+       "chacChan": false,
+       "lyDo": "Máy nghe ra \"17号周六\" nhưng phương án lại có \"7号\"; dù là ngày nào thì người nói cũng nói rõ \"周六\" (thứ Bảy) nên chọn C."
+      },
+      {
+       "so": 15,
+       "dong": [],
+       "dapAn": "A",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "要加班",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "感冒了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "要去游泳",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "要去银行",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "今天我去不了了，我明天晚上去吧。",
+        "不会又要加班吧？",
+        "没办法，同事们都在公司忙呢。",
+        "好的，那就明天晚上。",
+        "问：男的今天为什么去不了？"
+       ]
+      },
+      {
+       "so": 16,
+       "dong": [],
+       "dapAn": "D",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "很满意",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "生气了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "忘带钱了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "衬衫需要洗",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "您的衬衫……对不起，真对不起。",
+        "没关系，我去洗洗就好了。",
+        "真对不起，我帮您再买一杯咖啡吧。",
+        "不用，没事。",
+        "问：关于男的，下列哪个正确？"
+       ]
+      },
+      {
+       "so": 17,
+       "dong": [],
+       "dapAn": "D",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "还没结婚",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "正准备结婚",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "结婚三年了",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "结婚没多久",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "我们三年没见了吧，你过得怎么样？",
+        "我还是老样子，你呢？",
+        "我上个月刚结婚，正准备和我先生一起出去旅游。",
+        "真的吗？祝你新婚快乐。",
+        "问：关于女的，下列哪个正确？"
+       ]
+      },
+      {
+       "so": 18,
+       "dong": [],
+       "dapAn": "A",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "丈夫和妻子",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "老师和学生",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "司机和客人",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "哥哥和妹妹",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "我今天整理房间的时候，找到个好东西。",
+        "找到什么了？是钱吗？",
+        "不是，是我们结婚时的一张照片。",
+        "是哪张啊？你这么高兴，快拿来我看看。",
+        "问：他们是什么关系？"
+       ]
+      },
+      {
+       "so": 19,
+       "dong": [],
+       "dapAn": "B",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "感动",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "爱情",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "一个人没意思",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "两个人适合",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "说到结婚，人们会很自然地想起爱情。爱情是结婚的最重要原因，但是只有爱情是不够的，两个人还应该互相理解、互相关心，只有这样才能很好地生活在一起。",
+        "问：说话人觉得结婚的最重要原因是什么？"
+       ]
+      },
+      {
+       "so": 20,
+       "dong": [],
+       "dapAn": "D",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "相信自己",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "不要生气",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "早点儿回家",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "互相关心",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "（同上一段话）",
+        "问：夫妻两个人怎样才能很好地在一起生活？"
+       ]
+      },
+      {
+       "so": 21,
+       "dong": [],
+       "dapAn": "C",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "很自然",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "很普通",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "会开玩笑",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "没意思",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "每个人都希望自己有幽默感。幽默的人能在很多事情中发现有意思的东西，再普通的小事，经过他们的嘴都可能变得很有意思，让人笑得肚子疼。一个有幽默感的人走到哪里，都会给别人带去快乐，所以总是受到大家的欢迎。",
+        "问：幽默的人怎么样？"
+       ]
+      },
+      {
+       "so": 22,
+       "dong": [],
+       "dapAn": "A",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "让人快乐",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "特别客气",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "做事认真",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "没有缺点",
+           ""
+          ]
+         ]
+        }
+       ],
+       "loi": [
+        "（同上一段话）",
+        "问：人们为什么都喜欢幽默的人？"
+       ]
+      }
+     ],
+     "am": "bt-01-3"
+    }
+   ],
+   "loiNghe": {
+    "1": [
+     "我和他是在朋友家里认识的，虽然第一次见面的时候没怎么聊天，但是他给我的印象很深。后来我们进了同一家公司，每天一起工作，才慢慢熟悉起来。"
+    ],
+    "2": [
+     "妻子们大多都希望自己的丈夫能记住他们是哪天结婚的，而且能在每年的那一天看到丈夫送她的礼物。"
+    ],
+    "3": [
+     "踢足球不是一个人的运动，即使你踢得很好，没有其他球员的努力，比赛也不会好看。"
+    ],
+    "4": [
+     "怎么样才能找到适合自己的人？两个人共同生活不仅需要浪漫的爱情，更需要性格上互相吸引。最重要的是，两个人都要想着好好照顾家人。"
+    ],
+    "5": [
+     "我们总是羡慕别人有个好工作，有个好妻子，但是常常忘记了自己已经有的幸福。其实，我们在很多人眼里也是幸福的，只是我们没有发现。"
+    ],
+    "6": [
+     "什么时候让我们见见你的女朋友？",
+     "没问题，姐，我们正想下个周末请家里人一起吃个饭呢。",
+     "问：说话人是什么关系？"
+    ],
+    "7": [
+     "王老师，我下个月十号就要结婚了。",
+     "你不是在开玩笑吧？你们才认识一个月呀。",
+     "问：女的觉得怎么样？"
+    ],
+    "8": [
+     "我希望我的男朋友又高又帅，还要非常幽默。",
+     "你说的是我吗？",
+     "问：根据对话，可以知道男的怎么样？"
+    ],
+    "9": [
+     "小李，我给你介绍个女朋友吧，说说你有什么要求。",
+     "我呀，喜欢可爱的女孩子，漂亮不漂亮没关系。",
+     "问：男的觉得哪种女孩子比较好？"
+    ],
+    "10": [
+     "这个电影讲了一个爱情故事，很浪漫，特别让人感动。",
+     "你们女孩子就是喜欢看这种电影。",
+     "问：他们在说什么？"
+    ],
+    "11": [
+     "好几年没见，你还是这么爱开玩笑？",
+     "没有，我说的是真的，你真的比以前更年轻更漂亮了。",
+     "问：男的觉得女的怎么样？"
+    ],
+    "12": [
+     "你家里怎么有这么多关于法律的书？你大学学的就是法律吗？",
+     "哪儿啊？我大学读的是数学，只是我最近对法律特别感兴趣。",
+     "问：女的上大学时是学什么的？"
+    ],
+    "13": [
+     "明天的电影你想不想看？",
+     "我当然想看，可是票早就卖完了。",
+     "我朋友多给了我一张，那到时候一起去吧。",
+     "真的吗？你不是在开玩笑吧？",
+     "怎么会呢？明晚七点南门见。",
+     "问：明天晚上他们要去干什么？"
+    ],
+    "14": [
+     "你最近忙吗？哪天有时间？",
+     "怎么了？又想让我陪你吃饭呀？",
+     "我的笔记本电脑太旧了，我想买个新的。",
+     "那……号周六我和你去看看。",
+     "问：男的哪天有时间？"
+    ],
+    "15": [
+     "今天我去不了了，我明天晚上去吧。",
+     "不会又要加班吧？",
+     "没办法，同事们都在公司忙呢。",
+     "好的，那就明天晚上。",
+     "问：男的今天为什么去不了？"
+    ],
+    "16": [
+     "您的衬衫……对不起，真对不起。",
+     "没关系，我去洗洗就好了。",
+     "真对不起，我帮您再买一杯咖啡吧。",
+     "不用，没事。",
+     "问：关于男的，下列哪个正确？"
+    ],
+    "17": [
+     "我们三年没见了吧，你过得怎么样？",
+     "我还是老样子，你呢？",
+     "我上个月刚结婚，正准备和我先生一起出去旅游。",
+     "真的吗？祝你新婚快乐。",
+     "问：关于女的，下列哪个正确？"
+    ],
+    "18": [
+     "我今天整理房间的时候，找到个好东西。",
+     "找到什么了？是钱吗？",
+     "不是，是我们结婚时的一张照片。",
+     "是哪张啊？你这么高兴，快拿来我看看。",
+     "问：他们是什么关系？"
+    ],
+    "19": [
+     "说到结婚，人们会很自然地想起爱情。爱情是结婚的最重要原因，但是只有爱情是不够的，两个人还应该互相理解、互相关心，只有这样才能很好地生活在一起。",
+     "问：说话人觉得结婚的最重要原因是什么？"
+    ],
+    "20": [
+     "（同上一段话）",
+     "问：夫妻两个人怎样才能很好地在一起生活？"
+    ],
+    "21": [
+     "每个人都希望自己有幽默感。幽默的人能在很多事情中发现有意思的东西，再普通的小事，经过他们的嘴都可能变得很有意思，让人笑得肚子疼。一个有幽默感的人走到哪里，都会给别人带去快乐，所以总是受到大家的欢迎。",
+     "问：幽默的人怎么样？"
+    ],
+    "22": [
+     "（同上一段话）",
+     "问：人们为什么都喜欢幽默的人？"
+    ]
+   },
+   "am": [
+    "bt-01-1",
+    "bt-01-2",
+    "bt-01-3"
+   ]
+  },
+  "doc": {
+   "nhom": [
+    {
+     "tieuDe": "第一部分",
+     "kieu": "dien-tu",
+     "huongDan": "选词填空。",
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": [
+        [
+         "自然",
+         ""
+        ]
+       ]
+      },
+      {
+       "ma": "B",
+       "chu": [
+        [
+         "缺点",
+         ""
+        ]
+       ]
+      },
+      {
+       "ma": "C",
+       "chu": [
+        [
+         "互相",
+         ""
+        ]
+       ]
+      },
+      {
+       "ma": "D",
+       "chu": [
+        [
+         "坚持",
+         ""
+        ]
+       ]
+      },
+      {
+       "ma": "E",
+       "chu": [
+        [
+         "生活",
+         ""
+        ]
+       ]
+      }
+     ],
+     "viDu": {
+      "dong": [
+       [
+        [
+         "她每天都",
+         ""
+        ],
+        [
+         "__",
+         "D"
+        ],
+        [
+         "走路上下班，所以身体一直很不错。",
+         ""
+        ]
+       ]
+      ],
+      "luaChon": [],
+      "dapAn": "D"
+     },
+     "cau": [
+      {
+       "so": 23,
+       "dong": [
+        [
+         [
+          "__",
+          ""
+         ],
+         [
+          "中少了幽默，就像菜里忘了加盐（yán，salt），总是让人觉得少了些什么。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "E"
+      },
+      {
+       "so": 24,
+       "dong": [
+        [
+         [
+          "一些人不吃早饭就去上学或上班，时间长了，",
+          ""
+         ],
+         [
+          "__",
+          ""
+         ],
+         [
+          "会影响健康。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "A"
+      },
+      {
+       "so": 25,
+       "dong": [
+        [
+         [
+          "刚开学，大家都还不太熟悉，请你们每个人都介绍一下自己，",
+          ""
+         ],
+         [
+          "__",
+          ""
+         ],
+         [
+          "认识认识。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "C"
+      },
+      {
+       "so": 26,
+       "dong": [
+        [
+         [
+          "他的聪明、幽默深深地吸引了我。虽然他也有一些",
+          ""
+         ],
+         [
+          "__",
+          ""
+         ],
+         [
+          "，但我还是认为他是最可爱的人，和他在一起很幸福。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "B"
+      }
+     ]
+    },
+    {
+     "tieuDe": "第一部分",
+     "kieu": "dien-tu",
+     "huongDan": "选词填空。",
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": [
+        [
+         "俩",
+         ""
+        ]
+       ]
+      },
+      {
+       "ma": "B",
+       "chu": [
+        [
+         "最好",
+         ""
+        ]
+       ]
+      },
+      {
+       "ma": "C",
+       "chu": [
+        [
+         "温度",
+         ""
+        ]
+       ]
+      },
+      {
+       "ma": "D",
+       "chu": [
+        [
+         "刚",
+         ""
+        ]
+       ]
+      },
+      {
+       "ma": "E",
+       "chu": [
+        [
+         "够",
+         ""
+        ]
+       ]
+      }
+     ],
+     "viDu": {
+      "dong": [
+       [
+        [
+         "A：今天真冷啊，好像白天最高",
+         ""
+        ],
+        [
+         "__",
+         "C"
+        ],
+        [
+         "才2℃。",
+         ""
+        ]
+       ],
+       [
+        [
+         "B：刚才电视里说明天更冷。",
+         ""
+        ]
+       ]
+      ],
+      "luaChon": [],
+      "dapAn": "C"
+     },
+     "cau": [
+      {
+       "so": 27,
+       "dong": [
+        [
+         [
+          "A：你买水果了吗？",
+          ""
+         ]
+        ],
+        [
+         [
+          "B：这是我",
+          ""
+         ],
+         [
+          "__",
+          ""
+         ],
+         [
+          "买的苹果，都洗干净了，吃点儿吧。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "D"
+      },
+      {
+       "so": 28,
+       "dong": [
+        [
+         [
+          "A：我钱包里只有270多块钱，可能不",
+          ""
+         ],
+         [
+          "__",
+          ""
+         ],
+         [
+          "。",
+          ""
+         ]
+        ],
+        [
+         [
+          "B：没关系，我这儿有信用卡。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "E"
+      },
+      {
+       "so": 29,
+       "dong": [
+        [
+         [
+          "A：咱们把床往后面搬一下，这样看电视更舒服些。",
+          ""
+         ]
+        ],
+        [
+         [
+          "B：别开玩笑了，我们俩搬不动，",
+          ""
+         ],
+         [
+          "__",
+          ""
+         ],
+         [
+          "等你爸爸回来再说。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "B"
+      },
+      {
+       "so": 30,
+       "dong": [
+        [
+         [
+          "A：那个男孩子不但长得好，而且性格也不错，我从来没见他和谁发过脾气。如果你愿意，这个周末我就介绍你们",
+          ""
+         ],
+         [
+          "__",
+          ""
+         ],
+         [
+          "认识，好不好？",
+          ""
+         ]
+        ],
+        [
+         [
+          "B：你把我的QQ号给他，我们先在网上聊聊吧。",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "A"
+      }
+     ]
+    },
+    {
+     "tieuDe": "第二部分",
+     "kieu": "sap-xep-doan",
+     "huongDan": "排列顺序。",
+     "viDu": {
+      "dong": [],
+      "luaChon": [
+       {
+        "ma": "A",
+        "chu": [
+         [
+          "可是今天起晚了",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "B",
+        "chu": [
+         [
+          "平时我骑自行车上下班",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "C",
+        "chu": [
+         [
+          "所以就打车来公司",
+          ""
+         ]
+        ]
+       }
+      ],
+      "dapAn": "BAC"
+     },
+     "cau": [
+      {
+       "so": 31,
+       "dong": [],
+       "dapAn": "ACB",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "茶不仅仅是一种饮料",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "它在中国有着几千年的历史",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "而且还是一种文化",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 32,
+       "dong": [],
+       "dapAn": "CBA",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "所以我对她的印象很深",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "她就对我特别热情",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "第一次和王小姐见面",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 33,
+       "dong": [],
+       "dapAn": "ACB",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "我觉得他很多地方都不错",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "这一点是他吸引我的主要原因",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "特别是脾气、性格很好",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 34,
+       "dong": [],
+       "dapAn": "BAC",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "它更需要两个人互相理解和接受",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "结婚我认为只有爱情是远远不够的",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "不但要接受他的优点，还要接受他的缺点",
+           ""
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tieuDe": "第三部分",
+     "kieu": "chon",
+     "huongDan": "请选出正确答案。",
+     "viDu": {
+      "dong": [
+       [
+        [
+         "她很活泼，说话很有趣，总能给我们带来快乐，我们都很喜欢和她在一起。",
+         ""
+        ]
+       ],
+       [
+        [
+         "★她是个什么样的人？",
+         ""
+        ]
+       ]
+      ],
+      "luaChon": [
+       {
+        "ma": "A",
+        "chu": [
+         [
+          "幽默",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "B",
+        "chu": [
+         [
+          "马虎",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "C",
+        "chu": [
+         [
+          "骄傲",
+          ""
+         ]
+        ]
+       },
+       {
+        "ma": "D",
+        "chu": [
+         [
+          "害羞",
+          ""
+         ]
+        ]
+       }
+      ],
+      "dapAn": "A"
+     },
+     "doanVan": [
+      {
+       "tu": 40,
+       "den": 41,
+       "dong": [
+        [
+         [
+          "世界上最重要的三种关系是家人、朋友和爱人。每个人一出生就跟家人在一起生活，是最重要的一种关系；从三四岁的小孩子到七八十岁的老人，每个人都需要朋友，离开朋友，我们的生活一定会非常没意思；人的一生，和你在一起时间最长的人是你的爱人，和你一起生活，一起解决问题。",
+          ""
+         ]
+        ]
+       ],
+       "hinh": []
+      },
+      {
+       "tu": 42,
+       "den": 43,
+       "dong": [
+        [
+         [
+          "我们的一生中会遇到一件非常重要的事情，那就是结婚，选择跟自己爱的人在一起生活。在结婚以前，我们都要想清楚自己想要的是什么，不要被别人的想法影响，因为没有人能把幸福的生活送给你。幸福就是你和你爱的人在一起，共同生活，而且在心里感到快乐。",
+          ""
+         ]
+        ]
+       ],
+       "hinh": []
+      }
+     ],
+     "cau": [
+      {
+       "so": 35,
+       "dong": [
+        [
+         [
+          "男人和女人是不一样的。在工作中，如果男人遇到了不高兴的事，他回到家不喜欢跟妻子说，但是女人很喜欢。",
+          ""
+         ]
+        ],
+        [
+         [
+          "★女人在工作中遇到不高兴的事，会：",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "B",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "哭",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "跟丈夫说",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "请朋友帮忙",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "去买东西",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 36,
+       "dong": [
+        [
+         [
+          "我女朋友是个很幽默的人，在生活上也比较喜欢浪漫，我们俩认识两年了，今年我们打算结婚。",
+          ""
+         ]
+        ],
+        [
+         [
+          "★根据这段话，可以知道他女朋友：",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "B",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "害怕结婚",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "喜欢浪漫",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "爱穿裙子",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "有点儿生气",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 37,
+       "dong": [
+        [
+         [
+          "两个人在一起要有共同的爱好、兴趣，对一些事情有一样的想法。如果说一对夫妻缺少或者没有共同的想法，那问题可能就大了。",
+          ""
+         ]
+        ],
+        [
+         [
+          "★根据这段话，丈夫与妻子需要：",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "C",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "互相关心",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "经常聊天儿",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "有共同的想法",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "照顾老人",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 38,
+       "dong": [
+        [
+         [
+          "你有一个苹果，我有一个香蕉，把我的给你，把你的给我，每个人还是只有一个水果；你有一个想法，我有一个想法，把我的告诉你，把你的告诉我，每个人就有了两个想法。",
+          ""
+         ]
+        ],
+        [
+         [
+          "★这段话的主要意思是：",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "C",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "要关心别人",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "要多吃水果",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "聊天儿很重要",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "做事情要认真",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 39,
+       "dong": [
+        [
+         [
+          "生活中有这样两种人：一种总是看别人怎么生活，另一种喜欢生活给别人看。其实，每个人有每个人的生活，不用羡慕他人，也不用担心别人怎么想，只要用心走好自己的路，幸福就在身边。",
+          ""
+         ]
+        ],
+        [
+         [
+          "★根据这段话，我们应该：",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "D",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "学会说“不”",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "担心别人",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "羡慕别人",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "过好自己的生活",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 40,
+       "dong": [
+        [
+         [
+          "★根据这段话，可以知道一个人跟家人的关系：",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "B",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "有很多问题",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "不能自己选择",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "不容易说清楚",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "非常没意思",
+           ""
+          ]
+         ]
+        }
+       ],
+       "chacChan": false,
+       "lyDo": "Đoạn văn chỉ nói \"vừa sinh ra đã sống cùng gia đình\"; Claude suy ra là \"không tự chọn được\"."
+      },
+      {
+       "so": 41,
+       "dong": [
+        [
+         [
+          "★这段话主要是说：",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "A",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "人和人的关系",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "生活的想法",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "工作的问题",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "学习的方法",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 42,
+       "dong": [
+        [
+         [
+          "★结婚以前，我们应该：",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "D",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "休息好",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "让别人了解",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "问问家人",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "知道自己要什么",
+           ""
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "so": 43,
+       "dong": [
+        [
+         [
+          "★根据这段话，结婚以后幸福的原因是：",
+          ""
+         ]
+        ]
+       ],
+       "dapAn": "D",
+       "luaChon": [
+        {
+         "ma": "A",
+         "chu": [
+          [
+           "互相理解",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "B",
+         "chu": [
+          [
+           "互相关心",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "C",
+         "chu": [
+          [
+           "有新鲜感",
+           ""
+          ]
+         ]
+        },
+        {
+         "ma": "D",
+         "chu": [
+          [
+           "找到了你爱的人",
+           ""
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "loiNghe": {}
+  },
+  "viet": {
+   "nhom": [
+    {
+     "tieuDe": "第一部分",
+     "kieu": "sap-xep-tu",
+     "huongDan": "完成句子。",
+     "viDu": {
+      "manh": [
+       "那座桥",
+       "800年的",
+       "历史",
+       "有",
+       "了"
+      ],
+      "dapAn": [
+       "那座桥有800年的历史了。"
+      ]
+     },
+     "cau": [
+      {
+       "so": 44,
+       "manh": [
+        "会跳舞",
+        "的",
+        "人",
+        "羡慕",
+        "很",
+        "她"
+       ],
+       "dapAn": [
+        "她很羡慕会跳舞的人。",
+        "会跳舞的人很羡慕她。"
+       ]
+      },
+      {
+       "so": 45,
+       "manh": [
+        "衣服",
+        "你",
+        "换",
+        "一件",
+        "最好"
+       ],
+       "dapAn": [
+        "你最好换一件衣服。"
+       ]
+      },
+      {
+       "so": 46,
+       "manh": [
+        "请假的",
+        "知道",
+        "经理",
+        "原因",
+        "没人"
+       ],
+       "dapAn": [
+        "没人知道经理请假的原因。"
+       ]
+      },
+      {
+       "so": 47,
+       "manh": [
+        "俩",
+        "没",
+        "参加",
+        "考试",
+        "她们"
+       ],
+       "dapAn": [
+        "她们俩没参加考试。"
+       ]
+      },
+      {
+       "so": 48,
+       "manh": [
+        "自行车",
+        "送给我",
+        "他",
+        "把",
+        "那辆",
+        "了"
+       ],
+       "dapAn": [
+        "他把那辆自行车送给我了。"
+       ]
+      }
+     ]
+    },
+    {
+     "tieuDe": "第二部分",
+     "kieu": "viet-hinh",
+     "huongDan": "看图，用词造句。",
+     "viDu": {
+      "hinh": "bai-01/bt-p10-vd.webp",
+      "tuGoiY": "乒乓球",
+      "thamKhao": [
+       "她很喜欢打乒乓球。"
+      ]
+     },
+     "cau": [
+      {
+       "so": 49,
+       "hinh": "bai-01/bt-p10-49.webp",
+       "tuGoiY": "幸福",
+       "thamKhao": [
+        "他们今天结婚了，看起来非常幸福。"
+       ]
+      },
+      {
+       "so": 50,
+       "hinh": "bai-01/bt-p10-50.webp",
+       "tuGoiY": "俩",
+       "thamKhao": [
+        "他们俩一起去商场买东西。"
+       ]
+      }
+     ]
+    }
+   ],
+   "loiNghe": {}
+  }
+ },
+ "canKiemTra": [
+  "Bản dịch tiếng Việt, giải thích ngữ pháp, đáp án mẫu là bản nháp của Claude, chưa có người duyệt.",
+  "Pinyin chép tay từ sách (đã đối chiếu tự động với từ điển); ghi chú biến điệu do máy sinh theo quy tắc.",
+  "Nghĩa Việt của từ mới là nghĩa theo ngữ cảnh bài; sách theo chuẩn HSK 2009, app đánh dấu từ thuộc HSK 2025.",
+  "Đáp án phần khởi động do Claude suy ra, sách không in đáp án."
+ ],
+ "chuHanBai": [
+  {
+   "chu": "律",
+   "tu": {
+    "trung": "法律",
+    "pinyin": [
+     "fǎ",
+     "lǜ"
+    ],
+    "viet": "pháp luật, luật"
+   }
+  },
+  {
+   "chu": "俩",
+   "tu": {
+    "trung": "俩",
+    "pinyin": [
+     "liǎ"
+    ],
+    "viet": "hai (người), cả hai"
+   }
+  },
+  {
+   "chu": "印",
+   "tu": {
+    "trung": "印象",
+    "pinyin": [
+     "yìn",
+     "xiàng"
+    ],
+    "viet": "ấn tượng"
+   }
+  },
+  {
+   "chu": "象",
+   "tu": {
+    "trung": "印象",
+    "pinyin": [
+     "yìn",
+     "xiàng"
+    ],
+    "viet": "ấn tượng"
+   }
+  },
+  {
+   "chu": "深",
+   "tu": {
+    "trung": "深",
+    "pinyin": [
+     "shēn"
+    ],
+    "viet": "sâu, sâu sắc"
+   }
+  },
+  {
+   "chu": "熟",
+   "tu": {
+    "trung": "熟悉",
+    "pinyin": [
+     "shú",
+     "xi"
+    ],
+    "viet": "quen thuộc, hiểu rõ"
+   }
+  },
+  {
+   "chu": "悉",
+   "tu": {
+    "trung": "熟悉",
+    "pinyin": [
+     "shú",
+     "xi"
+    ],
+    "viet": "quen thuộc, hiểu rõ"
+   }
+  },
+  {
+   "chu": "仅",
+   "tu": {
+    "trung": "不仅",
+    "pinyin": [
+     "bù",
+     "jǐn"
+    ],
+    "viet": "không những, không chỉ"
+   }
+  },
+  {
+   "chu": "性",
+   "tu": {
+    "trung": "性格",
+    "pinyin": [
+     "xìng",
+     "gé"
+    ],
+    "viet": "tính cách"
+   }
+  },
+  {
+   "chu": "格",
+   "tu": {
+    "trung": "性格",
+    "pinyin": [
+     "xìng",
+     "gé"
+    ],
+    "viet": "tính cách"
+   }
+  },
+  {
+   "chu": "幸",
+   "tu": {
+    "trung": "幸福",
+    "pinyin": [
+     "xìng",
+     "fú"
+    ],
+    "viet": "hạnh phúc"
+   }
+  },
+  {
+   "chu": "福",
+   "tu": {
+    "trung": "幸福",
+    "pinyin": [
+     "xìng",
+     "fú"
+    ],
+    "viet": "hạnh phúc"
+   }
+  },
+  {
+   "chu": "浪",
+   "tu": {
+    "trung": "浪漫",
+    "pinyin": [
+     "làng",
+     "màn"
+    ],
+    "viet": "lãng mạn"
+   }
+  },
+  {
+   "chu": "漫",
+   "tu": {
+    "trung": "浪漫",
+    "pinyin": [
+     "làng",
+     "màn"
+    ],
+    "viet": "lãng mạn"
+   }
+  },
+  {
+   "chu": "够",
+   "tu": {
+    "trung": "够",
+    "pinyin": [
+     "gòu"
+    ],
+    "viet": "đủ"
+   }
+  },
+  {
+   "chu": "缺",
+   "tu": {
+    "trung": "缺点",
+    "pinyin": [
+     "quē",
+     "diǎn"
+    ],
+    "viet": "khuyết điểm, nhược điểm"
+   }
+  },
+  {
+   "chu": "羡",
+   "tu": {
+    "trung": "羡慕",
+    "pinyin": [
+     "xiàn",
+     "mù"
+    ],
+    "viet": "ngưỡng mộ, hâm mộ"
+   }
+  },
+  {
+   "chu": "慕",
+   "tu": {
+    "trung": "羡慕",
+    "pinyin": [
+     "xiàn",
+     "mù"
+    ],
+    "viet": "ngưỡng mộ, hâm mộ"
+   }
+  },
+  {
+   "chu": "即",
+   "tu": {
+    "trung": "即使",
+    "pinyin": [
+     "jí",
+     "shǐ"
+    ],
+    "viet": "cho dù, ngay cả khi"
+   }
+  },
+  {
+   "chu": "使",
+   "tu": {
+    "trung": "即使",
+    "pinyin": [
+     "jí",
+     "shǐ"
+    ],
+    "viet": "cho dù, ngay cả khi"
+   }
+  },
+  {
+   "chu": "原",
+   "tu": {
+    "trung": "原因",
+    "pinyin": [
+     "yuán",
+     "yīn"
+    ],
+    "viet": "nguyên nhân, lý do"
+   }
+  },
+  {
+   "chu": "互",
+   "tu": {
+    "trung": "互相",
+    "pinyin": [
+     "hù",
+     "xiāng"
+    ],
+    "viet": "lẫn nhau"
+   }
+  },
+  {
+   "chu": "吸",
+   "tu": {
+    "trung": "吸引",
+    "pinyin": [
+     "xī",
+     "yǐn"
+    ],
+    "viet": "thu hút, hấp dẫn"
+   }
+  },
+  {
+   "chu": "引",
+   "tu": {
+    "trung": "吸引",
+    "pinyin": [
+     "xī",
+     "yǐn"
+    ],
+    "viet": "thu hút, hấp dẫn"
+   }
+  },
+  {
+   "chu": "幽",
+   "tu": {
+    "trung": "幽默",
+    "pinyin": [
+     "yōu",
+     "mò"
+    ],
+    "viet": "hài hước"
+   }
+  },
+  {
+   "chu": "默",
+   "tu": {
+    "trung": "幽默",
+    "pinyin": [
+     "yōu",
+     "mò"
+    ],
+    "viet": "hài hước"
+   }
+  },
+  {
+   "chu": "脾",
+   "tu": {
+    "trung": "脾气",
+    "pinyin": [
+     "pí",
+     "qi"
+    ],
+    "viet": "tính khí, tính nết"
+   }
+  },
+  {
+   "chu": "夜",
+   "tu": {
+    "trung": "夜",
+    "pinyin": [
+     "yè"
+    ],
+    "viet": "đêm; đêm (lượng từ)"
+   }
+  },
+  {
+   "chu": "基",
+   "tu": {
+    "trung": "基本",
+    "pinyin": [
+     "jī",
+     "běn"
+    ],
+    "viet": "cơ bản"
+   }
+  },
+  {
+   "chu": "梦",
+   "tu": {
+    "trung": "梦想",
+    "pinyin": [
+     "mèng",
+     "xiǎng"
+    ],
+    "viet": "ước mơ; mơ ước"
+   }
+  },
+  {
+   "chu": "内",
+   "tu": {
+    "trung": "内心",
+    "pinyin": [
+     "nèi",
+     "xīn"
+    ],
+    "viet": "nội tâm, trong lòng"
+   }
+  },
+  {
+   "chu": "份",
+   "tu": {
+    "trung": "身份证",
+    "pinyin": [
+     "shēn",
+     "fèn",
+     "zhèng"
+    ],
+    "viet": "chứng minh thư, thẻ căn cước"
+   }
+  },
+  {
+   "chu": "证",
+   "tu": {
+    "trung": "身份证",
+    "pinyin": [
+     "shēn",
+     "fèn",
+     "zhèng"
+    ],
+    "viet": "chứng minh thư, thẻ căn cước"
+   }
+  },
+  {
+   "chu": "组",
+   "tu": {
+    "trung": "小组",
+    "pinyin": [
+     "xiǎo",
+     "zǔ"
+    ],
+    "viet": "nhóm, tổ"
+   }
+  },
+  {
+   "chu": "细",
+   "tu": {
+    "trung": "细心",
+    "pinyin": [
+     "xì",
+     "xīn"
+    ],
+    "viet": "cẩn thận, tỉ mỉ"
+   }
+  }
+ ]
+}

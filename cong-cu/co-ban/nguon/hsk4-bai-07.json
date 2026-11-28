@@ -1,0 +1,352 @@
+{
+ "_ghiChu": "Chép tay từ HSK标准教程4（上）, bài 7 (trang sách 78–89 = trang PDF 90–101). Pinyin theo 拼音课文 của sách, thanh GỐC; số nhiều chữ số ghi một mục pinyin. Bản dịch Việt, giải thích ngữ pháp, đáp án mẫu là bản nháp của Claude. Đáp án khởi động suy từ ảnh. Bỏ: khởi động 2 (bảng tự chọn).",
+ "bai": 7,
+ "quyen": "上",
+ "ten": ["最好的医生是自己", "zuì hǎo de yī shēng shì zì jǐ", "Bác sĩ giỏi nhất là chính mình"],
+ "trangPdf": [90, 101],
+ "khoiDong": {
+  "tieuDe": "Ghép từ với ảnh",
+  "trang": 90,
+  "anh": ["A", "B", "C", "D", "E", "F"],
+  "khung": {
+   "A": [0.223, 0.209, 0.436, 0.311],
+   "B": [0.466, 0.209, 0.679, 0.311],
+   "C": [0.706, 0.209, 0.920, 0.311],
+   "D": [0.223, 0.337, 0.436, 0.439],
+   "E": [0.466, 0.337, 0.679, 0.439],
+   "F": [0.706, 0.337, 0.920, 0.439]
+  },
+  "tu": [
+   ["流血", "liú xiě", "E"],
+   ["咳嗽", "ké sou", "C"],
+   ["减肥", "jiǎn féi", "F"],
+   ["抽烟", "chōu yān", "A"],
+   ["植物", "zhí wù", "B"],
+   ["烦恼", "fán nǎo", "D"]
+  ]
+ },
+ "hoiThoai": [
+  {
+   "am": "07-1",
+   "boiCanh": ["小李和小林聊天气和身体情况", "xiǎo Lǐ hé xiǎo Lín liáo tiān qì hé shēn tǐ qíng kuàng", "Tiểu Lý và Tiểu Lâm nói chuyện về thời tiết và sức khoẻ"],
+   "cau": [
+    ["小李", "你的鼻子怎么流血了？快用纸擦擦。", "nǐ de bí zi zěn me liú xiě le kuài yòng zhǐ cā ca", "Mũi cậu sao lại chảy máu thế? Mau lấy giấy lau đi."],
+    ["小林", "我还不习惯北方的气候，估计是天气太干。今天天气不是很冷，你怎么穿这么多？", "wǒ hái bù xí guàn běi fāng de qì hòu gū jì shì tiān qì tài gān jīn tiān tiān qì bù shì hěn lěng nǐ zěn me chuān zhè me duō", "Mình vẫn chưa quen khí hậu miền Bắc, chắc là thời tiết khô quá. Hôm nay trời đâu lạnh lắm, sao cậu mặc nhiều thế?"],
+    ["小李", "就是因为昨天穿得太少，我都感冒了。", "jiù shì yīn wèi zuó tiān chuān de tài shǎo wǒ dōu gǎn mào le", "Chính vì hôm qua mặc ít quá nên mình bị cảm rồi."],
+    ["小林", "最近感冒的人特别多。你去看医生了吗？", "zuì jìn gǎn mào de rén tè bié duō nǐ qù kàn yī shēng le ma", "Dạo này nhiều người bị cảm lắm. Cậu đi khám chưa?"],
+    ["小李", "没有，我只是咳嗽，有点儿头疼，不严重，多喝点儿水就好了。", "méi yǒu wǒ zhǐ shì ké sou yǒu diǎnr _ tóu téng bù yán zhòng duō hē diǎnr _ shuǐ jiù hǎo le", "Chưa, mình chỉ ho, hơi đau đầu, không nặng, uống nhiều nước là khỏi."],
+    ["小林", "春天天气时冷时热，特别容易感冒。这时候一定要多注意保暖，另外，最好经常打开窗户换换空气。", "chūn tiān tiān qì shí lěng shí rè tè bié róng yì gǎn mào zhè shí hou yī dìng yào duō zhù yì bǎo nuǎn lìng wài zuì hǎo jīng cháng dǎ kāi chuāng hu huàn huan kōng qì", "Mùa xuân trời lúc lạnh lúc nóng, rất dễ bị cảm. Lúc này nhất định phải chú ý giữ ấm, ngoài ra tốt nhất nên thường mở cửa sổ cho thoáng khí."]
+   ],
+   "tuMoi": [
+    ["流血", "liú xiě", "động từ", "chảy máu", "boSung"],
+    ["擦", "cā", "động từ", "lau, chùi"],
+    ["气候", "qì hòu", "danh từ", "khí hậu"],
+    ["估计", "gū jì", "động từ", "ước đoán, chắc là"],
+    ["咳嗽", "ké sou", "động từ", "ho"],
+    ["严重", "yán zhòng", "tính từ", "nghiêm trọng, nặng"],
+    ["窗户", "chuāng hu", "danh từ", "cửa sổ"],
+    ["空气", "kōng qì", "danh từ", "không khí"]
+   ]
+  },
+  {
+   "am": "07-2",
+   "boiCanh": ["小夏和小雨聊小雨抽烟的事情", "xiǎo Xià hé Xiǎo yǔ liáo Xiǎo yǔ chōu yān de shì qing", "Tiểu Hạ và Tiểu Vũ nói chuyện về việc Tiểu Vũ hút thuốc"],
+   "cau": [
+    ["小夏", "你咳嗽好点儿了吗？医生怎么说的？", "nǐ ké sou hǎo diǎnr _ le ma yī shēng zěn me shuō de", "Cậu đỡ ho chưa? Bác sĩ nói sao?"],
+    ["小雨", "还是老样子，他让我以后不要再抽烟了。", "hái shì lǎo yàng zi tā ràng wǒ yǐ hòu bù yào zài chōu yān le", "Vẫn thế thôi, bác sĩ bảo sau này đừng hút thuốc nữa."],
+    ["小夏", "抽烟对身体一点儿好处也没有。", "chōu yān duì shēn tǐ yī diǎnr _ hǎo chù yě méi yǒu", "Hút thuốc chẳng có chút lợi nào cho sức khoẻ."],
+    ["小雨", "我也知道，可是我觉得抽烟这个动作看上去很帅。", "wǒ yě zhī dào kě shì wǒ jué de chōu yān zhè ge dòng zuò kàn shang qu hěn shuài", "Mình cũng biết, nhưng mình thấy động tác hút thuốc trông rất ngầu."],
+    ["小夏", "等你身体出现问题了，后悔就来不及了。", "děng nǐ shēn tǐ chū xiàn wèn tí le hòu huǐ jiù lái bu jí le", "Đợi đến khi sức khoẻ có vấn đề thì hối hận cũng không kịp."],
+    ["小雨", "其实家人也一直反对我抽烟，我自己却觉得没什么。但最近总是咳嗽，所以我有些担心了。", "qí shí jiā rén yě yī zhí fǎn duì wǒ chōu yān wǒ zì jǐ què jué de méi shén me dàn zuì jìn zǒng shì ké sou suǒ yǐ wǒ yǒu xiē dān xīn le", "Thật ra người nhà cũng luôn phản đối mình hút thuốc, còn mình lại thấy chẳng sao. Nhưng dạo này cứ ho mãi nên mình hơi lo."],
+    ["小夏", "抽烟不仅对自己没好处，还会影响周围人的身体健康。为了你和你的家人，别再抽了。", "chōu yān bù jǐn duì zì jǐ méi hǎo chù hái huì yǐng xiǎng zhōu wéi rén de shēn tǐ jiàn kāng wèi le nǐ hé nǐ de jiā rén bié zài chōu le", "Hút thuốc không những có hại cho mình mà còn ảnh hưởng đến sức khoẻ người xung quanh. Vì cậu và gia đình, đừng hút nữa."]
+   ],
+   "tuMoi": [
+    ["抽烟", "chōu yān", "động từ", "hút thuốc"],
+    ["动作", "dòng zuò", "danh từ", "động tác"],
+    ["帅", "shuài", "tính từ", "đẹp trai, ngầu"],
+    ["出现", "chū xiàn", "động từ", "xuất hiện"],
+    ["后悔", "hòu huǐ", "động từ", "hối hận"],
+    ["来不及", "lái bu jí", "động từ", "không kịp"],
+    ["反对", "fǎn duì", "động từ", "phản đối"]
+   ]
+  },
+  {
+   "am": "07-3",
+   "boiCanh": ["小李和小林聊电脑对身体的影响", "xiǎo Lǐ hé xiǎo Lín liáo diàn nǎo duì shēn tǐ de yǐng xiǎng", "Tiểu Lý và Tiểu Lâm nói chuyện về ảnh hưởng của máy tính đến sức khoẻ"],
+   "cau": [
+    ["小李", "我最近眼睛总是跳，大夫说是因为我长时间看电脑，眼睛太累。", "wǒ zuì jìn yǎn jing zǒng shì tiào dài fu shuō shì yīn wèi wǒ cháng shí jiān kàn diàn nǎo yǎn jing tài lèi", "Dạo này mắt mình hay giật, bác sĩ nói vì mình nhìn máy tính lâu quá, mắt mỏi."],
+    ["小林", "长时间坐在电脑前面工作，眼睛很容易累。最好是每过一小时就休息休息，然后再开始工作。", "cháng shí jiān zuò zài diàn nǎo qián mian gōng zuò yǎn jing hěn róng yì lèi zuì hǎo shì měi guò yī xiǎo shí jiù xiū xi xiū xi rán hòu zài kāi shǐ gōng zuò", "Ngồi làm việc trước máy tính lâu, mắt rất dễ mỏi. Tốt nhất cứ mỗi tiếng nghỉ một chút rồi mới làm tiếp."],
+    ["小李", "医生也这么说，他还告诉我要多向远处看看，尤其是多看看绿色的植物。", "yī shēng yě zhè me shuō tā hái gào su wǒ yào duō xiàng yuǎn chù kàn kan yóu qí shì duō kàn kan lǜ sè de zhí wù", "Bác sĩ cũng nói vậy, còn dặn mình nên nhìn ra xa nhiều hơn, nhất là nhìn cây xanh."],
+    ["小林", "长时间对着电脑不仅对眼睛不好，身体也会不舒服。研究发现，如果人一天静坐超过6小时，就会影响身体健康。", "cháng shí jiān duì zhe diàn nǎo bù jǐn duì yǎn jing bù hǎo shēn tǐ yě huì bù shū fu yán jiū fā xiàn rú guǒ rén yī tiān jìng zuò chāo guò liù xiǎo shí jiù huì yǐng xiǎng shēn tǐ jiàn kāng", "Nhìn máy tính lâu không những hại mắt mà người cũng thấy khó chịu. Nghiên cứu cho thấy nếu một ngày ngồi yên quá 6 tiếng sẽ ảnh hưởng sức khoẻ."],
+    ["小李", "是啊！像咱们这些久坐办公室的人要注意，有时间应该多站起来活动活动。", "shì a xiàng zán men zhè xiē jiǔ zuò bàn gōng shì de rén yào zhù yì yǒu shí jiān yīng gāi duō zhàn qi lai huó dòng huó dòng", "Đúng vậy! Những người ngồi văn phòng lâu như mình phải chú ý, có thời gian nên đứng dậy vận động."],
+    ["小林", "好，咱们午饭后就去附近的公园散散步吧。", "hǎo zán men wǔ fàn hòu jiù qù fù jìn de gōng yuán sàn san bù ba", "Được, ăn trưa xong mình ra công viên gần đây đi dạo nhé."]
+   ],
+   "tuMoi": [
+    ["大夫", "dài fu", "danh từ", "bác sĩ"],
+    ["植物", "zhí wù", "danh từ", "thực vật, cây cối"],
+    ["研究", "yán jiū", "động từ", "nghiên cứu"],
+    ["超过", "chāo guò", "động từ", "vượt quá"],
+    ["散步", "sàn bù", "động từ", "đi dạo"]
+   ]
+  },
+  {
+   "am": "07-4",
+   "doanVan": true,
+   "dauDoan": [0],
+   "cau": [
+    ["", "每个人都希望自己健康，那么什么才是健康呢？", "měi ge rén dōu xī wàng zì jǐ jiàn kāng nà me shén me cái shì jiàn kāng ne", "Ai cũng mong mình khoẻ mạnh, vậy thế nào mới là khoẻ mạnh?"],
+    ["", "过去，人们认为健康就是指身体不生病。", "guò qù rén men rèn wéi jiàn kāng jiù shì zhǐ shēn tǐ bù shēng bìng", "Trước kia người ta cho rằng khoẻ mạnh chỉ là cơ thể không ốm đau."],
+    ["", "但是，现在人们认识到，健康还指精神上的健康。", "dàn shì xiàn zài rén men rèn shi dào jiàn kāng hái zhǐ jīng shén shang de jiàn kāng", "Nhưng bây giờ người ta nhận ra, khoẻ mạnh còn là khoẻ mạnh về tinh thần."],
+    ["", "只有身体和精神都健康，才算是真正的健康。", "zhǐ yǒu shēn tǐ hé jīng shén dōu jiàn kāng cái suàn shì zhēn zhèng de jiàn kāng", "Chỉ khi cả thể chất và tinh thần đều khoẻ mới tính là khoẻ mạnh thật sự."],
+    ["", "有一位教授用数字来说明健康有多么重要：要是健康是1，其他都是1后面的0；如果没有1，不管有多少0也没用。", "yǒu yī wèi jiào shòu yòng shù zì lái shuō míng jiàn kāng yǒu duō me zhòng yào yào shi jiàn kāng shì yī qí tā dōu shì yī hòu miàn de líng rú guǒ méi yǒu yī bù guǎn yǒu duō shao líng yě méi yòng", "Có một giáo sư dùng con số để nói sức khoẻ quan trọng thế nào: nếu sức khoẻ là số 1 thì mọi thứ khác là các số 0 đứng sau số 1; nếu không có số 1 thì bao nhiêu số 0 cũng vô dụng."],
+    ["", "所以我们平时一定要注意锻炼，别等健康出问题了才后悔。", "suǒ yǐ wǒ men píng shí yī dìng yào zhù yì duàn liàn bié děng jiàn kāng chū wèn tí le cái hòu huǐ", "Vì vậy ngày thường chúng ta nhất định phải chú ý rèn luyện, đừng đợi sức khoẻ có vấn đề mới hối hận."]
+   ],
+   "tuMoi": [
+    ["指", "zhǐ", "động từ", "chỉ, ý nói"],
+    ["精神", "jīng shén", "danh từ", "tinh thần", "boSung"],
+    ["教授", "jiào shòu", "danh từ", "giáo sư"],
+    ["数字", "shù zì", "danh từ", "con số"],
+    ["说明", "shuō míng", "động từ", "giải thích, cho thấy"],
+    ["要是", "yào shi", "liên từ", "nếu"]
+   ]
+  },
+  {
+   "am": "07-5",
+   "doanVan": true,
+   "dauDoan": [0],
+   "cau": [
+    ["", "我听一位医生说过一句话：“最好的医生是自己，最好的药是时间，最好的运动是散步。”", "wǒ tīng yī wèi yī shēng shuō guo yī jù huà zuì hǎo de yī shēng shì zì jǐ zuì hǎo de yào shì shí jiān zuì hǎo de yùn dòng shì sàn bù", "Tôi từng nghe một bác sĩ nói: \"Bác sĩ giỏi nhất là chính mình, thuốc tốt nhất là thời gian, môn thể thao tốt nhất là đi dạo.\""],
+    ["", "前两条我理解得不深，最后一条我完全同意。", "qián liǎng tiáo wǒ lǐ jiě de bù shēn zuì hòu yī tiáo wǒ wán quán tóng yì", "Hai câu đầu tôi hiểu chưa sâu, câu cuối thì tôi hoàn toàn đồng ý."],
+    ["", "散步是生活中最简单的锻炼方法，既可以活动身体，又可以减肥，而且不会像跑步那样辛苦。", "sàn bù shì shēng huó zhōng zuì jiǎn dān de duàn liàn fāng fǎ jì kě yǐ huó dòng shēn tǐ yòu kě yǐ jiǎn féi ér qiě bù huì xiàng pǎo bù nà yàng xīn kǔ", "Đi dạo là cách rèn luyện đơn giản nhất trong cuộc sống, vừa vận động cơ thể vừa giảm cân, lại không vất vả như chạy bộ."],
+    ["", "晚饭后，一家人一起出去散散步，是一件很幸福的事情。", "wǎn fàn hòu yī jiā rén yī qǐ chū qu sàn san bù shì yī jiàn hěn xìng fú de shì qing", "Sau bữa tối, cả nhà cùng ra ngoài đi dạo là một việc rất hạnh phúc."],
+    ["", "肚子吃饱了需要活动，家人忙了一天需要交流，夫妻说说一天的工作能加深感情，听孩子谈谈学校里有意思的事，一天的烦恼就都跑掉了。", "dù zi chī bǎo le xū yào huó dòng jiā rén máng le yī tiān xū yào jiāo liú fū qī shuō shuo yī tiān de gōng zuò néng jiā shēn gǎn qíng tīng hái zi tán tan xué xiào li yǒu yì si de shì yī tiān de fán nǎo jiù dōu pǎo diào le", "Ăn no cần vận động, cả nhà bận cả ngày cần trò chuyện; vợ chồng kể nhau nghe công việc trong ngày giúp tình cảm thêm sâu đậm, nghe con kể chuyện vui ở trường, bao phiền muộn trong ngày đều tan biến."]
+   ],
+   "tuMoi": [
+    ["既", "jì", "phó từ", "vừa… (dùng với 又)", "boSung"],
+    ["减肥", "jiǎn féi", "động từ", "giảm cân"],
+    ["辛苦", "xīn kǔ", "tính từ", "vất vả"],
+    ["肚子", "dù zi", "danh từ", "bụng"],
+    ["感情", "gǎn qíng", "danh từ", "tình cảm"],
+    ["烦恼", "fán nǎo", "tính từ", "phiền muộn, buồn phiền"],
+    ["掉", "diào", "động từ", "mất, hết (sau động từ, chỉ kết quả)"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["估计", "Ước đoán, chắc là"],
+   "mau": "(Chủ ngữ +) 估计 + động từ / mệnh đề",
+   "giaiThich": "Động từ 估计: dựa vào một số tình hình mà suy đoán đại khái về sự việc (chắc là, ước chừng).",
+   "viDu": [
+    ["我还不习惯北方的气候，估计是天气太干。", "wǒ hái bù xí guàn běi fāng de qì hòu gū jì shì tiān qì tài gān", "Tôi chưa quen khí hậu miền Bắc, chắc là thời tiết khô quá."],
+    ["你有没有去问问小王？估计他应该有办法。", "nǐ yǒu méi yǒu qù wèn wen xiǎo Wáng gū jì tā yīng gāi yǒu bàn fǎ", "Bạn đã hỏi Tiểu Vương chưa? Chắc cậu ấy có cách."],
+    ["机场通知飞机晚点一个小时，估计他下午六点才能到上海。", "jī chǎng tōng zhī fēi jī wǎn diǎn yī ge xiǎo shí gū jì tā xià wǔ liù diǎn cái néng dào Shàng hǎi", "Sân bay thông báo máy bay trễ một tiếng, chắc sáu giờ chiều anh ấy mới đến được Thượng Hải."]
+   ],
+   "luyen": [
+    ["___，我们还是下次再去吧。", "_ wǒ men hái shì xià cì zài qù ba", "估计", "估计现在去已经来不及了，我们还是下次再去吧。", "gū jì xiàn zài qù yǐ jīng lái bu jí le wǒ men hái shì xià cì zài qù ba", "Chắc bây giờ đi cũng không kịp rồi, chúng ta để lần sau hẵng đi."],
+    ["我现在就过去，___。", "wǒ xiàn zài jiù guò qu _", "估计", "我现在就过去，估计半个小时就能到。", "wǒ xiàn zài jiù guò qu gū jì bàn ge xiǎo shí jiù néng dào", "Tôi đi ngay đây, chắc nửa tiếng là tới."],
+    ["你可以上网买书，___。", "nǐ kě yǐ shàng wǎng mǎi shū _", "估计", "你可以上网买书，估计会便宜一些。", "nǐ kě yǐ shàng wǎng mǎi shū gū jì huì pián yi yī xiē", "Bạn có thể mua sách trên mạng, chắc sẽ rẻ hơn một chút."]
+   ]
+  },
+  {
+   "ten": ["来不及", "Không kịp"],
+   "mau": "来不及 (+ động từ); trái nghĩa: 来得及",
+   "giaiThich": "Động từ 来不及: vì thời gian ngắn nên không kịp làm. Có thể dùng một mình hoặc theo sau là động từ. Dạng khẳng định là 来得及 (kịp).",
+   "viDu": [
+    ["等你身体出现问题了，后悔就来不及了。", "děng nǐ shēn tǐ chū xiàn wèn tí le hòu huǐ jiù lái bu jí le", "Đợi đến khi sức khoẻ có vấn đề thì hối hận cũng không kịp."],
+    ["今天来不及开会了，明天我们再找时间说这个问题吧。", "jīn tiān lái bu jí kāi huì le míng tiān wǒ men zài zhǎo shí jiān shuō zhè ge wèn tí ba", "Hôm nay không kịp họp nữa, mai chúng ta tìm thời gian bàn vấn đề này."],
+    ["你不是和同学约了下午两点见面吗？再不走就来不及了。", "nǐ bù shì hé tóng xué yuē le xià wǔ liǎng diǎn jiàn miàn ma zài bù zǒu jiù lái bu jí le", "Chẳng phải bạn hẹn bạn học hai giờ chiều gặp sao? Không đi ngay là không kịp đâu."]
+   ],
+   "luyen": [
+    ["节目8点开始，___。", "jié mù bā diǎn kāi shǐ _", "来不及", "节目8点开始，我们快走吧，不然就来不及了。", "jié mù bā diǎn kāi shǐ wǒ men kuài zǒu ba bù rán jiù lái bu jí le", "Chương trình 8 giờ bắt đầu, mình đi nhanh lên, không thì không kịp."],
+    ["我本来打算去图书馆还书，___。", "wǒ běn lái dǎ suàn qù tú shū guǎn huán shū _", "来不及", "我本来打算去图书馆还书，可是今天太忙，来不及去了。", "wǒ běn lái dǎ suàn qù tú shū guǎn huán shū kě shì jīn tiān tài máng lái bu jí qù le", "Tôi vốn định đến thư viện trả sách, nhưng hôm nay bận quá, không kịp đi."],
+    ["___，原来飞机10点才起飞。", "_ yuán lái fēi jī shí diǎn cái qǐ fēi", "来不及", "我以为来不及了，原来飞机10点才起飞。", "wǒ yǐ wéi lái bu jí le yuán lái fēi jī shí diǎn cái qǐ fēi", "Tôi tưởng không kịp rồi, hoá ra 10 giờ máy bay mới cất cánh."]
+   ]
+  },
+  {
+   "ten": ["离合词重叠", "Lặp từ ly hợp"],
+   "mau": "AB → AAB（散步 → 散散步）",
+   "giaiThich": "Từ ly hợp là động từ có cấu tạo \"động từ + tân ngữ\" như 散步, 帮忙, 睡觉, 游泳. Khi lặp lại, chỉ lặp phần đầu theo dạng AAB (散散步, 帮帮忙, 睡睡觉, 游游泳), mang ý làm trong thời gian ngắn, làm thử, thoải mái tuỳ ý. Không lặp thành ABAB (không nói 散步散步).",
+   "viDu": [
+    ["咱们午饭后就去附近的公园散散步吧。", "zán men wǔ fàn hòu jiù qù fù jìn de gōng yuán sàn san bù ba", "Ăn trưa xong mình ra công viên gần đây đi dạo một chút nhé."],
+    ["行李箱怎么这么重啊！你快来帮帮我的忙。", "xíng li xiāng zěn me zhè me zhòng a nǐ kuài lái bāng bang wǒ de máng", "Vali sao nặng thế! Bạn mau đến giúp tôi một tay."],
+    ["周末马克一般在宿舍看看书、听听音乐、睡睡觉。", "zhōu mò Mǎ kè yī bān zài sù shè kàn kan shū tīng ting yīn yuè shuì shui jiào", "Cuối tuần Mark thường ở ký túc xá đọc sách, nghe nhạc, ngủ một chút."]
+   ],
+   "luyen": [
+    ["你有时间应该多回家看看爸妈，___。", "nǐ yǒu shí jiān yīng gāi duō huí jiā kàn kan bà mā _", "聊天儿", "你有时间应该多回家看看爸妈，跟他们聊聊天儿。", "nǐ yǒu shí jiān yīng gāi duō huí jiā kàn kan bà mā gēn tā men liáo liao tiānr _", "Có thời gian bạn nên về nhà thăm bố mẹ, trò chuyện với họ."],
+    ["___，对身体特别好。", "_ duì shēn tǐ tè bié hǎo", "游泳", "周末去游游泳，对身体特别好。", "zhōu mò qù yóu you yǒng duì shēn tǐ tè bié hǎo", "Cuối tuần đi bơi một chút rất tốt cho sức khoẻ."],
+    ["我帮你跟小李联系好了，___。", "wǒ bāng nǐ gēn xiǎo Lǐ lián xì hǎo le _", "见面", "我帮你跟小李联系好了，你们明天见见面吧。", "wǒ bāng nǐ gēn xiǎo Lǐ lián xì hǎo le nǐ men míng tiān jiàn jian miàn ba", "Tôi liên lạc với Tiểu Lý giúp bạn rồi, mai hai người gặp nhau một chút nhé."]
+   ]
+  },
+  {
+   "ten": ["要是", "Nếu"],
+   "mau": "要是……(的话)，就……",
+   "giaiThich": "Liên từ 要是 nghĩa là \"nếu\" (= 如果), mang tính khẩu ngữ hơn. Hay dùng theo cấu trúc 要是……(的话)，就……: vế có 要是 nêu giả thiết, vế có 就 nêu hành động hoặc kết quả trong giả thiết đó.",
+   "viDu": [
+    ["要是健康是1，其他都是1后面的0。", "yào shi jiàn kāng shì yī qí tā dōu shì yī hòu miàn de líng", "Nếu sức khoẻ là số 1 thì mọi thứ khác là các số 0 đứng sau số 1."],
+    ["要是你想来中国的大学留学，和中国学生一起学习专业课，那么就需要做好这些准备。", "yào shi nǐ xiǎng lái Zhōng guó de dà xué liú xué hé Zhōng guó xué sheng yī qǐ xué xí zhuān yè kè nà me jiù xū yào zuò hǎo zhè xiē zhǔn bèi", "Nếu bạn muốn du học ở đại học Trung Quốc, học chuyên ngành cùng sinh viên Trung Quốc, thì cần chuẩn bị tốt những điều này."],
+    ["要是质量比别人的好的话，那么价格贵一点儿也是可以接受的。", "yào shi zhì liàng bǐ bié rén de hǎo de huà nà me jià gé guì yī diǎnr _ yě shì kě yǐ jiē shòu de", "Nếu chất lượng tốt hơn của người khác thì giá đắt hơn một chút cũng chấp nhận được."]
+   ],
+   "luyen": [
+    ["___，20分钟就能到。", "_ èrshí fēn zhōng jiù néng dào", "要是", "要是坐地铁去，20分钟就能到。", "yào shi zuò dì tiě qù èrshí fēn zhōng jiù néng dào", "Nếu đi tàu điện ngầm thì 20 phút là tới."],
+    ["___，可能不够，再买两瓶吧。", "_ kě néng bù gòu zài mǎi liǎng píng ba", "要是……的话", "要是客人来得多的话，可能不够，再买两瓶吧。", "yào shi kè rén lái de duō de huà kě néng bù gòu zài mǎi liǎng píng ba", "Nếu khách đến đông thì có thể không đủ, mua thêm hai chai nữa đi."],
+    ["你要是有时间，___。", "nǐ yào shi yǒu shí jiān _", "就", "你要是有时间，就跟我们一起去吧。", "nǐ yào shi yǒu shí jiān jiù gēn wǒ men yī qǐ qù ba", "Nếu bạn có thời gian thì đi cùng chúng tôi nhé."]
+   ]
+  },
+  {
+   "ten": ["既……又/也/还……", "Vừa… vừa…"],
+   "mau": "既 A，又 / 也 / 还 B",
+   "giaiThich": "既……又/也/还…… nối hai cấu trúc động từ hoặc tính từ (thường cùng kiểu), chỉ quan hệ song song: cùng lúc có hai mặt, hai mặt đó hoặc đều tích cực, hoặc đều tiêu cực.",
+   "viDu": [
+    ["散步是生活中最简单的锻炼方法，既可以活动身体，又可以减肥。", "sàn bù shì shēng huó zhōng zuì jiǎn dān de duàn liàn fāng fǎ jì kě yǐ huó dòng shēn tǐ yòu kě yǐ jiǎn féi", "Đi dạo là cách rèn luyện đơn giản nhất, vừa vận động cơ thể vừa giảm cân."],
+    ["成功离不开交流，交流自然需要说话。会说话的人既容易交到朋友，也容易获得成功。", "chéng gōng lí bu kāi jiāo liú jiāo liú zì rán xū yào shuō huà huì shuō huà de rén jì róng yì jiāo dào péng you yě róng yì huò dé chéng gōng", "Thành công không thể thiếu giao tiếp, giao tiếp thì tất nhiên cần nói. Người khéo ăn nói vừa dễ kết bạn vừa dễ thành công."],
+    ["他那个人做事既不认真，动作还慢，这个工作这么重要，还是让别人做吧。", "tā nà ge rén zuò shì jì bù rèn zhēn dòng zuò hái màn zhè ge gōng zuò zhè me zhòng yào hái shì ràng bié rén zuò ba", "Người đó làm việc vừa không cẩn thận lại chậm chạp, việc này quan trọng thế, để người khác làm thì hơn."]
+   ],
+   "luyen": [
+    ["A：这两件衣服太漂亮了，你打算买哪件？B：___。", "zhè liǎng jiàn yī fu tài piào liang le nǐ dǎ suàn mǎi nǎ jiàn _", "既……又……", "这件吧，既好看又便宜。", "zhè jiàn ba jì hǎo kàn yòu pián yi", "Cái này đi, vừa đẹp vừa rẻ."],
+    ["来中国学习汉语，___。", "lái Zhōng guó xué xí Hàn yǔ _", "既……也……", "来中国学习汉语，既可以提高汉语水平，也可以了解中国文化。", "lái Zhōng guó xué xí Hàn yǔ jì kě yǐ tí gāo Hàn yǔ shuǐ píng yě kě yǐ liǎo jiě Zhōng guó wén huà", "Sang Trung Quốc học tiếng Trung vừa nâng cao trình độ, vừa hiểu thêm văn hoá Trung Quốc."],
+    ["我们都愿意跟他交朋友，___。", "wǒ men dōu yuàn yì gēn tā jiāo péng you _", "既……还……", "我们都愿意跟他交朋友，因为他既热情，还很幽默。", "wǒ men dōu yuàn yì gēn tā jiāo péng you yīn wèi tā jì rè qíng hái hěn yōu mò", "Chúng tôi đều muốn kết bạn với anh ấy, vì anh ấy vừa nhiệt tình vừa hài hước."]
+   ]
+  }
+ ],
+ "soSanh": [
+  {
+   "tu": ["估计", "可能"],
+   "sauNguPhap": 1,
+   "giong": "Đều có thể chỉ sự suy đoán đại khái dựa vào một số tình hình.",
+   "viDuGiong": [
+    ["今天的工作估计/可能完不成了，因为出了点儿问题。", "jīn tiān de gōng zuò gū jì kě néng wán bu chéng le yīn wèi chū le diǎnr _ wèn tí", "Công việc hôm nay chắc là không xong được, vì có chút trục trặc."]
+   ],
+   "khac": [
+    {
+     "y": "Với nghĩa trên: 估计 là động từ, làm vị ngữ trực tiếp được, phía sau có thể là động từ hoặc mệnh đề; 可能 là động từ năng nguyện, chỉ đứng trước động từ để bổ nghĩa, động từ phía sau mới là vị ngữ.",
+     "viDu": [
+      ["明天就可以上网查成绩了，我估计这次考试考得不错。", "míng tiān jiù kě yǐ shàng wǎng chá chéng jì le wǒ gū jì zhè cì kǎo shì kǎo de bù cuò", "Mai là có thể lên mạng xem điểm rồi, tôi đoán lần này thi khá tốt."],
+      ["明天就可以上网查成绩了，我这次考试估计/可能考得不错。", "míng tiān jiù kě yǐ shàng wǎng chá chéng jì le wǒ zhè cì kǎo shì gū jì kě néng kǎo de bù cuò", "Mai là có thể lên mạng xem điểm rồi, lần này tôi chắc là thi khá tốt."]
+     ]
+    },
+    {
+     "y": "可能 làm tính từ được: có thể thành hiện thực; 估计 không có cách dùng này.",
+     "viDu": [
+      ["他这么多天没来上课，最可能的原因就是他回国了。", "tā zhè me duō tiān méi lái shàng kè zuì kě néng de yuán yīn jiù shì tā huí guó le", "Anh ấy nhiều ngày không đi học, khả năng cao nhất là đã về nước."]
+     ]
+    },
+    {
+     "y": "Trước 可能 có thể thêm 很 thành 很可能 (rất có thể), đứng trước hoặc sau chủ ngữ; 估计 không dùng như vậy.",
+     "viDu": [
+      ["很可能他还不知道这件事。", "hěn kě néng tā hái bù zhī dào zhè jiàn shì", "Rất có thể anh ấy vẫn chưa biết chuyện này."],
+      ["他很可能还不知道这件事。", "tā hěn kě néng hái bù zhī dào zhè jiàn shì", "Anh ấy rất có thể vẫn chưa biết chuyện này."]
+     ]
+    }
+   ],
+   "baiTap": [
+    ["那个饭馆儿去晚了人特别多，要等很长时间，这会儿去___来不及了。", "nà ge fàn guǎnr _ qù wǎn le rén tè bié duō yào děng hěn cháng shí jiān zhè huìr _ qù _ lái bu jí le", [true, true]],
+    ["还有一分钟比赛就结束了，我___他们没机会再进球了。", "hái yǒu yī fēn zhōng bǐ sài jiù jié shù le wǒ _ tā men méi jī huì zài jìn qiú le", [true, false]],
+    ["已经这么晚了，老师___休息了，你别打电话了。", "yǐ jīng zhè me wǎn le lǎo shī _ xiū xi le nǐ bié dǎ diàn huà le", [true, true]],
+    ["我看这是不___的事情，网上的消息可不能全信。", "wǒ kàn zhè shì bù _ de shì qing wǎng shang de xiāo xi kě bù néng quán xìn", [false, true]],
+    ["你看，那个人最___想做什么？", "nǐ kàn nà ge rén zuì _ xiǎng zuò shén me", [false, true]]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo bài khoá",
+   "cau": [
+    ["小林可能是中国哪里人？为什么？", "xiǎo Lín kě néng shì Zhōng guó nǎ li rén wèi shén me", "可能是南方人，因为他还不习惯北方的气候。", "kě néng shì nán fāng rén yīn wèi tā hái bù xí guàn běi fāng de qì hòu", "Có lẽ là người miền Nam, vì cậu ấy chưa quen khí hậu miền Bắc."],
+    ["春天的时候怎么才能少感冒？", "chūn tiān de shí hou zěn me cái néng shǎo gǎn mào", "要多注意保暖，最好经常打开窗户换换空气。", "yào duō zhù yì bǎo nuǎn zuì hǎo jīng cháng dǎ kāi chuāng hu huàn huan kōng qì", "Phải chú ý giữ ấm, tốt nhất thường xuyên mở cửa sổ cho thoáng khí."],
+    ["小雨为什么喜欢抽烟？你同意小雨的想法吗？为什么？", "Xiǎo yǔ wèi shén me xǐ huan chōu yān nǐ tóng yì Xiǎo yǔ de xiǎng fǎ ma wèi shén me", "他觉得抽烟这个动作看上去很帅。我不同意，因为抽烟对身体一点儿好处也没有。", "tā jué de chōu yān zhè ge dòng zuò kàn shang qu hěn shuài wǒ bù tóng yì yīn wèi chōu yān duì shēn tǐ yī diǎnr _ hǎo chù yě méi yǒu", "Cậu ấy thấy động tác hút thuốc trông rất ngầu. Tôi không đồng ý, vì hút thuốc chẳng có lợi gì cho sức khoẻ."],
+    ["如果你有抽烟的朋友，你想对他/她说些什么？", "rú guǒ nǐ yǒu chōu yān de péng you nǐ xiǎng duì tā tā shuō xiē shén me", "为了你和你的家人，别再抽烟了。", "wèi le nǐ hé nǐ de jiā rén bié zài chōu yān le", "Vì bạn và gia đình bạn, đừng hút thuốc nữa."],
+    ["长时间坐在电脑前面工作好不好？为什么？", "cháng shí jiān zuò zài diàn nǎo qián mian gōng zuò hǎo bu hǎo wèi shén me", "不好，眼睛容易累，静坐超过6小时还会影响身体健康。", "bù hǎo yǎn jing róng yì lèi jìng zuò chāo guò liù xiǎo shí hái huì yǐng xiǎng shēn tǐ jiàn kāng", "Không tốt, mắt dễ mỏi, ngồi yên quá 6 tiếng còn ảnh hưởng sức khoẻ."],
+    ["要是你需要长时间用电脑工作，你会怎么保证自己的身体健康？", "yào shi nǐ xū yào cháng shí jiān yòng diàn nǎo gōng zuò nǐ huì zěn me bǎo zhèng zì jǐ de shēn tǐ jiàn kāng", "每过一小时就休息休息，多向远处看看，多站起来活动活动。", "měi guò yī xiǎo shí jiù xiū xi xiū xi duō xiàng yuǎn chù kàn kan duō zhàn qi lai huó dòng huó dòng", "Cứ mỗi tiếng nghỉ một chút, nhìn ra xa nhiều hơn, đứng dậy vận động nhiều hơn."],
+    ["过去和现在的人们对健康的认识有哪些不同？", "guò qù hé xiàn zài de rén men duì jiàn kāng de rèn shi yǒu nǎ xiē bù tóng", "过去认为健康就是身体不生病，现在认为健康还指精神上的健康。", "guò qù rèn wéi jiàn kāng jiù shì shēn tǐ bù shēng bìng xiàn zài rèn wéi jiàn kāng hái zhǐ jīng shén shang de jiàn kāng", "Trước kia cho rằng khoẻ là không ốm đau, bây giờ cho rằng khoẻ còn là khoẻ về tinh thần."],
+    ["那位教授用什么方法说明健康是非常重要的？", "nà wèi jiào shòu yòng shén me fāng fǎ shuō míng jiàn kāng shì fēi cháng zhòng yào de", "他用数字来说明：健康是1，其他都是1后面的0。", "tā yòng shù zì lái shuō míng jiàn kāng shì yī qí tā dōu shì yī hòu miàn de líng", "Ông dùng con số để giải thích: sức khoẻ là số 1, mọi thứ khác là các số 0 sau số 1."],
+    ["“我”是怎么理解“最好的运动是散步”这句话的？", "wǒ shì zěn me lǐ jiě zuì hǎo de yùn dòng shì sàn bù zhè jù huà de", "散步是最简单的锻炼方法，既可以活动身体，又可以减肥，而且不辛苦。", "sàn bù shì zuì jiǎn dān de duàn liàn fāng fǎ jì kě yǐ huó dòng shēn tǐ yòu kě yǐ jiǎn féi ér qiě bù xīn kǔ", "Đi dạo là cách rèn luyện đơn giản nhất, vừa vận động vừa giảm cân, lại không vất vả."],
+    ["晚饭后和家人一起去散散步有哪几个方面的好处？", "wǎn fàn hòu hé jiā rén yī qǐ qù sàn san bù yǒu nǎ jǐ ge fāng miàn de hǎo chù", "可以活动身体，家人可以交流，夫妻能加深感情，还能忘掉一天的烦恼。", "kě yǐ huó dòng shēn tǐ jiā rén kě yǐ jiāo liú fū qī néng jiā shēn gǎn qíng hái néng wàng diào yī tiān de fán nǎo", "Vận động cơ thể, cả nhà trò chuyện được, vợ chồng thêm gắn bó, lại quên được phiền muộn trong ngày."]
+   ]
+  },
+  {
+   "loai": "ke-lai",
+   "tieuDe": "Kể lại bài khoá (đóng vai nhân vật)",
+   "cau": [
+    ["昨天我的鼻子又流血了，……", "zuó tiān wǒ de bí zi yòu liú xiě le _", "Bài khoá 1 · vai Tiểu Lâm"],
+    ["医生让我以后别抽烟了，……", "yī shēng ràng wǒ yǐ hòu bié chōu yān le _", "Bài khoá 2 · vai Tiểu Vũ"],
+    ["长时间坐在电脑前面工作，……", "cháng shí jiān zuò zài diàn nǎo qián mian gōng zuò _", "Bài khoá 3 · vai Tiểu Lâm"]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": ["后悔", "擦", "反对", "动作", "指"],
+     "cau": [
+      ["经理让服务员把所有桌子都___干净。", "jīng lǐ ràng fú wù yuán bǎ suǒ yǒu zhuō zi dōu _ gān jìng", "擦", "Giám đốc bảo nhân viên lau sạch tất cả các bàn."],
+      ["第一印象是___在第一次见面时给别人留下的印象。", "dì yī yìn xiàng shì _ zài dì yī cì jiàn miàn shí gěi bié rén liú xià de yìn xiàng", "指", "Ấn tượng đầu tiên là chỉ ấn tượng để lại cho người khác trong lần gặp đầu."],
+      ["生气时不要急着做决定，因为这个时候做的决定可能让你___。", "shēng qì shí bù yào jí zhe zuò jué dìng yīn wèi zhè ge shí hou zuò de jué dìng kě néng ràng nǐ _", "后悔", "Lúc tức giận đừng vội quyết định, vì quyết định lúc đó có thể khiến bạn hối hận."],
+      ["他对自己的要求很高，希望比赛的时候把每个___都做好。", "tā duì zì jǐ de yāo qiú hěn gāo xī wàng bǐ sài de shí hou bǎ měi ge _ dōu zuò hǎo", "动作", "Anh ấy yêu cầu bản thân rất cao, mong khi thi đấu làm tốt từng động tác."],
+      ["我本来以为她会___我这么做，没想到她竟然支持我。", "wǒ běn lái yǐ wéi tā huì _ wǒ zhè me zuò méi xiǎng dào tā jìng rán zhī chí wǒ", "反对", "Tôi vốn tưởng cô ấy sẽ phản đối tôi làm vậy, không ngờ cô ấy lại ủng hộ."]
+     ]
+    },
+    {
+     "tu": ["严重", "研究", "辛苦", "超过", "出现"],
+     "cau": [
+      ["A：你的腿怎么了？快坐下休息一会儿吧。B：没事儿，大夫说不___。", "nǐ de tuǐ zěn me le kuài zuò xia xiū xi yī huìr _ ba méi shìr _ dài fu shuō bù _", "严重", "A: Chân bạn sao thế? Mau ngồi xuống nghỉ một lát. B: Không sao, bác sĩ nói không nặng."],
+      ["A：你看一下，现在有多少人同意这个计划？B：一共有十五个人，___了三分之二。", "nǐ kàn yī xià xiàn zài yǒu duō shao rén tóng yì zhè ge jì huà yī gòng yǒu shí wǔ ge rén _ le sān fēn zhī èr", "超过", "A: Bạn xem giúp, bây giờ có bao nhiêu người đồng ý kế hoạch này? B: Tổng cộng mười lăm người, vượt quá hai phần ba."],
+      ["A：今天的晚饭怎么样？B：特别好吃，___你了，一会儿我来洗碗。", "jīn tiān de wǎn fàn zěn me yàng tè bié hǎo chī _ nǐ le yī huìr _ wǒ lái xǐ wǎn", "辛苦", "A: Bữa tối nay thế nào? B: Ngon lắm, vất vả cho bạn rồi, lát nữa tôi rửa bát."],
+      ["A：你觉得老孙这个人怎么样？B：老孙是个非常热情的人，他总是能在第一时间___，帮助大家解决问题。", "nǐ jué de lǎo Sūn zhè ge rén zěn me yàng lǎo Sūn shì ge fēi cháng rè qíng de rén tā zǒng shì néng zài dì yī shí jiān _ bāng zhù dà jiā jiě jué wèn tí", "出现", "A: Bạn thấy ông Tôn là người thế nào? B: Ông Tôn rất nhiệt tình, lúc nào cũng có mặt đầu tiên, giúp mọi người giải quyết vấn đề."],
+      ["A：你毕业后有什么打算？留北京还是回江西？B：还没决定，我在考虑要不要读___生。", "nǐ bì yè hòu yǒu shén me dǎ suàn liú Běi jīng hái shì huí Jiāng xī hái méi jué dìng wǒ zài kǎo lǜ yào bu yào dú _ shēng", "研究", "A: Tốt nghiệp xong bạn định thế nào? Ở lại Bắc Kinh hay về Giang Tây? B: Chưa quyết định, tôi đang cân nhắc có học cao học không."]
+     ]
+    }
+   ]
+  }
+ ],
+ "moRong": {
+  "chu": "气",
+  "tu": [["生气", "shēng qì"], ["脾气", "pí qi"], ["空气", "kōng qì"], ["气候", "qì hòu"]],
+  "viDu": [
+   ["别生气了，我刚才真的是跟你开玩笑的。", "bié shēng qì le wǒ gāng cái zhēn de shì gēn nǐ kāi wán xiào de", "Đừng giận nữa, lúc nãy tôi thật sự chỉ đùa với bạn thôi."],
+   ["他不但能力强，而且脾气好，毕业后一定能找到一份好工作。", "tā bù dàn néng lì qiáng ér qiě pí qi hǎo bì yè hòu yī dìng néng zhǎo dào yī fèn hǎo gōng zuò", "Anh ấy không những giỏi mà tính tình còn tốt, tốt nghiệp xong nhất định tìm được việc tốt."],
+   ["因为太高，这里空气比别的地方少，刚到这里的人会感觉身体不舒服。", "yīn wèi tài gāo zhè li kōng qì bǐ bié de dì fang shǎo gāng dào zhè li de rén huì gǎn jué shēn tǐ bù shū fu", "Vì quá cao nên ở đây không khí ít hơn nơi khác, người mới đến sẽ thấy khó chịu."],
+   ["这次活动是从2007年开始的，它使人们更加关心世界气候变化的问题了。", "zhè cì huó dòng shì cóng èrlínglíngqī nián kāi shǐ de tā shǐ rén men gèng jiā guān xīn shì jiè qì hòu biàn huà de wèn tí le", "Hoạt động này bắt đầu từ năm 2007, nó khiến mọi người quan tâm hơn đến vấn đề biến đổi khí hậu thế giới."]
+  ],
+  "baiTap": {
+   "tu": ["生气", "脾气", "空气", "气候"],
+   "cau": [
+    ["A：听说你去丽江玩儿了？那儿怎么样？B：那里特别美，___也很新鲜。", "tīng shuō nǐ qù Lì jiāng wánr _ le nàr _ zěn me yàng nà li tè bié měi _ yě hěn xīn xiān", "空气", "A: Nghe nói bạn đi Lệ Giang chơi à? Ở đó thế nào? B: Ở đó rất đẹp, không khí cũng rất trong lành."],
+    ["A：为什么有的孩子喜欢发___呢？B：他们主要是想从爸妈那里得到一些好处。", "wèi shén me yǒu de hái zi xǐ huan fā _ ne tā men zhǔ yào shì xiǎng cóng bà mā nà li dé dào yī xiē hǎo chù", "脾气", "A: Sao có đứa trẻ thích nổi cáu thế? B: Chủ yếu là chúng muốn được bố mẹ cho chút lợi."],
+    ["A：来北方好几年了吧？你觉得北方和南方的___一样吗？B：夏天差不多，但是冬天北方比较干。", "lái běi fāng hǎo jǐ nián le ba nǐ jué de běi fāng hé nán fāng de _ yī yàng ma xià tiān chà bu duō dàn shì dōng tiān běi fāng bǐ jiào gān", "气候", "A: Đến miền Bắc mấy năm rồi nhỉ? Bạn thấy khí hậu miền Bắc và miền Nam có giống nhau không? B: Mùa hè gần giống, nhưng mùa đông miền Bắc khô hơn."],
+    ["A：你怎么还没到啊！我已经等了你一个小时了。B：别___，我马上就到门口了。", "nǐ zěn me hái méi dào a wǒ yǐ jīng děng le nǐ yī ge xiǎo shí le bié _ wǒ mǎ shàng jiù dào mén kǒu le", "生气", "A: Sao bạn vẫn chưa đến! Tôi đợi bạn một tiếng rồi. B: Đừng giận, tôi sắp đến cửa rồi."]
+   ]
+  }
+ },
+ "vanDung": {
+  "tieuDe": "Hỏi nhau về khí hậu, giới thiệu môn thể thao yêu thích",
+  "viDu": [
+   ["", "你对现在生活的地方的气候习惯吗？", "nǐ duì xiàn zài shēng huó de dì fang de qì hòu xí guàn ma", "Bạn có quen khí hậu nơi mình đang sống không?"],
+   ["", "说说这里的气候有什么特点。", "shuō shuo zhè li de qì hòu yǒu shén me tè diǎn", "Hãy nói khí hậu ở đây có đặc điểm gì."],
+   ["", "要是有重新选择的机会，你会选择在什么样气候的地方生活？为什么？", "yào shi yǒu chóng xīn xuǎn zé de jī huì nǐ huì xuǎn zé zài shén me yàng qì hòu de dì fang shēng huó wèi shén me", "Nếu được chọn lại, bạn sẽ chọn sống ở nơi có khí hậu thế nào? Vì sao?"],
+   ["", "这个地方气候的哪些方面你还不适应？", "zhè ge dì fang qì hòu de nǎ xiē fāng miàn nǐ hái bù shì yìng", "Bạn còn chưa quen những mặt nào của khí hậu nơi này?"],
+   ["", "这里的气候对你的身体和生活有什么影响？你是怎么解决这些问题的？", "zhè li de qì hòu duì nǐ de shēn tǐ hé shēng huó yǒu shén me yǐng xiǎng nǐ shì zěn me jiě jué zhè xiē wèn tí de", "Khí hậu ở đây ảnh hưởng thế nào đến sức khoẻ và cuộc sống của bạn? Bạn giải quyết thế nào?"]
+  ],
+  "cauTruc": [
+   ["天气时冷时热", "tiān qì shí lěng shí rè", "trời lúc lạnh lúc nóng"],
+   ["身体出现问题", "shēn tǐ chū xiàn wèn tí", "sức khoẻ có vấn đề"],
+   ["动作看上去很帅", "dòng zuò kàn shang qu hěn shuài", "động tác trông rất ngầu"],
+   ["影响身体健康", "yǐng xiǎng shēn tǐ jiàn kāng", "ảnh hưởng sức khoẻ"],
+   ["最简单的锻炼方法", "zuì jiǎn dān de duàn liàn fāng fǎ", "cách rèn luyện đơn giản nhất"],
+   ["理解得不深", "lǐ jiě de bù shēn", "hiểu chưa sâu"],
+   ["等身体出问题了", "děng shēn tǐ chū wèn tí le", "đợi đến khi sức khoẻ có vấn đề"],
+   ["烦恼都跑掉了", "fán nǎo dōu pǎo diào le", "phiền muộn đều tan biến"]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": ["太极和太极拳", "Thái cực và thái cực quyền"],
+  "noiDung": "Thái cực (太极) là khái niệm cơ bản quan trọng trong triết học cổ đại Trung Quốc, chỉ nguồn gốc của vũ trụ. Thái cực quyền (太极拳) là môn võ lấy thái cực và âm dương làm lý niệm cơ bản, kết hợp với nghệ thuật, lý luận Đông y… Động tác thái cực quyền mềm mại, tốc độ khá chậm, học không khó, đặc biệt hợp với người trung niên và cao tuổi. Mỗi người có thể tuỳ sức khoẻ mà chọn lượng vận động phù hợp. Thường xuyên tập thái cực quyền không chỉ giữ được sức khoẻ mà còn nâng cao sự tu dưỡng của bản thân.",
+  "cau": [
+   ["太极", "tài jí"],
+   ["太极拳", "tài jí quán"],
+   ["阴阳", "yīn yáng"]
+  ]
+ }
+}

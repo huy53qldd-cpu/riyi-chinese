@@ -1,0 +1,304 @@
+{
+ "bai": 11,
+ "trang": [
+  103,
+  112
+ ],
+ "anhCat": {
+  "bt-11-d1-A": [
+   108,
+   0.256,
+   0.259,
+   0.468,
+   0.346
+  ],
+  "bt-11-d1-B": [
+   108,
+   0.661,
+   0.258,
+   0.874,
+   0.344
+  ],
+  "bt-11-d1-C": [
+   108,
+   0.256,
+   0.379,
+   0.469,
+   0.466
+  ],
+  "bt-11-d1-D": [
+   108,
+   0.736,
+   0.372,
+   0.82,
+   0.469
+  ]
+ },
+ "nhom": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Mở rộng từ: 身体 + 旁边 → 身旁, 水果 + 药店 → 水果店, 游泳 + 裤子 → 泳裤. Điền từ mới vào câu",
+   "tu": [
+    "身旁",
+    "水果店",
+    "泳裤"
+   ],
+   "cau": [
+    [
+     "妈妈给小明买了一条黑色的___，他很喜欢。",
+     "泳裤",
+     "Mẹ mua cho Tiểu Minh một chiếc quần bơi màu đen, cậu ấy rất thích."
+    ],
+    [
+     "我___的那个男孩儿就是你男朋友吧？",
+     "身旁",
+     "Cậu con trai bên cạnh tôi là bạn trai của bạn phải không?"
+    ],
+    [
+     "我们问问前边那个人吧，看看去___要往哪边走。",
+     "水果店",
+     "Chúng ta hỏi người phía trước kia đi, xem đến cửa hàng hoa quả phải đi lối nào."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+   "hinh": [
+    "bt-11-d1-A",
+    "bt-11-d1-B",
+    "bt-11-d1-C",
+    "bt-11-d1-D"
+   ],
+   "cau": [
+    [
+     "这是我们店里最贵的手表。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "C",
+     "Đây là chiếc đồng hồ đeo tay đắt nhất trong cửa hàng chúng tôi. (tranh đồng hồ)"
+    ],
+    [
+     "下雪时，路上的车都开得很慢。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "A",
+     "Khi tuyết rơi, xe trên đường đều chạy rất chậm. (tranh đường tuyết có xe)"
+    ],
+    [
+     "虽然吃了药，但她还是觉得疼。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "B",
+     "Tuy đã uống thuốc nhưng cô ấy vẫn thấy đau. (tranh người phụ nữ ôm má)"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+   "tu": [
+    "药店",
+    "疼",
+    "最",
+    "进",
+    "完"
+   ],
+   "cau": [
+    [
+     "我一___门就看见爷爷在那儿坐着。",
+     "进",
+     "Tôi vừa vào cửa đã thấy ông đang ngồi ở đó."
+    ],
+    [
+     "我儿子是学校里个子___高的男孩儿。",
+     "最",
+     "Con trai tôi là cậu bé cao nhất trường."
+    ],
+    [
+     "女：你怎么了？男：这几天我晚上没睡好，现在头很___。",
+     "疼",
+     "Nữ: Bạn sao vậy? Nam: Mấy hôm nay tối tôi ngủ không ngon, giờ đầu đau quá."
+    ],
+    [
+     "男：请问，这儿有___吗？女：有一个，从这儿往右走，十分钟就到了。",
+     "药店",
+     "Nam: Xin hỏi, ở đây có hiệu thuốc không? Nữ: Có một hiệu, từ đây đi về bên phải, mười phút là tới."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+   "chung": [
+    "你打电话时，我正在上课呢。",
+    "没事，我慢点儿开。",
+    "好的，我会跟他说的。",
+    "现在没有昨天那么疼了。",
+    "他出去了，一会儿就回来。"
+   ],
+   "cau": [
+    [
+     "你怎么没接电话？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "A",
+     "Sao bạn không nghe điện thoại? — Lúc bạn gọi, tôi đang học trên lớp."
+    ],
+    [
+     "外边下着雪，你别开车了。",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "B",
+     "Bên ngoài đang có tuyết, bạn đừng lái xe nữa. — Không sao, tôi lái chậm một chút."
+    ],
+    [
+     "你现在动一动手，看看还疼不疼。",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "D",
+     "Bây giờ bạn cử động tay thử xem còn đau không. — Bây giờ không đau như hôm qua nữa."
+    ],
+    [
+     "爷爷身体不好，你记得让他吃药。",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "C",
+     "Ông không khỏe, bạn nhớ nhắc ông uống thuốc. — Được, tôi sẽ nói với ông."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+   "cau": [
+    [
+     "女儿生病了，医生开了很多药。白色的药一天三次，绿色的药一天两次，红色的药一天一次。白色的药怎么吃？",
+     [
+      "一天一次",
+      "一天两次",
+      "一天三次"
+     ],
+     "C",
+     "Con gái bị ốm, bác sĩ kê nhiều thuốc: thuốc trắng ngày ba lần, thuốc xanh lá ngày hai lần, thuốc đỏ ngày một lần. Thuốc trắng uống thế nào? — Ngày ba lần."
+    ],
+    [
+     "上小学时，爷爷经常走路送我上学。上中学后，爷爷就没送过我了，学校离家远，我都是自己坐车去。上小学时，爷爷是怎么送他的？",
+     [
+      "开车",
+      "坐车",
+      "走路"
+     ],
+     "C",
+     "Hồi tiểu học, ông thường đi bộ đưa tôi đi học. Lên trung học ông không đưa nữa, trường xa nhà nên tôi tự đi xe. Hồi tiểu học ông đưa cậu ấy bằng cách nào? — Đi bộ."
+    ],
+    [
+     "我经常早早地到公司。但是今天早上我头疼，路上我开得很慢，是最晚到公司的。他今天：",
+     [
+      "头疼",
+      "起床晚了",
+      "没休息好"
+     ],
+     "A",
+     "Tôi thường đến công ty sớm. Nhưng sáng nay tôi đau đầu, trên đường lái rất chậm, nên là người đến công ty muộn nhất. — Hôm nay anh ấy đau đầu."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+   "luaChonThuong": true,
+   "cau": [
+    [
+     "头疼：疼 = ？ + 冬",
+     [
+      "A 纟",
+      "B 艹",
+      "C 疒",
+      "D 十"
+     ],
+     "C",
+     "疼 = 疒 + 冬"
+    ],
+    [
+     "经常：经 = ？ + ……",
+     [
+      "A 纟",
+      "B 艹",
+      "C 疒",
+      "D 十"
+     ],
+     "A",
+     "经 = 纟 + phần bên phải"
+    ],
+    [
+     "药店：药 = ？ + 约",
+     [
+      "A 纟",
+      "B 艹",
+      "C 疒",
+      "D 十"
+     ],
+     "B",
+     "药 = 艹 + 约"
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+   "cau": [
+    [
+     "李爷爷，您请（___）。",
+     "李爷爷，您请进。",
+     "Ông Lý, mời ông vào.",
+     "Chữ cần viết đọc là jìn"
+    ],
+    [
+     "我到家（___），妈妈已经做好了饭菜。",
+     "我到家时，妈妈已经做好了饭菜。",
+     "Lúc tôi về đến nhà, mẹ đã nấu xong cơm.",
+     "Chữ cần viết đọc là shí"
+    ],
+    [
+     "我每天都去跑步，但是跑得很（___）。",
+     "我每天都去跑步，但是跑得很慢。",
+     "Ngày nào tôi cũng đi chạy bộ, nhưng chạy rất chậm.",
+     "Chữ cần viết đọc là màn"
+    ]
+   ]
+  }
+ ]
+}

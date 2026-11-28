@@ -1,0 +1,215 @@
+{
+ "_ghiChu": "Chép tay từ 新HSK教程2 (外研社 2026), bài 15, trang sách 130–139 (trang PDF 145–154); trang 139–140 có 学习小结 bài 13–15 (không chép). Khởi động 2 (bảng tần suất) không đưa vào. Pinyin thanh GỐC (一次 yí cì → yī cì; 不到 bú dào → bù). Câu 李文多长时间没回国了: theo hội thoại chọn 不到一年. Phần văn hoá (chính sách miễn thị thực quá cảnh 240 giờ) do Claude viết, có dặn xem thông báo chính thức. Dịch Việt, đáp án mẫu, đáp án khởi động do Claude làm.",
+ "bai": 15,
+ "ten": ["我想再去一次中国", "wǒ xiǎng zài qù yī cì Zhōng guó", "Tôi muốn đến Trung Quốc thêm lần nữa"],
+ "khoiDong": {
+  "tieuDe": "Chọn ảnh tương ứng với từ",
+  "trang": 145,
+  "anh": ["A", "B", "C", "D"],
+  "khung": {"A": [0.109, 0.520, 0.283, 0.634], "B": [0.299, 0.520, 0.473, 0.634], "C": [0.488, 0.520, 0.663, 0.634], "D": [0.678, 0.520, 0.852, 0.634]},
+  "tu": [["路", "lù", "B"], ["鸟", "niǎo", "A"], ["机场", "jī chǎng", "D"], ["出门", "chū mén", "C"]]
+ },
+ "hoiThoai": [
+  {
+   "am": "15-1",
+   "boiCanh": ["在教室，同学们在考试。", "zài jiào shì tóng xué men zài kǎo shì", "Trong lớp học, các bạn đang làm bài thi."],
+   "cauHoi": [
+    ["同学们要开始做什么？", "tóng xué men yào kāi shǐ zuò shén me", [["学习", "xué xí"], ["考试", "kǎo shì"], ["跑步", "pǎo bù"]], "B"],
+    ["白家月去过几次中国？", "Bái Jiā yuè qù guo jǐ cì Zhōng guó", [["一次", "yī cì"], ["两次", "liǎng cì"], ["七次", "qī cì"]], "A"]
+   ],
+   "cau": [
+    ["王一飞", "考试就要开始了，请大家写上姓名，写好后就可以做题了。", "kǎo shì jiù yào kāi shǐ le qǐng dà jiā xiě shàng xìng míng xiě hǎo hòu jiù kě yǐ zuò tí le", "Sắp bắt đầu thi rồi, mời các em ghi họ tên, ghi xong thì có thể làm bài."],
+    ["白家月", "老师，我做完了。", "lǎo shī wǒ zuò wán le", "(Một lúc sau) Thưa cô, em làm xong rồi."],
+    ["陈天中", "老师，我也做完了。", "lǎo shī wǒ yě zuò wán le", "Thưa cô, em cũng làm xong rồi."],
+    ["王一飞", "对了，你们考完试想做什么？", "duì le nǐ men kǎo wán shì xiǎng zuò shén me", "À phải rồi, thi xong các em định làm gì?"],
+    ["白家月", "我很想去中国，虽然去过一次，但是很想再去一次。", "wǒ hěn xiǎng qù Zhōng guó suī rán qù guo yī cì dàn shì hěn xiǎng zài qù yī cì", "Em rất muốn đi Trung Quốc, tuy đã đi một lần rồi nhưng rất muốn đi lần nữa."],
+    ["王一飞", "不错，到中国后你就可以经常说中文了。", "bù cuò dào Zhōng guó hòu nǐ jiù kě yǐ jīng cháng shuō Zhōng wén le", "Hay đấy, đến Trung Quốc em sẽ được nói tiếng Trung thường xuyên."]
+   ],
+   "tuMoi": [
+    ["姓名", "xìng míng", "danh từ", "họ tên"]
+   ]
+  },
+  {
+   "am": "15-3",
+   "boiCanh": ["在咖啡店，李文和白家月在聊天儿。", "zài kā fēi diàn Lǐ Wén hé Bái Jiā yuè zài liáo tiānr _", "Ở quán cà phê, Lý Văn và Bạch Gia Nguyệt đang trò chuyện."],
+   "cauHoi": [
+    ["白家月要去哪儿？", "Bái Jiā yuè yào qù nǎr _", [["北京", "Běi jīng"], ["学校", "xué xiào"], ["同学家", "tóng xué jiā"]], "A"],
+    ["李文的高中同学在哪儿工作？", "Lǐ Wén de gāo zhōng tóng xué zài nǎr _ gōng zuò", [["饭店", "fàn diàn"], ["电影院", "diàn yǐng yuàn"], ["颐和园", "Yí hé Yuán"]], "C"]
+   ],
+   "cau": [
+    ["白家月", "考完试了，我现在可以出国旅游了。", "kǎo wán shì le wǒ xiàn zài kě yǐ chū guó lǚ yóu le", "Thi xong rồi, giờ mình có thể đi du lịch nước ngoài."],
+    ["李文", "你要去哪儿？", "nǐ yào qù nǎr _", "Cậu định đi đâu?"],
+    ["白家月", "我要再去一次北京。", "wǒ yào zài qù yī cì Běi jīng", "Mình sẽ đi Bắc Kinh một lần nữa."],
+    ["李文", "为什么还去北京？", "wèi shén me hái qù Běi jīng", "Sao lại đi Bắc Kinh nữa?"],
+    ["白家月", "因为我想再吃一次烤鸭，再喝一次奶茶，再去北京大学看一次电影……", "yīn wèi wǒ xiǎng zài chī yī cì kǎo yā zài hē yī cì nǎi chá zài qù Běi jīng Dà xué kàn yī cì diàn yǐng _", "Vì mình muốn ăn vịt quay lần nữa, uống trà sữa lần nữa, lại đến Đại học Bắc Kinh xem phim lần nữa…"],
+    ["李文", "你想做的事情很多啊！", "nǐ xiǎng zuò de shì qing hěn duō a", "Cậu muốn làm nhiều việc thật đấy!"],
+    ["白家月", "是啊，你看，我还在网上买好颐和园的门票了呢。", "shì a nǐ kàn wǒ hái zài wǎng shang mǎi hǎo Yí hé Yuán de mén piào le ne", "Đúng thế, cậu xem, mình còn mua sẵn vé vào Di Hoà Viên trên mạng rồi đây."],
+    ["李文", "我的高中同学就在颐和园上班，可以让他给你好好介绍介绍。", "wǒ de gāo zhōng tóng xué jiù zài Yí hé Yuán shàng bān kě yǐ ràng tā gěi nǐ hǎo hǎo jiè shào jiè shào", "Bạn cấp ba của mình làm ở Di Hoà Viên, có thể nhờ cậu ấy giới thiệu kỹ cho cậu."],
+    ["白家月", "太好了！出门旅游，多个朋友多条路。", "tài hǎo le chū mén lǚ yóu duō ge péng you duō tiáo lù", "Tuyệt quá! Đi du lịch xa, thêm một người bạn là thêm một con đường."]
+   ],
+   "tuMoi": [
+    ["出国", "chū guó", "động từ", "ra nước ngoài"],
+    ["门票", "mén piào", "danh từ", "vé vào cửa"],
+    ["高中", "gāo zhōng", "danh từ", "trung học phổ thông, cấp ba"],
+    ["出门", "chū mén", "động từ", "ra khỏi nhà, đi xa"],
+    ["路", "lù", "danh từ", "đường, con đường"]
+   ],
+   "tenRieng": [
+    ["颐和园", "Yí hé Yuán", "Di Hoà Viên (cung điện mùa hè ở Bắc Kinh)"]
+   ]
+  },
+  {
+   "am": "15-5",
+   "boiCanh": ["在咖啡店，李文和白家月在聊天儿。", "zài kā fēi diàn Lǐ Wén hé Bái Jiā yuè zài liáo tiānr _", "Ở quán cà phê, Lý Văn và Bạch Gia Nguyệt đang trò chuyện."],
+   "cauHoi": [
+    ["李文多长时间没回国了？", "Lǐ Wén duō cháng shí jiān méi huí guó le", [["一年", "yī nián"], ["六个月", "liù ge yuè"], ["不到一年", "bù dào yī nián"]], "C"],
+    ["白家月这次买的机票怎么样？", "Bái Jiā yuè zhè cì mǎi de jī piào zěn me yàng", [["很贵", "hěn guì"], ["很便宜", "hěn pián yi"], ["有点儿贵", "yǒu diǎnr _ guì"]], "C"]
+   ],
+   "cau": [
+    ["白家月", "李文，你有一年没回国了吧？", "Lǐ Wén nǐ yǒu yī nián méi huí guó le ba", "Lý Văn, cậu chắc cả năm rồi chưa về nước nhỉ?"],
+    ["李文", "不到一年。我六月的时候回去了一次。", "bù dào yī nián wǒ liù yuè de shí hou huí qù le yī cì", "Chưa đến một năm. Hồi tháng sáu mình về một lần rồi."],
+    ["白家月", "我怎么忘了？还是我送你去的机场呢。", "wǒ zěn me wàng le hái shi wǒ sòng nǐ qù de jī chǎng ne", "Sao mình lại quên nhỉ? Chính mình đưa cậu ra sân bay mà."],
+    ["李文", "是啊。", "shì a", "Đúng rồi."],
+    ["白家月", "我记得你那次的机票很便宜。", "wǒ jì de nǐ nà cì de jī piào hěn pián yi", "Mình nhớ lần đó vé máy bay của cậu rẻ lắm."],
+    ["李文", "没错，可能因为那个时候去北京的人不多吧。", "méi cuò kě néng yīn wèi nà ge shí hou qù Běi jīng de rén bù duō ba", "Đúng vậy, chắc vì hồi đó người đi Bắc Kinh không đông."],
+    ["白家月", "这次的机票虽然有点儿贵，但想到就要飞北京了，我还是很高兴的。", "zhè cì de jī piào suī rán yǒu diǎnr _ guì dàn xiǎng dào jiù yào fēi Běi jīng le wǒ hái shi hěn gāo xìng de", "Vé lần này tuy hơi đắt, nhưng nghĩ đến sắp được bay đi Bắc Kinh, mình vẫn vui lắm."]
+   ],
+   "tuMoi": [
+    ["机场", "jī chǎng", "danh từ", "sân bay"],
+    ["机票", "jī piào", "danh từ", "vé máy bay"],
+    ["飞", "fēi", "động từ", "bay"]
+   ]
+  },
+  {
+   "am": "15-7",
+   "doanVan": true,
+   "dauDoan": [0],
+   "boiCanh": ["在房间，李文在写日记。", "zài fáng jiān Lǐ Wén zài xiě rì jì", "Trong phòng, Lý Văn đang viết nhật ký."],
+   "cauHoi": [
+    ["李文经常回北京，所以不想家。", "Lǐ Wén jīng cháng huí Běi jīng suǒ yǐ bù xiǎng jiā", [["对", "duì"], ["错", "cuò"]], "B"],
+    ["李文、白家月跟鸟一起回北京。", "Lǐ Wén Bái Jiā yuè gēn niǎo yī qǐ huí Běi jīng", [["对", "duì"], ["错", "cuò"]], "B"],
+    ["李文坐什么时候的飞机？", "Lǐ Wén zuò shén me shí hou de fēi jī", [["星期五", "Xīng qī wǔ"], ["星期六", "Xīng qī liù"], ["星期天", "Xīng qī tiān"]], "A"],
+    ["白家月要做什么？", "Bái Jiā yuè yào zuò shén me", [["回国", "huí guó"], ["去北京", "qù Běi jīng"], ["去朋友家", "qù péng you jiā"]], "B"]
+   ],
+   "cau": [
+    ["", "我六月的时候回过一次北京，现在有半年多没回去了，我有点儿想家。", "wǒ liù yuè de shí hou huí guo yī cì Běi jīng xiàn zài yǒu bàn nián duō méi huí qù le wǒ yǒu diǎnr _ xiǎng jiā", "Hồi tháng sáu mình về Bắc Kinh một lần, đến giờ đã hơn nửa năm chưa về, mình hơi nhớ nhà."],
+    ["", "就要过年了，我要回家过年。", "jiù yào guò nián le wǒ yào huí jiā guò nián", "Sắp Tết rồi, mình sẽ về nhà ăn Tết."],
+    ["", "家月这次也要去北京，我们都是星期五的飞机。", "Jiā yuè zhè cì yě yào qù Běi jīng wǒ men dōu shì Xīng qī wǔ de fēi jī", "Lần này Gia Nguyệt cũng đi Bắc Kinh, bọn mình đều bay chuyến thứ Sáu."],
+    ["", "家月说我们好像小鸟，一起飞到北京，再一起飞回这里。", "Jiā yuè shuō wǒ men hǎo xiàng xiǎo niǎo yī qǐ fēi dào Běi jīng zài yī qǐ fēi huí zhè lǐ", "Gia Nguyệt nói bọn mình giống như những chú chim nhỏ, cùng bay đến Bắc Kinh rồi lại cùng bay về đây."]
+   ],
+   "tuMoi": [
+    ["好像", "hǎo xiàng", "động từ", "giống như, hình như"],
+    ["鸟", "niǎo", "danh từ", "chim"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["动量补语（1）", "Bổ ngữ động lượng (1): làm mấy lần"],
+   "mau": "Động từ + số từ + 次; có tân ngữ là tên người / địa danh: đặt trước hoặc sau 次 đều được",
+   "giaiThich": "Số từ + 次 đặt sau động từ để nói hành động xảy ra mấy lần (去过一次 = đã đi một lần). Nếu tân ngữ là tên người hoặc tên nơi chốn, có thể đặt trước hoặc sau bổ ngữ: 去过一次北京 = 去过北京一次.",
+   "viDu": [
+    ["我想去中国，虽然去过一次，但是很想再去一次。", "wǒ xiǎng qù Zhōng guó suī rán qù guo yī cì dàn shì hěn xiǎng zài qù yī cì", "Tôi muốn đi Trung Quốc, tuy đã đi một lần nhưng rất muốn đi lần nữa."],
+    ["安妮去过一次北京。", "Ān nī qù guo yī cì Běi jīng", "Annie đã đến Bắc Kinh một lần."],
+    ["李文见了杨同乐两次。", "Lǐ Wén jiàn le Yáng Tóng lè liǎng cì", "Lý Văn đã gặp Dương Đồng Lạc hai lần."]
+   ],
+   "luyen": [
+    ["A：你去过___上海，觉得怎么样？B：很不错，吃得好，玩得好。", "nǐ qù guo _ Shàng hǎi jué de zěn me yàng hěn bù cuò chī de hǎo wán de hǎo", "Hỏi số lần", "A：你去过几次上海，觉得怎么样？B：很不错，吃得好，玩得好。", "nǐ qù guo jǐ cì Shàng hǎi jué de zěn me yàng hěn bù cuò chī de hǎo wán de hǎo", "A: Bạn đến Thượng Hải mấy lần rồi, thấy thế nào? B: Rất tuyệt, ăn ngon, chơi vui."],
+    ["A：安妮来过___我们家，她知道怎么走。B：好，我跟安妮一起过去。", "Ān nī lái guo _ wǒ men jiā tā zhī dào zěn me zǒu hǎo wǒ gēn Ān nī yī qǐ guò qù", "Đến hai lần", "A：安妮来过两次我们家，她知道怎么走。B：好，我跟安妮一起过去。", "Ān nī lái guo liǎng cì wǒ men jiā tā zhī dào zěn me zǒu hǎo wǒ gēn Ān nī yī qǐ guò qù", "A: Annie đến nhà mình hai lần rồi, cậu ấy biết đường. B: Được, mình đi cùng Annie."],
+    ["A：你吃过北京烤鸭吗？B：我吃过___，很好吃。", "nǐ chī guo Běi jīng Kǎo yā ma wǒ chī guo _ hěn hǎo chī", "Ăn một lần", "A：你吃过北京烤鸭吗？B：我吃过一次，很好吃。", "nǐ chī guo Běi jīng Kǎo yā ma wǒ chī guo yī cì hěn hǎo chī", "A: Bạn đã ăn vịt quay Bắc Kinh chưa? B: Tôi ăn một lần rồi, ngon lắm."]
+   ]
+  },
+  {
+   "ten": ["动量补语（2）", "Bổ ngữ động lượng (2): vị trí tân ngữ"],
+   "mau": "Động từ + số lần + vật (吃一次烤鸭); động từ + đại từ + số lần (找他一次)",
+   "giaiThich": "Khi động từ vừa có bổ ngữ động lượng vừa có tân ngữ: tân ngữ là danh từ chỉ vật thường đặt SAU bổ ngữ (再吃一次烤鸭); tân ngữ là đại từ đặt TRƯỚC bổ ngữ (找他一次).",
+   "viDu": [
+    ["因为我想再吃一次烤鸭，再喝一次奶茶。", "yīn wèi wǒ xiǎng zài chī yī cì kǎo yā zài hē yī cì nǎi chá", "Vì tôi muốn ăn vịt quay lần nữa, uống trà sữa lần nữa."],
+    ["我想找他一次。", "wǒ xiǎng zhǎo tā yī cì", "Tôi muốn tìm anh ấy một lần."],
+    ["安妮来过这儿两次。", "Ān nī lái guo zhèr _ liǎng cì", "Annie đã đến đây hai lần."]
+   ],
+   "luyen": [
+    ["A：你们去北京的时候见到一雪姐姐了吗？B：我们见了___两次，还去了一次她家。", "nǐ men qù Běi jīng de shí hou jiàn dào Yī xuě jiě jie le ma wǒ men jiàn le _ liǎng cì hái qù le yī cì tā jiā", "Đại từ trước số lần", "A：你们去北京的时候见到一雪姐姐了吗？B：我们见了她两次，还去了一次她家。", "nǐ men qù Běi jīng de shí hou jiàn dào Yī xuě jiě jie le ma wǒ men jiàn le tā liǎng cì hái qù le yī cì tā jiā", "A: Lúc đi Bắc Kinh các bạn có gặp chị Nhất Tuyết không? B: Bọn mình gặp chị ấy hai lần, còn đến nhà chị một lần."],
+    ["A：___？B：我每个星期给家里打两次电话。", "_ wǒ měi ge xīng qī gěi jiā li dǎ liǎng cì diàn huà", "Hỏi số lần gọi điện", "A：你每个星期给家里打几次电话？B：我每个星期给家里打两次电话。", "nǐ měi ge xīng qī gěi jiā li dǎ jǐ cì diàn huà wǒ měi ge xīng qī gěi jiā li dǎ liǎng cì diàn huà", "A: Mỗi tuần bạn gọi điện về nhà mấy lần? B: Mỗi tuần tôi gọi về nhà hai lần."],
+    ["A：___？B：就下过一次雪。我觉得今年没有去年冷。", "_ jiù xià guo yī cì xuě wǒ jué de jīn nián méi yǒu qù nián lěng", "Hỏi số lần có tuyết", "A：今年下过几次雪？B：就下过一次雪。我觉得今年没有去年冷。", "jīn nián xià guo jǐ cì xuě jiù xià guo yī cì xuě wǒ jué de jīn nián méi yǒu qù nián lěng", "A: Năm nay có tuyết mấy lần rồi? B: Mới có một lần. Tôi thấy năm nay không lạnh bằng năm ngoái."]
+   ]
+  },
+  {
+   "ten": ["“有”字句（2）", "Câu chữ 有 (2): đã đến mức …"],
+   "mau": "有 + số lượng (một năm, 10 tuổi, 8000 tệ…)",
+   "giaiThich": "有 + cụm số lượng diễn đạt việc đã đạt tới một con số nhất định, thường dùng để ước lượng hoặc hỏi lại: 有一年没回国了 = đã (khoảng) một năm không về nước.",
+   "viDu": [
+    ["你有一年没回国了吧？", "nǐ yǒu yī nián méi huí guó le ba", "Chắc cậu cả năm chưa về nước nhỉ?"],
+    ["你女儿今年有10岁了吗？", "nǐ nǚ ér jīn nián yǒu shí suì le ma", "Con gái bạn năm nay đã đến 10 tuổi chưa?"],
+    ["我有一个月没给家里打电话了。", "wǒ yǒu yī ge yuè méi gěi jiā li dǎ diàn huà le", "Đã một tháng nay tôi không gọi điện về nhà."]
+   ],
+   "luyen": [
+    ["A：飞北京的机票___8000块钱吗？B：没有，现在机票便宜。", "fēi Běi jīng de jī piào _ bāqiān kuài qián ma méi yǒu xiàn zài jī piào pián yi", "Dùng 有", "A：飞北京的机票有8000块钱吗？B：没有，现在机票便宜。", "fēi Běi jīng de jī piào yǒu bāqiān kuài qián ma méi yǒu xiàn zài jī piào pián yi", "A: Vé máy bay đi Bắc Kinh có đến 8000 tệ không? B: Không, giờ vé máy bay rẻ."],
+    ["A：你男朋友___？B：没有，他今年29岁，比我还小一岁呢。", "nǐ nán péng you _ méi yǒu tā jīn nián èrshíjiǔ suì bǐ wǒ hái xiǎo yī suì ne", "Hỏi tuổi", "A：你男朋友有30岁了吗？B：没有，他今年29岁，比我还小一岁呢。", "nǐ nán péng you yǒu sānshí suì le ma méi yǒu tā jīn nián èrshíjiǔ suì bǐ wǒ hái xiǎo yī suì ne", "A: Bạn trai cậu đã đến 30 tuổi chưa? B: Chưa, năm nay anh ấy 29, còn nhỏ hơn mình một tuổi."],
+    ["A：我们两个___？B：是啊，一年没见，你还是那样。", "wǒ men liǎng ge _ shì a yī nián méi jiàn nǐ hái shi nà yàng", "Lâu không gặp", "A：我们两个有一年没见了吧？B：是啊，一年没见，你还是那样。", "wǒ men liǎng ge yǒu yī nián méi jiàn le ba shì a yī nián méi jiàn nǐ hái shi nà yàng", "A: Hai đứa mình chắc cả năm không gặp nhỉ? B: Đúng thế, một năm không gặp, cậu vẫn y như cũ."]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [["出国", "chū guó"], ["姓名", "xìng míng"], ["门票", "mén piào"], ["鸟", "niǎo"], ["机票", "jī piào"]],
+     "cau": [
+      ["你看，那只小___多漂亮啊！", "nǐ kàn nà zhī xiǎo _ duō piào liang a", "鸟", "Bạn xem, con chim nhỏ kia đẹp biết bao!"],
+      ["我记得这里的___不到10块钱，现在怎么这么贵了？", "wǒ jì de zhè lǐ de _ bù dào shí kuài qián xiàn zài zěn me zhè me guì le", "门票", "Tôi nhớ vé vào cửa ở đây chưa đến 10 tệ, sao giờ đắt thế?"],
+      ["儿子就要___上大学了，你给他准备了什么东西啊？", "ér zi jiù yào _ shàng dà xué le nǐ gěi tā zhǔn bèi le shén me dōng xi a", "出国", "Con trai sắp ra nước ngoài học đại học rồi, bạn chuẩn bị gì cho con vậy?"],
+      ["A：你买的是什么时候的___？B：明天早上的，下午就到北京了。", "nǐ mǎi de shì shén me shí hou de _ míng tiān zǎo shang de xià wǔ jiù dào Běi jīng le", "机票", "A: Bạn mua vé máy bay chuyến lúc nào? B: Sáng mai, chiều là tới Bắc Kinh."],
+      ["A：请您说一下他的___，我看看有没有这个人。B：王大明。A：不好意思，他没住在我们酒店。", "qǐng nín shuō yī xià tā de _ wǒ kàn kan yǒu méi yǒu zhè ge rén Wáng Dà míng bù hǎo yì si tā méi zhù zài wǒ men jiǔ diàn", "姓名", "A: Xin anh cho biết họ tên người đó, tôi xem có người này không. B: Vương Đại Minh. A: Xin lỗi, anh ấy không ở khách sạn chúng tôi."]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    ["考试开始前，王一飞让同学们做什么？", "kǎo shì kāi shǐ qián Wáng Yī fēi ràng tóng xué men zuò shén me", "她让同学们写上姓名。", "tā ràng tóng xué men xiě shàng xìng míng", "Cô bảo các bạn ghi họ tên."],
+    ["王一飞说到中国后可以经常做什么？", "Wáng Yī fēi shuō dào Zhōng guó hòu kě yǐ jīng cháng zuò shén me", "到中国后可以经常说中文。", "dào Zhōng guó hòu kě yǐ jīng cháng shuō Zhōng wén", "Đến Trung Quốc có thể thường xuyên nói tiếng Trung."],
+    ["白家月为什么还要去北京？", "Bái Jiā yuè wèi shén me hái yào qù Běi jīng", "因为她想再吃一次烤鸭，再喝一次奶茶，再去北京大学看一次电影。", "yīn wèi tā xiǎng zài chī yī cì kǎo yā zài hē yī cì nǎi chá zài qù Běi jīng Dà xué kàn yī cì diàn yǐng", "Vì cô ấy muốn ăn vịt quay lần nữa, uống trà sữa lần nữa, lại đến Đại học Bắc Kinh xem phim lần nữa."],
+    ["白家月在哪儿买的门票？", "Bái Jiā yuè zài nǎr _ mǎi de mén piào", "她在网上买的。", "tā zài wǎng shang mǎi de", "Cô ấy mua trên mạng."],
+    ["上次回国，是谁送李文去机场的？", "shàng cì huí guó shì shéi sòng Lǐ Wén qù jī chǎng de", "是白家月送他去的。", "shì Bái Jiā yuè sòng tā qù de", "Là Bạch Gia Nguyệt đưa cậu ấy đi."],
+    ["白家月为什么很高兴？", "Bái Jiā yuè wèi shén me hěn gāo xìng", "因为她就要飞北京了。", "yīn wèi tā jiù yào fēi Běi jīng le", "Vì cô ấy sắp được bay đi Bắc Kinh."]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ và ngữ pháp mới của bài để tả tranh",
+   "cau": [
+    ["她一个星期___三次法国。", "tā yī ge xīng qī _ sān cì Fǎ guó", "她一个星期飞三次法国。", "tā yī ge xīng qī fēi sān cì Fǎ guó", "Một tuần cô ấy bay sang Pháp ba lần.", "ta-tranh-1"],
+    ["你的___同学有50个人吗？", "nǐ de _ tóng xué yǒu wǔshí ge rén ma", "你的高中同学有50个人吗？", "nǐ de gāo zhōng tóng xué yǒu wǔshí ge rén ma", "Lớp cấp ba của bạn có đến 50 người không?", "ta-tranh-2"],
+    ["我走过这条到___的___。", "wǒ zǒu guo zhè tiáo dào _ de _", "我走过这条到机场的路。", "wǒ zǒu guo zhè tiáo dào jī chǎng de lù", "Tôi từng đi con đường ra sân bay này.", "ta-tranh-3"],
+    ["他们喜欢踢球，每个星期踢___次。", "tā men xǐ huan tī qiú měi ge xīng qī tī _ cì", "他们喜欢踢球，每个星期踢两次。", "tā men xǐ huan tī qiú měi ge xīng qī tī liǎng cì", "Các bạn ấy thích đá bóng, mỗi tuần đá hai lần.", "ta-tranh-4"]
+   ]
+  }
+ ],
+ "anhCat": {
+  "ta-tranh-1": [153, 0.141, 0.133, 0.467, 0.275],
+  "ta-tranh-2": [153, 0.506, 0.133, 0.834, 0.275],
+  "ta-tranh-3": [153, 0.141, 0.359, 0.467, 0.502],
+  "ta-tranh-4": [153, 0.506, 0.359, 0.834, 0.502]
+ },
+ "vanDung": {
+  "tieuDe": "Kể về chuyến du lịch",
+  "viDu": [
+   ["A", "你去过北京吗？", "nǐ qù guo Běi jīng ma", "Bạn đã đến Bắc Kinh chưa?"],
+   ["B", "去过。", "qù guo", "Đến rồi."],
+   ["A", "去过几次？", "qù guo jǐ cì", "Đến mấy lần rồi?"],
+   ["B", "去过两次。", "qù guo liǎng cì", "Hai lần."],
+   ["A", "吃得怎么样？玩得怎么样？", "chī de zěn me yàng wán de zěn me yàng", "Ăn uống thế nào? Đi chơi thế nào?"],
+   ["B", "吃得很好，玩得也很好，我还想再去一次。", "chī de hěn hǎo wán de yě hěn hǎo wǒ hái xiǎng zài qù yī cì", "Ăn ngon, chơi cũng vui, tôi còn muốn đi lần nữa."]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": ["中国240小时过境免签政策", "Chính sách miễn thị thực quá cảnh 240 giờ của Trung Quốc"],
+  "noiDung": "Từ cuối năm 2024, Trung Quốc áp dụng chính sách miễn thị thực quá cảnh 240 giờ (10 ngày) cho công dân một số nước: khi bay quá cảnh qua Trung Quốc để sang một nước thứ ba, du khách có thể lưu lại tham quan tối đa 10 ngày ở những địa phương được phép mà không cần xin thị thực. Danh sách nước và điều kiện có thể thay đổi, nên trước khi đi cần xem thông báo chính thức của cơ quan xuất nhập cảnh Trung Quốc.",
+  "cau": [["过境免签", "guò jìng miǎn qiān"]]
+ }
+}

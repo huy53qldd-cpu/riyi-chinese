@@ -1,0 +1,214 @@
+{
+ "_ghiChu": "Chép tay từ 新HSK教程2 (外研社 2026), bài 2, trang sách 10–18 (trang PDF 25–33). Pinyin thanh GỐC; 想不想 giữ thanh nhẹ bu như sách. Nghĩa Việt từ mới theo ngữ cảnh. Dịch Việt, đáp án mẫu, đáp án khởi động, phần văn hoá do Claude làm (video 小语的彩蛋 không có).",
+ "bai": 2,
+ "ten": ["还是打车去北大吧", "hái shi dǎ chē qù Běi Dà ba", "Hay là mình đi taxi đến Đại học Bắc Kinh đi"],
+ "khoiDong": {
+  "tieuDe": "Chọn ảnh tương ứng với từ",
+  "trang": 25,
+  "anh": ["A", "B", "C", "D"],
+  "khung": {"A": [0.107, 0.589, 0.277, 0.703], "B": [0.295, 0.589, 0.466, 0.703], "C": [0.485, 0.589, 0.657, 0.703], "D": [0.675, 0.589, 0.848, 0.703]},
+  "tu": [["票", "piào", "D"], ["教室", "jiào shì", "C"], ["打车", "dǎ chē", "B"], ["公交车", "gōng jiāo chē", "A"]]
+ },
+ "hoiThoai": [
+  {
+   "am": "02-1",
+   "boiCanh": ["在宾馆前台，白家月和安妮向服务员咨询。", "zài bīn guǎn qián tái Bái Jiā yuè hé Ān nī xiàng fú wù yuán zī xún", "Ở quầy lễ tân khách sạn, Gia Nguyệt và Annie hỏi nhân viên."],
+   "cauHoi": [
+    ["白家月和安妮想去哪儿？", "Bái Jiā yuè hé Ān nī xiǎng qù nǎr _", [["饭店", "fàn diàn"], ["车站", "chē zhàn"], ["北京大学", "Běi jīng Dà xué"]], "C"],
+    ["白家月和安妮怎么去那儿？", "Bái Jiā yuè hé Ān nī zěn me qù nàr _", [["开车", "kāi chē"], ["坐出租车", "zuò chū zū chē"], ["坐公交车", "zuò gōng jiāo chē"]], "B"]
+   ],
+   "cau": [
+    ["白家月", "请问，这儿有到北京大学的公交车吗？", "qǐng wèn zhèr _ yǒu dào Běi jīng Dà xué de gōng jiāo chē ma", "Xin hỏi, ở đây có xe buýt đến Đại học Bắc Kinh không ạ?"],
+    ["服务员", "有，但车站有点儿远。", "yǒu dàn chē zhàn yǒu diǎnr _ yuǎn", "Có, nhưng bến xe hơi xa."],
+    ["白家月", "这儿好打车吗？", "zhèr _ hǎo dǎ chē ma", "Ở đây có dễ bắt taxi không ạ? (好 ở đây nghĩa là \"dễ\")"],
+    ["服务员", "好打车。", "hǎo dǎ chē", "Dễ bắt lắm."],
+    ["白家月", "谢谢。安妮，我们还是打车去吧。", "xiè xie Ān nī wǒ men hái shi dǎ chē qù ba", "Cảm ơn chị. Annie, hay là mình đi taxi đi."],
+    ["安妮", "好，没问题。", "hǎo méi wèn tí", "Ừ, không vấn đề gì."]
+   ],
+   "tuMoi": [
+    ["公交车", "gōng jiāo chē", "danh từ", "xe buýt"],
+    ["但", "dàn", "liên từ", "nhưng"],
+    ["车站", "chē zhàn", "danh từ", "bến xe, trạm xe"],
+    ["远", "yuǎn", "tính từ", "xa"],
+    ["打车", "dǎ chē", "động từ", "bắt taxi, đi taxi"],
+    ["还是", "hái shi", "phó từ", "hay là, tốt hơn là (chọn cách này)"]
+   ],
+   "tenRieng": [
+    ["北京大学", "Běi jīng Dà xué", "Đại học Bắc Kinh (gọi tắt 北大)"]
+   ]
+  },
+  {
+   "am": "02-3",
+   "boiCanh": ["在北京大学，白家月和安妮在参观校园。", "zài Běi jīng Dà xué Bái Jiā yuè hé Ān nī zài cān guān xiào yuán", "Ở Đại học Bắc Kinh, Gia Nguyệt và Annie đang tham quan khuôn viên trường."],
+   "cauHoi": [
+    ["北京大学有多少学生？", "Běi jīng Dà xué yǒu duō shao xué sheng", [["三千多", "sān qiān duō"], ["四万多", "sì wàn duō"], ["十万多", "shí wàn duō"]], "B"],
+    ["白家月想在北京大学做什么？", "Bái Jiā yuè xiǎng zài Běi jīng Dà xué zuò shén me", [["玩", "wán"], ["学习", "xué xí"], ["找教室", "zhǎo jiào shì"]], "B"]
+   ],
+   "cau": [
+    ["白家月", "学校里人真多啊！", "xué xiào li rén zhēn duō a", "Trong trường đông người thật đấy!"],
+    ["安妮", "是啊，北京大学有四万多名学生呢！", "shì a Běi jīng Dà xué yǒu sì wàn duō míng xué sheng ne", "Đúng vậy, Đại học Bắc Kinh có hơn bốn vạn sinh viên cơ mà!"],
+    ["白家月", "你是怎么知道的？", "nǐ shì zěn me zhī dào de", "Sao cậu biết?"],
+    ["安妮", "是网上说的，网上还说北京大学有三千多名外国学生。", "shì wǎng shang shuō de wǎng shang hái shuō Běi jīng Dà xué yǒu sān qiān duō míng wài guó xué sheng", "Trên mạng nói thế, trên mạng còn nói Đại học Bắc Kinh có hơn ba nghìn sinh viên nước ngoài."],
+    ["白家月", "我也想来这儿学习。", "wǒ yě xiǎng lái zhèr _ xué xí", "Mình cũng muốn đến đây học."],
+    ["安妮", "那边就有一间教室，我们去看一下吧。", "nà biān jiù yǒu yī jiān jiào shì wǒ men qù kàn yī xià ba", "Đằng kia có một phòng học đấy, mình qua xem một chút đi."]
+   ],
+   "tuMoi": [
+    ["啊", "a", "trợ từ", "à, nhỉ, đấy (cuối câu, tỏ ý cảm thán, đồng ý)"],
+    ["万", "wàn", "số từ", "vạn, mười nghìn"],
+    ["名", "míng", "lượng từ / danh từ", "(lượng từ chỉ người); thứ hạng; tên"],
+    ["网上", "wǎng shang", "danh từ", "trên mạng"],
+    ["外国", "wài guó", "danh từ", "nước ngoài"],
+    ["间", "jiān", "lượng từ", "gian, phòng (đơn vị nhỏ nhất của nhà)"],
+    ["教室", "jiào shì", "danh từ", "phòng học"]
+   ]
+  },
+  {
+   "am": "02-5",
+   "boiCanh": ["在北京大学，白家月和安妮在参观校园。", "zài Běi jīng Dà xué Bái Jiā yuè hé Ān nī zài cān guān xiào yuán", "Ở Đại học Bắc Kinh, Gia Nguyệt và Annie đang tham quan khuôn viên trường."],
+   "cauHoi": [
+    ["安妮说北京大学里有什么？", "Ān nī shuō Běi jīng Dà xué li yǒu shén me", [["银行", "yín háng"], ["电影院", "diàn yǐng yuàn"], ["公交车站", "gōng jiāo chē zhàn"]], "B"],
+    ["有的电影票还不到多少钱？", "yǒu de diàn yǐng piào hái bù dào duō shao qián", [["十块钱", "shí kuài qián"], ["二十块钱", "èr shí kuài qián"], ["三十块钱", "sān shí kuài qián"]], "B"]
+   ],
+   "cau": [
+    ["安妮", "家月，你看，学校里有家电影院！", "Jiā yuè nǐ kàn xué xiào li yǒu jiā diàn yǐng yuàn", "Gia Nguyệt, cậu xem, trong trường có rạp chiếu phim kìa!"],
+    ["白家月", "是啊，电影院还不小。", "shì a diàn yǐng yuàn hái bù xiǎo", "Ừ, rạp còn không nhỏ nữa."],
+    ["安妮", "他们卖的电影票也很便宜。", "tā men mài de diàn yǐng piào yě hěn pián yi", "Vé xem phim họ bán cũng rẻ lắm."],
+    ["白家月", "天啊！有的还不到二十块钱。", "tiān a yǒu de hái bù dào èr shí kuài qián", "Trời ơi! Có vé còn chưa tới hai mươi tệ. (到 ở đây nghĩa là \"đạt tới\")"],
+    ["安妮", "那你想不想去看个电影？", "nà nǐ xiǎng bu xiǎng qù kàn ge diàn yǐng", "Vậy cậu có muốn đi xem phim không?"],
+    ["白家月", "还是别看电影了，北京大学就很好看！", "hái shi bié kàn diàn yǐng le Běi jīng Dà xué jiù hěn hǎo kàn", "Thôi đừng xem phim nữa, Đại học Bắc Kinh đã đẹp lắm rồi!"]
+   ],
+   "tuMoi": [
+    ["票", "piào", "danh từ", "vé"],
+    ["别", "bié", "phó từ", "đừng"]
+   ]
+  },
+  {
+   "am": "02-7",
+   "doanVan": true,
+   "dauDoan": [0],
+   "boiCanh": ["在北京大学门口，白家月给陈天中发信息。", "zài Běi jīng Dà xué mén kǒu Bái Jiā yuè gěi Chén Tiān zhōng fā xìn xī", "Ở cổng Đại học Bắc Kinh, Gia Nguyệt nhắn tin cho Trần Thiên Trung."],
+   "cauHoi": [
+    ["北京大学有四万多名外国学生。", "Běi jīng Dà xué yǒu sì wàn duō míng wài guó xué sheng", [["对", "duì"], ["错", "cuò"]], "B"],
+    ["白家月和安妮现在要在北京大学看电影。", "Bái Jiā yuè hé Ān nī xiàn zài yào zài Běi jīng Dà xué kàn diàn yǐng", [["对", "duì"], ["错", "cuò"]], "B"],
+    ["北京大学怎么样？", "Běi jīng Dà xué zěn me yàng", [["人不多", "rén bù duō"], ["很漂亮", "hěn piào liang"], ["东西很贵", "dōng xi hěn guì"]], "B"],
+    ["白家月和安妮有时间还想再来北京大学做什么？", "Bái Jiā yuè hé Ān nī yǒu shí jiān hái xiǎng zài lái Běi jīng Dà xué zuò shén me", [["看学生", "kàn xué sheng"], ["学中文", "xué Zhōng wén"], ["看电影", "kàn diàn yǐng"]], "C"]
+   ],
+   "cau": [
+    ["", "北京大学很大，有四万多名学生。", "Běi jīng Dà xué hěn dà yǒu sì wàn duō míng xué sheng", "Đại học Bắc Kinh rất rộng, có hơn bốn vạn sinh viên."],
+    ["", "学校很漂亮，里边还有家电影院，电影票也不贵，", "xué xiào hěn piào liang lǐ bian hái yǒu jiā diàn yǐng yuàn diàn yǐng piào yě bù guì", "Trường rất đẹp, bên trong còn có một rạp chiếu phim, vé xem phim cũng không đắt,"],
+    ["", "我们有时间还想再过来看个电影。", "wǒ men yǒu shí jiān hái xiǎng zài guò lái kàn ge diàn yǐng", "khi nào có thời gian chúng mình còn muốn quay lại xem phim."]
+   ],
+   "tuMoi": [
+    ["过来", "guò lái", "động từ", "qua đây, lại đây"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["固定格式“还是……吧”", "Mẫu cố định 还是……吧: hay là (nên) … đi"],
+   "mau": "还是 + cách làm được chọn + 吧",
+   "giaiThich": "Dùng khi người nói nghiêng về một lựa chọn, với ý \"làm thế này thì tốt hơn\".",
+   "viDu": [
+    ["我们还是打车去吧。", "wǒ men hái shi dǎ chē qù ba", "Hay là chúng ta đi taxi đi."],
+    ["那件衣服很好看，还是买那件吧。", "nà jiàn yī fu hěn hǎo kàn hái shi mǎi nà jiàn ba", "Cái áo kia đẹp lắm, hay là mua cái kia đi."],
+    ["你第一次去北京，还是找个人接你吧。", "nǐ dì yī cì qù Běi jīng hái shi zhǎo ge rén jiē nǐ ba", "Lần đầu bạn đi Bắc Kinh, tốt hơn là tìm người đón bạn."]
+   ],
+   "luyen": [
+    ["A：今天你怎么去公司？B：打车太贵了，___。", "jīn tiān nǐ zěn me qù gōng sī dǎ chē tài guì le _", "Chọn cách đi khác", "A：今天你怎么去公司？B：打车太贵了，我还是坐公交车去吧。", "jīn tiān nǐ zěn me qù gōng sī dǎ chē tài guì le wǒ hái shi zuò gōng jiāo chē qù ba", "A: Hôm nay bạn đến công ty bằng gì? B: Đi taxi đắt quá, thôi tôi đi xe buýt."],
+    ["A：不好意思，我今天太忙了，你___。B：好的，我们去找天中帮忙。", "bù hǎo yì si wǒ jīn tiān tài máng le nǐ _ hǎo de wǒ men qù zhǎo Tiān zhōng bāng máng", "Khuyên tìm người khác", "A：不好意思，我今天太忙了，你还是找别人帮忙吧。B：好的，我们去找天中帮忙。", "bù hǎo yì si wǒ jīn tiān tài máng le nǐ hái shi zhǎo bié rén bāng máng ba hǎo de wǒ men qù zhǎo Tiān zhōng bāng máng", "A: Ngại quá, hôm nay mình bận quá, cậu nhờ người khác giúp nhé. B: Được, bọn mình đi nhờ Thiên Trung."],
+    ["A：明天有雨，我们___。B：好的，那就今天去。", "míng tiān yǒu yǔ wǒ men _ hǎo de nà jiù jīn tiān qù", "Đổi sang hôm nay", "A：明天有雨，我们还是今天去吧。B：好的，那就今天去。", "míng tiān yǒu yǔ wǒ men hái shi jīn tiān qù ba hǎo de nà jiù jīn tiān qù", "A: Mai có mưa, hay là chúng ta đi hôm nay đi. B: Được, vậy đi hôm nay."]
+   ]
+  },
+  {
+   "ten": ["用“多”表达概数", "Dùng 多 để nói số ước lượng: hơn …"],
+   "mau": "Số tròn chục + 多 + lượng từ (二十多个); số lẻ + lượng từ + 多 (五块多)",
+   "giaiThich": "多 đặt sau số từ hoặc cụm số lượng, nghĩa là \"hơn, có lẻ\". Khi con số là bội số của 10 (十, 二十, 一百, 四万…) thì 多 thường đứng ngay sau số từ; khi con số không phải bội số của 10 (一, 两, 五…) thì 多 thường đứng sau lượng từ.",
+   "viDu": [
+    ["北京大学有四万多名学生呢！", "Běi jīng Dà xué yǒu sì wàn duō míng xué sheng ne", "Đại học Bắc Kinh có hơn bốn vạn sinh viên cơ mà!"],
+    ["教室里有二十多个学生。", "jiào shì li yǒu èr shí duō ge xué sheng", "Trong phòng học có hơn hai mươi học sinh."],
+    ["这两个苹果五块多钱。", "zhè liǎng ge píng guǒ wǔ kuài duō qián", "Hai quả táo này hơn năm tệ."]
+   ],
+   "luyen": [
+    ["A：你这件衣服多少钱？B：___。", "nǐ zhè jiàn yī fu duō shao qián _", "Giá khoảng hơn …", "A：你这件衣服多少钱？B：两百多块钱。", "nǐ zhè jiàn yī fu duō shao qián liǎng bǎi duō kuài qián", "A: Cái áo này của bạn bao nhiêu tiền? B: Hơn hai trăm tệ."],
+    ["A：家里还有苹果吗？B：还有___。", "jiā li hái yǒu píng guǒ ma hái yǒu _", "Số lượng khoảng hơn …", "A：家里还有苹果吗？B：还有十多个。", "jiā li hái yǒu píng guǒ ma hái yǒu shí duō ge", "A: Ở nhà còn táo không? B: Còn hơn mười quả."],
+    ["A：你家的小狗几岁了？B：___。", "nǐ jiā de xiǎo gǒu jǐ suì le _", "Tuổi hơn …", "A：你家的小狗几岁了？B：三岁多了。", "nǐ jiā de xiǎo gǒu jǐ suì le sān suì duō le", "A: Con chó nhà bạn mấy tuổi rồi? B: Hơn ba tuổi rồi."]
+   ]
+  },
+  {
+   "ten": ["动词或动词性短语、主谓短语作定语", "Động từ, cụm động từ, cụm chủ–vị làm định ngữ"],
+   "mau": "Động từ / cụm động từ / cụm chủ–vị + 的 + danh từ",
+   "giaiThich": "Đặt trước danh từ (có 的) để nói đặc điểm hoặc trạng thái của danh từ đó. Tiếng Việt thì đặt sau: 他们卖的电影票 = vé xem phim (mà) họ bán.",
+   "viDu": [
+    ["他们卖的电影票也很便宜。", "tā men mài de diàn yǐng piào yě hěn pián yi", "Vé xem phim họ bán cũng rẻ."],
+    ["现在学中文的学生很多。", "xiàn zài xué Zhōng wén de xué sheng hěn duō", "Bây giờ sinh viên học tiếng Trung rất nhiều."],
+    ["这是朋友给我的杯子。", "zhè shì péng you gěi wǒ de bēi zi", "Đây là cái cốc bạn tặng tôi."]
+   ],
+   "luyen": [
+    ["A：这是谁___的苹果？B：我买的，很好吃。", "zhè shì shéi _ de píng guǒ wǒ mǎi de hěn hǎo chī", "Ai mua", "A：这是谁买的苹果？B：我买的，很好吃。", "zhè shì shéi mǎi de píng guǒ wǒ mǎi de hěn hǎo chī", "A: Đây là táo ai mua thế? B: Tôi mua đấy, ngon lắm."],
+    ["A：我觉得___很好看。B：你穿也好看，想不想买一件？", "wǒ jué de _ hěn hǎo kàn nǐ chuān yě hǎo kàn xiǎng bu xiǎng mǎi yī jiàn", "Áo người khác mặc", "A：我觉得她穿的衣服很好看。B：你穿也好看，想不想买一件？", "wǒ jué de tā chuān de yī fu hěn hǎo kàn nǐ chuān yě hǎo kàn xiǎng bu xiǎng mǎi yī jiàn", "A: Tôi thấy bộ đồ cô ấy mặc đẹp quá. B: Bạn mặc cũng đẹp, có muốn mua một bộ không?"],
+    ["A：___？B：很好吃，我很喜欢你做的菜。", "_ hěn hǎo chī wǒ hěn xǐ huan nǐ zuò de cài", "Hỏi món mình nấu", "A：我做的菜好吃吗？B：很好吃，我很喜欢你做的菜。", "wǒ zuò de cài hǎo chī ma hěn hǎo chī wǒ hěn xǐ huan nǐ zuò de cài", "A: Món tôi nấu có ngon không? B: Ngon lắm, tôi rất thích món bạn nấu."]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [["但", "dàn"], ["间", "jiān"], ["车站", "chē zhàn"], ["打车", "dǎ chē"], ["过来", "guò lái"]],
+     "cau": [
+      ["你家太远了，我们是___过来的。", "nǐ jiā tài yuǎn le wǒ men shì _ guò lái de", "打车", "Nhà bạn xa quá, chúng tôi đi taxi qua đây."],
+      ["那是一___大教室，我们明天要去那儿上课。", "nà shì yī _ dà jiào shì wǒ men míng tiān yào qù nàr _ shàng kè", "间", "Đó là một phòng học lớn, mai chúng tôi sẽ đến đó học."],
+      ["李文让我去接他的朋友，___我太忙了，没时间。", "Lǐ Wén ràng wǒ qù jiē tā de péng you _ wǒ tài máng le méi shí jiān", "但", "Lý Văn nhờ tôi đi đón bạn anh ấy, nhưng tôi bận quá, không có thời gian."],
+      ["A：请问，去北京大学的___在哪儿？B：就在前边，不远。", "qǐng wèn qù Běi jīng Dà xué de _ zài nǎr _ jiù zài qián bian bù yuǎn", "车站", "A: Xin hỏi, bến xe đi Đại học Bắc Kinh ở đâu? B: Ở ngay phía trước, không xa."],
+      ["A：家月，我想请你___帮个忙，你有时间吗？B：不好意思，我在外边旅游呢。", "Jiā yuè wǒ xiǎng qǐng nǐ _ bāng ge máng nǐ yǒu shí jiān ma bù hǎo yì si wǒ zài wài bian lǚ yóu ne", "过来", "A: Gia Nguyệt, mình muốn nhờ cậu qua đây giúp một việc, cậu có thời gian không? B: Ngại quá, mình đang đi du lịch xa."]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    ["这儿有没有到北京大学的公交车？", "zhèr _ yǒu méi yǒu dào Běi jīng Dà xué de gōng jiāo chē", "有，但车站有点儿远。", "yǒu dàn chē zhàn yǒu diǎnr _ yuǎn", "Có, nhưng bến xe hơi xa."],
+    ["她们为什么打车去北京大学？", "tā men wèi shén me dǎ chē qù Běi jīng Dà xué", "因为车站有点儿远，这儿也好打车。", "yīn wèi chē zhàn yǒu diǎnr _ yuǎn zhèr _ yě hǎo dǎ chē", "Vì bến xe hơi xa, mà ở đây cũng dễ bắt taxi."],
+    ["北京大学里人多不多？", "Běi jīng Dà xué li rén duō bu duō", "很多，北京大学有四万多名学生。", "hěn duō Běi jīng Dà xué yǒu sì wàn duō míng xué sheng", "Rất đông, Đại học Bắc Kinh có hơn bốn vạn sinh viên."],
+    ["北京大学有多少外国学生？安妮是怎么知道的？", "Běi jīng Dà xué yǒu duō shao wài guó xué sheng Ān nī shì zěn me zhī dào de", "有三千多名外国学生。她是在网上看到的。", "yǒu sān qiān duō míng wài guó xué sheng tā shì zài wǎng shang kàn dào de", "Có hơn ba nghìn sinh viên nước ngoài. Annie xem được trên mạng."],
+    ["白家月和安妮觉得电影票贵不贵？", "Bái Jiā yuè hé Ān nī jué de diàn yǐng piào guì bu guì", "她们觉得不贵，有的还不到二十块钱。", "tā men jué de bù guì yǒu de hái bù dào èr shí kuài qián", "Hai bạn thấy không đắt, có vé còn chưa tới hai mươi tệ."],
+    ["白家月为什么不想去看电影？", "Bái Jiā yuè wèi shén me bù xiǎng qù kàn diàn yǐng", "因为她觉得北京大学就很好看。", "yīn wèi tā jué de Běi jīng Dà xué jiù hěn hǎo kàn", "Vì cô ấy thấy Đại học Bắc Kinh đã rất đẹp rồi."]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ và ngữ pháp mới của bài để tả tranh",
+   "cau": [
+    ["今天不忙，你___在家吃早饭吧。", "jīn tiān bù máng nǐ _ zài jiā chī zǎo fàn ba", "今天不忙，你还是在家吃早饭吧。", "jīn tiān bù máng nǐ hái shi zài jiā chī zǎo fàn ba", "Hôm nay không bận, hay là bạn ăn sáng ở nhà đi.", "ta-tranh-1"],
+    ["这件衣服___。", "zhè jiàn yī fu _", "这件衣服两百多块钱。", "zhè jiàn yī fu liǎng bǎi duō kuài qián", "Cái áo này hơn hai trăm tệ.", "ta-tranh-2"],
+    ["他在学习，我们___去找他玩了。", "tā zài xué xí wǒ men _ qù zhǎo tā wán le", "他在学习，我们别去找他玩了。", "tā zài xué xí wǒ men bié qù zhǎo tā wán le", "Cậu ấy đang học, chúng ta đừng đi rủ cậu ấy chơi nữa.", "ta-tranh-3"],
+    ["新来的这个老师___岁。", "xīn lái de zhè ge lǎo shī _ suì", "新来的这个老师二十多岁。", "xīn lái de zhè ge lǎo shī èr shí duō suì", "Cô giáo mới đến này hơn hai mươi tuổi.", "ta-tranh-4"]
+   ]
+  }
+ ],
+ "anhCat": {
+  "ta-tranh-1": [32, 0.189, 0.593, 0.564, 0.715],
+  "ta-tranh-2": [32, 0.600, 0.593, 0.880, 0.715],
+  "ta-tranh-3": [32, 0.189, 0.774, 0.564, 0.893],
+  "ta-tranh-4": [32, 0.600, 0.774, 0.880, 0.893]
+ },
+ "vanDung": {
+  "tieuDe": "Đóng vai: hỏi đường",
+  "viDu": [
+   ["A", "请问，这儿有到新新电影院的公交车吗？", "qǐng wèn zhèr _ yǒu dào Xīn xīn Diàn yǐng yuàn de gōng jiāo chē ma", "Xin hỏi, ở đây có xe buýt đến rạp Tân Tân không?"],
+   ["B", "有，但车站有点儿远。", "yǒu dàn chē zhàn yǒu diǎnr _ yuǎn", "Có, nhưng bến xe hơi xa."],
+   ["A", "坐公交车到电影院要多长时间？", "zuò gōng jiāo chē dào diàn yǐng yuàn yào duō cháng shí jiān", "Đi xe buýt đến rạp mất bao lâu?"],
+   ["B", "要二十多分钟。", "yào èr shí duō fēn zhōng", "Mất hơn hai mươi phút."],
+   ["A", "那我还是打车去吧。", "nà wǒ hái shi dǎ chē qù ba", "Vậy thôi tôi đi taxi."]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": ["中国著名学府——北京大学", "Đại học Bắc Kinh, ngôi trường danh tiếng của Trung Quốc"],
+  "noiDung": "Đại học Bắc Kinh (北京大学, gọi tắt 北大) được thành lập năm 1898, là một trong những trường đại học nổi tiếng nhất Trung Quốc. Khuôn viên trường rất đẹp, nổi tiếng nhất là hồ Vị Danh (未名湖) và tháp Bác Nhã (博雅塔) bên bờ hồ.",
+  "cau": [["北京大学", "Běi jīng Dà xué"], ["未名湖", "Wèi míng Hú"]]
+ }
+}

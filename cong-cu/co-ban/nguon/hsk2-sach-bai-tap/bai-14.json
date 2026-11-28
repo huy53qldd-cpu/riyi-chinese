@@ -1,0 +1,305 @@
+{
+ "_ghiChu": "Sách bài tập 《新HSK教程2》学练手册 (外研社 2026), chủ dự án cung cấp; quyết định 18.87. Mỗi bài lấy: 字词拓展 (câu hoàn thành), 阅读 Part I–IV, 书写 Part I–II. KHÔNG lấy 听力 (không có file nghe của sách bài tập, sách không in lời nghe) và phần tập viết chữ (app đã có Tab chữ Hán). Sách không có đáp án: Claude tự giải. Dịch Việt do Claude làm. Pinyin sinh bằng cong-cu/sinh-pinyin-luyen-them.py. anhCat: [trang PDF sách bài tập (từ 1), x0, y0, x1, y1] theo tỉ lệ trang.",
+ "bai": 14,
+ "trang": [
+  133,
+  142
+ ],
+ "anhCat": {
+  "bt-14-d1-A": [
+   138,
+   0.246,
+   0.259,
+   0.46,
+   0.346
+  ],
+  "bt-14-d1-B": [
+   138,
+   0.652,
+   0.258,
+   0.866,
+   0.345
+  ],
+  "bt-14-d1-C": [
+   138,
+   0.246,
+   0.378,
+   0.461,
+   0.466
+  ],
+  "bt-14-d1-D": [
+   138,
+   0.732,
+   0.374,
+   0.811,
+   0.469
+  ]
+ },
+ "nhom": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Mở rộng từ: 女孩儿 + 学生 → 女生, 楼 + 前面 → 楼前, 钱 + 包 → 钱包. Điền từ mới vào câu",
+   "tu": [
+    "女生",
+    "楼前",
+    "钱包"
+   ],
+   "cau": [
+    [
+     "你们班有多少个___？",
+     "女生",
+     "Lớp các bạn có bao nhiêu bạn nữ?"
+    ],
+    [
+     "你看见我的___了吗？",
+     "钱包",
+     "Bạn có thấy cái ví của tôi không?"
+    ],
+    [
+     "你看，___站着一个人，手里还拿着花。是来找你的吗？",
+     "楼前",
+     "Nhìn kìa, trước tòa nhà có một người đứng, tay còn cầm hoa. Đến tìm bạn à?"
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+   "hinh": [
+    "bt-14-d1-A",
+    "bt-14-d1-B",
+    "bt-14-d1-C",
+    "bt-14-d1-D"
+   ],
+   "cau": [
+    [
+     "买吧，这条裤子多好看啊。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "C",
+     "Mua đi, cái quần này đẹp biết bao. (tranh cô gái cầm quần trong cửa hàng quần áo)"
+    ],
+    [
+     "男朋友来接我了，手里还拿着花。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "B",
+     "Bạn trai đến đón tôi rồi, tay còn cầm hoa. (tranh người ngồi cầm bó hoa)"
+    ],
+    [
+     "你好好看看，小猫这边的眼睛比那边的眼睛大一点儿。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "A",
+     "Bạn nhìn kỹ xem, mắt bên này của con mèo to hơn mắt bên kia một chút. (tranh con mèo)"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+   "tu": [
+    "包",
+    "小孩儿",
+    "前面",
+    "没意思",
+    "完"
+   ],
+   "cau": [
+    [
+     "他家___今年七岁，已经上小学了。",
+     "小孩儿",
+     "Con nhà anh ấy năm nay bảy tuổi, đã đi học tiểu học rồi."
+    ],
+    [
+     "你个子没有他高，就站在他___吧。",
+     "前面",
+     "Bạn không cao bằng anh ấy, cứ đứng phía trước anh ấy đi."
+    ],
+    [
+     "女：你___里有吃的？快拿出来吧。男：好，这些都是给你准备的。",
+     "包",
+     "Nữ: Trong túi của bạn có đồ ăn à? Lấy ra nhanh đi. Nam: Được, mấy thứ này đều chuẩn bị cho bạn đấy."
+    ],
+    [
+     "男：这个电影你看过了吧？觉得怎么样？女：你别看了，这个电影___。",
+     "没意思",
+     "Nam: Phim này bạn xem rồi nhỉ? Thấy thế nào? Nữ: Bạn đừng xem, phim này chán lắm."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+   "chung": [
+    "是啊，一看就知道她是从小学的。",
+    "太好了，我们多准备点儿他们爱吃的东西。",
+    "电视前面那个是你的吗？",
+    "从这儿走过去，十分钟就到了。",
+    "他出去了，一会儿就回来。"
+   ],
+   "cau": [
+    [
+     "那个女孩儿跳舞跳得真好！",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "A",
+     "Cô bé kia nhảy đẹp thật! — Đúng vậy, nhìn là biết cô ấy học từ nhỏ."
+    ],
+    [
+     "我的手表呢？你看见了吗？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "C",
+     "Đồng hồ của tôi đâu? Bạn có thấy không? — Cái ở trước tivi có phải của bạn không?"
+    ],
+    [
+     "今年过年，女儿和儿子都会回来。",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "B",
+     "Tết năm nay con gái và con trai đều sẽ về. — Tuyệt quá, mình chuẩn bị thêm những món chúng thích ăn."
+    ],
+    [
+     "你的新房子真不错，离公司很近。",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "D",
+     "Nhà mới của bạn đẹp thật, gần công ty. — Từ đây đi bộ qua, mười phút là tới."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+   "cau": [
+    [
+     "弟弟经常很晚睡觉，还喜欢玩手机。他经常说眼睛很累，很不舒服。弟弟：",
+     [
+      "睡得很早",
+      "眼睛不舒服",
+      "不爱玩手机"
+     ],
+     "B",
+     "Em trai thường ngủ rất muộn, lại thích chơi điện thoại; cậu ấy hay nói mắt rất mỏi, rất khó chịu. — Em trai bị khó chịu ở mắt."
+    ],
+    [
+     "中国人过年的时候，孩子们都会回到爸妈家里。爸妈会做很多好吃的，在家等孩子们回来。孩子们会送给爸妈礼物。大家在一起高高兴兴地过个年。过年时，爸妈会做什么？",
+     [
+      "准备礼物",
+      "准备好吃的",
+      "跟孩子一起回家"
+     ],
+     "B",
+     "Người Trung Quốc ăn Tết, con cái đều về nhà bố mẹ; bố mẹ nấu nhiều món ngon ở nhà chờ con về, con cái tặng quà bố mẹ, cả nhà vui vẻ đón Tết. Bố mẹ làm gì? — Chuẩn bị đồ ăn ngon."
+    ],
+    [
+     "家月有一个好看的新包，上面还写着她的名字。她告诉我，这个包是在网上买的，那家店还卖本子和咖啡杯什么的，上面可以写些自己喜欢的字。家月的包上面有什么？",
+     [
+      "漂亮的花",
+      "好看的画",
+      "她的名字"
+     ],
+     "C",
+     "Gia Nguyệt có một cái túi mới đẹp, trên đó còn viết tên cô ấy; cô ấy bảo túi mua trên mạng, cửa hàng đó còn bán vở, cốc cà phê…, có thể viết chữ mình thích lên. Trên túi có gì? — Tên của cô ấy."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+   "luaChonThuong": true,
+   "cau": [
+    [
+     "一位：位 = ？ + 立",
+     [
+      "A 目",
+      "B 亻",
+      "C ⻊",
+      "D 十"
+     ],
+     "B",
+     "位 = 亻 + 立"
+    ],
+    [
+     "眼睛：睛 = ？ + 青",
+     [
+      "A 目",
+      "B 亻",
+      "C ⻊",
+      "D 十"
+     ],
+     "A",
+     "睛 = 目 + 青"
+    ],
+    [
+     "跳舞：跳 = ？ + 兆",
+     [
+      "A 目",
+      "B 亻",
+      "C ⻊",
+      "D 十"
+     ],
+     "C",
+     "跳 = ⻊ + 兆"
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+   "cau": [
+    [
+     "我（___）王，叫王一飞。",
+     "我姓王，叫王一飞。",
+     "Tôi họ Vương, tên là Vương Nhất Phi.",
+     "Chữ cần viết đọc là xìng"
+    ],
+    [
+     "我们班男孩儿比（___）孩儿少。",
+     "我们班男孩儿比女孩儿少。",
+     "Lớp chúng tôi con trai ít hơn con gái.",
+     "Chữ cần viết đọc là nǚ"
+    ],
+    [
+     "这本书（___）意思，我不想看了。",
+     "这本书没意思，我不想看了。",
+     "Cuốn sách này chán quá, tôi không muốn đọc nữa.",
+     "Chữ cần viết đọc là méi"
+    ]
+   ]
+  }
+ ]
+}

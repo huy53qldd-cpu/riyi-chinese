@@ -1,0 +1,213 @@
+{
+ "_ghiChu": "Chép tay từ 新HSK教程2 (外研社 2026), bài 9, trang sách 73–82 (trang PDF 88–97); trang 82–83 có 学习小结 bài 7–9 (không chép). Khởi động 2 (bảng tự điền) không đưa vào. Pinyin thanh GỐC (不会 bú huì → bù; 一下 yíxià → yī). Dịch Việt, đáp án mẫu, đáp án khởi động, văn hoá do Claude làm.",
+ "bai": 9,
+ "ten": ["我去买杯奶茶", "wǒ qù mǎi bēi nǎi chá", "Tôi đi mua cốc trà sữa"],
+ "khoiDong": {
+  "tieuDe": "Chọn ảnh tương ứng với từ",
+  "trang": 88,
+  "anh": ["A", "B", "C", "D"],
+  "khung": {"A": [0.155, 0.537, 0.329, 0.652], "B": [0.345, 0.537, 0.518, 0.652], "C": [0.535, 0.537, 0.708, 0.652], "D": [0.725, 0.537, 0.898, 0.652]},
+  "tu": [["个子", "gè zi", "C"], ["走路", "zǒu lù", "D"], ["咖啡", "kā fēi", "A"], ["门口", "mén kǒu", "B"]]
+ },
+ "hoiThoai": [
+  {
+   "am": "09-1",
+   "boiCanh": ["在商店，王一雪和刘明在看裤子。", "zài shāng diàn Wáng Yī xuě hé Liú Míng zài kàn kù zi", "Ở cửa hàng, Vương Nhất Tuyết và Lưu Minh đang xem quần."],
+   "cauHoi": [
+    ["王一雪为什么想给儿子买裤子？", "Wáng Yī xuě wèi shén me xiǎng gěi ér zi mǎi kù zi", [["儿子的裤子坏了", "ér zi de kù zi huài le"], ["儿子喜欢新裤子", "ér zi xǐ huan xīn kù zi"], ["儿子明天过生日", "ér zi míng tiān guò shēng rì"]], "A"],
+    ["刘明觉得哪条裤子好看？", "Liú Míng jué de nǎ tiáo kù zi hǎo kàn", [["黑色的裤子", "hēi sè de kù zi"], ["白色的裤子", "bái sè de kù zi"], ["上次买的裤子", "shàng cì mǎi de kù zi"]], "C"]
+   ],
+   "cau": [
+    ["王一雪", "儿子的裤子坏了，我们给他买条新的吧。", "ér zi de kù zi huài le wǒ men gěi tā mǎi tiáo xīn de ba", "Quần của con trai hỏng rồi, mình mua cho con cái mới đi."],
+    ["刘明", "好啊。", "hǎo a", "Được."],
+    ["王一雪", "你看这条黑色的怎么样？", "nǐ kàn zhè tiáo hēi sè de zěn me yàng", "Anh xem cái đen này thế nào?"],
+    ["刘明", "没有你上次买的那条好看。", "méi yǒu nǐ shàng cì mǎi de nà tiáo hǎo kàn", "Không đẹp bằng cái em mua lần trước."],
+    ["王一雪", "旁边那个男孩儿就穿了这样的裤子，我觉得很好看啊！", "páng biān nà ge nán háir _ jiù chuān le zhè yàng de kù zi wǒ jué de hěn hǎo kàn a", "Cậu bé bên cạnh kia mặc đúng loại quần này, em thấy đẹp lắm mà!"],
+    ["刘明", "儿子的个子没有他那么高，穿上就不会太好看。", "ér zi de gè zi méi yǒu tā nà me gāo chuān shang jiù bù huì tài hǎo kàn", "Con mình không cao bằng cậu ấy, mặc vào chắc sẽ không đẹp lắm. (会 ở đây chỉ khả năng)"],
+    ["王一雪", "好吧，我们再去那边看看。", "hǎo ba wǒ men zài qù nà biān kàn kan", "Thôi được, mình sang bên kia xem tiếp."]
+   ],
+   "tuMoi": [
+    ["坏", "huài", "tính từ", "hỏng, xấu"],
+    ["旁边", "páng biān", "danh từ", "bên cạnh"],
+    ["男孩儿", "nán háir _", "danh từ", "cậu bé, bé trai"],
+    ["这样", "zhè yàng", "đại từ", "như thế này"],
+    ["个子", "gè zi", "danh từ", "vóc dáng, chiều cao"],
+    ["那么", "nà me", "đại từ", "như thế kia, đến thế"],
+    ["高", "gāo", "tính từ", "cao"]
+   ]
+  },
+  {
+   "am": "09-3",
+   "boiCanh": ["在商店门口，王一雪和刘明往外走。", "zài shāng diàn mén kǒu Wáng Yī xuě hé Liú Míng wǎng wài zǒu", "Ở cửa hàng, Vương Nhất Tuyết và Lưu Minh đang đi ra ngoài."],
+   "cauHoi": [
+    ["王一雪想喝什么？", "Wáng Yī xuě xiǎng hē shén me", [["牛奶", "niú nǎi"], ["奶茶", "nǎi chá"], ["咖啡", "kā fēi"]], "B"],
+    ["刘明现在想去哪儿？", "Liú Míng xiàn zài xiǎng qù nǎr _", [["家里", "jiā li"], ["奶茶店", "nǎi chá diàn"], ["咖啡店", "kā fēi diàn"]], "C"]
+   ],
+   "cau": [
+    ["王一雪", "门口有家奶茶店。你想喝杯奶茶吗？", "mén kǒu yǒu jiā nǎi chá diàn nǐ xiǎng hē bēi nǎi chá ma", "Ở cửa có quán trà sữa. Anh có muốn uống cốc trà sữa không?"],
+    ["刘明", "我想喝咖啡，还是去咖啡店吧。", "wǒ xiǎng hē kā fēi hái shi qù kā fēi diàn ba", "Anh muốn uống cà phê, mình đi quán cà phê đi."],
+    ["王一雪", "咖啡店离这儿有点儿远。", "kā fēi diàn lí zhèr _ yǒu diǎnr _ yuǎn", "Quán cà phê cách đây hơi xa."],
+    ["刘明", "没关系，那家店的咖啡很好喝。", "méi guān xi nà jiā diàn de kā fēi hěn hǎo hē", "Không sao, cà phê quán đó ngon lắm."],
+    ["王一雪", "那你等一下，我去买杯奶茶。", "nà nǐ děng yī xià wǒ qù mǎi bēi nǎi chá", "Vậy anh đợi chút, em đi mua cốc trà sữa."],
+    ["刘明", "你不想喝咖啡吗？", "nǐ bù xiǎng hē kā fēi ma", "Em không muốn uống cà phê à?"],
+    ["王一雪", "喝了咖啡，晚上就别想睡觉了。", "hē le kā fēi wǎn shang jiù bié xiǎng shuì jiào le", "Uống cà phê vào thì tối đừng mong ngủ được."]
+   ],
+   "tuMoi": [
+    ["门口", "mén kǒu", "danh từ", "cửa, cổng"],
+    ["咖啡", "kā fēi", "danh từ", "cà phê"],
+    ["离", "lí", "động từ", "cách (xa, gần)"]
+   ]
+  },
+  {
+   "am": "09-5",
+   "boiCanh": ["在咖啡店门口，王一雪和刘明在聊天儿。", "zài kā fēi diàn mén kǒu Wáng Yī xuě hé Liú Míng zài liáo tiānr _", "Ở cửa quán cà phê, Vương Nhất Tuyết và Lưu Minh đang trò chuyện."],
+   "cauHoi": [
+    ["刘明想怎么回家？", "Liú Míng xiǎng zěn me huí jiā", [["打车", "dǎ chē"], ["走路", "zǒu lù"], ["跑步", "pǎo bù"]], "A"],
+    ["走路回家要多长时间？", "zǒu lù huí jiā yào duō cháng shí jiān", [["半个多小时", "bàn ge duō xiǎo shí"], ["一个多小时", "yī ge duō xiǎo shí"], ["一个半小时", "yī ge bàn xiǎo shí"]], "A"]
+   ],
+   "cau": [
+    ["刘明", "我们打车回去吧。", "wǒ men dǎ chē huí qù ba", "Mình đi taxi về đi."],
+    ["王一雪", "这里离家很近，还是走路吧。", "zhè lǐ lí jiā hěn jìn hái shi zǒu lù ba", "Chỗ này gần nhà lắm, đi bộ thôi."],
+    ["刘明", "要走多长时间？", "yào zǒu duō cháng shí jiān", "Phải đi bao lâu?"],
+    ["王一雪", "走半个多小时就到了。", "zǒu bàn ge duō xiǎo shí jiù dào le", "Đi hơn nửa tiếng là tới."],
+    ["刘明", "好的。每天上下班都坐车，今天运动运动吧。", "hǎo de měi tiān shàng xià bān dōu zuò chē jīn tiān yùn dòng yùn dòng ba", "Được. Ngày nào đi làm cũng ngồi xe, hôm nay vận động một chút vậy."]
+   ],
+   "tuMoi": [
+    ["近", "jìn", "tính từ", "gần"],
+    ["走路", "zǒu lù", "động từ", "đi bộ"]
+   ]
+  },
+  {
+   "am": "09-7",
+   "doanVan": true,
+   "dauDoan": [0],
+   "boiCanh": ["在房间，王一雪在写日记。", "zài fáng jiān Wáng Yī xuě zài xiě rì jì", "Trong phòng, Vương Nhất Tuyết đang viết nhật ký."],
+   "cauHoi": [
+    ["王一雪和刘明给儿子买了几件衣服。", "Wáng Yī xuě hé Liú Míng gěi ér zi mǎi le jǐ jiàn yī fu", [["对", "duì"], ["错", "cuò"]], "B"],
+    ["因为想运动，所以王一雪和刘明是走回家的。", "yīn wèi xiǎng yùn dòng suǒ yǐ Wáng Yī xuě hé Liú Míng shì zǒu huí jiā de", [["对", "duì"], ["错", "cuò"]], "A"],
+    ["王一雪和刘明没有买到什么？", "Wáng Yī xuě hé Liú Míng méi yǒu mǎi dào shén me", [["衣服", "yī fu"], ["水果", "shuǐ guǒ"], ["咖啡", "kā fēi"]], "A"],
+    ["王一雪和刘明去哪儿坐了坐？", "Wáng Yī xuě hé Liú Míng qù nǎr _ zuò le zuò", [["商店", "shāng diàn"], ["商场", "shāng chǎng"], ["咖啡店", "kā fēi diàn"]], "C"]
+   ],
+   "cau": [
+    ["", "这周刘明休息，我下班后跟他去了一家商店。", "zhè zhōu Liú Míng xiū xi wǒ xià bān hòu gēn tā qù le yī jiā shāng diàn", "Tuần này Lưu Minh được nghỉ, tan làm tôi cùng anh ấy đi một cửa hàng."],
+    ["", "商店里边的衣服没有大商场里的好看。", "shāng diàn lǐ bian de yī fu méi yǒu dà shāng chǎng li de hǎo kàn", "Quần áo trong cửa hàng không đẹp bằng ở trung tâm thương mại lớn."],
+    ["", "我们没有买到喜欢的衣服，从商店出来就到咖啡店坐了坐。", "wǒ men méi yǒu mǎi dào xǐ huan de yī fu cóng shāng diàn chū lái jiù dào kā fēi diàn zuò le zuò", "Chúng tôi không mua được bộ nào ưng ý, ra khỏi cửa hàng thì vào quán cà phê ngồi một lát. (买到: động từ + 到 = làm được, đạt mục đích)"],
+    ["", "因为想运动运动，所以喝完东西，我们就走回家了。", "yīn wèi xiǎng yùn dòng yùn dòng suǒ yǐ hē wán dōng xi wǒ men jiù zǒu huí jiā le", "Vì muốn vận động một chút, nên uống xong chúng tôi đi bộ về nhà."]
+   ],
+   "tuMoi": [
+    ["周", "zhōu", "danh từ", "tuần"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["比较句（3）", "Câu so sánh (3): A 没有 B …: A không … bằng B"],
+   "mau": "A + 没有 + B + (这么 / 那么) + tính từ; câu hỏi: A + 有 + B + (这么 / 那么) + tính từ + 吗？",
+   "giaiThich": "没有 trong câu so sánh nghĩa là \"không bằng, không được như\". Trước tính từ có thể thêm 这么 hoặc 那么 để nhấn mạnh B ở mức cao hơn. Dạng khẳng định 有 thường dùng trong câu hỏi so sánh.",
+   "viDu": [
+    ["儿子的个子没有他那么高。", "ér zi de gè zi méi yǒu tā nà me gāo", "Con trai không cao bằng cậu ấy."],
+    ["昨天没有今天这么冷。", "zuó tiān méi yǒu jīn tiān zhè me lěng", "Hôm qua không lạnh bằng hôm nay."],
+    ["这块手表没有那块好看。", "zhè kuài shǒu biǎo méi yǒu nà kuài hǎo kàn", "Chiếc đồng hồ này không đẹp bằng chiếc kia."],
+    ["妹妹有姐姐高吗？", "mèi mei yǒu jiě jie gāo ma", "Em gái có cao bằng chị không?"]
+   ],
+   "luyen": [
+    ["A：我女儿今年六岁多了，你儿子几岁了？B：四岁多，没有___。", "wǒ nǚ ér jīn nián liù suì duō le nǐ ér zi jǐ suì le sì suì duō méi yǒu _", "So tuổi", "A：我女儿今年六岁多了，你儿子几岁了？B：四岁多，没有你女儿大。", "wǒ nǚ ér jīn nián liù suì duō le nǐ ér zi jǐ suì le sì suì duō méi yǒu nǐ nǚ ér dà", "A: Con gái tôi năm nay hơn sáu tuổi rồi, con trai bạn mấy tuổi? B: Hơn bốn tuổi, không lớn bằng con gái bạn."],
+    ["A：这件黑色的衣服好看吗？B：好看，但___，还是买那件白色的吧。", "zhè jiàn hēi sè de yī fu hǎo kàn ma hǎo kàn dàn _ hái shi mǎi nà jiàn bái sè de ba", "So hai cái áo", "A：这件黑色的衣服好看吗？B：好看，但没有那件白色的好看，还是买那件白色的吧。", "zhè jiàn hēi sè de yī fu hǎo kàn ma hǎo kàn dàn méi yǒu nà jiàn bái sè de hǎo kàn hái shi mǎi nà jiàn bái sè de ba", "A: Cái áo đen này có đẹp không? B: Đẹp, nhưng không đẹp bằng cái trắng kia, hay là mua cái trắng đi."],
+    ["A：今天___昨天那么___吗？B：没有，我觉得昨天更热。", "jīn tiān _ zuó tiān nà me _ ma méi yǒu wǒ jué de zuó tiān gèng rè", "Hỏi bằng 有", "A：今天有昨天那么热吗？B：没有，我觉得昨天更热。", "jīn tiān yǒu zuó tiān nà me rè ma méi yǒu wǒ jué de zuó tiān gèng rè", "A: Hôm nay có nóng bằng hôm qua không? B: Không, tôi thấy hôm qua nóng hơn."]
+   ]
+  },
+  {
+   "ten": ["动词“离”", "Động từ 离: cách"],
+   "mau": "A + 离 + B + 远 / 近 / còn bao lâu",
+   "giaiThich": "离 nói khoảng cách giữa hai nơi, hoặc khoảng thời gian từ bây giờ đến một thời điểm. Tiếng Việt: \"A cách B …\".",
+   "viDu": [
+    ["咖啡店离这儿有点儿远。", "kā fēi diàn lí zhèr _ yǒu diǎnr _ yuǎn", "Quán cà phê cách đây hơi xa."],
+    ["学校离医院不远。", "xué xiào lí yī yuàn bù yuǎn", "Trường học cách bệnh viện không xa."],
+    ["现在离我的生日还有三天。", "xiàn zài lí wǒ de shēng rì hái yǒu sān tiān", "Từ giờ đến sinh nhật tôi còn ba ngày."]
+   ],
+   "luyen": [
+    ["A：你每天都开车去上班吗？B：是啊，公司___。", "nǐ měi tiān dōu kāi chē qù shàng bān ma shì a gōng sī _", "Công ty xa nhà", "A：你每天都开车去上班吗？B：是啊，公司离我家很远。", "nǐ měi tiān dōu kāi chē qù shàng bān ma shì a gōng sī lí wǒ jiā hěn yuǎn", "A: Ngày nào bạn cũng lái xe đi làm à? B: Đúng vậy, công ty cách nhà tôi rất xa."],
+    ["A：我们酒店___。B：太好了，我很想去商场看看。", "wǒ men jiǔ diàn _ tài hǎo le wǒ hěn xiǎng qù shāng chǎng kàn kan", "Khách sạn gần trung tâm thương mại", "A：我们酒店离商场很近。B：太好了，我很想去商场看看。", "wǒ men jiǔ diàn lí shāng chǎng hěn jìn tài hǎo le wǒ hěn xiǎng qù shāng chǎng kàn kan", "A: Khách sạn của chúng ta gần trung tâm thương mại. B: Tốt quá, tôi rất muốn đi xem."],
+    ["A：现在___还有一个小时。B：那想想下班后我们去哪儿吃饭吧。", "xiàn zài _ hái yǒu yī ge xiǎo shí nà xiǎng xiang xià bān hòu wǒ men qù nǎr _ chī fàn ba", "Còn bao lâu đến giờ tan làm", "A：现在离下班还有一个小时。B：那想想下班后我们去哪儿吃饭吧。", "xiàn zài lí xià bān hái yǒu yī ge xiǎo shí nà xiǎng xiang xià bān hòu wǒ men qù nǎr _ chī fàn ba", "A: Còn một tiếng nữa là tan làm. B: Vậy nghĩ xem tan làm mình đi đâu ăn đi."]
+   ]
+  },
+  {
+   "ten": ["时量补语（1）", "Bổ ngữ thời lượng (1): làm việc gì trong bao lâu"],
+   "mau": "Động từ + khoảng thời gian (走半个多小时); có tân ngữ: V + thời gian + (的) + vật, hoặc V + người + thời gian, hoặc lặp động từ",
+   "giaiThich": "Từ chỉ khoảng thời gian đặt sau động từ để nói hành động kéo dài bao lâu. Tân ngữ là đồ vật thường đứng sau thời lượng (看了一个晚上电视); tân ngữ là người hoặc đại từ thường đứng trước (等了她一个小时). Cũng có thể lặp động từ (学中文学了两年); từ li hợp phải lặp phần động từ (游泳游了一个下午). Nếu sau động từ có 了 và cuối câu thêm 了 thì hành động vẫn đang tiếp diễn.",
+   "viDu": [
+    ["走半个多小时就到了。", "zǒu bàn ge duō xiǎo shí jiù dào le", "Đi hơn nửa tiếng là tới."],
+    ["我看了一个晚上电视。", "wǒ kàn le yī ge wǎn shang diàn shì", "Tôi xem tivi cả một buổi tối."],
+    ["李文等了她一个小时。", "Lǐ Wén děng le tā yī ge xiǎo shí", "Lý Văn đợi cô ấy một tiếng."],
+    ["他们学中文学了两年。", "tā men xué Zhōng wén xué le liǎng nián", "Họ học tiếng Trung hai năm."],
+    ["安妮游泳游了一个下午。", "Ān nī yóu yǒng yóu le yī ge xià wǔ", "Annie bơi cả buổi chiều."],
+    ["陈天中跑步跑了两个小时了。", "Chén Tiān zhōng pǎo bù pǎo le liǎng ge xiǎo shí le", "Trần Thiên Trung chạy bộ được hai tiếng rồi (vẫn đang chạy)."]
+   ],
+   "luyen": [
+    ["A：儿子今天出去打了___。B：这是他的爱好，一有时间就去打球。", "ér zi jīn tiān chū qù dǎ le _ zhè shì tā de ài hào yī yǒu shí jiān jiù qù dǎ qiú", "Dùng 一下午", "A：儿子今天出去打了一下午篮球。B：这是他的爱好，一有时间就去打球。", "ér zi jīn tiān chū qù dǎ le yī xià wǔ lán qiú zhè shì tā de ài hào yī yǒu shí jiān jiù qù dǎ qiú", "A: Hôm nay con trai đi chơi bóng rổ cả buổi chiều. B: Đó là sở thích của nó, có thời gian là đi chơi bóng."],
+    ["A：你___，我去给你拿杯水来。B：你别忙了，我说完话就回去了。", "nǐ _ wǒ qù gěi nǐ ná bēi shuǐ lái nǐ bié máng le wǒ shuō wán huà jiù huí qù le", "Dùng 一会儿", "A：你坐一会儿，我去给你拿杯水来。B：你别忙了，我说完话就回去了。", "nǐ zuò yī huìr _ wǒ qù gěi nǐ ná bēi shuǐ lái nǐ bié máng le wǒ shuō wán huà jiù huí qù le", "A: Bạn ngồi một lát, để tôi đi lấy cốc nước. B: Bạn đừng bận tâm, nói xong tôi về ngay."],
+    ["A：你的小猫找到了吗？B：没有，我都找___。", "nǐ de xiǎo māo zhǎo dào le ma méi yǒu wǒ dōu zhǎo _", "Dùng 一天", "A：你的小猫找到了吗？B：没有，我都找了一天了。", "nǐ de xiǎo māo zhǎo dào le ma méi yǒu wǒ dōu zhǎo le yī tiān le", "A: Bạn tìm thấy con mèo chưa? B: Chưa, tôi tìm cả ngày rồi."]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [["旁边", "páng biān"], ["走路", "zǒu lù"], ["那么", "nà me"], ["个子", "gè zi"], ["这样", "zhè yàng"]],
+     "cau": [
+      ["你女儿十多岁，___这么高啊！", "nǐ nǚ ér shí duō suì _ zhè me gāo a", "个子", "Con gái bạn hơn mười tuổi mà đã cao thế này!"],
+      ["咖啡店不远，我们是___过去的。", "kā fēi diàn bù yuǎn wǒ men shì _ guò qù de", "走路", "Quán cà phê không xa, chúng tôi đi bộ qua."],
+      ["我们住的酒店___有个公交站，那儿有到火车站的公交车。", "wǒ men zhù de jiǔ diàn _ yǒu ge gōng jiāo zhàn nàr _ yǒu dào huǒ chē zhàn de gōng jiāo chē", "旁边", "Bên cạnh khách sạn chúng tôi ở có một trạm xe buýt, ở đó có xe buýt đi ga tàu."],
+      ["A：我也喜欢___的茶杯，你是在哪儿买的？B：我是在公司门口那家商店买的。", "wǒ yě xǐ huan _ de chá bēi nǐ shì zài nǎr _ mǎi de wǒ shì zài gōng sī mén kǒu nà jiā shāng diàn mǎi de", "这样", "A: Tôi cũng thích loại cốc trà như thế này, bạn mua ở đâu vậy? B: Tôi mua ở cửa hàng trước cổng công ty."],
+      ["A：虽然今天的工作也不少，但是我觉得没有昨天___累。B：那我们出去走一走吧。", "suī rán jīn tiān de gōng zuò yě bù shǎo dàn shì wǒ jué de méi yǒu zuó tiān _ lèi nà wǒ men chū qù zǒu yi zǒu ba", "那么", "A: Tuy hôm nay việc cũng không ít, nhưng tôi thấy không mệt bằng hôm qua. B: Vậy chúng ta ra ngoài đi dạo một chút đi."]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    ["刘明觉得儿子穿这条裤子好看吗？为什么？", "Liú Míng jué de ér zi chuān zhè tiáo kù zi hǎo kàn ma wèi shén me", "不好看，因为儿子的个子没有旁边那个男孩儿那么高。", "bù hǎo kàn yīn wèi ér zi de gè zi méi yǒu páng biān nà ge nán háir _ nà me gāo", "Không đẹp, vì con trai không cao bằng cậu bé bên cạnh."],
+    ["王一雪和刘明给儿子买裤子了吗？", "Wáng Yī xuě hé Liú Míng gěi ér zi mǎi kù zi le ma", "还没有，他们要再去那边看看。", "hái méi yǒu tā men yào zài qù nà biān kàn kan", "Chưa, họ định sang bên kia xem tiếp."],
+    ["咖啡店离这儿远不远？", "kā fēi diàn lí zhèr _ yuǎn bu yuǎn", "咖啡店离这儿有点儿远。", "kā fēi diàn lí zhèr _ yǒu diǎnr _ yuǎn", "Quán cà phê cách đây hơi xa."],
+    ["王一雪为什么不想喝咖啡？", "Wáng Yī xuě wèi shén me bù xiǎng hē kā fēi", "因为喝了咖啡，晚上就别想睡觉了。", "yīn wèi hē le kā fēi wǎn shang jiù bié xiǎng shuì jiào le", "Vì uống cà phê vào thì tối không ngủ được."],
+    ["王一雪为什么想走路回家？", "Wáng Yī xuě wèi shén me xiǎng zǒu lù huí jiā", "因为那里离家很近。", "yīn wèi nà lǐ lí jiā hěn jìn", "Vì chỗ đó gần nhà."],
+    ["刘明每天怎么上下班？", "Liú Míng měi tiān zěn me shàng xià bān", "他每天坐车上下班。", "tā měi tiān zuò chē shàng xià bān", "Ngày nào anh ấy cũng ngồi xe đi làm."]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ và ngữ pháp mới của bài để tả tranh",
+   "cau": [
+    ["我的桌子___教室门口很近。", "wǒ de zhuō zi _ jiào shì mén kǒu hěn jìn", "我的桌子离教室门口很近。", "wǒ de zhuō zi lí jiào shì mén kǒu hěn jìn", "Bàn của tôi gần cửa lớp.", "ta-tranh-1"],
+    ["你看，超市___这儿___。", "nǐ kàn chāo shì _ zhèr _ _", "你看，超市离这儿不远。", "nǐ kàn chāo shì lí zhèr _ bù yuǎn", "Bạn xem, siêu thị cách đây không xa.", "ta-tranh-2"],
+    ["她觉得那件衣服___这件衣服好看。", "tā jué de nà jiàn yī fu _ zhè jiàn yī fu hǎo kàn", "她觉得那件衣服没有这件衣服好看。", "tā jué de nà jiàn yī fu méi yǒu zhè jiàn yī fu hǎo kàn", "Cô ấy thấy cái áo kia không đẹp bằng cái này.", "ta-tranh-3"],
+    ["左边的孩子___右边的孩子___。", "zuǒ bian de hái zi _ yòu bian de hái zi _", "左边的孩子没有右边的孩子高。", "zuǒ bian de hái zi méi yǒu yòu bian de hái zi gāo", "Đứa bé bên trái không cao bằng đứa bé bên phải.", "ta-tranh-4"]
+   ]
+  }
+ ],
+ "anhCat": {
+  "ta-tranh-1": [96, 0.189, 0.448, 0.514, 0.595],
+  "ta-tranh-2": [96, 0.553, 0.448, 0.879, 0.595],
+  "ta-tranh-3": [96, 0.189, 0.655, 0.514, 0.803],
+  "ta-tranh-4": [96, 0.553, 0.655, 0.879, 0.803]
+ },
+ "vanDung": {
+  "tieuDe": "Bàn cách đi du lịch",
+  "viDu": [
+   ["A", "你想怎么去上海？", "nǐ xiǎng zěn me qù Shàng hǎi", "Bạn muốn đi Thượng Hải bằng gì?"],
+   ["B", "我们都会开车，开车去吧。", "wǒ men dōu huì kāi chē kāi chē qù ba", "Chúng ta đều biết lái xe, lái xe đi đi."],
+   ["A", "开车没有坐火车快。", "kāi chē méi yǒu zuò huǒ chē kuài", "Lái xe không nhanh bằng đi tàu hoả."],
+   ["B", "但是开车比坐火车便宜。", "dàn shì kāi chē bǐ zuò huǒ chē pián yi", "Nhưng lái xe rẻ hơn đi tàu hoả."]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": ["新中式茶饮", "Đồ uống trà kiểu Trung Quốc mới"],
+  "noiDung": "Mấy năm gần đây, các quán đồ uống trà kiểu mới (新中式茶饮) rất được giới trẻ Trung Quốc yêu thích. Họ lấy trà truyền thống của Trung Quốc pha cùng sữa, trái cây, thạch… thành nhiều món mới như trà sữa, trà trái cây. Mua một cốc trà sữa ở quán gần nhà là thói quen của nhiều người.",
+  "cau": [["奶茶店", "nǎi chá diàn"], ["新中式茶饮", "xīn Zhōng shì chá yǐn"]]
+ }
+}

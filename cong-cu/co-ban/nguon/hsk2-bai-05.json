@@ -1,0 +1,223 @@
+{
+ "_ghiChu": "Chép tay từ 新HSK教程2 (外研社 2026), bài 5, trang sách 37–45 (trang PDF 52–60). Khởi động 2 (6 ảnh hướng đi 过来/过去/进来/进去/下来/下去) không đưa vào vì đáp án theo ảnh không chắc chắn. Pinyin thanh GỐC (一会儿 yíhuìr → yī huìr). Dịch Việt, đáp án mẫu, đáp án khởi động, văn hoá do Claude làm.",
+ "bai": 5,
+ "ten": ["第一次去中国朋友家", "dì yī cì qù Zhōng guó péng you jiā", "Lần đầu đến nhà bạn Trung Quốc"],
+ "khoiDong": {
+  "tieuDe": "Chọn ảnh tương ứng với từ",
+  "trang": 52,
+  "anh": ["A", "B", "C", "D"],
+  "khung": {"A": [0.152, 0.519, 0.325, 0.615], "B": [0.341, 0.519, 0.515, 0.615], "C": [0.531, 0.519, 0.705, 0.615], "D": [0.721, 0.519, 0.896, 0.615]},
+  "tu": [["爷爷", "yé ye", "D"], ["奶奶", "nǎi nai", "B"], ["礼物", "lǐ wù", "A"], ["酒店", "jiǔ diàn", "C"]]
+ },
+ "hoiThoai": [
+  {
+   "am": "05-1",
+   "boiCanh": ["在宾馆楼下，安妮给白家月打电话。", "zài bīn guǎn lóu xià Ān nī gěi Bái Jiā yuè dǎ diàn huà", "Ở dưới tầng khách sạn, Annie gọi điện cho Gia Nguyệt."],
+   "cauHoi": [
+    ["白家月要去哪儿？", "Bái Jiā yuè yào qù nǎr _", [["安妮家", "Ān nī jiā"], ["男朋友家", "nán péng you jiā"], ["中国朋友家", "Zhōng guó péng you jiā"]], "C"],
+    ["王一雪让她们什么时候到？", "Wáng Yī xuě ràng tā men shén me shí hou dào", [["1点前", "yī diǎn qián"], ["10点前", "shí diǎn qián"], ["11点前", "shíyī diǎn qián"]], "C"]
+   ],
+   "cau": [
+    ["安妮", "家月，快下来吧，第一次去中国朋友家，别晚了。", "Jiā yuè kuài xià lái ba dì yī cì qù Zhōng guó péng you jiā bié wǎn le", "Gia Nguyệt, xuống nhanh đi, lần đầu đến nhà bạn Trung Quốc, đừng đến muộn."],
+    ["白家月", "还有时间，你上来吧。", "hái yǒu shí jiān nǐ shàng lái ba", "Vẫn còn thời gian mà, cậu lên đây đi."],
+    ["安妮", "我不上去了，就在下面等你。", "wǒ bù shàng qù le jiù zài xià miàn děng nǐ", "Mình không lên đâu, mình đợi cậu ở dưới này."],
+    ["白家月", "那我一会儿就下去。", "nà wǒ yī huìr _ jiù xià qù", "Vậy lát nữa mình xuống ngay."],
+    ["安妮", "你快点儿吧。", "nǐ kuài diǎnr _ ba", "Cậu nhanh lên nhé."],
+    ["白家月", "没事，一雪姐说11点前到就可以。", "méi shì Yī xuě jiě shuō shíyī diǎn qián dào jiù kě yǐ", "Không sao, chị Nhất Tuyết nói trước 11 giờ đến là được."]
+   ],
+   "tuMoi": [
+    ["快", "kuài", "phó từ / tính từ", "nhanh lên; nhanh"],
+    ["下来", "xià lái", "động từ", "đi xuống (về phía người nói)"],
+    ["上来", "shàng lái", "động từ", "đi lên (về phía người nói)"],
+    ["上去", "shàng qù", "động từ", "đi lên (rời chỗ người nói)"],
+    ["下面", "xià miàn", "danh từ", "phía dưới, ở dưới (面 là hậu tố chỉ phương hướng)"],
+    ["等", "děng", "động từ", "đợi, chờ"],
+    ["一会儿", "yī huìr _", "số lượng từ", "một lát, lát nữa"],
+    ["下去", "xià qù", "động từ", "đi xuống (rời chỗ người nói)"]
+   ]
+  },
+  {
+   "am": "05-3",
+   "boiCanh": ["在王一雪家，白家月和安妮来做客。", "zài Wáng Yī xuě jiā Bái Jiā yuè hé Ān nī lái zuò kè", "Gia Nguyệt và Annie đến nhà Vương Nhất Tuyết chơi."],
+   "cauHoi": [
+    ["王一雪给白家月和安妮介绍谁了？", "Wáng Yī xuě gěi Bái Jiā yuè hé Ān nī jiè shào shéi le", [["她的孩子们", "tā de hái zi men"], ["孩子们的爸爸", "hái zi men de bà ba"], ["孩子们的爷爷和奶奶", "hái zi men de yé ye hé nǎi nai"]], "C"],
+    ["王一雪觉得白家月和安妮怎么样？", "Wáng Yī xuě jué de Bái Jiā yuè hé Ān nī zěn me yàng", [["很漂亮", "hěn piào liang"], ["很客气", "hěn kè qi"], ["很不好意思", "hěn bù hǎo yì si"]], "B"]
+   ],
+   "cau": [
+    ["王一雪", "家月、安妮，快进来！我给你们介绍一下，这是孩子们的爷爷、奶奶。", "Jiā yuè Ān nī kuài jìn lái wǒ gěi nǐ men jiè shào yī xià zhè shì hái zi men de yé ye nǎi nai", "Gia Nguyệt, Annie, vào đi! Chị giới thiệu một chút, đây là ông bà nội của bọn trẻ."],
+    ["白家月", "你们好！", "nǐ men hǎo", "Cháu chào ông bà ạ! (Gia Nguyệt và Annie cùng nói)"],
+    ["王一雪", "爸，妈，这是白家月，这是安妮。她们都是一飞的学生。", "bà mā zhè shì Bái Jiā yuè zhè shì Ān nī tā men dōu shì Yī fēi de xué sheng", "Bố, mẹ, đây là Bạch Gia Nguyệt, đây là Annie. Hai em đều là học trò của Nhất Phi."],
+    ["刘爷爷", "家月、安妮，你们好！", "Jiā yuè Ān nī nǐ men hǎo", "Chào Gia Nguyệt, chào Annie!"],
+    ["白家月", "这是送你们的礼物。", "zhè shì sòng nǐ men de lǐ wù", "Đây là quà tặng ông bà ạ."],
+    ["刘爷爷", "你们太客气了，还拿这么多礼物来！", "nǐ men tài kè qi le hái ná zhè me duō lǐ wù lái", "Các cháu khách sáo quá, còn mang nhiều quà thế này!"],
+    ["白家月", "一雪姐，这是给孩子们准备的礼物。", "Yī xuě jiě zhè shì gěi hái zi men zhǔn bèi de lǐ wù", "Chị Nhất Tuyết, đây là quà bọn em chuẩn bị cho các cháu."],
+    ["王一雪", "谢谢！你们别客气，快坐吧！", "xiè xie nǐ men bié kè qi kuài zuò ba", "Cảm ơn nhé! Các em đừng khách sáo, ngồi đi!"]
+   ],
+   "tuMoi": [
+    ["进来", "jìn lái", "động từ", "đi vào (về phía người nói)"],
+    ["爷爷", "yé ye", "danh từ", "ông nội"],
+    ["奶奶", "nǎi nai", "danh từ", "bà nội"],
+    ["礼物", "lǐ wù", "danh từ", "quà, quà tặng"],
+    ["准备", "zhǔn bèi", "động từ", "chuẩn bị"]
+   ],
+   "tenRieng": [
+    ["刘爷爷", "Liú yé ye", "ông Lưu (bố của Lưu Minh)"]
+   ]
+  },
+  {
+   "am": "05-5",
+   "boiCanh": ["在王一雪家，白家月和安妮在吃饭。", "zài Wáng Yī xuě jiā Bái Jiā yuè hé Ān nī zài chī fàn", "Ở nhà Vương Nhất Tuyết, Gia Nguyệt và Annie đang ăn cơm."],
+   "cauHoi": [
+    ["今天的菜是谁做的？", "jīn tiān de cài shì shéi zuò de", [["爷爷", "yé ye"], ["奶奶", "nǎi nai"], ["王一雪", "Wáng Yī xuě"]], "C"],
+    ["爷爷买什么了？", "yé ye mǎi shén me le", [["奶茶", "nǎi chá"], ["绿茶", "lǜ chá"], ["牛奶", "niú nǎi"]], "A"]
+   ],
+   "cau": [
+    ["王一雪", "都12点了，我们吃饭吧。", "dōu shíèr diǎn le wǒ men chī fàn ba", "12 giờ rồi, chúng ta ăn cơm thôi."],
+    ["白家月", "这么多好吃的，您太客气了！", "zhè me duō hǎo chī de nín tài kè qi le", "Nhiều món ngon thế này, chị khách sáo quá!"],
+    ["王一雪", "都是我自己做的，你们多吃点儿。", "dōu shì wǒ zì jǐ zuò de nǐ men duō chī diǎnr _", "Đều do chị tự nấu, các em ăn nhiều vào nhé."],
+    ["白家月", "奶茶也很好喝，是您自己做的吗？", "nǎi chá yě hěn hǎo hē shì nín zì jǐ zuò de ma", "Trà sữa cũng ngon lắm, chị tự làm ạ?"],
+    ["王一雪", "不是，奶茶是爷爷买的。", "bù shì nǎi chá shì yé ye mǎi de", "Không, trà sữa là ông mua."],
+    ["白家月", "在哪儿买的？我还没喝过这么好喝的奶茶。", "zài nǎr _ mǎi de wǒ hái méi hē guo zhè me hǎo hē de nǎi chá", "Mua ở đâu ạ? Em chưa từng uống trà sữa nào ngon thế này."],
+    ["王一雪", "就在前边的商场，吃完饭你们可以跟我去看看。", "jiù zài qián bian de shāng chǎng chī wán fàn nǐ men kě yǐ gēn wǒ qù kàn kan", "Ở ngay trung tâm thương mại phía trước, ăn xong các em có thể đi xem cùng chị."]
+   ],
+   "tuMoi": [
+    ["奶茶", "nǎi chá", "danh từ", "trà sữa"],
+    ["跟", "gēn", "giới từ / liên từ", "với, cùng; và"]
+   ]
+  },
+  {
+   "am": "05-7",
+   "doanVan": true,
+   "dauDoan": [0],
+   "boiCanh": ["在宾馆，白家月给李文发信息。", "zài bīn guǎn Bái Jiā yuè gěi Lǐ Wén fā xìn xī", "Ở khách sạn, Gia Nguyệt nhắn tin cho Lý Văn."],
+   "cauHoi": [
+    ["回国前，白家月请王一雪到饭店吃饭。", "huí guó qián Bái Jiā yuè qǐng Wáng Yī xuě dào fàn diàn chī fàn", [["对", "duì"], ["错", "cuò"]], "B"],
+    ["因为白家月喜欢喝奶茶，所以爷爷准备了奶茶。", "yīn wèi Bái Jiā yuè xǐ huan hē nǎi chá suǒ yǐ yé ye zhǔn bèi le nǎi chá", [["对", "duì"], ["错", "cuò"]], "B"],
+    ["白家月和安妮是什么时候去的王一雪家？", "Bái Jiā yuè hé Ān nī shì shén me shí hou qù de Wáng Yī xuě jiā", [["回国前一天", "huí guó qián yī tiān"], ["买好礼物那天", "mǎi hǎo lǐ wù nà tiān"], ["到北京第一天", "dào Běi jīng dì yī tiān"]], "A"],
+    ["白家月和安妮为什么是走回酒店的？", "Bái Jiā yuè hé Ān nī wèi shén me shì zǒu huí jiǔ diàn de", [["没有公交车", "méi yǒu gōng jiāo chē"], ["要去买杯奶茶", "yào qù mǎi bēi nǎi chá"], ["吃了太多东西", "chī le tài duō dōng xi"]], "C"]
+   ],
+   "cau": [
+    ["", "回国前一天，我们去一雪姐家了。", "huí guó qián yī tiān wǒ men qù Yī xuě jiě jiā le", "Một ngày trước khi về nước, bọn mình đến nhà chị Nhất Tuyết."],
+    ["", "到她家的时候，饭菜都做好了。", "dào tā jiā de shí hou fàn cài dōu zuò hǎo le", "Lúc đến nhà chị ấy, cơm nước đã nấu xong cả rồi."],
+    ["", "刘爷爷还准备了奶茶。", "Liú yé ye hái zhǔn bèi le nǎi chá", "Ông Lưu còn chuẩn bị trà sữa."],
+    ["", "因为吃了太多东西，我们吃完饭是走回酒店的。", "yīn wèi chī le tài duō dōng xi wǒ men chī wán fàn shì zǒu huí jiǔ diàn de", "Vì ăn nhiều quá, ăn xong bọn mình đi bộ về khách sạn."]
+   ],
+   "tuMoi": [
+    ["走", "zǒu", "động từ", "đi, đi bộ"],
+    ["酒店", "jiǔ diàn", "danh từ", "khách sạn"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["简单趋向补语（1）", "Bổ ngữ xu hướng đơn (1): động từ + 来 / 去"],
+   "mau": "Động từ + 来 (về phía người nói) / 去 (rời xa người nói)",
+   "giaiThich": "来 cho biết hành động hướng về phía người nói, 去 cho biết hành động rời xa người nói. Động từ hay dùng nhất là 上, 下, 进, 出, 回, 过 (上来, 下去, 进来…). Các động từ 叫, 开, 买, 拿, 请, 送, 要, 找, 走 cũng dùng được (拿来, 送去). 起来 là cách dùng đặc biệt: thức dậy, hoặc hướng lên trên.",
+   "viDu": [
+    ["我不上去了，就在下面等你。", "wǒ bù shàng qù le jiù zài xià miàn děng nǐ", "Mình không lên đâu, đợi cậu ở dưới. (người nói ở dưới, người nghe ở trên)"],
+    ["家月到下边了，你下去接她吧。", "Jiā yuè dào xià bian le nǐ xià qù jiē tā ba", "Gia Nguyệt đến dưới rồi, cậu xuống đón cô ấy đi. (người nói và người nghe đều ở trên)"],
+    ["我在外边呢，你出来吧。", "wǒ zài wài bian ne nǐ chū lái ba", "Mình đang ở ngoài, cậu ra đây đi."],
+    ["她拿来一本中文书。", "tā ná lái yī běn Zhōng wén shū", "Cô ấy mang đến một quyển sách tiếng Trung."],
+    ["今天早上5点她就起来了。", "jīn tiān zǎo shang wǔ diǎn tā jiù qǐ lái le", "Sáng nay mới 5 giờ cô ấy đã dậy rồi."]
+   ],
+   "luyen": [
+    ["A：这就是我家，___看看吧。B：你家真漂亮！", "zhè jiù shì wǒ jiā _ kàn kan ba nǐ jiā zhēn piào liang", "Mời vào", "A：这就是我家，进来看看吧。B：你家真漂亮！", "zhè jiù shì wǒ jiā jìn lái kàn kan ba nǐ jiā zhēn piào liang", "A: Đây là nhà mình, vào xem đi. B: Nhà bạn đẹp thật!"],
+    ["A：这些人都是你___的吗？B：对，他们都是我的朋友，你有事可以让他们帮忙。", "zhè xiē rén dōu shì nǐ _ de ma duì tā men dōu shì wǒ de péng you nǐ yǒu shì kě yǐ ràng tā men bāng máng", "Gọi đến", "A：这些人都是你叫来的吗？B：对，他们都是我的朋友，你有事可以让他们帮忙。", "zhè xiē rén dōu shì nǐ jiào lái de ma duì tā men dōu shì wǒ de péng you nǐ yǒu shì kě yǐ ràng tā men bāng máng", "A: Những người này đều do bạn gọi đến à? B: Đúng, họ đều là bạn mình, bạn có việc có thể nhờ họ."],
+    ["A：喂！刘小雪，你什么时候___？我们都在下面等你呢。B：不好意思，我现在就___。", "wèi Liú Xiǎo xuě nǐ shén me shí hou _ wǒ men dōu zài xià miàn děng nǐ ne bù hǎo yì si wǒ xiàn zài jiù _", "Xuống (A ở dưới, B ở trên)", "A：喂！刘小雪，你什么时候下来？我们都在下面等你呢。B：不好意思，我现在就下去。", "wèi Liú Xiǎo xuě nǐ shén me shí hou xià lái wǒ men dōu zài xià miàn děng nǐ ne bù hǎo yì si wǒ xiàn zài jiù xià qù", "A: A lô! Lưu Tiểu Tuyết, bao giờ con xuống? Mọi người đều đang đợi ở dưới đấy. B: Xin lỗi, con xuống ngay đây."]
+   ]
+  },
+  {
+   "ten": ["简单趋向补语（2）", "Bổ ngữ xu hướng đơn (2): vị trí của tân ngữ"],
+   "mau": "Động từ + nơi chốn + 来/去 (进教室来); động từ + đồ vật + 来/去 hoặc động từ + 来/去 + đồ vật",
+   "giaiThich": "Khi động từ vừa có bổ ngữ xu hướng vừa có tân ngữ: tân ngữ chỉ nơi chốn phải đặt TRƯỚC 来/去; tân ngữ chỉ đồ vật đặt trước hay sau 来/去 đều được. Các động từ 开, 买, 拿, 请, 送, 要, 找, 走 cũng có thể kèm 上, 下, 进, 出, 回, 过; khi đó tân ngữ thường đặt sau (买回了很多水果).",
+   "viDu": [
+    ["你们太客气了，还拿这么多礼物来！", "nǐ men tài kè qi le hái ná zhè me duō lǐ wù lái", "Các cháu khách sáo quá, còn mang nhiều quà thế này!"],
+    ["家月给我送来了一本书。", "Jiā yuè gěi wǒ sòng lái le yī běn shū", "Gia Nguyệt mang đến cho tôi một quyển sách."],
+    ["上课了，你们快进教室来吧。", "shàng kè le nǐ men kuài jìn jiào shì lái ba", "Vào học rồi, các em mau vào lớp đi."],
+    ["爸爸今天买回了很多水果。", "bà ba jīn tiān mǎi huí le hěn duō shuǐ guǒ", "Hôm nay bố mua về rất nhiều hoa quả."],
+    ["妈妈拿出了二十块钱，让小雪自己去买点儿吃的。", "mā ma ná chū le èr shí kuài qián ràng Xiǎo xuě zì jǐ qù mǎi diǎnr _ chī de", "Mẹ lấy ra hai mươi tệ, bảo Tiểu Tuyết tự đi mua chút đồ ăn."]
+   ],
+   "luyen": [
+    ["A：小李没来吃饭吗？B：他吃完了，已经___公司___了。", "Xiǎo Lǐ méi lái chī fàn ma tā chī wán le yǐ jīng _ gōng sī _ le", "Dùng 回", "A：小李没来吃饭吗？B：他吃完了，已经回公司去了。", "Xiǎo Lǐ méi lái chī fàn ma tā chī wán le yǐ jīng huí gōng sī qù le", "A: Tiểu Lý không đến ăn cơm à? B: Cậu ấy ăn xong rồi, đã về công ty rồi."],
+    ["A：这么多水果是谁___的？B：家月和李文。你现在想吃吗？我去洗一洗。", "zhè me duō shuǐ guǒ shì shéi _ de Jiā yuè hé Lǐ Wén nǐ xiàn zài xiǎng chī ma wǒ qù xǐ yi xǐ", "Dùng 送", "A：这么多水果是谁送来的？B：家月和李文。你现在想吃吗？我去洗一洗。", "zhè me duō shuǐ guǒ shì shéi sòng lái de Jiā yuè hé Lǐ Wén nǐ xiàn zài xiǎng chī ma wǒ qù xǐ yi xǐ", "A: Nhiều hoa quả thế này ai mang đến vậy? B: Gia Nguyệt và Lý Văn. Giờ bạn có muốn ăn không? Để mình đi rửa."],
+    ["A：你看见天中了吗？B：我看见他___书店了。", "nǐ kàn jiàn Tiān zhōng le ma wǒ kàn jiàn tā _ shū diàn le", "Dùng 走", "A：你看见天中了吗？B：我看见他走进书店了。", "nǐ kàn jiàn Tiān zhōng le ma wǒ kàn jiàn tā zǒu jìn shū diàn le", "A: Bạn có thấy Thiên Trung không? B: Mình thấy cậu ấy đi vào hiệu sách rồi."]
+   ]
+  },
+  {
+   "ten": ["固定格式“都……了”", "Mẫu cố định 都……了: đã … rồi (nhấn mạnh)"],
+   "mau": "都 + thời gian / mức độ / sự việc + 了",
+   "giaiThich": "Diễn đạt ý \"đã … rồi, đến tận … rồi\", thường mang giọng nhấn mạnh hoặc không hài lòng (muộn rồi, đủ rồi).",
+   "viDu": [
+    ["都12点了，我们吃饭吧。", "dōu shíèr diǎn le wǒ men chī fàn ba", "12 giờ rồi, chúng ta ăn cơm thôi."],
+    ["都8点半了，你还不起床吗？", "dōu bā diǎn bàn le nǐ hái bù qǐ chuáng ma", "8 rưỡi rồi, con còn chưa dậy à?"],
+    ["我都去过北京了，不想再去了。", "wǒ dōu qù guo Běi jīng le bù xiǎng zài qù le", "Tôi đã đến Bắc Kinh rồi, không muốn đi nữa."]
+   ],
+   "luyen": [
+    ["A：___，我们快走吧。B：没事，9点前到就不晚。", "_ wǒ men kuài zǒu ba méi shì jiǔ diǎn qián dào jiù bù wǎn", "Nói giờ đã muộn", "A：都8点半了，我们快走吧。B：没事，9点前到就不晚。", "dōu bā diǎn bàn le wǒ men kuài zǒu ba méi shì jiǔ diǎn qián dào jiù bù wǎn", "A: 8 rưỡi rồi, chúng ta đi nhanh thôi. B: Không sao, trước 9 giờ đến là không muộn."],
+    ["A：你这么晚回来，我们___。B：没关系，我在公司吃饭了。", "nǐ zhè me wǎn huí lái wǒ men _ méi guān xi wǒ zài gōng sī chī fàn le", "Mọi người đã ăn xong", "A：你这么晚回来，我们都吃完饭了。B：没关系，我在公司吃饭了。", "nǐ zhè me wǎn huí lái wǒ men dōu chī wán fàn le méi guān xi wǒ zài gōng sī chī fàn le", "A: Anh về muộn thế, mọi người ăn cơm xong cả rồi. B: Không sao, anh ăn ở công ty rồi."],
+    ["A：你的病___，为什么还不去上班？B：我想再休息休息。", "nǐ de bìng _ wèi shén me hái bù qù shàng bān wǒ xiǎng zài xiū xi xiū xi", "Bệnh đã khỏi", "A：你的病都好了，为什么还不去上班？B：我想再休息休息。", "nǐ de bìng dōu hǎo le wèi shén me hái bù qù shàng bān wǒ xiǎng zài xiū xi xiū xi", "A: Bệnh của bạn khỏi rồi, sao vẫn chưa đi làm? B: Tôi muốn nghỉ thêm chút nữa."]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [["奶茶", "nǎi chá"], ["下面", "xià miàn"], ["等", "děng"], ["走", "zǒu"], ["跟", "gēn"]],
+     "cau": [
+      ["你喝过___吗？好不好喝？", "nǐ hē guo _ ma hǎo bu hǎo hē", "奶茶", "Bạn uống trà sữa bao giờ chưa? Có ngon không?"],
+      ["桌子___有一个绿色的书包。", "zhuō zi _ yǒu yī ge lǜ sè de shū bāo", "下面", "Dưới bàn có một cái cặp sách màu xanh lá."],
+      ["同学们，___我来。看，这是我们的新教室。", "tóng xué men _ wǒ lái kàn zhè shì wǒ men de xīn jiào shì", "跟", "Các em, đi theo cô. Xem này, đây là phòng học mới của chúng ta."],
+      ["A：家月，我不想打车，想___回学校。B：好啊，没问题。", "Jiā yuè wǒ bù xiǎng dǎ chē xiǎng _ huí xué xiào hǎo a méi wèn tí", "走", "A: Gia Nguyệt, mình không muốn đi taxi, muốn đi bộ về trường. B: Được, không vấn đề gì."],
+      ["A：公交车还没来，我们还是打车去吧。B：再___一下吧。", "gōng jiāo chē hái méi lái wǒ men hái shi dǎ chē qù ba zài _ yī xià ba", "等", "A: Xe buýt vẫn chưa đến, hay là chúng ta đi taxi đi. B: Đợi thêm một chút đã."]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    ["安妮在等谁？", "Ān nī zài děng shéi", "她在等白家月。", "tā zài děng Bái Jiā yuè", "Annie đang đợi Gia Nguyệt."],
+    ["安妮为什么让白家月快点儿？", "Ān nī wèi shén me ràng Bái Jiā yuè kuài diǎnr _", "因为第一次去中国朋友家，她不想去晚了。", "yīn wèi dì yī cì qù Zhōng guó péng you jiā tā bù xiǎng qù wǎn le", "Vì lần đầu đến nhà bạn Trung Quốc, cô ấy không muốn đến muộn."],
+    ["白家月和安妮准备什么了？", "Bái Jiā yuè hé Ān nī zhǔn bèi shén me le", "她们准备了很多礼物。", "tā men zhǔn bèi le hěn duō lǐ wù", "Hai bạn chuẩn bị rất nhiều quà."],
+    ["刘爷爷觉得白家月和安妮怎么样？", "Liú yé ye jué de Bái Jiā yuè hé Ān nī zěn me yàng", "他觉得她们太客气了。", "tā jué de tā men tài kè qi le", "Ông thấy hai bạn khách sáo quá."],
+    ["奶茶是在哪儿买的？", "nǎi chá shì zài nǎr _ mǎi de", "奶茶是在前边的商场买的。", "nǎi chá shì zài qián bian de shāng chǎng mǎi de", "Trà sữa mua ở trung tâm thương mại phía trước."],
+    ["吃完饭，白家月她们要做什么？", "chī wán fàn Bái Jiā yuè tā men yào zuò shén me", "她们要跟王一雪去商场看看。", "tā men yào gēn Wáng Yī xuě qù shāng chǎng kàn kan", "Các bạn ấy sẽ cùng Vương Nhất Tuyết đi xem trung tâm thương mại."]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ và ngữ pháp mới của bài để tả tranh",
+   "cau": [
+    ["___，你还不起来？", "_ nǐ hái bù qǐ lái", "都七点多了，你还不起来？", "dōu qī diǎn duō le nǐ hái bù qǐ lái", "Hơn bảy giờ rồi, con còn chưa dậy à?", "ta-tranh-1"],
+    ["他们要看电影，现在已经___。", "tā men yào kàn diàn yǐng xiàn zài yǐ jīng _", "他们要看电影，现在已经进来了。", "tā men yào kàn diàn yǐng xiàn zài yǐ jīng jìn lái le", "Họ sắp xem phim, giờ đã vào trong rồi.", "ta-tranh-2"],
+    ["晚饭___就做好了，你去洗洗手，准备吃饭吧。", "wǎn fàn _ jiù zuò hǎo le nǐ qù xǐ xi shǒu zhǔn bèi chī fàn ba", "晚饭一会儿就做好了，你去洗洗手，准备吃饭吧。", "wǎn fàn yī huìr _ jiù zuò hǎo le nǐ qù xǐ xi shǒu zhǔn bèi chī fàn ba", "Cơm tối lát nữa là xong, con đi rửa tay chuẩn bị ăn cơm nhé.", "ta-tranh-3"],
+    ["她___一个苹果。", "tā _ yī ge píng guǒ", "她拿出了一个苹果。", "tā ná chū le yī ge píng guǒ", "Cô ấy lấy ra một quả táo.", "ta-tranh-4"]
+   ]
+  }
+ ],
+ "anhCat": {
+  "ta-tranh-1": [59, 0.148, 0.547, 0.472, 0.676],
+  "ta-tranh-2": [59, 0.511, 0.547, 0.835, 0.676],
+  "ta-tranh-3": [59, 0.148, 0.735, 0.472, 0.862],
+  "ta-tranh-4": [59, 0.511, 0.735, 0.835, 0.862]
+ },
+ "vanDung": {
+  "tieuDe": "Đóng vai: khách đến nhà chơi",
+  "viDu": [
+   ["A", "天中，快进来！", "Tiān zhōng kuài jìn lái", "Thiên Trung, vào đi!"],
+   ["B", "谢谢，你家真漂亮啊！", "xiè xie nǐ jiā zhēn piào liang a", "Cảm ơn, nhà cậu đẹp thật đấy!"],
+   ["A", "我给你介绍一下，这是我爸爸、妈妈。", "wǒ gěi nǐ jiè shào yī xià zhè shì wǒ bà ba mā ma", "Mình giới thiệu một chút, đây là bố mẹ mình."],
+   ["B", "叔叔、阿姨好！这是送你们的礼物。", "shū shu ā yí hǎo zhè shì sòng nǐ men de lǐ wù", "Cháu chào cô chú! Đây là quà cháu tặng cô chú ạ."],
+   ["C", "你太客气了，快坐吧！", "nǐ tài kè qi le kuài zuò ba", "Cháu khách sáo quá, ngồi đi!"]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": ["中国人打招呼的方式", "Cách người Trung Quốc chào hỏi"],
+  "noiDung": "Người Trung Quốc chào nhau thường nói 你好; với người lớn tuổi thì dùng 您好 cho lịch sự. Người quen gặp nhau hay hỏi theo tình huống như 吃了吗？(Ăn cơm chưa?) hoặc 去哪儿啊？(Đi đâu đấy?). Đây chỉ là lời chào, không cần trả lời kỹ. Với người lớn tuổi hơn, người ta gọi như người trong nhà: 叔叔 (chú), 阿姨 (cô, dì), 爷爷 (ông), 奶奶 (bà). Với bạn lớn tuổi hơn mình một chút thì gọi tên + 姐 / 哥, như 一雪姐.",
+  "cau": [["吃了吗？", "chī le ma"], ["叔叔", "shū shu"], ["阿姨", "ā yí"]]
+ }
+}

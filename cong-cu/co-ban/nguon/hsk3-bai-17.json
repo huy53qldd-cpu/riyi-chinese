@@ -1,0 +1,324 @@
+{
+ "_ghiChu": "Khung theo 新HSK教程3 bài 17 (trang sách 154–162): tên bài, từ mới, tên riêng, điểm ngữ pháp; chữ dễ nhầm, chữ đa âm, cụm từ theo sách bài tập. Bài khoá, ví dụ, bài tập, giải thích do Claude soạn.",
+ "bai": 17,
+ "ten": ["我要多向认真的人学习", "wǒ yào duō xiàng rèn zhēn de rén xué xí", "Tôi phải học hỏi nhiều hơn từ những người cẩn thận"],
+ "hoiThoai": [
+  {
+   "boiCanh": ["在教学楼里，刘小雪和同学一起去李老师的办公室。", "zài jiào xué lóu li Liú Xiǎo xuě hé tóng xué yī qǐ qù Lǐ lǎo shī de bàn gōng shì", "Trong toà nhà học, Lưu Tiểu Tuyết và một bạn cùng lớp cùng đến văn phòng cô Lý."],
+   "cauHoi": [
+    ["同学为什么害怕见李老师？", "tóng xué wèi shén me hài pà jiàn Lǐ lǎo shī", [["作业里有好几个错", "zuò yè li yǒu hǎo jǐ ge cuò"], ["他没写作业", "tā méi xiě zuò yè"], ["李老师已经生气了", "Lǐ lǎo shī yǐ jīng shēng qì le"]], "A"],
+    ["刘小雪觉得同学怎么样？", "Liú Xiǎo xuě jué de tóng xué zěn me yàng", [["很笨", "hěn bèn"], ["很聪明", "hěn cōng ming"], ["很认真", "hěn rèn zhēn"]], "B"]
+   ],
+   "cau": [
+    ["同学", "小雪，你先上去吧，我在楼梯这儿等你。", "Xiǎo xuě nǐ xiān shàng qù ba wǒ zài lóu tī zhèr _ děng nǐ", "Tiểu Tuyết, cậu lên trước đi, mình đợi cậu ở chỗ cầu thang này."],
+    ["刘小雪", "李老师的办公室就在楼上，你怎么不去了？", "Lǐ lǎo shī de bàn gōng shì jiù zài lóu shàng nǐ zěn me bù qù le", "Văn phòng cô Lý ở ngay tầng trên, sao cậu lại không đi nữa?"],
+    ["同学", "我有点儿害怕见李老师。", "wǒ yǒu diǎnr _ hài pà jiàn Lǐ lǎo shī", "Mình hơi sợ gặp cô Lý."],
+    ["刘小雪", "为什么？李老师对我们很好啊。", "wèi shén me Lǐ lǎo shī duì wǒ men hěn hǎo a", "Sao thế? Cô Lý đối xử với tụi mình tốt lắm mà."],
+    ["同学", "这次的作业我出了好几个错，都是很简单的题。我怕她生气。", "zhè cì de zuò yè wǒ chū le hǎo jǐ ge cuò dōu shì hěn jiǎn dān de tí wǒ pà tā shēng qì", "Bài tập lần này mình sai mấy chỗ liền, toàn là câu rất dễ. Mình sợ cô giận."],
+    ["刘小雪", "做作业出错是很常见的，李老师不会生气的。", "zuò zuò yè chū cuò shì hěn cháng jiàn de Lǐ lǎo shī bù huì shēng qì de", "Làm bài tập bị sai là chuyện rất thường gặp, cô Lý sẽ không giận đâu."],
+    ["同学", "可是我认为，简单的题也做错，老师一定会觉得我不认真。", "kě shì wǒ rèn wéi jiǎn dān de tí yě zuò cuò lǎo shī yī dìng huì jué de wǒ bù rèn zhēn", "Nhưng mình cho rằng câu dễ mà cũng làm sai thì cô chắc chắn sẽ thấy mình không chăm chỉ cẩn thận."],
+    ["刘小雪", "你很聪明，可是聪明的人有时候觉得题太简单，就不认真看了。", "nǐ hěn cōng ming kě shì cōng ming de rén yǒu shí hou jué de tí tài jiǎn dān jiù bù rèn zhēn kàn le", "Cậu thông minh lắm, nhưng người thông minh đôi khi thấy đề dễ quá nên không đọc kỹ nữa."],
+    ["同学", "你说得对，我做题的时候总是很快，做完了也不检查。", "nǐ shuō de duì wǒ zuò tí de shí hou zǒng shì hěn kuài zuò wán le yě bù jiǎn chá", "Cậu nói đúng, lúc làm bài mình lúc nào cũng làm rất nhanh, làm xong cũng không kiểm tra lại."],
+    ["刘小雪", "那你就去问问李老师错在哪儿，以后多向认真的同学学习，就好了。", "nà nǐ jiù qù wèn wen Lǐ lǎo shī cuò zài nǎr _ yǐ hòu duō xiàng rèn zhēn de tóng xué xué xí jiù hǎo le", "Vậy cậu cứ đi hỏi cô Lý sai ở đâu, sau này học hỏi nhiều hơn từ các bạn cẩn thận là được."],
+    ["同学", "好，我们一起上去吧。", "hǎo wǒ men yī qǐ shàng qù ba", "Ừ, mình cùng lên nhé."]
+   ],
+   "tuMoi": [
+    ["楼梯", "lóu tī", "danh từ", "cầu thang"],
+    ["害怕", "hài pà", "động từ", "sợ, sợ hãi"],
+    ["错", "cuò", "danh từ", "lỗi, chỗ sai"],
+    ["生气", "shēng qì", "động từ", "giận, tức giận"],
+    ["常见", "cháng jiàn", "tính từ", "thường gặp, phổ biến"],
+    ["认为", "rèn wéi", "động từ", "cho rằng, nghĩ rằng"],
+    ["聪明", "cōng ming", "tính từ", "thông minh"],
+    ["向", "xiàng", "giới từ", "về phía, hướng về; (học hỏi …) từ ai"]
+   ],
+   "tenRieng": [
+    ["刘小雪", "Liú Xiǎo xuě", "Lưu Tiểu Tuyết"]
+   ]
+  },
+  {
+   "boiCanh": ["白家月在图书馆门口碰到了陈天中。", "Bái Jiā yuè zài tú shū guǎn mén kǒu pèng dào le Chén Tiān zhōng", "Bạch Gia Nguyệt gặp Trần Thiên Trung ở cửa thư viện."],
+   "cauHoi": [
+    ["陈天中现在打算做什么？", "Chén Tiān zhōng xiàn zài dǎ suàn zuò shén me", [["马上去工作", "mǎ shàng qù gōng zuò"], ["继续读书", "jì xù dú shū"], ["去旅游", "qù lǚ yóu"]], "B"],
+    ["白家月让陈天中先看什么书？", "Bái Jiā yuè ràng Chén Tiān zhōng xiān kàn shén me shū", [["跟电脑有关的书", "gēn diàn nǎo yǒu guān de shū"], ["跟中文有关的书", "gēn Zhōng wén yǒu guān de shū"], ["跟历史有关的书", "gēn lì shǐ yǒu guān de shū"]], "C"]
+   ],
+   "cau": [
+    ["白家月", "天中，你怎么也来图书馆了？我还以为你不喜欢看书呢。", "Tiān zhōng nǐ zěn me yě lái tú shū guǎn le wǒ hái yǐ wéi nǐ bù xǐ huan kàn shū ne", "Thiên Trung, sao cậu cũng đến thư viện thế? Mình còn tưởng cậu không thích đọc sách cơ."],
+    ["陈天中", "最近我常来。快毕业了，我想多看点儿书。", "zuì jìn wǒ cháng lái kuài bì yè le wǒ xiǎng duō kàn diǎnr _ shū", "Dạo này mình hay đến. Sắp tốt nghiệp rồi, mình muốn đọc thêm sách."],
+    ["白家月", "你不是说毕业以后就去工作吗？大家现在都在到处找工作呢。", "nǐ bù shì shuō bì yè yǐ hòu jiù qù gōng zuò ma dà jiā xiàn zài dōu zài dào chù zhǎo gōng zuò ne", "Chẳng phải cậu nói tốt nghiệp xong là đi làm luôn sao? Bây giờ mọi người đều đang đi khắp nơi tìm việc đấy."],
+    ["陈天中", "以前是这么想的，可现在我想继续读书。", "yǐ qián shì zhè me xiǎng de kě xiàn zài wǒ xiǎng jì xù dú shū", "Trước đây thì mình nghĩ thế, nhưng bây giờ mình muốn tiếp tục đi học."],
+    ["白家月", "你爸妈同意吗？", "nǐ bà mā tóng yì ma", "Bố mẹ cậu có đồng ý không?"],
+    ["陈天中", "同意，他们也希望我多学一点儿。可我还不知道学什么好。", "tóng yì tā men yě xī wàng wǒ duō xué yī diǎnr _ kě wǒ hái bù zhī dào xué shén me hǎo", "Đồng ý, bố mẹ cũng mong mình học thêm. Nhưng mình vẫn chưa biết nên học gì."],
+    ["白家月", "你不是对历史很感兴趣吗？可以先看看跟历史有关的书。", "nǐ bù shì duì lì shǐ hěn gǎn xìng qù ma kě yǐ xiān kàn kan gēn lì shǐ yǒu guān de shū", "Chẳng phải cậu rất thích lịch sử sao? Cậu có thể đọc trước sách liên quan đến lịch sử."],
+    ["陈天中", "好主意！历史书在哪儿？", "hǎo zhǔ yi lì shǐ shū zài nǎr _", "Ý hay đấy! Sách lịch sử ở đâu nhỉ?"],
+    ["白家月", "在二楼最里面的那个屋子，我带你去吧。", "zài èr lóu zuì lǐ miàn de nà ge wū zi wǒ dài nǐ qù ba", "Ở căn phòng trong cùng trên tầng hai, mình dẫn cậu đi nhé."],
+    ["陈天中", "谢谢你！你对这儿真了解。", "xiè xie nǐ nǐ duì zhèr _ zhēn liǎo jiě", "Cảm ơn cậu! Cậu rành chỗ này thật đấy."]
+   ],
+   "tuMoi": [
+    ["到处", "dào chù", "phó từ", "khắp nơi, mọi nơi"],
+    ["可", "kě", "liên từ", "nhưng, nhưng mà"],
+    ["继续", "jì xù", "động từ", "tiếp tục"],
+    ["同意", "tóng yì", "động từ", "đồng ý, tán thành"],
+    ["有关", "yǒu guān", "động từ / giới từ", "có liên quan; về, liên quan đến"],
+    ["屋子", "wū zi", "danh từ", "phòng, gian phòng"]
+   ],
+   "tenRieng": [
+    ["白家月", "Bái Jiā yuè", "Bạch Gia Nguyệt"],
+    ["陈天中", "Chén Tiān zhōng", "Trần Thiên Trung"]
+   ]
+  },
+  {
+   "boiCanh": ["下课以后，李文在学校里找到了陈天中。", "xià kè yǐ hòu Lǐ Wén zài xué xiào li zhǎo dào le Chén Tiān zhōng", "Tan học, Lý Văn tìm thấy Trần Thiên Trung trong trường."],
+   "cauHoi": [
+    ["李文昨天为什么找不到陈天中？", "Lǐ Wén zuó tiān wèi shén me zhǎo bù dào Chén Tiān zhōng", [["陈天中去旅游了", "Chén Tiān zhōng qù lǚ yóu le"], ["陈天中没在学校", "Chén Tiān zhōng méi zài xué xiào"], ["陈天中的手机关机了", "Chén Tiān zhōng de shǒu jī guān jī le"]], "C"],
+    ["李文觉得陈天中可以去哪个国家留学？", "Lǐ Wén jué de Chén Tiān zhōng kě yǐ qù nǎ ge guó jiā liú xué", [["中国", "Zhōng guó"], ["美国", "Měi guó"], ["日本", "Rì běn"]], "A"]
+   ],
+   "cau": [
+    ["李文", "天中，我昨天给你打了好几次电话，你怎么一直关机？", "Tiān zhōng wǒ zuó tiān gěi nǐ dǎ le hǎo jǐ cì diàn huà nǐ zěn me yī zhí guān jī", "Thiên Trung, hôm qua mình gọi cho cậu mấy lần liền, sao máy cậu cứ tắt mãi thế?"],
+    ["陈天中", "不好意思，我在图书馆看书，就关机了。你找我有事吗？", "bù hǎo yì si wǒ zài tú shū guǎn kàn shū jiù guān jī le nǐ zhǎo wǒ yǒu shì ma", "Xin lỗi nhé, mình đọc sách ở thư viện nên tắt máy. Cậu tìm mình có việc gì à?"],
+    ["李文", "前天家月跟我说，你想继续学习，还想出国留学？", "qián tiān Jiā yuè gēn wǒ shuō nǐ xiǎng jì xù xué xí hái xiǎng chū guó liú xué", "Hôm kia Gia Nguyệt nói với mình là cậu muốn học tiếp, còn muốn ra nước ngoài du học à?"],
+    ["陈天中", "对。可我还没决定去哪个国家。", "duì kě wǒ hái méi jué dìng qù nǎ ge guó jiā", "Ừ. Nhưng mình vẫn chưa quyết định đi nước nào."],
+    ["李文", "你可以去中国学历史啊。比如北京、西安，都是历史很长的城市，也有很多好大学。", "nǐ kě yǐ qù Zhōng guó xué lì shǐ a bǐ rú Běi jīng Xī ān dōu shì lì shǐ hěn cháng de chéng shì yě yǒu hěn duō hǎo dà xué", "Cậu có thể sang Trung Quốc học lịch sử mà. Ví dụ như Bắc Kinh, Tây An, đều là những thành phố có lịch sử rất lâu đời, lại có nhiều trường đại học tốt."],
+    ["陈天中", "我也想过。可是留学要花不少钱，更要一个人在国外生活，我有点儿担心。", "wǒ yě xiǎng guo kě shì liú xué yào huā bù shǎo qián gèng yào yī ge rén zài guó wài shēng huó wǒ yǒu diǎnr _ dān xīn", "Mình cũng nghĩ đến rồi. Nhưng du học tốn khá nhiều tiền, hơn nữa còn phải sống một mình ở nước ngoài, mình hơi lo."],
+    ["李文", "别担心，那儿的留学生很多。在那儿学习，你能学到历史，更能每天练习中文。", "bié dān xīn nàr _ de liú xué shēng hěn duō zài nàr _ xué xí nǐ néng xué dào lì shǐ gèng néng měi tiān liàn xí Zhōng wén", "Đừng lo, ở đó có rất nhiều du học sinh. Học ở đó, cậu học được lịch sử, hơn nữa ngày nào cũng được luyện tiếng Trung."],
+    ["陈天中", "你说得对。那我回去上网查一查那儿的大学。", "nǐ shuō de duì nà wǒ huí qù shàng wǎng chá yī chá nàr _ de dà xué", "Cậu nói đúng. Vậy mình về lên mạng tra thử các trường đại học ở đó."],
+    ["李文", "我知道几个很有用的网站，晚上发给你。", "wǒ zhī dào jǐ ge hěn yǒu yòng de wǎng zhàn wǎn shang fā gěi nǐ", "Mình biết mấy trang web rất có ích, tối nay mình gửi cho cậu."],
+    ["陈天中", "太好了，谢谢你！", "tài hǎo le xiè xie nǐ", "Tốt quá, cảm ơn cậu!"]
+   ],
+   "tuMoi": [
+    ["关机", "guān jī", "động từ", "tắt máy (điện thoại)"],
+    ["前天", "qián tiān", "danh từ", "hôm kia"],
+    ["留学", "liú xué", "động từ", "du học"],
+    ["国家", "guó jiā", "danh từ", "nước, quốc gia"],
+    ["比如", "bǐ rú", "động từ", "ví dụ như, chẳng hạn như"],
+    ["查", "chá", "động từ", "tra, tra cứu"],
+    ["有用", "yǒu yòng", "tính từ", "có ích, hữu ích"]
+   ],
+   "tenRieng": [
+    ["李文", "Lǐ Wén", "Lý Văn"],
+    ["西安", "Xī ān", "Tây An (thành phố cổ ở miền tây bắc Trung Quốc)"]
+   ]
+  },
+  {
+   "doanVan": true,
+   "dauDoan": [0, 3, 7],
+   "boiCanh": ["晚上，陈天中在家里写日记。", "wǎn shang Chén Tiān zhōng zài jiā li xiě rì jì", "Buổi tối, Trần Thiên Trung viết nhật ký ở nhà."],
+   "cauHoi": [
+    ["陈天中的同学们都打算出国留学。", "Chén Tiān zhōng de tóng xué men dōu dǎ suàn chū guó liú xué", [["对", "duì"], ["错", "cuò"]], "B"],
+    ["陈天中的爸妈希望他怎么样？", "Chén Tiān zhōng de bà mā xī wàng tā zěn me yàng", [["做自己喜欢的事", "zuò zì jǐ xǐ huan de shì"], ["马上找工作", "mǎ shàng zhǎo gōng zuò"], ["去中国留学", "qù Zhōng guó liú xué"]], "A"],
+    ["李文认为怎么才能知道自己真正喜欢什么？", "Lǐ Wén rèn wéi zěn me cái néng zhī dào zì jǐ zhēn zhèng xǐ huan shén me", [["多问爸妈", "duō wèn bà mā"], ["多看书", "duō kàn shū"], ["多试一试", "duō shì yī shì"]], "C"],
+    ["下个月陈天中打算做什么？", "xià ge yuè Chén Tiān zhōng dǎ suàn zuò shén me", [["去中国旅游", "qù Zhōng guó lǚ yóu"], ["在电脑公司工作", "zài diàn nǎo gōng sī gōng zuò"], ["在图书馆看书", "zài tú shū guǎn kàn shū"]], "B"]
+   ],
+   "cau": [
+    ["", "快毕业了，最近很多人都问我：“你毕业以后打算做什么？”", "kuài bì yè le zuì jìn hěn duō rén dōu wèn wǒ nǐ bì yè yǐ hòu dǎ suàn zuò shén me", "Sắp tốt nghiệp rồi, dạo này nhiều người hỏi tôi: \"Tốt nghiệp xong cậu định làm gì?\""],
+    ["", "这个问题看起来很简单，可是一点儿也不容易回答。", "zhè ge wèn tí kàn qǐ lái hěn jiǎn dān kě shì yī diǎnr _ yě bù róng yì huí dá", "Câu hỏi này trông thì đơn giản, nhưng trả lời thì chẳng dễ chút nào."],
+    ["", "我的同学们选的方向都不一样：有的已经找到了工作，有的要继续读书，还有的要出国留学。", "wǒ de tóng xué men xuǎn de fāng xiàng dōu bù yī yàng yǒu de yǐ jīng zhǎo dào le gōng zuò yǒu de yào jì xù dú shū hái yǒu de yào chū guó liú xué", "Các bạn cùng lớp tôi mỗi người chọn một hướng: có người đã tìm được việc, có người sẽ học tiếp, lại có người sắp ra nước ngoài du học."],
+    ["", "我爸妈说：“你做什么我们都同意，最重要的是你自己喜欢。”", "wǒ bà mā shuō nǐ zuò shén me wǒ men dōu tóng yì zuì zhòng yào de shì nǐ zì jǐ xǐ huan", "Bố mẹ tôi nói: \"Con làm gì bố mẹ cũng đồng ý, quan trọng nhất là con thích.\""],
+    ["", "可是我真正喜欢的是什么呢？我自己也说不清楚。", "kě shì wǒ zhēn zhèng xǐ huan de shì shén me ne wǒ zì jǐ yě shuō bù qīng chu", "Nhưng điều tôi thật sự thích là gì nhỉ? Chính tôi cũng không nói rõ được."],
+    ["", "李文告诉我，只有多试一试，才能知道自己真正喜欢什么。", "Lǐ Wén gào su wǒ zhǐ yǒu duō shì yī shì cái néng zhī dào zì jǐ zhēn zhèng xǐ huan shén me", "Lý Văn bảo tôi, chỉ có thử nhiều thì mới biết mình thật sự thích gì."],
+    ["", "我觉得他说得很对。", "wǒ jué de tā shuō de hěn duì", "Tôi thấy cậu ấy nói rất đúng."],
+    ["", "下个月我打算先在一家电脑公司工作一段时间，看看自己喜欢不喜欢。", "xià ge yuè wǒ dǎ suàn xiān zài yī jiā diàn nǎo gōng sī gōng zuò yī duàn shí jiān kàn kan zì jǐ xǐ huan bù xǐ huan", "Tháng sau tôi định làm việc ở một công ty máy tính một thời gian trước đã, xem mình có thích không."],
+    ["", "对我来说，这是现在最大的难题，不过我相信自己能找到答案。", "duì wǒ lái shuō zhè shì xiàn zài zuì dà de nán tí bù guò wǒ xiāng xìn zì jǐ néng zhǎo dào dá àn", "Với tôi, đây là bài toán khó nhất lúc này, nhưng tôi tin mình sẽ tìm ra câu trả lời."]
+   ],
+   "tuMoi": [
+    ["容易", "róng yì", "tính từ", "dễ, dễ dàng"],
+    ["回答", "huí dá", "động từ", "trả lời"],
+    ["方向", "fāng xiàng", "danh từ", "phương hướng, hướng"],
+    ["真正", "zhēn zhèng", "phó từ", "thật sự, đích thực"],
+    ["只有", "zhǐ yǒu", "liên từ", "chỉ có (… mới …)"],
+    ["难题", "nán tí", "danh từ", "vấn đề khó, bài toán khó"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["介词“向”", "Giới từ 向: về phía …; (làm gì) với ai, từ ai"],
+   "mau": "向 + từ chỉ phương hướng / người + động từ",
+   "giaiThich": "向 đứng trước danh từ, đại từ chỉ phương hướng hoặc chỉ người, cho biết HƯỚNG của động tác (向前走: đi về phía trước, 向左走: đi về bên trái) hoặc ĐỐI TƯỢNG mà động tác nhắm tới (向老师学习: học hỏi thầy cô, 向他问好: gửi lời hỏi thăm anh ấy). Tiếng Việt tuỳ câu dịch là \"về phía\", \"từ\", \"với\". Cụm 向 + người luôn đứng TRƯỚC động từ: 向认真的同学学习, không nói 学习向认真的同学.",
+   "viDu": [
+    ["以后多向认真的同学学习，就好了。", "yǐ hòu duō xiàng rèn zhēn de tóng xué xué xí jiù hǎo le", "Sau này học hỏi nhiều hơn từ các bạn cẩn thận là được."],
+    ["出了学校大门，向左走五分钟就到了。", "chū le xué xiào dà mén xiàng zuǒ zǒu wǔ fēn zhōng jiù dào le", "Ra khỏi cổng trường, rẽ trái đi năm phút là tới."],
+    ["回家以后，请向你爸妈问好。", "huí jiā yǐ hòu qǐng xiàng nǐ bà mā wèn hǎo", "Về nhà cho mình gửi lời hỏi thăm bố mẹ cậu nhé."]
+   ],
+   "luyen": [
+    ["A：去火车站怎么走？B：___，走十分钟就到了。", "qù huǒ chē zhàn zěn me zǒu _ zǒu shí fēn zhōng jiù dào le", "Đi thẳng về phía trước", "A：去火车站怎么走？B：一直向前走，走十分钟就到了。", "qù huǒ chē zhàn zěn me zǒu yī zhí xiàng qián zǒu zǒu shí fēn zhōng jiù dào le", "A: Ra ga tàu hoả đi đường nào? B: Cứ đi thẳng về phía trước, đi mười phút là tới."],
+    ["A：你的中文说得越来越好了！B：谢谢，我常常___。", "nǐ de Zhōng wén shuō de yuè lái yuè hǎo le xiè xie wǒ cháng cháng _", "Học hỏi bạn người Trung Quốc", "A：你的中文说得越来越好了！B：谢谢，我常常向中国朋友学习。", "nǐ de Zhōng wén shuō de yuè lái yuè hǎo le xiè xie wǒ cháng cháng xiàng Zhōng guó péng you xué xí", "A: Tiếng Trung của bạn nói ngày càng giỏi! B: Cảm ơn, mình hay học hỏi từ các bạn người Trung Quốc."]
+   ]
+  },
+  {
+   "ten": ["反问句“不是……吗？”", "Câu hỏi tu từ 不是……吗？: chẳng phải … sao?"],
+   "mau": "(Chủ ngữ) + 不是 + … + 吗？",
+   "giaiThich": "Hình thức là câu hỏi phủ định nhưng ý là KHẲNG ĐỊNH: người nói cho rằng điều đó là đúng, cả hai đều biết. Dùng khi người nói thấy khó hiểu, không hài lòng vì sự việc khác với điều đã biết, hoặc để nhắc lại, xác nhận một điều. Giống \"chẳng phải … sao?\", \"không phải … à?\" trong tiếng Việt. Thường có thêm một câu phía sau nói ra điều lạ hoặc lời khuyên: 你不是说不来吗？怎么来了？",
+   "viDu": [
+    ["你不是说毕业以后就去工作吗？", "nǐ bù shì shuō bì yè yǐ hòu jiù qù gōng zuò ma", "Chẳng phải cậu nói tốt nghiệp xong là đi làm luôn sao?"],
+    ["你不是对历史很感兴趣吗？可以先看看跟历史有关的书。", "nǐ bù shì duì lì shǐ hěn gǎn xìng qù ma kě yǐ xiān kàn kan gēn lì shǐ yǒu guān de shū", "Chẳng phải cậu rất thích lịch sử sao? Có thể đọc trước sách liên quan đến lịch sử."],
+    ["你不是感冒了吗？怎么还穿这么少？", "nǐ bù shì gǎn mào le ma zěn me hái chuān zhè me shǎo", "Chẳng phải cậu bị cảm sao? Sao còn mặc phong phanh thế?"]
+   ],
+   "luyen": [
+    ["A：我今天不去上课了。B：___？怎么又不去了？", "wǒ jīn tiān bù qù shàng kè le _ zěn me yòu bù qù le", "Bạn đã nói chắc chắn sẽ đi", "A：我今天不去上课了。B：你不是说今天一定去吗？怎么又不去了？", "wǒ jīn tiān bù qù shàng kè le nǐ bù shì shuō jīn tiān yī dìng qù ma zěn me yòu bù qù le", "A: Hôm nay mình không đi học nữa. B: Chẳng phải cậu nói hôm nay nhất định đi sao? Sao lại không đi nữa?"],
+    ["A：我找不到我的手机了。B：___？你再看看。", "wǒ zhǎo bù dào wǒ de shǒu jī le _ nǐ zài kàn kan", "Để trên bàn", "A：我找不到我的手机了。B：你不是放在桌子上了吗？你再看看。", "wǒ zhǎo bù dào wǒ de shǒu jī le nǐ bù shì fàng zài zhuō zi shang le ma nǐ zài kàn kan", "A: Mình không tìm thấy điện thoại đâu cả. B: Chẳng phải cậu để trên bàn rồi sao? Cậu xem lại đi."]
+   ]
+  },
+  {
+   "ten": ["递进复句“……，更……”", "Câu ghép tăng tiến ……，更……: …, hơn nữa (càng) …"],
+   "mau": "Vế 1，(chủ ngữ) + 更 + động từ / tính từ …",
+   "giaiThich": "Vế sau nói thêm một ý ở mức SÂU HƠN, quan trọng hơn vế trước. 更 đặt trước động từ hoặc tính từ của vế sau (更要, 更能, 更喜欢 …). Tiếng Việt thường dịch \"…, hơn nữa còn …\", \"…, lại càng … hơn\". Nếu vế trước là phủ định thì vế sau dùng 更不 / 更没 để nói ý phủ định mạnh hơn: 我不会说日语，更不会写日语 (không biết nói, càng không biết viết).",
+   "viDu": [
+    ["留学要花不少钱，更要一个人在国外生活。", "liú xué yào huā bù shǎo qián gèng yào yī ge rén zài guó wài shēng huó", "Du học tốn khá nhiều tiền, hơn nữa còn phải sống một mình ở nước ngoài."],
+    ["在那儿学习，你能学到历史，更能每天练习中文。", "zài nàr _ xué xí nǐ néng xué dào lì shǐ gèng néng měi tiān liàn xí Zhōng wén", "Học ở đó, cậu học được lịch sử, hơn nữa ngày nào cũng được luyện tiếng Trung."],
+    ["他不喜欢运动，更不喜欢跑步。", "tā bù xǐ huan yùn dòng gèng bù xǐ huan pǎo bù", "Anh ấy không thích thể thao, càng không thích chạy bộ."]
+   ],
+   "luyen": [
+    ["A：你会做中国菜吗？B：我不会做饭，___。", "nǐ huì zuò Zhōng guó cài ma wǒ bù huì zuò fàn _", "Càng không biết nấu món Trung Quốc", "A：你会做中国菜吗？B：我不会做饭，更不会做中国菜。", "nǐ huì zuò Zhōng guó cài ma wǒ bù huì zuò fàn gèng bù huì zuò Zhōng guó cài", "A: Bạn biết nấu món Trung Quốc không? B: Mình không biết nấu ăn, càng không biết nấu món Trung Quốc."],
+    ["A：考试的时候要注意什么？B：要看清楚题，___。", "kǎo shì de shí hou yào zhù yì shén me yào kàn qīng chu tí _", "Hơn nữa phải kiểm tra kỹ", "A：考试的时候要注意什么？B：要看清楚题，更要认真检查。", "kǎo shì de shí hou yào zhù yì shén me yào kàn qīng chu tí gèng yào rèn zhēn jiǎn chá", "A: Lúc thi cần chú ý gì? B: Phải đọc kỹ đề, hơn nữa phải kiểm tra cẩn thận."]
+   ]
+  },
+  {
+   "ten": ["条件复句“只有……，才……”", "Câu ghép điều kiện 只有……，才……: chỉ có … thì mới …"],
+   "mau": "只有 + điều kiện，(chủ ngữ) + 才 + kết quả",
+   "giaiThich": "Sau 只有 là điều kiện DUY NHẤT; không có điều kiện đó thì không có kết quả nêu sau 才. Giống \"chỉ có … thì mới …\" trong tiếng Việt. 才 đứng sau chủ ngữ của vế sau, trước động từ (只有每天练习，你的汉字才能写得好), không đặt trước chủ ngữ. Sau 只有 có thể là một việc, cũng có thể chỉ là một người, một nơi: 这种书只有那个图书馆才有.",
+   "viDu": [
+    ["只有多试一试，才能知道自己真正喜欢什么。", "zhǐ yǒu duō shì yī shì cái néng zhī dào zì jǐ zhēn zhèng xǐ huan shén me", "Chỉ có thử nhiều thì mới biết mình thật sự thích gì."],
+    ["只有每天练习，你的汉字才能写得好。", "zhǐ yǒu měi tiān liàn xí nǐ de Hàn zì cái néng xiě de hǎo", "Chỉ có luyện mỗi ngày thì chữ Hán của bạn mới viết đẹp được."],
+    ["这种书只有那个图书馆才有。", "zhè zhǒng shū zhǐ yǒu nà ge tú shū guǎn cái yǒu", "Loại sách này chỉ thư viện đó mới có."]
+   ],
+   "luyen": [
+    ["A：怎么样才能记住这么多汉字？B：___。", "zěn me yàng cái néng jì zhù zhè me duō Hàn zì _", "Ôn tập mỗi ngày", "A：怎么样才能记住这么多汉字？B：只有每天复习，才能记住。", "zěn me yàng cái néng jì zhù zhè me duō Hàn zì zhǐ yǒu měi tiān fù xí cái néng jì zhù", "A: Làm thế nào mới nhớ được nhiều chữ Hán thế này? B: Chỉ có ôn tập mỗi ngày thì mới nhớ được."],
+    ["A：周末你能跟我去看电影吗？B：___，我才能去。", "zhōu mò nǐ néng gēn wǒ qù kàn diàn yǐng ma _ wǒ cái néng qù", "Làm xong bài tập", "A：周末你能跟我去看电影吗？B：只有做完作业，我才能去。", "zhōu mò nǐ néng gēn wǒ qù kàn diàn yǐng ma zhǐ yǒu zuò wán zuò yè wǒ cái néng qù", "A: Cuối tuần cậu đi xem phim với mình được không? B: Chỉ khi làm xong bài tập thì mình mới đi được."]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [["害怕", "hài pà"], ["生气", "shēng qì"], ["常见", "cháng jiàn"], ["聪明", "cōng ming"], ["认为", "rèn wéi"]],
+     "cau": [
+      ["我小时候很___狗，现在不怕了。", "wǒ xiǎo shí hou hěn _ gǒu xiàn zài bù pà le", "害怕", "Hồi nhỏ tôi rất sợ chó, bây giờ không sợ nữa."],
+      ["你别___了，他已经说对不起了。", "nǐ bié _ le tā yǐ jīng shuō duì bù qǐ le", "生气", "Bạn đừng giận nữa, anh ấy đã xin lỗi rồi."],
+      ["感冒是冬天很___的病。", "gǎn mào shì dōng tiān hěn _ de bìng", "常见", "Cảm cúm là bệnh rất thường gặp vào mùa đông."],
+      ["这个孩子很___，什么都学得很快。", "zhè ge hái zi hěn _ shén me dōu xué de hěn kuài", "聪明", "Đứa trẻ này rất thông minh, học gì cũng nhanh."],
+      ["我___学中文最重要的是多说。", "wǒ _ xué Zhōng wén zuì zhòng yào de shì duō shuō", "认为", "Tôi cho rằng học tiếng Trung quan trọng nhất là nói nhiều."]
+     ]
+    },
+    {
+     "tu": [["继续", "jì xù"], ["同意", "tóng yì"], ["留学", "liú xué"], ["有用", "yǒu yòng"], ["方向", "fāng xiàng"]],
+     "cau": [
+      ["休息十分钟，然后我们___上课。", "xiū xi shí fēn zhōng rán hòu wǒ men _ shàng kè", "继续", "Nghỉ mười phút, sau đó chúng ta học tiếp."],
+      ["我想一个人去旅游，可是妈妈不___。", "wǒ xiǎng yī ge rén qù lǚ yóu kě shì mā ma bù _", "同意", "Tôi muốn đi du lịch một mình nhưng mẹ không đồng ý."],
+      ["他打算明年去日本___。", "tā dǎ suàn míng nián qù Rì běn _", "留学", "Anh ấy định sang năm đi Nhật du học."],
+      ["这本词典很___，你也买一本吧。", "zhè běn cí diǎn hěn _ nǐ yě mǎi yī běn ba", "有用", "Quyển từ điển này rất có ích, bạn cũng mua một quyển đi."],
+      ["我们走错___了，火车站在那边。", "wǒ men zǒu cuò _ le huǒ chē zhàn zài nà biān", "方向", "Chúng ta đi nhầm hướng rồi, ga tàu ở phía kia."]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Chọn câu trả lời thích hợp (A–E)",
+   "chung": [
+    ["不是在桌子上吗？你再找找。", "bù shì zài zhuō zi shang ma nǐ zài zhǎo zhao"],
+    ["没关系，做错题是很常见的。", "méi guān xi zuò cuò tí shì hěn cháng jiàn de"],
+    ["他前天就关机了，可能手机没电了。", "tā qián tiān jiù guān jī le kě néng shǒu jī méi diàn le"],
+    ["只有多练习，才能说得好。", "zhǐ yǒu duō liàn xí cái néng shuō de hǎo"],
+    ["北京吧，那儿有很多好大学，也有很多留学生。", "Běi jīng ba nàr _ yǒu hěn duō hǎo dà xué yě yǒu hěn duō liú xué shēng"]
+   ],
+   "cau": [
+    ["这次考试我做错了好几道题。", "zhè cì kǎo shì wǒ zuò cuò le hǎo jǐ dào tí", ["A", "B", "C", "D", "E"], "B", "Bài thi lần này mình làm sai mấy câu liền. — Không sao, làm sai bài là chuyện rất thường gặp."],
+    ["你觉得去哪个城市留学比较好？", "nǐ jué de qù nǎ ge chéng shì liú xué bǐ jiào hǎo", ["A", "B", "C", "D", "E"], "E", "Bạn thấy đi du học ở thành phố nào thì tốt? — Bắc Kinh đi, ở đó có nhiều trường đại học tốt, cũng có nhiều du học sinh."],
+    ["我的书呢？怎么找不到了？", "wǒ de shū ne zěn me zhǎo bù dào le", ["A", "B", "C", "D", "E"], "A", "Sách của mình đâu rồi? Sao tìm không thấy? — Chẳng phải ở trên bàn sao? Cậu tìm lại xem."],
+    ["我中文说得不好，怎么办？", "wǒ Zhōng wén shuō de bù hǎo zěn me bàn", ["A", "B", "C", "D", "E"], "D", "Mình nói tiếng Trung không tốt, làm sao bây giờ? — Chỉ có luyện nhiều thì mới nói giỏi được."],
+    ["小王的电话怎么一直打不通？", "Xiǎo Wáng de diàn huà zěn me yī zhí dǎ bù tōng", ["A", "B", "C", "D", "E"], "C", "Sao điện thoại của Tiểu Vương gọi mãi không được? — Cậu ấy tắt máy từ hôm kia rồi, có lẽ điện thoại hết pin."]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc đoạn văn, chọn đáp án đúng",
+   "cau": [
+    ["小林很聪明，学什么都很快。可是他做题的时候不太认真，常常把简单的题做错。老师让他多向认真的同学学习。★小林有什么问题？", "Xiǎo Lín hěn cōng ming xué shén me dōu hěn kuài kě shì tā zuò tí de shí hou bù tài rèn zhēn cháng cháng bǎ jiǎn dān de tí zuò cuò lǎo shī ràng tā duō xiàng rèn zhēn de tóng xué xué xí Xiǎo Lín yǒu shén me wèn tí", [["做题不认真", "zuò tí bù rèn zhēn"], ["学得很慢", "xué de hěn màn"], ["不喜欢老师", "bù xǐ huan lǎo shī"]], "A", "Tiểu Lâm rất thông minh, học gì cũng nhanh. Nhưng lúc làm bài cậu ấy không cẩn thận lắm, hay làm sai những câu dễ. Thầy bảo cậu ấy học hỏi nhiều hơn từ các bạn cẩn thận. ★ Tiểu Lâm có vấn đề gì?"],
+    ["我昨天晚上给姐姐打了好几次电话，她都关机了。今天早上她告诉我，她的手机前天就坏了。★姐姐为什么没接电话？", "wǒ zuó tiān wǎn shang gěi jiě jie dǎ le hǎo jǐ cì diàn huà tā dōu guān jī le jīn tiān zǎo shang tā gào su wǒ tā de shǒu jī qián tiān jiù huài le jiě jie wèi shén me méi jiē diàn huà", [["她在睡觉", "tā zài shuì jiào"], ["手机坏了", "shǒu jī huài le"], ["她在上课", "tā zài shàng kè"]], "B", "Tối qua tôi gọi cho chị mấy lần liền, lần nào máy chị cũng tắt. Sáng nay chị bảo tôi điện thoại chị hỏng từ hôm kia. ★ Vì sao chị không nghe máy?"],
+    ["我哥哥大学毕业以后去英国留学了。他说在国外学习很累，要上很多课，更要自己做饭、洗衣服。★哥哥现在在哪个国家？", "wǒ gē ge dà xué bì yè yǐ hòu qù Yīng guó liú xué le tā shuō zài guó wài xué xí hěn lèi yào shàng hěn duō kè gèng yào zì jǐ zuò fàn xǐ yī fu gē ge xiàn zài zài nǎ ge guó jiā", [["中国", "Zhōng guó"], ["美国", "Měi guó"], ["英国", "Yīng guó"]], "C", "Anh trai tôi tốt nghiệp đại học xong thì sang Anh du học. Anh nói học ở nước ngoài rất mệt, phải học nhiều môn, hơn nữa còn phải tự nấu cơm, giặt quần áo. ★ Anh trai hiện đang ở nước nào?"],
+    ["这家饭馆的菜很有名，每天中午人都特别多。只有早一点儿去，才能有座位。★想在这家饭馆吃午饭，应该怎么样？", "zhè jiā fàn guǎn de cài hěn yǒu míng měi tiān zhōng wǔ rén dōu tè bié duō zhǐ yǒu zǎo yī diǎnr _ qù cái néng yǒu zuò wèi xiǎng zài zhè jiā fàn guǎn chī wǔ fàn yīng gāi zěn me yàng", [["晚一点儿去", "wǎn yī diǎnr _ qù"], ["早一点儿去", "zǎo yī diǎnr _ qù"], ["先打电话", "xiān dǎ diàn huà"]], "B", "Món ăn của quán này rất nổi tiếng, trưa nào cũng cực kỳ đông. Chỉ có đến sớm một chút mới có chỗ ngồi. ★ Muốn ăn trưa ở quán này thì nên thế nào?"],
+    ["我的中文老师认为，查词典是一个很好的学习方法。看到不认识的字，查一查就知道了。★老师认为查词典怎么样？", "wǒ de Zhōng wén lǎo shī rèn wéi chá cí diǎn shì yī ge hěn hǎo de xué xí fāng fǎ kàn dào bù rèn shi de zì chá yī chá jiù zhī dào le lǎo shī rèn wéi chá cí diǎn zěn me yàng", [["没有用", "méi yǒu yòng"], ["太难了", "tài nán le"], ["很有用", "hěn yǒu yòng"]], "C", "Cô giáo tiếng Trung của tôi cho rằng tra từ điển là một cách học rất tốt. Thấy chữ không biết, tra một chút là biết ngay. ★ Cô giáo cho rằng tra từ điển thế nào?"]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    ["刘小雪的同学为什么害怕见李老师？", "Liú Xiǎo xuě de tóng xué wèi shén me hài pà jiàn Lǐ lǎo shī", "因为他的作业出了好几个错，他怕李老师生气。", "yīn wèi tā de zuò yè chū le hǎo jǐ ge cuò tā pà Lǐ lǎo shī shēng qì", "Vì bài tập của cậu ấy sai mấy chỗ, cậu ấy sợ cô Lý giận."],
+    ["陈天中的爸妈同意他继续读书吗？", "Chén Tiān zhōng de bà mā tóng yì tā jì xù dú shū ma", "同意，他们也希望他多学一点儿。", "tóng yì tā men yě xī wàng tā duō xué yī diǎnr _", "Đồng ý, bố mẹ cũng mong cậu ấy học thêm."],
+    ["李文昨天为什么一直找不到陈天中？", "Lǐ Wén zuó tiān wèi shén me yī zhí zhǎo bù dào Chén Tiān zhōng", "因为陈天中在图书馆看书，手机关机了。", "yīn wèi Chén Tiān zhōng zài tú shū guǎn kàn shū shǒu jī guān jī le", "Vì Trần Thiên Trung đọc sách ở thư viện, điện thoại tắt máy."],
+    ["李文认为陈天中可以去哪儿学什么？", "Lǐ Wén rèn wéi Chén Tiān zhōng kě yǐ qù nǎr _ xué shén me", "他认为陈天中可以去中国学历史，比如去北京、西安。", "tā rèn wéi Chén Tiān zhōng kě yǐ qù Zhōng guó xué lì shǐ bǐ rú qù Běi jīng Xī ān", "Cậu ấy cho rằng Thiên Trung có thể sang Trung Quốc học lịch sử, ví dụ đi Bắc Kinh, Tây An."],
+    ["陈天中的同学们选的方向一样吗？", "Chén Tiān zhōng de tóng xué men xuǎn de fāng xiàng yī yàng ma", "不一样。有的找到了工作，有的要继续读书，还有的要出国留学。", "bù yī yàng yǒu de zhǎo dào le gōng zuò yǒu de yào jì xù dú shū hái yǒu de yào chū guó liú xué", "Không giống nhau. Có người đã tìm được việc, có người sẽ học tiếp, lại có người sắp đi du học."]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ cho sẵn đặt câu",
+   "cau": [
+    ["用“向”造句。", "yòng xiàng zào jù", "他学习很认真，我们都应该向他学习。", "tā xué xí hěn rèn zhēn wǒ men dōu yīng gāi xiàng tā xué xí", "Bạn ấy học rất chăm chỉ, chúng ta đều nên học hỏi bạn ấy."],
+    ["用“不是”和“吗”造句。", "yòng bù shì hé ma zào jù", "你不是说今天不来吗？怎么来了？", "nǐ bù shì shuō jīn tiān bù lái ma zěn me lái le", "Chẳng phải cậu nói hôm nay không đến sao? Sao lại đến rồi?"],
+    ["用“更”造句。", "yòng gèng zào jù", "我不会说日语，更不会写日语。", "wǒ bù huì shuō Rì yǔ gèng bù huì xiě Rì yǔ", "Tôi không biết nói tiếng Nhật, càng không biết viết tiếng Nhật."],
+    ["用“只有”和“才”造句。", "yòng zhǐ yǒu hé cái zào jù", "只有认真复习，才能考好。", "zhǐ yǒu rèn zhēn fù xí cái néng kǎo hǎo", "Chỉ có ôn tập chăm chỉ thì mới thi tốt được."]
+   ]
+  }
+ ],
+ "vanDung": {
+  "tieuDe": "Đóng vai: an ủi và góp ý cho bạn đang buồn vì làm sai một việc",
+  "viDu": [
+   ["A", "你怎么了？看起来很不开心。", "nǐ zěn me le kàn qǐ lái hěn bù kāi xīn", "Cậu sao thế? Trông không vui chút nào."],
+   ["B", "我今天说错了话，经理很生气。", "wǒ jīn tiān shuō cuò le huà jīng lǐ hěn shēng qì", "Hôm nay mình lỡ lời, giám đốc giận lắm."],
+   ["A", "你说什么了？", "nǐ shuō shén me le", "Cậu đã nói gì vậy?"],
+   ["B", "开会的时候，我把客人的名字说错了。", "kāi huì de shí hou wǒ bǎ kè rén de míng zi shuō cuò le", "Lúc họp, mình gọi sai tên khách."],
+   ["A", "别难过，这种错很常见。你向经理说对不起了吗？", "bié nán guò zhè zhǒng cuò hěn cháng jiàn nǐ xiàng jīng lǐ shuō duì bù qǐ le ma", "Đừng buồn, lỗi kiểu này thường gặp lắm. Cậu đã xin lỗi giám đốc chưa?"],
+   ["B", "还没有，我有点儿害怕。", "hái méi yǒu wǒ yǒu diǎnr _ hài pà", "Chưa, mình hơi sợ."],
+   ["A", "只有你先去说清楚，经理才不会继续生气。", "zhǐ yǒu nǐ xiān qù shuō qīng chu jīng lǐ cái bù huì jì xù shēng qì", "Chỉ khi cậu chủ động đến nói rõ thì giám đốc mới hết giận."],
+   ["B", "你说得对，我现在就去找他。", "nǐ shuō de duì wǒ xiàn zài jiù qù zhǎo tā", "Cậu nói đúng, mình đi gặp ông ấy ngay bây giờ."]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": ["三人行，必有我师", "\"Ba người cùng đi, ắt có người là thầy ta\""],
+  "noiDung": "Sách 《论语》 (Luận Ngữ) ghi lại lời của Khổng Tử, trong đó có câu 三人行，必有我师焉: mấy người cùng đi với nhau, trong đó ắt có người đáng để mình học theo. Ý của câu là ai cũng có điểm hay: thấy điểm tốt của người khác thì học theo, thấy điểm chưa tốt thì tự xem lại mình. Cũng trong 《论语》 có cụm 不耻下问, khen người ham học không thấy xấu hổ khi hỏi người kém hiểu biết hay địa vị thấp hơn mình. Ngày nay người Trung Quốc vẫn hay dùng hai câu này để khuyên nhau khiêm tốn, chịu học hỏi người xung quanh, giống câu \"Học thầy không tày học bạn\" của người Việt.",
+  "cau": [["三人行，必有我师", "sān rén xíng bì yǒu wǒ shī"], ["论语", "Lún yǔ"], ["不耻下问", "bù chǐ xià wèn"]]
+ },
+ "chuHanSach": {
+  "hinhGan": [
+   {
+    "chu": [["外", "wài", "ngoài, bên ngoài"], ["处", "chù", "nơi, chỗ"]],
+    "phanBiet": "Hai chữ đều có phần 卜 ở bên phải, chỉ khác phần bên trái. 外: bên trái là 夕 (như chữ 夕 \"buổi tối\"), hai phần đứng tách nhau, cao ngang nhau. 处: bên trái là 夂, nét cuối (nét mác) kéo dài sang phải, nằm dưới chân phần 卜 như đỡ lấy nó. Mẹo nhớ: 外 \"đứng ngoài\", hai phần không chạm nhau; 处 có nét dài \"ôm\" lấy 卜 như một chỗ ở.",
+    "viDu": [
+     ["外面", "wài miàn", "bên ngoài"],
+     ["到处", "dào chù", "khắp nơi"],
+     ["他想去国外留学。", "tā xiǎng qù guó wài liú xué", "Anh ấy muốn ra nước ngoài du học."],
+     ["大家都在到处找工作。", "dà jiā dōu zài dào chù zhǎo gōng zuò", "Mọi người đều đang tìm việc khắp nơi."]
+    ]
+   }
+  ],
+  "daAm": [
+   {
+    "chu": "为",
+    "am": [
+     ["wèi", "vì, cho (giới từ)", "为什么", "wèi shén me", "tại sao"],
+     ["wéi", "là, làm, thành; trong 认为, 以为", "认为", "rèn wéi", "cho rằng"]
+    ]
+   }
+  ]
+ },
+ "cumTu": [
+  ["感到害怕", "gǎn dào hài pà", "cảm thấy sợ"],
+  ["觉得生气", "jué de shēng qì", "thấy tức giận"],
+  ["高兴地笑了", "gāo xìng de xiào le", "cười vui vẻ"],
+  ["哭起来了", "kū qǐ lái le", "bật khóc"],
+  ["遇到难题", "yù dào nán tí", "gặp vấn đề khó"],
+  ["解决难题", "jiě jué nán tí", "giải quyết vấn đề khó"],
+  ["回答问题", "huí dá wèn tí", "trả lời câu hỏi"],
+  ["两种方法", "liǎng zhǒng fāng fǎ", "hai cách, hai phương pháp"],
+  ["跟历史有关", "gēn lì shǐ yǒu guān", "liên quan đến lịch sử"],
+  ["不同意", "bù tóng yì", "không đồng ý"],
+  ["容易解决", "róng yì jiě jué", "dễ giải quyết"],
+  ["非常有用", "fēi cháng yǒu yòng", "rất có ích"]
+ ]
+}

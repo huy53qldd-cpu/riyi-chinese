@@ -1,0 +1,205 @@
+{
+ "_ghiChu": "Chép tay từ 新HSK教程2 (外研社 2026), bài 13, trang sách 112–120 (trang PDF 127–135). Bài này sách không có phần 小语的彩蛋. Khởi động có 6 ảnh; khởi động 2 (phân biệt 上楼/楼上…) không đưa vào. Pinyin thanh GỐC (不可能 bù, 一个 yí ge → yī, 一笔 yì bǐ → yī). Câu đúng/sai 2 bài khoá 4: Claude chọn 对 vì cả lớp (có Gia Nguyệt) tặng hoa. Dịch Việt, đáp án mẫu, đáp án khởi động do Claude làm.",
+ "bai": 13,
+ "ten": ["我们爱上中文课", "wǒ men ài shàng Zhōng wén kè", "Chúng tôi mê giờ học tiếng Trung"],
+ "khoiDong": {
+  "tieuDe": "Chọn ảnh tương ứng với từ",
+  "trang": 127,
+  "anh": ["A", "B", "C", "D", "E", "F"],
+  "khung": {"A": [0.105, 0.539, 0.331, 0.653], "B": [0.363, 0.539, 0.589, 0.653], "C": [0.622, 0.539, 0.847, 0.653], "D": [0.105, 0.676, 0.331, 0.790], "E": [0.363, 0.676, 0.589, 0.790], "F": [0.622, 0.676, 0.847, 0.790]},
+  "tu": [["教", "jiāo", "F"], ["花", "huā", "C"], ["新年", "xīn nián", "E"], ["希望", "xī wàng", "B"], ["告诉", "gào su", "A"], ["洗手间", "xǐ shǒu jiān", "D"]]
+ },
+ "hoiThoai": [
+  {
+   "am": "13-1",
+   "boiCanh": ["在教室，白家月和陈天中在聊天儿。", "zài jiào shì Bái Jiā yuè hé Chén Tiān zhōng zài liáo tiānr _", "Trong lớp học, Bạch Gia Nguyệt và Trần Thiên Trung đang trò chuyện."],
+   "cauHoi": [
+    ["同学们想送给王老师什么？", "tóng xué men xiǎng sòng gěi Wáng lǎo shī shén me", [["花", "huā"], ["衣服", "yī fu"], ["中文书", "Zhōng wén shū"]], "A"],
+    ["同学们今天要去哪儿看看？", "tóng xué men jīn tiān yào qù nǎr _ kàn kan", [["教室", "jiào shì"], ["花店", "huā diàn"], ["商店", "shāng diàn"]], "B"]
+   ],
+   "cau": [
+    ["白家月", "时间过得真快啊！新年就要到了。", "shí jiān guò de zhēn kuài a xīn nián jiù yào dào le", "Thời gian trôi nhanh thật! Sắp đến năm mới rồi."],
+    ["陈天中", "这一年王老师教我们中文，每天工作都很累。", "zhè yī nián Wáng lǎo shī jiāo wǒ men Zhōng wén měi tiān gōng zuò dōu hěn lèi", "Cả năm nay cô Vương dạy bọn mình tiếng Trung, ngày nào làm việc cũng rất mệt."],
+    ["白家月", "是啊，她教得很好。因为她，我们都非常爱上中文课。", "shì a tā jiāo de hěn hǎo yīn wèi tā wǒ men dōu fēi cháng ài shàng Zhōng wén kè", "Đúng vậy, cô dạy rất hay. Nhờ cô mà bọn mình đều rất mê giờ học tiếng Trung."],
+    ["陈天中", "我们给她准备个新年礼物吧。你觉得送给她什么好呢？", "wǒ men gěi tā zhǔn bèi ge xīn nián lǐ wù ba nǐ jué de sòng gěi tā shén me hǎo ne", "Mình chuẩn bị quà năm mới cho cô đi. Cậu thấy tặng cô cái gì thì hay?"],
+    ["白家月", "王老师喜欢花，就送给她花吧。", "Wáng lǎo shī xǐ huan huā jiù sòng gěi tā huā ba", "Cô Vương thích hoa, tặng cô hoa đi."],
+    ["陈天中", "那我们去花店看看，现在买花的人多，希望花店还有漂亮的花。", "nà wǒ men qù huā diàn kàn kan xiàn zài mǎi huā de rén duō xī wàng huā diàn hái yǒu piào liang de huā", "Vậy mình ra hàng hoa xem, giờ người mua hoa đông, mong là hàng hoa vẫn còn hoa đẹp."]
+   ],
+   "tuMoi": [
+    ["新年", "xīn nián", "danh từ", "năm mới"],
+    ["教", "jiāo", "động từ", "dạy"],
+    ["花", "huā", "danh từ", "hoa"],
+    ["希望", "xī wàng", "động từ", "hy vọng, mong"]
+   ]
+  },
+  {
+   "am": "13-3",
+   "boiCanh": ["在教室，王一飞在上课。", "zài jiào shì Wáng Yī fēi zài shàng kè", "Trong lớp học, Vương Nhất Phi đang dạy."],
+   "cauHoi": [
+    ["今天的词比昨天多多少？", "jīn tiān de cí bǐ zuó tiān duō duō shao", [["四个", "sì ge"], ["七个", "qī ge"], ["十个", "shí ge"]], "C"],
+    ["同学们写错了哪个字？", "tóng xué men xiě cuò le nǎ ge zì", [["口", "kǒu"], ["日", "rì"], ["间", "jiān"]], "C"]
+   ],
+   "cau": [
+    ["白家月", "王老师，今天的词比昨天多了十个。", "Wáng lǎo shī jīn tiān de cí bǐ zuó tiān duō le shí ge", "Cô Vương ơi, từ hôm nay nhiều hơn hôm qua mười từ."],
+    ["王一飞", "是啊！你们都学会了吗？", "shì a nǐ men dōu xué huì le ma", "Đúng thế! Các em học thuộc hết chưa?"],
+    ["安妮", "学会了，没有问题。", "xué huì le méi yǒu wèn tí", "Thuộc rồi ạ, không vấn đề gì."],
+    ["王一飞", "好。现在我来说，你们在本子上面写。", "hǎo xiàn zài wǒ lái shuō nǐ men zài běn zi shàng miàn xiě", "Tốt. Giờ cô đọc, các em viết vào vở."],
+    ["王一飞", "同学们，“洗手间”的“间”字写错了，它的里面是“日”，不是“口”。", "tóng xué men xǐ shǒu jiān de jiān zì xiě cuò le tā de lǐ miàn shì rì bù shì kǒu", "(Một lúc sau) Các em, chữ 间 trong 洗手间 viết sai rồi, bên trong nó là 日, không phải 口."],
+    ["白家月", "“日”比“口”多一笔，写“口”就是“问题”的“问”了。", "rì bǐ kǒu duō yī bǐ xiě kǒu jiù shì wèn tí de wèn le", "日 nhiều hơn 口 một nét, viết 口 thì thành chữ 问 trong 问题 mất rồi."],
+    ["王一飞", "没错，你说得很对。", "méi cuò nǐ shuō de hěn duì", "Không sai, em nói rất đúng."]
+   ],
+   "tuMoi": [
+    ["上面", "shàng miàn", "danh từ", "mặt trên, phía trên"],
+    ["洗手间", "xǐ shǒu jiān", "danh từ", "nhà vệ sinh"],
+    ["里面", "lǐ miàn", "danh từ", "bên trong"],
+    ["笔", "bǐ", "lượng từ", "nét (chữ)"]
+   ]
+  },
+  {
+   "am": "13-5",
+   "boiCanh": ["在教室，安妮和白家月在聊天儿。", "zài jiào shì Ān nī hé Bái Jiā yuè zài liáo tiānr _", "Trong lớp học, Annie và Bạch Gia Nguyệt đang trò chuyện."],
+   "cauHoi": [
+    ["这个本子是在哪儿买的？", "zhè ge běn zi shì zài nǎr _ mǎi de", [["商店", "shāng diàn"], ["超市", "chāo shì"], ["网上", "wǎng shang"]], "C"],
+    ["安妮让白家月送给她什么礼物？", "Ān nī ràng Bái Jiā yuè sòng gěi tā shén me lǐ wù", [["本子", "běn zi"], ["咖啡", "kā fēi"], ["咖啡杯", "kā fēi bēi"]], "C"]
+   ],
+   "cau": [
+    ["安妮", "家月，你觉得这个本子怎么样？", "Jiā yuè nǐ jué de zhè ge běn zi zěn me yàng", "Gia Nguyệt, cậu thấy quyển sổ này thế nào?"],
+    ["白家月", "很漂亮，多少钱一个？", "hěn piào liang duō shao qián yī ge", "Đẹp lắm, bao nhiêu tiền một quyển?"],
+    ["安妮", "比我们一起买的那个本子贵一点儿。", "bǐ wǒ men yī qǐ mǎi de nà ge běn zi guì yī diǎnr _", "Đắt hơn quyển sổ bọn mình mua cùng nhau một chút."],
+    ["白家月", "这么漂亮的本子，不可能贵一点儿吧？", "zhè me piào liang de běn zi bù kě néng guì yī diǎnr _ ba", "Sổ đẹp thế này, không thể chỉ đắt hơn một chút đâu nhỉ?"],
+    ["安妮", "我是上网买的，真没那么贵。我买了两个，送你一个。", "wǒ shì shàng wǎng mǎi de zhēn méi nà me guì wǒ mǎi le liǎng ge sòng nǐ yī ge", "Mình mua trên mạng, thật sự không đắt thế đâu. Mình mua hai quyển, tặng cậu một quyển."],
+    ["白家月", "谢谢！那我送给你什么呢？", "xiè xie nà wǒ sòng gěi nǐ shén me ne", "Cảm ơn cậu! Thế mình tặng cậu gì nhỉ?"],
+    ["安妮", "咖啡杯吧，我最喜欢喝咖啡了。", "kā fēi bēi ba wǒ zuì xǐ huan hē kā fēi le", "Cốc cà phê đi, mình thích uống cà phê nhất. (咖啡 + 杯子 → 咖啡杯: cốc cà phê)"],
+    ["白家月", "好，那样我们就都有新年礼物了！", "hǎo nà yàng wǒ men jiù dōu yǒu xīn nián lǐ wù le", "Được, như vậy cả hai đứa đều có quà năm mới!"]
+   ],
+   "tuMoi": [
+    ["可能", "kě néng", "động từ", "có thể (khả năng)"],
+    ["上网", "shàng wǎng", "động từ", "lên mạng"],
+    ["那样", "nà yàng", "đại từ", "như vậy, như thế"]
+   ]
+  },
+  {
+   "am": "13-7",
+   "doanVan": true,
+   "dauDoan": [0],
+   "boiCanh": ["在房间，白家月在写日记。", "zài fáng jiān Bái Jiā yuè zài xiě rì jì", "Trong phòng, Bạch Gia Nguyệt đang viết nhật ký."],
+   "cauHoi": [
+    ["安妮送了白家月一个新年礼物。", "Ān nī sòng le Bái Jiā yuè yī ge xīn nián lǐ wù", [["对", "duì"], ["错", "cuò"]], "A"],
+    ["白家月送了王老师漂亮的花。", "Bái Jiā yuè sòng le Wáng lǎo shī piào liang de huā", [["对", "duì"], ["错", "cuò"]], "A"],
+    ["这个新本子贵不贵？", "zhè ge xīn běn zi guì bu guì", [["没有白家月的本子贵", "méi yǒu Bái Jiā yuè de běn zi guì"], ["比白家月的本子贵多了", "bǐ Bái Jiā yuè de běn zi guì duō le"], ["比白家月的本子贵一点儿", "bǐ Bái Jiā yuè de běn zi guì yī diǎnr _"]], "C"],
+    ["同学们为什么送王老师花？", "tóng xué men wèi shén me sòng Wáng lǎo shī huā", [["她很漂亮", "tā hěn piào liang"], ["她要回国了", "tā yào huí guó le"], ["新年就要到了", "xīn nián jiù yào dào le"]], "C"]
+   ],
+   "cau": [
+    ["", "新年就要到了，安妮送给我一个新本子。", "xīn nián jiù yào dào le Ān nī sòng gěi wǒ yī ge xīn běn zi", "Sắp đến năm mới, Annie tặng mình một quyển sổ mới."],
+    ["", "她告诉我是在网上买的，比我的本子贵一点儿。", "tā gào su wǒ shì zài wǎng shang mǎi de bǐ wǒ de běn zi guì yī diǎnr _", "Cậu ấy bảo mua trên mạng, đắt hơn sổ của mình một chút."],
+    ["", "我们班同学也送了王老师漂亮的花，希望她高高兴兴地过个新年。", "wǒ men bān tóng xué yě sòng le Wáng lǎo shī piào liang de huā xī wàng tā gāo gāo xìng xìng de guò ge xīn nián", "Các bạn lớp mình cũng tặng cô Vương hoa đẹp, mong cô đón một năm mới thật vui."]
+   ],
+   "tuMoi": [
+    ["告诉", "gào su", "động từ", "nói cho biết, bảo"],
+    ["班", "bān", "danh từ", "lớp"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["双宾语句（2）", "Câu hai tân ngữ (2): 拿 / 送 / 卖 + 给 + người + vật"],
+   "mau": "Chủ ngữ + 拿给 / 送给 / 卖给 + người + vật",
+   "giaiThich": "Câu có một động từ mang hai tân ngữ: tân ngữ thứ nhất là người (nhận), tân ngữ thứ hai là vật. Bài này học các động từ 拿, 送, 卖 kết hợp với 给: 送给她花 = tặng cho cô ấy hoa.",
+   "viDu": [
+    ["王老师喜欢花，就送给她花吧。", "Wáng lǎo shī xǐ huan huā jiù sòng gěi tā huā ba", "Cô Vương thích hoa, tặng cô hoa đi."],
+    ["她拿给我一杯水。", "tā ná gěi wǒ yī bēi shuǐ", "Cô ấy đưa cho tôi một cốc nước."],
+    ["他卖给我一本中文书。", "tā mài gěi wǒ yī běn Zhōng wén shū", "Anh ấy bán cho tôi một quyển sách tiếng Trung."]
+   ],
+   "luyen": [
+    ["A：我想送给___，她会喜欢吗？B：没问题，她的爱好就是读书。", "wǒ xiǎng sòng gěi _ tā huì xǐ huan ma méi wèn tí tā de ài hào jiù shì dú shū", "Tặng sách", "A：我想送给她一本书，她会喜欢吗？B：没问题，她的爱好就是读书。", "wǒ xiǎng sòng gěi tā yī běn shū tā huì xǐ huan ma méi wèn tí tā de ài hào jiù shì dú shū", "A: Tôi muốn tặng cô ấy một quyển sách, cô ấy có thích không? B: Chắc chắn rồi, sở thích của cô ấy là đọc sách."],
+    ["A：昨天过生日，爸爸送___。B：我看看。这个手机很好啊！", "zuó tiān guò shēng rì bà ba sòng _ wǒ kàn kan zhè ge shǒu jī hěn hǎo a", "Bố tặng điện thoại", "A：昨天过生日，爸爸送给我一个手机。B：我看看。这个手机很好啊！", "zuó tiān guò shēng rì bà ba sòng gěi wǒ yī ge shǒu jī wǒ kàn kan zhè ge shǒu jī hěn hǎo a", "A: Hôm qua sinh nhật, bố tặng tôi một chiếc điện thoại. B: Cho tôi xem. Điện thoại này tốt đấy!"],
+    ["A：小雪，你爸爸回来了吗？B：回来了，他还拿___。", "Xiǎo xuě nǐ bà ba huí lái le ma huí lái le tā hái ná _", "Bố đưa hoa quả", "A：小雪，你爸爸回来了吗？B：回来了，他还拿给我一些水果。", "Xiǎo xuě nǐ bà ba huí lái le ma huí lái le tā hái ná gěi wǒ yī xiē shuǐ guǒ", "A: Tiểu Tuyết, bố cháu về chưa? B: Về rồi ạ, bố còn đưa cho cháu ít hoa quả."]
+   ]
+  },
+  {
+   "ten": ["比较句（7）", "Câu so sánh (7): hơn bao nhiêu"],
+   "mau": "A + 比 + B + tính từ + số lượng",
+   "giaiThich": "Đặt cụm số lượng sau tính từ để nói chênh lệch cụ thể bao nhiêu: 大三岁 = lớn hơn ba tuổi, 多了十个 = nhiều hơn mười cái.",
+   "viDu": [
+    ["今天的词比昨天多了十个。", "jīn tiān de cí bǐ zuó tiān duō le shí ge", "Từ hôm nay nhiều hơn hôm qua mười từ."],
+    ["姐姐比我大三岁。", "jiě jie bǐ wǒ dà sān suì", "Chị lớn hơn tôi ba tuổi."],
+    ["坐飞机比坐火车快五个多小时。", "zuò fēi jī bǐ zuò huǒ chē kuài wǔ ge duō xiǎo shí", "Đi máy bay nhanh hơn đi tàu hoả hơn năm tiếng."]
+   ],
+   "luyen": [
+    ["A：今天你是几点起床的？B：七点半，比昨天早___。", "jīn tiān nǐ shì jǐ diǎn qǐ chuáng de qī diǎn bàn bǐ zuó tiān zǎo _", "Sớm hơn nửa tiếng", "A：今天你是几点起床的？B：七点半，比昨天早半个小时。", "jīn tiān nǐ shì jǐ diǎn qǐ chuáng de qī diǎn bàn bǐ zuó tiān zǎo bàn ge xiǎo shí", "A: Hôm nay mấy giờ bạn dậy? B: Bảy rưỡi, sớm hơn hôm qua nửa tiếng."],
+    ["A：这一课的汉字真多啊！B：是啊，比第十课多___。", "zhè yī kè de Hàn zì zhēn duō a shì a bǐ dì shí kè duō _", "Nhiều hơn bao nhiêu chữ", "A：这一课的汉字真多啊！B：是啊，比第十课多十几个。", "zhè yī kè de Hàn zì zhēn duō a shì a bǐ dì shí kè duō shí jǐ ge", "A: Bài này nhiều chữ Hán thật! B: Đúng thế, nhiều hơn bài mười hơn chục chữ."],
+    ["A：你比弟弟大几岁？B：___。", "nǐ bǐ dì di dà jǐ suì _", "Trả lời", "A：你比弟弟大几岁？B：我比弟弟大五岁。", "nǐ bǐ dì di dà jǐ suì wǒ bǐ dì di dà wǔ suì", "A: Bạn hơn em trai mấy tuổi? B: Tôi hơn em trai năm tuổi."]
+   ]
+  },
+  {
+   "ten": ["比较句（8）", "Câu so sánh (8): hơn một chút"],
+   "mau": "A + 比 + B + tính từ + 一点儿 / 一些",
+   "giaiThich": "Thêm 一点儿 hoặc 一些 sau tính từ để nói chênh lệch không lớn (hơn một chút).",
+   "viDu": [
+    ["比我们一起买的那个本子贵一点儿。", "bǐ wǒ men yī qǐ mǎi de nà ge běn zi guì yī diǎnr _", "Đắt hơn quyển sổ chúng ta mua cùng nhau một chút."],
+    ["姐姐比我高一点儿。", "jiě jie bǐ wǒ gāo yī diǎnr _", "Chị cao hơn tôi một chút."],
+    ["那间教室比这间大一些。", "nà jiān jiào shì bǐ zhè jiān dà yī xiē", "Phòng học kia rộng hơn phòng này một chút."]
+   ],
+   "luyen": [
+    ["A：你觉得这条白色的裤子长不长？B：___那条黑色的___，还是买那条吧。", "nǐ jué de zhè tiáo bái sè de kù zi cháng bu cháng _ nà tiáo hēi sè de _ hái shi mǎi nà tiáo ba", "Cái đen ngắn hơn một chút", "A：你觉得这条白色的裤子长不长？B：有点儿长，那条黑色的比这条短一点儿，还是买那条吧。", "nǐ jué de zhè tiáo bái sè de kù zi cháng bu cháng yǒu diǎnr _ cháng nà tiáo hēi sè de bǐ zhè tiáo duǎn yī diǎnr _ hái shi mǎi nà tiáo ba", "A: Bạn thấy cái quần trắng này có dài không? B: Hơi dài, cái đen kia ngắn hơn cái này một chút, mua cái kia đi."],
+    ["A：今天的苹果___昨天的___。B：便宜的也很好吃。", "jīn tiān de píng guǒ _ zuó tiān de _ pián yi de yě hěn hǎo chī", "Rẻ hơn một chút", "A：今天的苹果比昨天的便宜一些。B：便宜的也很好吃。", "jīn tiān de píng guǒ bǐ zuó tiān de pián yi yī xiē pián yi de yě hěn hǎo chī", "A: Táo hôm nay rẻ hơn hôm qua một chút. B: Táo rẻ cũng ngon lắm."],
+    ["A：姐姐的书和本子比我多，所以她的书包___。B：也比你的书包贵一点儿。", "jiě jie de shū hé běn zi bǐ wǒ duō suǒ yǐ tā de shū bāo _ yě bǐ nǐ de shū bāo guì yī diǎnr _", "To hơn một chút", "A：姐姐的书和本子比我多，所以她的书包比我的大一些。B：也比你的书包贵一点儿。", "jiě jie de shū hé běn zi bǐ wǒ duō suǒ yǐ tā de shū bāo bǐ wǒ de dà yī xiē yě bǐ nǐ de shū bāo guì yī diǎnr _", "A: Chị có nhiều sách vở hơn em, nên cặp của chị to hơn của em một chút. B: Cũng đắt hơn cặp của con một chút."]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [["上网", "shàng wǎng"], ["可能", "kě néng"], ["班", "bān"], ["告诉", "gào su"], ["里面", "lǐ miàn"]],
+     "cau": [
+      ["你们___有多少学生？", "nǐ men _ yǒu duō shao xué sheng", "班", "Lớp các bạn có bao nhiêu học sinh?"],
+      ["我经常___听歌、看电影。", "wǒ jīng cháng _ tīng gē kàn diàn yǐng", "上网", "Tôi hay lên mạng nghe nhạc, xem phim."],
+      ["教室的门开着，但是___没有人。", "jiào shì de mén kāi zhe dàn shì _ méi yǒu rén", "里面", "Cửa lớp đang mở, nhưng bên trong không có ai."],
+      ["A：小李呢？我找她有点儿事。B：___去洗手间了。她回来后，我让她去找你。", "Xiǎo Lǐ ne wǒ zhǎo tā yǒu diǎnr _ shì _ qù xǐ shǒu jiān le tā huí lái hòu wǒ ràng tā qù zhǎo nǐ", "可能", "A: Tiểu Lý đâu? Tôi tìm cô ấy có chút việc. B: Chắc là đi nhà vệ sinh rồi. Cô ấy về tôi bảo cô ấy đi tìm bạn."],
+      ["A：姐姐，家月___我你已经接到她们了。谢谢你！B：不客气，你的朋友就是我的朋友。", "jiě jie Jiā yuè _ wǒ nǐ yǐ jīng jiē dào tā men le xiè xie nǐ bù kè qi nǐ de péng you jiù shì wǒ de péng you", "告诉", "A: Chị ơi, Gia Nguyệt nói với em là chị đã đón được các bạn ấy rồi. Cảm ơn chị! B: Không có gì, bạn của em cũng là bạn của chị."]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    ["同学们为什么爱上中文课？", "tóng xué men wèi shén me ài shàng Zhōng wén kè", "因为王老师教得很好。", "yīn wèi Wáng lǎo shī jiāo de hěn hǎo", "Vì cô Vương dạy rất hay."],
+    ["陈天中希望花店现在还有什么？", "Chén Tiān zhōng xī wàng huā diàn xiàn zài hái yǒu shén me", "他希望花店还有漂亮的花。", "tā xī wàng huā diàn hái yǒu piào liang de huā", "Cậu ấy mong hàng hoa vẫn còn hoa đẹp."],
+    ["王老师让同学们在哪儿写字？", "Wáng lǎo shī ràng tóng xué men zài nǎr _ xiě zì", "她让同学们在本子上面写。", "tā ràng tóng xué men zài běn zi shàng miàn xiě", "Cô bảo các bạn viết vào vở."],
+    ["“间”比“问”多几笔？", "jiān bǐ wèn duō jǐ bǐ", "“间”比“问”多一笔。", "jiān bǐ wèn duō yī bǐ", "间 nhiều hơn 问 một nét."],
+    ["白家月觉得这个本子怎么样？", "Bái Jiā yuè jué de zhè ge běn zi zěn me yàng", "她觉得这个本子很漂亮。", "tā jué de zhè ge běn zi hěn piào liang", "Cô ấy thấy quyển sổ rất đẹp."],
+    ["白家月和安妮都有新年礼物了吗？", "Bái Jiā yuè hé Ān nī dōu yǒu xīn nián lǐ wù le ma", "她们都有新年礼物了。", "tā men dōu yǒu xīn nián lǐ wù le", "Cả hai đều có quà năm mới rồi."]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ và ngữ pháp mới của bài để tả tranh",
+   "cau": [
+    ["老师___我们新的汉字。", "lǎo shī _ wǒ men xīn de Hàn zì", "老师教我们新的汉字。", "lǎo shī jiāo wǒ men xīn de Hàn zì", "Thầy dạy chúng tôi chữ Hán mới.", "ta-tranh-1"],
+    ["哥哥比我大___，我喜欢跟他玩。", "gē ge bǐ wǒ dà _ wǒ xǐ huan gēn tā wán", "哥哥比我大三岁，我喜欢跟他玩。", "gē ge bǐ wǒ dà sān suì wǒ xǐ huan gēn tā wán", "Anh trai lớn hơn tôi ba tuổi, tôi thích chơi với anh.", "ta-tranh-2"],
+    ["妻子游得___丈夫快___。", "qī zi yóu de _ zhàng fu kuài _", "妻子游得比丈夫快一点儿。", "qī zi yóu de bǐ zhàng fu kuài yī diǎnr _", "Người vợ bơi nhanh hơn chồng một chút.", "ta-tranh-3"],
+    ["我们一起高高兴兴地过___。", "wǒ men yī qǐ gāo gāo xìng xìng de guò _", "我们一起高高兴兴地过新年。", "wǒ men yī qǐ gāo gāo xìng xìng de guò xīn nián", "Chúng tôi cùng nhau vui vẻ đón năm mới.", "ta-tranh-4"]
+   ]
+  }
+ ],
+ "anhCat": {
+  "ta-tranh-1": [135, 0.141, 0.149, 0.469, 0.288],
+  "ta-tranh-2": [135, 0.507, 0.149, 0.834, 0.288],
+  "ta-tranh-3": [135, 0.141, 0.347, 0.469, 0.485],
+  "ta-tranh-4": [135, 0.507, 0.347, 0.834, 0.485]
+ },
+ "vanDung": {
+  "tieuDe": "Tặng quà năm mới",
+  "viDu": [
+   ["A", "就要过新年了，我送你一个小礼物。", "jiù yào guò xīn nián le wǒ sòng nǐ yī ge xiǎo lǐ wù", "Sắp năm mới rồi, mình tặng cậu một món quà nhỏ."],
+   ["B", "这么好啊，你还给我准备了礼物。", "zhè me hǎo a nǐ hái gěi wǒ zhǔn bèi le lǐ wù", "Tốt thế, cậu còn chuẩn bị quà cho mình."],
+   ["A", "新年那天来我家吃饭吧。", "xīn nián nà tiān lái wǒ jiā chī fàn ba", "Hôm năm mới đến nhà mình ăn cơm nhé."],
+   ["B", "好啊，谢谢你！", "hǎo a xiè xie nǐ", "Được, cảm ơn cậu!"]
+  ]
+ }
+}

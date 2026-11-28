@@ -1,0 +1,5469 @@
+{
+ "loai": "bai-co-ban",
+ "version": 1,
+ "cap": 3,
+ "bai": 10,
+ "quyen": null,
+ "capNhatLuc": "2026-11-28",
+ "nguon": "Theo khung 新HSK教程 3 (New HSK Course 3), bài 10: chủ đề, từ mới, điểm ngữ pháp. Bài khoá, ví dụ, bài tập do Riyi soạn.",
+ "ten": {
+  "trung": "你明天再把书还给我",
+  "pinyin": [
+   "nǐ",
+   "míng",
+   "tiān",
+   "zài",
+   "bǎ",
+   "shū",
+   "huán",
+   "gěi",
+   "wǒ"
+  ],
+  "ghiChuBienDieu": "给 đọc thành thanh 2 khi đứng trước thanh 3 (我).",
+  "viet": "Ngày mai em hãy trả sách lại cho cô"
+ },
+ "buoi": [
+  {
+   "so": 1,
+   "ten": "Từ vựng",
+   "moTa": "Từ mới của bài, nghĩa theo ngữ cảnh, nhãn HSK 2025, câu kiểm tra"
+  },
+  {
+   "so": 2,
+   "ten": "Ngữ pháp",
+   "moTa": "Các điểm ngữ pháp, câu tự luyện, câu kiểm tra"
+  },
+  {
+   "so": 3,
+   "ten": "Chữ Hán",
+   "moTa": "Chữ HSK 3 mới của bài, chữ dễ nhầm, chữ đa âm, tập viết, câu kiểm tra"
+  },
+  {
+   "so": 4,
+   "ten": "Bài khoá",
+   "moTa": "Đọc bốn bài khoá, câu hỏi đọc hiểu"
+  },
+  {
+   "so": 5,
+   "ten": "Luyện tập",
+   "moTa": "Chọn từ điền, nối câu, đọc hiểu, trả lời câu hỏi dạng đề HSK 3"
+  },
+  {
+   "so": 6,
+   "ten": "Ôn tập",
+   "moTa": "Kiểm tra nhanh nghĩa, từ hay đi cùng nhau, đóng vai, văn hoá"
+  }
+ ],
+ "hoiThoai": [
+  {
+   "so": 1,
+   "am": null,
+   "boiCanh": {
+    "trung": "下课以后，刘小雪的同学问她怎么学数学。",
+    "pinyin": [
+     "xià",
+     "kè",
+     "yǐ",
+     "hòu",
+     "",
+     "Liú",
+     "Xiǎo",
+     "xuě",
+     "de",
+     "tóng",
+     "xué",
+     "wèn",
+     "tā",
+     "zěn",
+     "me",
+     "xué",
+     "shù",
+     "xué",
+     ""
+    ],
+    "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (雪).",
+    "viet": "Tan học, một bạn cùng lớp hỏi Lưu Tiểu Tuyết học toán thế nào."
+   },
+   "cau": [
+    {
+     "trung": "小雪，这次数学考试你又考得很好，你是怎么学的？",
+     "pinyin": [
+      "Xiǎo",
+      "xuě",
+      "",
+      "zhè",
+      "cì",
+      "shù",
+      "xué",
+      "kǎo",
+      "shì",
+      "nǐ",
+      "yòu",
+      "kǎo",
+      "de",
+      "hěn",
+      "hǎo",
+      "",
+      "nǐ",
+      "shì",
+      "zěn",
+      "me",
+      "xué",
+      "de",
+      ""
+     ],
+     "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (雪). 很 đọc thành thanh 2 khi đứng trước thanh 3 (好).",
+     "nguoi": "同学",
+     "viet": "Tiểu Tuyết, kỳ thi toán lần này cậu lại được điểm cao, cậu học thế nào vậy?",
+     "nguoiPinyin": [
+      "tóng",
+      "xué"
+     ]
+    },
+    {
+     "trung": "其实也没什么，就是上课的时候认真听，回家以后认真写作业。",
+     "pinyin": [
+      "qí",
+      "shí",
+      "yě",
+      "méi",
+      "shén",
+      "me",
+      "",
+      "jiù",
+      "shì",
+      "shàng",
+      "kè",
+      "de",
+      "shí",
+      "hou",
+      "rèn",
+      "zhēn",
+      "tīng",
+      "",
+      "huí",
+      "jiā",
+      "yǐ",
+      "hòu",
+      "rèn",
+      "zhēn",
+      "xiě",
+      "zuò",
+      "yè",
+      ""
+     ],
+     "nguoi": "刘小雪",
+     "viet": "Thật ra cũng chẳng có gì, chỉ là trong giờ học thì chăm chú nghe, về nhà thì làm bài tập cẩn thận.",
+     "nguoiPinyin": [
+      "Liú",
+      "Xiǎo",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "我上课也听，可是老师说的很多东西，下课我就忘了。",
+     "pinyin": [
+      "wǒ",
+      "shàng",
+      "kè",
+      "yě",
+      "tīng",
+      "",
+      "kě",
+      "shì",
+      "lǎo",
+      "shī",
+      "shuō",
+      "de",
+      "hěn",
+      "duō",
+      "dōng",
+      "xi",
+      "",
+      "xià",
+      "kè",
+      "wǒ",
+      "jiù",
+      "wàng",
+      "le",
+      ""
+     ],
+     "nguoi": "同学",
+     "viet": "Mình lên lớp cũng nghe, nhưng nhiều thứ cô nói, tan học là mình quên mất.",
+     "nguoiPinyin": [
+      "tóng",
+      "xué"
+     ]
+    },
+    {
+     "trung": "你记笔记吗？我把重要的地方都记在笔记本上。",
+     "pinyin": [
+      "nǐ",
+      "jì",
+      "bǐ",
+      "jì",
+      "ma",
+      "",
+      "wǒ",
+      "bǎ",
+      "zhòng",
+      "yào",
+      "de",
+      "dì",
+      "fang",
+      "dōu",
+      "jì",
+      "zài",
+      "bǐ",
+      "jì",
+      "běn",
+      "shang",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (把).",
+     "nguoi": "刘小雪",
+     "viet": "Cậu có ghi chép không? Mình ghi hết những chỗ quan trọng vào vở ghi.",
+     "nguoiPinyin": [
+      "Liú",
+      "Xiǎo",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "我很少记。老师写在黑板上的东西太多了，我记不完。",
+     "pinyin": [
+      "wǒ",
+      "hěn",
+      "shǎo",
+      "jì",
+      "",
+      "lǎo",
+      "shī",
+      "xiě",
+      "zài",
+      "hēi",
+      "bǎn",
+      "shang",
+      "de",
+      "dōng",
+      "xi",
+      "tài",
+      "duō",
+      "le",
+      "",
+      "wǒ",
+      "jì",
+      "bù",
+      "wán",
+      ""
+     ],
+     "ghiChuBienDieu": "我很少: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "nguoi": "同学",
+     "viet": "Mình ít khi ghi. Cô viết lên bảng nhiều quá, mình ghi không kịp.",
+     "nguoiPinyin": [
+      "tóng",
+      "xué"
+     ]
+    },
+    {
+     "trung": "不用都记。你可以把不懂的题记在本子上，写得清楚一点儿。",
+     "pinyin": [
+      "bù",
+      "yòng",
+      "dōu",
+      "jì",
+      "",
+      "nǐ",
+      "kě",
+      "yǐ",
+      "bǎ",
+      "bù",
+      "dǒng",
+      "de",
+      "tí",
+      "jì",
+      "zài",
+      "běn",
+      "zi",
+      "shang",
+      "",
+      "xiě",
+      "de",
+      "qīng",
+      "chu",
+      "yī",
+      "diǎnr",
+      "",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (用). 一 đọc thành yì vì đứng trước thanh 3 (点). 你可以把: có 4 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "nguoi": "刘小雪",
+     "viet": "Không cần ghi hết. Cậu có thể ghi những bài chưa hiểu vào vở, viết rõ ràng một chút.",
+     "nguoiPinyin": [
+      "Liú",
+      "Xiǎo",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "记好了以后呢？",
+     "pinyin": [
+      "jì",
+      "hǎo",
+      "le",
+      "yǐ",
+      "hòu",
+      "ne",
+      ""
+     ],
+     "nguoi": "同学",
+     "viet": "Ghi xong rồi thì sao?",
+     "nguoiPinyin": [
+      "tóng",
+      "xué"
+     ]
+    },
+    {
+     "trung": "回家写作业以前，我都把笔记看一遍；考试以前，再看一遍。",
+     "pinyin": [
+      "huí",
+      "jiā",
+      "xiě",
+      "zuò",
+      "yè",
+      "yǐ",
+      "qián",
+      "",
+      "wǒ",
+      "dōu",
+      "bǎ",
+      "bǐ",
+      "jì",
+      "kàn",
+      "yī",
+      "biàn",
+      "",
+      "kǎo",
+      "shì",
+      "yǐ",
+      "qián",
+      "",
+      "zài",
+      "kàn",
+      "yī",
+      "biàn",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (遍). 一 đọc thành yí vì đứng trước thanh 4 (遍). 把 đọc thành thanh 2 khi đứng trước thanh 3 (笔).",
+     "nguoi": "刘小雪",
+     "viet": "Về nhà trước khi làm bài tập, mình đều xem lại vở ghi một lượt; trước khi thi lại xem thêm một lượt nữa.",
+     "nguoiPinyin": [
+      "Liú",
+      "Xiǎo",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "这个方法好！从今天开始，我也把笔记本放在桌子上，上课认真记。",
+     "pinyin": [
+      "zhè",
+      "ge",
+      "fāng",
+      "fǎ",
+      "hǎo",
+      "",
+      "cóng",
+      "jīn",
+      "tiān",
+      "kāi",
+      "shǐ",
+      "",
+      "wǒ",
+      "yě",
+      "bǎ",
+      "bǐ",
+      "jì",
+      "běn",
+      "fàng",
+      "zài",
+      "zhuō",
+      "zi",
+      "shang",
+      "",
+      "shàng",
+      "kè",
+      "rèn",
+      "zhēn",
+      "jì",
+      ""
+     ],
+     "ghiChuBienDieu": "法 đọc thành thanh 2 khi đứng trước thanh 3 (好). 我也把笔: có 4 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "nguoi": "同学",
+     "viet": "Cách này hay đấy! Từ hôm nay, mình cũng để vở ghi lên bàn, trong giờ học chăm chỉ ghi chép.",
+     "nguoiPinyin": [
+      "tóng",
+      "xué"
+     ]
+    },
+    {
+     "trung": "好啊，希望你的数学成绩也能提高！",
+     "pinyin": [
+      "hǎo",
+      "a",
+      "",
+      "xī",
+      "wàng",
+      "nǐ",
+      "de",
+      "shù",
+      "xué",
+      "chéng",
+      "jì",
+      "yě",
+      "néng",
+      "tí",
+      "gāo",
+      ""
+     ],
+     "nguoi": "刘小雪",
+     "viet": "Hay đấy, mong là điểm toán của cậu cũng sẽ tiến bộ!",
+     "nguoiPinyin": [
+      "Liú",
+      "Xiǎo",
+      "xuě"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "数学",
+     "pinyin": [
+      "shù",
+      "xué"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "môn toán",
+     "idTuVung": "tu-0846",
+     "capHsk": 3
+    },
+    {
+     "trung": "认真",
+     "pinyin": [
+      "rèn",
+      "zhēn"
+     ],
+     "tuLoai": "tính từ",
+     "viet": "chăm chỉ, nghiêm túc, chú tâm",
+     "idTuVung": "tu-0816",
+     "capHsk": 3
+    },
+    {
+     "trung": "笔记",
+     "pinyin": [
+      "bǐ",
+      "jì"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "ghi chép, bài ghi (记笔记: ghi chép)",
+     "idTuVung": "tu-0527",
+     "capHsk": 3
+    },
+    {
+     "trung": "清楚",
+     "pinyin": [
+      "qīng",
+      "chu"
+     ],
+     "tuLoai": "tính từ / động từ",
+     "viet": "rõ ràng; hiểu rõ",
+     "idTuVung": "tu-0805",
+     "capHsk": 3
+    },
+    {
+     "trung": "黑板",
+     "pinyin": [
+      "hēi",
+      "bǎn"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "bảng đen",
+     "idTuVung": "tu-0668",
+     "capHsk": 3
+    },
+    {
+     "trung": "把",
+     "pinyin": [
+      "bǎ"
+     ],
+     "tuLoai": "giới từ",
+     "viet": "(đưa tân ngữ lên trước động từ)",
+     "idTuVung": "tu-0506",
+     "capHsk": 3
+    },
+    {
+     "trung": "作业",
+     "pinyin": [
+      "zuò",
+      "yè"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "bài tập (về nhà)",
+     "idTuVung": "tu-1000",
+     "capHsk": 3
+    },
+    {
+     "trung": "遍",
+     "pinyin": [
+      "biàn"
+     ],
+     "tuLoai": "lượng từ",
+     "viet": "lượt, lần (làm từ đầu đến cuối)",
+     "idTuVung": "tu-0521",
+     "capHsk": 3
+    },
+    {
+     "trung": "提高",
+     "pinyin": [
+      "tí",
+      "gāo"
+     ],
+     "tuLoai": "động từ",
+     "viet": "nâng cao",
+     "idTuVung": "tu-0854",
+     "capHsk": 3
+    }
+   ],
+   "tenRieng": [
+    {
+     "trung": "刘小雪",
+     "pinyin": [
+      "Liú",
+      "Xiǎo",
+      "xuě"
+     ],
+     "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (雪).",
+     "viet": "Lưu Tiểu Tuyết (con gái của Lưu Minh và Vương Nhất Tuyết)"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": {
+      "trung": "刘小雪把重要的地方记在哪儿？",
+      "pinyin": [
+       "Liú",
+       "Xiǎo",
+       "xuě",
+       "bǎ",
+       "zhòng",
+       "yào",
+       "de",
+       "dì",
+       "fang",
+       "jì",
+       "zài",
+       "nǎr",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "小雪把: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "黑板上",
+       "pinyin": [
+        "hēi",
+        "bǎn",
+        "shang"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "笔记本上",
+       "pinyin": [
+        "bǐ",
+        "jì",
+        "běn",
+        "shang"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "书上",
+       "pinyin": [
+        "shū",
+        "shang"
+       ]
+      }
+     ],
+     "dapAn": "B"
+    },
+    {
+     "hoi": {
+      "trung": "刘小雪什么时候看笔记？",
+      "pinyin": [
+       "Liú",
+       "Xiǎo",
+       "xuě",
+       "shén",
+       "me",
+       "shí",
+       "hou",
+       "kàn",
+       "bǐ",
+       "jì",
+       ""
+      ],
+      "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (雪)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "上课的时候",
+       "pinyin": [
+        "shàng",
+        "kè",
+        "de",
+        "shí",
+        "hou"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "写作业以前和考试以前",
+       "pinyin": [
+        "xiě",
+        "zuò",
+        "yè",
+        "yǐ",
+        "qián",
+        "hé",
+        "kǎo",
+        "shì",
+        "yǐ",
+        "qián"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "每天早上",
+       "pinyin": [
+        "měi",
+        "tiān",
+        "zǎo",
+        "shang"
+       ]
+      }
+     ],
+     "dapAn": "B"
+    }
+   ]
+  },
+  {
+   "so": 2,
+   "am": null,
+   "boiCanh": {
+    "trung": "在教室里，刘小雪和同学在说昨天的考试。",
+    "pinyin": [
+     "zài",
+     "jiào",
+     "shì",
+     "li",
+     "",
+     "Liú",
+     "Xiǎo",
+     "xuě",
+     "hé",
+     "tóng",
+     "xué",
+     "zài",
+     "shuō",
+     "zuó",
+     "tiān",
+     "de",
+     "kǎo",
+     "shì",
+     ""
+    ],
+    "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (雪).",
+    "viet": "Trong lớp học, Lưu Tiểu Tuyết và bạn cùng lớp đang nói về bài thi hôm qua."
+   },
+   "cau": [
+    {
+     "trung": "小雪，昨天的历史考试难不难？",
+     "pinyin": [
+      "Xiǎo",
+      "xuě",
+      "",
+      "zuó",
+      "tiān",
+      "de",
+      "lì",
+      "shǐ",
+      "kǎo",
+      "shì",
+      "nán",
+      "bù",
+      "nán",
+      ""
+     ],
+     "ghiChuBienDieu": "不 trong 难不难 đọc nhẹ (thanh nhẹ). 小 đọc thành thanh 2 khi đứng trước thanh 3 (雪). 史 đọc thành thanh 2 khi đứng trước thanh 3 (考).",
+     "nguoi": "同学",
+     "viet": "Tiểu Tuyết, bài thi lịch sử hôm qua có khó không?",
+     "nguoiPinyin": [
+      "tóng",
+      "xué"
+     ]
+    },
+    {
+     "trung": "有点儿难，最后两个题我没写完。你呢？",
+     "pinyin": [
+      "yǒu",
+      "diǎnr",
+      "",
+      "nán",
+      "",
+      "zuì",
+      "hòu",
+      "liǎng",
+      "ge",
+      "tí",
+      "wǒ",
+      "méi",
+      "xiě",
+      "wán",
+      "",
+      "nǐ",
+      "ne",
+      ""
+     ],
+     "ghiChuBienDieu": "有 đọc thành thanh 2 khi đứng trước thanh 3 (点).",
+     "nguoi": "刘小雪",
+     "viet": "Hơi khó, hai câu cuối mình làm không kịp. Còn cậu?",
+     "nguoiPinyin": [
+      "Liú",
+      "Xiǎo",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "别说了，我考得很差。我没看清楚题的要求，把答案写到别的地方了。",
+     "pinyin": [
+      "bié",
+      "shuō",
+      "le",
+      "",
+      "wǒ",
+      "kǎo",
+      "de",
+      "hěn",
+      "chà",
+      "",
+      "wǒ",
+      "méi",
+      "kàn",
+      "qīng",
+      "chu",
+      "tí",
+      "de",
+      "yāo",
+      "qiú",
+      "",
+      "bǎ",
+      "dá",
+      "àn",
+      "xiě",
+      "dào",
+      "bié",
+      "de",
+      "dì",
+      "fang",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (考).",
+     "nguoi": "同学",
+     "viet": "Đừng nhắc nữa, mình làm bài tệ lắm. Mình không đọc kỹ yêu cầu của đề, viết đáp án vào chỗ khác mất rồi.",
+     "nguoiPinyin": [
+      "tóng",
+      "xué"
+     ]
+    },
+    {
+     "trung": "一次没考好没关系，下次小心一点儿就行了。",
+     "pinyin": [
+      "yī",
+      "cì",
+      "méi",
+      "kǎo",
+      "hǎo",
+      "méi",
+      "guān",
+      "xi",
+      "",
+      "xià",
+      "cì",
+      "xiǎo",
+      "xīn",
+      "yī",
+      "diǎnr",
+      "",
+      "jiù",
+      "xíng",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (次). 一 đọc thành yì vì đứng trước thanh 3 (点). 考 đọc thành thanh 2 khi đứng trước thanh 3 (好).",
+     "nguoi": "刘小雪",
+     "viet": "Một lần thi không tốt cũng không sao, lần sau cẩn thận hơn là được.",
+     "nguoiPinyin": [
+      "Liú",
+      "Xiǎo",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "明天还有外语考试呢，我还没复习好。",
+     "pinyin": [
+      "míng",
+      "tiān",
+      "hái",
+      "yǒu",
+      "wài",
+      "yǔ",
+      "kǎo",
+      "shì",
+      "ne",
+      "",
+      "wǒ",
+      "hái",
+      "méi",
+      "fù",
+      "xí",
+      "hǎo",
+      ""
+     ],
+     "ghiChuBienDieu": "语 đọc thành thanh 2 khi đứng trước thanh 3 (考).",
+     "nguoi": "同学",
+     "viet": "Mai còn thi ngoại ngữ nữa, mình vẫn chưa ôn xong.",
+     "nguoiPinyin": [
+      "tóng",
+      "xué"
+     ]
+    },
+    {
+     "trung": "那咱们一起复习吧。",
+     "pinyin": [
+      "nà",
+      "zán",
+      "men",
+      "yī",
+      "qǐ",
+      "fù",
+      "xí",
+      "ba",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (起).",
+     "nguoi": "刘小雪",
+     "viet": "Vậy bọn mình cùng ôn nhé.",
+     "nguoiPinyin": [
+      "Liú",
+      "Xiǎo",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "太好了！在外语学习上，我遇到的问题特别多，可以问你吗？",
+     "pinyin": [
+      "tài",
+      "hǎo",
+      "le",
+      "",
+      "zài",
+      "wài",
+      "yǔ",
+      "xué",
+      "xí",
+      "shang",
+      "",
+      "wǒ",
+      "yù",
+      "dào",
+      "de",
+      "wèn",
+      "tí",
+      "tè",
+      "bié",
+      "duō",
+      "",
+      "kě",
+      "yǐ",
+      "wèn",
+      "nǐ",
+      "ma",
+      ""
+     ],
+     "ghiChuBienDieu": "可 đọc thành thanh 2 khi đứng trước thanh 3 (以).",
+     "nguoi": "同学",
+     "viet": "Tốt quá! Về mặt học ngoại ngữ, mình gặp rất nhiều vấn đề, mình hỏi cậu được không?",
+     "nguoiPinyin": [
+      "tóng",
+      "xué"
+     ]
+    },
+    {
+     "trung": "当然可以。你看，哪个题不会？",
+     "pinyin": [
+      "dāng",
+      "rán",
+      "kě",
+      "yǐ",
+      "",
+      "nǐ",
+      "kàn",
+      "",
+      "nǎ",
+      "ge",
+      "tí",
+      "bù",
+      "huì",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (会). 可 đọc thành thanh 2 khi đứng trước thanh 3 (以).",
+     "nguoi": "刘小雪",
+     "viet": "Tất nhiên là được. Cậu xem, câu nào không làm được?",
+     "nguoiPinyin": [
+      "Liú",
+      "Xiǎo",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "就是这个，我想了半天也不知道怎么做。",
+     "pinyin": [
+      "jiù",
+      "shì",
+      "zhè",
+      "ge",
+      "",
+      "wǒ",
+      "xiǎng",
+      "le",
+      "bàn",
+      "tiān",
+      "yě",
+      "bù",
+      "zhī",
+      "dào",
+      "zěn",
+      "me",
+      "zuò",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (想).",
+     "nguoi": "同学",
+     "viet": "Câu này đây, mình nghĩ mãi mà vẫn không biết làm thế nào.",
+     "nguoiPinyin": [
+      "tóng",
+      "xué"
+     ]
+    },
+    {
+     "trung": "这个题我也没做对。李老师现在应该在办公室，我们去问问她吧。",
+     "pinyin": [
+      "zhè",
+      "ge",
+      "tí",
+      "wǒ",
+      "yě",
+      "méi",
+      "zuò",
+      "duì",
+      "",
+      "Lǐ",
+      "lǎo",
+      "shī",
+      "xiàn",
+      "zài",
+      "yīng",
+      "gāi",
+      "zài",
+      "bàn",
+      "gōng",
+      "shì",
+      "",
+      "wǒ",
+      "men",
+      "qù",
+      "wèn",
+      "wen",
+      "tā",
+      "ba",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (也). 李 đọc thành thanh 2 khi đứng trước thanh 3 (老).",
+     "nguoi": "刘小雪",
+     "viet": "Câu này mình cũng làm sai. Giờ này chắc cô Lý đang ở phòng giáo viên, bọn mình đi hỏi cô đi.",
+     "nguoiPinyin": [
+      "Liú",
+      "Xiǎo",
+      "xuě"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "历史",
+     "pinyin": [
+      "lì",
+      "shǐ"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "lịch sử (môn học)",
+     "idTuVung": "tu-0757",
+     "capHsk": 3
+    },
+    {
+     "trung": "难",
+     "pinyin": [
+      "nán"
+     ],
+     "tuLoai": "tính từ",
+     "viet": "khó",
+     "idTuVung": "tu-0775",
+     "capHsk": 3
+    },
+    {
+     "trung": "要求",
+     "pinyin": [
+      "yāo",
+      "qiú"
+     ],
+     "tuLoai": "danh từ / động từ",
+     "viet": "yêu cầu",
+     "idTuVung": "tu-0919",
+     "capHsk": 3
+    },
+    {
+     "trung": "差",
+     "pinyin": [
+      "chà"
+     ],
+     "tuLoai": "tính từ / động từ",
+     "viet": "kém, tệ; thiếu",
+     "idTuVung": "tu-0551",
+     "capHsk": 3
+    },
+    {
+     "trung": "复习",
+     "pinyin": [
+      "fù",
+      "xí"
+     ],
+     "tuLoai": "động từ",
+     "viet": "ôn tập",
+     "idTuVung": "tu-0634",
+     "capHsk": 3
+    },
+    {
+     "trung": "外语",
+     "pinyin": [
+      "wài",
+      "yǔ"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "ngoại ngữ",
+     "idTuVung": "tu-0867",
+     "capHsk": 3
+    },
+    {
+     "trung": "当然",
+     "pinyin": [
+      "dāng",
+      "rán"
+     ],
+     "tuLoai": "phó từ",
+     "viet": "đương nhiên, tất nhiên",
+     "idTuVung": "tu-0574",
+     "capHsk": 3
+    },
+    {
+     "trung": "遇到",
+     "pinyin": [
+      "yù",
+      "dào"
+     ],
+     "tuLoai": "động từ",
+     "viet": "gặp, gặp phải",
+     "idTuVung": "tu-0953",
+     "capHsk": 3
+    },
+    {
+     "trung": "办公室",
+     "pinyin": [
+      "bàn",
+      "gōng",
+      "shì"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "văn phòng; phòng giáo viên",
+     "idTuVung": "tu-0510",
+     "capHsk": 3
+    }
+   ],
+   "tenRieng": [
+    {
+     "trung": "李老师",
+     "pinyin": [
+      "Lǐ",
+      "lǎo",
+      "shī"
+     ],
+     "ghiChuBienDieu": "李 đọc thành thanh 2 khi đứng trước thanh 3 (老).",
+     "viet": "cô Lý (giáo viên)"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": {
+      "trung": "同学的历史考试考得怎么样？",
+      "pinyin": [
+       "tóng",
+       "xué",
+       "de",
+       "lì",
+       "shǐ",
+       "kǎo",
+       "shì",
+       "kǎo",
+       "de",
+       "zěn",
+       "me",
+       "yàng",
+       ""
+      ],
+      "ghiChuBienDieu": "史 đọc thành thanh 2 khi đứng trước thanh 3 (考)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "很好",
+       "pinyin": [
+        "hěn",
+        "hǎo"
+       ],
+       "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (好)."
+      },
+      {
+       "ma": "B",
+       "trung": "很差",
+       "pinyin": [
+        "hěn",
+        "chà"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "还可以",
+       "pinyin": [
+        "hái",
+        "kě",
+        "yǐ"
+       ],
+       "ghiChuBienDieu": "可 đọc thành thanh 2 khi đứng trước thanh 3 (以)."
+      }
+     ],
+     "dapAn": "B"
+    },
+    {
+     "hoi": {
+      "trung": "他们要去办公室做什么？",
+      "pinyin": [
+       "tā",
+       "men",
+       "yào",
+       "qù",
+       "bàn",
+       "gōng",
+       "shì",
+       "zuò",
+       "shén",
+       "me",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "问李老师问题",
+       "pinyin": [
+        "wèn",
+        "Lǐ",
+        "lǎo",
+        "shī",
+        "wèn",
+        "tí"
+       ],
+       "ghiChuBienDieu": "李 đọc thành thanh 2 khi đứng trước thanh 3 (老)."
+      },
+      {
+       "ma": "B",
+       "trung": "交作业",
+       "pinyin": [
+        "jiāo",
+        "zuò",
+        "yè"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "参加考试",
+       "pinyin": [
+        "cān",
+        "jiā",
+        "kǎo",
+        "shì"
+       ]
+      }
+     ],
+     "dapAn": "A"
+    }
+   ]
+  },
+  {
+   "so": 3,
+   "am": null,
+   "boiCanh": {
+    "trung": "在李老师的办公室，刘小雪和同学问李老师外语题。",
+    "pinyin": [
+     "zài",
+     "Lǐ",
+     "lǎo",
+     "shī",
+     "de",
+     "bàn",
+     "gōng",
+     "shì",
+     "",
+     "Liú",
+     "Xiǎo",
+     "xuě",
+     "hé",
+     "tóng",
+     "xué",
+     "wèn",
+     "Lǐ",
+     "lǎo",
+     "shī",
+     "wài",
+     "yǔ",
+     "tí",
+     ""
+    ],
+    "ghiChuBienDieu": "李 đọc thành thanh 2 khi đứng trước thanh 3 (老). 小 đọc thành thanh 2 khi đứng trước thanh 3 (雪). 李 đọc thành thanh 2 khi đứng trước thanh 3 (老).",
+    "viet": "Ở phòng làm việc của cô Lý, Lưu Tiểu Tuyết và bạn cùng lớp hỏi cô bài ngoại ngữ."
+   },
+   "cau": [
+    {
+     "trung": "李老师，您现在有时间吗？我们有几个题不明白。",
+     "pinyin": [
+      "Lǐ",
+      "lǎo",
+      "shī",
+      "",
+      "nín",
+      "xiàn",
+      "zài",
+      "yǒu",
+      "shí",
+      "jiān",
+      "ma",
+      "",
+      "wǒ",
+      "men",
+      "yǒu",
+      "jǐ",
+      "ge",
+      "tí",
+      "bù",
+      "míng",
+      "bai",
+      ""
+     ],
+     "ghiChuBienDieu": "李 đọc thành thanh 2 khi đứng trước thanh 3 (老). 有 đọc thành thanh 2 khi đứng trước thanh 3 (几).",
+     "nguoi": "刘小雪",
+     "viet": "Cô Lý ơi, bây giờ cô có thời gian không ạ? Bọn em có mấy bài chưa hiểu.",
+     "nguoiPinyin": [
+      "Liú",
+      "Xiǎo",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "有，进来吧。你们把书放在桌子上，哪个题？",
+     "pinyin": [
+      "yǒu",
+      "",
+      "jìn",
+      "lái",
+      "ba",
+      "",
+      "nǐ",
+      "men",
+      "bǎ",
+      "shū",
+      "fàng",
+      "zài",
+      "zhuō",
+      "zi",
+      "shang",
+      "",
+      "nǎ",
+      "ge",
+      "tí",
+      ""
+     ],
+     "nguoi": "李老师",
+     "viet": "Có, vào đi. Các em để sách lên bàn, bài nào nào?",
+     "nguoiPinyin": [
+      "Lǐ",
+      "lǎo",
+      "shī"
+     ]
+    },
+    {
+     "trung": "第十二页的这个对话，最后两句话我们都看不懂。",
+     "pinyin": [
+      "dì",
+      "shí",
+      "èr",
+      "yè",
+      "de",
+      "zhè",
+      "ge",
+      "duì",
+      "huà",
+      "",
+      "zuì",
+      "hòu",
+      "liǎng",
+      "jù",
+      "huà",
+      "wǒ",
+      "men",
+      "dōu",
+      "kàn",
+      "bù",
+      "dǒng",
+      ""
+     ],
+     "nguoi": "同学",
+     "viet": "Đoạn hội thoại này ở trang mười hai, hai câu cuối bọn em đều đọc không hiểu.",
+     "nguoiPinyin": [
+      "tóng",
+      "xué"
+     ]
+    },
+    {
+     "trung": "这两个句子我上课的时候讲过，你们没记笔记吗？",
+     "pinyin": [
+      "zhè",
+      "liǎng",
+      "ge",
+      "jù",
+      "zi",
+      "wǒ",
+      "shàng",
+      "kè",
+      "de",
+      "shí",
+      "hou",
+      "jiǎng",
+      "guo",
+      "",
+      "nǐ",
+      "men",
+      "méi",
+      "jì",
+      "bǐ",
+      "jì",
+      "ma",
+      ""
+     ],
+     "nguoi": "李老师",
+     "viet": "Hai câu này cô đã giảng trên lớp rồi, các em không ghi chép à?",
+     "nguoiPinyin": [
+      "Lǐ",
+      "lǎo",
+      "shī"
+     ]
+    },
+    {
+     "trung": "记了，可是我们还是不太明白。",
+     "pinyin": [
+      "jì",
+      "le",
+      "",
+      "kě",
+      "shì",
+      "wǒ",
+      "men",
+      "hái",
+      "shi",
+      "bù",
+      "tài",
+      "míng",
+      "bai",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (太).",
+     "nguoi": "刘小雪",
+     "viet": "Có ghi ạ, nhưng bọn em vẫn chưa hiểu lắm.",
+     "nguoiPinyin": [
+      "Liú",
+      "Xiǎo",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "没关系，我再给你们讲一遍。你们先把这两句读一读。",
+     "pinyin": [
+      "méi",
+      "guān",
+      "xi",
+      "",
+      "wǒ",
+      "zài",
+      "gěi",
+      "nǐ",
+      "men",
+      "jiǎng",
+      "yī",
+      "biàn",
+      "",
+      "nǐ",
+      "men",
+      "xiān",
+      "bǎ",
+      "zhè",
+      "liǎng",
+      "jù",
+      "dú",
+      "yī",
+      "dú",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (遍). 一 trong 读一读 đọc nhẹ (thanh nhẹ). 给 đọc thành thanh 2 khi đứng trước thanh 3 (你).",
+     "nguoi": "李老师",
+     "viet": "Không sao, cô giảng lại cho các em một lượt. Các em đọc thử hai câu này trước đi.",
+     "nguoiPinyin": [
+      "Lǐ",
+      "lǎo",
+      "shī"
+     ]
+    },
+    {
+     "trung": "啊，我明白了！原来是这个意思，一点儿都不难。",
+     "pinyin": [
+      "a",
+      "",
+      "wǒ",
+      "míng",
+      "bai",
+      "le",
+      "",
+      "yuán",
+      "lái",
+      "shì",
+      "zhè",
+      "ge",
+      "yì",
+      "si",
+      "",
+      "yī",
+      "diǎnr",
+      "",
+      "dōu",
+      "bù",
+      "nán",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (点).",
+     "nguoi": "同学",
+     "viet": "À, em hiểu rồi! Hoá ra là ý này, chẳng khó chút nào.",
+     "nguoiPinyin": [
+      "tóng",
+      "xué"
+     ]
+    },
+    {
+     "trung": "我这儿有一本书，上面的练习很有用。你们拿回去做一做，下星期再把书还给我。",
+     "pinyin": [
+      "wǒ",
+      "zhèr",
+      "",
+      "yǒu",
+      "yī",
+      "běn",
+      "shū",
+      "",
+      "shàng",
+      "miàn",
+      "de",
+      "liàn",
+      "xí",
+      "hěn",
+      "yǒu",
+      "yòng",
+      "",
+      "nǐ",
+      "men",
+      "ná",
+      "huí",
+      "qù",
+      "zuò",
+      "yi",
+      "zuò",
+      "",
+      "xià",
+      "xīng",
+      "qī",
+      "zài",
+      "bǎ",
+      "shū",
+      "huán",
+      "gěi",
+      "wǒ",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (本). 一 trong 做一做 đọc nhẹ (thanh nhẹ). 很 đọc thành thanh 2 khi đứng trước thanh 3 (有). 给 đọc thành thanh 2 khi đứng trước thanh 3 (我).",
+     "nguoi": "李老师",
+     "viet": "Cô có một cuốn sách, bài luyện tập trong đó rất có ích. Các em mang về làm thử, tuần sau hãy trả sách cho cô.",
+     "nguoiPinyin": [
+      "Lǐ",
+      "lǎo",
+      "shī"
+     ]
+    },
+    {
+     "trung": "谢谢李老师！做完以后，我们马上把书还给您。",
+     "pinyin": [
+      "xiè",
+      "xie",
+      "Lǐ",
+      "lǎo",
+      "shī",
+      "",
+      "zuò",
+      "wán",
+      "yǐ",
+      "hòu",
+      "",
+      "wǒ",
+      "men",
+      "mǎ",
+      "shàng",
+      "bǎ",
+      "shū",
+      "huán",
+      "gěi",
+      "nín",
+      ""
+     ],
+     "ghiChuBienDieu": "李 đọc thành thanh 2 khi đứng trước thanh 3 (老).",
+     "nguoi": "刘小雪",
+     "viet": "Cảm ơn cô Lý! Làm xong bọn em sẽ trả sách cho cô ngay.",
+     "nguoiPinyin": [
+      "Liú",
+      "Xiǎo",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "不客气。以后遇到不明白的地方，就来办公室找我。",
+     "pinyin": [
+      "bù",
+      "kè",
+      "qi",
+      "",
+      "yǐ",
+      "hòu",
+      "yù",
+      "dào",
+      "bù",
+      "míng",
+      "bai",
+      "de",
+      "dì",
+      "fang",
+      "",
+      "jiù",
+      "lái",
+      "bàn",
+      "gōng",
+      "shì",
+      "zhǎo",
+      "wǒ",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (客). 找 đọc thành thanh 2 khi đứng trước thanh 3 (我).",
+     "nguoi": "李老师",
+     "viet": "Không có gì. Sau này gặp chỗ nào không hiểu thì cứ đến phòng giáo viên tìm cô.",
+     "nguoiPinyin": [
+      "Lǐ",
+      "lǎo",
+      "shī"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "页",
+     "pinyin": [
+      "yè"
+     ],
+     "tuLoai": "lượng từ",
+     "viet": "trang",
+     "idTuVung": "tu-0921",
+     "capHsk": 3
+    },
+    {
+     "trung": "对话",
+     "pinyin": [
+      "duì",
+      "huà"
+     ],
+     "tuLoai": "danh từ / động từ",
+     "viet": "đoạn hội thoại; đối thoại",
+     "idTuVung": "tu-0609",
+     "capHsk": 3
+    },
+    {
+     "trung": "明白",
+     "pinyin": [
+      "míng",
+      "bai"
+     ],
+     "tuLoai": "động từ / tính từ",
+     "viet": "hiểu; rõ ràng",
+     "idTuVung": "tu-0771",
+     "capHsk": 3
+    },
+    {
+     "trung": "讲",
+     "pinyin": [
+      "jiǎng"
+     ],
+     "tuLoai": "động từ",
+     "viet": "giảng, giải thích; nói",
+     "idTuVung": "tu-0696",
+     "capHsk": 3
+    },
+    {
+     "trung": "句",
+     "pinyin": [
+      "jù"
+     ],
+     "tuLoai": "lượng từ",
+     "viet": "câu (lượng từ cho lời nói)",
+     "idTuVung": "tu-0722",
+     "capHsk": 3
+    },
+    {
+     "trung": "句子",
+     "pinyin": [
+      "jù",
+      "zi"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "câu",
+     "idTuVung": "tu-0724",
+     "capHsk": 3
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": {
+      "trung": "他们不明白的对话在第几页？",
+      "pinyin": [
+       "tā",
+       "men",
+       "bù",
+       "míng",
+       "bai",
+       "de",
+       "duì",
+       "huà",
+       "zài",
+       "dì",
+       "jǐ",
+       "yè",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "第二页",
+       "pinyin": [
+        "dì",
+        "èr",
+        "yè"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "第十页",
+       "pinyin": [
+        "dì",
+        "shí",
+        "yè"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "第十二页",
+       "pinyin": [
+        "dì",
+        "shí",
+        "èr",
+        "yè"
+       ]
+      }
+     ],
+     "dapAn": "C"
+    },
+    {
+     "hoi": {
+      "trung": "李老师让他们什么时候把书还给她？",
+      "pinyin": [
+       "Lǐ",
+       "lǎo",
+       "shī",
+       "ràng",
+       "tā",
+       "men",
+       "shén",
+       "me",
+       "shí",
+       "hou",
+       "bǎ",
+       "shū",
+       "huán",
+       "gěi",
+       "tā",
+       ""
+      ],
+      "ghiChuBienDieu": "李 đọc thành thanh 2 khi đứng trước thanh 3 (老)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "明天",
+       "pinyin": [
+        "míng",
+        "tiān"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "下星期",
+       "pinyin": [
+        "xià",
+        "xīng",
+        "qī"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "考试以后",
+       "pinyin": [
+        "kǎo",
+        "shì",
+        "yǐ",
+        "hòu"
+       ]
+      }
+     ],
+     "dapAn": "B"
+    }
+   ]
+  },
+  {
+   "so": 4,
+   "am": null,
+   "boiCanh": {
+    "trung": "在家里，刘小雪给白家月写邮件。",
+    "pinyin": [
+     "zài",
+     "jiā",
+     "li",
+     "",
+     "Liú",
+     "Xiǎo",
+     "xuě",
+     "gěi",
+     "Bái",
+     "Jiā",
+     "yuè",
+     "xiě",
+     "yóu",
+     "jiàn",
+     ""
+    ],
+    "ghiChuBienDieu": "小雪给: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+    "viet": "Ở nhà, Lưu Tiểu Tuyết viết email cho Bạch Gia Nguyệt."
+   },
+   "doanVan": true,
+   "dauDoan": [
+    0,
+    1,
+    6
+   ],
+   "cau": [
+    {
+     "trung": "家月姐姐，你最近怎么样？学习忙不忙？",
+     "pinyin": [
+      "Jiā",
+      "yuè",
+      "jiě",
+      "jie",
+      "",
+      "nǐ",
+      "zuì",
+      "jìn",
+      "zěn",
+      "me",
+      "yàng",
+      "",
+      "xué",
+      "xí",
+      "máng",
+      "bù",
+      "máng",
+      ""
+     ],
+     "ghiChuBienDieu": "不 trong 忙不忙 đọc nhẹ (thanh nhẹ).",
+     "viet": "Chị Gia Nguyệt ơi, dạo này chị thế nào? Việc học có bận không?"
+    },
+    {
+     "trung": "我现在上初中一年级了，学习比小学的时候忙多了。",
+     "pinyin": [
+      "wǒ",
+      "xiàn",
+      "zài",
+      "shàng",
+      "chū",
+      "zhōng",
+      "yī",
+      "nián",
+      "jí",
+      "le",
+      "",
+      "xué",
+      "xí",
+      "bǐ",
+      "xiǎo",
+      "xué",
+      "de",
+      "shí",
+      "hou",
+      "máng",
+      "duō",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (年). 比 đọc thành thanh 2 khi đứng trước thanh 3 (小).",
+     "viet": "Bây giờ em lên lớp một cấp hai (lớp bảy) rồi, việc học bận hơn hồi tiểu học nhiều."
+    },
+    {
+     "trung": "中国的学生一般小学上六年，初中上三年，高中也上三年。",
+     "pinyin": [
+      "Zhōng",
+      "guó",
+      "de",
+      "xué",
+      "sheng",
+      "yī",
+      "bān",
+      "xiǎo",
+      "xué",
+      "shàng",
+      "liù",
+      "nián",
+      "",
+      "chū",
+      "zhōng",
+      "shàng",
+      "sān",
+      "nián",
+      "",
+      "gāo",
+      "zhōng",
+      "yě",
+      "shàng",
+      "sān",
+      "nián",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (般).",
+     "viet": "Học sinh Trung Quốc thường học tiểu học sáu năm, cấp hai ba năm, cấp ba cũng ba năm."
+    },
+    {
+     "trung": "后年我就要考高中了，所以现在我每天都很努力。",
+     "pinyin": [
+      "hòu",
+      "nián",
+      "wǒ",
+      "jiù",
+      "yào",
+      "kǎo",
+      "gāo",
+      "zhōng",
+      "le",
+      "",
+      "suǒ",
+      "yǐ",
+      "xiàn",
+      "zài",
+      "wǒ",
+      "měi",
+      "tiān",
+      "dōu",
+      "hěn",
+      "nǔ",
+      "lì",
+      ""
+     ],
+     "ghiChuBienDieu": "所 đọc thành thanh 2 khi đứng trước thanh 3 (以). 我 đọc thành thanh 2 khi đứng trước thanh 3 (每). 很 đọc thành thanh 2 khi đứng trước thanh 3 (努).",
+     "viet": "Năm sau nữa là em thi vào cấp ba rồi, nên bây giờ ngày nào em cũng rất cố gắng."
+    },
+    {
+     "trung": "在这次外语考试中，我考了全班第一！",
+     "pinyin": [
+      "zài",
+      "zhè",
+      "cì",
+      "wài",
+      "yǔ",
+      "kǎo",
+      "shì",
+      "zhōng",
+      "",
+      "wǒ",
+      "kǎo",
+      "le",
+      "quán",
+      "bān",
+      "dì",
+      "yī",
+      ""
+     ],
+     "ghiChuBienDieu": "语 đọc thành thanh 2 khi đứng trước thanh 3 (考). 我 đọc thành thanh 2 khi đứng trước thanh 3 (考).",
+     "viet": "Trong kỳ thi ngoại ngữ lần này, em đứng nhất cả lớp!"
+    },
+    {
+     "trung": "在你的帮助下，我的外语越来越好了，真的非常谢谢你！",
+     "pinyin": [
+      "zài",
+      "nǐ",
+      "de",
+      "bāng",
+      "zhù",
+      "xià",
+      "",
+      "wǒ",
+      "de",
+      "wài",
+      "yǔ",
+      "yuè",
+      "lái",
+      "yuè",
+      "hǎo",
+      "le",
+      "",
+      "zhēn",
+      "de",
+      "fēi",
+      "cháng",
+      "xiè",
+      "xie",
+      "nǐ",
+      ""
+     ],
+     "viet": "Nhờ có chị giúp đỡ, ngoại ngữ của em ngày càng tốt hơn, em thật sự rất cảm ơn chị!"
+    },
+    {
+     "trung": "上次你借给我的那本外语书，我已经看了两遍了。",
+     "pinyin": [
+      "shàng",
+      "cì",
+      "nǐ",
+      "jiè",
+      "gěi",
+      "wǒ",
+      "de",
+      "nà",
+      "běn",
+      "wài",
+      "yǔ",
+      "shū",
+      "",
+      "wǒ",
+      "yǐ",
+      "jīng",
+      "kàn",
+      "le",
+      "liǎng",
+      "biàn",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "给 đọc thành thanh 2 khi đứng trước thanh 3 (我). 我 đọc thành thanh 2 khi đứng trước thanh 3 (已).",
+     "viet": "Cuốn sách ngoại ngữ lần trước chị cho em mượn, em đã đọc hai lượt rồi."
+    },
+    {
+     "trung": "下次你来北京的时候，我就把书还给你。",
+     "pinyin": [
+      "xià",
+      "cì",
+      "nǐ",
+      "lái",
+      "Běi",
+      "jīng",
+      "de",
+      "shí",
+      "hou",
+      "",
+      "wǒ",
+      "jiù",
+      "bǎ",
+      "shū",
+      "huán",
+      "gěi",
+      "nǐ",
+      ""
+     ],
+     "ghiChuBienDieu": "给 đọc thành thanh 2 khi đứng trước thanh 3 (你).",
+     "viet": "Lần tới chị đến Bắc Kinh, em sẽ trả sách cho chị."
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "年级",
+     "pinyin": [
+      "nián",
+      "jí"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "lớp, khối (học lớp mấy)",
+     "idTuVung": "tu-0783",
+     "capHsk": 3
+    },
+    {
+     "trung": "后年",
+     "pinyin": [
+      "hòu",
+      "nián"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "năm sau nữa",
+     "idTuVung": "tu-0672",
+     "capHsk": 3
+    },
+    {
+     "trung": "一般",
+     "pinyin": [
+      "yī",
+      "bān"
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (般).",
+     "tuLoai": "tính từ",
+     "viet": "thông thường, thường",
+     "idTuVung": "tu-0922",
+     "capHsk": 3
+    },
+    {
+     "trung": "努力",
+     "pinyin": [
+      "nǔ",
+      "lì"
+     ],
+     "tuLoai": "tính từ / động từ",
+     "viet": "chăm chỉ, cố gắng; nỗ lực",
+     "idTuVung": "tu-0786",
+     "capHsk": 3
+    }
+   ],
+   "tenRieng": [
+    {
+     "trung": "白家月",
+     "pinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ],
+     "viet": "Bạch Gia Nguyệt"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": {
+      "trung": "刘小雪现在上小学。",
+      "pinyin": [
+       "Liú",
+       "Xiǎo",
+       "xuě",
+       "xiàn",
+       "zài",
+       "shàng",
+       "xiǎo",
+       "xué",
+       ""
+      ],
+      "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (雪)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "对",
+       "pinyin": [
+        "duì"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "错",
+       "pinyin": [
+        "cuò"
+       ]
+      }
+     ],
+     "dapAn": "B"
+    },
+    {
+     "hoi": {
+      "trung": "刘小雪后年要考高中。",
+      "pinyin": [
+       "Liú",
+       "Xiǎo",
+       "xuě",
+       "hòu",
+       "nián",
+       "yào",
+       "kǎo",
+       "gāo",
+       "zhōng",
+       ""
+      ],
+      "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (雪)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "对",
+       "pinyin": [
+        "duì"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "错",
+       "pinyin": [
+        "cuò"
+       ]
+      }
+     ],
+     "dapAn": "A"
+    },
+    {
+     "hoi": {
+      "trung": "在这次外语考试中，刘小雪考得怎么样？",
+      "pinyin": [
+       "zài",
+       "zhè",
+       "cì",
+       "wài",
+       "yǔ",
+       "kǎo",
+       "shì",
+       "zhōng",
+       "",
+       "Liú",
+       "Xiǎo",
+       "xuě",
+       "kǎo",
+       "de",
+       "zěn",
+       "me",
+       "yàng",
+       ""
+      ],
+      "ghiChuBienDieu": "语 đọc thành thanh 2 khi đứng trước thanh 3 (考). 小雪考: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "考得很差",
+       "pinyin": [
+        "kǎo",
+        "de",
+        "hěn",
+        "chà"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "考了全班第一",
+       "pinyin": [
+        "kǎo",
+        "le",
+        "quán",
+        "bān",
+        "dì",
+        "yī"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "没考完",
+       "pinyin": [
+        "méi",
+        "kǎo",
+        "wán"
+       ]
+      }
+     ],
+     "dapAn": "B"
+    },
+    {
+     "hoi": {
+      "trung": "刘小雪打算什么时候把书还给白家月？",
+      "pinyin": [
+       "Liú",
+       "Xiǎo",
+       "xuě",
+       "dǎ",
+       "suàn",
+       "shén",
+       "me",
+       "shí",
+       "hou",
+       "bǎ",
+       "shū",
+       "huán",
+       "gěi",
+       "Bái",
+       "Jiā",
+       "yuè",
+       ""
+      ],
+      "ghiChuBienDieu": "小雪打: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "明天",
+       "pinyin": [
+        "míng",
+        "tiān"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "后年",
+       "pinyin": [
+        "hòu",
+        "nián"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "白家月来北京的时候",
+       "pinyin": [
+        "Bái",
+        "Jiā",
+        "yuè",
+        "lái",
+        "Běi",
+        "jīng",
+        "de",
+        "shí",
+        "hou"
+       ]
+      }
+     ],
+     "dapAn": "C"
+    }
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": {
+    "trung": "“把”字句（1）",
+    "viet": "Câu chữ 把 (1): làm người/vật chuyển đến một vị trí"
+   },
+   "mau": "Chủ ngữ + (不/没/động từ năng nguyện) + 把 + tân ngữ + động từ + 在/到 + nơi chốn",
+   "giaiThich": "Câu chữ 把 đưa tân ngữ lên trước động từ để nói: nhờ hành động mà người/vật đó chuyển đến một vị trí mới. Tân ngữ thường là người/vật đã xác định, người nghe biết là cái nào (这些题, 我的书, 笔记本…). Phủ định 不/没 và động từ năng nguyện (会, 能, 要, 可以…) đặt TRƯỚC 把: 我没把书放在桌子上. Tiếng Việt không có cấu trúc tương ứng, thường dịch là \"để/đặt/ghi … vào …\".",
+   "viDu": [
+    {
+     "trung": "我把不懂的题记在本子上。",
+     "pinyin": [
+      "wǒ",
+      "bǎ",
+      "bù",
+      "dǒng",
+      "de",
+      "tí",
+      "jì",
+      "zài",
+      "běn",
+      "zi",
+      "shang",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (把).",
+     "viet": "Tôi ghi những bài chưa hiểu vào vở."
+    },
+    {
+     "trung": "你们把书放在桌子上吧。",
+     "pinyin": [
+      "nǐ",
+      "men",
+      "bǎ",
+      "shū",
+      "fàng",
+      "zài",
+      "zhuō",
+      "zi",
+      "shang",
+      "ba",
+      ""
+     ],
+     "viet": "Các em để sách lên bàn đi."
+    },
+    {
+     "trung": "我没把作业带到学校来。",
+     "pinyin": [
+      "wǒ",
+      "méi",
+      "bǎ",
+      "zuò",
+      "yè",
+      "dài",
+      "dào",
+      "xué",
+      "xiào",
+      "lái",
+      ""
+     ],
+     "viet": "Tôi không mang bài tập đến trường."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "A：我的手机呢？B：___。",
+      "pinyin": [
+       "",
+       "",
+       "wǒ",
+       "de",
+       "shǒu",
+       "jī",
+       "ne",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "Nói chỗ để điện thoại",
+     "mau": {
+      "trung": "A：我的手机呢？B：你把手机放在桌子上了。",
+      "pinyin": [
+       "",
+       "",
+       "wǒ",
+       "de",
+       "shǒu",
+       "jī",
+       "ne",
+       "",
+       "",
+       "",
+       "nǐ",
+       "bǎ",
+       "shǒu",
+       "jī",
+       "fàng",
+       "zài",
+       "zhuō",
+       "zi",
+       "shang",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "你把手: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+      "viet": "A: Điện thoại của mình đâu nhỉ? B: Cậu để điện thoại trên bàn rồi."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：老师写在黑板上的题很重要。B：对，___。",
+      "pinyin": [
+       "",
+       "",
+       "lǎo",
+       "shī",
+       "xiě",
+       "zài",
+       "hēi",
+       "bǎn",
+       "shang",
+       "de",
+       "tí",
+       "hěn",
+       "zhòng",
+       "yào",
+       "",
+       "",
+       "",
+       "duì",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "Ghi vào vở",
+     "mau": {
+      "trung": "A：老师写在黑板上的题很重要。B：对，我要把这些题记在本子上。",
+      "pinyin": [
+       "",
+       "",
+       "lǎo",
+       "shī",
+       "xiě",
+       "zài",
+       "hēi",
+       "bǎn",
+       "shang",
+       "de",
+       "tí",
+       "hěn",
+       "zhòng",
+       "yào",
+       "",
+       "",
+       "",
+       "duì",
+       "",
+       "wǒ",
+       "yào",
+       "bǎ",
+       "zhè",
+       "xiē",
+       "tí",
+       "jì",
+       "zài",
+       "běn",
+       "zi",
+       "shang",
+       ""
+      ],
+      "viet": "A: Những bài cô viết lên bảng rất quan trọng. B: Đúng, mình phải ghi những bài này vào vở."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：外面下雨了，自行车怎么办？B：___。",
+      "pinyin": [
+       "",
+       "",
+       "wài",
+       "miàn",
+       "xià",
+       "yǔ",
+       "le",
+       "",
+       "zì",
+       "xíng",
+       "chē",
+       "zěn",
+       "me",
+       "bàn",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "Đưa xe vào trong",
+     "mau": {
+      "trung": "A：外面下雨了，自行车怎么办？B：我们把自行车放到楼里吧。",
+      "pinyin": [
+       "",
+       "",
+       "wài",
+       "miàn",
+       "xià",
+       "yǔ",
+       "le",
+       "",
+       "zì",
+       "xíng",
+       "chē",
+       "zěn",
+       "me",
+       "bàn",
+       "",
+       "",
+       "",
+       "wǒ",
+       "men",
+       "bǎ",
+       "zì",
+       "xíng",
+       "chē",
+       "fàng",
+       "dào",
+       "lóu",
+       "li",
+       "ba",
+       ""
+      ],
+      "viet": "A: Ngoài trời mưa rồi, xe đạp làm sao đây? B: Mình đưa xe đạp vào trong toà nhà đi."
+     }
+    }
+   ]
+  },
+  {
+   "ten": {
+    "trung": "固定格式“在……上/中/下”",
+    "viet": "Mẫu 在……上/中/下: về mặt …, trong …, nhờ/dưới sự …"
+   },
+   "mau": "在 + danh từ + 上 (phương diện) / 在 + … + 中 (hoàn cảnh, thời gian) / 在 + định ngữ + động từ hai âm tiết + 下 (điều kiện)",
+   "giaiThich": "Ba dạng: 在……上 chỉ phạm vi, phương diện: 在学习上 \"về mặt học tập\". 在……中 chỉ hoàn cảnh hoặc khoảng thời gian hành động xảy ra: 在这次考试中 \"trong kỳ thi lần này\". 在……下 chỉ điều kiện; trước 下 thường là động từ hai âm tiết có định ngữ: 在老师的帮助下 \"nhờ sự giúp đỡ của thầy cô\". Tiếng Việt đặt \"về mặt / trong / dưới sự\" ở ĐẦU cụm, còn tiếng Trung đặt 上/中/下 ở CUỐI cụm. Cả cụm thường đứng ở đầu câu.",
+   "viDu": [
+    {
+     "trung": "在学习上遇到问题，你可以来问我。",
+     "pinyin": [
+      "zài",
+      "xué",
+      "xí",
+      "shang",
+      "yù",
+      "dào",
+      "wèn",
+      "tí",
+      "",
+      "nǐ",
+      "kě",
+      "yǐ",
+      "lái",
+      "wèn",
+      "wǒ",
+      ""
+     ],
+     "ghiChuBienDieu": "你可以: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "viet": "Gặp vấn đề trong học tập, em có thể đến hỏi tôi."
+    },
+    {
+     "trung": "在这次外语考试中，她考了全班第一。",
+     "pinyin": [
+      "zài",
+      "zhè",
+      "cì",
+      "wài",
+      "yǔ",
+      "kǎo",
+      "shì",
+      "zhōng",
+      "",
+      "tā",
+      "kǎo",
+      "le",
+      "quán",
+      "bān",
+      "dì",
+      "yī",
+      ""
+     ],
+     "ghiChuBienDieu": "语 đọc thành thanh 2 khi đứng trước thanh 3 (考).",
+     "viet": "Trong kỳ thi ngoại ngữ lần này, cô ấy đứng nhất cả lớp."
+    },
+    {
+     "trung": "在姐姐的帮助下，我的数学成绩提高了很多。",
+     "pinyin": [
+      "zài",
+      "jiě",
+      "jie",
+      "de",
+      "bāng",
+      "zhù",
+      "xià",
+      "",
+      "wǒ",
+      "de",
+      "shù",
+      "xué",
+      "chéng",
+      "jì",
+      "tí",
+      "gāo",
+      "le",
+      "hěn",
+      "duō",
+      ""
+     ],
+     "viet": "Nhờ chị giúp đỡ, điểm toán của tôi đã tiến bộ nhiều."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "A：你觉得他这个人怎么样？B：___，他很认真；在生活上，他很热情。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "jué",
+       "de",
+       "tā",
+       "zhè",
+       "ge",
+       "rén",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "tā",
+       "hěn",
+       "rèn",
+       "zhēn",
+       "",
+       "zài",
+       "shēng",
+       "huó",
+       "shang",
+       "",
+       "tā",
+       "hěn",
+       "rè",
+       "qíng",
+       ""
+      ]
+     },
+     "goiY": "Về mặt học tập",
+     "mau": {
+      "trung": "A：你觉得他这个人怎么样？B：在学习上，他很认真；在生活上，他很热情。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "jué",
+       "de",
+       "tā",
+       "zhè",
+       "ge",
+       "rén",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "zài",
+       "xué",
+       "xí",
+       "shang",
+       "",
+       "tā",
+       "hěn",
+       "rèn",
+       "zhēn",
+       "",
+       "zài",
+       "shēng",
+       "huó",
+       "shang",
+       "",
+       "tā",
+       "hěn",
+       "rè",
+       "qíng",
+       ""
+      ],
+      "viet": "A: Cậu thấy bạn ấy là người thế nào? B: Về học tập, bạn ấy rất chăm chỉ; về cuộc sống, bạn ấy rất nhiệt tình."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：这次比赛你们班怎么样？B：___，我们班得了第一。",
+      "pinyin": [
+       "",
+       "",
+       "zhè",
+       "cì",
+       "bǐ",
+       "sài",
+       "nǐ",
+       "men",
+       "bān",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "wǒ",
+       "men",
+       "bān",
+       "dé",
+       "le",
+       "dì",
+       "yī",
+       ""
+      ]
+     },
+     "goiY": "Trong cuộc thi",
+     "mau": {
+      "trung": "A：这次比赛你们班怎么样？B：在这次比赛中，我们班得了第一。",
+      "pinyin": [
+       "",
+       "",
+       "zhè",
+       "cì",
+       "bǐ",
+       "sài",
+       "nǐ",
+       "men",
+       "bān",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "zài",
+       "zhè",
+       "cì",
+       "bǐ",
+       "sài",
+       "zhōng",
+       "",
+       "wǒ",
+       "men",
+       "bān",
+       "dé",
+       "le",
+       "dì",
+       "yī",
+       ""
+      ],
+      "viet": "A: Cuộc thi lần này lớp cậu thế nào? B: Trong cuộc thi lần này, lớp mình được giải nhất."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：你的中文说得越来越好了！B：___，我提高得很快。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "de",
+       "Zhōng",
+       "wén",
+       "shuō",
+       "de",
+       "yuè",
+       "lái",
+       "yuè",
+       "hǎo",
+       "le",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "wǒ",
+       "tí",
+       "gāo",
+       "de",
+       "hěn",
+       "kuài",
+       ""
+      ]
+     },
+     "goiY": "Nhờ thầy cô giúp",
+     "mau": {
+      "trung": "A：你的中文说得越来越好了！B：在老师的帮助下，我提高得很快。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "de",
+       "Zhōng",
+       "wén",
+       "shuō",
+       "de",
+       "yuè",
+       "lái",
+       "yuè",
+       "hǎo",
+       "le",
+       "",
+       "",
+       "",
+       "zài",
+       "lǎo",
+       "shī",
+       "de",
+       "bāng",
+       "zhù",
+       "xià",
+       "",
+       "wǒ",
+       "tí",
+       "gāo",
+       "de",
+       "hěn",
+       "kuài",
+       ""
+      ],
+      "viet": "A: Cậu nói tiếng Trung ngày càng giỏi! B: Nhờ thầy cô giúp đỡ, mình tiến bộ rất nhanh."
+     }
+    }
+   ]
+  },
+  {
+   "ten": {
+    "trung": "“把”字句（2）",
+    "viet": "Câu chữ 把 (2): làm vật chuyển sang tay người khác"
+   },
+   "mau": "Chủ ngữ + 把 + tân ngữ 1 (vật) + động từ + 给 + tân ngữ 2 (người)",
+   "giaiThich": "Diễn tả nhờ hành động mà một vật đã xác định chuyển sang cho người khác. Động từ hay gặp: 还 huán (trả), 送 (tặng), 借 (cho mượn), 交 (nộp), 发 (gửi), 带 (mang). Tiếng Việt nói \"trả sách cho cô\", còn tiếng Trung đưa \"sách\" lên trước bằng 把: 把书还给我. Phủ định và động từ năng nguyện vẫn đặt trước 把 như câu 把 (1).",
+   "viDu": [
+    {
+     "trung": "你下星期再把书还给我。",
+     "pinyin": [
+      "nǐ",
+      "xià",
+      "xīng",
+      "qī",
+      "zài",
+      "bǎ",
+      "shū",
+      "huán",
+      "gěi",
+      "wǒ",
+      ""
+     ],
+     "ghiChuBienDieu": "给 đọc thành thanh 2 khi đứng trước thanh 3 (我).",
+     "viet": "Tuần sau em hãy trả sách lại cho cô."
+    },
+    {
+     "trung": "我已经把照片发给你了。",
+     "pinyin": [
+      "wǒ",
+      "yǐ",
+      "jīng",
+      "bǎ",
+      "zhào",
+      "piàn",
+      "fā",
+      "gěi",
+      "nǐ",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (已). 给 đọc thành thanh 2 khi đứng trước thanh 3 (你).",
+     "viet": "Mình đã gửi ảnh cho cậu rồi."
+    },
+    {
+     "trung": "请你把作业交给李老师。",
+     "pinyin": [
+      "qǐng",
+      "nǐ",
+      "bǎ",
+      "zuò",
+      "yè",
+      "jiāo",
+      "gěi",
+      "Lǐ",
+      "lǎo",
+      "shī",
+      ""
+     ],
+     "ghiChuBienDieu": "请你把: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu. 给李老: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "viet": "Em hãy nộp bài tập cho cô Lý."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "A：这本书你看完了吗？B：看完了，___。",
+      "pinyin": [
+       "",
+       "",
+       "zhè",
+       "běn",
+       "shū",
+       "nǐ",
+       "kàn",
+       "wán",
+       "le",
+       "ma",
+       "",
+       "",
+       "",
+       "kàn",
+       "wán",
+       "le",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "Trả sách",
+     "mau": {
+      "trung": "A：这本书你看完了吗？B：看完了，我明天就把书还给你。",
+      "pinyin": [
+       "",
+       "",
+       "zhè",
+       "běn",
+       "shū",
+       "nǐ",
+       "kàn",
+       "wán",
+       "le",
+       "ma",
+       "",
+       "",
+       "",
+       "kàn",
+       "wán",
+       "le",
+       "",
+       "wǒ",
+       "míng",
+       "tiān",
+       "jiù",
+       "bǎ",
+       "shū",
+       "huán",
+       "gěi",
+       "nǐ",
+       ""
+      ],
+      "ghiChuBienDieu": "给 đọc thành thanh 2 khi đứng trước thanh 3 (你).",
+      "viet": "A: Cậu đọc xong cuốn sách này chưa? B: Xong rồi, mai mình trả sách cho cậu."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：你的旧自行车呢？B：___，他上学用。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "de",
+       "jiù",
+       "zì",
+       "xíng",
+       "chē",
+       "ne",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "tā",
+       "shàng",
+       "xué",
+       "yòng",
+       ""
+      ]
+     },
+     "goiY": "Tặng cho em trai",
+     "mau": {
+      "trung": "A：你的旧自行车呢？B：我把它送给弟弟了，他上学用。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "de",
+       "jiù",
+       "zì",
+       "xíng",
+       "chē",
+       "ne",
+       "",
+       "",
+       "",
+       "wǒ",
+       "bǎ",
+       "tā",
+       "sòng",
+       "gěi",
+       "dì",
+       "di",
+       "le",
+       "",
+       "tā",
+       "shàng",
+       "xué",
+       "yòng",
+       ""
+      ],
+      "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (把).",
+      "viet": "A: Xe đạp cũ của cậu đâu rồi? B: Mình cho em trai rồi, nó dùng để đi học."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：昨天的笔记你有吗？B：有，___。",
+      "pinyin": [
+       "",
+       "",
+       "zuó",
+       "tiān",
+       "de",
+       "bǐ",
+       "jì",
+       "nǐ",
+       "yǒu",
+       "ma",
+       "",
+       "",
+       "",
+       "yǒu",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (有)."
+     },
+     "goiY": "Gửi bài ghi",
+     "mau": {
+      "trung": "A：昨天的笔记你有吗？B：有，我现在就把笔记发给你。",
+      "pinyin": [
+       "",
+       "",
+       "zuó",
+       "tiān",
+       "de",
+       "bǐ",
+       "jì",
+       "nǐ",
+       "yǒu",
+       "ma",
+       "",
+       "",
+       "",
+       "yǒu",
+       "",
+       "wǒ",
+       "xiàn",
+       "zài",
+       "jiù",
+       "bǎ",
+       "bǐ",
+       "jì",
+       "fā",
+       "gěi",
+       "nǐ",
+       ""
+      ],
+      "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (有). 把 đọc thành thanh 2 khi đứng trước thanh 3 (笔). 给 đọc thành thanh 2 khi đứng trước thanh 3 (你).",
+      "viet": "A: Cậu có bài ghi hôm qua không? B: Có, mình gửi cho cậu ngay bây giờ."
+     }
+    }
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [
+      {
+       "trung": "认真",
+       "pinyin": [
+        "rèn",
+        "zhēn"
+       ]
+      },
+      {
+       "trung": "清楚",
+       "pinyin": [
+        "qīng",
+        "chu"
+       ]
+      },
+      {
+       "trung": "遍",
+       "pinyin": [
+        "biàn"
+       ]
+      },
+      {
+       "trung": "提高",
+       "pinyin": [
+        "tí",
+        "gāo"
+       ]
+      },
+      {
+       "trung": "作业",
+       "pinyin": [
+        "zuò",
+        "yè"
+       ]
+      }
+     ],
+     "cau": [
+      {
+       "trung": "这本书很好看，我已经看了两___了。",
+       "pinyin": [
+        "zhè",
+        "běn",
+        "shū",
+        "hěn",
+        "hǎo",
+        "kàn",
+        "",
+        "wǒ",
+        "yǐ",
+        "jīng",
+        "kàn",
+        "le",
+        "liǎng",
+        "",
+        "",
+        "",
+        "le",
+        ""
+       ],
+       "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (好). 我 đọc thành thanh 2 khi đứng trước thanh 3 (已).",
+       "dapAn": "遍",
+       "viet": "Cuốn sách này rất hay, tôi đã đọc hai lượt rồi."
+      },
+      {
+       "trung": "老师说的话你听___了吗？",
+       "pinyin": [
+        "lǎo",
+        "shī",
+        "shuō",
+        "de",
+        "huà",
+        "nǐ",
+        "tīng",
+        "",
+        "",
+        "",
+        "le",
+        "ma",
+        ""
+       ],
+       "dapAn": "清楚",
+       "viet": "Lời cô nói em nghe rõ chưa?"
+      },
+      {
+       "trung": "他是一个很___的学生，每天的作业都写得很好。",
+       "pinyin": [
+        "tā",
+        "shì",
+        "yī",
+        "ge",
+        "hěn",
+        "",
+        "",
+        "",
+        "de",
+        "xué",
+        "sheng",
+        "",
+        "měi",
+        "tiān",
+        "de",
+        "zuò",
+        "yè",
+        "dōu",
+        "xiě",
+        "de",
+        "hěn",
+        "hǎo",
+        ""
+       ],
+       "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (好).",
+       "dapAn": "认真",
+       "viet": "Cậu ấy là một học sinh rất chăm chỉ, bài tập ngày nào cũng làm rất tốt."
+      },
+      {
+       "trung": "今天的___太多了，我写到十点才写完。",
+       "pinyin": [
+        "jīn",
+        "tiān",
+        "de",
+        "",
+        "",
+        "",
+        "tài",
+        "duō",
+        "le",
+        "",
+        "wǒ",
+        "xiě",
+        "dào",
+        "shí",
+        "diǎn",
+        "cái",
+        "xiě",
+        "wán",
+        ""
+       ],
+       "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (写).",
+       "dapAn": "作业",
+       "viet": "Bài tập hôm nay nhiều quá, tôi làm đến mười giờ mới xong."
+      },
+      {
+       "trung": "我想___我的中文水平，所以每天都听中文歌。",
+       "pinyin": [
+        "wǒ",
+        "xiǎng",
+        "",
+        "",
+        "",
+        "wǒ",
+        "de",
+        "Zhōng",
+        "wén",
+        "shuǐ",
+        "píng",
+        "",
+        "suǒ",
+        "yǐ",
+        "měi",
+        "tiān",
+        "dōu",
+        "tīng",
+        "Zhōng",
+        "wén",
+        "gē",
+        ""
+       ],
+       "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (想). 所以每: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+       "dapAn": "提高",
+       "viet": "Tôi muốn nâng cao trình độ tiếng Trung nên ngày nào cũng nghe nhạc Trung."
+      }
+     ]
+    },
+    {
+     "tu": [
+      {
+       "trung": "难",
+       "pinyin": [
+        "nán"
+       ]
+      },
+      {
+       "trung": "差",
+       "pinyin": [
+        "chà"
+       ]
+      },
+      {
+       "trung": "复习",
+       "pinyin": [
+        "fù",
+        "xí"
+       ]
+      },
+      {
+       "trung": "当然",
+       "pinyin": [
+        "dāng",
+        "rán"
+       ]
+      },
+      {
+       "trung": "遇到",
+       "pinyin": [
+        "yù",
+        "dào"
+       ]
+      }
+     ],
+     "cau": [
+      {
+       "trung": "明天考试，今天晚上我要好好___。",
+       "pinyin": [
+        "míng",
+        "tiān",
+        "kǎo",
+        "shì",
+        "",
+        "jīn",
+        "tiān",
+        "wǎn",
+        "shang",
+        "wǒ",
+        "yào",
+        "hǎo",
+        "hǎo",
+        "",
+        "",
+        "",
+        ""
+       ],
+       "ghiChuBienDieu": "好 đọc thành thanh 2 khi đứng trước thanh 3 (好).",
+       "dapAn": "复习",
+       "viet": "Mai thi rồi, tối nay tôi phải ôn bài thật kỹ."
+      },
+      {
+       "trung": "这个题太___了，我想了很久也不会做。",
+       "pinyin": [
+        "zhè",
+        "ge",
+        "tí",
+        "tài",
+        "",
+        "",
+        "",
+        "le",
+        "",
+        "wǒ",
+        "xiǎng",
+        "le",
+        "hěn",
+        "jiǔ",
+        "yě",
+        "bù",
+        "huì",
+        "zuò",
+        ""
+       ],
+       "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (会). 我 đọc thành thanh 2 khi đứng trước thanh 3 (想). 很久也: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+       "dapAn": "难",
+       "viet": "Bài này khó quá, tôi nghĩ rất lâu vẫn không làm được."
+      },
+      {
+       "trung": "A：我可以用一下你的笔吗？B：___可以，给你。",
+       "pinyin": [
+        "",
+        "",
+        "wǒ",
+        "kě",
+        "yǐ",
+        "yòng",
+        "yī",
+        "xià",
+        "nǐ",
+        "de",
+        "bǐ",
+        "ma",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "kě",
+        "yǐ",
+        "",
+        "gěi",
+        "nǐ",
+        ""
+       ],
+       "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (下). 我可以: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu. 可 đọc thành thanh 2 khi đứng trước thanh 3 (以). 给 đọc thành thanh 2 khi đứng trước thanh 3 (你).",
+       "dapAn": "当然",
+       "viet": "A: Mình dùng bút của cậu một chút được không? B: Tất nhiên là được, đây."
+      },
+      {
+       "trung": "我昨天在路上___了小学的老师。",
+       "pinyin": [
+        "wǒ",
+        "zuó",
+        "tiān",
+        "zài",
+        "lù",
+        "shang",
+        "",
+        "",
+        "",
+        "le",
+        "xiǎo",
+        "xué",
+        "de",
+        "lǎo",
+        "shī",
+        ""
+       ],
+       "dapAn": "遇到",
+       "viet": "Hôm qua tôi gặp thầy giáo hồi tiểu học trên đường."
+      },
+      {
+       "trung": "他这次考得很___，只考了五十分。",
+       "pinyin": [
+        "tā",
+        "zhè",
+        "cì",
+        "kǎo",
+        "de",
+        "hěn",
+        "",
+        "",
+        "",
+        "",
+        "zhǐ",
+        "kǎo",
+        "le",
+        "wǔ",
+        "shí",
+        "fēn",
+        ""
+       ],
+       "ghiChuBienDieu": "只 đọc thành thanh 2 khi đứng trước thanh 3 (考).",
+       "dapAn": "差",
+       "viet": "Lần này cậu ấy thi rất tệ, chỉ được năm mươi điểm."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Chọn câu trả lời thích hợp (A–E)",
+   "chung": [
+    {
+     "trung": "我把它放在书包里了。",
+     "pinyin": [
+      "wǒ",
+      "bǎ",
+      "tā",
+      "fàng",
+      "zài",
+      "shū",
+      "bāo",
+      "li",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (把)."
+    },
+    {
+     "trung": "当然可以，你说吧。",
+     "pinyin": [
+      "dāng",
+      "rán",
+      "kě",
+      "yǐ",
+      "",
+      "nǐ",
+      "shuō",
+      "ba",
+      ""
+     ],
+     "ghiChuBienDieu": "可 đọc thành thanh 2 khi đứng trước thanh 3 (以)."
+    },
+    {
+     "trung": "有点儿难，最后一个题我没写完。",
+     "pinyin": [
+      "yǒu",
+      "diǎnr",
+      "",
+      "nán",
+      "",
+      "zuì",
+      "hòu",
+      "yī",
+      "ge",
+      "tí",
+      "wǒ",
+      "méi",
+      "xiě",
+      "wán",
+      ""
+     ],
+     "ghiChuBienDieu": "有 đọc thành thanh 2 khi đứng trước thanh 3 (点)."
+    },
+    {
+     "trung": "先把课文读两遍，再写作业。",
+     "pinyin": [
+      "xiān",
+      "bǎ",
+      "kè",
+      "wén",
+      "dú",
+      "liǎng",
+      "biàn",
+      "",
+      "zài",
+      "xiě",
+      "zuò",
+      "yè",
+      ""
+     ]
+    },
+    {
+     "trung": "她一般在办公室。",
+     "pinyin": [
+      "tā",
+      "yī",
+      "bān",
+      "zài",
+      "bàn",
+      "gōng",
+      "shì",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (般)."
+    }
+   ],
+   "cau": [
+    {
+     "hoi": {
+      "trung": "你的数学笔记本呢？",
+      "pinyin": [
+       "nǐ",
+       "de",
+       "shù",
+       "xué",
+       "bǐ",
+       "jì",
+       "běn",
+       "ne",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "A",
+     "viet": "Vở ghi toán của cậu đâu? — Mình để nó trong cặp sách rồi."
+    },
+    {
+     "hoi": {
+      "trung": "我可以问你一个问题吗？",
+      "pinyin": [
+       "wǒ",
+       "kě",
+       "yǐ",
+       "wèn",
+       "nǐ",
+       "yī",
+       "ge",
+       "wèn",
+       "tí",
+       "ma",
+       ""
+      ],
+      "ghiChuBienDieu": "我可以: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "B",
+     "viet": "Mình hỏi cậu một câu được không? — Tất nhiên là được, cậu nói đi."
+    },
+    {
+     "hoi": {
+      "trung": "昨天的历史考试怎么样？",
+      "pinyin": [
+       "zuó",
+       "tiān",
+       "de",
+       "lì",
+       "shǐ",
+       "kǎo",
+       "shì",
+       "zěn",
+       "me",
+       "yàng",
+       ""
+      ],
+      "ghiChuBienDieu": "史 đọc thành thanh 2 khi đứng trước thanh 3 (考)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "C",
+     "viet": "Bài thi lịch sử hôm qua thế nào? — Hơi khó, câu cuối mình làm không kịp."
+    },
+    {
+     "hoi": {
+      "trung": "下课以后，李老师一般在哪儿？",
+      "pinyin": [
+       "xià",
+       "kè",
+       "yǐ",
+       "hòu",
+       "",
+       "Lǐ",
+       "lǎo",
+       "shī",
+       "yī",
+       "bān",
+       "zài",
+       "nǎr",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (般). 李 đọc thành thanh 2 khi đứng trước thanh 3 (老)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "E",
+     "viet": "Tan học cô Lý thường ở đâu? — Cô thường ở phòng giáo viên."
+    },
+    {
+     "hoi": {
+      "trung": "老师，今天回家要做什么？",
+      "pinyin": [
+       "lǎo",
+       "shī",
+       "",
+       "jīn",
+       "tiān",
+       "huí",
+       "jiā",
+       "yào",
+       "zuò",
+       "shén",
+       "me",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "D",
+     "viet": "Thưa cô, hôm nay về nhà phải làm gì ạ? — Đọc bài khoá hai lượt trước, rồi làm bài tập."
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc đoạn văn, chọn đáp án đúng",
+   "cau": [
+    {
+     "hoi": {
+      "trung": "我每天晚上睡觉以前，都把第二天上课要用的书放进书包里，这样早上就不会忘带东西了。★他每天晚上睡觉以前做什么？",
+      "pinyin": [
+       "wǒ",
+       "měi",
+       "tiān",
+       "wǎn",
+       "shang",
+       "shuì",
+       "jiào",
+       "yǐ",
+       "qián",
+       "",
+       "dōu",
+       "bǎ",
+       "dì",
+       "èr",
+       "tiān",
+       "shàng",
+       "kè",
+       "yào",
+       "yòng",
+       "de",
+       "shū",
+       "fàng",
+       "jìn",
+       "shū",
+       "bāo",
+       "li",
+       "",
+       "zhè",
+       "yàng",
+       "zǎo",
+       "shang",
+       "jiù",
+       "bù",
+       "huì",
+       "wàng",
+       "dài",
+       "dōng",
+       "xi",
+       "le",
+       "",
+       "",
+       "tā",
+       "měi",
+       "tiān",
+       "wǎn",
+       "shang",
+       "shuì",
+       "jiào",
+       "yǐ",
+       "qián",
+       "zuò",
+       "shén",
+       "me",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (会). 我 đọc thành thanh 2 khi đứng trước thanh 3 (每)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "写作业",
+       "pinyin": [
+        "xiě",
+        "zuò",
+        "yè"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "把书放进书包里",
+       "pinyin": [
+        "bǎ",
+        "shū",
+        "fàng",
+        "jìn",
+        "shū",
+        "bāo",
+        "li"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "复习课文",
+       "pinyin": [
+        "fù",
+        "xí",
+        "kè",
+        "wén"
+       ]
+      }
+     ],
+     "dapAn": "B",
+     "viet": "Tối nào trước khi đi ngủ, tôi cũng cho sách cần dùng cho buổi học hôm sau vào cặp, như vậy buổi sáng sẽ không quên mang đồ. ★ Tối nào trước khi ngủ cậu ấy cũng làm gì?"
+    },
+    {
+     "hoi": {
+      "trung": "小王的外语成绩以前很差。后来他每天早上读半个小时课文，还常跟中国朋友聊天，现在他的外语越来越好了。★小王的外语现在怎么样？",
+      "pinyin": [
+       "Xiǎo",
+       "Wáng",
+       "de",
+       "wài",
+       "yǔ",
+       "chéng",
+       "jì",
+       "yǐ",
+       "qián",
+       "hěn",
+       "chà",
+       "",
+       "hòu",
+       "lái",
+       "tā",
+       "měi",
+       "tiān",
+       "zǎo",
+       "shang",
+       "dú",
+       "bàn",
+       "ge",
+       "xiǎo",
+       "shí",
+       "kè",
+       "wén",
+       "",
+       "hái",
+       "cháng",
+       "gēn",
+       "Zhōng",
+       "guó",
+       "péng",
+       "you",
+       "liáo",
+       "tiān",
+       "",
+       "xiàn",
+       "zài",
+       "tā",
+       "de",
+       "wài",
+       "yǔ",
+       "yuè",
+       "lái",
+       "yuè",
+       "hǎo",
+       "le",
+       "",
+       "",
+       "Xiǎo",
+       "Wáng",
+       "de",
+       "wài",
+       "yǔ",
+       "xiàn",
+       "zài",
+       "zěn",
+       "me",
+       "yàng",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "越来越好了",
+       "pinyin": [
+        "yuè",
+        "lái",
+        "yuè",
+        "hǎo",
+        "le"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "还是很差",
+       "pinyin": [
+        "hái",
+        "shi",
+        "hěn",
+        "chà"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "没有提高",
+       "pinyin": [
+        "méi",
+        "yǒu",
+        "tí",
+        "gāo"
+       ]
+      }
+     ],
+     "dapAn": "A",
+     "viet": "Trước đây điểm ngoại ngữ của Tiểu Vương rất kém. Về sau mỗi sáng cậu ấy đọc bài khoá nửa tiếng, lại hay trò chuyện với bạn Trung Quốc, bây giờ ngoại ngữ của cậu ấy ngày càng tốt. ★ Ngoại ngữ của Tiểu Vương bây giờ thế nào?"
+    },
+    {
+     "hoi": {
+      "trung": "我借了同学的历史课本，说好今天还给她，可是我把书忘在家里了。明天我一定把书还给她。★“我”今天为什么没还书？",
+      "pinyin": [
+       "wǒ",
+       "jiè",
+       "le",
+       "tóng",
+       "xué",
+       "de",
+       "lì",
+       "shǐ",
+       "kè",
+       "běn",
+       "",
+       "shuō",
+       "hǎo",
+       "jīn",
+       "tiān",
+       "huán",
+       "gěi",
+       "tā",
+       "",
+       "kě",
+       "shì",
+       "wǒ",
+       "bǎ",
+       "shū",
+       "wàng",
+       "zài",
+       "jiā",
+       "li",
+       "le",
+       "",
+       "míng",
+       "tiān",
+       "wǒ",
+       "yī",
+       "dìng",
+       "bǎ",
+       "shū",
+       "huán",
+       "gěi",
+       "tā",
+       "",
+       "",
+       "",
+       "wǒ",
+       "",
+       "jīn",
+       "tiān",
+       "wèi",
+       "shén",
+       "me",
+       "méi",
+       "huán",
+       "shū",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (定). 我 đọc thành thanh 2 khi đứng trước thanh 3 (把)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "书丢了",
+       "pinyin": [
+        "shū",
+        "diū",
+        "le"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "同学不在",
+       "pinyin": [
+        "tóng",
+        "xué",
+        "bù",
+        "zài"
+       ],
+       "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (在)."
+      },
+      {
+       "ma": "C",
+       "trung": "把书忘在家里了",
+       "pinyin": [
+        "bǎ",
+        "shū",
+        "wàng",
+        "zài",
+        "jiā",
+        "li",
+        "le"
+       ]
+      }
+     ],
+     "dapAn": "C",
+     "viet": "Tôi mượn sách giáo khoa lịch sử của bạn cùng lớp, hẹn hôm nay trả cho bạn ấy, nhưng tôi để quên sách ở nhà. Ngày mai nhất định tôi sẽ trả sách cho bạn ấy. ★ Vì sao hôm nay \"tôi\" không trả sách?"
+    },
+    {
+     "hoi": {
+      "trung": "在学习上，王老师对我们要求很高，作业写错一个字，也要再写一遍。在生活上，她也很关心我们。★关于王老师，可以知道什么？",
+      "pinyin": [
+       "zài",
+       "xué",
+       "xí",
+       "shang",
+       "",
+       "Wáng",
+       "lǎo",
+       "shī",
+       "duì",
+       "wǒ",
+       "men",
+       "yāo",
+       "qiú",
+       "hěn",
+       "gāo",
+       "",
+       "zuò",
+       "yè",
+       "xiě",
+       "cuò",
+       "yī",
+       "ge",
+       "zì",
+       "",
+       "yě",
+       "yào",
+       "zài",
+       "xiě",
+       "yī",
+       "biàn",
+       "",
+       "zài",
+       "shēng",
+       "huó",
+       "shang",
+       "",
+       "tā",
+       "yě",
+       "hěn",
+       "guān",
+       "xīn",
+       "wǒ",
+       "men",
+       "",
+       "",
+       "guān",
+       "yú",
+       "Wáng",
+       "lǎo",
+       "shī",
+       "",
+       "kě",
+       "yǐ",
+       "zhī",
+       "dào",
+       "shén",
+       "me",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (遍). 也 đọc thành thanh 2 khi đứng trước thanh 3 (很). 可 đọc thành thanh 2 khi đứng trước thanh 3 (以)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "对学生要求很高",
+       "pinyin": [
+        "duì",
+        "xué",
+        "sheng",
+        "yāo",
+        "qiú",
+        "hěn",
+        "gāo"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "不关心学生",
+       "pinyin": [
+        "bù",
+        "guān",
+        "xīn",
+        "xué",
+        "sheng"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "不让学生写作业",
+       "pinyin": [
+        "bù",
+        "ràng",
+        "xué",
+        "sheng",
+        "xiě",
+        "zuò",
+        "yè"
+       ],
+       "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (让)."
+      }
+     ],
+     "dapAn": "A",
+     "viet": "Về học tập, cô Vương yêu cầu chúng tôi rất cao, bài tập viết sai một chữ cũng phải viết lại một lượt. Về cuộc sống, cô cũng rất quan tâm đến chúng tôi. ★ Về cô Vương, có thể biết điều gì?"
+    },
+    {
+     "hoi": {
+      "trung": "中国的孩子一般六岁上小学。小学要上六年，然后上三年初中。★中国的小学一般要上几年？",
+      "pinyin": [
+       "Zhōng",
+       "guó",
+       "de",
+       "hái",
+       "zi",
+       "yī",
+       "bān",
+       "liù",
+       "suì",
+       "shàng",
+       "xiǎo",
+       "xué",
+       "",
+       "xiǎo",
+       "xué",
+       "yào",
+       "shàng",
+       "liù",
+       "nián",
+       "",
+       "rán",
+       "hòu",
+       "shàng",
+       "sān",
+       "nián",
+       "chū",
+       "zhōng",
+       "",
+       "",
+       "Zhōng",
+       "guó",
+       "de",
+       "xiǎo",
+       "xué",
+       "yī",
+       "bān",
+       "yào",
+       "shàng",
+       "jǐ",
+       "nián",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (般). 一 đọc thành yì vì đứng trước thanh 1 (般)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "三年",
+       "pinyin": [
+        "sān",
+        "nián"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "六年",
+       "pinyin": [
+        "liù",
+        "nián"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "九年",
+       "pinyin": [
+        "jiǔ",
+        "nián"
+       ]
+      }
+     ],
+     "dapAn": "B",
+     "viet": "Trẻ em Trung Quốc thường sáu tuổi vào tiểu học. Tiểu học học sáu năm, sau đó học ba năm cấp hai. ★ Tiểu học ở Trung Quốc thường học mấy năm?"
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    {
+     "hoi": {
+      "trung": "刘小雪把重要的地方记在哪儿？",
+      "pinyin": [
+       "Liú",
+       "Xiǎo",
+       "xuě",
+       "bǎ",
+       "zhòng",
+       "yào",
+       "de",
+       "dì",
+       "fang",
+       "jì",
+       "zài",
+       "nǎr",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "小雪把: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu."
+     },
+     "mau": {
+      "trung": "她把重要的地方都记在笔记本上。",
+      "pinyin": [
+       "tā",
+       "bǎ",
+       "zhòng",
+       "yào",
+       "de",
+       "dì",
+       "fang",
+       "dōu",
+       "jì",
+       "zài",
+       "bǐ",
+       "jì",
+       "běn",
+       "shang",
+       ""
+      ],
+      "viet": "Cô ấy ghi hết những chỗ quan trọng vào vở ghi."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "同学的历史考试为什么考得很差？",
+      "pinyin": [
+       "tóng",
+       "xué",
+       "de",
+       "lì",
+       "shǐ",
+       "kǎo",
+       "shì",
+       "wèi",
+       "shén",
+       "me",
+       "kǎo",
+       "de",
+       "hěn",
+       "chà",
+       ""
+      ],
+      "ghiChuBienDieu": "史 đọc thành thanh 2 khi đứng trước thanh 3 (考)."
+     },
+     "mau": {
+      "trung": "因为他没看清楚题的要求，把答案写到别的地方了。",
+      "pinyin": [
+       "yīn",
+       "wèi",
+       "tā",
+       "méi",
+       "kàn",
+       "qīng",
+       "chu",
+       "tí",
+       "de",
+       "yāo",
+       "qiú",
+       "",
+       "bǎ",
+       "dá",
+       "àn",
+       "xiě",
+       "dào",
+       "bié",
+       "de",
+       "dì",
+       "fang",
+       "le",
+       ""
+      ],
+      "viet": "Vì cậu ấy không đọc kỹ yêu cầu của đề, viết đáp án vào chỗ khác."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "李老师让他们什么时候把书还给她？",
+      "pinyin": [
+       "Lǐ",
+       "lǎo",
+       "shī",
+       "ràng",
+       "tā",
+       "men",
+       "shén",
+       "me",
+       "shí",
+       "hou",
+       "bǎ",
+       "shū",
+       "huán",
+       "gěi",
+       "tā",
+       ""
+      ],
+      "ghiChuBienDieu": "李 đọc thành thanh 2 khi đứng trước thanh 3 (老)."
+     },
+     "mau": {
+      "trung": "李老师让他们下星期再把书还给她。",
+      "pinyin": [
+       "Lǐ",
+       "lǎo",
+       "shī",
+       "ràng",
+       "tā",
+       "men",
+       "xià",
+       "xīng",
+       "qī",
+       "zài",
+       "bǎ",
+       "shū",
+       "huán",
+       "gěi",
+       "tā",
+       ""
+      ],
+      "ghiChuBienDieu": "李 đọc thành thanh 2 khi đứng trước thanh 3 (老).",
+      "viet": "Cô Lý bảo họ tuần sau hãy trả sách cho cô."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "中国的学生小学、初中、高中一般各上几年？",
+      "pinyin": [
+       "Zhōng",
+       "guó",
+       "de",
+       "xué",
+       "sheng",
+       "xiǎo",
+       "xué",
+       "",
+       "chū",
+       "zhōng",
+       "",
+       "gāo",
+       "zhōng",
+       "yī",
+       "bān",
+       "gè",
+       "shàng",
+       "jǐ",
+       "nián",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (般)."
+     },
+     "mau": {
+      "trung": "小学上六年，初中上三年，高中上三年。",
+      "pinyin": [
+       "xiǎo",
+       "xué",
+       "shàng",
+       "liù",
+       "nián",
+       "",
+       "chū",
+       "zhōng",
+       "shàng",
+       "sān",
+       "nián",
+       "",
+       "gāo",
+       "zhōng",
+       "shàng",
+       "sān",
+       "nián",
+       ""
+      ],
+      "viet": "Tiểu học sáu năm, cấp hai ba năm, cấp ba ba năm."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "在谁的帮助下，刘小雪的外语越来越好了？",
+      "pinyin": [
+       "zài",
+       "shéi",
+       "de",
+       "bāng",
+       "zhù",
+       "xià",
+       "",
+       "Liú",
+       "Xiǎo",
+       "xuě",
+       "de",
+       "wài",
+       "yǔ",
+       "yuè",
+       "lái",
+       "yuè",
+       "hǎo",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (雪)."
+     },
+     "mau": {
+      "trung": "在白家月的帮助下，她的外语越来越好了。",
+      "pinyin": [
+       "zài",
+       "Bái",
+       "Jiā",
+       "yuè",
+       "de",
+       "bāng",
+       "zhù",
+       "xià",
+       "",
+       "tā",
+       "de",
+       "wài",
+       "yǔ",
+       "yuè",
+       "lái",
+       "yuè",
+       "hǎo",
+       "le",
+       ""
+      ],
+      "viet": "Nhờ Bạch Gia Nguyệt giúp đỡ, ngoại ngữ của cô ấy ngày càng tốt."
+     }
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ cho sẵn đặt câu",
+   "cau": [
+    {
+     "hoi": {
+      "trung": "用“把”和“在”造句。",
+      "pinyin": [
+       "yòng",
+       "",
+       "bǎ",
+       "",
+       "hé",
+       "",
+       "zài",
+       "",
+       "zào",
+       "jù",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "我把自行车放在楼下了。",
+      "pinyin": [
+       "wǒ",
+       "bǎ",
+       "zì",
+       "xíng",
+       "chē",
+       "fàng",
+       "zài",
+       "lóu",
+       "xià",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (把).",
+      "viet": "Tôi để xe đạp ở dưới nhà rồi."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "用“把”和“给”造句。",
+      "pinyin": [
+       "yòng",
+       "",
+       "bǎ",
+       "",
+       "hé",
+       "",
+       "gěi",
+       "",
+       "zào",
+       "jù",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "我已经把照片发给妈妈了。",
+      "pinyin": [
+       "wǒ",
+       "yǐ",
+       "jīng",
+       "bǎ",
+       "zhào",
+       "piàn",
+       "fā",
+       "gěi",
+       "mā",
+       "ma",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (已).",
+      "viet": "Tôi đã gửi ảnh cho mẹ rồi."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "用“在”和“上”说一说你的学习。",
+      "pinyin": [
+       "yòng",
+       "",
+       "zài",
+       "",
+       "hé",
+       "",
+       "shàng",
+       "",
+       "shuō",
+       "yī",
+       "shuō",
+       "nǐ",
+       "de",
+       "xué",
+       "xí",
+       ""
+      ],
+      "ghiChuBienDieu": "一 trong 说一说 đọc nhẹ (thanh nhẹ)."
+     },
+     "mau": {
+      "trung": "在学习上，我遇到问题常常去问老师。",
+      "pinyin": [
+       "zài",
+       "xué",
+       "xí",
+       "shang",
+       "",
+       "wǒ",
+       "yù",
+       "dào",
+       "wèn",
+       "tí",
+       "cháng",
+       "cháng",
+       "qù",
+       "wèn",
+       "lǎo",
+       "shī",
+       ""
+      ],
+      "viet": "Về học tập, gặp vấn đề tôi thường đi hỏi thầy cô."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "用“后年”说一说你的打算。",
+      "pinyin": [
+       "yòng",
+       "",
+       "hòu",
+       "nián",
+       "",
+       "shuō",
+       "yī",
+       "shuō",
+       "nǐ",
+       "de",
+       "dǎ",
+       "suàn",
+       ""
+      ],
+      "ghiChuBienDieu": "一 trong 说一说 đọc nhẹ (thanh nhẹ)."
+     },
+     "mau": {
+      "trung": "后年我打算去中国学习中文。",
+      "pinyin": [
+       "hòu",
+       "nián",
+       "wǒ",
+       "dǎ",
+       "suàn",
+       "qù",
+       "Zhōng",
+       "guó",
+       "xué",
+       "xí",
+       "Zhōng",
+       "wén",
+       ""
+      ],
+      "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (打).",
+      "viet": "Năm sau nữa tôi định sang Trung Quốc học tiếng Trung."
+     }
+    }
+   ]
+  }
+ ],
+ "vanDung": {
+  "tieuDe": "Đóng vai: mượn vở ghi của bạn cùng lớp",
+  "viDu": [
+   {
+    "trung": "昨天我没来上课，你能把笔记借给我看看吗？",
+    "pinyin": [
+     "zuó",
+     "tiān",
+     "wǒ",
+     "méi",
+     "lái",
+     "shàng",
+     "kè",
+     "",
+     "nǐ",
+     "néng",
+     "bǎ",
+     "bǐ",
+     "jì",
+     "jiè",
+     "gěi",
+     "wǒ",
+     "kàn",
+     "kan",
+     "ma",
+     ""
+    ],
+    "ghiChuBienDieu": "把 đọc thành thanh 2 khi đứng trước thanh 3 (笔). 给 đọc thành thanh 2 khi đứng trước thanh 3 (我).",
+    "nguoi": "A",
+    "viet": "Hôm qua mình không đi học, cậu cho mình mượn vở ghi xem một chút được không?"
+   },
+   {
+    "trung": "当然可以，给你。昨天老师讲了第二十页的课文。",
+    "pinyin": [
+     "dāng",
+     "rán",
+     "kě",
+     "yǐ",
+     "",
+     "gěi",
+     "nǐ",
+     "",
+     "zuó",
+     "tiān",
+     "lǎo",
+     "shī",
+     "jiǎng",
+     "le",
+     "dì",
+     "èr",
+     "shí",
+     "yè",
+     "de",
+     "kè",
+     "wén",
+     ""
+    ],
+    "ghiChuBienDieu": "可 đọc thành thanh 2 khi đứng trước thanh 3 (以). 给 đọc thành thanh 2 khi đứng trước thanh 3 (你).",
+    "nguoi": "B",
+    "viet": "Tất nhiên là được, đây. Hôm qua cô giảng bài khoá ở trang hai mươi."
+   },
+   {
+    "trung": "谢谢！昨天有什么作业？",
+    "pinyin": [
+     "xiè",
+     "xie",
+     "",
+     "zuó",
+     "tiān",
+     "yǒu",
+     "shén",
+     "me",
+     "zuò",
+     "yè",
+     ""
+    ],
+    "nguoi": "A",
+    "viet": "Cảm ơn cậu! Hôm qua có bài tập gì?"
+   },
+   {
+    "trung": "老师要求我们把课文读三遍，再把生词写在本子上。",
+    "pinyin": [
+     "lǎo",
+     "shī",
+     "yāo",
+     "qiú",
+     "wǒ",
+     "men",
+     "bǎ",
+     "kè",
+     "wén",
+     "dú",
+     "sān",
+     "biàn",
+     "",
+     "zài",
+     "bǎ",
+     "shēng",
+     "cí",
+     "xiě",
+     "zài",
+     "běn",
+     "zi",
+     "shang",
+     ""
+    ],
+    "nguoi": "B",
+    "viet": "Cô yêu cầu bọn mình đọc bài khoá ba lượt, rồi chép từ mới vào vở."
+   },
+   {
+    "trung": "好，我记住了。你的笔记写得真清楚！",
+    "pinyin": [
+     "hǎo",
+     "",
+     "wǒ",
+     "jì",
+     "zhù",
+     "le",
+     "",
+     "nǐ",
+     "de",
+     "bǐ",
+     "jì",
+     "xiě",
+     "de",
+     "zhēn",
+     "qīng",
+     "chu",
+     ""
+    ],
+    "nguoi": "A",
+    "viet": "Được, mình nhớ rồi. Vở ghi của cậu viết rõ ràng thật!"
+   },
+   {
+    "trung": "哪里哪里。我晚上要复习，你看完了就把笔记还给我吧。",
+    "pinyin": [
+     "nǎ",
+     "lǐ",
+     "nǎ",
+     "lǐ",
+     "",
+     "wǒ",
+     "wǎn",
+     "shang",
+     "yào",
+     "fù",
+     "xí",
+     "",
+     "nǐ",
+     "kàn",
+     "wán",
+     "le",
+     "jiù",
+     "bǎ",
+     "bǐ",
+     "jì",
+     "huán",
+     "gěi",
+     "wǒ",
+     "ba",
+     ""
+    ],
+    "ghiChuBienDieu": "哪里哪里: có 4 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu. 我 đọc thành thanh 2 khi đứng trước thanh 3 (晚). 把 đọc thành thanh 2 khi đứng trước thanh 3 (笔). 给 đọc thành thanh 2 khi đứng trước thanh 3 (我).",
+    "nguoi": "B",
+    "viet": "Đâu có đâu. Tối mình phải ôn bài, cậu xem xong thì trả vở cho mình nhé."
+   },
+   {
+    "trung": "没问题，下午我就把笔记还给你。",
+    "pinyin": [
+     "méi",
+     "wèn",
+     "tí",
+     "",
+     "xià",
+     "wǔ",
+     "wǒ",
+     "jiù",
+     "bǎ",
+     "bǐ",
+     "jì",
+     "huán",
+     "gěi",
+     "nǐ",
+     ""
+    ],
+    "ghiChuBienDieu": "午 đọc thành thanh 2 khi đứng trước thanh 3 (我). 把 đọc thành thanh 2 khi đứng trước thanh 3 (笔). 给 đọc thành thanh 2 khi đứng trước thanh 3 (你).",
+    "nguoi": "A",
+    "viet": "Không vấn đề gì, chiều nay mình trả vở cho cậu."
+   },
+   {
+    "trung": "好。如果有不明白的地方，就给我打电话。",
+    "pinyin": [
+     "hǎo",
+     "",
+     "rú",
+     "guǒ",
+     "yǒu",
+     "bù",
+     "míng",
+     "bai",
+     "de",
+     "dì",
+     "fang",
+     "",
+     "jiù",
+     "gěi",
+     "wǒ",
+     "dǎ",
+     "diàn",
+     "huà",
+     ""
+    ],
+    "ghiChuBienDieu": "果 đọc thành thanh 2 khi đứng trước thanh 3 (有). 给我打: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+    "nguoi": "B",
+    "viet": "Ừ. Nếu có chỗ nào không hiểu thì gọi điện cho mình nhé."
+   }
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": {
+   "trung": "中国的学制和中考、高考",
+   "viet": "Hệ thống trường học Trung Quốc, kỳ thi vào cấp ba và thi đại học"
+  },
+  "noiDung": "Ở Trung Quốc, phần lớn học sinh học tiểu học (小学) 6 năm, trung học cơ sở (初中) 3 năm và trung học phổ thông (高中) 3 năm; một số nơi chia tiểu học 5 năm, cấp hai 4 năm. Chín năm tiểu học và cấp hai là giáo dục bắt buộc (九年义务教育). Học xong cấp hai, học sinh thi vào cấp ba, kỳ thi này gọi tắt là 中考; học xong cấp ba thì thi đại học, gọi tắt là 高考, tổ chức vào đầu tháng 6 hằng năm. Lớp học hay được gọi tắt theo cấp: 初一, 初二, 初三 là lớp một, hai, ba của cấp hai.",
+  "cau": [
+   {
+    "trung": "中考",
+    "pinyin": [
+     "zhōng",
+     "kǎo"
+    ]
+   },
+   {
+    "trung": "高考",
+    "pinyin": [
+     "gāo",
+     "kǎo"
+    ]
+   },
+   {
+    "trung": "义务教育",
+    "pinyin": [
+     "yì",
+     "wù",
+     "jiào",
+     "yù"
+    ]
+   }
+  ]
+ },
+ "chuHanSach": {
+  "hinhGan": [
+   {
+    "chu": [
+     {
+      "trung": "炼",
+      "pinyin": [
+       "liàn"
+      ],
+      "viet": "rèn, luyện (bằng lửa)"
+     },
+     {
+      "trung": "练",
+      "pinyin": [
+       "liàn"
+      ],
+      "viet": "luyện tập"
+     }
+    ],
+    "phanBiet": "Hai chữ cùng đọc liàn và có phần bên phải giống nhau; chỉ khác bộ bên trái. 炼 có bộ hoả 火 (lửa), nghĩa gốc là luyện kim loại trong lửa, hay gặp trong 锻炼 (rèn luyện thân thể). 练 có bộ mịch 纟 (sợi tơ), nghĩa là luyện tập, hay gặp trong 练习. Mẹo nhớ: rèn thân thể như rèn sắt trong lửa → 锻炼 dùng 火; tập viết, tập nói → 练习 dùng 纟.",
+    "viDu": [
+     {
+      "trung": "锻炼",
+      "pinyin": [
+       "duàn",
+       "liàn"
+      ],
+      "viet": "rèn luyện (thân thể)"
+     },
+     {
+      "trung": "练习",
+      "pinyin": [
+       "liàn",
+       "xí"
+      ],
+      "viet": "luyện tập; bài luyện tập"
+     },
+     {
+      "trung": "我每天早上去公园锻炼身体。",
+      "pinyin": [
+       "wǒ",
+       "měi",
+       "tiān",
+       "zǎo",
+       "shang",
+       "qù",
+       "gōng",
+       "yuán",
+       "duàn",
+       "liàn",
+       "shēn",
+       "tǐ",
+       ""
+      ],
+      "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (每).",
+      "viet": "Sáng nào tôi cũng ra công viên rèn luyện thân thể."
+     },
+     {
+      "trung": "下课以后，我们一起练习说中文。",
+      "pinyin": [
+       "xià",
+       "kè",
+       "yǐ",
+       "hòu",
+       "",
+       "wǒ",
+       "men",
+       "yī",
+       "qǐ",
+       "liàn",
+       "xí",
+       "shuō",
+       "Zhōng",
+       "wén",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (起).",
+      "viet": "Tan học, chúng tôi cùng nhau luyện nói tiếng Trung."
+     }
+    ]
+   }
+  ],
+  "daAm": [
+   {
+    "chu": "要",
+    "am": [
+     {
+      "pinyin": "yāo",
+      "viet": "yêu cầu, đòi hỏi",
+      "viDu": {
+       "trung": "要求",
+       "pinyin": [
+        "yāo",
+        "qiú"
+       ],
+       "viet": "yêu cầu"
+      }
+     },
+     {
+      "pinyin": "yào",
+      "viet": "muốn; cần; sẽ; quan trọng",
+      "viDu": {
+       "trung": "重要",
+       "pinyin": [
+        "zhòng",
+        "yào"
+       ],
+       "viet": "quan trọng"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "cumTu": [
+  {
+   "trung": "记笔记",
+   "pinyin": [
+    "jì",
+    "bǐ",
+    "jì"
+   ],
+   "viet": "ghi chép"
+  },
+  {
+   "trung": "写作业",
+   "pinyin": [
+    "xiě",
+    "zuò",
+    "yè"
+   ],
+   "viet": "làm bài tập"
+  },
+  {
+   "trung": "看黑板",
+   "pinyin": [
+    "kàn",
+    "hēi",
+    "bǎn"
+   ],
+   "viet": "nhìn lên bảng"
+  },
+  {
+   "trung": "讲课",
+   "pinyin": [
+    "jiǎng",
+    "kè"
+   ],
+   "viet": "giảng bài"
+  },
+  {
+   "trung": "一页纸",
+   "pinyin": [
+    "yī",
+    "yè",
+    "zhǐ"
+   ],
+   "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (页).",
+   "viet": "một trang giấy"
+  },
+  {
+   "trung": "第十页",
+   "pinyin": [
+    "dì",
+    "shí",
+    "yè"
+   ],
+   "viet": "trang thứ mười"
+  },
+  {
+   "trung": "一年级",
+   "pinyin": [
+    "yī",
+    "nián",
+    "jí"
+   ],
+   "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (年).",
+   "viet": "lớp một"
+  },
+  {
+   "trung": "一个句子",
+   "pinyin": [
+    "yī",
+    "ge",
+    "jù",
+    "zi"
+   ],
+   "viet": "một câu"
+  },
+  {
+   "trung": "读两遍",
+   "pinyin": [
+    "dú",
+    "liǎng",
+    "biàn"
+   ],
+   "viet": "đọc hai lượt"
+  },
+  {
+   "trung": "努力学习",
+   "pinyin": [
+    "nǔ",
+    "lì",
+    "xué",
+    "xí"
+   ],
+   "viet": "học tập chăm chỉ"
+  },
+  {
+   "trung": "认真复习",
+   "pinyin": [
+    "rèn",
+    "zhēn",
+    "fù",
+    "xí"
+   ],
+   "viet": "ôn tập nghiêm túc"
+  },
+  {
+   "trung": "提高成绩",
+   "pinyin": [
+    "tí",
+    "gāo",
+    "chéng",
+    "jì"
+   ],
+   "viet": "nâng cao thành tích, điểm số"
+  },
+  {
+   "trung": "考得很差",
+   "pinyin": [
+    "kǎo",
+    "de",
+    "hěn",
+    "chà"
+   ],
+   "viet": "thi rất tệ"
+  }
+ ],
+ "tuBoSung2025": [
+  {
+   "trung": "笔记本",
+   "pinyin": [
+    "bǐ",
+    "jì",
+    "běn"
+   ],
+   "idTuVung": "tu-0529",
+   "capHsk": 3,
+   "viet": "sổ ghi chép; máy tính xách tay"
+  },
+  {
+   "trung": "课本",
+   "pinyin": [
+    "kè",
+    "běn"
+   ],
+   "idTuVung": "tu-0735",
+   "capHsk": 3,
+   "viet": "sách giáo khoa"
+  },
+  {
+   "trung": "课文",
+   "pinyin": [
+    "kè",
+    "wén"
+   ],
+   "idTuVung": "tu-0738",
+   "capHsk": 3,
+   "viet": "bài khoá, bài đọc"
+  },
+  {
+   "trung": "老",
+   "pinyin": [
+    "lǎo"
+   ],
+   "idTuVung": "tu-0745",
+   "capHsk": 3,
+   "viet": "già; cũ; lão (tiền tố xưng hô)"
+  },
+  {
+   "trung": "字典",
+   "pinyin": [
+    "zì",
+    "diǎn"
+   ],
+   "idTuVung": "tu-0991",
+   "capHsk": 3,
+   "viet": "từ điển chữ (Hán)"
+  }
+ ],
+ "canKiemTra": [
+  "Bản dịch tiếng Việt, giải thích ngữ pháp, đáp án mẫu là bản nháp của Claude, chưa có người duyệt.",
+  "Pinyin chép tay từ sách (đã đối chiếu tự động với từ điển); ghi chú biến điệu do máy sinh theo quy tắc.",
+  "Nghĩa Việt của từ mới là nghĩa theo ngữ cảnh bài (sách in nghĩa tiếng Anh); sách theo đại cương HSK mới."
+ ],
+ "chuHanBai": [
+  {
+   "chu": "数",
+   "tu": {
+    "trung": "数学",
+    "pinyin": [
+     "shù",
+     "xué"
+    ],
+    "viet": "môn toán"
+   }
+  },
+  {
+   "chu": "清",
+   "tu": {
+    "trung": "清楚",
+    "pinyin": [
+     "qīng",
+     "chu"
+    ],
+    "viet": "rõ ràng; hiểu rõ"
+   }
+  },
+  {
+   "chu": "楚",
+   "tu": {
+    "trung": "清楚",
+    "pinyin": [
+     "qīng",
+     "chu"
+    ],
+    "viet": "rõ ràng; hiểu rõ"
+   }
+  },
+  {
+   "chu": "板",
+   "tu": {
+    "trung": "黑板",
+    "pinyin": [
+     "hēi",
+     "bǎn"
+    ],
+    "viet": "bảng đen"
+   }
+  },
+  {
+   "chu": "把",
+   "tu": {
+    "trung": "把",
+    "pinyin": [
+     "bǎ"
+    ],
+    "viet": "(đưa tân ngữ lên trước động từ)"
+   }
+  },
+  {
+   "chu": "业",
+   "tu": {
+    "trung": "作业",
+    "pinyin": [
+     "zuò",
+     "yè"
+    ],
+    "viet": "bài tập (về nhà)"
+   }
+  },
+  {
+   "chu": "遍",
+   "tu": {
+    "trung": "遍",
+    "pinyin": [
+     "biàn"
+    ],
+    "viet": "lượt, lần (làm từ đầu đến cuối)"
+   }
+  },
+  {
+   "chu": "提",
+   "tu": {
+    "trung": "提高",
+    "pinyin": [
+     "tí",
+     "gāo"
+    ],
+    "viet": "nâng cao"
+   }
+  },
+  {
+   "chu": "历",
+   "tu": {
+    "trung": "历史",
+    "pinyin": [
+     "lì",
+     "shǐ"
+    ],
+    "viet": "lịch sử (môn học)"
+   }
+  },
+  {
+   "chu": "史",
+   "tu": {
+    "trung": "历史",
+    "pinyin": [
+     "lì",
+     "shǐ"
+    ],
+    "viet": "lịch sử (môn học)"
+   }
+  },
+  {
+   "chu": "求",
+   "tu": {
+    "trung": "要求",
+    "pinyin": [
+     "yāo",
+     "qiú"
+    ],
+    "viet": "yêu cầu"
+   }
+  },
+  {
+   "chu": "复",
+   "tu": {
+    "trung": "复习",
+    "pinyin": [
+     "fù",
+     "xí"
+    ],
+    "viet": "ôn tập"
+   }
+  },
+  {
+   "chu": "当",
+   "tu": {
+    "trung": "当然",
+    "pinyin": [
+     "dāng",
+     "rán"
+    ],
+    "viet": "đương nhiên, tất nhiên"
+   }
+  },
+  {
+   "chu": "遇",
+   "tu": {
+    "trung": "遇到",
+    "pinyin": [
+     "yù",
+     "dào"
+    ],
+    "viet": "gặp, gặp phải"
+   }
+  },
+  {
+   "chu": "页",
+   "tu": {
+    "trung": "页",
+    "pinyin": [
+     "yè"
+    ],
+    "viet": "trang"
+   }
+  },
+  {
+   "chu": "讲",
+   "tu": {
+    "trung": "讲",
+    "pinyin": [
+     "jiǎng"
+    ],
+    "viet": "giảng, giải thích; nói"
+   }
+  },
+  {
+   "chu": "句",
+   "tu": {
+    "trung": "句",
+    "pinyin": [
+     "jù"
+    ],
+    "viet": "câu (lượng từ cho lời nói)"
+   }
+  },
+  {
+   "chu": "级",
+   "tu": {
+    "trung": "年级",
+    "pinyin": [
+     "nián",
+     "jí"
+    ],
+    "viet": "lớp, khối (học lớp mấy)"
+   }
+  },
+  {
+   "chu": "般",
+   "tu": {
+    "trung": "一般",
+    "pinyin": [
+     "yī",
+     "bān"
+    ],
+    "viet": "thông thường, thường"
+   }
+  },
+  {
+   "chu": "努",
+   "tu": {
+    "trung": "努力",
+    "pinyin": [
+     "nǔ",
+     "lì"
+    ],
+    "viet": "chăm chỉ, cố gắng; nỗ lực"
+   }
+  },
+  {
+   "chu": "力",
+   "tu": {
+    "trung": "努力",
+    "pinyin": [
+     "nǔ",
+     "lì"
+    ],
+    "viet": "chăm chỉ, cố gắng; nỗ lực"
+   }
+  },
+  {
+   "chu": "典",
+   "tu": {
+    "trung": "字典",
+    "pinyin": [
+     "zì",
+     "diǎn"
+    ],
+    "viet": "từ điển chữ (Hán)"
+   }
+  }
+ ]
+}

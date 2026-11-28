@@ -1,0 +1,304 @@
+{
+ "bai": 5,
+ "trang": [
+  43,
+  52
+ ],
+ "anhCat": {
+  "bt-05-d1-A": [
+   48,
+   0.232,
+   0.257,
+   0.447,
+   0.344
+  ],
+  "bt-05-d1-B": [
+   48,
+   0.641,
+   0.256,
+   0.856,
+   0.344
+  ],
+  "bt-05-d1-C": [
+   48,
+   0.233,
+   0.377,
+   0.447,
+   0.465
+  ],
+  "bt-05-d1-D": [
+   48,
+   0.72,
+   0.373,
+   0.8,
+   0.468
+  ]
+ },
+ "nhom": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Mở rộng từ: 等 + 公交车 → 等车, 请 + 进来 → 请进, 奶茶 + 商店 → 奶茶店. Điền từ mới vào câu",
+   "tu": [
+    "等车",
+    "请进",
+    "奶茶店"
+   ],
+   "cau": [
+    [
+     "这就是我的家，___。",
+     "请进",
+     "Đây là nhà tôi, mời vào."
+    ],
+    [
+     "前边有一家___，你去过吗？",
+     "奶茶店",
+     "Phía trước có một quán trà sữa, bạn đến đó chưa?"
+    ],
+    [
+     "你到了吗？我___呢，公交车还没来。",
+     "等车",
+     "Bạn đến chưa? Mình đang đợi xe, xe buýt vẫn chưa tới."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+   "hinh": [
+    "bt-05-d1-A",
+    "bt-05-d1-B",
+    "bt-05-d1-C",
+    "bt-05-d1-D"
+   ],
+   "cau": [
+    [
+     "儿子给我拿来一个苹果。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "B",
+     "Con trai mang đến cho tôi một quả táo. (tranh cậu bé cầm quả táo)"
+    ],
+    [
+     "孩子跟妈妈一起走出了酒店。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "C",
+     "Đứa trẻ cùng mẹ đi ra khỏi khách sạn. (tranh mẹ con kéo vali trong sảnh khách sạn)"
+    ],
+    [
+     "她拿出一本书，问我这是谁的书。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "A",
+     "Cô ấy lấy ra một quyển sách, hỏi tôi đây là sách của ai. (tranh người phụ nữ lấy sách từ thùng giấy)"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+   "tu": [
+    "等",
+    "跟",
+    "下去",
+    "进来",
+    "完"
+   ],
+   "cau": [
+    [
+     "同学们在教室里___老师来上课。",
+     "等",
+     "Các bạn học sinh ở trong lớp đợi thầy giáo đến dạy."
+    ],
+    [
+     "外边太冷了，你___喝杯热茶吧。",
+     "进来",
+     "Bên ngoài lạnh quá, bạn vào đây uống cốc trà nóng đi."
+    ],
+    [
+     "女：下面怎么有那么多人？男：我们___看看吧。",
+     "下去",
+     "Nữ: Sao bên dưới đông người thế? Nam: Chúng ta xuống xem đi."
+    ],
+    [
+     "男：你快吃，吃完饭___我去超市买点儿东西。女：好，你等我一下。",
+     "跟",
+     "Nam: Em ăn nhanh lên, ăn xong đi siêu thị mua ít đồ với anh. Nữ: Được, anh đợi em một chút."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+   "chung": [
+    "我跟他说过，他不来。",
+    "不是我买的，是小王送来的。",
+    "他打电话了，说还在公司。",
+    "今天星期天，你能不能别叫我起床？",
+    "他出去了，一会儿就回来。"
+   ],
+   "cau": [
+    [
+     "你怎么买这么多水果？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "B",
+     "Sao bạn mua nhiều hoa quả thế? — Không phải mình mua, là Tiểu Vương mang đến tặng."
+    ],
+    [
+     "都十点了，快起来吧！",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "D",
+     "Mười giờ rồi, mau dậy đi! — Hôm nay Chủ nhật, đừng gọi con dậy được không?"
+    ],
+    [
+     "让爷爷过来跟我们一起住吧。",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "A",
+     "Để ông qua ở cùng chúng ta đi. — Tôi nói với ông rồi, ông không đến."
+    ],
+    [
+     "都八点了，爸爸还没回家。",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "C",
+     "Tám giờ rồi mà bố vẫn chưa về nhà. — Bố gọi điện rồi, nói vẫn còn ở công ty."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+   "cau": [
+    [
+     "我的小猫生病了，但我要去上班。爷爷跟我说，小猫可以送他那儿去，下班后，我再接小猫回来。他为什么送小猫去爷爷那儿？",
+     [
+      "有好吃的",
+      "小猫生病了",
+      "爷爷想小猫了"
+     ],
+     "B",
+     "Mèo con của tôi bị ốm nhưng tôi phải đi làm. Ông bảo có thể mang mèo sang chỗ ông, tan làm tôi lại đón về. — Vì mèo con bị ốm."
+    ],
+    [
+     "今天中午李文打来电话，让我晚上去他家吃饭。晚上，天中也过来了。李文做菜，我洗水果，天中出去买奶茶。李文做什么了？",
+     [
+      "做菜",
+      "买奶茶",
+      "洗水果"
+     ],
+     "A",
+     "Trưa nay Lý Văn gọi điện, bảo tối tôi đến nhà cậu ấy ăn cơm. Buổi tối Thiên Trung cũng qua. Lý Văn nấu ăn, tôi rửa hoa quả, Thiên Trung ra ngoài mua trà sữa. — Lý Văn nấu ăn."
+    ],
+    [
+     "我第一次去男朋友家，他们一家人都下来接我，让我觉得很不好意思。他的家人都很好，还送了我礼物。她为什么觉得不好意思？",
+     [
+      "来晚了",
+      "没准备礼物",
+      "很多人来接她"
+     ],
+     "C",
+     "Lần đầu tôi đến nhà bạn trai, cả nhà anh ấy đều xuống đón tôi khiến tôi rất ngại. Người nhà anh ấy đều rất tốt, còn tặng quà cho tôi. — Vì nhiều người ra đón cô ấy."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+   "luaChonThuong": true,
+   "cau": [
+    [
+     "等一下：等 = ？ + 寺",
+     [
+      "A ⺮",
+      "B 冫",
+      "C 女",
+      "D 十"
+     ],
+     "A",
+     "等 = ⺮ + 寺"
+    ],
+    [
+     "奶茶：奶 = ？ + 乃",
+     [
+      "A ⺮",
+      "B 冫",
+      "C 女",
+      "D 十"
+     ],
+     "C",
+     "奶 = 女 + 乃"
+    ],
+    [
+     "准备：准 = ？ + 隹",
+     [
+      "A ⺮",
+      "B 冫",
+      "C 女",
+      "D 十"
+     ],
+     "B",
+     "准 = 冫 + 隹"
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+   "cau": [
+    [
+     "你（___）来吧，我已经到了。",
+     "你下来吧，我已经到了。",
+     "Bạn xuống đi, tôi đến rồi.",
+     "Chữ cần viết đọc là xià"
+    ],
+    [
+     "你今天（___）我一起去爷爷家吗？",
+     "你今天跟我一起去爷爷家吗？",
+     "Hôm nay bạn đi cùng tôi đến nhà ông không?",
+     "Chữ cần viết đọc là gēn"
+    ],
+    [
+     "我一（___）儿就下去，你等一下。",
+     "我一会儿就下去，你等一下。",
+     "Tôi xuống ngay đây, bạn đợi một chút.",
+     "Chữ cần viết đọc là huì"
+    ]
+   ]
+  }
+ ]
+}

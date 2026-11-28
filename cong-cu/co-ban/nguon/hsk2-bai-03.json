@@ -1,0 +1,217 @@
+{
+ "_ghiChu": "Chép tay từ 新HSK教程2 (外研社 2026), bài 3, trang sách 19–27 (trang PDF 34–42); trang 27–28 có phần 学习小结 bài 1–3 (tự đánh giá, không chép). Pinyin thanh GỐC (sách in 不错 búcuò, 一起 yìqǐ → ghi bù, yī); 想一想 giữ thanh nhẹ yi như sách. Dịch Việt, đáp án mẫu, đáp án khởi động, văn hoá do Claude làm.",
+ "bai": 3,
+ "ten": ["我想去西安旅游", "wǒ xiǎng qù Xī ān lǚ yóu", "Tôi muốn đi du lịch Tây An"],
+ "khoiDong": {
+  "tieuDe": "Chọn ảnh tương ứng với từ",
+  "trang": 34,
+  "anh": ["A", "B", "C", "D"],
+  "khung": {"A": [0.152, 0.549, 0.324, 0.707], "B": [0.341, 0.549, 0.513, 0.707], "C": [0.531, 0.549, 0.701, 0.707], "D": [0.720, 0.549, 0.892, 0.707]},
+  "tu": [["洗", "xǐ", "B"], ["累", "lèi", "C"], ["拿", "ná", "D"], ["不错", "bù cuò", "A"]]
+ },
+ "hoiThoai": [
+  {
+   "am": "03-1",
+   "boiCanh": ["在家门口，刘明开门进到家里。", "zài jiā mén kǒu Liú Míng kāi mén jìn dào jiā li", "Ở cửa nhà, Lưu Minh mở cửa bước vào nhà."],
+   "cauHoi": [
+    ["刘明为什么回来晚了？", "Liú Míng wèi shén me huí lái wǎn le", [["没做完工作", "méi zuò wán gōng zuò"], ["去外边吃饭", "qù wài bian chī fàn"], ["在公司休息", "zài gōng sī xiū xi"]], "A"],
+    ["刘明现在要做什么？", "Liú Míng xiàn zài yào zuò shén me", [["吃饭", "chī fàn"], ["喝水", "hē shuǐ"], ["工作", "gōng zuò"]], "B"]
+   ],
+   "cau": [
+    ["王一雪", "今天回来这么晚啊！", "jīn tiān huí lái zhè me wǎn a", "Hôm nay về muộn thế!"],
+    ["刘明", "工作太多了，下班的时候没做完。", "gōng zuò tài duō le xià bān de shí hou méi zuò wán", "Việc nhiều quá, đến giờ tan làm vẫn chưa làm xong."],
+    ["王一雪", "菜都做好了，过来吃饭吧。", "cài dōu zuò hǎo le guò lái chī fàn ba", "Thức ăn nấu xong cả rồi, lại ăn cơm đi."],
+    ["刘明", "我想休息一下，喝杯水。", "wǒ xiǎng xiū xi yī xià hē bēi shuǐ", "Anh muốn nghỉ một chút, uống cốc nước đã."],
+    ["王一雪", "好的。", "hǎo de", "Được."]
+   ],
+   "tuMoi": [
+    ["回来", "huí lái", "động từ", "về, trở về (về phía người nói)"],
+    ["这么", "zhè me", "đại từ", "thế này, như vậy"],
+    ["完", "wán", "động từ", "xong, hết"]
+   ],
+   "tenRieng": [
+    ["刘明", "Liú Míng", "Lưu Minh (chồng của Vương Nhất Tuyết, bác sĩ)"]
+   ]
+  },
+  {
+   "am": "03-3",
+   "boiCanh": ["在客厅，刘明和王一雪在聊天儿。", "zài kè tīng Liú Míng hé Wáng Yī xuě zài liáo tiānr _", "Ở phòng khách, Lưu Minh và Vương Nhất Tuyết đang trò chuyện."],
+   "cauHoi": [
+    ["刘明想找时间做什么？", "Liú Míng xiǎng zhǎo shí jiān zuò shén me", [["去吃饭", "qù chī fàn"], ["去旅游", "qù lǚ yóu"], ["买东西", "mǎi dōng xi"]], "B"],
+    ["刘明让王一雪做什么？", "Liú Míng ràng Wáng Yī xuě zuò shén me", [["去买票", "qù mǎi piào"], ["看一下时间", "kàn yī xià shí jiān"], ["想想去哪儿玩", "xiǎng xiang qù nǎr _ wán"]], "C"]
+   ],
+   "cau": [
+    ["刘明", "我们找个时间去旅游，怎么样？", "wǒ men zhǎo ge shí jiān qù lǚ yóu zěn me yàng", "Mình tìm thời gian đi du lịch nhé, em thấy sao?"],
+    ["王一雪", "好啊，我也很想一起出去玩。", "hǎo a wǒ yě hěn xiǎng yī qǐ chū qù wán", "Được đấy, em cũng rất muốn cùng đi chơi."],
+    ["刘明", "你想去哪儿？", "nǐ xiǎng qù nǎr _", "Em muốn đi đâu?"],
+    ["王一雪", "我还没想好呢。", "wǒ hái méi xiǎng hǎo ne", "Em còn chưa nghĩ ra."],
+    ["刘明", "那你再想一想，你想好了，我来买票。", "nà nǐ zài xiǎng yi xiǎng nǐ xiǎng hǎo le wǒ lái mǎi piào", "Vậy em nghĩ thêm đi, nghĩ xong rồi thì anh mua vé."]
+   ],
+   "tuMoi": [
+    ["一起", "yī qǐ", "phó từ", "cùng nhau"],
+    ["出去", "chū qù", "động từ", "ra ngoài, đi ra"]
+   ]
+  },
+  {
+   "am": "03-5",
+   "boiCanh": ["在客厅，刘明和王一雪在聊天儿。", "zài kè tīng Liú Míng hé Wáng Yī xuě zài liáo tiānr _", "Ở phòng khách, Lưu Minh và Vương Nhất Tuyết đang trò chuyện."],
+   "cauHoi": [
+    ["刘明让王一雪做什么？", "Liú Míng ràng Wáng Yī xuě zuò shén me", [["洗手", "xǐ shǒu"], ["洗苹果", "xǐ píng guǒ"], ["吃苹果", "chī píng guǒ"]], "C"],
+    ["王一雪想去哪儿旅游？", "Wáng Yī xuě xiǎng qù nǎr _ lǚ yóu", [["西安", "Xī ān"], ["北京", "Běi jīng"], ["上海", "Shàng hǎi"]], "A"]
+   ],
+   "cau": [
+    ["刘明", "吃个苹果吧，我都洗好了。", "chī ge píng guǒ ba wǒ dōu xǐ hǎo le", "Ăn quả táo đi, anh rửa sạch cả rồi."],
+    ["王一雪", "好的。", "hǎo de", "Vâng."],
+    ["刘明", "就在桌子上，你自己拿。", "jiù zài zhuō zi shang nǐ zì jǐ ná", "Ở ngay trên bàn, em tự lấy nhé."],
+    ["王一雪", "我去洗洗手。对了，我们去西安旅游，怎么样？", "wǒ qù xǐ xi shǒu duì le wǒ men qù Xī ān lǚ yóu zěn me yàng", "Em đi rửa tay đã. À phải rồi, mình đi du lịch Tây An, anh thấy sao? (对了: chợt nhớ ra hoặc chuyển sang chuyện khác)"],
+    ["刘明", "为什么想去西安？", "wèi shén me xiǎng qù Xī ān", "Sao lại muốn đi Tây An?"],
+    ["王一雪", "我看了看网上的介绍，这个时候去西安很不错！", "wǒ kàn le kàn wǎng shang de jiè shào zhè ge shí hou qù Xī ān hěn bù cuò", "Em xem qua giới thiệu trên mạng, thời điểm này đi Tây An rất tuyệt!"]
+   ],
+   "tuMoi": [
+    ["洗", "xǐ", "động từ", "rửa, giặt"],
+    ["自己", "zì jǐ", "đại từ", "tự mình, bản thân"],
+    ["拿", "ná", "động từ", "cầm, lấy"],
+    ["手", "shǒu", "danh từ", "tay"],
+    ["为什么", "wèi shén me", "đại từ", "tại sao"],
+    ["不错", "bù cuò", "tính từ", "khá tốt, không tồi"]
+   ],
+   "tenRieng": [
+    ["西安", "Xī ān", "Tây An (thành phố ở tỉnh Thiểm Tây)"]
+   ]
+  },
+  {
+   "am": "03-7",
+   "doanVan": true,
+   "dauDoan": [0],
+   "boiCanh": ["在家里，王一雪给好朋友打电话。", "zài jiā li Wáng Yī xuě gěi hǎo péng you dǎ diàn huà", "Ở nhà, Vương Nhất Tuyết gọi điện cho bạn thân."],
+   "cauHoi": [
+    ["刘明今天没去医院上班。", "Liú Míng jīn tiān méi qù yī yuàn shàng bān", [["对", "duì"], ["错", "cuò"]], "B"],
+    ["今天早上是刘明送孩子去学校的。", "jīn tiān zǎo shang shì Liú Míng sòng hái zi qù xué xiào de", [["对", "duì"], ["错", "cuò"]], "A"],
+    ["刘明是怎么送的孩子？", "Liú Míng shì zěn me sòng de hái zi", [["打车", "dǎ chē"], ["开车", "kāi chē"], ["坐公交车", "zuò gōng jiāo chē"]], "B"],
+    ["医院来电话有什么事？", "yī yuàn lái diàn huà yǒu shén me shì", [["让刘明休息", "ràng Liú Míng xiū xi"], ["让刘明去上班", "ràng Liú Míng qù shàng bān"], ["让刘明去开车", "ràng Liú Míng qù kāi chē"]], "B"]
+   ],
+   "cau": [
+    ["", "早上，刘明开车送孩子去学校，送完孩子回家后，医院就来电话了，让他回去上班。", "zǎo shang Liú Míng kāi chē sòng hái zi qù xué xiào sòng wán hái zi huí jiā hòu yī yuàn jiù lái diàn huà le ràng tā huí qù shàng bān", "Sáng nay, Lưu Minh lái xe đưa con đi học, đưa con xong vừa về đến nhà thì bệnh viện gọi điện, bảo anh ấy quay lại làm việc."],
+    ["", "我觉得他这个月每天都很累，真想让他休息休息。", "wǒ jué de tā zhè ge yuè měi tiān dōu hěn lèi zhēn xiǎng ràng tā xiū xi xiū xi", "Mình thấy tháng này ngày nào anh ấy cũng rất mệt, thật muốn để anh ấy nghỉ ngơi một chút."]
+   ],
+   "tuMoi": [
+    ["送", "sòng", "động từ", "đưa (ai đến đâu); tặng"],
+    ["回去", "huí qù", "động từ", "quay về, trở lại (rời chỗ người nói)"],
+    ["每", "měi", "đại từ", "mỗi"],
+    ["累", "lèi", "tính từ", "mệt"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["结果补语", "Bổ ngữ kết quả"],
+   "mau": "Động từ + động từ / tính từ chỉ kết quả (好, 完, 晚, 懂, 对…)",
+   "giaiThich": "Một số động từ hoặc tính từ đứng sau động từ để nói kết quả của hành động (做好 = làm xong xuôi, 吃完 = ăn hết/xong). Phủ định: thêm 没(有) trước động từ và bỏ 了 (我没吃完饭). Câu hỏi có ba kiểu: thêm 了吗 cuối câu; thêm (了)没有 cuối câu; hoặc động từ + 没 + động từ + bổ ngữ kết quả (你学没学会？).",
+   "viDu": [
+    ["菜都做好了。", "cài dōu zuò hǎo le", "Thức ăn nấu xong cả rồi."],
+    ["我吃完饭了。", "wǒ chī wán fàn le", "Tôi ăn cơm xong rồi."],
+    ["小雪今天来晚了。", "Xiǎo xuě jīn tiān lái wǎn le", "Hôm nay Tiểu Tuyết đến muộn."],
+    ["我没吃完饭。", "wǒ méi chī wán fàn", "Tôi chưa ăn xong cơm."],
+    ["小雪来晚了没有？", "Xiǎo xuě lái wǎn le méi yǒu", "Tiểu Tuyết có đến muộn không?"],
+    ["你学没学会？", "nǐ xué méi xué huì", "Bạn học được chưa?"]
+   ],
+   "luyen": [
+    ["A：小明，你___衣服没有？B：我穿好了。", "Xiǎo míng nǐ _ yī fu méi yǒu wǒ chuān hǎo le", "Hỏi mặc xong chưa", "A：小明，你穿好衣服没有？B：我穿好了。", "Xiǎo míng nǐ chuān hǎo yī fu méi yǒu wǒ chuān hǎo le", "A: Tiểu Minh, con mặc quần áo xong chưa? B: Con mặc xong rồi."],
+    ["A：老师，我写完了。B：很好，这几个字都___了。", "lǎo shī wǒ xiě wán le hěn hǎo zhè jǐ ge zì dōu _ le", "Dùng 对: viết đúng", "A：老师，我写完了。B：很好，这几个字都写对了。", "lǎo shī wǒ xiě wán le hěn hǎo zhè jǐ ge zì dōu xiě duì le", "A: Thưa cô, em viết xong rồi. B: Tốt lắm, mấy chữ này em đều viết đúng cả."],
+    ["A：这本书你___？B：没看懂，我有很多问题。", "zhè běn shū nǐ _ méi kàn dǒng wǒ yǒu hěn duō wèn tí", "Hỏi đọc hiểu chưa", "A：这本书你看懂了吗？B：没看懂，我有很多问题。", "zhè běn shū nǐ kàn dǒng le ma méi kàn dǒng wǒ yǒu hěn duō wèn tí", "A: Quyển sách này bạn đọc hiểu chưa? B: Chưa hiểu, tôi còn nhiều thắc mắc lắm."]
+   ]
+  },
+  {
+   "ten": ["动词重叠（1）", "Lặp lại động từ (1): làm thử, làm một chút"],
+   "mau": "A(一)A: 想一想; ABAB: 休息休息; AAB (từ li hợp): 帮帮忙",
+   "giaiThich": "Động từ chỉ hành động có thể lặp lại để nói hành động ngắn, số lần ít, hoặc làm thử; giọng nhẹ nhàng, thoải mái, thường dùng trong khẩu ngữ. Động từ một âm tiết: A(一)A; động từ hai âm tiết: ABAB; từ li hợp (động từ + tân ngữ như 帮忙): AAB.",
+   "viDu": [
+    ["那你再想一想，你想好了，我来买票。", "nà nǐ zài xiǎng yi xiǎng nǐ xiǎng hǎo le wǒ lái mǎi piào", "Vậy em nghĩ thêm đi, nghĩ xong rồi anh mua vé."],
+    ["我有点儿累，现在想休息休息。", "wǒ yǒu diǎnr _ lèi xiàn zài xiǎng xiū xi xiū xi", "Tôi hơi mệt, giờ muốn nghỉ một chút."],
+    ["你能过来帮帮忙吗？", "nǐ néng guò lái bāng bang máng ma", "Bạn qua đây giúp một tay được không?"]
+   ],
+   "luyen": [
+    ["A：家月，学校里有没有超市？B：我也不知道，你去___老师吧。", "Jiā yuè xué xiào li yǒu méi yǒu chāo shì wǒ yě bù zhī dào nǐ qù _ lǎo shī ba", "Đi hỏi thử", "A：家月，学校里有没有超市？B：我也不知道，你去问问老师吧。", "Jiā yuè xué xiào li yǒu méi yǒu chāo shì wǒ yě bù zhī dào nǐ qù wèn wen lǎo shī ba", "A: Gia Nguyệt, trong trường có siêu thị không? B: Mình cũng không biết, cậu đi hỏi thầy cô thử xem."],
+    ["A：那个人是谁？B：你不认识？那我给你___。", "nà ge rén shì shéi nǐ bù rèn shi nà wǒ gěi nǐ _", "Giới thiệu một chút", "A：那个人是谁？B：你不认识？那我给你介绍介绍。", "nà ge rén shì shéi nǐ bù rèn shi nà wǒ gěi nǐ jiè shào jiè shào", "A: Người kia là ai thế? B: Bạn không quen à? Vậy để mình giới thiệu cho."],
+    ["A：他的歌真好听！B：是吗？让我___。", "tā de gē zhēn hǎo tīng shì ma ràng wǒ _", "Nghe thử", "A：他的歌真好听！B：是吗？让我听听。", "tā de gē zhēn hǎo tīng shì ma ràng wǒ tīng ting", "A: Bài hát của anh ấy hay thật! B: Thế à? Để mình nghe thử."]
+   ]
+  },
+  {
+   "ten": ["动词重叠（2）", "Lặp lại động từ (2): việc đã xảy ra"],
+   "mau": "A了A: 看了看; AB了一下: 休息了一下; A了AB: 帮了帮忙",
+   "giaiThich": "Khi nói về việc đã xảy ra: động từ một âm tiết dùng A了A; động từ hai âm tiết thường không lặp mà dùng AB了一下; từ li hợp dùng A了AB.",
+   "viDu": [
+    ["我看了看网上的介绍。", "wǒ kàn le kàn wǎng shang de jiè shào", "Tôi đã xem qua giới thiệu trên mạng."],
+    ["我休息了一下，现在觉得不累了。", "wǒ xiū xi le yī xià xiàn zài jué de bù lèi le", "Tôi đã nghỉ một chút, giờ thấy hết mệt rồi."],
+    ["他昨天来帮了帮忙。", "tā zuó tiān lái bāng le bāng máng", "Hôm qua anh ấy có đến giúp một tay."]
+   ],
+   "luyen": [
+    ["A：昨天你在家吗？B：我有点儿事，___了一下。", "zuó tiān nǐ zài jiā ma wǒ yǒu diǎnr _ shì _ le yī xià", "Ra ngoài một lát", "A：昨天你在家吗？B：我有点儿事，出去了一下。", "zuó tiān nǐ zài jiā ma wǒ yǒu diǎnr _ shì chū qù le yī xià", "A: Hôm qua bạn có ở nhà không? B: Tôi có chút việc nên ra ngoài một lát."],
+    ["A：你的手机是不是在桌子上？B：我在桌子上___，但没有。", "nǐ de shǒu jī shì bu shì zài zhuō zi shang wǒ zài zhuō zi shang _ dàn méi yǒu", "Đã tìm thử", "A：你的手机是不是在桌子上？B：我在桌子上找了找，但没有。", "nǐ de shǒu jī shì bu shì zài zhuō zi shang wǒ zài zhuō zi shang zhǎo le zhǎo dàn méi yǒu", "A: Điện thoại của bạn có phải ở trên bàn không? B: Tôi tìm trên bàn rồi nhưng không có."],
+    ["A：昨天下午你做什么了？B：我在房间___书，___字。", "zuó tiān xià wǔ nǐ zuò shén me le wǒ zài fáng jiān _ shū _ zì", "Đọc sách, viết chữ một chút", "A：昨天下午你做什么了？B：我在房间看了看书，写了写字。", "zuó tiān xià wǔ nǐ zuò shén me le wǒ zài fáng jiān kàn le kàn shū xiě le xiě zì", "A: Chiều qua bạn làm gì? B: Tôi ở trong phòng đọc sách, viết chữ một chút."]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [["一起", "yī qǐ"], ["送", "sòng"], ["回去", "huí qù"], ["拿", "ná"], ["累", "lèi"]],
+     "cau": [
+      ["已经下班了，你为什么还不___？", "yǐ jīng xià bān le nǐ wèi shén me hái bù _", "回去", "Tan làm rồi, sao bạn còn chưa về?"],
+      ["他每天早上都___女朋友去上班。", "tā měi tiān zǎo shang dōu _ nǚ péng you qù shàng bān", "送", "Sáng nào anh ấy cũng đưa bạn gái đi làm."],
+      ["爸爸___了一些水果给孩子们吃。", "bà ba _ le yī xiē shuǐ guǒ gěi hái zi men chī", "拿", "Bố lấy một ít hoa quả cho bọn trẻ ăn."],
+      ["A：我昨天晚上没睡好，今天觉得很___。B：那你休息休息吧。", "wǒ zuó tiān wǎn shang méi shuì hǎo jīn tiān jué de hěn _ nà nǐ xiū xi xiū xi ba", "累", "A: Tối qua tôi ngủ không ngon, hôm nay thấy mệt lắm. B: Vậy bạn nghỉ ngơi một chút đi."],
+      ["A：你认识家月吗？B：认识啊，我们每天___坐公交车来学校。", "nǐ rèn shi Jiā yuè ma rèn shi a wǒ men měi tiān _ zuò gōng jiāo chē lái xué xiào", "一起", "A: Bạn có quen Gia Nguyệt không? B: Quen chứ, ngày nào bọn mình cũng cùng đi xe buýt đến trường."]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    ["今天刘明的工作多不多？", "jīn tiān Liú Míng de gōng zuò duō bu duō", "很多，下班的时候他没做完。", "hěn duō xià bān de shí hou tā méi zuò wán", "Rất nhiều, đến giờ tan làm anh ấy vẫn chưa làm xong."],
+    ["王一雪已经做好什么了？", "Wáng Yī xuě yǐ jīng zuò hǎo shén me le", "她已经做好菜了。", "tā yǐ jīng zuò hǎo cài le", "Chị ấy đã nấu xong thức ăn rồi."],
+    ["王一雪想好去哪儿了吗？", "Wáng Yī xuě xiǎng hǎo qù nǎr _ le ma", "她还没想好。", "tā hái méi xiǎng hǎo", "Chị ấy còn chưa nghĩ ra."],
+    ["谁来买票？", "shéi lái mǎi piào", "刘明来买票。", "Liú Míng lái mǎi piào", "Lưu Minh mua vé."],
+    ["苹果在哪儿？", "píng guǒ zài nǎr _", "苹果在桌子上。", "píng guǒ zài zhuō zi shang", "Táo ở trên bàn."],
+    ["王一雪为什么想去西安旅游？", "Wáng Yī xuě wèi shén me xiǎng qù Xī ān lǚ yóu", "因为她看了看网上的介绍，觉得这个时候去西安很不错。", "yīn wèi tā kàn le kàn wǎng shang de jiè shào jué de zhè ge shí hou qù Xī ān hěn bù cuò", "Vì chị ấy xem giới thiệu trên mạng, thấy thời điểm này đi Tây An rất tuyệt."]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ và ngữ pháp mới của bài để tả tranh",
+   "cau": [
+    ["你吃苹果吗？我去给你___。", "nǐ chī píng guǒ ma wǒ qù gěi nǐ _", "你吃苹果吗？我去给你洗洗。", "nǐ chī píng guǒ ma wǒ qù gěi nǐ xǐ xi", "Bạn ăn táo không? Để tôi đi rửa cho bạn.", "ta-tranh-1"],
+    ["每天回家后他就想___。", "měi tiān huí jiā hòu tā jiù xiǎng _", "每天回家后他就想休息休息。", "měi tiān huí jiā hòu tā jiù xiǎng xiū xi xiū xi", "Ngày nào về đến nhà anh ấy cũng chỉ muốn nghỉ ngơi một chút.", "ta-tranh-2"],
+    ["这本书她还没___。", "zhè běn shū tā hái méi _", "这本书她还没看完。", "zhè běn shū tā hái méi kàn wán", "Quyển sách này cô ấy vẫn chưa đọc xong.", "ta-tranh-3"],
+    ["饭菜___，你们来吃饭吧。", "fàn cài _ nǐ men lái chī fàn ba", "饭菜做好了，你们来吃饭吧。", "fàn cài zuò hǎo le nǐ men lái chī fàn ba", "Cơm nước nấu xong rồi, các con ra ăn cơm đi.", "ta-tranh-4"]
+   ]
+  }
+ ],
+ "anhCat": {
+  "ta-tranh-1": [41, 0.144, 0.448, 0.469, 0.614],
+  "ta-tranh-2": [41, 0.508, 0.448, 0.832, 0.614],
+  "ta-tranh-3": [41, 0.144, 0.672, 0.469, 0.837],
+  "ta-tranh-4": [41, 0.508, 0.672, 0.832, 0.837]
+ },
+ "vanDung": {
+  "tieuDe": "Hỏi nhau về chuyến du lịch muốn đi",
+  "viDu": [
+   ["A", "你想去旅游吗？", "nǐ xiǎng qù lǚ yóu ma", "Bạn có muốn đi du lịch không?"],
+   ["B", "我想去旅游。", "wǒ xiǎng qù lǚ yóu", "Mình muốn đi du lịch."],
+   ["A", "你想好去哪儿旅游了吗？", "nǐ xiǎng hǎo qù nǎr _ lǚ yóu le ma", "Bạn nghĩ xong định đi đâu chưa?"],
+   ["B", "想好了，我想去西安。", "xiǎng hǎo le wǒ xiǎng qù Xī ān", "Nghĩ xong rồi, mình muốn đi Tây An."],
+   ["A", "为什么想去西安？", "wèi shén me xiǎng qù Xī ān", "Sao lại muốn đi Tây An?"],
+   ["B", "我看了看网上的介绍，西安很不错。", "wǒ kàn le kàn wǎng shang de jiè shào Xī ān hěn bù cuò", "Mình xem giới thiệu trên mạng, Tây An rất tuyệt."]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": ["西安的旅游景点", "Các điểm du lịch ở Tây An"],
+  "noiDung": "Tây An (西安) là thủ phủ tỉnh Thiểm Tây, từng là kinh đô của nhiều triều đại Trung Quốc. Nổi tiếng nhất là đội quân tượng binh mã (兵马俑) ở khu lăng mộ Tần Thủy Hoàng. Ngoài ra còn có tháp Đại Nhạn (大雁塔), tường thành cổ Tây An và lầu chuông (钟楼) ở trung tâm thành phố.",
+  "cau": [["西安", "Xī ān"], ["兵马俑", "bīng mǎ yǒng"], ["大雁塔", "Dà yàn Tǎ"]]
+ }
+}

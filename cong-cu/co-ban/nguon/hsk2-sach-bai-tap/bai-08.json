@@ -1,0 +1,304 @@
+{
+ "bai": 8,
+ "trang": [
+  73,
+  82
+ ],
+ "anhCat": {
+  "bt-08-d1-A": [
+   78,
+   0.227,
+   0.255,
+   0.441,
+   0.343
+  ],
+  "bt-08-d1-B": [
+   78,
+   0.635,
+   0.254,
+   0.849,
+   0.342
+  ],
+  "bt-08-d1-C": [
+   78,
+   0.227,
+   0.376,
+   0.442,
+   0.464
+  ],
+  "bt-08-d1-D": [
+   78,
+   0.714,
+   0.369,
+   0.796,
+   0.466
+  ]
+ },
+ "nhom": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Mở rộng từ: 丈夫 + 妻子 → 夫妻, 桌子 + 椅子 → 桌椅, 茶 + 饭馆 → 茶馆. Điền từ mới vào câu",
+   "tu": [
+    "夫妻",
+    "桌椅",
+    "茶馆"
+   ],
+   "cau": [
+    [
+     "今天下午我们去___喝茶吧。",
+     "茶馆",
+     "Chiều nay chúng ta đến quán trà uống trà nhé."
+    ],
+    [
+     "教室里的___都很新，也很舒服。",
+     "桌椅",
+     "Bàn ghế trong lớp học đều rất mới, ngồi cũng rất thoải mái."
+    ],
+    [
+     "他们___两个每星期都会来这家饭馆吃饭。",
+     "夫妻",
+     "Hai vợ chồng họ tuần nào cũng đến quán này ăn cơm."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+   "hinh": [
+    "bt-08-d1-A",
+    "bt-08-d1-B",
+    "bt-08-d1-C",
+    "bt-08-d1-D"
+   ],
+   "cau": [
+    [
+     "你看看手表，都几点了？",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "B",
+     "Bạn xem đồng hồ đi, mấy giờ rồi? (tranh tay chỉ vào đồng hồ đeo tay)"
+    ],
+    [
+     "我点了几个菜，还要了一条鱼。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "C",
+     "Tôi gọi mấy món, còn gọi thêm một con cá. (tranh bàn ăn có đĩa cá)"
+    ],
+    [
+     "你往左边走，一会儿就能看见那家商场。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "A",
+     "Bạn đi về bên trái, một lát là thấy trung tâm thương mại đó. (tranh biển báo rẽ trái)"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+   "tu": [
+    "点",
+    "手表",
+    "右边",
+    "饭馆",
+    "完"
+   ],
+   "cau": [
+    [
+     "丈夫跟妻子看完电影就去___吃饭了。",
+     "饭馆",
+     "Chồng và vợ xem phim xong thì đi quán ăn cơm."
+    ],
+    [
+     "你看看，我___这个人是不是你的中学同学？",
+     "右边",
+     "Bạn xem này, người bên phải tôi có phải bạn học cấp hai của bạn không?"
+    ],
+    [
+     "女：我___了一条鱼。男：好，我看看再要点儿什么。",
+     "点",
+     "Nữ: Em gọi một con cá rồi. Nam: Được, để anh xem gọi thêm gì nữa."
+    ],
+    [
+     "男：你们今天做什么了？女：我们去新开的商场买了一块___。",
+     "手表",
+     "Nam: Hôm nay các em làm gì? Nữ: Bọn em đến trung tâm thương mại mới mở mua một cái đồng hồ đeo tay."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+   "chung": [
+    "我觉得比昨天冷。",
+    "是啊，网上的东西比超市的便宜。",
+    "没事，你来了我们再点菜。",
+    "我准备给她唱个歌，歌的名字叫《爱你一万年》。",
+    "他出去了，一会儿就回来。"
+   ],
+   "cau": [
+    [
+     "这些都是在网上买的吗？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "B",
+     "Mấy thứ này đều mua trên mạng à? — Đúng vậy, đồ trên mạng rẻ hơn ở siêu thị."
+    ],
+    [
+     "今天天气怎么样？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "A",
+     "Thời tiết hôm nay thế nào? — Tôi thấy lạnh hơn hôm qua."
+    ],
+    [
+     "不好意思，我一会儿就到。",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "C",
+     "Xin lỗi, một lát nữa tôi đến. — Không sao, bạn đến rồi chúng ta gọi món."
+    ],
+    [
+     "今天是我妻子的生日。",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "D",
+     "Hôm nay là sinh nhật vợ tôi. — Tôi định hát tặng cô ấy một bài, tên là \"Yêu em vạn năm\"."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+   "cau": [
+    [
+     "这几天天气都很冷，今天比昨天更冷。但是爸爸还是早早地叫我起床，让我跟他一起去跑步。爸爸早早叫他起床去做什么？",
+     [
+      "看病",
+      "跑步",
+      "吃早饭"
+     ],
+     "B",
+     "Mấy hôm nay trời đều lạnh, hôm nay còn lạnh hơn hôm qua, nhưng bố vẫn gọi tôi dậy từ sớm, bảo tôi cùng bố đi chạy bộ. Bố gọi cậu ấy dậy sớm để làm gì? — Đi chạy bộ."
+    ],
+    [
+     "今天我是坐出租车去的公司，一个人坐在车上玩玩手机、听听歌，很快就到了。但是不能每天都坐出租车，因为坐出租车比坐公交车贵。他觉得坐出租车怎么样？",
+     [
+      "很贵",
+      "没意思",
+      "不太快"
+     ],
+     "A",
+     "Hôm nay tôi đi taxi đến công ty, một mình ngồi trên xe chơi điện thoại, nghe nhạc, chẳng mấy chốc đã đến; nhưng không thể ngày nào cũng đi taxi vì đi taxi đắt hơn xe buýt. Cậu ấy thấy đi taxi thế nào? — Rất đắt."
+    ],
+    [
+     "我喜欢请朋友们来家里吃饭，但是我不会做菜，所以每次我都在网上点好菜，让他们送家里来。鱼啊肉啊什么的都可以点，比自己做的还好吃。朋友来家里吃饭，他会：",
+     [
+      "自己做",
+      "去饭馆买",
+      "在网上点"
+     ],
+     "C",
+     "Tôi thích mời bạn bè đến nhà ăn cơm nhưng tôi không biết nấu, nên lần nào cũng đặt món trên mạng cho họ giao đến nhà; cá, thịt gì cũng đặt được, còn ngon hơn tự nấu. Bạn bè đến nhà ăn cơm thì anh ấy sẽ: — Đặt món trên mạng."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+   "luaChonThuong": true,
+   "cau": [
+    [
+     "虽然：然 = 肰 + ？",
+     [
+      "A 灬",
+      "B 艹",
+      "C 饣",
+      "D 十"
+     ],
+     "A",
+     "然 = 肰 + 灬"
+    ],
+    [
+     "花钱：花 = ？ + 化",
+     [
+      "A 灬",
+      "B 艹",
+      "C 饣",
+      "D 十"
+     ],
+     "B",
+     "花 = 艹 + 化"
+    ],
+    [
+     "饭馆：饭 = ？ + 反",
+     [
+      "A 灬",
+      "B 艹",
+      "C 饣",
+      "D 十"
+     ],
+     "C",
+     "饭 = 饣 + 反"
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+   "cau": [
+    [
+     "小王坐在小红的左（___）。",
+     "小王坐在小红的左边。",
+     "Tiểu Vương ngồi bên trái Tiểu Hồng.",
+     "Chữ cần viết đọc là bian"
+    ],
+    [
+     "今天他们（___）了很多菜。",
+     "今天他们点了很多菜。",
+     "Hôm nay họ gọi rất nhiều món.",
+     "Chữ cần viết đọc là diǎn"
+    ],
+    [
+     "红色的衣服（___）黑色的贵。",
+     "红色的衣服比黑色的贵。",
+     "Áo màu đỏ đắt hơn áo màu đen.",
+     "Chữ cần viết đọc là bǐ"
+    ]
+   ]
+  }
+ ]
+}

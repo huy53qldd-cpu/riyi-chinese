@@ -1,0 +1,1449 @@
+{
+ "_ghiChu": "Khung theo 新HSK教程3 bài 13 (trang sách 115–123): tên bài, từ mới, tên riêng, điểm ngữ pháp; chữ dễ nhầm, chữ đa âm, cụm từ theo sách bài tập. Bài khoá, ví dụ, bài tập, giải thích do Claude soạn.",
+ "bai": 13,
+ "ten": [
+  "我的新邻居来自英国",
+  "wǒ de xīn lín jū lái zì Yīng guó",
+  "Hàng xóm mới của tôi đến từ Anh"
+ ],
+ "hoiThoai": [
+  {
+   "boiCanh": [
+    "在饭馆，杨同乐请同事王一雪和小李吃饭。",
+    "zài fàn guǎn Yáng Tóng lè qǐng tóng shì Wáng Yī xuě hé Xiǎo Lǐ chī fàn",
+    "Ở quán ăn, Dương Đồng Lạc mời hai đồng nghiệp là Vương Nhất Tuyết và Tiểu Lý ăn cơm."
+   ],
+   "cauHoi": [
+    [
+     "这家饭馆是什么菜？",
+     "zhè jiā fàn guǎn shì shén me cài",
+     [
+      [
+       "北方菜",
+       "běi fāng cài"
+      ],
+      [
+       "南方菜",
+       "nán fāng cài"
+      ],
+      [
+       "北京菜",
+       "Běi jīng cài"
+      ]
+     ],
+     "B"
+    ],
+    [
+     "王一雪为什么请大家去她家？",
+     "Wáng Yī xuě wèi shén me qǐng dà jiā qù tā jiā",
+     [
+      [
+       "她儿子过生日",
+       "tā ér zi guò shēng rì"
+      ],
+      [
+       "她要做北京菜",
+       "tā yào zuò Běi jīng cài"
+      ],
+      [
+       "她有了新房子",
+       "tā yǒu le xīn fáng zi"
+      ]
+     ],
+     "A"
+    ]
+   ],
+   "cau": [
+    [
+     "杨同乐",
+     "今天我请客，大家想吃什么就点什么，别客气。",
+     "jīn tiān wǒ qǐng kè dà jiā xiǎng chī shén me jiù diǎn shén me bié kè qi",
+     "Hôm nay tôi mời, mọi người muốn ăn gì cứ gọi nấy, đừng khách sáo."
+    ],
+    [
+     "王一雪",
+     "好啊。这家饭馆是南方菜吧？你常来吗？",
+     "hǎo a zhè jiā fàn guǎn shì nán fāng cài ba nǐ cháng lái ma",
+     "Được thôi. Quán này bán món miền Nam phải không? Anh hay đến à?"
+    ],
+    [
+     "杨同乐",
+     "常来。我老家在南方，这里的菜跟我妈妈做的差不多。",
+     "cháng lái wǒ lǎo jiā zài nán fāng zhè lǐ de cài gēn wǒ mā ma zuò de chà bù duō",
+     "Hay đến chứ. Quê tôi ở miền Nam, món ở đây gần giống mẹ tôi nấu."
+    ],
+    [
+     "王一雪",
+     "我是北方人，我们北方也常吃鱼。这里的鱼做法有什么不同吗？",
+     "wǒ shì běi fāng rén wǒ men běi fāng yě cháng chī yú zhè lǐ de yú zuò fǎ yǒu shén me bù tóng ma",
+     "Tôi là người miền Bắc, miền Bắc chúng tôi cũng hay ăn cá. Cách làm cá ở đây có gì khác không?"
+    ],
+    [
+     "杨同乐",
+     "我们南方人做鱼喜欢放一点儿糖，吃起来有点儿甜。你尝尝就知道了。",
+     "wǒ men nán fāng rén zuò yú xǐ huan fàng yī diǎnr _ táng chī qǐ lái yǒu diǎnr _ tián nǐ cháng chang jiù zhī dào le",
+     "Người miền Nam chúng tôi nấu cá thích cho một chút đường, ăn hơi ngọt. Chị nếm thử là biết."
+    ],
+    [
+     "王一雪",
+     "好，那就点一个鱼。再加一个鸡蛋汤，怎么样？",
+     "hǎo nà jiù diǎn yī ge yú zài jiā yī ge jī dàn tāng zěn me yàng",
+     "Được, vậy gọi một món cá. Thêm một bát canh trứng nữa, thế nào?"
+    ],
+    [
+     "杨同乐",
+     "行。肉菜也来两个吧，你们喜欢吃牛肉还是鸡肉？",
+     "xíng ròu cài yě lái liǎng ge ba nǐ men xǐ huan chī niú ròu hái shi jī ròu",
+     "Được. Món thịt cũng gọi hai món nhé, mọi người thích thịt bò hay thịt gà?"
+    ],
+    [
+     "王一雪",
+     "一个就够了。我们就三个人，点多了吃不完。",
+     "yī ge jiù gòu le wǒ men jiù sān ge rén diǎn duō le chī bù wán",
+     "Một món là đủ rồi. Chúng ta chỉ có ba người, gọi nhiều ăn không hết."
+    ],
+    [
+     "杨同乐",
+     "好，那先点这些，不够的话再加。",
+     "hǎo nà xiān diǎn zhè xiē bù gòu de huà zài jiā",
+     "Được, vậy gọi trước chừng này, không đủ thì gọi thêm."
+    ],
+    [
+     "王一雪",
+     "对了，下个星期六是我儿子的生日，你们方便的话，就来我家做客吧。",
+     "duì le xià ge xīng qī liù shì wǒ ér zi de shēng rì nǐ men fāng biàn de huà jiù lái wǒ jiā zuò kè ba",
+     "À phải, thứ bảy tuần sau là sinh nhật con trai tôi, mọi người tiện thì đến nhà tôi chơi nhé."
+    ],
+    [
+     "杨同乐",
+     "好啊！那天我一定去。",
+     "hǎo a nà tiān wǒ yī dìng qù",
+     "Hay quá! Hôm đó tôi nhất định sẽ đến."
+    ]
+   ],
+   "tuMoi": [
+    [
+     "请客",
+     "qǐng kè",
+     "động từ",
+     "mời (ăn uống), đãi, bao"
+    ],
+    [
+     "南方",
+     "nán fāng",
+     "danh từ",
+     "phía nam, miền Nam"
+    ],
+    [
+     "北方",
+     "běi fāng",
+     "danh từ",
+     "phía bắc, miền Bắc"
+    ],
+    [
+     "做法",
+     "zuò fǎ",
+     "danh từ",
+     "cách làm"
+    ],
+    [
+     "不同",
+     "bù tóng",
+     "tính từ",
+     "khác nhau, không giống"
+    ],
+    [
+     "加",
+     "jiā",
+     "động từ",
+     "thêm, cộng thêm"
+    ],
+    [
+     "的话",
+     "de huà",
+     "trợ từ",
+     "nếu … (đặt cuối vế nêu giả thiết)"
+    ],
+    [
+     "做客",
+     "zuò kè",
+     "động từ",
+     "làm khách, đến nhà người khác chơi"
+    ]
+   ],
+   "tenRieng": [
+    [
+     "杨同乐",
+     "Yáng Tóng lè",
+     "Dương Đồng Lạc"
+    ],
+    [
+     "王一雪",
+     "Wáng Yī xuě",
+     "Vương Nhất Tuyết"
+    ],
+    [
+     "小李",
+     "Xiǎo Lǐ",
+     "Tiểu Lý (đồng nghiệp)"
+    ]
+   ]
+  },
+  {
+   "boiCanh": [
+    "星期六下午，王一雪和刘明在家里为儿子的生日做准备。",
+    "xīng qī liù xià wǔ Wáng Yī xuě hé Liú Míng zài jiā li wèi ér zi de shēng rì zuò zhǔn bèi",
+    "Chiều thứ bảy, Vương Nhất Tuyết và Lưu Minh ở nhà chuẩn bị cho sinh nhật con trai."
+   ],
+   "cauHoi": [
+    [
+     "刘明把饮料放在哪儿了？",
+     "Liú Míng bǎ yǐn liào fàng zài nǎr _ le",
+     [
+      [
+       "桌子上",
+       "zhuō zi shang"
+      ],
+      [
+       "冰箱里",
+       "bīng xiāng li"
+      ],
+      [
+       "门口",
+       "mén kǒu"
+      ]
+     ],
+     "B"
+    ],
+    [
+     "客人几点到？",
+     "kè rén jǐ diǎn dào",
+     [
+      [
+       "五点",
+       "wǔ diǎn"
+      ],
+      [
+       "五点半",
+       "wǔ diǎn bàn"
+      ],
+      [
+       "六点",
+       "liù diǎn"
+      ]
+     ],
+     "C"
+    ]
+   ],
+   "cau": [
+    [
+     "王一雪",
+     "今天除了同事，我还请了新邻居。第一次请他们来，我有点儿紧张。",
+     "jīn tiān chú le tóng shì wǒ hái qǐng le xīn lín jū dì yī cì qǐng tā men lái wǒ yǒu diǎnr _ jǐn zhāng",
+     "Hôm nay ngoài đồng nghiệp, em còn mời cả hàng xóm mới. Lần đầu mời họ đến, em hơi hồi hộp."
+    ],
+    [
+     "刘明",
+     "放心吧，菜都做好了，我也把椅子都拿过来了。",
+     "fàng xīn ba cài dōu zuò hǎo le wǒ yě bǎ yǐ zi dōu ná guò lái le",
+     "Yên tâm đi, đồ ăn nấu xong cả rồi, anh cũng mang hết ghế qua rồi."
+    ],
+    [
+     "王一雪",
+     "我早上买的饮料呢？我记得放在桌子上了。",
+     "wǒ zǎo shang mǎi de yǐn liào ne wǒ jì de fàng zài zhuō zi shang le",
+     "Đồ uống em mua sáng nay đâu rồi? Em nhớ là để trên bàn mà."
+    ],
+    [
+     "刘明",
+     "天太热了，我把饮料放进冰箱里了。凉一点儿更好喝。",
+     "tiān tài rè le wǒ bǎ yǐn liào fàng jìn bīng xiāng li le liáng yī diǎnr _ gèng hǎo hē",
+     "Trời nóng quá, anh cho đồ uống vào tủ lạnh rồi. Mát một chút uống ngon hơn."
+    ],
+    [
+     "王一雪",
+     "那酒呢？客人里有喝酒的。",
+     "nà jiǔ ne kè rén li yǒu hē jiǔ de",
+     "Thế còn rượu? Trong số khách có người uống rượu đấy."
+    ],
+    [
+     "刘明",
+     "酒也准备了，等客人来了，我再把它拿出来。",
+     "jiǔ yě zhǔn bèi le děng kè rén lái le wǒ zài bǎ tā ná chū lái",
+     "Rượu cũng chuẩn bị rồi, đợi khách đến anh sẽ mang ra."
+    ],
+    [
+     "王一雪",
+     "好。你听，音乐的声音是不是太大了？",
+     "hǎo nǐ tīng yīn yuè de shēng yīn shì bù shì tài dà le",
+     "Được. Anh nghe xem, tiếng nhạc có to quá không?"
+    ],
+    [
+     "刘明",
+     "是有点儿大。小明刚才在听音乐，我去让他开小一点儿。",
+     "shì yǒu diǎnr _ dà Xiǎo míng gāng cái zài tīng yīn yuè wǒ qù ràng tā kāi xiǎo yī diǎnr _",
+     "Đúng là hơi to. Vừa nãy Tiểu Minh nghe nhạc, để anh bảo nó vặn nhỏ lại."
+    ],
+    [
+     "王一雪",
+     "你也把他叫出来吧，客人六点就到了。",
+     "nǐ yě bǎ tā jiào chū lái ba kè rén liù diǎn jiù dào le",
+     "Anh gọi luôn nó ra đây nhé, sáu giờ khách đến rồi."
+    ],
+    [
+     "刘明",
+     "好。还有半个小时，你也别忙了，坐下来休息一会儿吧。",
+     "hǎo hái yǒu bàn ge xiǎo shí nǐ yě bié máng le zuò xià lái xiū xi yī huìr _ ba",
+     "Ừ. Còn nửa tiếng nữa, em cũng đừng bận rộn nữa, ngồi xuống nghỉ một lát đi."
+    ]
+   ],
+   "tuMoi": [
+    [
+     "邻居",
+     "lín jū",
+     "danh từ",
+     "hàng xóm"
+    ],
+    [
+     "放心",
+     "fàng xīn",
+     "động từ",
+     "yên tâm"
+    ],
+    [
+     "酒",
+     "jiǔ",
+     "danh từ",
+     "rượu"
+    ],
+    [
+     "放",
+     "fàng",
+     "động từ",
+     "để, đặt, cho vào"
+    ],
+    [
+     "客人",
+     "kè rén",
+     "danh từ",
+     "khách"
+    ]
+   ],
+   "tenRieng": [
+    [
+     "刘明",
+     "Liú Míng",
+     "Lưu Minh (chồng của Vương Nhất Tuyết)"
+    ],
+    [
+     "小明",
+     "Xiǎo míng",
+     "Tiểu Minh (con trai của hai người)"
+    ]
+   ]
+  },
+  {
+   "boiCanh": [
+    "晚上，小明的生日晚会开始了。",
+    "wǎn shang Xiǎo míng de shēng rì wǎn huì kāi shǐ le",
+    "Buổi tối, tiệc sinh nhật của Tiểu Minh bắt đầu."
+   ],
+   "cauHoi": [
+    [
+     "杨同乐送给小明什么礼物？",
+     "Yáng Tóng lè sòng gěi Xiǎo míng shén me lǐ wù",
+     [
+      [
+       "一个蛋糕",
+       "yī ge dàn gāo"
+      ],
+      [
+       "一本画画的书",
+       "yī běn huà huà de shū"
+      ],
+      [
+       "一个盘子",
+       "yī ge pán zi"
+      ]
+     ],
+     "B"
+    ],
+    [
+     "蛋糕是谁做的？",
+     "dàn gāo shì shéi zuò de",
+     [
+      [
+       "王一雪",
+       "Wáng Yī xuě"
+      ],
+      [
+       "刘明",
+       "Liú Míng"
+      ],
+      [
+       "小明和姐姐",
+       "Xiǎo míng hé jiě jie"
+      ]
+     ],
+     "C"
+    ]
+   ],
+   "cau": [
+    [
+     "王一雪",
+     "欢迎大家来参加小明的生日晚会！大家别客气，就跟在自己家一样。",
+     "huān yíng dà jiā lái cān jiā Xiǎo míng de shēng rì wǎn huì dà jiā bié kè qi jiù gēn zài zì jǐ jiā yī yàng",
+     "Chào mừng mọi người đến dự tiệc sinh nhật của Tiểu Minh! Mọi người đừng khách sáo, cứ như ở nhà mình."
+    ],
+    [
+     "杨同乐",
+     "小明，生日快乐！这是送给你的礼物，你打开看看。",
+     "Xiǎo míng shēng rì kuài lè zhè shì sòng gěi nǐ de lǐ wù nǐ dǎ kāi kàn kan",
+     "Tiểu Minh, chúc mừng sinh nhật! Đây là quà tặng cháu, cháu mở ra xem đi."
+    ],
+    [
+     "刘小明",
+     "谢谢！啊，是一本画画的书！",
+     "xiè xie a shì yī běn huà huà de shū",
+     "Cháu cảm ơn! A, là một quyển sách dạy vẽ!"
+    ],
+    [
+     "杨同乐",
+     "你妈妈说你特别喜欢画画，所以我就买了这本书。",
+     "nǐ mā ma shuō nǐ tè bié xǐ huan huà huà suǒ yǐ wǒ jiù mǎi le zhè běn shū",
+     "Mẹ cháu bảo cháu rất thích vẽ, nên chú mua quyển sách này."
+    ],
+    [
+     "刘小明",
+     "太好了！我长大以后想当画家。",
+     "tài hǎo le wǒ zhǎng dà yǐ hòu xiǎng dāng huà jiā",
+     "Tuyệt quá! Lớn lên cháu muốn làm hoạ sĩ."
+    ],
+    [
+     "杨同乐",
+     "那你要一边看书，一边多画，一定能画得越来越好。",
+     "nà nǐ yào yī biān kàn shū yī biān duō huà yī dìng néng huà de yuè lái yuè hǎo",
+     "Vậy cháu vừa xem sách vừa vẽ nhiều vào, nhất định sẽ vẽ ngày càng đẹp."
+    ],
+    [
+     "王一雪",
+     "来，吃蛋糕吧！这个蛋糕是小明和姐姐一起做的。",
+     "lái chī dàn gāo ba zhè ge dàn gāo shì Xiǎo míng hé jiě jie yī qǐ zuò de",
+     "Nào, ăn bánh thôi! Chiếc bánh này do Tiểu Minh và chị gái cùng làm đấy."
+    ],
+    [
+     "刘明",
+     "盘子我拿来了，一个人一个。",
+     "pán zi wǒ ná lái le yī ge rén yī ge",
+     "Đĩa anh mang ra rồi đây, mỗi người một cái."
+    ],
+    [
+     "杨同乐",
+     "他们把蛋糕做得这么漂亮，我都不想吃了！",
+     "tā men bǎ dàn gāo zuò de zhè me piào liang wǒ dōu bù xiǎng chī le",
+     "Hai chị em làm bánh đẹp thế này, chú chẳng nỡ ăn nữa!"
+    ],
+    [
+     "王一雪",
+     "快吃吧。吃完了，我们再一边喝茶，一边聊天儿。",
+     "kuài chī ba chī wán le wǒ men zài yī biān hē chá yī biān liáo tiānr _",
+     "Ăn đi anh. Ăn xong, mình vừa uống trà vừa trò chuyện."
+    ]
+   ],
+   "tuMoi": [
+    [
+     "晚会",
+     "wǎn huì",
+     "danh từ",
+     "buổi tiệc tối, buổi liên hoan tối"
+    ],
+    [
+     "礼物",
+     "lǐ wù",
+     "danh từ",
+     "quà, món quà"
+    ],
+    [
+     "画家",
+     "huà jiā",
+     "danh từ",
+     "hoạ sĩ"
+    ],
+    [
+     "盘子",
+     "pán zi",
+     "danh từ",
+     "cái đĩa"
+    ],
+    [
+     "一边",
+     "yī biān",
+     "phó từ",
+     "vừa … (vừa …)"
+    ],
+    [
+     "聊天儿",
+     "liáo tiānr _",
+     "động từ",
+     "trò chuyện, tán gẫu"
+    ]
+   ],
+   "tenRieng": [
+    [
+     "刘小明",
+     "Liú Xiǎo míng",
+     "Lưu Tiểu Minh (con trai của Vương Nhất Tuyết và Lưu Minh)"
+    ]
+   ]
+  },
+  {
+   "doanVan": true,
+   "dauDoan": [
+    0,
+    3,
+    6
+   ],
+   "boiCanh": [
+    "晚会以后，王一雪在家里写日记。",
+    "wǎn huì yǐ hòu Wáng Yī xuě zài jiā li xiě rì jì",
+    "Sau buổi tiệc, Vương Nhất Tuyết viết nhật ký ở nhà."
+   ],
+   "cauHoi": [
+    [
+     "新邻居是哪国人？",
+     "xīn lín jū shì nǎ guó rén",
+     [
+      [
+       "中国人",
+       "Zhōng guó rén"
+      ],
+      [
+       "英国人",
+       "Yīng guó rén"
+      ],
+      [
+       "美国人",
+       "Měi guó rén"
+      ]
+     ],
+     "B"
+    ],
+    [
+     "地图上的红点是什么？",
+     "dì tú shang de hóng diǎn shì shén me",
+     [
+      [
+       "他们去过的城市",
+       "tā men qù guo de chéng shì"
+      ],
+      [
+       "他们想去的城市",
+       "tā men xiǎng qù de chéng shì"
+      ],
+      [
+       "他们朋友住的地方",
+       "tā men péng you zhù de dì fang"
+      ]
+     ],
+     "A"
+    ],
+    [
+     "新邻居是今年才开始学中文的。",
+     "xīn lín jū shì jīn nián cái kāi shǐ xué Zhōng wén de",
+     [
+      [
+       "对",
+       "duì"
+      ],
+      [
+       "错",
+       "cuò"
+      ]
+     ],
+     "B"
+    ],
+    [
+     "昨天晚会以后，邻居几点回家？",
+     "zuó tiān wǎn huì yǐ hòu lín jū jǐ diǎn huí jiā",
+     [
+      [
+       "十点",
+       "shí diǎn"
+      ],
+      [
+       "十一点",
+       "shí yī diǎn"
+      ],
+      [
+       "十二点",
+       "shí èr diǎn"
+      ]
+     ],
+     "B"
+    ]
+   ],
+   "cau": [
+    [
+     "",
+     "上个月，我家对面来了新邻居，是一对来自英国的夫妻。",
+     "shàng ge yuè wǒ jiā duì miàn lái le xīn lín jū shì yī duì lái zì Yīng guó de fū qī",
+     "Tháng trước, đối diện nhà tôi có hàng xóm mới chuyển đến, là một cặp vợ chồng đến từ Anh."
+    ],
+    [
+     "",
+     "丈夫叫大卫，妻子叫安娜，他们都五十多岁了。",
+     "zhàng fu jiào Dà wèi qī zi jiào Ān nà tā men dōu wǔ shí duō suì le",
+     "Chồng tên là David, vợ tên là Anna, cả hai đều đã ngoài năm mươi tuổi."
+    ],
+    [
+     "",
+     "第一次见面，他们就用中文跟我说“你好”，我感到很高兴。",
+     "dì yī cì jiàn miàn tā men jiù yòng Zhōng wén gēn wǒ shuō nǐ hǎo wǒ gǎn dào hěn gāo xìng",
+     "Lần đầu gặp mặt, họ đã nói \"xin chào\" với tôi bằng tiếng Trung, tôi cảm thấy rất vui."
+    ],
+    [
+     "",
+     "他们年轻的时候去过很多国家。家里有一张世界地图，他们去过哪个城市，就在哪儿画一个红点。",
+     "tā men nián qīng de shí hou qù guo hěn duō guó jiā jiā li yǒu yī zhāng shì jiè dì tú tā men qù guo nǎ ge chéng shì jiù zài nǎr _ huà yī ge hóng diǎn",
+     "Hồi trẻ họ đã đi rất nhiều nước. Trong nhà có một tấm bản đồ thế giới, họ đi qua thành phố nào thì vẽ một chấm đỏ ở đó."
+    ],
+    [
+     "",
+     "现在地图上已经有一百多个红点了，东方的城市也不少。",
+     "xiàn zài dì tú shang yǐ jīng yǒu yī bǎi duō ge hóng diǎn le dōng fāng de chéng shì yě bù shǎo",
+     "Bây giờ trên bản đồ đã có hơn một trăm chấm đỏ, thành phố phương Đông cũng không ít."
+    ],
+    [
+     "",
+     "他们说，东方文化很有意思，所以三年前开始学习中文。",
+     "tā men shuō dōng fāng wén huà hěn yǒu yì si suǒ yǐ sān nián qián kāi shǐ xué xí Zhōng wén",
+     "Họ nói văn hoá phương Đông rất thú vị, nên ba năm trước đã bắt đầu học tiếng Trung."
+    ],
+    [
+     "",
+     "昨天是小明的生日，我请他们来家里参加生日晚会。",
+     "zuó tiān shì Xiǎo míng de shēng rì wǒ qǐng tā men lái jiā li cān jiā shēng rì wǎn huì",
+     "Hôm qua là sinh nhật Tiểu Minh, tôi mời họ đến nhà dự tiệc sinh nhật."
+    ],
+    [
+     "",
+     "大家一边吃饭，一边聊天儿，直到晚上十一点，他们才回家。",
+     "dà jiā yī biān chī fàn yī biān liáo tiānr _ zhí dào wǎn shang shí yī diǎn tā men cái huí jiā",
+     "Mọi người vừa ăn vừa trò chuyện, mãi đến mười một giờ đêm họ mới về nhà."
+    ],
+    [
+     "",
+     "有这样的邻居，真好！",
+     "yǒu zhè yàng de lín jū zhēn hǎo",
+     "Có hàng xóm như thế, thật là tốt!"
+    ]
+   ],
+   "tuMoi": [
+    [
+     "来自",
+     "lái zì",
+     "động từ",
+     "đến từ"
+    ],
+    [
+     "夫妻",
+     "fū qī",
+     "danh từ",
+     "vợ chồng"
+    ],
+    [
+     "直到",
+     "zhí dào",
+     "động từ",
+     "cho đến, mãi đến"
+    ],
+    [
+     "地图",
+     "dì tú",
+     "danh từ",
+     "bản đồ"
+    ],
+    [
+     "点",
+     "diǎn",
+     "danh từ",
+     "chấm, điểm"
+    ],
+    [
+     "感到",
+     "gǎn dào",
+     "động từ",
+     "cảm thấy"
+    ],
+    [
+     "东方",
+     "dōng fāng",
+     "danh từ",
+     "phương Đông, phía đông"
+    ],
+    [
+     "文化",
+     "wén huà",
+     "danh từ",
+     "văn hoá"
+    ]
+   ],
+   "tenRieng": [
+    [
+     "英国",
+     "Yīng guó",
+     "Anh (nước Anh)"
+    ],
+    [
+     "大卫",
+     "Dà wèi",
+     "David (người chồng)"
+    ],
+    [
+     "安娜",
+     "Ān nà",
+     "Anna (người vợ)"
+    ]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": [
+    "假设复句“……的话，就……”",
+    "Câu giả thiết ……的话，就……: nếu … thì …"
+   ],
+   "mau": "(如果) + giả thiết + 的话，(chủ ngữ) + 就 + kết quả",
+   "giaiThich": "的话 đặt ở CUỐI vế đầu để đánh dấu vế đó là một giả thiết; vế sau dùng 就 nêu kết quả hoặc kết luận, giống \"nếu … thì …\" trong tiếng Việt. Hay dùng trong khẩu ngữ. Có thể dùng 的话 một mình, hoặc dùng cùng 如果 (đã học ở bài 6): 如果明天下雨的话，我们就不去了. Chủ ngữ của vế sau đặt TRƯỚC 就 (你们就来, không nói 就你们来).",
+   "viDu": [
+    [
+     "你们方便的话，就来我家做客吧。",
+     "nǐ men fāng biàn de huà jiù lái wǒ jiā zuò kè ba",
+     "Mọi người tiện thì đến nhà tôi chơi nhé."
+    ],
+    [
+     "明天不下雨的话，我们就去公园。",
+     "míng tiān bù xià yǔ de huà wǒ men jiù qù gōng yuán",
+     "Nếu mai không mưa thì chúng ta đi công viên."
+    ],
+    [
+     "你累的话，就先回家休息吧。",
+     "nǐ lèi de huà jiù xiān huí jiā xiū xi ba",
+     "Nếu bạn mệt thì cứ về nhà nghỉ trước đi."
+    ]
+   ],
+   "luyen": [
+    [
+     "A：这件衣服有点儿贵。B：___，就别买了。",
+     "zhè jiàn yī fu yǒu diǎnr _ guì _ jiù bié mǎi le",
+     "Nếu thấy đắt",
+     "A：这件衣服有点儿贵。B：你觉得贵的话，就别买了。",
+     "zhè jiàn yī fu yǒu diǎnr _ guì nǐ jué de guì de huà jiù bié mǎi le",
+     "A: Cái áo này hơi đắt. B: Nếu bạn thấy đắt thì đừng mua nữa."
+    ],
+    [
+     "A：我想去北京旅游，什么时候去最好？B：___。",
+     "wǒ xiǎng qù Běi jīng lǚ yóu shén me shí hou qù zuì hǎo _",
+     "Nếu có thời gian thì đi mùa thu",
+     "A：我想去北京旅游，什么时候去最好？B：你有时间的话，就秋天去吧。",
+     "wǒ xiǎng qù Běi jīng lǚ yóu shén me shí hou qù zuì hǎo nǐ yǒu shí jiān de huà jiù qiū tiān qù ba",
+     "A: Mình muốn đi Bắc Kinh du lịch, đi lúc nào là đẹp nhất? B: Nếu bạn có thời gian thì đi vào mùa thu nhé."
+    ],
+    [
+     "A：明天的晚会你来吗？B：___。",
+     "míng tiān de wǎn huì nǐ lái ma _",
+     "Nếu công việc không bận",
+     "A：明天的晚会你来吗？B：工作不忙的话，我就来。",
+     "míng tiān de wǎn huì nǐ lái ma gōng zuò bù máng de huà wǒ jiù lái",
+     "A: Buổi tiệc tối mai bạn có đến không? B: Nếu công việc không bận thì mình sẽ đến."
+    ]
+   ]
+  },
+  {
+   "ten": [
+    "“把”字句（4）",
+    "Câu chữ 把 (4): làm đối tượng chuyển hướng hoặc thay đổi trạng thái"
+   ],
+   "mau": "Chủ ngữ + 把 + tân ngữ (đã xác định) + động từ + bổ ngữ xu hướng (进来 / 出来 / 过来 / 进 + nơi chốn …) hoặc + 得 + bổ ngữ trạng thái",
+   "giaiThich": "Sau động từ trong câu 把 có thể là bổ ngữ xu hướng, cho biết người/vật đã xác định được chuyển đi theo hướng nào (把饮料拿出来: mang đồ uống ra), hoặc 得 + bổ ngữ trạng thái, cho biết hành động làm đối tượng trở nên thế nào (把蛋糕做得很漂亮: làm chiếc bánh rất đẹp). Giống các câu 把 đã học: tân ngữ sau 把 là thứ người nghe biết là cái nào, động từ không đứng trơn, phủ định 没/不 đặt trước 把 (我没把酒拿出来). Tiếng Việt nói \"mang đồ uống ra\", còn tiếng Trung đưa \"đồ uống\" lên trước động từ bằng 把.",
+   "viDu": [
+    [
+     "天太热了，我把饮料放进冰箱里了。",
+     "tiān tài rè le wǒ bǎ yǐn liào fàng jìn bīng xiāng li le",
+     "Trời nóng quá, tôi cho đồ uống vào tủ lạnh rồi."
+    ],
+    [
+     "你去把小明叫出来吧。",
+     "nǐ qù bǎ Xiǎo míng jiào chū lái ba",
+     "Anh đi gọi Tiểu Minh ra đây đi."
+    ],
+    [
+     "他们把蛋糕做得这么漂亮！",
+     "tā men bǎ dàn gāo zuò de zhè me piào liang",
+     "Họ làm chiếc bánh đẹp thế này!"
+    ]
+   ],
+   "luyen": [
+    [
+     "A：外面下雨了！B：快把衣服___。",
+     "wài miàn xià yǔ le kuài bǎ yī fu _",
+     "Mang vào trong",
+     "A：外面下雨了！B：快把衣服拿进来。",
+     "wài miàn xià yǔ le kuài bǎ yī fu ná jìn lái",
+     "A: Bên ngoài mưa rồi! B: Mau mang quần áo vào đi."
+    ],
+    [
+     "A：孩子在睡觉呢。B：好，我把电视的声音___。",
+     "hái zi zài shuì jiào ne hǎo wǒ bǎ diàn shì de shēng yīn _",
+     "Vặn nhỏ đi một chút",
+     "A：孩子在睡觉呢。B：好，我把电视的声音开得小一点儿。",
+     "hái zi zài shuì jiào ne hǎo wǒ bǎ diàn shì de shēng yīn kāi de xiǎo yī diǎnr _",
+     "A: Con đang ngủ đấy. B: Ừ, anh vặn tiếng ti vi nhỏ đi một chút."
+    ],
+    [
+     "A：你的作业呢？B：在书包里，我现在就把它___。",
+     "nǐ de zuò yè ne zài shū bāo li wǒ xiàn zài jiù bǎ tā _",
+     "Lấy ra",
+     "A：你的作业呢？B：在书包里，我现在就把它拿出来。",
+     "nǐ de zuò yè ne zài shū bāo li wǒ xiàn zài jiù bǎ tā ná chū lái",
+     "A: Bài tập của em đâu? B: Ở trong cặp ạ, em lấy ra ngay đây."
+    ]
+   ]
+  },
+  {
+   "ten": [
+    "并列复句“一边……，一边……”",
+    "Câu ghép song song 一边……，一边……: vừa … vừa …"
+   ],
+   "mau": "(Chủ ngữ) + 一边 + động từ 1，一边 + động từ 2；dạng rút gọn: 边 + động từ 1 + 边 + động từ 2",
+   "giaiThich": "Diễn tả hai HÀNH ĐỘNG diễn ra cùng lúc, giống \"vừa … vừa …\" trong tiếng Việt. Thường do cùng một người làm, chủ ngữ đặt trước 一边 thứ nhất. Có thể rút gọn thành 边……边……, hay dùng với động từ một âm tiết: 边走边聊 (vừa đi vừa nói chuyện). Khác với 又……又…… (bài 2) hay dùng để nêu hai đặc điểm cùng có (又好吃又便宜), 一边……一边…… nói hai việc đang làm cùng một lúc.",
+   "viDu": [
+    [
+     "大家一边吃饭，一边聊天儿。",
+     "dà jiā yī biān chī fàn yī biān liáo tiānr _",
+     "Mọi người vừa ăn cơm vừa trò chuyện."
+    ],
+    [
+     "他常常一边吃早饭，一边看新闻。",
+     "tā cháng cháng yī biān chī zǎo fàn yī biān kàn xīn wén",
+     "Anh ấy hay vừa ăn sáng vừa xem tin tức."
+    ],
+    [
+     "我们边走边说吧。",
+     "wǒ men biān zǒu biān shuō ba",
+     "Chúng ta vừa đi vừa nói nhé."
+    ]
+   ],
+   "luyen": [
+    [
+     "A：你一般怎么记汉字？B：我___。",
+     "nǐ yī bān zěn me jì Hàn zì wǒ _",
+     "Vừa viết vừa đọc",
+     "A：你一般怎么记汉字？B：我一边写，一边读。",
+     "nǐ yī bān zěn me jì Hàn zì wǒ yī biān xiě yī biān dú",
+     "A: Bạn thường nhớ chữ Hán thế nào? B: Mình vừa viết vừa đọc."
+    ],
+    [
+     "A：吃晚饭的时候，你们家常常做什么？B：我们常常___。",
+     "chī wǎn fàn de shí hou nǐ men jiā cháng cháng zuò shén me wǒ men cháng cháng _",
+     "Vừa ăn vừa nói chuyện",
+     "A：吃晚饭的时候，你们家常常做什么？B：我们常常一边吃饭，一边聊天儿。",
+     "chī wǎn fàn de shí hou nǐ men jiā cháng cháng zuò shén me wǒ men cháng cháng yī biān chī fàn yī biān liáo tiānr _",
+     "A: Lúc ăn tối nhà bạn hay làm gì? B: Nhà mình hay vừa ăn vừa trò chuyện."
+    ]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [
+      [
+       "请客",
+       "qǐng kè"
+      ],
+      [
+       "做客",
+       "zuò kè"
+      ],
+      [
+       "放心",
+       "fàng xīn"
+      ],
+      [
+       "加",
+       "jiā"
+      ],
+      [
+       "不同",
+       "bù tóng"
+      ]
+     ],
+     "cau": [
+      [
+       "今天我___，你们想吃什么就点什么。",
+       "jīn tiān wǒ _ nǐ men xiǎng chī shén me jiù diǎn shén me",
+       "请客",
+       "Hôm nay tôi mời, các bạn muốn ăn gì cứ gọi."
+      ],
+      [
+       "周末我要去朋友家___，你跟我一起去吧。",
+       "zhōu mò wǒ yào qù péng you jiā _ nǐ gēn wǒ yī qǐ qù ba",
+       "做客",
+       "Cuối tuần mình sẽ đến nhà bạn chơi, cậu đi cùng mình nhé."
+      ],
+      [
+       "妈妈，你___吧，我一到北京就给你打电话。",
+       "mā ma nǐ _ ba wǒ yī dào Běi jīng jiù gěi nǐ dǎ diàn huà",
+       "放心",
+       "Mẹ yên tâm đi, con đến Bắc Kinh là gọi điện cho mẹ ngay."
+      ],
+      [
+       "这个菜不太甜，再___一点儿糖吧。",
+       "zhè ge cài bù tài tián zài _ yī diǎnr _ táng ba",
+       "加",
+       "Món này không ngọt lắm, cho thêm chút đường nữa đi."
+      ],
+      [
+       "我们俩的爱好很___，他喜欢运动，我喜欢看书。",
+       "wǒ men liǎ de ài hào hěn _ tā xǐ huan yùn dòng wǒ xǐ huan kàn shū",
+       "不同",
+       "Sở thích của hai chúng tôi rất khác nhau, anh ấy thích thể thao, tôi thích đọc sách."
+      ]
+     ]
+    },
+    {
+     "tu": [
+      [
+       "礼物",
+       "lǐ wù"
+      ],
+      [
+       "盘子",
+       "pán zi"
+      ],
+      [
+       "直到",
+       "zhí dào"
+      ],
+      [
+       "感到",
+       "gǎn dào"
+      ],
+      [
+       "来自",
+       "lái zì"
+      ]
+     ],
+     "cau": [
+      [
+       "这是我送给你的生日___，希望你喜欢。",
+       "zhè shì wǒ sòng gěi nǐ de shēng rì _ xī wàng nǐ xǐ huan",
+       "礼物",
+       "Đây là quà sinh nhật mình tặng bạn, mong bạn thích."
+      ],
+      [
+       "吃蛋糕要用___，你去拿几个过来吧。",
+       "chī dàn gāo yào yòng _ nǐ qù ná jǐ ge guò lái ba",
+       "盘子",
+       "Ăn bánh cần dùng đĩa, bạn đi lấy mấy cái qua đây nhé."
+      ],
+      [
+       "我们一直聊天儿，___十二点才睡觉。",
+       "wǒ men yī zhí liáo tiānr _ _ shí èr diǎn cái shuì jiào",
+       "直到",
+       "Chúng tôi trò chuyện mãi, đến tận mười hai giờ mới đi ngủ."
+      ],
+      [
+       "第一次来中国，他___有点儿不习惯。",
+       "dì yī cì lái Zhōng guó tā _ yǒu diǎnr _ bù xí guàn",
+       "感到",
+       "Lần đầu đến Trung Quốc, anh ấy cảm thấy hơi chưa quen."
+      ],
+      [
+       "我们班的同学___十几个国家。",
+       "wǒ men bān de tóng xué _ shí jǐ ge guó jiā",
+       "来自",
+       "Các bạn lớp chúng tôi đến từ hơn mười nước."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Chọn câu trả lời thích hợp (A–E)",
+   "chung": [
+    [
+     "放心吧，都准备好了。",
+     "fàng xīn ba dōu zhǔn bèi hǎo le"
+    ],
+    [
+     "我是北方人，从北京来的。",
+     "wǒ shì běi fāng rén cóng Běi jīng lái de"
+    ],
+    [
+     "有时间的话，我一定去。",
+     "yǒu shí jiān de huà wǒ yī dìng qù"
+    ],
+    [
+     "一张世界地图，上面有很多红点。",
+     "yī zhāng shì jiè dì tú shang miàn yǒu hěn duō hóng diǎn"
+    ],
+    [
+     "大家一边吃一边聊，很开心。",
+     "dà jiā yī biān chī yī biān liáo hěn kāi xīn"
+    ]
+   ],
+   "cau": [
+    [
+     "客人快到了，菜都做好了吗？",
+     "kè rén kuài dào le cài dōu zuò hǎo le ma",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "A",
+     "Khách sắp đến rồi, đồ ăn nấu xong hết chưa? — Yên tâm đi, chuẩn bị xong cả rồi."
+    ],
+    [
+     "你是哪里人？",
+     "nǐ shì nǎ lǐ rén",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "B",
+     "Bạn là người ở đâu? — Mình là người miền Bắc, đến từ Bắc Kinh."
+    ],
+    [
+     "这个周末来我家做客吧！",
+     "zhè ge zhōu mò lái wǒ jiā zuò kè ba",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "C",
+     "Cuối tuần này đến nhà mình chơi nhé! — Có thời gian thì mình nhất định đến."
+    ],
+    [
+     "你在邻居家看到了什么？",
+     "nǐ zài lín jū jiā kàn dào le shén me",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "D",
+     "Bạn thấy gì ở nhà hàng xóm? — Một tấm bản đồ thế giới, trên đó có rất nhiều chấm đỏ."
+    ],
+    [
+     "昨天的晚会怎么样？",
+     "zuó tiān de wǎn huì zěn me yàng",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "E",
+     "Buổi tiệc tối qua thế nào? — Mọi người vừa ăn vừa trò chuyện, vui lắm."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc đoạn văn, chọn đáp án đúng",
+   "cau": [
+    [
+     "我和妻子都喜欢旅游。每去一个国家，我们就买一张那个国家的地图。现在家里已经有二十多张地图了。★他们为什么有很多地图？",
+     "wǒ hé qī zi dōu xǐ huan lǚ yóu měi qù yī ge guó jiā wǒ men jiù mǎi yī zhāng nà ge guó jiā de dì tú xiàn zài jiā li yǐ jīng yǒu èr shí duō zhāng dì tú le tā men wèi shén me yǒu hěn duō dì tú",
+     [
+      [
+       "朋友送的",
+       "péng you sòng de"
+      ],
+      [
+       "他们喜欢画地图",
+       "tā men xǐ huan huà dì tú"
+      ],
+      [
+       "每去一个国家就买一张",
+       "měi qù yī ge guó jiā jiù mǎi yī zhāng"
+      ]
+     ],
+     "C",
+     "Tôi và vợ đều thích du lịch. Mỗi lần đến một nước, chúng tôi lại mua một tấm bản đồ của nước đó. Bây giờ trong nhà đã có hơn hai mươi tấm bản đồ. ★ Vì sao họ có nhiều bản đồ?"
+    ],
+    [
+     "我的同学来自南方，她做的菜有点儿甜。刚开始我不太习惯，现在已经很喜欢了。★关于“我”，可以知道什么？",
+     "wǒ de tóng xué lái zì nán fāng tā zuò de cài yǒu diǎnr _ tián gāng kāi shǐ wǒ bù tài xí guàn xiàn zài yǐ jīng hěn xǐ huan le guān yú wǒ kě yǐ zhī dào shén me",
+     [
+      [
+       "不喜欢南方菜",
+       "bù xǐ huan nán fāng cài"
+      ],
+      [
+       "现在习惯了甜的菜",
+       "xiàn zài xí guàn le tián de cài"
+      ],
+      [
+       "会做南方菜",
+       "huì zuò nán fāng cài"
+      ]
+     ],
+     "B",
+     "Bạn cùng lớp tôi đến từ miền Nam, món bạn ấy nấu hơi ngọt. Lúc đầu tôi không quen lắm, bây giờ thì rất thích rồi. ★ Về \"tôi\", có thể biết điều gì?"
+    ],
+    [
+     "去中国人家做客的时候，很多人会带一些水果或者茶。主人一般会说“别客气”，然后请客人坐下来喝茶。★去做客时，客人常常带什么？",
+     "qù Zhōng guó rén jiā zuò kè de shí hou hěn duō rén huì dài yī xiē shuǐ guǒ huò zhě chá zhǔ rén yī bān huì shuō bié kè qi rán hòu qǐng kè rén zuò xià lái hē chá qù zuò kè shí kè rén cháng cháng dài shén me",
+     [
+      [
+       "水果或者茶",
+       "shuǐ guǒ huò zhě chá"
+      ],
+      [
+       "酒和饮料",
+       "jiǔ hé yǐn liào"
+      ],
+      [
+       "蛋糕",
+       "dàn gāo"
+      ]
+     ],
+     "A",
+     "Khi đến nhà người Trung Quốc làm khách, nhiều người mang theo ít trái cây hoặc trà. Chủ nhà thường nói \"đừng khách sáo\" rồi mời khách ngồi uống trà. ★ Khi đi làm khách, khách thường mang gì?"
+    ],
+    [
+     "明天是周末，天气好的话，我们就去爬山；下雨的话，就在家看电影。★如果明天下雨，他们会做什么？",
+     "míng tiān shì zhōu mò tiān qì hǎo de huà wǒ men jiù qù pá shān xià yǔ de huà jiù zài jiā kàn diàn yǐng rú guǒ míng tiān xià yǔ tā men huì zuò shén me",
+     [
+      [
+       "去爬山",
+       "qù pá shān"
+      ],
+      [
+       "去看朋友",
+       "qù kàn péng you"
+      ],
+      [
+       "在家看电影",
+       "zài jiā kàn diàn yǐng"
+      ]
+     ],
+     "C",
+     "Mai là cuối tuần, nếu trời đẹp chúng tôi sẽ đi leo núi; nếu mưa thì ở nhà xem phim. ★ Nếu mai mưa, họ sẽ làm gì?"
+    ],
+    [
+     "王老师教我们唱中文歌的时候，一边唱，一边给我们讲歌里的故事，所以大家都学得很快。★王老师教唱歌的时候还做什么？",
+     "Wáng lǎo shī jiāo wǒ men chàng Zhōng wén gē de shí hou yī biān chàng yī biān gěi wǒ men jiǎng gē li de gù shi suǒ yǐ dà jiā dōu xué de hěn kuài Wáng lǎo shī jiāo chàng gē de shí hou hái zuò shén me",
+     [
+      [
+       "讲故事",
+       "jiǎng gù shi"
+      ],
+      [
+       "画画",
+       "huà huà"
+      ],
+      [
+       "跳舞",
+       "tiào wǔ"
+      ]
+     ],
+     "A",
+     "Khi cô Vương dạy chúng tôi hát bài hát tiếng Trung, cô vừa hát vừa kể cho chúng tôi câu chuyện trong bài hát, nên ai cũng học rất nhanh. ★ Khi dạy hát, cô Vương còn làm gì?"
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    [
+     "杨同乐为什么常去那家饭馆？",
+     "Yáng Tóng lè wèi shén me cháng qù nà jiā fàn guǎn",
+     "因为他老家在南方，那里的菜跟他妈妈做的差不多。",
+     "yīn wèi tā lǎo jiā zài nán fāng nà lǐ de cài gēn tā mā ma zuò de chà bù duō",
+     "Vì quê anh ấy ở miền Nam, món ở đó gần giống mẹ anh ấy nấu."
+    ],
+    [
+     "南方人做鱼的做法有什么不同？",
+     "nán fāng rén zuò yú de zuò fǎ yǒu shén me bù tóng",
+     "他们喜欢放一点儿糖，吃起来有点儿甜。",
+     "tā men xǐ huan fàng yī diǎnr _ táng chī qǐ lái yǒu diǎnr _ tián",
+     "Họ thích cho một chút đường, ăn hơi ngọt."
+    ],
+    [
+     "刘明为什么把饮料放进冰箱里？",
+     "Liú Míng wèi shén me bǎ yǐn liào fàng jìn bīng xiāng li",
+     "因为天太热了，凉一点儿更好喝。",
+     "yīn wèi tiān tài rè le liáng yī diǎnr _ gèng hǎo hē",
+     "Vì trời nóng quá, mát một chút uống ngon hơn."
+    ],
+    [
+     "小明长大以后想做什么？",
+     "Xiǎo míng zhǎng dà yǐ hòu xiǎng zuò shén me",
+     "他想当画家。",
+     "tā xiǎng dāng huà jiā",
+     "Cậu bé muốn làm hoạ sĩ."
+    ],
+    [
+     "英国邻居为什么学习中文？",
+     "Yīng guó lín jū wèi shén me xué xí Zhōng wén",
+     "因为他们觉得东方文化很有意思。",
+     "yīn wèi tā men jué de dōng fāng wén huà hěn yǒu yì si",
+     "Vì họ thấy văn hoá phương Đông rất thú vị."
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ cho sẵn đặt câu",
+   "cau": [
+    [
+     "用“的话”和“就”造句。",
+     "yòng de huà hé jiù zào jù",
+     "周末不下雨的话，我们就去公园。",
+     "zhōu mò bù xià yǔ de huà wǒ men jiù qù gōng yuán",
+     "Cuối tuần nếu không mưa thì chúng ta đi công viên."
+    ],
+    [
+     "用“把”和“拿出来”造句。",
+     "yòng bǎ hé ná chū lái zào jù",
+     "客人来了，你把冰箱里的饮料拿出来吧。",
+     "kè rén lái le nǐ bǎ bīng xiāng li de yǐn liào ná chū lái ba",
+     "Khách đến rồi, anh lấy đồ uống trong tủ lạnh ra đi."
+    ],
+    [
+     "用两个“一边”造句。",
+     "yòng liǎng ge yī biān zào jù",
+     "我常常一边听音乐，一边写作业。",
+     "wǒ cháng cháng yī biān tīng yīn yuè yī biān xiě zuò yè",
+     "Tôi hay vừa nghe nhạc vừa làm bài tập."
+    ],
+    [
+     "用“来自”造句。",
+     "yòng lái zì zào jù",
+     "我们班的同学来自不同的国家。",
+     "wǒ men bān de tóng xué lái zì bù tóng de guó jiā",
+     "Các bạn lớp chúng tôi đến từ những nước khác nhau."
+    ]
+   ]
+  }
+ ],
+ "vanDung": {
+  "tieuDe": "Đóng vai: đến nhà bạn làm khách",
+  "viDu": [
+   [
+    "A",
+    "欢迎欢迎！快请进。",
+    "huān yíng huān yíng kuài qǐng jìn",
+    "Chào mừng, chào mừng! Mời vào đi."
+   ],
+   [
+    "B",
+    "谢谢！这是我带的一点儿水果。",
+    "xiè xie zhè shì wǒ dài de yī diǎnr _ shuǐ guǒ",
+    "Cảm ơn bạn! Đây là chút trái cây mình mang đến."
+   ],
+   [
+    "A",
+    "你太客气了，来做客就好，不用带东西。",
+    "nǐ tài kè qi le lái zuò kè jiù hǎo bù yòng dài dōng xi",
+    "Bạn khách sáo quá, đến chơi là được rồi, không cần mang gì đâu."
+   ],
+   [
+    "B",
+    "应该的。你家真漂亮！",
+    "yīng gāi de nǐ jiā zhēn piào liang",
+    "Nên mà. Nhà bạn đẹp thật!"
+   ],
+   [
+    "A",
+    "谢谢。你先坐，喝茶还是喝咖啡？",
+    "xiè xie nǐ xiān zuò hē chá hái shi hē kā fēi",
+    "Cảm ơn. Bạn ngồi đi, uống trà hay cà phê?"
+   ],
+   [
+    "B",
+    "喝茶吧，谢谢。",
+    "hē chá ba xiè xie",
+    "Cho mình trà nhé, cảm ơn."
+   ],
+   [
+    "A",
+    "好，我去把茶拿过来，我们一边喝茶一边聊天儿。",
+    "hǎo wǒ qù bǎ chá ná guò lái wǒ men yī biān hē chá yī biān liáo tiānr _",
+    "Được, mình đi mang trà ra, mình vừa uống trà vừa trò chuyện."
+   ],
+   [
+    "B",
+    "好啊。下次你有时间的话，也来我家做客吧。",
+    "hǎo a xià cì nǐ yǒu shí jiān de huà yě lái wǒ jiā zuò kè ba",
+    "Hay quá. Lần sau bạn có thời gian thì cũng đến nhà mình chơi nhé."
+   ]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": [
+   "去中国人家做客",
+   "Đến nhà người Trung Quốc làm khách"
+  ],
+  "noiDung": "Khi được mời đến nhà người Trung Quốc làm khách (做客), người ta thường mang theo chút quà như trái cây, trà hoặc bánh. Chủ nhà hay nói 别客气 (đừng khách sáo) và mời khách ăn nhiều. Có một điều nên tránh: không tặng đồng hồ treo tường hay đồng hồ để bàn (钟), vì 送钟 (tặng đồng hồ) đọc giống hệt 送终 (lo hậu sự cho người sắp mất). Khi khách ra về, chủ nhà thường tiễn ra cửa và nói 慢走 (đi cẩn thận nhé).",
+  "cau": [
+   [
+    "别客气",
+    "bié kè qi"
+   ],
+   [
+    "送钟",
+    "sòng zhōng"
+   ],
+   [
+    "慢走",
+    "màn zǒu"
+   ]
+  ]
+ },
+ "chuHanSach": {
+  "hinhGan": [
+   {
+    "chu": [
+     [
+      "白",
+      "bái",
+      "trắng"
+     ],
+     [
+      "自",
+      "zì",
+      "tự, mình; từ (nơi nào đến)"
+     ]
+    ],
+    "phanBiet": "Hai chữ đều có một nét phẩy nhỏ ở trên và một khung chữ nhật ở dưới, chỉ khác số nét ngang bên trong khung. 白 (5 nét): trong khung có MỘT nét ngang, giống chữ 日. 自 (6 nét): trong khung có HAI nét ngang, giống chữ 目. Mẹo nhớ: 自 nhiều hơn 白 một nét ngang.",
+    "viDu": [
+     [
+      "白色的盘子",
+      "bái sè de pán zi",
+      "cái đĩa màu trắng"
+     ],
+     [
+      "自己",
+      "zì jǐ",
+      "tự mình, bản thân"
+     ],
+     [
+      "我来自越南。",
+      "wǒ lái zì Yuè nán",
+      "Tôi đến từ Việt Nam."
+     ],
+     [
+      "你说的我都明白了。",
+      "nǐ shuō de wǒ dōu míng bai le",
+      "Những gì bạn nói tôi hiểu cả rồi."
+     ]
+    ]
+   }
+  ],
+  "daAm": [
+   {
+    "chu": "只",
+    "am": [
+     [
+      "zhī",
+      "lượng từ: con (động vật nhỏ), chiếc (một trong một đôi)",
+      "一只小狗",
+      "yī zhī xiǎo gǒu",
+      "một con chó nhỏ"
+     ],
+     [
+      "zhǐ",
+      "phó từ: chỉ",
+      "只有",
+      "zhǐ yǒu",
+      "chỉ có"
+     ]
+    ]
+   }
+  ]
+ },
+ "cumTu": [
+  [
+   "一位客人",
+   "yī wèi kè rén",
+   "một vị khách"
+  ],
+  [
+   "新邻居",
+   "xīn lín jū",
+   "hàng xóm mới"
+  ],
+  [
+   "老夫老妻",
+   "lǎo fū lǎo qī",
+   "vợ chồng già, vợ chồng lâu năm"
+  ],
+  [
+   "欢迎大家",
+   "huān yíng dà jiā",
+   "chào mừng mọi người"
+  ],
+  [
+   "一个礼物",
+   "yī ge lǐ wù",
+   "một món quà"
+  ],
+  [
+   "送礼物",
+   "sòng lǐ wù",
+   "tặng quà"
+  ],
+  [
+   "生日晚会",
+   "shēng rì wǎn huì",
+   "tiệc sinh nhật (buổi tối)"
+  ],
+  [
+   "一杯酒",
+   "yī bēi jiǔ",
+   "một ly rượu"
+  ],
+  [
+   "一个盘子",
+   "yī ge pán zi",
+   "một cái đĩa"
+  ],
+  [
+   "一瓶饮料",
+   "yī píng yǐn liào",
+   "một chai đồ uống"
+  ],
+  [
+   "世界地图",
+   "shì jiè dì tú",
+   "bản đồ thế giới"
+  ],
+  [
+   "西方人",
+   "xī fāng rén",
+   "người phương Tây"
+  ]
+ ]
+}

@@ -1,0 +1,334 @@
+{
+ "_ghiChu": "Chép tay từ HSK标准教程4（下）, bài 19 (trang sách 114–126 = trang PDF 127–139). Pinyin theo 拼音课文 của sách, thanh GỐC. Bản dịch Việt, giải thích ngữ pháp, đáp án mẫu là bản nháp của Claude. Đáp án khởi động suy từ ảnh. Bỏ: khởi động 2 (bảng điền thông tin cá nhân). Bài tập 出来—起来 câu 3–5 sách để trống, Claude tự chấm.",
+ "bai": 19,
+ "quyen": "下",
+ "ten": ["生活的味道", "shēng huó de wèi dào", "Hương vị cuộc sống"],
+ "trangPdf": [127, 139],
+ "khoiDong": {
+  "tieuDe": "Ghép từ với ảnh",
+  "trang": 127,
+  "anh": ["A", "B", "C", "D", "E", "F"],
+  "khung": {
+   "A": [0.222, 0.231, 0.438, 0.333],
+   "B": [0.497, 0.231, 0.647, 0.333],
+   "C": [0.705, 0.231, 0.921, 0.333],
+   "D": [0.222, 0.358, 0.438, 0.460],
+   "E": [0.497, 0.358, 0.647, 0.460],
+   "F": [0.705, 0.358, 0.921, 0.460]
+  },
+  "tu": [
+   ["复印", "fù yìn", "A"],
+   ["厨房", "chú fáng", "D"],
+   ["禁止", "jìn zhǐ", "F"],
+   ["戴眼镜", "dài yǎn jìng", "E"],
+   ["理发", "lǐ fà", "C"],
+   ["道歉", "dào qiàn", "B"]
+  ]
+ },
+ "hoiThoai": [
+  {
+   "am": "19-1",
+   "boiCanh": ["马克申请下个学期继续在学校学习", "Mǎ kè shēn qǐng xià ge xué qī jì xù zài xué xiào xué xí", "Mark xin học tiếp ở trường học kỳ sau"],
+   "cau": [
+    ["马克", "老师，您好！我希望下个学期在这里继续学习，请问还需要重新申请吗？", "lǎo shī nín hǎo wǒ xī wàng xià ge xué qī zài zhè lǐ jì xù xué xí qǐng wèn hái xū yào chóng xīn shēn qǐng ma", "Chào cô! Em muốn học tiếp ở đây học kỳ sau, xin hỏi có cần nộp đơn lại không ạ?"],
+    ["高老师", "是的。给你表格，出生年月、性别、护照号码都要填，还有联系地址、联系电话。", "shì de gěi nǐ biǎo gé chū shēng nián yuè xìng bié hù zhào hào mǎ dōu yào tián hái yǒu lián xì dì zhǐ lián xì diàn huà", "Có. Đây là mẫu đơn, phải điền ngày tháng năm sinh, giới tính, số hộ chiếu, cả địa chỉ liên hệ, số điện thoại liên hệ."],
+    ["马克", "真抱歉，我不小心把护照号码填错了，您能再给我一份新的申请表吗？", "zhēn bào qiàn wǒ bù xiǎo xīn bǎ hù zhào hào mǎ tián cuò le nín néng zài gěi wǒ yī fèn xīn de shēn qǐng biǎo ma", "Thật xin lỗi, em sơ ý điền nhầm số hộ chiếu, cô cho em một tờ đơn mới được không ạ?"],
+    ["高老师", "没关系，不用道歉，谁都有粗心填错的时候。申请表都被别人拿走了，我给你重新打印一份，你等一下。", "méi guān xi bù yòng dào qiàn shéi dōu yǒu cū xīn tián cuò de shí hou shēn qǐng biǎo dōu bèi bié rén ná zǒu le wǒ gěi nǐ chóng xīn dǎ yìn yī fèn nǐ děng yī xià", "Không sao, không cần xin lỗi, ai cũng có lúc sơ ý điền nhầm. Đơn bị người khác lấy hết rồi, cô in lại cho em một tờ, em đợi chút."],
+    ["马克", "这次我按照要求都填写完了，请问还需要做别的事情吗？", "zhè cì wǒ àn zhào yāo qiú dōu tián xiě wán le qǐng wèn hái xū yào zuò bié de shì qing ma", "Lần này em đã điền xong theo yêu cầu, xin hỏi còn cần làm gì nữa không ạ?"],
+    ["高老师", "请把你的护照给我，我们要把护照复印一下。", "qǐng bǎ nǐ de hù zhào gěi wǒ wǒ men yào bǎ hù zhào fù yìn yī xià", "Em đưa hộ chiếu cho cô, chúng tôi cần photo hộ chiếu."]
+   ],
+   "tuMoi": [
+    ["学期", "xué qī", "danh từ", "học kỳ"],
+    ["出生", "chū shēng", "động từ", "sinh ra"],
+    ["性别", "xìng bié", "danh từ", "giới tính"],
+    ["道歉", "dào qiàn", "động từ", "xin lỗi"],
+    ["打印", "dǎ yìn", "động từ", "in"],
+    ["复印", "fù yìn", "động từ", "photo, sao chụp"]
+   ]
+  },
+  {
+   "am": "19-2",
+   "boiCanh": ["王静做饺子时手受伤了", "Wáng Jìng zuò jiǎo zi shí shǒu shòu shāng le", "Vương Tĩnh bị đứt tay khi làm sủi cảo"],
+   "cau": [
+    ["李进", "呀，你的手怎么流血了？等一下，我给你包起来。", "ya nǐ de shǒu zěn me liú xiě le děng yī xià wǒ gěi nǐ bāo qi lai", "Ối, tay em sao chảy máu thế? Đợi chút, anh băng lại cho."],
+    ["王静", "没关系，我想给你做点儿羊肉饺子，刚才用刀切肉的时候把手弄破了。", "méi guān xi wǒ xiǎng gěi nǐ zuò diǎnr _ yáng ròu jiǎo zi gāng cái yòng dāo qiē ròu de shí hou bǎ shǒu nòng pò le", "Không sao, em định làm sủi cảo thịt cừu cho anh, lúc nãy dùng dao thái thịt làm đứt tay."],
+    ["李进", "你也太不小心了，不过好像不太严重，过几天就好了。衣服上也有一点儿血，你把衣服脱下来，我给你洗洗。", "nǐ yě tài bù xiǎo xīn le bù guò hǎo xiàng bù tài yán zhòng guò jǐ tiān jiù hǎo le yī fu shang yě yǒu yī diǎnr _ xiě nǐ bǎ yī fu tuō xia lai wǒ gěi nǐ xǐ xi", "Em cũng sơ ý quá, có điều hình như không nặng lắm, vài hôm là khỏi. Áo cũng dính chút máu, em cởi ra anh giặt cho."],
+    ["王静", "看来今天吃不上羊肉饺子了。", "kàn lái jīn tiān chī bu shàng yáng ròu jiǎo zi le", "Xem ra hôm nay không được ăn sủi cảo thịt cừu rồi."],
+    ["李进", "那我们就吃点儿别的。我常去的那家理发店附近有个餐厅，那里的包子很好吃，我一会儿去买一点儿。", "nà wǒ men jiù chī diǎnr _ bié de wǒ cháng qù de nà jiā lǐ fà diàn fù jìn yǒu ge cān tīng nà lǐ de bāo zi hěn hǎo chī wǒ yī huìr _ qù mǎi yī diǎnr _", "Vậy mình ăn món khác. Gần tiệm cắt tóc anh hay đến có một quán ăn, bánh bao ở đó ngon lắm, lát anh đi mua ít."],
+    ["王静", "好吧，我衣服口袋里有十几块零钱，买包子应该够。", "hǎo ba wǒ yī fu kǒu dai li yǒu shí jǐ kuài líng qián mǎi bāo zi yīng gāi gòu", "Được, trong túi áo em có mười mấy tệ tiền lẻ, mua bánh bao chắc đủ."]
+   ],
+   "tuMoi": [
+    ["饺子", "jiǎo zi", "danh từ", "sủi cảo"],
+    ["刀", "dāo", "danh từ", "con dao"],
+    ["破", "pò", "tính từ", "rách, vỡ, đứt"],
+    ["脱", "tuō", "động từ", "cởi"],
+    ["理发", "lǐ fà", "động từ", "cắt tóc"],
+    ["包子", "bāo zi", "danh từ", "bánh bao"],
+    ["零钱", "líng qián", "danh từ", "tiền lẻ"]
+   ]
+  },
+  {
+   "am": "19-3",
+   "boiCanh": ["安娜帮助马克练习舞蹈动作", "Ān nà bāng zhù Mǎ kè liàn xí wǔ dǎo dòng zuò", "Anna giúp Mark tập động tác múa"],
+   "cau": [
+    ["马克", "我早上跟你打招呼，你没看见。想不到又在这儿碰见你了。", "wǒ zǎo shang gēn nǐ dǎ zhāo hu nǐ méi kàn jiàn xiǎng bu dào yòu zài zhèr _ pèng jiàn nǐ le", "Sáng nay mình chào cậu mà cậu không thấy. Không ngờ lại gặp cậu ở đây."],
+    ["安娜", "真是对不起，我不是故意的，今天早上我忘戴眼镜了，看不清楚。", "zhēn shì duì bu qǐ wǒ bù shì gù yì de jīn tiān zǎo shang wǒ wàng dài yǎn jìng le kàn bu qīng chu", "Thật xin lỗi, mình không cố ý, sáng nay mình quên đeo kính, nhìn không rõ."],
+    ["马克", "刚才我在旁边看到你跳中国舞了，没看出来你跳得这么好！难道你以前在你们国家就学过中国舞蹈吗？", "gāng cái wǒ zài páng biān kàn dào nǐ tiào Zhōng guó wǔ le méi kàn chu lai nǐ tiào de zhè me hǎo nán dào nǐ yǐ qián zài nǐ men guó jiā jiù xué guo Zhōng guó wǔ dǎo ma", "Lúc nãy mình đứng bên cạnh xem cậu múa điệu Trung Quốc, không nhận ra cậu múa giỏi thế! Lẽ nào trước đây ở nước cậu đã học múa Trung Quốc rồi?"],
+    ["安娜", "我小时候妈妈教我跳过两年的舞，所以稍微有点儿基础。再说，舞蹈不仅是一门艺术，也是一种“语言”，这种语言与国籍无关，无论哪个国家的人都能看懂。", "wǒ xiǎo shí hou mā ma jiāo wǒ tiào guo liǎng nián de wǔ suǒ yǐ shāo wēi yǒu diǎnr _ jī chǔ zài shuō wǔ dǎo bù jǐn shì yī mén yì shù yě shì yī zhǒng yǔ yán zhè zhǒng yǔ yán yǔ guó jí wú guān wú lùn nǎ ge guó jiā de rén dōu néng kàn dǒng", "Hồi nhỏ mẹ dạy mình múa hai năm, nên có chút nền tảng. Vả lại múa không chỉ là nghệ thuật, mà còn là một thứ \"ngôn ngữ\", ngôn ngữ này không liên quan đến quốc tịch, người nước nào cũng xem hiểu."],
+    ["马克", "太好了！我刚学习跳这种舞没多久，你帮我看看，我的这个动作对不对。", "tài hǎo le wǒ gāng xué xí tiào zhè zhǒng wǔ méi duō jiǔ nǐ bāng wǒ kàn kan wǒ de zhè ge dòng zuò duì bu duì", "Tuyệt quá! Mình mới học điệu múa này chưa lâu, cậu xem giúp động tác này của mình đúng không."],
+    ["安娜", "你这个动作做得还是不太标准，我给你跳一遍。你仔细看着，应该像我这样：先抬胳膊，然后抬腿，最后头再向右转一下。", "nǐ zhè ge dòng zuò zuò de hái shi bù tài biāo zhǔn wǒ gěi nǐ tiào yī biàn nǐ zǐ xì kàn zhe yīng gāi xiàng wǒ zhè yàng xiān tái gē bo rán hòu tái tuǐ zuì hòu tóu zài xiàng yòu zhuǎn yī xià", "Động tác này cậu làm vẫn chưa chuẩn lắm, mình múa cho cậu xem một lượt. Cậu nhìn kỹ nhé, phải như mình thế này: giơ tay trước, rồi nhấc chân, cuối cùng quay đầu sang phải."]
+   ],
+   "tuMoi": [
+    ["打招呼", "dǎ zhāo hu", "động từ", "chào hỏi"],
+    ["戴", "dài", "động từ", "đeo, đội"],
+    ["眼镜", "yǎn jìng", "danh từ", "kính mắt"],
+    ["舞蹈", "wǔ dǎo", "danh từ", "múa, vũ đạo", "boSung"],
+    ["国籍", "guó jí", "danh từ", "quốc tịch"],
+    ["抬", "tái", "động từ", "nhấc, giơ lên"],
+    ["胳膊", "gē bo", "danh từ", "cánh tay"],
+    ["转", "zhuǎn", "động từ", "quay, xoay"]
+   ],
+   "tenRieng": [
+    ["安娜", "Ān nà", "Anna (tên người)"]
+   ]
+  },
+  {
+   "am": "19-4",
+   "doanVan": true,
+   "dauDoan": [0],
+   "cau": [
+    ["", "马克去年租的房子离马路很近，对面有大大小小的商店，周围环境非常吵。", "Mǎ kè qù nián zū de fáng zi lí mǎ lù hěn jìn duì miàn yǒu dà dà xiǎo xiǎo de shāng diàn zhōu wéi huán jìng fēi cháng chǎo", "Căn nhà Mark thuê năm ngoái sát đường lớn, đối diện toàn cửa hàng lớn nhỏ, xung quanh rất ồn."],
+    ["", "所以，房子还没到期，马克就开始着急换房子了。", "suǒ yǐ fáng zi hái méi dào qī Mǎ kè jiù kāi shǐ zháo jí huàn fáng zi le", "Vì vậy nhà chưa hết hạn thuê, Mark đã sốt ruột muốn đổi nhà."],
+    ["", "有一天，他在小区门口看到一个租房子的广告。", "yǒu yī tiān tā zài xiǎo qū mén kǒu kàn dào yī ge zū fáng zi de guǎng gào", "Một hôm, ở cổng khu chung cư anh thấy một quảng cáo cho thuê nhà."],
+    ["", "广告上说房子交通方便，周围很安静，厨房很大。", "guǎng gào shang shuō fáng zi jiāo tōng fāng biàn zhōu wéi hěn ān jìng chú fáng hěn dà", "Quảng cáo nói nhà giao thông thuận tiện, xung quanh yên tĩnh, bếp rộng."],
+    ["", "总的来说，这套房子他很满意，于是他就记下了房东的手机号码。", "zǒng de lái shuō zhè tào fáng zi tā hěn mǎn yì yú shì tā jiù jì xià le fáng dōng de shǒu jī hào mǎ", "Nhìn chung anh rất ưng căn nhà này, thế là ghi lại số điện thoại của chủ nhà."],
+    ["", "可回家后打电话，电话总是占线。", "kě huí jiā hòu dǎ diàn huà diàn huà zǒng shì zhàn xiàn", "Nhưng về nhà gọi điện thì máy luôn bận."],
+    ["", "第二天，他路过小区门口时，又仔细看了一下广告，原来在记号码的时候写错了一个数字。", "dì èr tiān tā lù guò xiǎo qū mén kǒu shí yòu zǐ xì kàn le yī xià guǎng gào yuán lái zài jì hào mǎ de shí hou xiě cuò le yī ge shù zì", "Hôm sau đi qua cổng khu, anh xem kỹ lại quảng cáo, hoá ra lúc ghi số đã viết nhầm một chữ số."]
+   ],
+   "tuMoi": [
+    ["租", "zū", "động từ", "thuê"],
+    ["吵", "chǎo", "tính từ", "ồn ào", "boSung"],
+    ["厨房", "chú fáng", "danh từ", "nhà bếp"],
+    ["房东", "fáng dōng", "danh từ", "chủ nhà (cho thuê)"],
+    ["占线", "zhàn xiàn", "động từ", "(điện thoại) bận máy"]
+   ]
+  },
+  {
+   "am": "19-5",
+   "doanVan": true,
+   "dauDoan": [0],
+   "cau": [
+    ["", "很多外国人认为所有中国人都会功夫和乒乓球，其实只是喜爱这两种运动的中国人比较多。", "hěn duō wài guó rén rèn wéi suǒ yǒu Zhōng guó rén dōu huì gōng fu hé pīng pāng qiú qí shí zhǐ shì xǐ ài zhè liǎng zhǒng yùn dòng de Zhōng guó rén bǐ jiào duō", "Nhiều người nước ngoài cho rằng người Trung Quốc ai cũng biết võ và bóng bàn, thật ra chỉ là người Trung Quốc thích hai môn này khá đông."],
+    ["", "中国人特别喜欢打乒乓球，在中国你会发现到处都有乒乓球桌。", "Zhōng guó rén tè bié xǐ huan dǎ pīng pāng qiú zài Zhōng guó nǐ huì fā xiàn dào chù dōu yǒu pīng pāng qiú zhuō", "Người Trung Quốc rất thích chơi bóng bàn, ở Trung Quốc bạn sẽ thấy chỗ nào cũng có bàn bóng bàn."],
+    ["", "像乒乓球、羽毛球、跑步等运动对条件要求不高，所以它们都成为人们运动不错的选择。", "xiàng pīng pāng qiú yǔ máo qiú pǎo bù děng yùn dòng duì tiáo jiàn yāo qiú bù gāo suǒ yǐ tā men dōu chéng wéi rén men yùn dòng bù cuò de xuǎn zé", "Những môn như bóng bàn, cầu lông, chạy bộ không đòi hỏi điều kiện cao, nên đều là lựa chọn tốt để vận động."],
+    ["", "人们常说“生命在于运动”，所以很多人一到周末就会到体育馆打几场球。", "rén men cháng shuō shēng mìng zài yú yùn dòng suǒ yǐ hěn duō rén yī dào zhōu mò jiù huì dào tǐ yù guǎn dǎ jǐ chǎng qiú", "Người ta hay nói \"sống là phải vận động\", nên nhiều người cứ cuối tuần là đến nhà thi đấu chơi vài trận."],
+    ["", "“乒乓球”这个名字也很有意思，“乒”和“乓”就是打球时发出的声音。", "pīng pāng qiú zhè ge míng zi yě hěn yǒu yì si pīng hé pāng jiù shì dǎ qiú shí fā chū de shēng yīn", "Cái tên \"乒乓球\" cũng rất thú vị, \"乒\" (pīng) và \"乓\" (pāng) chính là tiếng phát ra khi đánh bóng."],
+    ["", "在看乒乓球比赛时，尤其是在运动员发球的时候，观众要安静，禁止大声讲话或者离开座位随便走动。", "zài kàn pīng pāng qiú bǐ sài shí yóu qí shì zài yùn dòng yuán fā qiú de shí hou guān zhòng yào ān jìng jìn zhǐ dà shēng jiǎng huà huò zhě lí kāi zuò wèi suí biàn zǒu dòng", "Khi xem thi đấu bóng bàn, nhất là lúc vận động viên giao bóng, khán giả phải yên lặng, cấm nói to hoặc rời chỗ đi lại tuỳ tiện."]
+   ],
+   "tuMoi": [
+    ["功夫", "gōng fu", "danh từ", "võ thuật Trung Hoa (kungfu)"],
+    ["乒乓球", "pīng pāng qiú", "danh từ", "bóng bàn"],
+    ["羽毛球", "yǔ máo qiú", "danh từ", "cầu lông"],
+    ["场", "chǎng", "lượng từ", "trận, buổi"],
+    ["禁止", "jìn zhǐ", "động từ", "cấm"],
+    ["座位", "zuò wèi", "danh từ", "chỗ ngồi"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["疑问代词活用表示任指", "Đại từ nghi vấn chỉ bất kỳ"],
+   "mau": "谁/什么/哪/哪儿/怎么 + 都/也 + …",
+   "giaiThich": "Các đại từ nghi vấn 什么, 谁, 哪, 哪儿, 哪里, 怎么… có thể chỉ \"bất kỳ\": 什么 là bất cứ thứ gì, 谁 là bất cứ ai…, trong câu thường đi với 都 hoặc 也.",
+   "viDu": [
+    ["没关系，不用道歉，谁都有粗心填错的时候。", "méi guān xi bù yòng dào qiàn shéi dōu yǒu cū xīn tián cuò de shí hou", "Không sao, không cần xin lỗi, ai cũng có lúc sơ ý điền nhầm."],
+    ["昨天我做了一个奇怪的梦，但是早上起来怎么想都想不起来。", "zuó tiān wǒ zuò le yī ge qí guài de mèng dàn shì zǎo shang qǐ lai zěn me xiǎng dōu xiǎng bu qǐ lái", "Hôm qua tôi mơ một giấc lạ, nhưng sáng dậy nghĩ thế nào cũng không nhớ ra."],
+    ["“世界上没有免费的午餐”这句话是说，什么东西都要通过努力才能得到。", "shì jiè shang méi yǒu miǎn fèi de wǔ cān zhè jù huà shì shuō shén me dōng xi dōu yào tōng guò nǔ lì cái néng dé dào", "Câu \"trên đời không có bữa trưa miễn phí\" nghĩa là thứ gì cũng phải cố gắng mới có được."]
+   ],
+   "luyen": [
+    ["每个人都有自己的生活，___？", "měi ge rén dōu yǒu zì jǐ de shēng huó _", "谁", "每个人都有自己的生活，谁也不能替别人决定，对吧？", "měi ge rén dōu yǒu zì jǐ de shēng huó shéi yě bù néng tì bié rén jué dìng duì ba", "Ai cũng có cuộc sống riêng, không ai quyết định thay người khác được, đúng không?"],
+    ["___，所以他总是不开心。", "_ suǒ yǐ tā zǒng shì bù kāi xīn", "什么", "他对什么都不满意，所以他总是不开心。", "tā duì shén me dōu bù mǎn yì suǒ yǐ tā zǒng shì bù kāi xīn", "Anh ấy chẳng hài lòng với cái gì, nên lúc nào cũng không vui."],
+    ["我已经练习了好几遍了，___？", "wǒ yǐ jīng liàn xí le hǎo jǐ biàn le _", "怎么", "我已经练习了好几遍了，怎么还是做不好呢？", "wǒ yǐ jīng liàn xí le hǎo jǐ biàn le zěn me hái shi zuò bu hǎo ne", "Tôi đã luyện mấy lần rồi, sao vẫn làm không tốt nhỉ?"]
+   ]
+  },
+  {
+   "ten": ["上", "Bổ ngữ 上: đạt được mục đích"],
+   "mau": "động từ + 上 / động từ + 得上 / 不上",
+   "giaiThich": "上 là động từ, đứng sau động từ khác làm bổ ngữ xu hướng, nghĩa mở rộng là hành động đạt được mục đích; hoặc làm bổ ngữ khả năng, biểu thị hành động có đạt được mục đích hay không (吃不上, 坐不上, 考上).",
+   "viDu": [
+    ["看来今天吃不上羊肉饺子了。", "kàn lái jīn tiān chī bu shàng yáng ròu jiǎo zi le", "Xem ra hôm nay không được ăn sủi cảo thịt cừu rồi."],
+    ["现在堵车这么厉害，看来今天坐不上8点那趟去上海的飞机了。", "xiàn zài dǔ chē zhè me lì hai kàn lái jīn tiān zuò bu shàng bā diǎn nà tàng qù Shàng hǎi de fēi jī le", "Giờ tắc đường kinh khủng thế, xem ra hôm nay không kịp chuyến bay 8 giờ đi Thượng Hải rồi."],
+    ["一听到哥哥考上了经济专业的博士，我们全家都特别高兴。", "yī tīng dào gē ge kǎo shang le jīng jì zhuān yè de bó shì wǒ men quán jiā dōu tè bié gāo xìng", "Nghe tin anh trai thi đỗ tiến sĩ ngành kinh tế, cả nhà tôi đều rất vui."]
+   ],
+   "luyen": [
+    ["要是你想去云南旅游应该早点儿买火车票，___。", "yào shi nǐ xiǎng qù Yún nán lǚ yóu yīng gāi zǎo diǎnr _ mǎi huǒ chē piào _", "上", "要是你想去云南旅游应该早点儿买火车票，否则就买不上了。", "yào shi nǐ xiǎng qù Yún nán lǚ yóu yīng gāi zǎo diǎnr _ mǎi huǒ chē piào fǒu zé jiù mǎi bu shàng le", "Nếu muốn đi Vân Nam du lịch nên mua vé tàu sớm, không thì mua không được."],
+    ["早就听说这个饭馆儿的菜特别好吃，___。", "zǎo jiù tīng shuō zhè ge fàn guǎnr _ de cài tè bié hǎo chī _", "上", "早就听说这个饭馆儿的菜特别好吃，今天终于吃上了。", "zǎo jiù tīng shuō zhè ge fàn guǎnr _ de cài tè bié hǎo chī jīn tiān zhōng yú chī shang le", "Nghe nói món ở quán này ngon từ lâu, hôm nay cuối cùng cũng được ăn."],
+    ["周末我们本来想去看电影，___。", "zhōu mò wǒ men běn lái xiǎng qù kàn diàn yǐng _", "上", "周末我们本来想去看电影，可是票卖完了，没看上。", "zhōu mò wǒ men běn lái xiǎng qù kàn diàn yǐng kě shì piào mài wán le méi kàn shang", "Cuối tuần chúng tôi định đi xem phim, nhưng hết vé, không xem được."]
+   ]
+  },
+  {
+   "ten": ["出来", "Bổ ngữ 出来: từ không thành có, từ ẩn thành hiện"],
+   "mau": "động từ + 出来 / 看(不)出来",
+   "giaiThich": "出来 là động từ, đứng sau động từ khác làm bổ ngữ xu hướng, biểu thị hành động làm sự vật từ không thành có, từ bị che giấu thành lộ rõ (说出来, 翻译出来, 看出来).",
+   "viDu": [
+    ["有的人心里有什么看法或意见，嘴上就会直接说出来。", "yǒu de rén xīn li yǒu shén me kàn fǎ huò yì jiàn zuǐ shang jiù huì zhí jiē shuō chu lai", "Có người trong lòng có quan điểm hay ý kiến gì là nói thẳng ra."],
+    ["你要的那篇文章我已经翻译出来了，你方便的时候就来取吧。", "nǐ yào de nà piān wén zhāng wǒ yǐ jīng fān yì chu lai le nǐ fāng biàn de shí hou jiù lái qǔ ba", "Bài văn bạn cần tôi đã dịch xong rồi, lúc nào tiện thì đến lấy."],
+    ["刚才我在旁边看到你跳中国舞了，没看出来你跳得这么好！", "gāng cái wǒ zài páng biān kàn dào nǐ tiào Zhōng guó wǔ le méi kàn chu lai nǐ tiào de zhè me hǎo", "Lúc nãy tôi đứng cạnh xem bạn múa điệu Trung Quốc, không nhận ra bạn múa giỏi thế!"]
+   ],
+   "luyen": [
+    ["经理让小李写一篇文章，___。", "jīng lǐ ràng Xiǎo Lǐ xiě yī piān wén zhāng _", "出来", "经理让小李写一篇文章，他一个晚上就写出来了。", "jīng lǐ ràng Xiǎo Lǐ xiě yī piān wén zhāng tā yī ge wǎn shang jiù xiě chu lai le", "Giám đốc bảo Tiểu Lý viết một bài, cậu ấy viết xong trong một buổi tối."],
+    ["今天老师问了个问题，___。", "jīn tiān lǎo shī wèn le ge wèn tí _", "出来", "今天老师问了个问题，没有一个人回答出来。", "jīn tiān lǎo shī wèn le ge wèn tí méi yǒu yī ge rén huí dá chu lai", "Hôm nay thầy hỏi một câu, không ai trả lời được."],
+    ["有的人虽然看到了别人的缺点，___。", "yǒu de rén suī rán kàn dào le bié rén de quē diǎn _", "出来", "有的人虽然看到了别人的缺点，但却不会直接指出来。", "yǒu de rén suī rán kàn dào le bié rén de quē diǎn dàn què bù huì zhí jiē zhǐ chu lai", "Có người tuy thấy khuyết điểm của người khác nhưng không chỉ thẳng ra."]
+   ]
+  },
+  {
+   "ten": ["总的来说", "Nhìn chung, nói chung"],
+   "mau": "…，总的来说，…",
+   "giaiThich": "总的来说 thường dùng làm thành phần chêm, biểu thị đánh giá từ tổng thể hoặc từ tình hình chính.",
+   "viDu": [
+    ["广告上说房子交通方便，周围很安静，厨房很大。总的来说，这套房子他很满意，于是他就记下了房东的手机号码。", "guǎng gào shang shuō fáng zi jiāo tōng fāng biàn zhōu wéi hěn ān jìng chú fáng hěn dà zǒng de lái shuō zhè tào fáng zi tā hěn mǎn yì yú shì tā jiù jì xià le fáng dōng de shǒu jī hào mǎ", "Quảng cáo nói nhà giao thông thuận tiện, xung quanh yên tĩnh, bếp rộng. Nhìn chung anh rất ưng căn nhà, thế là ghi lại số chủ nhà."],
+    ["这个公司的工资虽然不算很高，但是奖金很多，所以总的来说收入还不错。", "zhè ge gōng sī de gōng zī suī rán bù suàn hěn gāo dàn shì jiǎng jīn hěn duō suǒ yǐ zǒng de lái shuō shōu rù hái bù cuò", "Lương công ty này tuy không cao, nhưng thưởng nhiều, nên nhìn chung thu nhập khá."],
+    ["很多人问去丽江旅游怎么样，总的来说，丽江景色不错，那里的人也很热情，去那里旅游是个不错的选择。", "hěn duō rén wèn qù Lì jiāng lǚ yóu zěn me yàng zǒng de lái shuō Lì jiāng jǐng sè bù cuò nà lǐ de rén yě hěn rè qíng qù nà lǐ lǚ yóu shì ge bù cuò de xuǎn zé", "Nhiều người hỏi đi Lệ Giang du lịch thế nào, nhìn chung Lệ Giang cảnh đẹp, người ở đó cũng nhiệt tình, là lựa chọn không tồi."]
+   ],
+   "luyen": [
+    ["去国外留学有好处也有坏处，___。", "qù guó wài liú xué yǒu hǎo chù yě yǒu huài chù _", "总的来说", "去国外留学有好处也有坏处，总的来说，还是好处多一些。", "qù guó wài liú xué yǒu hǎo chù yě yǒu huài chù zǒng de lái shuō hái shi hǎo chù duō yī xiē", "Du học có lợi cũng có hại, nhìn chung vẫn lợi nhiều hơn."],
+    ["每个人虽然都会遇到一些困难，___。", "měi ge rén suī rán dōu huì yù dào yī xiē kùn nan _", "总的来说", "每个人虽然都会遇到一些困难，但总的来说，生活还是美好的。", "měi ge rén suī rán dōu huì yù dào yī xiē kùn nan dàn zǒng de lái shuō shēng huó hái shi měi hǎo de", "Ai cũng gặp khó khăn, nhưng nhìn chung cuộc sống vẫn tốt đẹp."],
+    ["这件衣服价格有点儿高，___。", "zhè jiàn yī fu jià gé yǒu diǎnr _ gāo _", "总的来说", "这件衣服价格有点儿高，但总的来说质量还是不错的。", "zhè jiàn yī fu jià gé yǒu diǎnr _ gāo dàn zǒng de lái shuō zhì liàng hái shi bù cuò de", "Áo này giá hơi cao, nhưng nhìn chung chất lượng khá tốt."]
+   ]
+  },
+  {
+   "ten": ["在于", "Nằm ở, chính là ở"],
+   "mau": "A（danh từ）+ 在于 + B（danh từ/động từ/mệnh đề）",
+   "giaiThich": "在于 là động từ, thường dùng trong văn viết, chỉ ra bản chất của sự việc, nghĩa là \"正是, 就是\". Chủ ngữ của 在于 thường là danh từ/cụm danh từ, phía sau bắt buộc có tân ngữ là danh từ, động từ hoặc mệnh đề.",
+   "viDu": [
+    ["人们常说“生命在于运动”，所以很多人一到周末就会到体育馆打几场球。", "rén men cháng shuō shēng mìng zài yú yùn dòng suǒ yǐ hěn duō rén yī dào zhōu mò jiù huì dào tǐ yù guǎn dǎ jǐ chǎng qiú", "Người ta hay nói \"sự sống nằm ở vận động\", nên nhiều người cứ cuối tuần là đến nhà thi đấu chơi vài trận."],
+    ["选择职业的关键在于兴趣，当你喜欢做一件事情的时候，你会带着热情去工作，就不会感到累，更不会觉得有太大的压力。", "xuǎn zé zhí yè de guān jiàn zài yú xìng qù dāng nǐ xǐ huan zuò yī jiàn shì qing de shí hou nǐ huì dài zhe rè qíng qù gōng zuò jiù bù huì gǎn dào lèi gèng bù huì jué de yǒu tài dà de yā lì", "Mấu chốt chọn nghề nằm ở hứng thú, khi thích làm việc gì, bạn sẽ làm với nhiệt huyết, không thấy mệt, càng không thấy áp lực lớn."],
+    ["没有人能一生都顺顺利利、没有失败。区别在于有的人能接受失败，找到失败的原因并继续努力；而有的人却在失败面前停下了脚步。", "méi yǒu rén néng yī shēng dōu shùn shùn lì lì méi yǒu shī bài qū bié zài yú yǒu de rén néng jiē shòu shī bài zhǎo dào shī bài de yuán yīn bìng jì xù nǔ lì ér yǒu de rén què zài shī bài miàn qián tíng xià le jiǎo bù", "Không ai cả đời suôn sẻ, không thất bại. Khác biệt ở chỗ có người chấp nhận thất bại, tìm nguyên nhân và tiếp tục cố gắng; còn có người dừng bước trước thất bại."]
+   ],
+   "luyen": [
+    ["每个人对幸福的理解不同，___。", "měi ge rén duì xìng fú de lǐ jiě bù tóng _", "在于", "每个人对幸福的理解不同，关键在于你自己觉得满不满足。", "měi ge rén duì xìng fú de lǐ jiě bù tóng guān jiàn zài yú nǐ zì jǐ jué de mǎn bu mǎn zú", "Mỗi người hiểu hạnh phúc khác nhau, mấu chốt nằm ở chỗ bạn có thấy đủ hay không."],
+    ["取得成功的人都经历过许多失败，___。", "qǔ dé chéng gōng de rén dōu jīng lì guo xǔ duō shī bài _", "在于", "取得成功的人都经历过许多失败，他们成功的原因在于坚持。", "qǔ dé chéng gōng de rén dōu jīng lì guo xǔ duō shī bài tā men chéng gōng de yuán yīn zài yú jiān chí", "Người thành công đều trải qua nhiều thất bại, lý do họ thành công nằm ở sự kiên trì."],
+    ["他做事情常常能达到事半功倍的效果，___。", "tā zuò shì qing cháng cháng néng dá dào shì bàn gōng bèi de xiào guǒ _", "在于", "他做事情常常能达到事半功倍的效果，原因在于他很注意方法。", "tā zuò shì qing cháng cháng néng dá dào shì bàn gōng bèi de xiào guǒ yuán yīn zài yú tā hěn zhù yì fāng fǎ", "Anh ấy làm việc thường đạt hiệu quả công ít lợi nhiều, lý do là rất chú ý phương pháp."]
+   ]
+  }
+ ],
+ "soSanh": [
+  {
+   "tu": ["出来", "起来"],
+   "sauNguPhap": 3,
+   "giong": "Đều đứng sau động từ làm bổ ngữ xu hướng hoặc bổ ngữ khả năng, nhưng nghĩa khác nhau (sách chỉ nêu điểm khác).",
+   "viDuGiong": [
+    ["我的日记本掉到沙发后面了，拿不出来了，你来帮我抬一下沙发吧。", "wǒ de rì jì běn diào dào shā fā hòu miàn le ná bu chū lái le nǐ lái bāng wǒ tái yī xià shā fā ba", "Cuốn nhật ký của tôi rơi ra sau sofa, lấy không ra được, bạn đến khiêng sofa giúp tôi."]
+   ],
+   "khac": [
+    {"y": "出来 chỉ hướng động tác từ trong ra ngoài; 起来 chỉ hướng từ dưới lên trên.", "viDu": [["我的日记本掉到沙发后面了，拿不出来了。", "wǒ de rì jì běn diào dào shā fā hòu miàn le ná bu chū lái le", "Cuốn nhật ký rơi ra sau sofa, lấy không ra được."], ["早上六点，他还睡着，电话突然响了，他连忙坐起来接电话。", "zǎo shang liù diǎn tā hái shuì zhe diàn huà tū rán xiǎng le tā lián máng zuò qi lai jiē diàn huà", "Sáu giờ sáng anh ấy còn ngủ, điện thoại bỗng reo, anh vội ngồi dậy nghe."]]},
+    {"y": "出来 mở rộng nghĩa là làm sự vật từ không thành có, từ ẩn thành hiện; 起来 mở rộng nghĩa là động tác bắt đầu và tiếp diễn.", "viDu": [["你能算出来这两个地方之间的距离是多少公里吗？", "nǐ néng suàn chu lai zhè liǎng ge dì fang zhī jiān de jù lí shì duō shao gōng lǐ ma", "Bạn tính ra được khoảng cách giữa hai nơi này là bao nhiêu km không?"], ["尽管现在才4月，天气已经开始慢慢热起来。", "jǐn guǎn xiàn zài cái sì yuè tiān qì yǐ jīng kāi shǐ màn màn rè qi lai", "Dù mới tháng 4, trời đã bắt đầu nóng dần lên."]]},
+    {"y": "想出来 nghĩa là qua suy nghĩ mà nảy ra thông tin vốn chưa có; 想起来 nghĩa là thông tin vốn có nhưng đã quên, qua hồi tưởng mà nhớ lại.", "viDu": [["有几个选择题，实在想不出来该选哪个，只好随便选一个。", "yǒu jǐ ge xuǎn zé tí shí zài xiǎng bu chū lái gāi xuǎn nǎ ge zhǐ hǎo suí biàn xuǎn yī ge", "Có mấy câu trắc nghiệm thật nghĩ không ra nên chọn cái nào, đành chọn bừa."], ["我想起来了，那个唱歌的男孩子是高老师的孙子。", "wǒ xiǎng qi lai le nà ge chàng gē de nán hái zi shì Gāo lǎo shī de sūn zi", "Tôi nhớ ra rồi, cậu bé hát kia là cháu nội cô Cao."]]}
+   ],
+   "baiTap": [
+    ["久坐办公室的人有时间一定要站___活动活动。", "jiǔ zuò bàn gōng shì de rén yǒu shí jiān yī dìng yào zhàn _ huó dòng huó dòng", [false, true]],
+    ["这个主意好像是三班的一个学生想___的。", "zhè ge zhǔ yi hǎo xiàng shì sān bān de yī ge xué sheng xiǎng _ de", [true, false]],
+    ["声音听着挺熟悉的，不过我一下子想不___了。", "shēng yīn tīng zhe tǐng shú xi de bù guò wǒ yī xià zi xiǎng bu _ le", [false, true]],
+    ["遇到烦恼事时，你应该想一些办法让自己从不高兴的心情中走___。", "yù dào fán nǎo shì shí nǐ yīng gāi xiǎng yī xiē bàn fǎ ràng zì jǐ cóng bù gāo xìng de xīn qíng zhōng zǒu _", [true, false]],
+    ["你回去后把今天大家在会上提的意见都整理___。", "nǐ huí qu hòu bǎ jīn tiān dà jiā zài huì shang tí de yì jiàn dōu zhěng lǐ _", [true, false]]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo bài khoá",
+   "cau": [
+    ["填写申请表格时，应该提供哪些方面的信息？", "tián xiě shēn qǐng biǎo gé shí yīng gāi tí gōng nǎ xiē fāng miàn de xìn xī", "出生年月、性别、护照号码、联系地址和联系电话。", "chū shēng nián yuè xìng bié hù zhào hào mǎ lián xì dì zhǐ hé lián xì diàn huà", "Ngày tháng năm sinh, giới tính, số hộ chiếu, địa chỉ và số điện thoại liên hệ."],
+    ["马克把申请表填错后，高老师批评他了吗？为什么？", "Mǎ kè bǎ shēn qǐng biǎo tián cuò hòu Gāo lǎo shī pī píng tā le ma wèi shén me", "没有。因为高老师觉得谁都有粗心填错的时候。", "méi yǒu yīn wèi Gāo lǎo shī jué de shéi dōu yǒu cū xīn tián cuò de shí hou", "Không. Vì cô Cao cho rằng ai cũng có lúc sơ ý điền nhầm."],
+    ["王静的手是怎么弄破的？严重吗？", "Wáng Jìng de shǒu shì zěn me nòng pò de yán zhòng ma", "她用刀切肉的时候把手弄破了。不太严重，过几天就好了。", "tā yòng dāo qiē ròu de shí hou bǎ shǒu nòng pò le bù tài yán zhòng guò jǐ tiān jiù hǎo le", "Cô dùng dao thái thịt bị đứt tay. Không nặng lắm, vài hôm là khỏi."],
+    ["今天他们能吃到羊肉饺子吗？如果吃不到，他们会怎么办？", "jīn tiān tā men néng chī dào yáng ròu jiǎo zi ma rú guǒ chī bu dào tā men huì zěn me bàn", "吃不上了。李进会去理发店附近的餐厅买包子。", "chī bu shàng le Lǐ Jìn huì qù lǐ fà diàn fù jìn de cān tīng mǎi bāo zi", "Không ăn được. Lý Tiến sẽ đi mua bánh bao ở quán gần tiệm cắt tóc."],
+    ["马克认为安娜中国舞跳得好的原因可能是什么？", "Mǎ kè rèn wéi Ān nà Zhōng guó wǔ tiào de hǎo de yuán yīn kě néng shì shén me", "他认为安娜以前在自己的国家就学过中国舞蹈。", "tā rèn wéi Ān nà yǐ qián zài zì jǐ de guó jiā jiù xué guo Zhōng guó wǔ dǎo", "Anh cho rằng trước đây Anna đã học múa Trung Quốc ở nước mình."],
+    ["马克的那个动作做得正确吗？那个动作应该怎么做？", "Mǎ kè de nà ge dòng zuò zuò de zhèng què ma nà ge dòng zuò yīng gāi zěn me zuò", "不太标准。应该先抬胳膊，然后抬腿，最后头再向右转一下。", "bù tài biāo zhǔn yīng gāi xiān tái gē bo rán hòu tái tuǐ zuì hòu tóu zài xiàng yòu zhuǎn yī xià", "Chưa chuẩn. Phải giơ tay trước, rồi nhấc chân, cuối cùng quay đầu sang phải."],
+    ["马克现在租的房子和广告上的房子各有哪些特点？", "Mǎ kè xiàn zài zū de fáng zi hé guǎng gào shang de fáng zi gè yǒu nǎ xiē tè diǎn", "现在的房子离马路很近，周围很吵；广告上的房子交通方便，周围安静，厨房很大。", "xiàn zài de fáng zi lí mǎ lù hěn jìn zhōu wéi hěn chǎo guǎng gào shang de fáng zi jiāo tōng fāng biàn zhōu wéi ān jìng chú fáng hěn dà", "Nhà hiện tại sát đường, xung quanh ồn; nhà trong quảng cáo giao thông tiện, yên tĩnh, bếp rộng."],
+    ["马克为什么一直没联系上房东？", "Mǎ kè wèi shén me yī zhí méi lián xì shang fáng dōng", "因为他记号码的时候写错了一个数字。", "yīn wèi tā jì hào mǎ de shí hou xiě cuò le yī ge shù zì", "Vì lúc ghi số anh viết nhầm một chữ số."],
+    ["很多外国人对中国人有什么印象？这种印象对吗？为什么？", "hěn duō wài guó rén duì Zhōng guó rén yǒu shén me yìn xiàng zhè zhǒng yìn xiàng duì ma wèi shén me", "认为所有中国人都会功夫和乒乓球。不对，其实只是喜爱这两种运动的中国人比较多。", "rèn wéi suǒ yǒu Zhōng guó rén dōu huì gōng fu hé pīng pāng qiú bù duì qí shí zhǐ shì xǐ ài zhè liǎng zhǒng yùn dòng de Zhōng guó rén bǐ jiào duō", "Cho rằng người Trung Quốc ai cũng biết võ và bóng bàn. Không đúng, chỉ là người thích hai môn này khá đông."],
+    ["“乒乓球”这个名字是怎么来的？看乒乓球比赛时要注意哪些问题？", "pīng pāng qiú zhè ge míng zi shì zěn me lái de kàn pīng pāng qiú bǐ sài shí yào zhù yì nǎ xiē wèn tí", "“乒”和“乓”是打球时发出的声音。看比赛时要安静，尤其是运动员发球时，禁止大声讲话或离开座位随便走动。", "pīng hé pāng shì dǎ qiú shí fā chū de shēng yīn kàn bǐ sài shí yào ān jìng yóu qí shì yùn dòng yuán fā qiú shí jìn zhǐ dà shēng jiǎng huà huò lí kāi zuò wèi suí biàn zǒu dòng", "\"乒\" và \"乓\" là tiếng khi đánh bóng. Xem thi đấu phải yên lặng, nhất là lúc giao bóng, cấm nói to hay rời chỗ đi lại."]
+   ]
+  },
+  {
+   "loai": "ke-lai",
+   "tieuDe": "Kể lại bài khoá (đóng vai nhân vật)",
+   "cau": [
+    ["如果你希望下个学期继续在这里学习，……", "rú guǒ nǐ xī wàng xià ge xué qī jì xù zài zhè lǐ xué xí _", "Bài khoá 1 · vai cô Cao"],
+    ["周末我本来想给李进做点儿羊肉饺子，……", "zhōu mò wǒ běn lái xiǎng gěi Lǐ Jìn zuò diǎnr _ yáng ròu jiǎo zi _", "Bài khoá 2 · vai Vương Tĩnh"],
+    ["今天真不好意思，早上我忘戴眼镜了，……", "jīn tiān zhēn bù hǎo yì si zǎo shang wǒ wàng dài yǎn jìng le _", "Bài khoá 3 · vai Anna"]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": ["打招呼", "场", "性别", "吵", "禁止"],
+     "cau": [
+      ["请在表格上填好姓名、___、年龄、职业等，然后再给我们传真过来。", "qǐng zài biǎo gé shang tián hǎo xìng míng _ nián líng zhí yè děng rán hòu zài gěi wǒ men chuán zhēn guo lai", "性别", "Xin điền họ tên, giới tính, tuổi, nghề nghiệp… vào mẫu, rồi fax cho chúng tôi."],
+      ["我觉得咱们还是换个地方住吧。这个小区太___了，我怕影响孩子学习和休息。", "wǒ jué de zán men hái shi huàn ge dì fang zhù ba zhè ge xiǎo qū tài _ le wǒ pà yǐng xiǎng hái zi xué xí hé xiū xi", "吵", "Em thấy mình nên chuyển chỗ ở. Khu này ồn quá, em sợ ảnh hưởng con học và nghỉ."],
+      ["抽烟不但污染空气，影响身体健康，而且在加油站这样的地方抽烟非常危险，因此，很多地方都___抽烟。", "chōu yān bù dàn wū rǎn kōng qì yǐng xiǎng shēn tǐ jiàn kāng ér qiě zài jiā yóu zhàn zhè yàng de dì fang chōu yān fēi cháng wēi xiǎn yīn cǐ hěn duō dì fang dōu _ chōu yān", "禁止", "Hút thuốc không những ô nhiễm không khí, hại sức khoẻ, mà hút ở nơi như trạm xăng còn rất nguy hiểm, vì vậy nhiều nơi cấm hút thuốc."],
+      ["要想更快适应新环境，其实有很多办法。比如，多和周围的人___，在别人遇到麻烦的时候去帮一把，等等。", "yào xiǎng gèng kuài shì yìng xīn huán jìng qí shí yǒu hěn duō bàn fǎ bǐ rú duō hé zhōu wéi de rén _ zài bié rén yù dào má fan de shí hou qù bāng yī bǎ děng děng", "打招呼", "Muốn nhanh thích nghi môi trường mới có nhiều cách. Ví dụ, hay chào hỏi người xung quanh, giúp một tay khi người khác gặp rắc rối…"],
+      ["这个京剧我一直想看，下星期六是他们在这儿的最后一___演出。中午你记得提醒我去买票，否则我就没有机会看了。", "zhè ge jīng jù wǒ yī zhí xiǎng kàn xià xīng qī liù shì tā men zài zhèr _ de zuì hòu yī _ yǎn chū zhōng wǔ nǐ jì de tí xǐng wǒ qù mǎi piào fǒu zé wǒ jiù méi yǒu jī huì kàn le", "场", "Vở Kinh kịch này tôi muốn xem lâu rồi, thứ Bảy tuần sau là buổi diễn cuối của họ ở đây. Trưa nhớ nhắc tôi đi mua vé, không thì hết cơ hội xem."]
+     ]
+    },
+    {
+     "tu": ["占线", "道歉", "座位", "打印", "零钱"],
+     "cau": [
+      ["A：先生，一共二百三十九块七。您付现金还是刷卡？B：现金。我带的___应该够了。", "xiān sheng yī gòng èr bǎi sān shí jiǔ kuài qī nín fù xiàn jīn hái shi shuā kǎ xiàn jīn wǒ dài de _ yīng gāi gòu le", "零钱", "A: Thưa anh, tổng cộng 239 tệ 7. Anh trả tiền mặt hay quẹt thẻ? B: Tiền mặt. Tiền lẻ tôi mang chắc đủ."],
+      ["A：请问，您一共几位？B：我们一共四个人，麻烦你给我们找个安静点儿的___。", "qǐng wèn nín yī gòng jǐ wèi wǒ men yī gòng sì ge rén má fan nǐ gěi wǒ men zhǎo ge ān jìng diǎnr _ de _", "座位", "A: Xin hỏi anh đi mấy người? B: Bốn người, phiền tìm cho chúng tôi chỗ ngồi yên tĩnh chút."],
+      ["A：明天几点到？八点来得及来不及？B：提前点儿吧，咱们还得负责___会议材料呢。", "míng tiān jǐ diǎn dào bā diǎn lái de jí lái bu jí tí qián diǎnr _ ba zán men hái děi fù zé _ huì yì cái liào ne", "打印", "A: Mai mấy giờ đến? Tám giờ có kịp không? B: Sớm chút đi, mình còn phải lo in tài liệu họp."],
+      ["A：我是专门来向您___的，我真的觉得很对不起您。B：没关系，过去的事情就让它过去吧，你也别太放在心上。", "wǒ shì zhuān mén lái xiàng nín _ de wǒ zhēn de jué de hěn duì bu qǐ nín méi guān xi guò qù de shì qing jiù ràng tā guò qù ba nǐ yě bié tài fàng zài xīn shang", "道歉", "A: Tôi đến đây là để xin lỗi anh, tôi thật thấy có lỗi với anh. B: Không sao, chuyện qua rồi thì cho qua, bạn cũng đừng để bụng."],
+      ["A：李经理的电话一直___，去办公室找他，敲了半天门，也没人开。B：他刚出去开会了，可能下午才能回来。", "Lǐ jīng lǐ de diàn huà yī zhí _ qù bàn gōng shì zhǎo tā qiāo le bàn tiān mén yě méi rén kāi tā gāng chū qu kāi huì le kě néng xià wǔ cái néng huí lai", "占线", "A: Điện thoại giám đốc Lý cứ bận máy, đến văn phòng tìm thì gõ cửa mãi không ai mở. B: Anh ấy vừa đi họp, có lẽ chiều mới về."]
+     ]
+    }
+   ]
+  }
+ ],
+ "moRong": {
+  "chu": "发",
+  "tu": [["沙发", "shā fā"], ["发生", "fā shēng"], ["发展", "fā zhǎn"], ["理发", "lǐ fà"]],
+  "viDu": [
+   ["你回到家就把衣服、书包什么的扔在沙发上，房间太乱了，你抽时间收拾一下吧。", "nǐ huí dào jiā jiù bǎ yī fu shū bāo shén me de rēng zài shā fā shang fáng jiān tài luàn le nǐ chōu shí jiān shōu shi yī xià ba", "Về đến nhà bạn quăng quần áo, cặp sách lên sofa, phòng bừa quá, dành thời gian dọn đi."],
+   ["随着年龄的增长，人们对很多事情的看法是会发生变化的，有可能和以前的看法完全不同。", "suí zhe nián líng de zēng zhǎng rén men duì hěn duō shì qing de kàn fǎ shì huì fā shēng biàn huà de yǒu kě néng hé yǐ qián de kàn fǎ wán quán bù tóng", "Càng lớn tuổi, cách nhìn của người ta về nhiều chuyện sẽ thay đổi, có thể khác hẳn trước kia."],
+   ["我本以为任务能顺利完成，没想到事情的发展情况跟我想的正好相反。", "wǒ běn yǐ wéi rèn wu néng shùn lì wán chéng méi xiǎng dào shì qing de fā zhǎn qíng kuàng gēn wǒ xiǎng de zhèng hǎo xiāng fǎn", "Tôi vốn tưởng nhiệm vụ sẽ xong suôn sẻ, không ngờ sự việc diễn biến ngược hẳn điều tôi nghĩ."],
+   ["对面那条街上新开了一家理发店，听说那个店的理发师技术不错。", "duì miàn nà tiáo jiē shang xīn kāi le yī jiā lǐ fà diàn tīng shuō nà ge diàn de lǐ fà shī jì shù bù cuò", "Phố đối diện mới mở một tiệm cắt tóc, nghe nói thợ ở đó tay nghề khá."]
+  ],
+  "baiTap": {
+   "tu": ["发展", "理发", "沙发", "发生"],
+   "cau": [
+    ["注意速度，我们又不赶时间，太快了容易___危险。", "zhù yì sù dù wǒ men yòu bù gǎn shí jiān tài kuài le róng yì _ wēi xiǎn", "发生", "Chú ý tốc độ, mình có vội đâu, nhanh quá dễ xảy ra nguy hiểm."],
+    ["商场年底有活动，正在打折，这个黑色的___比平时便宜了一千块。", "shāng chǎng nián dǐ yǒu huó dòng zhèng zài dǎ zhé zhè ge hēi sè de _ bǐ píng shí pián yi le yī qiān kuài", "沙发", "Cuối năm trung tâm thương mại có chương trình, đang giảm giá, chiếc sofa đen này rẻ hơn ngày thường một nghìn tệ."],
+    ["帮助别人可以积累人际关系，为自己的职业___打下基础。", "bāng zhù bié rén kě yǐ jī lěi rén jì guān xi wèi zì jǐ de zhí yè _ dǎ xià jī chǔ", "发展", "Giúp người khác giúp tích luỹ quan hệ, tạo nền móng cho sự phát triển nghề nghiệp."],
+    ["出了南门向左走大约五百米，就能看到一个黄色的二层小楼，___店就在一层。", "chū le nán mén xiàng zuǒ zǒu dà yuē wǔ bǎi mǐ jiù néng kàn dào yī ge huáng sè de èr céng xiǎo lóu _ diàn jiù zài yī céng", "理发", "Ra cổng nam rẽ trái đi khoảng năm trăm mét sẽ thấy toà nhà nhỏ hai tầng màu vàng, tiệm cắt tóc ở tầng một."]
+   ]
+  }
+ },
+ "vanDung": {
+  "tieuDe": "Hỏi nhau về thuê nhà, mua nhà; giới thiệu môn thể thao phổ biến ở nước bạn",
+  "viDu": [
+   ["", "你现在租房子住吗？或者租过房子吗？", "nǐ xiàn zài zū fáng zi zhù ma huò zhě zū guo fáng zi ma", "Bạn có đang thuê nhà không? Hoặc từng thuê nhà chưa?"],
+   ["", "在租房子的时候，房子的哪些条件会吸引你？", "zài zū fáng zi de shí hou fáng zi de nǎ xiē tiáo jiàn huì xī yǐn nǐ", "Khi thuê nhà, điều kiện nào của căn nhà thu hút bạn?"],
+   ["", "你可能会通过哪种方式去找合适的房子租？", "nǐ kě néng huì tōng guò nǎ zhǒng fāng shì qù zhǎo hé shì de fáng zi zū", "Bạn có thể tìm nhà thuê phù hợp bằng cách nào?"],
+   ["", "如果刚赚了一大笔钱，你会用来买房吗？为什么？", "rú guǒ gāng zhuàn le yī dà bǐ qián nǐ huì yòng lái mǎi fáng ma wèi shén me", "Nếu vừa kiếm được một khoản lớn, bạn có dùng để mua nhà không? Vì sao?"],
+   ["", "在你们国家，哪种运动最普遍？", "zài nǐ men guó jiā nǎ zhǒng yùn dòng zuì pǔ biàn", "Ở nước bạn, môn thể thao nào phổ biến nhất?"]
+  ],
+  "cauTruc": [
+   ["生命在于运动", "shēng mìng zài yú yùn dòng", "sự sống nằm ở vận động"],
+   ["动作不太标准", "dòng zuò bù tài biāo zhǔn", "động tác chưa chuẩn lắm"],
+   ["容易把手弄破", "róng yì bǎ shǒu nòng pò", "dễ làm đứt tay"],
+   ["稍微有点儿基础", "shāo wēi yǒu diǎnr _ jī chǔ", "có chút nền tảng"],
+   ["总的来说", "zǒng de lái shuō", "nhìn chung"],
+   ["与国籍无关", "yǔ guó jí wú guān", "không liên quan đến quốc tịch"],
+   ["对条件要求不高", "duì tiáo jiàn yāo qiú bù gāo", "không đòi hỏi điều kiện cao"],
+   ["禁止大声讲话", "jìn zhǐ dà shēng jiǎng huà", "cấm nói to"]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": ["舌尖上的中国——饺子", "Trung Hoa trên đầu lưỡi: sủi cảo"],
+  "noiDung": "Với phần lớn gia đình Trung Quốc, nhất là ở phương Bắc, gói và ăn sủi cảo là hoạt động quan trọng mừng Tết Nguyên đán. Sủi cảo thường phải gói xong trước giờ Tý đêm ba mươi (23 giờ đến 1 giờ sáng), đợi đến giờ Tý mới ăn, vì giờ Tý là lúc bắt đầu ngày mùng một tháng Giêng âm lịch, nên \"饺子\" (jiǎozi) mang ý nghĩa \"交子\" (giao thời khắc giờ Tý): \"子\" chỉ giờ Tý, \"交\" đồng âm với \"饺\", tượng trưng cho vui mừng, đoàn viên. Ngoài ra, sủi cảo có hình như nén bạc, gói sủi cảo hàm ý gói lấy may mắn, vì vậy gói và ăn sủi cảo là một cách người ta cầu nguyện ước mong dịp năm mới. Vỏ sủi cảo làm bằng bột mì, nhân có nhân thịt, nhân thịt rau, nhân chay…, có thể luộc hoặc hấp, vừa ngon vừa bổ. Trước khi sủi cảo Trung Quốc truyền sang phương Tây, người phương Tây đã biết món bánh nhân Ý; vì sủi cảo giống món đó nên họ thường dịch là \"dumpling\". Thật ra \"dumpling\" chỉ chung mọi món có vỏ bọc nhân, không riêng sủi cảo Trung Quốc. Vì vậy, cùng với việc phương Tây hiểu thêm văn hoá Trung Quốc, ngày càng nhiều người quen gọi món này là \"jiaozi\".",
+  "cau": [["饺子", "jiǎo zi"], ["春节", "Chūn jié"]]
+ }
+}

@@ -1,0 +1,355 @@
+{
+ "_ghiChu": "Chép tay từ HSK标准教程4（上）, bài 9 (trang sách 102–115 = trang PDF 114–127). Pinyin theo 拼音课文 của sách, thanh GỐC; 1%/100% ghi một mục pinyin. Bản dịch Việt, giải thích ngữ pháp, đáp án mẫu là bản nháp của Claude. Đáp án khởi động suy từ ảnh. Bài tập 通过—经过 câu 4: Claude chấm cả hai đều được. Bỏ: khởi động 2 (bảng tự chọn).",
+ "bai": 9,
+ "quyen": "上",
+ "ten": ["阳光总在风雨后", "yáng guāng zǒng zài fēng yǔ hòu", "Sau mưa gió trời lại sáng"],
+ "trangPdf": [114, 127],
+ "khoiDong": {
+  "tieuDe": "Ghép từ với ảnh",
+  "trang": 114,
+  "anh": ["A", "B", "C", "D", "E", "F"],
+  "khung": {
+   "A": [0.229, 0.209, 0.443, 0.312],
+   "B": [0.502, 0.209, 0.652, 0.312],
+   "C": [0.711, 0.209, 0.926, 0.312],
+   "D": [0.229, 0.339, 0.443, 0.441],
+   "E": [0.502, 0.339, 0.652, 0.441],
+   "F": [0.711, 0.339, 0.926, 0.441]
+  },
+  "tu": [
+   ["轻松", "qīng sōng", "B"],
+   ["网球", "wǎng qiú", "D"],
+   ["作家", "zuò jiā", "F"],
+   ["勇敢", "yǒng gǎn", "C"],
+   ["饼干", "bǐng gān", "A"],
+   ["爱迪生", "Ài dí shēng", "E"]
+  ]
+ },
+ "hoiThoai": [
+  {
+   "am": "09-1",
+   "boiCanh": ["王静和孙月聊孙月减肥的事情", "Wáng Jìng hé Sūn Yuè liáo Sūn Yuè jiǎn féi de shì qing", "Vương Tĩnh và Tôn Nguyệt nói chuyện về việc giảm cân của Tôn Nguyệt"],
+   "cau": [
+    ["王静", "怎么又买了这么多饼干和巧克力？难道你不减肥了？", "zěn me yòu mǎi le zhè me duō bǐng gān hé qiǎo kè lì nán dào nǐ bù jiǎn féi le", "Sao lại mua nhiều bánh quy với sô-cô-la thế? Lẽ nào cậu không giảm cân nữa à?"],
+    ["孙月", "减了一个月都没瘦下来，我实在没有信心了。", "jiǎn le yī ge yuè dōu méi shòu xia lai wǒ shí zài méi yǒu xìn xīn le", "Giảm cả tháng mà chẳng gầy đi, mình thật sự hết tự tin rồi."],
+    ["王静", "如果你想减肥，就得少吃东西，而且要多运动。", "rú guǒ nǐ xiǎng jiǎn féi jiù děi shǎo chī dōng xi ér qiě yào duō yùn dòng", "Nếu muốn giảm cân thì phải ăn ít, lại phải vận động nhiều."],
+    ["孙月", "我就是这么做的，但这一个月下来，我只轻了一公斤。", "wǒ jiù shì zhè me zuò de dàn zhè yī ge yuè xia lai wǒ zhǐ qīng le yī gōng jīn", "Mình làm đúng như vậy, nhưng cả tháng chỉ nhẹ đi một ký."],
+    ["王静", "一个月太短了。要想减肥成功，只能坚持，才会慢慢有效果。", "yī ge yuè tài duǎn le yào xiǎng jiǎn féi chéng gōng zhǐ néng jiān chí cái huì màn màn yǒu xiào guǒ", "Một tháng ngắn quá. Muốn giảm cân thành công chỉ có cách kiên trì, rồi mới dần có hiệu quả."],
+    ["孙月", "我本来已经打算放弃了，但是你刚才的话让我改变了主意。这些饼干和巧克力送给你了。", "wǒ běn lái yǐ jīng dǎ suàn fàng qì le dàn shì nǐ gāng cái de huà ràng wǒ gǎi biàn le zhǔ yi zhè xiē bǐng gān hé qiǎo kè lì sòng gěi nǐ le", "Mình vốn đã định bỏ cuộc, nhưng câu cậu vừa nói làm mình đổi ý. Chỗ bánh quy với sô-cô-la này tặng cậu đấy."]
+   ],
+   "tuMoi": [
+    ["饼干", "bǐng gān", "danh từ", "bánh quy"],
+    ["难道", "nán dào", "phó từ", "lẽ nào, chẳng lẽ"],
+    ["得", "děi", "động từ năng nguyện", "phải"],
+    ["坚持", "jiān chí", "động từ", "kiên trì"],
+    ["放弃", "fàng qì", "động từ", "từ bỏ"],
+    ["主意", "zhǔ yi", "danh từ", "chủ ý, ý định"]
+   ]
+  },
+  {
+   "am": "09-2",
+   "boiCanh": ["李进和张远聊张远的成功经历", "Lǐ Jìn hé Zhāng Yuǎn liáo Zhāng Yuǎn de chéng gōng jīng lì", "Lý Tiến và Trương Viễn nói chuyện về con đường thành công của Trương Viễn"],
+   "cau": [
+    ["李进", "你网球打得真好，还得过那么多国际大奖！每次看你比赛，感觉你轻轻松松就赢了。", "nǐ wǎng qiú dǎ de zhēn hǎo hái dé guo nà me duō guó jì dà jiǎng měi cì kàn nǐ bǐ sài gǎn jué nǐ qīng qīng sōng sōng jiù yíng le", "Cậu chơi tennis giỏi thật, còn giành được bao nhiêu giải quốc tế lớn! Lần nào xem cậu thi đấu cũng thấy cậu thắng nhẹ nhàng."],
+    ["张远", "哪里啊！那是你没看到我辛苦练习的一面，没有人随随便便就能成功的。", "nǎ li a nà shì nǐ méi kàn dào wǒ xīn kǔ liàn xí de yī miàn méi yǒu rén suí suí biàn biàn jiù néng chéng gōng de", "Đâu có! Đó là vì cậu chưa thấy lúc mình tập luyện vất vả, chẳng ai dễ dàng mà thành công cả."],
+    ["李进", "我从小也对网球感兴趣，但是到现在还是打得不怎么样。", "wǒ cóng xiǎo yě duì wǎng qiú gǎn xìng qù dàn shì dào xiàn zài hái shì dǎ de bù zěn me yàng", "Từ nhỏ mình cũng thích tennis, nhưng đến giờ vẫn chơi chẳng ra sao."],
+    ["张远", "你知道吗？不管春夏秋冬，我练球从来没有休息过一天。", "nǐ zhī dào ma bù guǎn chūn xià qiū dōng wǒ liàn qiú cóng lái méi yǒu xiū xi guo yī tiān", "Cậu biết không? Dù xuân hạ thu đông, mình tập bóng chưa từng nghỉ một ngày nào."],
+    ["李进", "真是不容易啊！看来我只看到了你成功时获得的鲜花，却没注意到你成功前流下的汗水。", "zhēn shì bù róng yì a kàn lái wǒ zhǐ kàn dào le nǐ chéng gōng shí huò dé de xiān huā què méi zhù yì dào nǐ chéng gōng qián liú xia de hàn shuǐ", "Thật không dễ dàng! Xem ra mình chỉ thấy hoa tươi cậu nhận khi thành công, mà không để ý mồ hôi cậu đổ ra trước khi thành công."],
+    ["张远", "任何成功都要通过努力才能得到。只要你坚持练习，我相信你也会越打越好的。", "rèn hé chéng gōng dōu yào tōng guò nǔ lì cái néng dé dào zhǐ yào nǐ jiān chí liàn xí wǒ xiāng xìn nǐ yě huì yuè dǎ yuè hǎo de", "Thành công nào cũng phải thông qua cố gắng mới có được. Chỉ cần cậu kiên trì tập, mình tin cậu cũng sẽ chơi ngày càng giỏi."]
+   ],
+   "tuMoi": [
+    ["网球", "wǎng qiú", "danh từ", "quần vợt, tennis"],
+    ["国际", "guó jì", "danh từ", "quốc tế"],
+    ["轻松", "qīng sōng", "tính từ", "nhẹ nhàng, thoải mái"],
+    ["赢", "yíng", "động từ", "thắng"],
+    ["随便", "suí biàn", "tính từ", "tuỳ tiện, dễ dàng"],
+    ["汗", "hàn", "danh từ", "mồ hôi"],
+    ["通过", "tōng guò", "giới từ", "thông qua, bằng cách"]
+   ]
+  },
+  {
+   "am": "09-3",
+   "boiCanh": ["小林和小李谈王红的成功经历", "xiǎo Lín hé xiǎo Lǐ tán Wáng Hóng de chéng gōng jīng lì", "Tiểu Lâm và Tiểu Lý nói về con đường thành công của Vương Hồng"],
+   "cau": [
+    ["小林", "你还记得王红吗？我在报纸上看到一篇关于她的新闻，她现在已经是一个有名的作家了。", "nǐ hái jì de Wáng Hóng ma wǒ zài bào zhǐ shang kàn dào yī piān guān yú tā de xīn wén tā xiàn zài yǐ jīng shì yī ge yǒu míng de zuò jiā le", "Cậu còn nhớ Vương Hồng không? Mình đọc được một bài báo về cô ấy, giờ cô ấy đã là nhà văn nổi tiếng rồi."],
+    ["小李", "听说她毕业后放弃了律师的工作，开始专门写小说，没想到她竟然成功了。", "tīng shuō tā bì yè hòu fàng qì le lǜ shī de gōng zuò kāi shǐ zhuān mén xiě xiǎo shuō méi xiǎng dào tā jìng rán chéng gōng le", "Nghe nói tốt nghiệp xong cô ấy bỏ nghề luật sư, chuyên tâm viết tiểu thuyết, không ngờ lại thành công thật."],
+    ["小林", "当时她的父母和亲戚都不支持她，可是她坚持自己的选择，现在终于向所有人证明了她的选择是正确的。", "dāng shí tā de fù mǔ hé qīn qi dōu bù zhī chí tā kě shì tā jiān chí zì jǐ de xuǎn zé xiàn zài zhōng yú xiàng suǒ yǒu rén zhèng míng le tā de xuǎn zé shì zhèng què de", "Lúc đó bố mẹ và họ hàng đều không ủng hộ, nhưng cô ấy kiên trì với lựa chọn của mình, giờ cuối cùng đã chứng minh với mọi người lựa chọn đó là đúng."],
+    ["小李", "看来为了自己的理想，放弃一些东西也是值得的。", "kàn lái wèi le zì jǐ de lǐ xiǎng fàng qì yī xiē dōng xi yě shì zhí de de", "Xem ra vì lý tưởng của mình, từ bỏ một số thứ cũng đáng."],
+    ["小林", "一个人只有两只手，不可能得到所有想要的东西，所以有时候放弃是一种聪明的选择。", "yī ge rén zhǐ yǒu liǎng zhī shǒu bù kě néng dé dào suǒ yǒu xiǎng yào de dōng xi suǒ yǐ yǒu shí hou fàng qì shì yī zhǒng cōng míng de xuǎn zé", "Mỗi người chỉ có hai bàn tay, không thể có mọi thứ mình muốn, nên đôi khi từ bỏ là một lựa chọn khôn ngoan."],
+    ["小李", "是啊，只有学会放弃，才能把自己的能力用到最该做的事情上，最后获得成功。", "shì a zhǐ yǒu xué huì fàng qì cái néng bǎ zì jǐ de néng lì yòng dào zuì gāi zuò de shì qing shang zuì hòu huò dé chéng gōng", "Đúng vậy, chỉ khi biết từ bỏ mới dồn được năng lực vào việc đáng làm nhất, cuối cùng đạt được thành công."]
+   ],
+   "tuMoi": [
+    ["篇", "piān", "lượng từ", "bài (lượng từ cho bài viết, bài báo)"],
+    ["作家", "zuò jiā", "danh từ", "nhà văn"],
+    ["当时", "dāng shí", "danh từ", "lúc đó, khi ấy"],
+    ["可是", "kě shì", "liên từ", "nhưng"],
+    ["正确", "zhèng què", "tính từ", "đúng, chính xác"],
+    ["理想", "lǐ xiǎng", "danh từ", "lý tưởng"]
+   ],
+   "tenRieng": [
+    ["王红", "Wáng Hóng", "Vương Hồng (tên người)"]
+   ]
+  },
+  {
+   "am": "09-4",
+   "doanVan": true,
+   "dauDoan": [0],
+   "cau": [
+    ["", "如果你想做什么事情，那就勇敢地去做，不要担心结果，不要考虑会不会失败。", "rú guǒ nǐ xiǎng zuò shén me shì qing nà jiù yǒng gǎn de qù zuò bù yào dān xīn jié guǒ bù yào kǎo lǜ huì bu huì shī bài", "Nếu bạn muốn làm việc gì thì hãy dũng cảm làm, đừng lo kết quả, đừng nghĩ xem có thất bại không."],
+    ["", "要是太看重结果，失败就会给人们带来很多烦恼。", "yào shi tài kàn zhòng jié guǒ shī bài jiù huì gěi rén men dài lái hěn duō fán nǎo", "Nếu quá coi trọng kết quả, thất bại sẽ mang lại nhiều phiền muộn."],
+    ["", "我们应该把注意力放在做事情的过程上，这样你会在做的过程中发现解决问题的快乐，这是其他任何东西都给不了的。", "wǒ men yīng gāi bǎ zhù yì lì fàng zài zuò shì qing de guò chéng shang zhè yàng nǐ huì zài zuò de guò chéng zhōng fā xiàn jiě jué wèn tí de kuài lè zhè shì qí tā rèn hé dōng xi dōu gěi bu liǎo de", "Ta nên tập trung vào quá trình làm việc, như vậy bạn sẽ thấy niềm vui giải quyết vấn đề trong quá trình đó, điều mà không gì khác mang lại được."],
+    ["", "即使最后失败了也没有关系，因为至少你已经努力过，而且我们还可以从失败中总结出有用的经验，有了这些积累，成功自然离我们越来越近。", "jí shǐ zuì hòu shī bài le yě méi yǒu guān xi yīn wèi zhì shǎo nǐ yǐ jīng nǔ lì guo ér qiě wǒ men hái kě yǐ cóng shī bài zhōng zǒng jié chū yǒu yòng de jīng yàn yǒu le zhè xiē jī lěi chéng gōng zì rán lí wǒ men yuè lái yuè jìn", "Cho dù cuối cùng thất bại cũng không sao, vì ít nhất bạn đã cố gắng, hơn nữa ta còn rút ra được kinh nghiệm hữu ích từ thất bại; có những tích luỹ đó, thành công tự nhiên ngày càng gần."]
+   ],
+   "tuMoi": [
+    ["勇敢", "yǒng gǎn", "tính từ", "dũng cảm"],
+    ["结果", "jié guǒ", "danh từ", "kết quả"],
+    ["失败", "shī bài", "động từ", "thất bại"],
+    ["过程", "guò chéng", "danh từ", "quá trình"],
+    ["至少", "zhì shǎo", "phó từ", "ít nhất"],
+    ["总结", "zǒng jié", "động từ", "tổng kết, rút ra"]
+   ]
+  },
+  {
+   "am": "09-5",
+   "doanVan": true,
+   "dauDoan": [0],
+   "cau": [
+    ["", "每一个人都希望成功，可是很多时候，在成功之前会遇到很多困难。", "měi yī ge rén dōu xī wàng chéng gōng kě shì hěn duō shí hou zài chéng gōng zhī qián huì yù dào hěn duō kùn nan", "Ai cũng mong thành công, nhưng nhiều khi trước lúc thành công sẽ gặp rất nhiều khó khăn."],
+    ["", "有些人遇到困难就放弃，而有些人遇到困难却想办法解决它。", "yǒu xiē rén yù dào kùn nan jiù fàng qì ér yǒu xiē rén yù dào kùn nan què xiǎng bàn fǎ jiě jué tā", "Có người gặp khó khăn là bỏ cuộc, còn có người gặp khó khăn lại tìm cách giải quyết."],
+    ["", "对困难的态度不同，结果也是不一样的。", "duì kùn nan de tài dù bù tóng jié guǒ yě shì bù yī yàng de", "Thái độ với khó khăn khác nhau thì kết quả cũng khác nhau."],
+    ["", "爱迪生就是在找了上千种材料后才找到了能点亮电灯的材料。", "Ài dí shēng jiù shì zài zhǎo le shàng qiān zhǒng cái liào hòu cái zhǎo dào le néng diǎn liàng diàn dēng de cái liào", "Edison chính là sau khi thử hàng nghìn loại vật liệu mới tìm được vật liệu làm sáng bóng đèn."],
+    ["", "取得成功的人往往都经历过许多失败，他们和普通人的区别就是他们都坚持了下来。", "qǔ dé chéng gōng de rén wǎng wǎng dōu jīng lì guo xǔ duō shī bài tā men hé pǔ tōng rén de qū bié jiù shì tā men dōu jiān chí le xia lai", "Người thành công thường đã trải qua nhiều thất bại, điểm khác của họ so với người bình thường là họ đều kiên trì đến cùng."],
+    ["", "所以就算只有1%的希望，我们也要做出100%的努力。", "suǒ yǐ jiù suàn zhǐ yǒu bǎifēnzhīyī de xī wàng wǒ men yě yào zuò chū bǎifēnzhībǎi de nǔ lì", "Vì vậy cho dù chỉ có 1% hy vọng, chúng ta cũng phải bỏ ra 100% nỗ lực."],
+    ["", "困难只是暂时的，“阳光总在风雨后”，只有我们勇敢地面对困难，才能有希望取得成功。", "kùn nan zhǐ shì zàn shí de yáng guāng zǒng zài fēng yǔ hòu zhǐ yǒu wǒ men yǒng gǎn de miàn duì kùn nan cái néng yǒu xī wàng qǔ dé chéng gōng", "Khó khăn chỉ là tạm thời, \"sau mưa gió trời lại sáng\", chỉ khi dũng cảm đối mặt với khó khăn, ta mới có hy vọng thành công."]
+   ],
+   "tuMoi": [
+    ["取", "qǔ", "động từ", "lấy, giành được"],
+    ["经历", "jīng lì", "động từ", "trải qua"],
+    ["许多", "xǔ duō", "số từ", "nhiều"],
+    ["区别", "qū bié", "danh từ", "sự khác biệt"],
+    ["暂时", "zàn shí", "danh từ", "tạm thời"],
+    ["面对", "miàn duì", "động từ", "đối mặt", "boSung"]
+   ],
+   "tenRieng": [
+    ["爱迪生", "Ài dí shēng", "Edison (nhà phát minh người Mỹ)"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["难道", "Lẽ nào, chẳng lẽ"],
+   "mau": "难道……(吗)？",
+   "giaiThich": "Phó từ 难道 tăng ngữ khí cho câu hỏi tu từ (hỏi mà không cần trả lời). Câu khẳng định với 难道 mang nghĩa phủ định, câu phủ định với 难道 mang nghĩa khẳng định. Ví dụ \"难道汉语真的这么难吗？\" nhấn mạnh rằng tiếng Trung không khó.",
+   "viDu": [
+    ["怎么又买了这么多饼干和巧克力？难道你不减肥了？", "zěn me yòu mǎi le zhè me duō bǐng gān hé qiǎo kè lì nán dào nǐ bù jiǎn féi le", "Sao lại mua nhiều bánh quy với sô-cô-la thế? Lẽ nào bạn không giảm cân nữa?"],
+    ["A：喂，都十点了，你怎么还不来？B：难道你没看短信？我今天有事去不了了。", "wèi dōu shí diǎn le nǐ zěn me hái bù lái nán dào nǐ méi kàn duǎn xìn wǒ jīn tiān yǒu shì qù bu liǎo le", "A: Alô, mười giờ rồi, sao bạn vẫn chưa đến? B: Chẳng lẽ bạn chưa đọc tin nhắn? Hôm nay tôi có việc không đến được."],
+    ["A：你不是两点就出发了吗？难道路上花了两个多小时？B：我那辆车出了点儿问题，刚才把车送去修了。", "nǐ bù shì liǎng diǎn jiù chū fā le ma nán dào lù shang huā le liǎng ge duō xiǎo shí wǒ nà liàng chē chū le diǎnr _ wèn tí gāng cái bǎ chē sòng qu xiū le", "A: Chẳng phải bạn xuất phát từ hai giờ sao? Lẽ nào đi đường mất hơn hai tiếng? B: Xe tôi có chút trục trặc, vừa đem đi sửa."]
+   ],
+   "luyen": [
+    ["你别再喝这么多酒了！___？", "nǐ bié zài hē zhè me duō jiǔ le _", "难道", "你别再喝这么多酒了！难道你不知道喝酒对身体不好吗？", "nǐ bié zài hē zhè me duō jiǔ le nán dào nǐ bù zhī dào hē jiǔ duì shēn tǐ bù hǎo ma", "Đừng uống nhiều rượu thế nữa! Chẳng lẽ bạn không biết uống rượu hại sức khoẻ à?"],
+    ["A：你又咳嗽了？___？B：感冒早好了，我咳嗽是因为空气太干。", "nǐ yòu ké sou le _ gǎn mào zǎo hǎo le wǒ ké sou shì yīn wèi kōng qì tài gān", "难道", "难道感冒还没好吗？", "nán dào gǎn mào hái méi hǎo ma", "Lẽ nào cảm vẫn chưa khỏi?"],
+    ["A：喂，都十点了，你怎么还不来教室？B：___？", "wèi dōu shí diǎn le nǐ zěn me hái bù lái jiào shì _", "难道", "难道老师没告诉你今天不上课吗？", "nán dào lǎo shī méi gào su nǐ jīn tiān bù shàng kè ma", "Chẳng lẽ thầy chưa báo bạn hôm nay không học à?"]
+   ]
+  },
+  {
+   "ten": ["通过", "Thông qua; đi qua; đạt (kỳ thi…)"],
+   "mau": "通过 + người / phương tiện + động từ; 通过 + nơi chốn; 通过 + 考试/面试",
+   "giaiThich": "通过 làm giới từ: dùng người hoặc sự vật làm phương tiện để đạt mục đích (thông qua, nhờ). Làm động từ: (1) đi xuyên qua một nơi, từ đầu này sang đầu kia; (2) đạt một tiêu chuẩn, đáp ứng một yêu cầu (thi đỗ, qua vòng phỏng vấn).",
+   "viDu": [
+    ["任何成功都要通过努力才能得到。", "rèn hé chéng gōng dōu yào tōng guò nǔ lì cái néng dé dào", "Thành công nào cũng phải thông qua cố gắng mới có được."],
+    ["这个节目我一直在看，它介绍了很多生活中的小知识。很多以前我没有注意到的问题，现在通过它了解了不少。", "zhè ge jié mù wǒ yī zhí zài kàn tā jiè shào le hěn duō shēng huó zhōng de xiǎo zhī shi hěn duō yǐ qián wǒ méi yǒu zhù yì dào de wèn tí xiàn zài tōng guò tā liǎo jiě le bù shǎo", "Tôi xem chương trình này suốt, nó giới thiệu nhiều mẹo nhỏ trong cuộc sống. Nhiều điều trước đây tôi không để ý, giờ nhờ nó mà hiểu được khá nhiều."],
+    ["这条街只能步行通过。", "zhè tiáo jiē zhǐ néng bù xíng tōng guò", "Con phố này chỉ được đi bộ qua."],
+    ["我通过那家公司的面试了。经理对我印象不错，他要我明天就正式去上班。", "wǒ tōng guò nà jiā gōng sī de miàn shì le jīng lǐ duì wǒ yìn xiàng bù cuò tā yào wǒ míng tiān jiù zhèng shì qù shàng bān", "Tôi đã qua vòng phỏng vấn của công ty đó. Giám đốc có ấn tượng tốt về tôi, bảo mai tôi chính thức đi làm."]
+   ],
+   "luyen": [
+    ["《人与自然》这个节目一直很受欢迎，___。", "rén yǔ zì rán zhè ge jié mù yī zhí hěn shòu huān yíng _", "通过", "《人与自然》这个节目一直很受欢迎，通过它我们了解了很多动物的知识。", "rén yǔ zì rán zhè ge jié mù yī zhí hěn shòu huān yíng tōng guò tā wǒ men liǎo jiě le hěn duō dòng wù de zhī shi", "Chương trình \"Con người và thiên nhiên\" luôn được yêu thích, nhờ nó chúng ta biết thêm nhiều về động vật."],
+    ["A：这次HSK考试你考得怎么样？B：___。", "zhè cì kǎo shì nǐ kǎo de zěn me yàng _", "通过", "考得不错，已经通过了。", "kǎo de bù cuò yǐ jīng tōng guò le", "Thi khá tốt, đã đỗ rồi."],
+    ["A：您为什么会写这本书呢？B：___。", "nín wèi shén me huì xiě zhè běn shū ne _", "通过", "我希望通过这本书让更多的人了解中国文化。", "wǒ xī wàng tōng guò zhè běn shū ràng gèng duō de rén liǎo jiě Zhōng guó wén huà", "Tôi mong thông qua cuốn sách này để nhiều người hiểu văn hoá Trung Quốc hơn."]
+   ]
+  },
+  {
+   "ten": ["可是", "Nhưng"],
+   "mau": "(虽然) A，可是 B",
+   "giaiThich": "Liên từ 可是 đứng ở vế sau của câu ghép, biểu thị chuyển ý (nhưng); vế trước thường có 虽然 đi kèm.",
+   "viDu": [
+    ["A：你怎么又想换工作了，这儿的收入不是挺高的吗？B：虽然收入高，可是经常要加班，很少有时间和家人在一起。", "nǐ zěn me yòu xiǎng huàn gōng zuò le zhèr _ de shōu rù bù shì tǐng gāo de ma suī rán shōu rù gāo kě shì jīng cháng yào jiā bān hěn shǎo yǒu shí jiān hé jiā rén zài yī qǐ", "A: Sao bạn lại muốn đổi việc, thu nhập ở đây chẳng phải khá cao sao? B: Tuy thu nhập cao, nhưng hay phải tăng ca, ít có thời gian ở bên gia đình."],
+    ["小时候，大家都说我像我妈，尤其是性格。可是长大后，他们说我更像爸爸。", "xiǎo shí hou dà jiā dōu shuō wǒ xiàng wǒ mā yóu qí shì xìng gé kě shì zhǎng dà hòu tā men shuō wǒ gèng xiàng bà ba", "Hồi nhỏ ai cũng nói tôi giống mẹ, nhất là tính cách. Nhưng lớn lên, họ lại nói tôi giống bố hơn."],
+    ["当时她的父母和亲戚都不支持她，可是她坚持自己的选择，现在终于向所有人证明了她的选择是正确的。", "dāng shí tā de fù mǔ hé qīn qi dōu bù zhī chí tā kě shì tā jiān chí zì jǐ de xuǎn zé xiàn zài zhōng yú xiàng suǒ yǒu rén zhèng míng le tā de xuǎn zé shì zhèng què de", "Lúc đó bố mẹ và họ hàng đều không ủng hộ, nhưng cô ấy kiên trì với lựa chọn của mình, giờ đã chứng minh với mọi người lựa chọn đó là đúng."]
+   ],
+   "luyen": [
+    ["他虽然写得比较慢，___。", "tā suī rán xiě de bǐ jiào màn _", "可是", "他虽然写得比较慢，可是写得很认真。", "tā suī rán xiě de bǐ jiào màn kě shì xiě de hěn rèn zhēn", "Anh ấy tuy viết khá chậm, nhưng viết rất cẩn thận."],
+    ["A：你为什么不喜欢小王？他不是挺诚实的吗？B：___。", "nǐ wèi shén me bù xǐ huan xiǎo Wáng tā bù shì tǐng chéng shí de ma _", "可是", "他虽然很诚实，可是脾气太大了。", "tā suī rán hěn chéng shí kě shì pí qi tài dà le", "Cậu ấy tuy rất thật thà, nhưng nóng tính quá."],
+    ["A：我约了几个同学星期六上午去打网球，你也去吧。B：___。", "wǒ yuē le jǐ ge tóng xué xīng qī liù shàng wǔ qù dǎ wǎng qiú nǐ yě qù ba _", "可是", "我很想去，可是星期六上午我要加班。", "wǒ hěn xiǎng qù kě shì xīng qī liù shàng wǔ wǒ yào jiā bān", "Tôi rất muốn đi, nhưng sáng thứ Bảy tôi phải tăng ca."]
+   ]
+  },
+  {
+   "ten": ["结果", "Kết quả; kết cục là"],
+   "mau": "(danh từ) ……的结果; (liên từ) A，结果 B",
+   "giaiThich": "结果 làm danh từ: trạng thái cuối cùng mà sự việc phát triển tới (kết quả). Làm liên từ: chỉ quan hệ nhân quả, đứng ở vế sau, cho biết tình huống ở vế trước cuối cùng dẫn đến điều gì (kết cục là, rốt cuộc).",
+   "viDu": [
+    ["小张，你这份计划书写得不错，就按照这个计划去做市场调查吧。下个月把调查结果交上来。", "xiǎo Zhāng nǐ zhè fèn jì huà shū xiě de bù cuò jiù àn zhào zhè ge jì huà qù zuò shì chǎng diào chá ba xià ge yuè bǎ diào chá jié guǒ jiāo shang lai", "Tiểu Trương, bản kế hoạch này viết tốt đấy, cứ theo kế hoạch đi khảo sát thị trường. Tháng sau nộp kết quả khảo sát."],
+    ["如果你想做什么事情，那就勇敢地去做，不要担心结果，不要考虑会不会失败。", "rú guǒ nǐ xiǎng zuò shén me shì qing nà jiù yǒng gǎn de qù zuò bù yào dān xīn jié guǒ bù yào kǎo lǜ huì bu huì shī bài", "Nếu bạn muốn làm gì thì hãy dũng cảm làm, đừng lo kết quả, đừng nghĩ xem có thất bại không."],
+    ["我妻子想减肥，所以她每天早上都去骑马。结果马竟然在一个月之内瘦了二十斤。", "wǒ qī zi xiǎng jiǎn féi suǒ yǐ tā měi tiān zǎo shang dōu qù qí mǎ jié guǒ mǎ jìng rán zài yī ge yuè zhī nèi shòu le èr shí jīn", "Vợ tôi muốn giảm cân nên sáng nào cũng đi cưỡi ngựa. Kết quả là con ngựa lại sụt hai mươi cân trong một tháng."],
+    ["有些人爱说“差不多”。例如，每天的工作都是完成得差不多，结果，积累下来，就变成差很多了。", "yǒu xiē rén ài shuō chà bu duō lì rú měi tiān de gōng zuò dōu shì wán chéng de chà bu duō jié guǒ jī lěi xia lai jiù biàn chéng chà hěn duō le", "Có người hay nói \"tàm tạm\". Ví dụ việc mỗi ngày đều làm tàm tạm, kết cục tích luỹ lại thành thiếu sót rất nhiều."]
+   ],
+   "luyen": [
+    ["没有人能随随便便成功，成功都是___。", "méi yǒu rén néng suí suí biàn biàn chéng gōng chéng gōng dōu shì _", "结果", "没有人能随随便便成功，成功都是努力的结果。", "méi yǒu rén néng suí suí biàn biàn chéng gōng chéng gōng dōu shì nǔ lì de jié guǒ", "Không ai thành công dễ dàng, thành công đều là kết quả của sự cố gắng."],
+    ["昨天晚上我一直工作到很晚才睡，___。", "zuó tiān wǎn shang wǒ yī zhí gōng zuò dào hěn wǎn cái shuì _", "结果", "昨天晚上我一直工作到很晚才睡，结果今天早上起晚了。", "zuó tiān wǎn shang wǒ yī zhí gōng zuò dào hěn wǎn cái shuì jié guǒ jīn tiān zǎo shang qǐ wǎn le", "Tối qua tôi làm đến rất khuya mới ngủ, kết quả sáng nay dậy muộn."],
+    ["A：昨天的面试___？B：明天或者后天吧，他们会打电话通知。", "zuó tiān de miàn shì _ míng tiān huò zhě hòu tiān ba tā men huì dǎ diàn huà tōng zhī", "结果", "昨天的面试什么时候出结果？", "zuó tiān de miàn shì shén me shí hou chū jié guǒ", "Buổi phỏng vấn hôm qua khi nào có kết quả?"]
+   ]
+  },
+  {
+   "ten": ["上", "Lên tới, đến (một số lượng)"],
+   "mau": "上 + 百 / 千 / 万 …",
+   "giaiThich": "Động từ 上 ở đây nghĩa là \"đạt tới, đủ (một số lượng hoặc mức độ nhất định)\", phía sau thường là tân ngữ chỉ số lượng: 上百 (cả trăm), 上千 (hàng nghìn), 上万 (hàng vạn).",
+   "viDu": [
+    ["这个城市的地铁已经有上百年的历史了。", "zhè ge chéng shì de dì tiě yǐ jīng yǒu shàng bǎi nián de lì shǐ le", "Tàu điện ngầm của thành phố này đã có lịch sử cả trăm năm."],
+    ["每年有成千上万的高中毕业生参加艺术考试。", "měi nián yǒu chéng qiān shàng wàn de gāo zhōng bì yè shēng cān jiā yì shù kǎo shì", "Mỗi năm có hàng nghìn hàng vạn học sinh tốt nghiệp cấp ba thi vào ngành nghệ thuật."],
+    ["爱迪生就是在找了上千种材料后才找到了能点亮电灯的材料。", "Ài dí shēng jiù shì zài zhǎo le shàng qiān zhǒng cái liào hòu cái zhǎo dào le néng diǎn liàng diàn dēng de cái liào", "Edison chính là sau khi thử hàng nghìn loại vật liệu mới tìm được vật liệu làm sáng bóng đèn."]
+   ],
+   "luyen": [
+    ["这件事发生在1914年，___。", "zhè jiàn shì fā shēng zài yījiǔyīsì nián _", "上", "这件事发生在1914年，到现在已经有上百年了。", "zhè jiàn shì fā shēng zài yījiǔyīsì nián dào xiàn zài yǐ jīng yǒu shàng bǎi nián le", "Chuyện này xảy ra năm 1914, đến nay đã hơn trăm năm."],
+    ["这张本来值两三毛钱的旧报纸可以卖出两三百元的高价，___。", "zhè zhāng běn lái zhí liǎng sān máo qián de jiù bào zhǐ kě yǐ mài chū liǎng sān bǎi yuán de gāo jià _", "上", "这张本来值两三毛钱的旧报纸可以卖出两三百元的高价，比原来贵了上千倍。", "zhè zhāng běn lái zhí liǎng sān máo qián de jiù bào zhǐ kě yǐ mài chū liǎng sān bǎi yuán de gāo jià bǐ yuán lái guì le shàng qiān bèi", "Tờ báo cũ vốn chỉ đáng vài hào này bán được giá hai ba trăm tệ, đắt hơn ban đầu cả nghìn lần."],
+    ["这个电影很有名，___。", "zhè ge diàn yǐng hěn yǒu míng _", "上", "这个电影很有名，已经有上亿人看过了。", "zhè ge diàn yǐng hěn yǒu míng yǐ jīng yǒu shàng yì rén kàn guo le", "Bộ phim này rất nổi tiếng, đã có cả trăm triệu người xem."]
+   ]
+  }
+ ],
+ "soSanh": [
+  {
+   "tu": ["通过", "经过"],
+   "sauNguPhap": 2,
+   "giong": "Đều có thể chỉ việc lấy người hoặc sự vật làm phương tiện để đạt mục đích.",
+   "viDuGiong": [
+    ["通过/经过大家的努力，公司的生意越做越大。", "tōng guò jīng guò dà jiā de nǔ lì gōng sī de shēng yi yuè zuò yuè dà", "Nhờ sự cố gắng của mọi người, việc kinh doanh của công ty ngày càng lớn."]
+   ],
+   "khac": [
+    {
+     "y": "Với nghĩa trên: 通过 là giới từ, 经过 là động từ. Về nghĩa, 通过 nhấn mạnh phương pháp, phương tiện; 经过 nhấn mạnh quá trình.",
+     "viDu": [
+      ["希望通过这次活动引起大家的兴趣，让大家更了解我们公司。", "xī wàng tōng guò zhè cì huó dòng yǐn qǐ dà jiā de xìng qù ràng dà jiā gèng liǎo jiě wǒ men gōng sī", "Mong thông qua hoạt động này gây hứng thú cho mọi người, để mọi người hiểu thêm về công ty."],
+      ["经过一次次失败之后，他终于成功了。", "jīng guò yī cì cì shī bài zhī hòu tā zhōng yú chéng gōng le", "Trải qua hết lần thất bại này đến lần khác, cuối cùng anh ấy đã thành công."]
+     ]
+    },
+    {
+     "y": "Khi làm động từ: 通过 là đi xuyên qua một nơi, từ đầu này sang đầu kia; 经过 là đi ngang qua một nơi, không có nghĩa xuyên qua.",
+     "viDu": [
+      ["这里正在修路，汽车无法通过。", "zhè li zhèng zài xiū lù qì chē wú fǎ tōng guò", "Ở đây đang sửa đường, ô tô không đi qua được."],
+      ["我正好经过这儿，顺便过来看看你。", "wǒ zhèng hǎo jīng guò zhèr _ shùn biàn guò lai kàn kan nǐ", "Tôi vừa hay đi ngang qua đây, tiện ghé thăm bạn."]
+     ]
+    },
+    {
+     "y": "经过 còn làm danh từ: quá trình diễn biến của sự việc; 通过 không dùng như vậy.",
+     "viDu": [
+      ["小王把事情的经过告诉我了，原来这件事真的跟你没关系。", "xiǎo Wáng bǎ shì qing de jīng guò gào su wǒ le yuán lái zhè jiàn shì zhēn de gēn nǐ méi guān xi", "Tiểu Vương kể cho tôi đầu đuôi sự việc rồi, hoá ra chuyện này thật sự không liên quan đến bạn."]
+     ]
+    }
+   ],
+   "baiTap": [
+    ["___调查我们发现，客人住宾馆最关心的是干净不干净。", "_ diào chá wǒ men fā xiàn kè rén zhù bīn guǎn zuì guān xīn de shì gān jìng bu gān jìng", [true, true]],
+    ["这是保修卡，遇到什么问题，您可以___上面的电话联系我们。", "zhè shì bǎo xiū kǎ yù dào shén me wèn tí nín kě yǐ _ shàng miàn de diàn huà lián xì wǒ men", [true, false]],
+    ["我不了解这件事情的___，你问问其他人吧。", "wǒ bù liǎo jiě zhè jiàn shì qing de _ nǐ wèn wen qí tā rén ba", [false, true]],
+    ["___这段时间的学习，他的汉语水平提高了不少。", "_ zhè duàn shí jiān de xué xí tā de Hàn yǔ shuǐ píng tí gāo le bù shǎo", [true, true]],
+    ["有些人___节食的方法来减肥，虽然有效，但是时间长了对身体没有好处。", "yǒu xiē rén _ jié shí de fāng fǎ lái jiǎn féi suī rán yǒu xiào dàn shì shí jiān cháng le duì shēn tǐ méi yǒu hǎo chù", [true, false]]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo bài khoá",
+   "cau": [
+    ["孙月买了些什么？她为什么不想减肥了？", "Sūn Yuè mǎi le xiē shén me tā wèi shén me bù xiǎng jiǎn féi le", "她买了很多饼干和巧克力。因为她减了一个月都没瘦下来，没有信心了。", "tā mǎi le hěn duō bǐng gān hé qiǎo kè lì yīn wèi tā jiǎn le yī ge yuè dōu méi shòu xia lai méi yǒu xìn xīn le", "Cô ấy mua nhiều bánh quy và sô-cô-la. Vì giảm cả tháng mà không gầy đi nên mất tự tin."],
+    ["怎样减肥才能有效果？", "zěn yàng jiǎn féi cái néng yǒu xiào guǒ", "要少吃东西，多运动，而且要坚持。", "yào shǎo chī dōng xi duō yùn dòng ér qiě yào jiān chí", "Phải ăn ít, vận động nhiều, và phải kiên trì."],
+    ["张远的网球为什么打得那么好？", "Zhāng Yuǎn de wǎng qiú wèi shén me dǎ de nà me hǎo", "因为不管春夏秋冬，他练球从来没有休息过一天。", "yīn wèi bù guǎn chūn xià qiū dōng tā liàn qiú cóng lái méi yǒu xiū xi guo yī tiān", "Vì dù xuân hạ thu đông, anh ấy tập chưa từng nghỉ một ngày."],
+    ["为什么说没有人能随随便便成功？", "wèi shén me shuō méi yǒu rén néng suí suí biàn biàn chéng gōng", "因为任何成功都要通过努力才能得到。", "yīn wèi rèn hé chéng gōng dōu yào tōng guò nǔ lì cái néng dé dào", "Vì thành công nào cũng phải thông qua cố gắng mới có được."],
+    ["王红是干什么的？她是怎样获得成功的？", "Wáng Hóng shì gàn shén me de tā shì zěn yàng huò dé chéng gōng de", "她是作家。她放弃了律师的工作，坚持写小说，最后成功了。", "tā shì zuò jiā tā fàng qì le lǜ shī de gōng zuò jiān chí xiě xiǎo shuō zuì hòu chéng gōng le", "Cô ấy là nhà văn. Cô bỏ nghề luật sư, kiên trì viết tiểu thuyết, cuối cùng thành công."],
+    ["为什么说有时候放弃是一种聪明的选择？", "wèi shén me shuō yǒu shí hou fàng qì shì yī zhǒng cōng míng de xuǎn zé", "因为一个人不可能得到所有想要的东西，学会放弃才能把能力用到最该做的事情上。", "yīn wèi yī ge rén bù kě néng dé dào suǒ yǒu xiǎng yào de dōng xi xué huì fàng qì cái néng bǎ néng lì yòng dào zuì gāi zuò de shì qing shang", "Vì không ai có thể có mọi thứ mình muốn, biết từ bỏ mới dồn được năng lực vào việc đáng làm nhất."],
+    ["过程和结果，哪个更重要？要是太看重结果会怎么样？", "guò chéng hé jié guǒ nǎ ge gèng zhòng yào yào shi tài kàn zhòng jié guǒ huì zěn me yàng", "过程更重要。要是太看重结果，失败就会带来很多烦恼。", "guò chéng gèng zhòng yào yào shi tài kàn zhòng jié guǒ shī bài jiù huì dài lái hěn duō fán nǎo", "Quá trình quan trọng hơn. Nếu quá coi trọng kết quả, thất bại sẽ mang lại nhiều phiền muộn."],
+    ["为什么说失败了也没关系？", "wèi shén me shuō shī bài le yě méi guān xi", "因为至少已经努力过，还可以从失败中总结出有用的经验。", "yīn wèi zhì shǎo yǐ jīng nǔ lì guo hái kě yǐ cóng shī bài zhōng zǒng jié chū yǒu yòng de jīng yàn", "Vì ít nhất đã cố gắng, còn rút ra được kinh nghiệm hữu ích từ thất bại."],
+    ["人们对困难的态度有什么不同？在这一点上，取得成功的人和普通人的区别是什么？", "rén men duì kùn nan de tài dù yǒu shén me bù tóng zài zhè yī diǎn shang qǔ dé chéng gōng de rén hé pǔ tōng rén de qū bié shì shén me", "有些人遇到困难就放弃，有些人想办法解决。成功的人都坚持了下来。", "yǒu xiē rén yù dào kùn nan jiù fàng qì yǒu xiē rén xiǎng bàn fǎ jiě jué chéng gōng de rén dōu jiān chí le xia lai", "Có người gặp khó là bỏ cuộc, có người tìm cách giải quyết. Người thành công đều kiên trì đến cùng."],
+    ["爱迪生是怎样成功发明电灯的？“阳光总在风雨后”是什么意思？", "Ài dí shēng shì zěn yàng chéng gōng fā míng diàn dēng de yáng guāng zǒng zài fēng yǔ hòu shì shén me yì si", "他找了上千种材料后才找到了能点亮电灯的材料。意思是困难只是暂时的，坚持下去就会成功。", "tā zhǎo le shàng qiān zhǒng cái liào hòu cái zhǎo dào le néng diǎn liàng diàn dēng de cái liào yì si shì kùn nan zhǐ shì zàn shí de jiān chí xia qu jiù huì chéng gōng", "Ông thử hàng nghìn loại vật liệu mới tìm được vật liệu làm sáng bóng đèn. Ý câu là khó khăn chỉ tạm thời, kiên trì sẽ thành công."]
+   ]
+  },
+  {
+   "loai": "ke-lai",
+   "tieuDe": "Kể lại bài khoá (đóng vai nhân vật)",
+   "cau": [
+    ["我今天买了很多饼干和巧克力。……", "wǒ jīn tiān mǎi le hěn duō bǐng gān hé qiǎo kè lì _", "Bài khoá 1 · vai Tôn Nguyệt"],
+    ["张远网球打得特别好，……", "Zhāng Yuǎn wǎng qiú dǎ de tè bié hǎo _", "Bài khoá 2 · vai Lý Tiến"],
+    ["我毕业后放弃了律师的工作，……", "wǒ bì yè hòu fàng qì le lǜ shī de gōng zuò _", "Bài khoá 3 · vai Vương Hồng"]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": ["过程", "至少", "区别", "正确", "暂时"],
+     "cau": [
+      ["我住的地方离地铁站有点儿远，走路___要三十分钟。", "wǒ zhù de dì fang lí dì tiě zhàn yǒu diǎnr _ yuǎn zǒu lù _ yào sān shí fēn zhōng", "至少", "Chỗ tôi ở hơi xa ga tàu điện ngầm, đi bộ ít nhất ba mươi phút."],
+      ["所有的困难都是___的，要有信心，我相信你一定会成功。", "suǒ yǒu de kùn nan dōu shì _ de yào yǒu xìn xīn wǒ xiāng xìn nǐ yī dìng huì chéng gōng", "暂时", "Mọi khó khăn đều chỉ là tạm thời, phải tự tin lên, tôi tin bạn nhất định sẽ thành công."],
+      ["“爱”和“喜欢”有什么___？我认为“爱”比“喜欢”的感情更深。", "ài hé xǐ huan yǒu shén me _ wǒ rèn wéi ài bǐ xǐ huan de gǎn qíng gèng shēn", "区别", "\"Yêu\" và \"thích\" khác nhau thế nào? Tôi cho rằng \"yêu\" sâu đậm hơn \"thích\"."],
+      ["其实，只要我们真正努力过了，就不需要太关心结果。因为不管最后是成功还是失败，在努力的___中，我们已经学到了很多东西。", "qí shí zhǐ yào wǒ men zhēn zhèng nǔ lì guo le jiù bù xū yào tài guān xīn jié guǒ yīn wèi bù guǎn zuì hòu shì chéng gōng hái shì shī bài zài nǔ lì de _ zhōng wǒ men yǐ jīng xué dào le hěn duō dōng xi", "过程", "Thật ra chỉ cần đã thật sự cố gắng thì không cần quá bận tâm kết quả. Vì dù cuối cùng thành hay bại, trong quá trình cố gắng chúng ta đã học được nhiều điều."],
+      ["减肥不只是为了瘦，更是为了健康。___的减肥方法是按时吃饭，多吃水果，多运动，而不是饿肚子。", "jiǎn féi bù zhǐ shì wèi le shòu gèng shì wèi le jiàn kāng _ de jiǎn féi fāng fǎ shì àn shí chī fàn duō chī shuǐ guǒ duō yùn dòng ér bù shì è dù zi", "正确", "Giảm cân không chỉ để gầy mà còn để khoẻ. Cách giảm cân đúng là ăn đúng giờ, ăn nhiều hoa quả, vận động nhiều, chứ không phải nhịn đói."]
+     ]
+    },
+    {
+     "tu": ["汗", "得", "取", "理想", "放弃"],
+     "cau": [
+      ["A：师傅，麻烦您快点儿行吗？我___在九点之前到大使馆。B：不用担心，保证按时把您送到。", "shī fu má fan nín kuài diǎnr _ xíng ma wǒ _ zài jiǔ diǎn zhī qián dào dà shǐ guǎn bù yòng dān xīn bǎo zhèng àn shí bǎ nín sòng dào", "得", "A: Bác ơi, phiền bác đi nhanh chút được không? Tôi phải đến đại sứ quán trước chín giờ. B: Đừng lo, đảm bảo đưa anh đến đúng giờ."],
+      ["A：你哥不是说三点到吗？都过去半个小时了，怎么还没出来？B：他还得去___行李箱，您别担心，我打个电话问问。", "nǐ gē bù shì shuō sān diǎn dào ma dōu guò qu bàn ge xiǎo shí le zěn me hái méi chū lai tā hái děi qù _ xíng li xiāng nín bié dān xīn wǒ dǎ ge diàn huà wèn wen", "取", "A: Anh cậu chẳng phải nói ba giờ đến sao? Quá nửa tiếng rồi, sao vẫn chưa ra? B: Anh ấy còn phải đi lấy vali, bác đừng lo, cháu gọi điện hỏi xem."],
+      ["A：外面热吗？你怎么满头大___？B：电梯坏了，我爬楼梯上来的。", "wài miàn rè ma nǐ zěn me mǎn tóu dà _ diàn tī huài le wǒ pá lóu tī shang lai de", "汗", "A: Ngoài trời nóng à? Sao bạn mồ hôi đầy đầu thế? B: Thang máy hỏng, tôi leo cầu thang lên."],
+      ["A：你考虑清楚了？真的要___这次机会？B：是的，我妈妈身体不太好，我决定留下来照顾她。", "nǐ kǎo lǜ qīng chu le zhēn de yào _ zhè cì jī huì shì de wǒ mā ma shēn tǐ bù tài hǎo wǒ jué dìng liú xia lai zhào gù tā", "放弃", "A: Bạn nghĩ kỹ chưa? Thật sự muốn bỏ cơ hội này à? B: Vâng, mẹ tôi sức khoẻ không tốt lắm, tôi quyết định ở lại chăm mẹ."],
+      ["A：你研究生考试考得怎么样？B：数学可能考得不太___。", "nǐ yán jiū shēng kǎo shì kǎo de zěn me yàng shù xué kě néng kǎo de bù tài _", "理想", "A: Bạn thi cao học thế nào? B: Môn toán có lẽ thi không được như ý lắm."]
+     ]
+    }
+   ]
+  }
+ ],
+ "moRong": {
+  "chu": "果",
+  "tu": [["如果", "rú guǒ"], ["结果", "jié guǒ"], ["效果", "xiào guǒ"]],
+  "viDu": [
+   ["现在朋友之间流行发各种幽默短信，这给我们的生活带来一些快乐。但是如果同样的短信你收到了三四遍，再幽默的短信你也笑不出来了。", "xiàn zài péng you zhī jiān liú xíng fā gè zhǒng yōu mò duǎn xìn zhè gěi wǒ men de shēng huó dài lái yī xiē kuài lè dàn shì rú guǒ tóng yàng de duǎn xìn nǐ shōu dào le sān sì biàn zài yōu mò de duǎn xìn nǐ yě xiào bu chū lái le", "Bây giờ bạn bè hay gửi nhau đủ loại tin nhắn hài hước, mang lại chút niềm vui. Nhưng nếu một tin nhắn bạn nhận ba bốn lần thì hài mấy bạn cũng không cười nổi."],
+   ["A：没有你的帮助，我肯定不能按时完成任务，真是太谢谢你了！B：你太客气了，我不过是说了一点儿想法，这一切都是你自己辛苦努力的结果。", "méi yǒu nǐ de bāng zhù wǒ kěn dìng bù néng àn shí wán chéng rèn wu zhēn shì tài xiè xie nǐ le nǐ tài kè qi le wǒ bù guò shì shuō le yī diǎnr _ xiǎng fǎ zhè yī qiè dōu shì nǐ zì jǐ xīn kǔ nǔ lì de jié guǒ", "A: Không có bạn giúp chắc chắn tôi không hoàn thành nhiệm vụ đúng hạn, cảm ơn bạn nhiều lắm! B: Bạn khách sáo quá, tôi chỉ góp chút ý thôi, tất cả là kết quả bạn vất vả cố gắng."],
+   ["尽管很辛苦，但他还是坚持每天做运动，几个月下来，减肥的效果很不错。", "jǐn guǎn hěn xīn kǔ dàn tā hái shì jiān chí měi tiān zuò yùn dòng jǐ ge yuè xia lai jiǎn féi de xiào guǒ hěn bù cuò", "Dù rất vất vả, anh ấy vẫn kiên trì tập thể dục mỗi ngày, mấy tháng sau hiệu quả giảm cân rất tốt."]
+  ],
+  "baiTap": {
+   "tu": ["如果", "结果", "效果"],
+   "cau": [
+    ["做事情，不要一开始就考虑过多：会不会很难，___会怎么样……这些其实都不重要，关键是要勇敢地去做，只有去做，一切才有可能。", "zuò shì qing bù yào yī kāi shǐ jiù kǎo lǜ guò duō huì bu huì hěn nán _ huì zěn me yàng _ zhè xiē qí shí dōu bù zhòng yào guān jiàn shì yào yǒng gǎn de qù zuò zhǐ yǒu qù zuò yī qiè cái yǒu kě néng", "结果", "Làm việc gì đừng ngay từ đầu nghĩ quá nhiều: có khó không, kết quả sẽ ra sao… Những điều đó thật ra không quan trọng, quan trọng là dũng cảm làm, chỉ khi làm thì mọi thứ mới có thể."],
+    ["春天天气时冷时热，容易感冒，医生提醒人们要注意室内空气质量，早上起床后应该打开窗户换换空气。___感冒了，要及时去医院。", "chūn tiān tiān qì shí lěng shí rè róng yì gǎn mào yī shēng tí xǐng rén men yào zhù yì shì nèi kōng qì zhì liàng zǎo shang qǐ chuáng hòu yīng gāi dǎ kāi chuāng hu huàn huan kōng qì _ gǎn mào le yào jí shí qù yī yuàn", "如果", "Mùa xuân trời lúc lạnh lúc nóng, dễ bị cảm, bác sĩ nhắc mọi người chú ý chất lượng không khí trong nhà, sáng dậy nên mở cửa sổ cho thoáng. Nếu bị cảm thì phải kịp thời đi viện."],
+    ["水果减肥法是指通过每天只吃水果而不再吃别的东西来减肥的一种方法。这样减肥虽然有一定的___，却很不健康。", "shuǐ guǒ jiǎn féi fǎ shì zhǐ tōng guò měi tiān zhǐ chī shuǐ guǒ ér bù zài chī bié de dōng xi lái jiǎn féi de yī zhǒng fāng fǎ zhè yàng jiǎn féi suī rán yǒu yī dìng de _ què hěn bù jiàn kāng", "效果", "Giảm cân bằng hoa quả là cách mỗi ngày chỉ ăn hoa quả, không ăn gì khác. Giảm cân như vậy tuy có hiệu quả nhất định nhưng rất không tốt cho sức khoẻ."]
+   ]
+  }
+ },
+ "vanDung": {
+  "tieuDe": "Hỏi nhau về thành công, kể chuyện một người thành công",
+  "viDu": [
+   ["", "对你来说，成功的标准是什么？", "duì nǐ lái shuō chéng gōng de biāo zhǔn shì shén me", "Với bạn, tiêu chuẩn của thành công là gì?"],
+   ["", "你认为怎样才能取得成功？", "nǐ rèn wéi zěn yàng cái néng qǔ dé chéng gōng", "Bạn nghĩ làm thế nào mới thành công được?"],
+   ["", "如果失败了，你打算怎么办？", "rú guǒ shī bài le nǐ dǎ suàn zěn me bàn", "Nếu thất bại, bạn định làm thế nào?"],
+   ["", "你做过的最成功的事情是什么？", "nǐ zuò guo de zuì chéng gōng de shì qing shì shén me", "Việc thành công nhất bạn từng làm là gì?"],
+   ["", "你眼中成功的人都有谁？", "nǐ yǎn zhōng chéng gōng de rén dōu yǒu shéi", "Trong mắt bạn, những ai là người thành công?"],
+   ["", "你认为成功的人有哪些好的习惯？", "nǐ rèn wéi chéng gōng de rén yǒu nǎ xiē hǎo de xí guàn", "Bạn nghĩ người thành công có những thói quen tốt nào?"]
+  ],
+  "cauTruc": [
+   ["从来没有休息过一天", "cóng lái méi yǒu xiū xi guo yī tiān", "chưa từng nghỉ một ngày nào"],
+   ["成功前留下的汗水", "chéng gōng qián liú xià de hàn shuǐ", "mồ hôi đổ ra trước khi thành công"],
+   ["通过努力", "tōng guò nǔ lì", "nhờ cố gắng"],
+   ["向所有人证明", "xiàng suǒ yǒu rén zhèng míng", "chứng minh với mọi người"],
+   ["为了自己的理想", "wèi le zì jǐ de lǐ xiǎng", "vì lý tưởng của mình"],
+   ["只有学会放弃", "zhǐ yǒu xué huì fàng qì", "chỉ khi biết từ bỏ"],
+   ["不要担心结果", "bù yào dān xīn jié guǒ", "đừng lo kết quả"],
+   ["阳光总在风雨后", "yáng guāng zǒng zài fēng yǔ hòu", "sau mưa gió trời lại sáng"]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": ["成功的秘诀", "Bí quyết thành công"],
+  "noiDung": "Người Trung Quốc có câu \"千里之行，始于足下\" (đi nghìn dặm bắt đầu từ bước chân đầu tiên): muốn thành công phải bắt đầu từ việc nhỏ và biết kiên trì. Việc dễ nhất trên đời là kiên trì, việc khó nhất cũng là kiên trì. Nói dễ vì chỉ cần muốn làm thì ai cũng làm được; nói khó vì người thật sự làm được rốt cuộc chỉ là số ít. Thành công nằm ở sự kiên trì, đó là một bí quyết chẳng có gì bí ẩn. Nếu gặp khó khăn trong lúc cố gắng thì cũng đừng bỏ cuộc. Tiếng Việt có câu gần nghĩa: \"Có công mài sắt, có ngày nên kim\".",
+  "cau": [
+   ["千里之行，始于足下", "qiān lǐ zhī xíng shǐ yú zú xià"],
+   ["成功的秘诀", "chéng gōng de mì jué"]
+  ]
+ }
+}

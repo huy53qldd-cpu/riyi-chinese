@@ -1,0 +1,308 @@
+{
+ "bai": 6,
+ "trang": [
+  53,
+  62
+ ],
+ "anhCat": {
+  "bt-06-d1-A": [
+   58,
+   0.239,
+   0.256,
+   0.454,
+   0.344
+  ],
+  "bt-06-d1-B": [
+   58,
+   0.648,
+   0.255,
+   0.863,
+   0.343
+  ],
+  "bt-06-d1-C": [
+   58,
+   0.239,
+   0.377,
+   0.455,
+   0.464
+  ],
+  "bt-06-d1-D": [
+   58,
+   0.726,
+   0.372,
+   0.807,
+   0.469
+  ]
+ },
+ "nhom": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Mở rộng từ: 打开 + 手机 → 开机, 鸡蛋 + 肉 → 鸡肉, 红色 + 画笔 → 红笔. Điền từ mới vào câu",
+   "tu": [
+    "开机",
+    "鸡肉",
+    "红笔"
+   ],
+   "cau": [
+    [
+     "我很喜欢吃___，你呢？",
+     "鸡肉",
+     "Tôi rất thích ăn thịt gà, còn bạn?"
+    ],
+    [
+     "你有___吗？我想写几个字。",
+     "红笔",
+     "Bạn có bút đỏ không? Mình muốn viết mấy chữ."
+    ],
+    [
+     "我的手机不能___了，你能帮忙看看吗？",
+     "开机",
+     "Điện thoại của tôi không mở máy được nữa, bạn xem giúp được không?"
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+   "hinh": [
+    "bt-06-d1-A",
+    "bt-06-d1-B",
+    "bt-06-d1-C",
+    "bt-06-d1-D"
+   ],
+   "cau": [
+    [
+     "妈妈今天做了几个肉菜。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "C",
+     "Hôm nay mẹ nấu mấy món thịt. (tranh bàn đầy món ăn)"
+    ],
+    [
+     "他打开书包，拿出一本书。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "B",
+     "Cậu ấy mở cặp sách, lấy ra một quyển sách. (tranh cậu bé ngồi lấy đồ trong cặp)"
+    ],
+    [
+     "孩子们高高兴兴地去学校了。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "A",
+     "Bọn trẻ vui vẻ đi đến trường. (tranh ba bé gái đeo cặp đi học)"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+   "tu": [
+    "长",
+    "忘",
+    "过",
+    "画笔",
+    "完"
+   ],
+   "cau": [
+    [
+     "书啊、___啊什么的都在书包里。",
+     "画笔",
+     "Sách này, bút vẽ này… đều ở trong cặp sách."
+    ],
+    [
+     "爷爷，今年生日您想怎么___？",
+     "过",
+     "Ông ơi, sinh nhật năm nay ông muốn tổ chức thế nào ạ?"
+    ],
+    [
+     "女：很___时间没吃鱼了。男：那今天晚上我做条鱼。",
+     "长",
+     "Nữ: Lâu lắm rồi không được ăn cá. Nam: Vậy tối nay anh làm một con cá."
+    ],
+    [
+     "男：生日快乐！这是送你的蛋糕。女：啊！我都___了今天是我的生日。",
+     "忘",
+     "Nam: Chúc mừng sinh nhật! Đây là bánh kem tặng em. Nữ: Ôi! Em quên mất hôm nay là sinh nhật mình."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+   "chung": [
+    "这么长时间？我们去北京旅游吧？",
+    "我们能吃完吗？",
+    "喜欢，我和弟弟都很喜欢。",
+    "他累了，早早地去睡觉了。",
+    "他出去了，一会儿就回来。"
+   ],
+   "cau": [
+    [
+     "爸爸为什么不来看电视？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "D",
+     "Sao bố không đến xem tivi? — Bố mệt rồi, đi ngủ sớm rồi."
+    ],
+    [
+     "你喜欢学画画吗？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "C",
+     "Bạn có thích học vẽ không? — Thích, tôi và em trai đều rất thích."
+    ],
+    [
+     "你看，我给你买了一个大大的生日蛋糕。",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "B",
+     "Nhìn này, anh mua cho em một cái bánh sinh nhật thật to. — Chúng ta ăn hết được không?"
+    ],
+    [
+     "公司让我休息一下，下个星期再上班。",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "A",
+     "Công ty cho tôi nghỉ một thời gian, tuần sau mới đi làm lại. — Lâu vậy à? Chúng ta đi Bắc Kinh du lịch nhé?"
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+   "cau": [
+    [
+     "今年过生日，爷爷给我买了新的画笔，有36个颜色。有了新画笔后，我每次都高高兴兴地去上画画课。爷爷为什么给他买画笔？",
+     [
+      "他过生日",
+      "老师让买的",
+      "他的画笔颜色少"
+     ],
+     "A",
+     "Sinh nhật năm nay ông mua cho tôi bộ bút vẽ mới có 36 màu; từ khi có bút mới, lần nào tôi cũng vui vẻ đi học vẽ. Vì sao ông mua bút vẽ cho cậu ấy? — Vì cậu ấy sinh nhật."
+    ],
+    [
+     "我的小猫每天都要到我的床上来跟我玩。今天我不太舒服，没让它上来。它有点儿不高兴，自己到床下面睡觉去了。他今天为什么不跟小猫玩？",
+     [
+      "他不高兴",
+      "他不舒服",
+      "他想睡觉"
+     ],
+     "B",
+     "Con mèo nhỏ của tôi ngày nào cũng lên giường chơi với tôi; hôm nay tôi hơi mệt nên không cho nó lên, nó hơi giận, tự chui xuống gầm giường ngủ. Vì sao hôm nay cậu ấy không chơi với mèo? — Vì cậu ấy không khỏe."
+    ],
+    [
+     "小李生病了，今天没去上班，在家好好地睡了一觉。起床后，他去超市买了点儿水果、面包和奶茶什么的。小李为什么没去上班？",
+     [
+      "生病了",
+      "去超市了",
+      "要买东西"
+     ],
+     "A",
+     "Tiểu Lý bị ốm, hôm nay không đi làm, ở nhà ngủ một giấc thật ngon; dậy rồi đi siêu thị mua ít hoa quả, bánh mì, trà sữa. Vì sao Tiểu Lý không đi làm? — Vì bị ốm."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+   "luaChonThuong": true,
+   "cau": [
+    [
+     "快乐：快 = ？ + 夬",
+     [
+      "A 辶",
+      "B 忄",
+      "C 月",
+      "D 十"
+     ],
+     "B",
+     "快 = 忄 + 夬"
+    ],
+    [
+     "过生日：过 = ？ + 寸",
+     [
+      "A 辶",
+      "B 忄",
+      "C 月",
+      "D 十"
+     ],
+     "A",
+     "过 = 辶 + 寸"
+    ],
+    [
+     "舒服：服 = ？ + ……",
+     [
+      "A 辶",
+      "B 忄",
+      "C 月",
+      "D 十"
+     ],
+     "C",
+     "服 = 月 + phần bên phải"
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+   "cau": [
+    [
+     "他舒舒服服（___）睡了一觉。",
+     "他舒舒服服地睡了一觉。",
+     "Anh ấy ngủ một giấc thật thoải mái.",
+     "Chữ cần viết đọc là de"
+    ],
+    [
+     "我妈妈做的鸡（___）饭很好吃。",
+     "我妈妈做的鸡肉饭很好吃。",
+     "Cơm gà mẹ tôi nấu rất ngon.",
+     "Chữ cần viết đọc là ròu"
+    ],
+    [
+     "这条裤子有点儿（___）。",
+     "这条裤子有点儿长。",
+     "Cái quần này hơi dài.",
+     "Chữ cần viết đọc là cháng"
+    ]
+   ]
+  }
+ ],
+ "suaPinyin": {
+  "=过": "guò",
+  "=长": "cháng"
+ }
+}

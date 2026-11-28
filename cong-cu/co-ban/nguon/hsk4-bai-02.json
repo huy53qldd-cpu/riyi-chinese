@@ -1,0 +1,368 @@
+{
+ "_ghiChu": "Chép tay từ HSK标准教程4（上）, bài 2 (trang sách 14–25 = trang PDF 26–37). Pinyin theo 拼音课文 của sách, thanh GỐC. Bản dịch Việt, giải thích ngữ pháp, đáp án mẫu là bản nháp của Claude. Đáp án khởi động suy từ ảnh. Bỏ: khởi động 2 (bảng tự điền).",
+ "bai": 2,
+ "quyen": "上",
+ "ten": ["真正的朋友", "zhēn zhèng de péng you", "Người bạn thật sự"],
+ "trangPdf": [26, 37],
+ "khoiDong": {
+  "tieuDe": "Ghép từ với ảnh",
+  "trang": 26,
+  "anh": ["A", "B", "C", "D", "E", "F"],
+  "khung": {
+   "A": [0.233, 0.214, 0.446, 0.315],
+   "B": [0.474, 0.214, 0.688, 0.315],
+   "C": [0.715, 0.214, 0.929, 0.315],
+   "D": [0.233, 0.341, 0.446, 0.443],
+   "E": [0.474, 0.341, 0.688, 0.443],
+   "F": [0.715, 0.341, 0.929, 0.443]
+  },
+  "tu": [
+   ["聚会", "jù huì", "F"],
+   ["购物", "gòu wù", "C"],
+   ["运动", "yùn dòng", "E"],
+   ["学习", "xué xí", "A"],
+   ["聊天儿", "liáo tiānr _", "B"],
+   ["旅行", "lǚ xíng", "D"]
+  ]
+ },
+ "hoiThoai": [
+  {
+   "am": "02-1",
+   "boiCanh": ["小夏和马克聊马克的中国朋友", "xiǎo Xià hé Mǎ kè liáo Mǎ kè de Zhōng guó péng you", "Tiểu Hạ và Mark nói chuyện về người bạn Trung Quốc của Mark"],
+   "cau": [
+    ["小夏", "来中国快一年了，你适应这儿的生活了吗？", "lái Zhōng guó kuài yī nián le nǐ shì yìng zhèr _ de shēng huó le ma", "Đến Trung Quốc sắp được một năm rồi, cậu đã quen với cuộc sống ở đây chưa?"],
+    ["马克", "开始有点儿不习惯，后来就慢慢适应了，最近我还交了一个中国朋友。", "kāi shǐ yǒu diǎnr _ bù xí guàn hòu lái jiù màn màn shì yìng le zuì jìn wǒ hái jiāo le yī ge Zhōng guó péng you", "Lúc đầu hơi chưa quen, sau đó dần dần thích nghi, gần đây mình còn kết bạn với một người Trung Quốc."],
+    ["小夏", "那就好，快给我讲讲你新交的中国朋友。", "nà jiù hǎo kuài gěi wǒ jiǎng jiang nǐ xīn jiāo de Zhōng guó péng you", "Thế thì tốt, mau kể cho mình nghe về người bạn Trung Quốc mới quen của cậu đi."],
+    ["马克", "我们是在图书馆认识的。平时我们常常一起看书、逛街、踢足球。有时候他还给我发一些幽默短信。", "wǒ men shì zài tú shū guǎn rèn shi de píng shí wǒ men cháng cháng yī qǐ kàn shū guàng jiē tī zú qiú yǒu shí hou tā hái gěi wǒ fā yī xiē yōu mò duǎn xìn", "Bọn mình quen nhau ở thư viện. Bình thường bọn mình hay cùng đọc sách, dạo phố, đá bóng. Có khi cậu ấy còn gửi cho mình mấy tin nhắn hài hước."],
+    ["小夏", "你的这个朋友真不错！下次介绍我们认识认识，怎么样？", "nǐ de zhè ge péng you zhēn bù cuò xià cì jiè shào wǒ men rèn shi rèn shi zěn me yàng", "Người bạn này của cậu tốt thật! Lần sau giới thiệu cho bọn mình làm quen nhé, được không?"],
+    ["马克", "没问题！我们下午要去踢足球，正好一起去吧。", "méi wèn tí wǒ men xià wǔ yào qù tī zú qiú zhèng hǎo yī qǐ qù ba", "Không vấn đề! Chiều nay bọn mình định đi đá bóng, vừa hay cùng đi luôn."]
+   ],
+   "tuMoi": [
+    ["适应", "shì yìng", "động từ", "thích nghi, quen với"],
+    ["交", "jiāo", "động từ", "kết (bạn)"],
+    ["平时", "píng shí", "danh từ", "ngày thường, bình thường"],
+    ["逛", "guàng", "động từ", "dạo, đi dạo"],
+    ["短信", "duǎn xìn", "danh từ", "tin nhắn"],
+    ["正好", "zhèng hǎo", "phó từ", "vừa hay, vừa đúng lúc"]
+   ],
+   "tenRieng": [
+    ["夏", "Xià", "Hạ (họ)"],
+    ["马克", "Mǎ kè", "Mark (tên người)"]
+   ]
+  },
+  {
+   "am": "02-2",
+   "boiCanh": ["小李和小林聊同学聚会的事情", "xiǎo Lǐ hé xiǎo Lín liáo tóng xué jù huì de shì qing", "Tiểu Lý và Tiểu Lâm nói chuyện về buổi họp lớp"],
+   "cau": [
+    ["小李", "星期天同学聚会，你能来吗？", "xīng qī tiān tóng xué jù huì nǐ néng lái ma", "Chủ nhật họp lớp, cậu đến được không?"],
+    ["小林", "能来。班里同学你联系得怎么样了？来多少人？", "néng lái bān li tóng xué nǐ lián xì de zěn me yàng le lái duō shao rén", "Đến được. Cậu liên lạc với các bạn trong lớp đến đâu rồi? Bao nhiêu người đến?"],
+    ["小李", "差不多一半儿吧，张远还专门从国外飞回来呢。", "chà bu duō yī bànr _ ba Zhāng Yuǎn hái zhuān mén cóng guó wài fēi huí lai ne", "Khoảng một nửa, Trương Viễn còn đặc biệt từ nước ngoài bay về đấy."],
+    ["小林", "是吗？毕业都快十年了，真想大家啊！对了，今天早上，我在地铁站遇到了王静，她毕业后就去上海工作了，她这次是来旅游的。", "shì ma bì yè dōu kuài shí nián le zhēn xiǎng dà jiā a duì le jīn tiān zǎo shang wǒ zài dì tiě zhàn yù dào le Wáng Jìng tā bì yè hòu jiù qù Shàng hǎi gōng zuò le tā zhè cì shì lái lǚ yóu de", "Thật à? Tốt nghiệp sắp mười năm rồi, nhớ mọi người quá! À phải, sáng nay mình gặp Vương Tĩnh ở ga tàu điện ngầm, tốt nghiệp xong cô ấy đi Thượng Hải làm việc, lần này về là đi du lịch."],
+    ["小李", "那太好了！麻烦你跟她联系一下，请她一起来参加同学聚会。聚会就在学校门口那个饭店，六点半。别迟到啊！", "nà tài hǎo le má fan nǐ gēn tā lián xì yī xià qǐng tā yī qǐ lái cān jiā tóng xué jù huì jù huì jiù zài xué xiào mén kǒu nà ge fàn diàn liù diǎn bàn bié chí dào a", "Thế thì tốt quá! Phiền cậu liên lạc với cô ấy, mời cô ấy cùng đến họp lớp. Họp ở nhà hàng trước cổng trường, sáu rưỡi. Đừng đến muộn nhé!"],
+    ["小林", "放心吧。星期天六点半见！", "fàng xīn ba xīng qī tiān liù diǎn bàn jiàn", "Yên tâm đi. Chủ nhật sáu rưỡi gặp nhé!"]
+   ],
+   "tuMoi": [
+    ["聚会", "jù huì", "động từ / danh từ", "tụ họp; buổi họp mặt"],
+    ["联系", "lián xì", "động từ", "liên lạc"],
+    ["差不多", "chà bu duō", "phó từ", "gần như, khoảng"],
+    ["专门", "zhuān mén", "phó từ", "chuyên, cố ý, đặc biệt"],
+    ["毕业", "bì yè", "động từ", "tốt nghiệp"],
+    ["麻烦", "má fan", "động từ", "làm phiền"]
+   ],
+   "tenRieng": [
+    ["林", "Lín", "Lâm (họ)"],
+    ["张远", "Zhāng Yuǎn", "Trương Viễn (tên người)"],
+    ["上海", "Shàng hǎi", "Thượng Hải"]
+   ]
+  },
+  {
+   "am": "02-3",
+   "boiCanh": ["孙月和王静聊她们的朋友", "Sūn Yuè hé Wáng Jìng liáo tā men de péng you", "Tôn Nguyệt và Vương Tĩnh nói chuyện về bạn bè của họ"],
+   "cau": [
+    ["孙月", "这是什么时候的照片？你真年轻！", "zhè shì shén me shí hou de zhào piàn nǐ zhēn nián qīng", "Ảnh này chụp hồi nào thế? Trông cậu trẻ thật!"],
+    ["王静", "这是上大学时的照片。一看到这张照片，我就想起过去那段快乐的日子，好像重新回到了校园。", "zhè shì shàng dà xué shí de zhào piàn yī kàn dào zhè zhāng zhào piàn wǒ jiù xiǎng qǐ guò qù nà duàn kuài lè de rì zi hǎo xiàng chóng xīn huí dào le xiào yuán", "Đây là ảnh hồi học đại học. Cứ nhìn tấm ảnh này là mình lại nhớ những ngày vui vẻ ngày ấy, như được trở lại sân trường."],
+    ["孙月", "旁边这个人一定是你的好朋友吧？你们现在还联系吗？", "páng biān zhè ge rén yī dìng shì nǐ de hǎo péng you ba nǐ men xiàn zài hái lián xì ma", "Người bên cạnh chắc là bạn thân của cậu nhỉ? Bây giờ hai người còn liên lạc không?"],
+    ["王静", "当然了，尽管已经毕业这么多年，我们还是经常联系的，每次都有说不完的话。", "dāng rán le jǐn guǎn yǐ jīng bì yè zhè me duō nián wǒ men hái shì jīng cháng lián xì de měi cì dōu yǒu shuō bu wán de huà", "Tất nhiên rồi, tuy đã tốt nghiệp bao nhiêu năm, bọn mình vẫn thường xuyên liên lạc, lần nào cũng nói mãi không hết chuyện."],
+    ["孙月", "真羡慕你！我上大学时最好的朋友去了南方工作，我们俩已经好久没联系了。我一会儿就给她打个电话。", "zhēn xiàn mù nǐ wǒ shàng dà xué shí zuì hǎo de péng you qù le nán fāng gōng zuò wǒ men liǎ yǐ jīng hǎo jiǔ méi lián xì le wǒ yī huìr _ jiù gěi tā dǎ ge diàn huà", "Ghen tị với cậu quá! Bạn thân nhất hồi đại học của mình vào miền Nam làm việc, hai đứa lâu lắm rồi không liên lạc. Lát nữa mình gọi cho cô ấy."],
+    ["王静", "对。要知道，能有一个真正的朋友，有一段真正的友谊，是多么不容易！", "duì yào zhī dào néng yǒu yī ge zhēn zhèng de péng you yǒu yī duàn zhēn zhèng de yǒu yì shì duō me bù róng yì", "Đúng đấy. Phải biết rằng, có được một người bạn thật sự, một tình bạn thật sự, đâu có dễ dàng gì!"]
+   ],
+   "tuMoi": [
+    ["好像", "hǎo xiàng", "phó từ", "hình như, giống như"],
+    ["重新", "chóng xīn", "phó từ", "lại (một lần nữa), làm lại"],
+    ["尽管", "jǐn guǎn", "liên từ", "mặc dù"],
+    ["真正", "zhēn zhèng", "tính từ", "thật sự, chân chính"],
+    ["友谊", "yǒu yì", "danh từ", "tình bạn, tình hữu nghị"]
+   ]
+  },
+  {
+   "am": "02-4",
+   "doanVan": true,
+   "dauDoan": [0],
+   "cau": [
+    ["", "每个人都需要朋友，朋友可以丰富我们的生活。", "měi ge rén dōu xū yào péng you péng you kě yǐ fēng fù wǒ men de shēng huó", "Ai cũng cần bạn bè, bạn bè làm cuộc sống của chúng ta phong phú hơn."],
+    ["", "离开朋友，我们的生活一定会非常无聊。", "lí kāi péng you wǒ men de shēng huó yī dìng huì fēi cháng wú liáo", "Không có bạn bè, cuộc sống của chúng ta chắc chắn sẽ rất nhàm chán."],
+    ["", "那么，怎样才能交到更多的朋友呢？", "nà me zěn yàng cái néng jiāo dào gèng duō de péng you ne", "Vậy làm thế nào mới kết được nhiều bạn hơn?"],
+    ["", "当然，要有好脾气。", "dāng rán yào yǒu hǎo pí qi", "Tất nhiên là phải có tính khí tốt."],
+    ["", "一个脾气不好的人虽然不一定让人讨厌，但是却很难跟人交朋友。", "yī ge pí qi bù hǎo de rén suī rán bù yī dìng ràng rén tǎo yàn dàn shì què hěn nán gēn rén jiāo péng you", "Một người tính khí không tốt tuy chưa chắc khiến người ta ghét, nhưng lại rất khó kết bạn."],
+    ["", "因为没有人会喜欢跟一个总是容易生气的人在一起。", "yīn wèi méi yǒu rén huì xǐ huan gēn yī ge zǒng shì róng yì shēng qì de rén zài yī qǐ", "Vì chẳng ai thích ở cạnh một người lúc nào cũng dễ nổi giận."],
+    ["", "我们还要经常跟周围的人交流。", "wǒ men hái yào jīng cháng gēn zhōu wéi de rén jiāo liú", "Chúng ta còn phải thường xuyên giao lưu với những người xung quanh."],
+    ["", "交流能让人们互相了解，如果有共同的兴趣、爱好或者习惯，就更容易成为朋友了。", "jiāo liú néng ràng rén men hù xiāng liǎo jiě rú guǒ yǒu gòng tóng de xìng qù ài hào huò zhě xí guàn jiù gèng róng yì chéng wéi péng you le", "Giao lưu giúp mọi người hiểu nhau, nếu có chung hứng thú, sở thích hoặc thói quen thì càng dễ thành bạn bè."]
+   ],
+   "tuMoi": [
+    ["丰富", "fēng fù", "động từ", "làm phong phú"],
+    ["无聊", "wú liáo", "tính từ", "nhàm chán, buồn tẻ"],
+    ["讨厌", "tǎo yàn", "động từ", "ghét"],
+    ["却", "què", "phó từ", "nhưng lại"],
+    ["周围", "zhōu wéi", "danh từ", "xung quanh"],
+    ["交流", "jiāo liú", "động từ", "giao lưu, trao đổi"]
+   ]
+  },
+  {
+   "am": "02-5",
+   "doanVan": true,
+   "dauDoan": [0],
+   "cau": [
+    ["", "人的一生可以什么也没有，但不能没有朋友，而且必须要有自己真正的朋友。", "rén de yī shēng kě yǐ shén me yě méi yǒu dàn bù néng méi yǒu péng you ér qiě bì xū yào yǒu zì jǐ zhēn zhèng de péng you", "Đời người có thể không có gì cả, nhưng không thể không có bạn bè, hơn nữa nhất định phải có người bạn thật sự của mình."],
+    ["", "什么是真正的朋友？", "shén me shì zhēn zhèng de péng you", "Thế nào là bạn thật sự?"],
+    ["", "不同的人会有不同的理解。", "bù tóng de rén huì yǒu bù tóng de lǐ jiě", "Mỗi người sẽ có cách hiểu khác nhau."],
+    ["", "有些人觉得朋友就是能和自己一起快乐的人；", "yǒu xiē rén jué de péng you jiù shì néng hé zì jǐ yī qǐ kuài lè de rén", "Có người cho rằng bạn là người có thể cùng mình vui vẻ;"],
+    ["", "有些人觉得朋友应该像镜子，能帮自己看到缺点。", "yǒu xiē rén jué de péng you yīng gāi xiàng jìng zi néng bāng zì jǐ kàn dào quē diǎn", "có người cho rằng bạn nên như tấm gương, giúp mình thấy được khuyết điểm."],
+    ["", "而我的理解是：当你遇到困难的时候，真正的朋友会站出来，及时给你帮助；", "ér wǒ de lǐ jiě shì dāng nǐ yù dào kùn nan de shí hou zhēn zhèng de péng you huì zhàn chu lai jí shí gěi nǐ bāng zhù", "Còn tôi hiểu là: khi bạn gặp khó khăn, người bạn thật sự sẽ đứng ra, kịp thời giúp đỡ bạn;"],
+    ["", "当你无聊或者难过的时候，真正的朋友会陪在你身边，想办法让你感到幸福。", "dāng nǐ wú liáo huò zhě nán guò de shí hou zhēn zhèng de péng you huì péi zài nǐ shēn biān xiǎng bàn fǎ ràng nǐ gǎn dào xìng fú", "khi bạn buồn chán hay buồn bã, người bạn thật sự sẽ ở bên cạnh, tìm cách khiến bạn cảm thấy hạnh phúc."]
+   ],
+   "tuMoi": [
+    ["理解", "lǐ jiě", "động từ", "hiểu, lý giải"],
+    ["镜子", "jìng zi", "danh từ", "cái gương"],
+    ["而", "ér", "liên từ", "còn, mà (biểu thị đối lập)"],
+    ["当", "dāng", "giới từ", "khi, lúc"],
+    ["困难", "kùn nan", "danh từ", "khó khăn"],
+    ["及时", "jí shí", "phó từ", "kịp thời"],
+    ["陪", "péi", "động từ", "đi cùng, ở bên"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["正好", "Vừa đúng; vừa hay"],
+   "mau": "… 正好 + số lượng / 来得正好; 正好 + động từ",
+   "giaiThich": "正好 làm tính từ: vừa đúng, vừa vặn — thời gian, vị trí, kích thước, số lượng, mức độ… đáp ứng đúng một điều kiện (không sớm không muộn, không to không nhỏ, không nhiều không ít). 正好 làm phó từ: vừa hay, đúng lúc gặp dịp để làm một việc.",
+   "viDu": [
+    ["苹果八块五，西瓜十一块五，正好二十块。", "píng guǒ bā kuài wǔ xī guā shí yī kuài wǔ zhèng hǎo èr shí kuài", "Táo tám tệ rưỡi, dưa hấu mười một tệ rưỡi, vừa đúng hai mươi tệ."],
+    ["你来得正好，我的钱包不见了，借我点儿钱吧。", "nǐ lái de zhèng hǎo wǒ de qián bāo bù jiàn le jiè wǒ diǎnr _ qián ba", "Cậu đến đúng lúc lắm, ví mình mất rồi, cho mình mượn ít tiền đi."],
+    ["我们下午要去踢足球，正好一起去吧。", "wǒ men xià wǔ yào qù tī zú qiú zhèng hǎo yī qǐ qù ba", "Chiều nay bọn mình đi đá bóng, vừa hay cùng đi luôn."],
+    ["我妹妹出生那天，正好下雪，所以爸爸妈妈叫她“小雪”。", "wǒ mèi mei chū shēng nà tiān zhèng hǎo xià xuě suǒ yǐ bà ba mā ma jiào tā xiǎo xuě", "Hôm em gái tôi chào đời đúng lúc trời có tuyết, nên bố mẹ gọi em là \"Tiểu Tuyết\"."]
+   ],
+   "luyen": [
+    ["李老师来了，___。", "Lǐ lǎo shī lái le _", "正好", "李老师来了，正好可以问问他这个问题。", "Lǐ lǎo shī lái le zhèng hǎo kě yǐ wèn wen tā zhè ge wèn tí", "Thầy Lý đến rồi, vừa hay có thể hỏi thầy câu này."],
+    ["A：今天开会来了多少人？B：___。", "jīn tiān kāi huì lái le duō shao rén _", "正好", "正好三十个人，一个也没少。", "zhèng hǎo sān shí ge rén yī ge yě méi shǎo", "Vừa đúng ba mươi người, không thiếu ai."],
+    ["A：明天的球赛你想不想去看？B：我当然想去，可惜票早就卖光了。A：___，到时候一起去吧。", "míng tiān de qiú sài nǐ xiǎng bu xiǎng qù kàn wǒ dāng rán xiǎng qù kě xī piào zǎo jiù mài guāng le _ dào shí hou yī qǐ qù ba", "正好", "我这儿正好有两张票，到时候一起去吧。", "wǒ zhèr _ zhèng hǎo yǒu liǎng zhāng piào dào shí hou yī qǐ qù ba", "Chỗ mình vừa hay có hai vé, đến lúc đó cùng đi nhé."]
+   ]
+  },
+  {
+   "ten": ["差不多", "Gần giống; khoảng, gần như"],
+   "mau": "A 和 B 差不多; 差不多 + số lượng / tính từ",
+   "giaiThich": "差不多 làm tính từ: gần giống nhau, chênh lệch không nhiều. Làm phó từ: rất gần về mức độ, phạm vi, thời gian, khoảng cách, số lượng (khoảng, gần như).",
+   "viDu": [
+    ["这两个电子词典看上去差不多，左边这个怎么这么贵？", "zhè liǎng ge diàn zǐ cí diǎn kàn shang qu chà bu duō zuǒ biān zhè ge zěn me zhè me guì", "Hai cái từ điển điện tử này trông na ná nhau, sao cái bên trái đắt thế?"],
+    ["他们俩是在国外旅游的时候认识的，性格差不多，所以很快就成了好朋友。", "tā men liǎ shì zài guó wài lǚ yóu de shí hou rèn shi de xìng gé chà bu duō suǒ yǐ hěn kuài jiù chéng le hǎo péng you", "Hai người họ quen nhau khi du lịch nước ngoài, tính cách gần giống nhau nên nhanh chóng thành bạn thân."],
+    ["A：班里同学你联系得怎么样了？来多少人？B：差不多一半儿吧。", "bān li tóng xué nǐ lián xì de zěn me yàng le lái duō shao rén chà bu duō yī bànr _ ba", "A: Cậu liên lạc với các bạn trong lớp đến đâu rồi? Bao nhiêu người đến? B: Khoảng một nửa."],
+    ["女儿上中学后，个子长得特别快，现在都快一米七了，差不多跟我一样高了。", "nǚ ér shàng zhōng xué hòu gè zi zhǎng de tè bié kuài xiàn zài dōu kuài yī mǐ qī le chà bu duō gēn wǒ yī yàng gāo le", "Con gái lên trung học thì cao rất nhanh, giờ đã gần một mét bảy, gần bằng tôi rồi."]
+   ],
+   "luyen": [
+    ["A：照片中间这个男孩儿是你吗？B：对，左边这个是我哥哥。A：___。", "zhào piàn zhōng jiān zhè ge nán háir _ shì nǐ ma duì zuǒ biān zhè ge shì wǒ gē ge _", "差不多", "你们俩长得差不多，我还以为是一个人呢。", "nǐ men liǎ zhǎng de chà bu duō wǒ hái yǐ wéi shì yī ge rén ne", "Hai anh em trông gần giống hệt nhau, tôi còn tưởng là một người."],
+    ["A：下个星期就要考试了，你复习得怎么样了？B：___。", "xià ge xīng qī jiù yào kǎo shì le nǐ fù xí de zěn me yàng le _", "差不多", "差不多复习完了，还有一点儿语法要看。", "chà bu duō fù xí wán le hái yǒu yī diǎnr _ yǔ fǎ yào kàn", "Ôn gần xong rồi, còn một ít ngữ pháp phải xem."],
+    ["A：你来中国多长时间了？B：___。", "nǐ lái Zhōng guó duō cháng shí jiān le _", "差不多", "差不多两年了。", "chà bu duō liǎng nián le", "Khoảng hai năm rồi."]
+   ]
+  },
+  {
+   "ten": ["尽管", "Mặc dù"],
+   "mau": "尽管 A，但是 / 可是 / 却 / 还是 B",
+   "giaiThich": "Liên từ 尽管 thường đứng ở vế đầu của câu ghép, nêu một sự thật; vế sau nêu kết quả mà bình thường lẽ ra không xảy ra, thường đi với 但是, 可是, 却, 还是 (chỉ sự chuyển ý). Gần giống \"mặc dù… nhưng…\".",
+   "viDu": [
+    ["尽管已经毕业这么多年，我们还是经常联系的。", "jǐn guǎn yǐ jīng bì yè zhè me duō nián wǒ men hái shì jīng cháng lián xì de", "Mặc dù đã tốt nghiệp bao nhiêu năm, chúng tôi vẫn thường xuyên liên lạc."],
+    ["男朋友送给我的这份礼物尽管不贵，但却让我非常感动。", "nán péng you sòng gěi wǒ de zhè fèn lǐ wù jǐn guǎn bù guì dàn què ràng wǒ fēi cháng gǎn dòng", "Món quà bạn trai tặng tôi tuy không đắt nhưng lại khiến tôi vô cùng cảm động."],
+    ["叔叔最大的爱好就是打篮球，大学时他还多次参加校篮球比赛。尽管现在工作很忙，可到了周末他还是会跟朋友去打球。", "shū shu zuì dà de ài hào jiù shì dǎ lán qiú dà xué shí tā hái duō cì cān jiā xiào lán qiú bǐ sài jǐn guǎn xiàn zài gōng zuò hěn máng kě dào le zhōu mò tā hái shì huì gēn péng you qù dǎ qiú", "Sở thích lớn nhất của chú tôi là chơi bóng rổ, hồi đại học chú còn nhiều lần thi đấu bóng rổ của trường. Mặc dù giờ công việc rất bận, nhưng cứ đến cuối tuần chú vẫn cùng bạn bè đi chơi bóng."]
+   ],
+   "luyen": [
+    ["他尽管写得比较慢，___。", "tā jǐn guǎn xiě de bǐ jiào màn _", "但", "他尽管写得比较慢，但写得非常认真。", "tā jǐn guǎn xiě de bǐ jiào màn dàn xiě de fēi cháng rèn zhēn", "Anh ấy tuy viết khá chậm nhưng viết rất cẩn thận."],
+    ["A：你们俩才认识不到一个月吧？B：___。", "nǐ men liǎ cái rèn shi bù dào yī ge yuè ba _", "尽管", "是啊，尽管认识的时间不长，但我们已经成了好朋友。", "shì a jǐn guǎn rèn shi de shí jiān bù cháng dàn wǒ men yǐ jīng chéng le hǎo péng you", "Ừ, tuy quen chưa lâu nhưng bọn mình đã thành bạn thân rồi."],
+    ["A：你对这儿的生活习惯了吗？B：___。", "nǐ duì zhèr _ de shēng huó xí guàn le ma _", "尽管", "尽管刚来的时候有点儿不习惯，但现在已经适应了。", "jǐn guǎn gāng lái de shí hou yǒu diǎnr _ bù xí guàn dàn xiàn zài yǐ jīng shì yìng le", "Tuy lúc mới đến hơi chưa quen, nhưng giờ đã thích nghi rồi."]
+   ]
+  },
+  {
+   "ten": ["却", "Nhưng lại"],
+   "mau": "Chủ ngữ + 却 + động từ / tính từ",
+   "giaiThich": "Phó từ 却 đứng sau chủ ngữ, trước động từ, biểu thị chuyển ý (điều nói sau trái với điều nói trước), giọng nhẹ hơn 但是. Gần giống \"lại\" trong \"nhưng lại\". Lưu ý: 却 là phó từ nên KHÔNG đứng trước chủ ngữ.",
+   "viDu": [
+    ["有人觉得有房子和汽车就是幸福，有人却认为找到真正的爱情才是幸福。", "yǒu rén jué de yǒu fáng zi hé qì chē jiù shì xìng fú yǒu rén què rèn wéi zhǎo dào zhēn zhèng de ài qíng cái shì xìng fú", "Có người thấy có nhà có xe là hạnh phúc, có người lại cho rằng tìm được tình yêu thật sự mới là hạnh phúc."],
+    ["一个脾气不好的人虽然不一定让人讨厌，但是却很难跟人交朋友。", "yī ge pí qi bù hǎo de rén suī rán bù yī dìng ràng rén tǎo yàn dàn shì què hěn nán gēn rén jiāo péng you", "Một người tính khí không tốt tuy chưa chắc khiến người ta ghét, nhưng lại rất khó kết bạn."],
+    ["现在很多人虽然住在同一个楼里，但是却从来没说过话。", "xiàn zài hěn duō rén suī rán zhù zài tóng yī ge lóu li dàn shì què cóng lái méi shuō guo huà", "Bây giờ nhiều người tuy sống cùng một toà nhà nhưng lại chưa từng nói chuyện với nhau."]
+   ],
+   "luyen": [
+    ["他喜欢锻炼身体，他弟弟___。", "tā xǐ huan duàn liàn shēn tǐ tā dì di _", "却", "他喜欢锻炼身体，他弟弟却一点儿也不喜欢运动。", "tā xǐ huan duàn liàn shēn tǐ tā dì di què yī diǎnr _ yě bù xǐ huan yùn dòng", "Anh ấy thích rèn luyện thân thể, em trai anh ấy lại chẳng thích vận động chút nào."],
+    ["虽然她俩是姐妹，___。", "suī rán tā liǎ shì jiě mèi _", "却", "虽然她俩是姐妹，性格却很不一样。", "suī rán tā liǎ shì jiě mèi xìng gé què hěn bù yī yàng", "Tuy hai cô ấy là chị em nhưng tính cách lại rất khác nhau."],
+    ["___；有的人吃得很少，但不瘦。", "_ yǒu de rén chī de hěn shǎo dàn bù shòu", "却", "有的人吃得很多，却一点儿也不胖；有的人吃得很少，但不瘦。", "yǒu de rén chī de hěn duō què yī diǎnr _ yě bù pàng yǒu de rén chī de hěn shǎo dàn bù shòu", "Có người ăn rất nhiều mà lại chẳng béo chút nào; có người ăn rất ít mà không gầy."]
+   ]
+  },
+  {
+   "ten": ["而", "Và; còn, mà"],
+   "mau": "Vế 1，而 + vế 2",
+   "giaiThich": "Liên từ 而 nối hai vế câu. Có thể chỉ quan hệ song song (và, còn), cũng có thể chỉ quan hệ chuyển ý, đối lập (mà, còn… thì). Thường dùng trong văn viết.",
+   "viDu": [
+    ["“明”字，左边的“日”意思是太阳，而右边的“月”意思是月亮。", "míng zì zuǒ biān de rì yì si shì tài yáng ér yòu biān de yuè yì si shì yuè liang", "Chữ 明: chữ 日 bên trái nghĩa là mặt trời, còn chữ 月 bên phải nghĩa là mặt trăng."],
+    ["结婚前，我们都要清楚自己想要的是什么，而不要被别人对幸福的看法影响。", "jié hūn qián wǒ men dōu yào qīng chu zì jǐ xiǎng yào de shì shén me ér bù yào bèi bié rén duì xìng fú de kàn fǎ yǐng xiǎng", "Trước khi cưới, ta đều phải rõ mình muốn gì, chứ đừng để quan niệm hạnh phúc của người khác ảnh hưởng."],
+    ["在工作中遇到了问题，男人回到家不喜欢跟妻子说，而女人喜欢跟丈夫说。", "zài gōng zuò zhōng yù dào le wèn tí nán rén huí dào jiā bù xǐ huan gēn qī zi shuō ér nǚ rén xǐ huan gēn zhàng fu shuō", "Gặp vấn đề trong công việc, đàn ông về nhà không thích kể với vợ, còn phụ nữ lại thích kể với chồng."],
+    ["有些人觉得朋友就是能和自己一起快乐的人，而我的理解是：当你遇到困难的时候，真正的朋友会站出来，及时给你帮助。", "yǒu xiē rén jué de péng you jiù shì néng hé zì jǐ yī qǐ kuài lè de rén ér wǒ de lǐ jiě shì dāng nǐ yù dào kùn nan de shí hou zhēn zhèng de péng you huì zhàn chu lai jí shí gěi nǐ bāng zhù", "Có người cho rằng bạn là người cùng mình vui vẻ, còn tôi hiểu là: khi bạn gặp khó khăn, người bạn thật sự sẽ đứng ra giúp bạn kịp thời."]
+   ],
+   "luyen": [
+    ["现在越来越多的年轻人愿意旅行结婚，___。", "xiàn zài yuè lái yuè duō de nián qīng rén yuàn yì lǚ xíng jié hūn _", "而", "现在越来越多的年轻人愿意旅行结婚，而不是在饭店请很多客人吃饭。", "xiàn zài yuè lái yuè duō de nián qīng rén yuàn yì lǚ xíng jié hūn ér bù shì zài fàn diàn qǐng hěn duō kè rén chī fàn", "Ngày càng nhiều bạn trẻ muốn cưới bằng một chuyến du lịch, chứ không mời nhiều khách ăn tiệc ở nhà hàng."],
+    ["老年人喜欢往回看，想一想过去的事情；___。", "lǎo nián rén xǐ huan wǎng huí kàn xiǎng yī xiǎng guò qù de shì qing _", "而", "老年人喜欢往回看，想一想过去的事情；而年轻人喜欢往前看，想一想将来的事情。", "lǎo nián rén xǐ huan wǎng huí kàn xiǎng yī xiǎng guò qù de shì qing ér nián qīng rén xǐ huan wǎng qián kàn xiǎng yī xiǎng jiāng lái de shì qing", "Người già thích nhìn lại, nghĩ về chuyện đã qua; còn người trẻ thích nhìn về phía trước, nghĩ chuyện tương lai."],
+    ["有的地方一年四季都可以见到雪，___。", "yǒu de dì fang yī nián sì jì dōu kě yǐ jiàn dào xuě _", "而", "有的地方一年四季都可以见到雪，而有的地方从来不下雪。", "yǒu de dì fang yī nián sì jì dōu kě yǐ jiàn dào xuě ér yǒu de dì fang cóng lái bù xià xuě", "Có nơi bốn mùa đều thấy tuyết, còn có nơi chưa bao giờ có tuyết."]
+   ]
+  }
+ ],
+ "soSanh": [
+  {
+   "tu": ["差不多", "几乎"],
+   "sauNguPhap": 2,
+   "giong": "Đều là phó từ, chỉ mức độ rất gần, gần giống; đều làm trạng ngữ được.",
+   "viDuGiong": [
+    ["他汉语说得很好，差不多/几乎跟中国人一样。", "tā Hàn yǔ shuō de hěn hǎo chà bu duō jī hū gēn Zhōng guó rén yī yàng", "Anh ấy nói tiếng Trung rất giỏi, gần như giống người Trung Quốc."]
+   ],
+   "khac": [
+    {
+     "y": "差不多 có thể đứng ngay trước tính từ một âm tiết; còn với 几乎, trước hoặc sau tính từ phải có thêm từ khác.",
+     "viDu": [
+      ["他们俩差不多高。", "tā men liǎ chà bu duō gāo", "Hai người họ cao gần bằng nhau."],
+      ["他们俩几乎一样高。", "tā men liǎ jī hū yī yàng gāo", "Hai người họ gần như cao bằng nhau."],
+      ["他比我几乎高了一头。", "tā bǐ wǒ jī hū gāo le yī tóu", "Anh ấy cao hơn tôi gần một cái đầu."]
+     ]
+    },
+    {
+     "y": "差不多 có thể đứng trước số lượng, nghĩa là xấp xỉ con số đó; 几乎 không dùng như vậy.",
+     "viDu": [
+      ["李老师差不多六十岁了。", "Lǐ lǎo shī chà bu duō liù shí suì le", "Thầy Lý khoảng sáu mươi tuổi rồi."]
+     ]
+    },
+    {
+     "y": "差不多 còn là tính từ làm vị ngữ: chênh lệch không nhiều, gần giống; 几乎 không có cách dùng này.",
+     "viDu": [
+      ["姐妹俩性格差不多。", "jiě mèi liǎ xìng gé chà bu duō", "Hai chị em tính cách gần giống nhau."]
+     ]
+    },
+    {
+     "y": "几乎 có thể chỉ việc người nói không mong muốn suýt xảy ra nhưng cuối cùng không xảy ra (suýt nữa); 差不多 không có cách dùng này.",
+     "viDu": [
+      ["这件事我几乎忘了告诉你了。", "zhè jiàn shì wǒ jī hū wàng le gào su nǐ le", "Chuyện này suýt nữa tôi quên nói với bạn."]
+     ]
+    }
+   ],
+   "baiTap": [
+    ["这件事我们班___人人都知道。", "zhè jiàn shì wǒ men bān _ rén rén dōu zhī dào", [true, true]],
+    ["这次考试他们俩的成绩___。", "zhè cì kǎo shì tā men liǎ de chéng jì _", [true, false]],
+    ["今天早上起床晚了，上课___迟到了。", "jīn tiān zǎo shang qǐ chuáng wǎn le shàng kè _ chí dào le", [false, true]],
+    ["我的房间跟这个教室___大。", "wǒ de fáng jiān gēn zhè ge jiào shì _ dà", [true, false]],
+    ["要不是你给我打电话，我___忘了咱俩见面的事。", "yào bu shì nǐ gěi wǒ dǎ diàn huà wǒ _ wàng le zán liǎ jiàn miàn de shì", [false, true]]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo bài khoá",
+   "cau": [
+    ["马克刚来中国的时候适应这儿的生活吗？现在呢？", "Mǎ kè gāng lái Zhōng guó de shí hou shì yìng zhèr _ de shēng huó ma xiàn zài ne", "他刚来的时候有点儿不习惯，现在已经慢慢适应了。", "tā gāng lái de shí hou yǒu diǎnr _ bù xí guàn xiàn zài yǐ jīng màn màn shì yìng le", "Lúc mới đến anh ấy hơi chưa quen, giờ đã dần thích nghi rồi."],
+    ["马克新交的中国朋友怎么样？", "Mǎ kè xīn jiāo de Zhōng guó péng you zěn me yàng", "他们常常一起看书、逛街、踢足球，他还给马克发一些幽默短信。", "tā men cháng cháng yī qǐ kàn shū guàng jiē tī zú qiú tā hái gěi Mǎ kè fā yī xiē yōu mò duǎn xìn", "Họ hay cùng đọc sách, dạo phố, đá bóng; anh bạn ấy còn gửi cho Mark mấy tin nhắn hài hước."],
+    ["小李为什么给小林打电话？", "xiǎo Lǐ wèi shén me gěi xiǎo Lín dǎ diàn huà", "因为星期天有同学聚会，小李想问小林能不能来。", "yīn wèi xīng qī tiān yǒu tóng xué jù huì xiǎo Lǐ xiǎng wèn xiǎo Lín néng bu néng lái", "Vì chủ nhật có buổi họp lớp, Tiểu Lý muốn hỏi Tiểu Lâm có đến được không."],
+    ["他们什么时候聚会？在哪儿聚会？", "tā men shén me shí hou jù huì zài nǎr _ jù huì", "星期天六点半，在学校门口那个饭店。", "xīng qī tiān liù diǎn bàn zài xué xiào mén kǒu nà ge fàn diàn", "Sáu rưỡi chủ nhật, ở nhà hàng trước cổng trường."],
+    ["王静看到上大学时的照片会想起什么？", "Wáng Jìng kàn dào shàng dà xué shí de zhào piàn huì xiǎng qǐ shén me", "她会想起过去那段快乐的日子。", "tā huì xiǎng qǐ guò qù nà duàn kuài lè de rì zi", "Cô ấy nhớ lại những ngày vui vẻ ngày trước."],
+    ["毕业以后，孙月跟她上大学时最好的朋友还经常联系吗？", "bì yè yǐ hòu Sūn Yuè gēn tā shàng dà xué shí zuì hǎo de péng you hái jīng cháng lián xì ma", "不经常联系，她们俩已经好久没联系了。", "bù jīng cháng lián xì tā men liǎ yǐ jīng hǎo jiǔ méi lián xì le", "Không thường xuyên, hai người đã lâu lắm không liên lạc."],
+    ["如果没有朋友，我们的生活会怎么样？", "rú guǒ méi yǒu péng you wǒ men de shēng huó huì zěn me yàng", "我们的生活一定会非常无聊。", "wǒ men de shēng huó yī dìng huì fēi cháng wú liáo", "Cuộc sống của chúng ta chắc chắn sẽ rất nhàm chán."],
+    ["怎样才能交到更多的朋友？", "zěn yàng cái néng jiāo dào gèng duō de péng you", "要有好脾气，还要经常跟周围的人交流。", "yào yǒu hǎo pí qi hái yào jīng cháng gēn zhōu wéi de rén jiāo liú", "Phải có tính khí tốt, còn phải thường xuyên giao lưu với người xung quanh."],
+    ["什么是真正的朋友？", "shén me shì zhēn zhèng de péng you", "当你遇到困难的时候，真正的朋友会及时给你帮助；当你难过的时候，真正的朋友会陪在你身边。", "dāng nǐ yù dào kùn nan de shí hou zhēn zhèng de péng you huì jí shí gěi nǐ bāng zhù dāng nǐ nán guò de shí hou zhēn zhèng de péng you huì péi zài nǐ shēn biān", "Khi bạn gặp khó khăn, người bạn thật sự sẽ kịp thời giúp bạn; khi bạn buồn, họ sẽ ở bên bạn."],
+    ["关于朋友，你的理解是什么？", "guān yú péng you nǐ de lǐ jiě shì shén me", "我觉得真正的朋友应该像镜子，能帮我看到自己的缺点。", "wǒ jué de zhēn zhèng de péng you yīng gāi xiàng jìng zi néng bāng wǒ kàn dào zì jǐ de quē diǎn", "Tôi nghĩ bạn thật sự nên như tấm gương, giúp tôi thấy khuyết điểm của mình."]
+   ]
+  },
+  {
+   "loai": "ke-lai",
+   "tieuDe": "Kể lại bài khoá (đóng vai nhân vật)",
+   "cau": [
+    ["我叫马克，我来中国快一年了。……", "wǒ jiào Mǎ kè wǒ lái Zhōng guó kuài yī nián le _", "Bài khoá 1 · vai Mark"],
+    ["小李打电话告诉我星期天同学聚会，……", "xiǎo Lǐ dǎ diàn huà gào su wǒ xīng qī tiān tóng xué jù huì _", "Bài khoá 2 · vai Tiểu Lâm"],
+    ["今天我看了王静上大学时的照片，……", "jīn tiān wǒ kàn le Wáng Jìng shàng dà xué shí de zhào piàn _", "Bài khoá 3 · vai Tôn Nguyệt"]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": ["周围", "理解", "无聊", "适应", "镜子"],
+     "cau": [
+      ["每个人对幸福都有不同的___。", "měi ge rén duì xìng fú dōu yǒu bù tóng de _", "理解", "Mỗi người đều có cách hiểu khác nhau về hạnh phúc."],
+      ["我喜欢现在住的地方，很方便。不像以前住的地方，___一个超市都没有。", "wǒ xǐ huan xiàn zài zhù de dì fang hěn fāng biàn bù xiàng yǐ qián zhù de dì fang _ yī ge chāo shì dōu méi yǒu", "周围", "Tôi thích chỗ ở hiện giờ, rất tiện. Không như chỗ ở trước, xung quanh chẳng có lấy một siêu thị."],
+      ["生活就像___，你对它笑，它也对你笑；如果你对它哭，它也对你哭。", "shēng huó jiù xiàng _ nǐ duì tā xiào tā yě duì nǐ xiào rú guǒ nǐ duì tā kū tā yě duì nǐ kū", "镜子", "Cuộc sống như tấm gương: bạn cười với nó, nó cũng cười với bạn; bạn khóc với nó, nó cũng khóc với bạn."],
+      ["周末总是一个人在家太___了，你应该找朋友出去逛逛街、看看电影、吃吃饭。", "zhōu mò zǒng shì yī ge rén zài jiā tài _ le nǐ yīng gāi zhǎo péng you chū qu guàng guang jiē kàn kan diàn yǐng chī chi fàn", "无聊", "Cuối tuần cứ ở nhà một mình thì chán quá, bạn nên rủ bạn bè ra ngoài dạo phố, xem phim, ăn uống."],
+      ["我刚来这儿的时候很不___，后来慢慢习惯了，也交到了很多朋友，我越来越喜欢这儿的生活了。", "wǒ gāng lái zhèr _ de shí hou hěn bù _ hòu lái màn màn xí guàn le yě jiāo dào le hěn duō péng you wǒ yuè lái yuè xǐ huan zhèr _ de shēng huó le", "适应", "Hồi mới đến đây tôi rất không quen, sau dần quen, cũng kết được nhiều bạn, tôi ngày càng thích cuộc sống ở đây."]
+     ]
+    },
+    {
+     "tu": ["好像", "麻烦", "联系", "平时", "陪"],
+     "cau": [
+      ["A：上车吧，我送你。B：不___你了，我坐出租车回去。", "shàng chē ba wǒ sòng nǐ bù _ nǐ le wǒ zuò chū zū chē huí qu", "麻烦", "A: Lên xe đi, tôi đưa bạn về. B: Không dám phiền bạn, tôi đi taxi về."],
+      ["A：周末的同学聚会你参加吗？B：当然，有几个同学毕业后就没___了，正好借这个机会见见。", "zhōu mò de tóng xué jù huì nǐ cān jiā ma dāng rán yǒu jǐ ge tóng xué bì yè hòu jiù méi _ le zhèng hǎo jiè zhè ge jī huì jiàn jian", "联系", "A: Họp lớp cuối tuần bạn có đi không? B: Có chứ, có mấy bạn từ lúc tốt nghiệp không liên lạc, nhân dịp này gặp nhau."],
+      ["A：都九点了，你怎么还不起床？B：昨晚看足球比赛看到两点半，这不是周六吗？___哪能睡到九点？", "dōu jiǔ diǎn le nǐ zěn me hái bù qǐ chuáng zuó wǎn kàn zú qiú bǐ sài kàn dào liǎng diǎn bàn zhè bù shì zhōu liù ma _ nǎ néng shuì dào jiǔ diǎn", "平时", "A: Chín giờ rồi, sao còn chưa dậy? B: Tối qua xem bóng đá đến hai rưỡi, chẳng phải hôm nay thứ Bảy sao? Ngày thường làm gì được ngủ đến chín giờ?"],
+      ["A：小李，那个女孩儿是谁啊？你认识？B：应该不认识，但是___在哪儿见过。", "xiǎo Lǐ nà ge nǚ háir _ shì shéi a nǐ rèn shi yīng gāi bù rèn shi dàn shì _ zài nǎr _ jiàn guo", "好像", "A: Tiểu Lý, cô gái kia là ai thế? Cậu quen à? B: Chắc là không quen, nhưng hình như đã gặp ở đâu rồi."],
+      ["A：经理，我丈夫生病了。我想请一天假，___他去医院看看。B：好，你先把家里照顾好，工作的事别担心。", "jīng lǐ wǒ zhàng fu shēng bìng le wǒ xiǎng qǐng yī tiān jià _ tā qù yī yuàn kàn kan hǎo nǐ xiān bǎ jiā li zhào gù hǎo gōng zuò de shì bié dān xīn", "陪", "A: Thưa giám đốc, chồng tôi bị ốm. Tôi muốn xin nghỉ một ngày để đưa anh ấy đi viện. B: Được, cô cứ lo việc nhà trước, việc công ty đừng lo."]
+     ]
+    }
+   ]
+  }
+ ],
+ "moRong": {
+  "chu": "系",
+  "tu": [["联系", "lián xì"], ["关系", "guān xi"], ["没关系", "méi guān xi"]],
+  "viDu": [
+   ["A：喂，喂，你在哪儿呢？怎么听不清楚你说话？B：我现在在火车站，人太多了，过会儿我再跟你联系吧。", "wèi wèi nǐ zài nǎr _ ne zěn me tīng bu qīng chu nǐ shuō huà wǒ xiàn zài zài huǒ chē zhàn rén tài duō le guò huìr _ wǒ zài gēn nǐ lián xì ba", "A: Alô, alô, cậu đang ở đâu thế? Sao nghe không rõ cậu nói gì? B: Mình đang ở ga tàu, đông người quá, lát nữa mình liên lạc lại nhé."],
+   ["A：你和她关系那么好，能帮我介绍一下吗？B：没问题，下次我们学校开舞会时我叫你来。", "nǐ hé tā guān xi nà me hǎo néng bāng wǒ jiè shào yī xià ma méi wèn tí xià cì wǒ men xué xiào kāi wǔ huì shí wǒ jiào nǐ lái", "A: Cậu với cô ấy thân thế, giới thiệu giúp mình được không? B: Không vấn đề, lần sau trường mình tổ chức dạ hội mình gọi cậu đến."],
+   ["A：你怎么了？是不是太累了？B：我可能有点儿发烧，没关系，休息一下就好了。", "nǐ zěn me le shì bu shì tài lèi le wǒ kě néng yǒu diǎnr _ fā shāo méi guān xi xiū xi yī xià jiù hǎo le", "A: Bạn sao thế? Có phải mệt quá không? B: Có lẽ tôi hơi sốt, không sao, nghỉ một lát là khỏi."]
+  ],
+  "baiTap": {
+   "tu": ["联系", "关系", "没关系"],
+   "cau": [
+    ["A：奇怪，我记得这条街上有一个咖啡馆。B：___，我们找个地方坐坐就行。", "qí guài wǒ jì de zhè tiáo jiē shang yǒu yī ge kā fēi guǎn _ wǒ men zhǎo ge dì fang zuò zuo jiù xíng", "没关系", "A: Lạ thật, tôi nhớ con phố này có một quán cà phê. B: Không sao, mình tìm chỗ nào ngồi là được."],
+    ["A：你好，请问小李在家吗？B：他不在家，他游泳去了。A：好的，那我过一会儿再___他吧，谢谢，再见。", "nǐ hǎo qǐng wèn xiǎo Lǐ zài jiā ma tā bù zài jiā tā yóu yǒng qù le hǎo de nà wǒ guò yī huìr _ zài _ tā ba xiè xie zài jiàn", "联系", "A: Chào bạn, cho hỏi Tiểu Lý có nhà không? B: Cậu ấy không có nhà, đi bơi rồi. A: Vâng, vậy lát nữa tôi liên lạc lại với cậu ấy, cảm ơn, tạm biệt."],
+    ["A：你们两个的___很不错？B：是，在我们班里，她是我最好的朋友。", "nǐ men liǎng ge de _ hěn bù cuò shì zài wǒ men bān li tā shì wǒ zuì hǎo de péng you", "关系", "A: Quan hệ của hai bạn tốt lắm nhỉ? B: Vâng, trong lớp cô ấy là bạn thân nhất của tôi."]
+   ]
+  }
+ },
+ "vanDung": {
+  "tieuDe": "Hỏi nhau về bạn bè, giới thiệu bạn thân",
+  "viDu": [
+   ["", "你有中国朋友吗？", "nǐ yǒu Zhōng guó péng you ma", "Bạn có bạn người Trung Quốc không?"],
+   ["", "你们是怎么认识的？", "nǐ men shì zěn me rèn shi de", "Hai bạn quen nhau thế nào?"],
+   ["", "他/她的性格怎么样？", "tā tā de xìng gé zěn me yàng", "Tính cách bạn ấy thế nào?"],
+   ["", "你们经常一起做什么？", "nǐ men jīng cháng yī qǐ zuò shén me", "Các bạn thường cùng làm gì?"],
+   ["", "你最好的朋友是什么样的？", "nǐ zuì hǎo de péng you shì shén me yàng de", "Bạn thân nhất của bạn là người thế nào?"],
+   ["", "如果你想交中国朋友，你打算怎么做？", "rú guǒ nǐ xiǎng jiāo Zhōng guó péng you nǐ dǎ suàn zěn me zuò", "Nếu muốn kết bạn với người Trung Quốc, bạn định làm thế nào?"]
+  ],
+  "cauTruc": [
+   ["共同的爱好和习惯", "gòng tóng de ài hào hé xí guàn", "sở thích và thói quen chung"],
+   ["想起过去那段快乐的日子", "xiǎng qǐ guò qù nà duàn kuài lè de rì zi", "nhớ lại những ngày vui vẻ ngày xưa"],
+   ["我们还是经常联系的", "wǒ men hái shì jīng cháng lián xì de", "chúng tôi vẫn thường xuyên liên lạc"],
+   ["我们已经好久没联系了", "wǒ men yǐ jīng hǎo jiǔ méi lián xì le", "chúng tôi đã lâu lắm không liên lạc"],
+   ["当我遇到困难的时候", "dāng wǒ yù dào kùn nan de shí hou", "khi tôi gặp khó khăn"],
+   ["当我无聊或者难过的时候", "dāng wǒ wú liáo huò zhě nán guò de shí hou", "khi tôi buồn chán hay buồn bã"],
+   ["及时给我帮助", "jí shí gěi wǒ bāng zhù", "kịp thời giúp đỡ tôi"],
+   ["真正的友谊", "zhēn zhèng de yǒu yì", "tình bạn thật sự"]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": ["在家靠父母，出门靠朋友", "Ở nhà nhờ cha mẹ, ra ngoài nhờ bạn bè"],
+  "noiDung": "Người Trung Quốc có câu tục ngữ \"在家靠父母，出门靠朋友\" (ở nhà nhờ cha mẹ, ra ngoài nhờ bạn bè). Bạn bè rất quan trọng trong cuộc sống; kết bạn vừa là một nét văn hoá, vừa là cả một môn học. Quan niệm kết bạn của người Trung Quốc gói trong tám chữ \"有福同享，有难同当\" (có phúc cùng hưởng, có hoạ cùng chịu): có chuyện vui thì kể ra để chia sẻ với bạn, có khó khăn thì nói ra để cùng bạn tìm cách giải quyết. Nghĩ cho người khác nhiều hơn, đặt mình vào vị trí người khác mà nhìn vấn đề thì dễ có được tình bạn. Câu \"Có phúc cùng hưởng, có hoạ cùng chia\" của tiếng Việt cũng mang ý tương tự.",
+  "cau": [
+   ["在家靠父母，出门靠朋友", "zài jiā kào fù mǔ chū mén kào péng you"],
+   ["有福同享，有难同当", "yǒu fú tóng xiǎng yǒu nàn tóng dāng"]
+  ]
+ }
+}

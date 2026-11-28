@@ -14,11 +14,10 @@
    tiết và từ vẫn đi qua phatAm() duy nhất.
    ============================================================================= */
 
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 
 import ChuTrung from "../thanh-phan/ChuTrung.jsx";
 import VanBanPha from "../thanh-phan/VanBanPha.jsx";
-import NutLoa from "../thanh-phan/NutLoa.jsx";
 import BieuTuong from "../thanh-phan/BieuTuong.jsx";
 import KhungTapViet from "../thanh-phan/KhungTapViet.jsx";
 import NhomCau from "../thi-thu/CauHoiThi.jsx";
@@ -26,72 +25,39 @@ import { traLoiDung } from "../thi-thu/duLieuThiThu.js";
 import { coAmTiet, NGON_NGU, phatAm, taiDanhSachAmTiet } from "../am-thanh/phatAm.js";
 import { tachThanh } from "../am-thanh/dauThanh.js";
 import { taiChuHan, taiNguPhap } from "../du-lieu/taiDuLieu.js";
-import { tronNgauNhien } from "../luyen-tap/tienIch.js";
 import BaiKhong from "./BaiKhong.jsx";
+import { BuoiChuHanCap4, cauHoiNguPhap, cauHoiTuVung, KiemTraBuoi } from "./HocTheoPhan.jsx";
+import {
+  Anh,
+  CapCtx,
+  Cau,
+  DanhSachTu,
+  DoanAm,
+  KhoiDong,
+  KiemTraNhanh,
+  Muc,
+  NutKiemTra,
+  useCap,
+} from "./ThanhPhanChung.jsx";
+import {
+  BuoiBaiKhoaCap4,
+  BuoiLuyenTapCap4,
+  BuoiNguPhapCap4,
+  BuoiOnTapCap4,
+  BuoiTuVungCap4,
+} from "./BuoiCap4.jsx";
 import {
   CAC_BUOI,
-  duongDanAm,
-  duongDanHinh,
+  cacBuoiCuaCap,
   ghiXongBuoi,
-  hanVietCuaTu,
   maBai,
   taiBai,
   taiHanViet,
-  THU_MUC_BAI_TAP,
+  thuMucBaiTap,
 } from "./duLieuCoBan.js";
 
-/* ---------------------------------------------------------------------------
-   Tiện ích nhỏ
-   --------------------------------------------------------------------------- */
-
-/** { trung, pinyin: [...] } → dạng ChuTrung dùng. */
-const amTiet = (c) => Array.from(c.trung).map((chu, i) => ({ chu, pinyin: c.pinyin?.[i] ?? "" }));
-
-function Cau({ c, co }) {
-  return <ChuTrung amTiet={amTiet(c)} ghiChuBienDieu={c.ghiChuBienDieu} co={co} />;
-}
-
-function Muc({ tieuDe, phu, children }) {
-  return (
-    <section className="border-vien bg-nen-noi flex flex-col gap-3 rounded-[var(--bo-goc)] border p-4">
-      {tieuDe && (
-        <header>
-          <h3 className="m-0 text-[length:var(--co-chu-latin)] font-bold">
-            <VanBanPha noiDung={tieuDe} />
-          </h3>
-          {phu && (
-            <p className="text-chu-mo m-0 text-[length:var(--co-chu-latin-nho)]">
-              <VanBanPha noiDung={phu} />
-            </p>
-          )}
-        </header>
-      )}
-      {children}
-    </section>
-  );
-}
-
-/** Âm thanh cả đoạn của sách (hội thoại, bài nghe). */
-function DoanAm({ ma }) {
-  if (!ma) return null;
-  return (
-    <audio controls preload="none" src={duongDanAm(ma)} className="h-10 w-full">
-      Trình duyệt không phát được âm thanh.
-    </audio>
-  );
-}
-
-function Anh({ bai, ten, className = "" }) {
-  if (!ten) return null;
-  return (
-    <img
-      src={duongDanHinh(bai, ten)}
-      alt=""
-      loading="lazy"
-      className={`rounded-[var(--bo-goc-nho)] bg-white object-contain ${className}`}
-    />
-  );
-}
+/* Các thành phần dùng chung (Cau, Muc, DoanAm, Anh, DanhSachTu, NutKiemTra...) nằm ở
+   ThanhPhanChung.jsx; các buổi riêng của HSK 4 nằm ở BuoiCap4.jsx. */
 
 /**
  * Nút đọc một nhóm âm tiết ("mā má mǎ mà", "nǐ hǎo"). Chỉ hiện khi MỌI âm tiết
@@ -129,32 +95,10 @@ function NutDocAmTiet({ chuoi }) {
    BUỔI 1 · HỘI THOẠI
    --------------------------------------------------------------------------- */
 function BuoiHoiThoai({ bai }) {
-  const [traLoi, setTraLoi] = useState({});
-  const [xemLai, setXemLai] = useState(false);
-  const kd = bai.khoiDong;
-  // Khởi động của sách = ghép từ với ảnh A–F: dựng thành một nhóm "ghep-hinh"
-  const nhomKhoiDong = kd && {
-    tieuDe: "热身",
-    kieu: "ghep-hinh",
-    luaChon: kd.anh.map((ten, i) => ({ ma: "ABCDEFGH"[i], hinh: `bai-${String(bai.bai).padStart(2, "0")}/${ten}.webp` })),
-    cau: kd.tu.map((t, i) => ({ so: i + 1, dong: [amTiet(t).map((a) => [a.chu, a.pinyin])], dapAn: t.dapAn })),
-  };
-
   return (
     <div className="flex flex-col gap-4">
-      {nhomKhoiDong && (
-        <Muc tieuDe="Khởi động" phu="Chọn ảnh hợp với từng từ (đáp án suy từ ảnh, chưa được duyệt).">
-          <NhomCau
-            maDe={THU_MUC_BAI_TAP}
-            phanMa="doc"
-            nhom={nhomKhoiDong}
-            traLoi={traLoi}
-            chon={(so, gt) => setTraLoi((t) => ({ ...t, [so]: gt }))}
-            xemLai={xemLai}
-          />
-          <NutKiemTra xemLai={xemLai} setXemLai={setXemLai} datLai={() => setTraLoi({})} />
-        </Muc>
-      )}
+      {/* Khởi động của sách = ghép từ với ảnh A–F (dựng thành nhóm "ghep-hinh") */}
+      <KhoiDong bai={bai} phu="Chọn ảnh hợp với từng từ (đáp án suy từ ảnh, chưa được duyệt)." />
 
       {bai.hoiThoai.map((h) => (
         <Muc
@@ -273,7 +217,7 @@ function BuoiPhatAm({ bai }) {
             </div>
           )}
 
-          {(p.loai === "thanh-dieu" || p.loai === "thanh-nhe" || p.loai === "er-hoa" || p.loai === "phoi-thanh") && (
+          {(p.loai === "thanh-dieu" || p.loai === "thanh-nhe" || p.loai === "er-hoa" || p.loai === "phoi-thanh" || p.loai === "trong-am") && (
             <div className="flex flex-wrap gap-3">
               {(p.viDu ?? []).map((v, k) =>
                 Array.isArray(v) ? (
@@ -344,32 +288,6 @@ function BuoiPhatAm({ bai }) {
 /* ---------------------------------------------------------------------------
    BUỔI 3 · TỪ VỰNG
    --------------------------------------------------------------------------- */
-function DanhSachTu({ ds, hanViet = null }) {
-  if (!ds?.length) return null;
-  return (
-    <ul className="m-0 flex list-none flex-col p-0">
-      {ds.map((t) => {
-        const hv = hanViet ? hanVietCuaTu(t.trung, hanViet) : null;
-        return (
-          <li key={t.trung} className="border-vien flex items-center gap-3 border-t py-2 first:border-t-0">
-            <div className="min-w-0 flex-1">
-              <Cau c={t} />
-              <p className="m-0 text-[length:var(--co-chu-latin-nho)] leading-snug">
-                {t.tuLoai && <span className="text-chu-mo">{t.tuLoai} · </span>}
-                {t.viet}
-                {hv && <span className="text-chu-mo"> · Hán Việt: {hv}</span>}
-                {t.boSung && <span className="text-chu-mo"> · từ bổ sung của sách</span>}
-                {t.capHsk > 1 && <span className="text-chu-mo"> · HSK {t.capHsk}</span>}
-              </p>
-            </div>
-            <NutLoa noiDung={t.trung} anKhiChuaCoAm co={36} />
-          </li>
-        );
-      })}
-    </ul>
-  );
-}
-
 function BuoiTuVung({ bai, hanViet }) {
   const tuSach = bai.hoiThoai.flatMap((h) => h.tuMoi);
   const tenRieng = bai.hoiThoai.flatMap((h) => h.tenRieng ?? []);
@@ -556,42 +474,9 @@ function BuoiChuNguPhap({ bai }) {
 /* ---------------------------------------------------------------------------
    BUỔI 5 · LUYỆN TẬP
    --------------------------------------------------------------------------- */
-function NutKiemTra({ xemLai, setXemLai, datLai, diem = null }) {
-  return (
-    <div className="flex flex-wrap items-center gap-3">
-      {xemLai ? (
-        <>
-          {diem && (
-            <span className="font-bold">
-              Đúng {diem[0]}/{diem[1]}
-            </span>
-          )}
-          <button
-            type="button"
-            onClick={() => {
-              datLai();
-              setXemLai(false);
-            }}
-            className="border-vien inline-flex items-center gap-1 rounded-[var(--bo-goc-tron)] border px-4 py-2"
-          >
-            <BieuTuong ten="lam-lai" co={16} /> Làm lại
-          </button>
-        </>
-      ) : (
-        <button
-          type="button"
-          onClick={() => setXemLai(true)}
-          className="bg-nhan text-chu-tren-nhan inline-flex items-center gap-1 rounded-[var(--bo-goc-tron)] px-5 py-2 font-bold"
-        >
-          <BieuTuong ten="kiem-tra" co={16} /> Kiểm tra
-        </button>
-      )}
-    </div>
-  );
-}
-
 /** Các dạng riêng của khoá này (phần hiển thị Thi thử không có). */
 function NhomRieng({ nhom, traLoi, chon, xemLai }) {
+  const cap = useCap();
   const vien = (so, gt) =>
     xemLai && gt === nhom.cau.find((c) => c.so === so)?.dapAn
       ? "border-dung border-2"
@@ -642,7 +527,7 @@ function NhomRieng({ nhom, traLoi, chon, xemLai }) {
           return (
             <li key={c.so} className="flex flex-wrap items-center gap-3">
               <span className="w-7 font-bold tabular-nums">{c.so}.</span>
-              {c.hinh && <img src={`${THU_MUC_BAI_TAP}hinh/${c.hinh}`} alt="" className="h-20 w-24 rounded-[var(--bo-goc-nho)] bg-white object-contain" />}
+              {c.hinh && <img src={`${thuMucBaiTap(cap)}hinh/${c.hinh}`} alt="" className="h-20 w-24 rounded-[var(--bo-goc-nho)] bg-white object-contain" />}
               {c.sau && (
                 // 不 / 一 + chữ sau: pinyin của 不/一 là chỗ phải trả lời nên để "?"
                 <ChuTrung
@@ -677,6 +562,7 @@ function NhomRieng({ nhom, traLoi, chon, xemLai }) {
 const KIEU_RIENG = new Set(["doc-theo", "doan-hinh", "chon-am", "danh-thanh-bu", "danh-thanh-yi"]);
 
 function PhanBaiTap({ phanMa, ten, phan }) {
+  const cap = useCap();
   const [traLoi, setTraLoi] = useState({});
   const [xemLai, setXemLai] = useState(false);
   const chon = (so, gt) => setTraLoi((t) => ({ ...t, [so]: gt }));
@@ -696,7 +582,7 @@ function PhanBaiTap({ phanMa, ten, phan }) {
         ) : (
           <NhomCau
             key={i}
-            maDe={THU_MUC_BAI_TAP}
+            maDe={thuMucBaiTap(cap)}
             phanMa={phanMa}
             nhom={n}
             traLoi={traLoi}
@@ -745,48 +631,10 @@ function BuoiLuyenTap({ bai }) {
    BUỔI 6 · ÔN TẬP
    --------------------------------------------------------------------------- */
 function BuoiOnTap({ bai }) {
-  // Trắc nghiệm nghĩa: mỗi từ mới của bài, chọn nghĩa đúng trong 4 (nghĩa sai lấy từ các từ khác)
-  const cauHoi = useMemo(() => {
-    const tu = [...bai.hoiThoai.flatMap((h) => h.tuMoi), ...(bai.tuBoSung2025 ?? [])].filter((t) => t.viet);
-    return tronNgauNhien(tu)
-      .slice(0, 10)
-      .map((t) => ({
-        tu: t,
-        luaChon: tronNgauNhien([t.viet, ...tronNgauNhien(tu.filter((x) => x.viet !== t.viet)).slice(0, 3).map((x) => x.viet)]),
-      }));
-  }, [bai]);
-  const [chon, setChon] = useState({});
-  const soDung = cauHoi.filter((c, i) => chon[i] === c.tu.viet).length;
-  const xong = Object.keys(chon).length === cauHoi.length;
-
   return (
     <div className="flex flex-col gap-4">
-      <Muc tieuDe="Kiểm tra nhanh: chọn nghĩa đúng" phu={xong ? `Đúng ${soDung}/${cauHoi.length}` : `${cauHoi.length} câu`}>
-        {cauHoi.map((c, i) => (
-          <div key={c.tu.trung} className="border-vien flex flex-col gap-2 border-t pt-3 first:border-t-0 first:pt-0">
-            <Cau c={c.tu} />
-            <div className="grid grid-cols-2 gap-2">
-              {c.luaChon.map((lc) => {
-                const daChon = chon[i] != null;
-                const dung = lc === c.tu.viet;
-                const vien = !daChon ? "border-vien" : dung ? "border-dung border-2" : chon[i] === lc ? "border-sai border-2" : "border-vien";
-                return (
-                  <button
-                    key={lc}
-                    type="button"
-                    disabled={daChon}
-                    onClick={() => setChon((t) => ({ ...t, [i]: lc }))}
-                    className={`bg-nen-noi rounded-[var(--bo-goc-nho)] border px-3 py-2 text-left text-[length:var(--co-chu-latin-nho)] disabled:opacity-100 ${vien}`}
-                  >
-                    {daChon && dung ? "✓ " : daChon && chon[i] === lc ? "✗ " : ""}
-                    {lc}
-                  </button>
-                );
-              })}
-            </div>
-          </div>
-        ))}
-      </Muc>
+      {/* Trắc nghiệm nghĩa: mỗi từ mới của bài, chọn nghĩa đúng trong 4 */}
+      <KiemTraNhanh bai={bai} />
 
       {bai.vanDung && (
         <Muc tieuDe={`Vận dụng: ${bai.vanDung.tieuDe}`} phu="Tự nói thành tiếng, thay bằng thông tin của bạn">
@@ -816,13 +664,13 @@ function BuoiOnTap({ bai }) {
 /* ---------------------------------------------------------------------------
    KHUNG BÀI HỌC
    --------------------------------------------------------------------------- */
-export default function BaiHocCoBan({ soBai, uid, tienDo, capNhatTienDo, quayLai }) {
+export default function BaiHocCoBan({ cap = 1, soBai, uid, tienDo, capNhatTienDo, quayLai }) {
   const [bai, setBai] = useState(null);
   const [loi, setLoi] = useState(false);
   const [hanViet, setHanViet] = useState({});
-  const daXong = tienDo[maBai(soBai)] ?? [];
-  // Bài 0 có 2 buổi riêng (bai-00.json), các bài khác 6 buổi chung
-  const cacBuoi = bai?.buoi ? bai.buoi.map(({ so, ten, moTa }) => ({ so, ten, moTa })) : CAC_BUOI;
+  const daXong = tienDo[maBai(soBai, cap)] ?? [];
+  // Bài 0 (chỉ HSK 1) có 2 buổi riêng (bai-00.json), các bài khác 6 buổi chung
+  const cacBuoi = bai?.buoi ? bai.buoi.map(({ so, ten, moTa }) => ({ so, ten, moTa })) : cacBuoiCuaCap(cap);
   // Mở bài: vào buổi đầu tiên chưa xong
   const [buoi, setBuoi] = useState(() => {
     const soBuoi = soBai === 0 ? 2 : CAC_BUOI.length; // Bài 0 chỉ có 2 buổi
@@ -831,21 +679,32 @@ export default function BaiHocCoBan({ soBai, uid, tienDo, capNhatTienDo, quayLai
   });
 
   useEffect(() => {
-    taiBai(soBai).then(setBai, () => setLoi(true));
+    taiBai(cap, soBai).then(setBai, () => setLoi(true));
     taiHanViet().then(setHanViet);
-  }, [soBai]);
+  }, [cap, soBai]);
 
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [buoi]);
 
+  // Kiểm tra cuối phần (HSK 2, 4 buổi 1–3): buổi đã xong từ trước thì coi như đã đạt
+  const [datKiemTra, setDatKiemTra] = useState({});
+  const daDatBuoi = (so) => !!datKiemTra[so] || daXong.includes(so);
+  const datBuoi1 = useCallback(() => setDatKiemTra((d) => ({ ...d, 1: true })), []);
+  const datBuoi2 = useCallback(() => setDatKiemTra((d) => ({ ...d, 2: true })), []);
+  const datBuoi3 = useCallback(() => setDatKiemTra((d) => ({ ...d, 3: true })), []);
+  const nganHangTuVung = useMemo(() => (bai && cap !== 1 ? cauHoiTuVung(bai) : []), [bai, cap]);
+  const nganHangNguPhap = useMemo(() => (bai && cap !== 1 ? cauHoiNguPhap(bai) : []), [bai, cap]);
+  const chanHoanThanh = cap !== 1 && buoi <= 3 && !daDatBuoi(buoi);
+
   async function hoanThanh() {
-    capNhatTienDo(await ghiXongBuoi(uid, tienDo, soBai, buoi));
+    capNhatTienDo(await ghiXongBuoi(uid, tienDo, soBai, buoi, cap));
     if (buoi < cacBuoi.length) setBuoi(buoi + 1);
     else quayLai();
   }
 
   return (
+    <CapCtx.Provider value={cap}>
     <main className="mx-auto flex min-h-dvh w-full max-w-xl flex-col px-5 pt-4 pb-28">
       <header className="flex items-center gap-3">
         <button
@@ -890,16 +749,55 @@ export default function BaiHocCoBan({ soBai, uid, tienDo, capNhatTienDo, quayLai
             Buổi {buoi}: {cacBuoi[buoi - 1]?.moTa}
           </p>
 
-          {soBai === 0 && <BaiKhong bai={bai} buoi={buoi} />}
-          {soBai > 0 && buoi === 1 && <BuoiHoiThoai bai={bai} />}
-          {soBai > 0 && buoi === 2 && <BuoiPhatAm bai={bai} />}
-          {soBai > 0 && buoi === 3 && <BuoiTuVung bai={bai} hanViet={hanViet} />}
-          {soBai > 0 && buoi === 4 && <BuoiChuNguPhap bai={bai} />}
-          {soBai > 0 && buoi === 5 && <BuoiLuyenTap bai={bai} />}
-          {soBai > 0 && buoi === 6 && <BuoiOnTap bai={bai} />}
+          {cap === 1 && soBai === 0 && <BaiKhong bai={bai} buoi={buoi} />}
+          {/* HSK 1: 6 buổi chung */}
+          {cap === 1 && soBai > 0 && buoi === 1 && <BuoiHoiThoai bai={bai} />}
+          {cap === 1 && soBai > 0 && buoi === 2 && <BuoiPhatAm bai={bai} />}
+          {cap === 1 && soBai > 0 && buoi === 3 && <BuoiTuVung bai={bai} hanViet={hanViet} />}
+          {cap === 1 && soBai > 0 && buoi === 4 && <BuoiChuNguPhap bai={bai} />}
+          {cap === 1 && soBai > 0 && buoi === 5 && <BuoiLuyenTap bai={bai} />}
+          {cap === 1 && soBai > 0 && buoi === 6 && <BuoiOnTap bai={bai} />}
+
+          {/* HSK 2 và HSK 4: học từng phần kiểu Riyi Nihongo (quyết định 18.88). Buổi 1–3 có 5 câu
+              kiểm tra cuối buổi, đúng đủ 5 câu mới hoàn thành được buổi. */}
+          {cap !== 1 && buoi === 1 && (
+            <>
+              <BuoiTuVungCap4 bai={bai} hanViet={hanViet} />
+              <div className="mt-4">
+                <KiemTraBuoi key={`tv-${soBai}`} nganHang={nganHangTuVung} daDat={daDatBuoi(1)} onDat={datBuoi1} />
+              </div>
+            </>
+          )}
+          {cap !== 1 && buoi === 2 && (
+            <>
+              <BuoiNguPhapCap4 bai={bai} />
+              <div className="mt-4">
+                <KiemTraBuoi key={`np-${soBai}`} nganHang={nganHangNguPhap} daDat={daDatBuoi(2)} onDat={datBuoi2} />
+              </div>
+            </>
+          )}
+          {cap !== 1 && buoi === 3 && <BuoiChuHanCap4 bai={bai} hanViet={hanViet} daDat={daDatBuoi(3)} onDat={datBuoi3} />}
+          {cap !== 1 && buoi === 4 && <BuoiBaiKhoaCap4 bai={bai} tu={1} den={99} />}
+          {cap !== 1 && buoi === 5 && <BuoiLuyenTapCap4 bai={bai} />}
+          {cap !== 1 && buoi === 6 && <BuoiOnTapCap4 bai={bai} />}
 
           <p className="text-chu-mo mt-6 text-[length:0.75rem] leading-relaxed">
-            {soBai === 0 ? (
+            {cap === 4 ? (
+              <>
+                Nội dung chọn lọc từ giáo trình <VanBanPha noiDung="HSK标准教程" /> 4. Nghĩa của từ mới theo ngữ cảnh
+                bài; nhãn HSK theo đại cương 2025. Âm Hán Việt: Kai Hanzi HSK × Sino-Vietnamese dataset, CC BY 4.0.
+              </>
+            ) : cap === 3 ? (
+              <>
+                Thứ tự bài, chủ đề, từ mới và điểm ngữ pháp theo giáo trình <VanBanPha noiDung="新HSK教程" /> 3; bài
+                khoá, ví dụ và bài tập do Riyi soạn. Nhãn HSK theo đại cương 2025. Âm Hán Việt: Kai Hanzi HSK × Sino-Vietnamese dataset, CC BY 4.0.
+              </>
+            ) : cap === 2 ? (
+              <>
+                Nội dung chọn lọc từ giáo trình <VanBanPha noiDung="新HSK教程" /> 2. Nghĩa của từ mới theo ngữ cảnh bài;
+                nhãn HSK theo đại cương 2025. Âm Hán Việt: Kai Hanzi HSK × Sino-Vietnamese dataset, CC BY 4.0.
+              </>
+            ) : soBai === 0 ? (
               "Bài 0 do Riyi soạn riêng cho người Việt. Các so sánh với tiếng Việt là gần đúng, đang chờ duyệt. Âm thanh: bộ audio-cmn (CC BY-SA)."
             ) : (
               <>
@@ -915,15 +813,21 @@ export default function BaiHocCoBan({ soBai, uid, tienDo, capNhatTienDo, quayLai
               <button
                 type="button"
                 onClick={hoanThanh}
-                className="nut-hoan-thanh rounded-[var(--bo-goc-tron)] border px-6 py-3 font-bold"
+                disabled={chanHoanThanh}
+                className="nut-hoan-thanh rounded-[var(--bo-goc-tron)] border px-6 py-3 font-bold disabled:opacity-50"
               >
-                {daXong.includes(buoi) ? "Buổi đã xong · " : "Hoàn thành buổi · "}
-                {buoi < cacBuoi.length ? "sang buổi tiếp" : "về lộ trình"}
+                {chanHoanThanh
+                  ? "Đúng 5 câu kiểm tra để hoàn thành"
+                  : <>
+                      {daXong.includes(buoi) ? "Buổi đã xong · " : "Hoàn thành buổi · "}
+                      {buoi < cacBuoi.length ? "sang buổi tiếp" : "về lộ trình"}
+                    </>}
               </button>
             </div>
           </div>
         </>
       )}
     </main>
+    </CapCtx.Provider>
   );
 }

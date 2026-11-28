@@ -1,0 +1,304 @@
+{
+ "bai": 9,
+ "trang": [
+  83,
+  92
+ ],
+ "anhCat": {
+  "bt-09-d1-A": [
+   88,
+   0.241,
+   0.253,
+   0.456,
+   0.341
+  ],
+  "bt-09-d1-B": [
+   88,
+   0.649,
+   0.252,
+   0.865,
+   0.339
+  ],
+  "bt-09-d1-C": [
+   88,
+   0.241,
+   0.374,
+   0.456,
+   0.461
+  ],
+  "bt-09-d1-D": [
+   88,
+   0.727,
+   0.368,
+   0.809,
+   0.464
+  ]
+ },
+ "nhom": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Mở rộng từ: 咖啡 + 商店 → 咖啡店, 男孩儿 + 学生 → 男生, 咖啡 + 杯子 → 咖啡杯. Điền từ mới vào câu",
+   "tu": [
+    "咖啡店",
+    "男生",
+    "咖啡杯"
+   ],
+   "cau": [
+    [
+     "您好，这个___多少钱？",
+     "咖啡杯",
+     "Chào anh/chị, cái cốc cà phê này bao nhiêu tiền?"
+    ],
+    [
+     "我认识那个___，我们是同学。",
+     "男生",
+     "Tôi quen bạn nam đó, chúng tôi là bạn cùng lớp."
+    ],
+    [
+     "我有点儿累了，我们去___里休息一下吧。",
+     "咖啡店",
+     "Mình hơi mệt rồi, chúng ta vào quán cà phê nghỉ một chút đi."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+   "hinh": [
+    "bt-09-d1-A",
+    "bt-09-d1-B",
+    "bt-09-d1-C",
+    "bt-09-d1-D"
+   ],
+   "cau": [
+    [
+     "商场旁边是一家饭馆。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "C",
+     "Bên cạnh trung tâm thương mại là một quán ăn. (tranh bên trong quán ăn có bàn ghế)"
+    ],
+    [
+     "那个男孩儿坐在咖啡店门口看书。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "B",
+     "Cậu con trai đó ngồi đọc sách ở cửa quán cà phê. (tranh chàng trai đọc sách cạnh cốc cà phê)"
+    ],
+    [
+     "学校离家很近，所以他们每天一起走路上学。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "A",
+     "Trường ở gần nhà nên ngày nào họ cũng cùng nhau đi bộ đến trường. (tranh học sinh đeo cặp đi bộ)"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+   "tu": [
+    "离",
+    "周",
+    "走路",
+    "这样",
+    "完"
+   ],
+   "cau": [
+    [
+     "你看，我___写，对吗？",
+     "这样",
+     "Bạn xem, mình viết thế này có đúng không?"
+    ],
+    [
+     "车站___酒店很近，从酒店出去往左边走五分钟就能到。",
+     "离",
+     "Bến xe cách khách sạn rất gần, từ khách sạn ra rẽ trái đi năm phút là tới."
+    ],
+    [
+     "女：下___我休息，我们出去旅游吧。男：你休息几天？时间长我们可以去上海。",
+     "周",
+     "Nữ: Tuần sau em được nghỉ, chúng ta đi du lịch đi. Nam: Em nghỉ mấy ngày? Nếu lâu thì mình có thể đi Thượng Hải."
+    ],
+    [
+     "男：你每天怎么上下班？女：因为公司离家很近，所以我每天___上下班。",
+     "走路",
+     "Nam: Hằng ngày bạn đi làm bằng gì? Nữ: Vì công ty gần nhà nên ngày nào tôi cũng đi bộ đi làm."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+   "chung": [
+    "来了两周了。",
+    "没问题，这儿没人。",
+    "不知道为什么，我觉得没有昨天好。",
+    "你都看了一天了，休息休息吧。",
+    "他出去了，一会儿就回来。"
+   ],
+   "cau": [
+    [
+     "这本书真有意思。",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "D",
+     "Quyển sách này hay thật. — Bạn đọc cả ngày rồi, nghỉ ngơi chút đi."
+    ],
+    [
+     "你今天好点儿了吧？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "C",
+     "Hôm nay bạn đỡ hơn rồi chứ? — Không biết sao, tôi thấy không bằng hôm qua."
+    ],
+    [
+     "我可以坐在你旁边吗？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "B",
+     "Tôi ngồi cạnh bạn được không? — Được chứ, chỗ này không có ai."
+    ],
+    [
+     "你什么时候来上海的？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "A",
+     "Bạn đến Thượng Hải lúc nào? — Đến được hai tuần rồi."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+   "cau": [
+    [
+     "我家离爷爷、奶奶家不远，我每个星期六都去。每次奶奶都会给我做好吃的，爷爷会跟我一起看书、写字。爷爷：",
+     [
+      "走路来看他",
+      "给他做吃的",
+      "和他一起学习"
+     ],
+     "C",
+     "Nhà tôi không xa nhà ông bà, thứ Bảy nào tôi cũng sang; lần nào bà cũng nấu đồ ngon cho tôi, ông thì cùng tôi đọc sách, viết chữ. Ông: — Cùng cậu ấy học."
+    ],
+    [
+     "老师打来电话，说我儿子不舒服，让我过去接孩子。我公司离儿子的学校很近，走十分钟就到了。我走到学校，就看见儿子已经在门口等我了。他是怎么去儿子学校的？",
+     [
+      "走路",
+      "跑步",
+      "打车"
+     ],
+     "A",
+     "Cô giáo gọi điện nói con trai tôi không khỏe, bảo tôi đến đón; công ty tôi gần trường con, đi mười phút là tới; tôi đi bộ đến trường thì thấy con đã đợi ở cổng. Anh ấy đến trường con bằng cách nào? — Đi bộ."
+    ],
+    [
+     "我女儿今年15岁，她爱好运动，一下课就去打篮球，所以个子高高的，很多男同学都没她高。女儿喜欢做什么？",
+     [
+      "上课",
+      "睡觉",
+      "打篮球"
+     ],
+     "C",
+     "Con gái tôi năm nay 15 tuổi, thích thể thao, tan học là đi chơi bóng rổ nên dáng người cao, nhiều bạn nam còn không cao bằng cháu. Con gái thích làm gì? — Chơi bóng rổ."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+   "luaChonThuong": true,
+   "cau": [
+    [
+     "走路：路 = ？ + 各",
+     [
+      "A ⻊",
+      "B 木",
+      "C 方",
+      "D 十"
+     ],
+     "A",
+     "路 = ⻊ + 各"
+    ],
+    [
+     "这样：样 = ？ + 羊",
+     [
+      "A ⻊",
+      "B 木",
+      "C 方",
+      "D 十"
+     ],
+     "B",
+     "样 = 木 + 羊"
+    ],
+    [
+     "旁边：旁 = …… + ？",
+     [
+      "A ⻊",
+      "B 木",
+      "C 方",
+      "D 十"
+     ],
+     "C",
+     "旁 = phần trên + 方"
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+   "cau": [
+    [
+     "我的（___）子比爸爸还高。",
+     "我的个子比爸爸还高。",
+     "Tôi còn cao hơn cả bố.",
+     "Chữ cần viết đọc là gè"
+    ],
+    [
+     "我的手表（___）了。",
+     "我的手表坏了。",
+     "Đồng hồ của tôi hỏng rồi.",
+     "Chữ cần viết đọc là huài"
+    ],
+    [
+     "丈夫这两（___）太忙了，每天都很晚回家。",
+     "丈夫这两周太忙了，每天都很晚回家。",
+     "Hai tuần nay chồng tôi bận quá, ngày nào cũng về nhà rất muộn.",
+     "Chữ cần viết đọc là zhōu"
+    ]
+   ]
+  }
+ ]
+}

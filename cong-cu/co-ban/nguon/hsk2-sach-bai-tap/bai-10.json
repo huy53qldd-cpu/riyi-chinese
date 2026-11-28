@@ -1,0 +1,88 @@
+{
+ "bai": 10,
+ "trang": [93, 102],
+ "anhCat": {
+  "bt-10-d1-A": [98, 0.242, 0.259, 0.456, 0.347],
+  "bt-10-d1-B": [98, 0.647, 0.259, 0.86, 0.347],
+  "bt-10-d1-C": [98, 0.242, 0.38, 0.456, 0.467],
+  "bt-10-d1-D": [98, 0.702, 0.373, 0.809, 0.472]
+ },
+ "nhom": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Mở rộng từ: 说话 + 错 → 说错, 门 + 后面 → 门后, 汉字 + 本子 → 汉字本. Điền từ mới vào câu",
+   "tu": ["说错", "门后", "汉字本"],
+   "cau": [
+    ["你看见我的___了吗？", "汉字本", "Bạn có thấy quyển vở tập viết chữ Hán của tôi không?"],
+    ["考试一点开始，不是七点，她___了。", "说错", "Kỳ thi bắt đầu lúc một giờ, không phải bảy giờ, cô ấy nói nhầm rồi."],
+    ["篮球在___，你别忘了拿。", "门后", "Quả bóng rổ ở sau cửa, bạn đừng quên mang theo nhé."]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+   "hinh": ["bt-10-d1-A", "bt-10-d1-B", "bt-10-d1-C", "bt-10-d1-D"],
+   "cau": [
+    ["就要开学了，今天我去买了一个新书包。", ["A", "B", "C", "D"], "C", "Sắp khai giảng rồi, hôm nay tôi đi mua một cái cặp sách mới. (tranh cậu bé chọn cặp trong cửa hàng)"],
+    ["请帮我拿一下本子。", ["A", "B", "C", "D"], "A", "Làm ơn lấy giúp tôi quyển vở. (tranh quyển vở gáy lò xo)"],
+    ["这次考试我考得非常好。", ["A", "B", "C", "D"], "B", "Lần thi này tôi làm bài rất tốt. (tranh bé gái cầm bài thi điểm 优)"]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+   "tu": ["题", "考试", "本子", "后面", "完"],
+   "cau": [
+    ["这个___你做错了，再看一下。", "题", "Câu này bạn làm sai rồi, xem lại đi."],
+    ["这是你的___吧？上边有你的名字。", "本子", "Đây là quyển vở của bạn phải không? Trên đó có tên bạn."],
+    ["女：这次___你考得怎么样？男：这次比上次好。", "考试", "Nữ: Kỳ thi lần này bạn làm thế nào? Nam: Lần này tốt hơn lần trước."],
+    ["男：小红坐在哪儿？女：她个子比我高，坐在我___。", "后面", "Nam: Tiểu Hồng ngồi ở đâu? Nữ: Bạn ấy cao hơn mình, ngồi phía sau mình."]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+   "chung": [
+    "我二十六号回去。",
+    "我也不知道，你去问问老师吧。",
+    "都不是，是我自己。",
+    "别去了，我有两个本子，给你一个。",
+    "他出去了，一会儿就回来。"
+   ],
+   "cau": [
+    ["谁帮你准备的画笔？是爸爸还是妈妈？", ["A", "B", "C", "D", "E"], "C", "Ai chuẩn bị bút vẽ cho bạn? Bố hay mẹ? — Đều không phải, là tự tôi."],
+    ["你看，这个题做对了还是做错了？", ["A", "B", "C", "D", "E"], "B", "Bạn xem, câu này làm đúng hay sai? — Tôi cũng không biết, bạn đi hỏi thầy cô đi."],
+    ["我忘了拿本子，现在去商店买一个。", ["A", "B", "C", "D", "E"], "D", "Tôi quên mang vở, giờ đi cửa hàng mua một quyển. — Đừng đi nữa, tôi có hai quyển, cho bạn một quyển."],
+    ["快要开学了，你什么时候回来？", ["A", "B", "C", "D", "E"], "A", "Sắp khai giảng rồi, khi nào bạn về? — Ngày 26 tôi về."]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+   "cau": [
+    ["女儿已经上小学了，她学习不错，她的本子我看过，错题不多，字写得也很好。女儿现在：", ["很少写字", "是小学生", "没有本子"], "B", "Con gái đã học tiểu học rồi, học khá tốt; tôi đã xem vở của con, ít câu sai, chữ viết cũng đẹp. — Con gái bây giờ là học sinh tiểu học."],
+    ["还有一个星期爷爷就要过生日了。爸爸想去饭馆给爷爷过生日，但是爷爷觉得饭馆的菜没有家里的好吃，所以今年还是在家里过。爷爷要在家里过生日，因为：", ["饭馆人太多", "爸爸不去饭馆", "家里的菜好吃"], "C", "Còn một tuần nữa là sinh nhật ông. Bố muốn tổ chức ở nhà hàng, nhưng ông thấy món ở nhà hàng không ngon bằng ở nhà, nên năm nay vẫn tổ chức ở nhà. — Vì món ăn ở nhà ngon."],
+    ["就要开学了，儿子的笔、本子什么的都没有准备好。我在网上看了看，网上有很多，今天买完，明天就能送到家，真不错！他在网上给儿子买什么？", ["笔", "衣服", "电影票"], "A", "Sắp khai giảng mà bút, vở… của con trai đều chưa chuẩn bị xong. Tôi xem trên mạng, trên mạng có nhiều lắm, hôm nay mua xong mai đã giao đến nhà, tốt thật! — Mua bút."]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+   "luaChonThuong": true,
+   "cau": [
+    ["写错：错 = ？ + 昔", ["A 是", "B 钅", "C ⺮", "D 十"], "B", "错 = 钅 + 昔"],
+    ["做题：题 = ？ + 页", ["A 是", "B 钅", "C ⺮", "D 十"], "A", "题 = 是 + 页"],
+    ["笑了：笑 = ？ + 夭", ["A 是", "B 钅", "C ⺮", "D 十"], "C", "笑 = ⺮ + 夭"]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+   "cau": [
+    ["你的书包在门（___）面呢。", "你的书包在门后面呢。", "Cặp sách của bạn ở sau cửa đấy.", "Chữ cần viết đọc là hòu"],
+    ["我们明天就要开（___）了。", "我们明天就要开学了。", "Ngày mai chúng ta khai giảng rồi.", "Chữ cần viết đọc là xué"],
+    ["这个（___）写得对还是错？", "这个词写得对还是错？", "Từ này viết đúng hay sai?", "Chữ cần viết đọc là cí"]
+   ]
+  }
+ ]
+}

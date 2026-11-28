@@ -1,0 +1,304 @@
+{
+ "bai": 7,
+ "trang": [
+  63,
+  72
+ ],
+ "anhCat": {
+  "bt-07-d1-A": [
+   68,
+   0.234,
+   0.259,
+   0.447,
+   0.345
+  ],
+  "bt-07-d1-B": [
+   68,
+   0.639,
+   0.257,
+   0.851,
+   0.344
+  ],
+  "bt-07-d1-C": [
+   68,
+   0.235,
+   0.378,
+   0.448,
+   0.465
+  ],
+  "bt-07-d1-D": [
+   68,
+   0.716,
+   0.37,
+   0.797,
+   0.467
+  ]
+ },
+ "nhom": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Mở rộng từ: 鱼 + 肉 → 鱼肉, 运动 + 衣服 → 运动服, 画 + 老师 → 画师. Điền từ mới vào câu",
+   "tu": [
+    "鱼肉",
+    "运动服",
+    "画师"
+   ],
+   "cau": [
+    [
+     "今天吃___饺子，好不好？",
+     "鱼肉",
+     "Hôm nay ăn sủi cảo nhân cá nhé, được không?"
+    ],
+    [
+     "我认识那个___。",
+     "画师",
+     "Tôi quen người họa sĩ đó."
+    ],
+    [
+     "这是姐姐新买的___。",
+     "运动服",
+     "Đây là bộ đồ thể thao chị gái mới mua."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+   "hinh": [
+    "bt-07-d1-A",
+    "bt-07-d1-B",
+    "bt-07-d1-C",
+    "bt-07-d1-D"
+   ],
+   "cau": [
+    [
+     "他字写得很漂亮。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "C",
+     "Anh ấy viết chữ rất đẹp. (tranh chữ 茶 viết bút lông bên bộ ấm trà)"
+    ],
+    [
+     "孩子们玩得很高兴。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "A",
+     "Bọn trẻ chơi rất vui. (tranh trẻ em đội mũ tiệc phóng máy bay giấy)"
+    ],
+    [
+     "她一有时间就去旅游。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "B",
+     "Hễ có thời gian là cô ấy đi du lịch. (tranh cô gái chụp ảnh trước tường thành cổ)"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+   "tu": [
+    "往",
+    "爱好",
+    "运动",
+    "跑步",
+    "完"
+   ],
+   "cau": [
+    [
+     "你___前走，那边有一个公交站。",
+     "往",
+     "Bạn đi thẳng về phía trước, bên kia có một trạm xe buýt."
+    ],
+    [
+     "爷爷、奶奶的___是看书、画画和写字。",
+     "爱好",
+     "Sở thích của ông bà là đọc sách, vẽ tranh và viết chữ."
+    ],
+    [
+     "女：你的爱好是什么？男：我喜欢运动，游泳、___什么的。",
+     "跑步",
+     "Nữ: Sở thích của bạn là gì? Nam: Mình thích vận động, bơi lội, chạy bộ các kiểu."
+    ],
+    [
+     "男：我们叫小李一起去打篮球吧？女：他不爱___，还是我们去打吧。",
+     "运动",
+     "Nam: Mình rủ Tiểu Lý cùng đi chơi bóng rổ nhé? Nữ: Cậu ấy không thích vận động, thôi hai chúng mình đi chơi đi."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+   "chung": [
+    "鱼做得很好，这两个菜也可以。",
+    "会，但踢得不太好。",
+    "那我们出去运动运动吧。",
+    "是，我一下班就过来。",
+    "他出去了，一会儿就回来。"
+   ],
+   "cau": [
+    [
+     "你会踢球吗？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "B",
+     "Bạn biết đá bóng không? — Biết, nhưng đá không giỏi lắm."
+    ],
+    [
+     "今天晚上的菜怎么样？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "A",
+     "Món ăn tối nay thế nào? — Cá làm rất ngon, hai món này cũng được."
+    ],
+    [
+     "你每天都来这儿游泳吗？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "D",
+     "Ngày nào bạn cũng đến đây bơi à? — Đúng, tan làm là tôi qua đây ngay."
+    ],
+    [
+     "你们不要在家看电视、玩手机了。",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "C",
+     "Các con đừng ở nhà xem tivi, chơi điện thoại nữa. — Vậy chúng con ra ngoài vận động một chút nhé."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+   "cau": [
+    [
+     "朋友们都知道我是学中文的，他们问我中文说得怎么样，我会跟他们说不太好，但我的中文老师觉得我说得不错。老师觉得他的中文怎么样？",
+     [
+      "不错",
+      "不好",
+      "不太好"
+     ],
+     "A",
+     "Bạn bè đều biết tôi học tiếng Trung; họ hỏi tôi nói thế nào thì tôi bảo không giỏi lắm, nhưng cô giáo tiếng Trung thấy tôi nói khá tốt. Cô giáo thấy tiếng Trung của cậu ấy thế nào? — Khá tốt."
+    ],
+    [
+     "我喜欢旅游，一有时间就往外跑。我去过泰国、加拿大，但我还没去过中国。今年我想去中国看一看。他想去哪儿旅游？",
+     [
+      "泰国",
+      "中国",
+      "加拿大"
+     ],
+     "B",
+     "Tôi thích du lịch, hễ rảnh là đi ra ngoài; tôi đã đến Thái Lan, Canada nhưng chưa đến Trung Quốc, năm nay tôi muốn đi Trung Quốc xem sao. Cậu ấy muốn đi du lịch ở đâu? — Trung Quốc."
+    ],
+    [
+     "今天是奶奶的80岁生日。爸爸、妈妈从早上起床就开始准备饭菜，有鱼、肉什么的，妈妈还做了长长的生日面。奶奶说这个生日过得很高兴。生日面是谁做的？",
+     [
+      "爸爸",
+      "爷爷",
+      "妈妈"
+     ],
+     "C",
+     "Hôm nay là sinh nhật 80 tuổi của bà; bố mẹ từ sáng dậy đã chuẩn bị cơm nước, có cá, thịt…, mẹ còn làm mì trường thọ thật dài; bà nói sinh nhật này rất vui. Mì sinh nhật do ai làm? — Mẹ."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+   "luaChonThuong": true,
+   "cau": [
+    [
+     "往前：往 = ？ + 主",
+     [
+      "A 彳",
+      "B 王",
+      "C ⻊",
+      "D 十"
+     ],
+     "A",
+     "往 = 彳 + 主"
+    ],
+    [
+     "跑步：跑 = ？ + 包",
+     [
+      "A 彳",
+      "B 王",
+      "C ⻊",
+      "D 十"
+     ],
+     "C",
+     "跑 = ⻊ + 包"
+    ],
+    [
+     "篮球：球 = ？ + 求",
+     [
+      "A 彳",
+      "B 王",
+      "C ⻊",
+      "D 十"
+     ],
+     "B",
+     "球 = 王 + 求"
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+   "cau": [
+    [
+     "你汉字写（___）怎么样？",
+     "你汉字写得怎么样？",
+     "Bạn viết chữ Hán thế nào?",
+     "Chữ cần viết đọc là de"
+    ],
+    [
+     "我爸爸的（___）好是游泳。",
+     "我爸爸的爱好是游泳。",
+     "Sở thích của bố tôi là bơi lội.",
+     "Chữ cần viết đọc là ài"
+    ],
+    [
+     "我现在在足球场（___）球呢。",
+     "我现在在足球场踢球呢。",
+     "Bây giờ tôi đang đá bóng ở sân bóng đá.",
+     "Chữ cần viết đọc là tī"
+    ]
+   ]
+  }
+ ]
+}

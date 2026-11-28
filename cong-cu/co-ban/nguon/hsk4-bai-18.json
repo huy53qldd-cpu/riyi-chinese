@@ -1,0 +1,326 @@
+{
+ "_ghiChu": "Chép tay từ HSK标准教程4（下）, bài 18 (trang sách 100–113 = trang PDF 113–126). Pinyin theo 拼音课文 của sách, thanh GỐC. Bản dịch Việt, giải thích ngữ pháp, đáp án mẫu là bản nháp của Claude. Đáp án khởi động suy từ ảnh. Bỏ: khởi động 2 (phiếu điều tra dùng điện thoại). Bài tập 接着—然后 câu 3–5 sách để trống, Claude tự chấm.",
+ "bai": 18,
+ "quyen": "下",
+ "ten": ["科技与世界", "kē jì yǔ shì jiè", "Khoa học kỹ thuật và thế giới"],
+ "trangPdf": [113, 126],
+ "khoiDong": {
+  "tieuDe": "Ghép từ với ảnh",
+  "trang": 113,
+  "anh": ["A", "B", "C", "D", "E", "F"],
+  "khung": {
+   "A": [0.226, 0.233, 0.441, 0.336],
+   "B": [0.467, 0.233, 0.682, 0.336],
+   "C": [0.709, 0.233, 0.924, 0.336],
+   "D": [0.226, 0.360, 0.441, 0.463],
+   "E": [0.467, 0.360, 0.682, 0.463],
+   "F": [0.709, 0.360, 0.924, 0.463]
+  },
+  "tu": [
+   ["密码", "mì mǎ", "F"],
+   ["信息", "xìn xī", "B"],
+   ["举", "jǔ", "E"],
+   ["危险", "wēi xiǎn", "D"],
+   ["交通", "jiāo tōng", "C"],
+   ["付款", "fù kuǎn", "A"]
+  ]
+ },
+ "hoiThoai": [
+  {
+   "am": "18-1",
+   "boiCanh": ["王静给孙月推荐一本书", "Wáng Jìng gěi Sūn Yuè tuī jiàn yī běn shū", "Vương Tĩnh giới thiệu cho Tôn Nguyệt một cuốn sách"],
+   "cau": [
+    ["孙月", "上次女儿问我飞机是怎么起飞和降落的，真不知道该怎么回答她，她现在总是有各种各样的“为什么”。", "shàng cì nǚ ér wèn wǒ fēi jī shì zěn me qǐ fēi hé jiàng luò de zhēn bù zhī dào gāi zěn me huí dá tā tā xiàn zài zǒng shì yǒu gè zhǒng gè yàng de wèi shén me", "Lần trước con gái hỏi mình máy bay cất cánh và hạ cánh thế nào, mình thật không biết trả lời sao, giờ con bé lúc nào cũng có đủ thứ \"tại sao\"."],
+    ["王静", "孩子眼中的世界是美丽和奇特的。有一本书叫《新十万个为什么》，现在卖得非常火。书里的内容都是儿童想知道的科学知识，相信你女儿一定喜欢读。", "hái zi yǎn zhōng de shì jiè shì měi lì hé qí tè de yǒu yī běn shū jiào xīn shí wàn ge wèi shén me xiàn zài mài de fēi cháng huǒ shū li de nèi róng dōu shì ér tóng xiǎng zhī dào de kē xué zhī shi xiāng xìn nǐ nǚ ér yī dìng xǐ huan dú", "Thế giới trong mắt trẻ con đẹp và kỳ lạ. Có cuốn sách tên \"Mười vạn câu hỏi vì sao mới\", giờ bán chạy lắm. Nội dung toàn là kiến thức khoa học trẻ muốn biết, chắc con cậu sẽ thích đọc."],
+    ["孙月", "难道它和我们小时候看的《十万个为什么》不一样吗？作者是谁啊？", "nán dào tā hé wǒ men xiǎo shí hou kàn de shí wàn ge wèi shén me bù yī yàng ma zuò zhě shì shéi a", "Lẽ nào nó khác cuốn \"Mười vạn câu hỏi vì sao\" bọn mình đọc hồi nhỏ? Tác giả là ai thế?"],
+    ["王静", "作者的名字我没记住。《新十万个为什么》的内容更新，介绍了各种科学知识，包括地球、动物、植物、交通、科学技术、社会和文化等很多方面。", "zuò zhě de míng zi wǒ méi jì zhù xīn shí wàn ge wèi shén me de nèi róng gèng xīn jiè shào le gè zhǒng kē xué zhī shi bāo kuò dì qiú dòng wù zhí wù jiāo tōng kē xué jì shù shè huì hé wén huà děng hěn duō fāng miàn", "Tên tác giả mình không nhớ. Cuốn mới có nội dung mới hơn, giới thiệu đủ loại kiến thức khoa học, gồm Trái Đất, động vật, thực vật, giao thông, khoa học kỹ thuật, xã hội và văn hoá…"],
+    ["孙月", "太好了！不过她这么小，我不知道她是否能读懂。", "tài hǎo le bù guò tā zhè me xiǎo wǒ bù zhī dào tā shì fǒu néng dú dǒng", "Tuyệt quá! Có điều con bé còn nhỏ thế, mình không biết nó có đọc hiểu được không."],
+    ["王静", "放心吧，这本书的语言简单易懂，一定能增长孩子的科学知识。", "fàng xīn ba zhè běn shū de yǔ yán jiǎn dān yì dǒng yī dìng néng zēng zhǎng hái zi de kē xué zhī shi", "Yên tâm, ngôn ngữ sách đơn giản dễ hiểu, chắc chắn giúp con tăng hiểu biết khoa học."]
+   ],
+   "tuMoi": [
+    ["降落", "jiàng luò", "động từ", "hạ cánh"],
+    ["火", "huǒ", "tính từ", "đắt hàng, nổi đình đám"],
+    ["作者", "zuò zhě", "danh từ", "tác giả"],
+    ["交通", "jiāo tōng", "danh từ", "giao thông"],
+    ["技术", "jì shù", "danh từ", "kỹ thuật, công nghệ"],
+    ["是否", "shì fǒu", "phó từ", "có… hay không"]
+   ]
+  },
+  {
+   "am": "18-2",
+   "boiCanh": ["李老师和高老师在聊电脑和互联网技术的发展", "Lǐ lǎo shī hé Gāo lǎo shī zài liáo diàn nǎo hé hù lián wǎng jì shù de fā zhǎn", "Giáo viên Lý và giáo viên Cao nói về sự phát triển của máy tính và Internet"],
+   "cau": [
+    ["李老师", "现在的大学生一遇到不明白的问题，可以马上在网上查找答案，几秒钟就把问题解决了，这比我们上学的时候方便多了。", "xiàn zài de dà xué shēng yī yù dào bù míng bai de wèn tí kě yǐ mǎ shàng zài wǎng shang chá zhǎo dá àn jǐ miǎo zhōng jiù bǎ wèn tí jiě jué le zhè bǐ wǒ men shàng xué de shí hou fāng biàn duō le", "Sinh viên bây giờ hễ gặp chỗ không hiểu là tra ngay trên mạng, vài giây là giải quyết xong, tiện hơn hồi chúng ta đi học nhiều."],
+    ["高老师", "现在的人们，尤其是大学生开始普遍使用电脑，他们的生活已经离不开电脑。据调查，70%的人遇到问题时，首先想到的就是上网找答案。", "xiàn zài de rén men yóu qí shì dà xué shēng kāi shǐ pǔ biàn shǐ yòng diàn nǎo tā men de shēng huó yǐ jīng lí bu kāi diàn nǎo jù diào chá bǎifēnzhīqīshí de rén yù dào wèn tí shí shǒu xiān xiǎng dào de jiù shì shàng wǎng zhǎo dá àn", "Người bây giờ, nhất là sinh viên, dùng máy tính rất phổ biến, cuộc sống không rời máy tính được nữa. Theo điều tra, 70% người gặp vấn đề thì nghĩ đến đầu tiên là lên mạng tìm câu trả lời."],
+    ["李老师", "电脑和互联网技术的发展使学生们的学习方式发生了很多变化，不过天天对着电脑看，眼睛实在受不了。", "diàn nǎo hé hù lián wǎng jì shù de fā zhǎn shǐ xué sheng men de xué xí fāng shì fā shēng le hěn duō biàn huà bù guò tiān tiān duì zhe diàn nǎo kàn yǎn jing shí zài shòu bu liǎo", "Sự phát triển của máy tính và Internet làm cách học của học sinh thay đổi nhiều, có điều ngày nào cũng nhìn máy tính thì mắt thật chịu không nổi."],
+    ["高老师", "不仅是学习方式，而且连生活方式也发生了很大改变。现在越来越多的学生喜欢在网上写日记，他们说这样可以让朋友及时了解自己的生活。", "bù jǐn shì xué xí fāng shì ér qiě lián shēng huó fāng shì yě fā shēng le hěn dà gǎi biàn xiàn zài yuè lái yuè duō de xué sheng xǐ huan zài wǎng shang xiě rì jì tā men shuō zhè yàng kě yǐ ràng péng you jí shí liǎo jiě zì jǐ de shēng huó", "Không chỉ cách học, mà cả cách sống cũng thay đổi lớn. Giờ ngày càng nhiều học sinh thích viết nhật ký trên mạng, họ nói như vậy bạn bè kịp thời biết cuộc sống của mình."],
+    ["李老师", "这个办法不错，既能方便大家的交流，还能节约用纸，保护环境。但是如果别人都能看到我的日记的话，多不安全啊！", "zhè ge bàn fǎ bù cuò jì néng fāng biàn dà jiā de jiāo liú hái néng jié yuē yòng zhǐ bǎo hù huán jìng dàn shì rú guǒ bié rén dōu néng kàn dào wǒ de rì jì de huà duō bù ān quán a", "Cách này hay, vừa tiện giao lưu, vừa tiết kiệm giấy, bảo vệ môi trường. Nhưng nếu ai cũng đọc được nhật ký của mình thì không an toàn chút nào!"],
+    ["高老师", "放心吧，可以给网上的日记加密码，那样只有得到了允许，别人才能看到。", "fàng xīn ba kě yǐ gěi wǎng shang de rì jì jiā mì mǎ nà yàng zhǐ yǒu dé dào le yǔn xǔ bié rén cái néng kàn dào", "Yên tâm, có thể đặt mật khẩu cho nhật ký trên mạng, như vậy chỉ khi được cho phép người khác mới xem được."]
+   ],
+   "tuMoi": [
+    ["秒", "miǎo", "lượng từ", "giây"],
+    ["方式", "fāng shì", "danh từ", "cách thức, phương thức", "boSung"],
+    ["受不了", "shòu bu liǎo", "động từ", "chịu không nổi"],
+    ["日记", "rì jì", "danh từ", "nhật ký"],
+    ["安全", "ān quán", "tính từ", "an toàn"],
+    ["密码", "mì mǎ", "danh từ", "mật khẩu"],
+    ["允许", "yǔn xǔ", "động từ", "cho phép"]
+   ]
+  },
+  {
+   "am": "18-3",
+   "boiCanh": ["王静和孙月在聊关于梦的情况", "Wáng Jìng hé Sūn Yuè zài liáo guān yú mèng de qíng kuàng", "Vương Tĩnh và Tôn Nguyệt nói chuyện về giấc mơ"],
+   "cau": [
+    ["王静", "我昨天晚上做了一个特别奇怪的梦，梦到自己正在一座桥上走，走着走着，突然开过来一辆车，非常危险，接着又梦见我跳到车上，跟警察一起抓住了一个坏人。", "wǒ zuó tiān wǎn shang zuò le yī ge tè bié qí guài de mèng mèng dào zì jǐ zhèng zài yī zuò qiáo shang zǒu zǒu zhe zǒu zhe tū rán kāi guo lai yī liàng chē fēi cháng wēi xiǎn jiē zhe yòu mèng jiàn wǒ tiào dào chē shang gēn jǐng chá yī qǐ zhuā zhù le yī ge huài rén", "Tối qua mình mơ một giấc rất lạ, mơ thấy đang đi trên một cây cầu, đi một hồi thì đột nhiên có chiếc xe lao tới, nguy hiểm vô cùng, rồi lại mơ thấy mình nhảy lên xe, cùng cảnh sát bắt được một tên xấu."],
+    ["孙月", "奇怪，你怎么总能记住自己做了什么梦？我好像从来没做过梦。", "qí guài nǐ zěn me zǒng néng jì zhù zì jǐ zuò le shén me mèng wǒ hǎo xiàng cóng lái méi zuò guo mèng", "Lạ thật, sao cậu luôn nhớ được mình mơ gì? Mình hình như chưa bao giờ mơ."],
+    ["王静", "每个人都会做梦，区别只是有多有少。有的人睡醒之后还记得梦里的事情，有的人却记不清楚了。你之所以觉得从来没做过梦，只不过是忘记了。", "měi ge rén dōu huì zuò mèng qū bié zhǐ shì yǒu duō yǒu shǎo yǒu de rén shuì xǐng zhī hòu hái jì de mèng li de shì qing yǒu de rén què jì bu qīng chu le nǐ zhī suǒ yǐ jué de cóng lái méi zuò guo mèng zhǐ bù guò shì wàng jì le", "Ai cũng mơ, khác nhau chỉ là nhiều hay ít. Có người tỉnh dậy vẫn nhớ chuyện trong mơ, có người lại không nhớ rõ. Cậu thấy mình chưa bao giờ mơ chẳng qua là quên thôi."],
+    ["孙月", "你说的有道理，我一般都是一觉睡到天亮。很多人认为做梦是上天要告诉他们将来会发生的一些事情，可能上天不想让我知道吧。", "nǐ shuō de yǒu dào lǐ wǒ yī bān dōu shì yī jiào shuì dào tiān liàng hěn duō rén rèn wéi zuò mèng shì shàng tiān yào gào su tā men jiāng lái huì fā shēng de yī xiē shì qing kě néng shàng tiān bù xiǎng ràng wǒ zhī dào ba", "Cậu nói có lý, mình thường ngủ một mạch đến sáng. Nhiều người cho rằng nằm mơ là ông trời muốn báo cho họ những chuyện sẽ xảy ra, chắc ông trời không muốn cho mình biết."],
+    ["王静", "一般晚上睡觉时，身体感觉到什么，人就容易梦到什么内容。记得有一次，我晚饭吃得太咸，那天晚上就梦见自己到处找商店买矿泉水。", "yī bān wǎn shang shuì jiào shí shēn tǐ gǎn jué dào shén me rén jiù róng yì mèng dào shén me nèi róng jì de yǒu yī cì wǒ wǎn fàn chī de tài xián nà tiān wǎn shang jiù mèng jiàn zì jǐ dào chù zhǎo shāng diàn mǎi kuàng quán shuǐ", "Thường thì lúc ngủ cơ thể cảm thấy gì, người ta dễ mơ thấy cái đó. Nhớ có lần mình ăn tối mặn quá, đêm đó mơ thấy mình đi khắp nơi tìm cửa hàng mua nước khoáng."],
+    ["孙月", "很多人都试着对梦进行解释，有些人甚至专门写过这方面的书，可惜到现在仍然没有一个科学的说法。", "hěn duō rén dōu shì zhe duì mèng jìn xíng jiě shì yǒu xiē rén shèn zhì zhuān mén xiě guo zhè fāng miàn de shū kě xī dào xiàn zài réng rán méi yǒu yī ge kē xué de shuō fǎ", "Nhiều người từng thử giải thích giấc mơ, có người còn viết hẳn sách về chuyện này, tiếc là đến nay vẫn chưa có cách giải thích khoa học nào."]
+   ],
+   "tuMoi": [
+    ["座", "zuò", "lượng từ", "(cho cầu, núi, toà nhà)"],
+    ["桥", "qiáo", "danh từ", "cây cầu"],
+    ["危险", "wēi xiǎn", "tính từ", "nguy hiểm"],
+    ["接着", "jiē zhe", "phó từ", "tiếp theo, liền sau đó"],
+    ["警察", "jǐng chá", "danh từ", "cảnh sát"],
+    ["抓", "zhuā", "động từ", "bắt, tóm", "boSung"],
+    ["咸", "xián", "tính từ", "mặn"],
+    ["矿泉水", "kuàng quán shuǐ", "danh từ", "nước khoáng"]
+   ]
+  },
+  {
+   "am": "18-4",
+   "doanVan": true,
+   "dauDoan": [0],
+   "cau": [
+    ["", "现在手机不但价格降低了，而且作用也越来越大，打电话、发短信已经成了人们普遍使用的联系方法。", "xiàn zài shǒu jī bù dàn jià gé jiàng dī le ér qiě zuò yòng yě yuè lái yuè dà dǎ diàn huà fā duǎn xìn yǐ jīng chéng le rén men pǔ biàn shǐ yòng de lián xì fāng fǎ", "Giờ điện thoại di động không những rẻ đi mà tác dụng cũng ngày càng lớn, gọi điện, nhắn tin đã thành cách liên lạc phổ biến."],
+    ["", "除此以外，你还可以用它来听音乐、看电影、阅读、玩儿游戏、付款购物等，这大大方便了人们的生活。", "chú cǐ yǐ wài nǐ hái kě yǐ yòng tā lái tīng yīn yuè kàn diàn yǐng yuè dú wánr _ yóu xì fù kuǎn gòu wù děng zhè dà dà fāng biàn le rén men de shēng huó", "Ngoài ra còn dùng để nghe nhạc, xem phim, đọc sách, chơi game, thanh toán mua sắm…, khiến cuộc sống tiện lợi hơn nhiều."],
+    ["", "举一个例子，迷路时，只要用手机地图查一下地址，马上就能知道怎么去那个地点。", "jǔ yī ge lì zi mí lù shí zhǐ yào yòng shǒu jī dì tú chá yī xià dì zhǐ mǎ shàng jiù néng zhī dào zěn me qù nà ge dì diǎn", "Lấy một ví dụ, khi lạc đường, chỉ cần tra địa chỉ trên bản đồ điện thoại là biết ngay cách đến chỗ đó."],
+    ["", "现在的手机更像是一部可以拿在手中的电脑，现代人的生活已经越来越离不开手机了。", "xiàn zài de shǒu jī gèng xiàng shì yī bù kě yǐ ná zài shǒu zhōng de diàn nǎo xiàn dài rén de shēng huó yǐ jīng yuè lái yuè lí bu kāi shǒu jī le", "Điện thoại bây giờ giống như một chiếc máy tính cầm tay, cuộc sống người hiện đại ngày càng không rời được điện thoại."]
+   ],
+   "tuMoi": [
+    ["付款", "fù kuǎn", "động từ", "trả tiền, thanh toán"],
+    ["举", "jǔ", "động từ", "nêu (ví dụ); giơ lên"],
+    ["迷路", "mí lù", "động từ", "lạc đường"],
+    ["地址", "dì zhǐ", "danh từ", "địa chỉ"],
+    ["地点", "dì diǎn", "danh từ", "địa điểm"]
+   ]
+  },
+  {
+   "am": "18-5",
+   "doanVan": true,
+   "dauDoan": [0],
+   "cau": [
+    ["", "21世纪，我们的生活发生了巨大变化。", "èrshíyī shì jì wǒ men de shēng huó fā shēng le jù dà biàn huà", "Thế kỷ 21, cuộc sống chúng ta thay đổi to lớn."],
+    ["", "几千公里以外的国家，以前坐船需要几个月，现在乘坐飞机不过十几个小时。", "jǐ qiān gōng lǐ yǐ wài de guó jiā yǐ qián zuò chuán xū yào jǐ ge yuè xiàn zài chéng zuò fēi jī bù guò shí jǐ ge xiǎo shí", "Đến một nước cách mấy nghìn kilômét, trước kia đi thuyền mất mấy tháng, nay đi máy bay chỉ mười mấy tiếng."],
+    ["", "原来寄信需要好几天，现在连邮局都不用去，只要在家里上网发个电子邮件，用不了一分钟，远处的朋友就能收到，比写信封用的时间都短。", "yuán lái jì xìn xū yào hǎo jǐ tiān xiàn zài lián yóu jú dōu bù yòng qù zhǐ yào zài jiā li shàng wǎng fā ge diàn zǐ yóu jiàn yòng bu liǎo yī fēn zhōng yuǎn chù de péng you jiù néng shōu dào bǐ xiě xìn fēng yòng de shí jiān dōu duǎn", "Trước gửi thư mất mấy ngày, nay đến bưu điện cũng không cần, chỉ cần ở nhà gửi email, chưa đến một phút bạn ở xa đã nhận được, còn nhanh hơn cả thời gian viết phong bì."],
+    ["", "以前外地的新闻要几天后才能知道，现在只要打开网站，任何信息都可以在第一时间获得。", "yǐ qián wài dì de xīn wén yào jǐ tiān hòu cái néng zhī dào xiàn zài zhǐ yào dǎ kāi wǎng zhàn rèn hé xìn xī dōu kě yǐ zài dì yī shí jiān huò dé", "Trước kia tin tức nơi khác phải mấy ngày sau mới biết, nay chỉ cần mở trang web là có ngay mọi thông tin."],
+    ["", "现代科学技术的发展让世界变得越来越小，所以现在人们都把地球叫作“地球村”。", "xiàn dài kē xué jì shù de fā zhǎn ràng shì jiè biàn de yuè lái yuè xiǎo suǒ yǐ xiàn zài rén men dōu bǎ dì qiú jiào zuò dì qiú cūn", "Sự phát triển của khoa học kỹ thuật hiện đại khiến thế giới ngày càng nhỏ lại, nên giờ người ta gọi Trái Đất là \"ngôi làng toàn cầu\"."]
+   ],
+   "tuMoi": [
+    ["世纪", "shì jì", "danh từ", "thế kỷ"],
+    ["邮局", "yóu jú", "danh từ", "bưu điện"],
+    ["收", "shōu", "động từ", "nhận"],
+    ["信封", "xìn fēng", "danh từ", "phong bì"],
+    ["网站", "wǎng zhàn", "danh từ", "trang web"],
+    ["信息", "xìn xī", "danh từ", "thông tin"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["是否", "Có… hay không"],
+   "mau": "chủ ngữ + 是否 + động từ/tính từ",
+   "giaiThich": "是否 là phó từ, nghĩa là \"是不是\" (có phải… không, có… không), thường dùng trong văn viết.",
+   "viDu": [
+    ["不过她这么小，这本书我不知道她是否能读懂。", "bù guò tā zhè me xiǎo zhè běn shū wǒ bù zhī dào tā shì fǒu néng dú dǒng", "Có điều con bé nhỏ thế, tôi không biết nó có đọc hiểu cuốn này không."],
+    ["有人认为有“夫妻相”的夫妻家庭生活幸福，实际上，婚姻是否幸福跟这个没有关系。", "yǒu rén rèn wéi yǒu fū qī xiàng de fū qī jiā tíng shēng huó xìng fú shí jì shang hūn yīn shì fǒu xìng fú gēn zhè ge méi yǒu guān xi", "Có người cho rằng vợ chồng có \"tướng phu thê\" thì gia đình hạnh phúc, thật ra hôn nhân có hạnh phúc hay không chẳng liên quan đến chuyện đó."],
+    ["现在，如果要问人们选择职业时主要考虑的是什么，不少人会以收入多少作为标准。当然，也有人主要看自己是否喜欢这份工作。", "xiàn zài rú guǒ yào wèn rén men xuǎn zé zhí yè shí zhǔ yào kǎo lǜ de shì shén me bù shǎo rén huì yǐ shōu rù duō shao zuò wéi biāo zhǔn dāng rán yě yǒu rén zhǔ yào kàn zì jǐ shì fǒu xǐ huan zhè fèn gōng zuò", "Giờ nếu hỏi người ta chọn nghề chủ yếu cân nhắc gì, nhiều người lấy thu nhập làm tiêu chuẩn. Tất nhiên cũng có người chủ yếu xem mình có thích công việc đó không."]
+   ],
+   "luyen": [
+    ["A：麻烦你帮我改签到后天的同一航班。B：您稍等，我查一下___。", "má fan nǐ bāng wǒ gǎi qiān dào hòu tiān de tóng yī háng bān nín shāo děng wǒ chá yī xià _", "是否", "您稍等，我查一下后天的航班是否还有座位。", "nín shāo děng wǒ chá yī xià hòu tiān de háng bān shì fǒu hái yǒu zuò wèi", "Anh chờ chút, tôi xem chuyến bay ngày kia còn chỗ không."],
+    ["当我们听到批评时，应该冷静地想想他们提出的意见或者建议___。", "dāng wǒ men tīng dào pī píng shí yīng gāi lěng jìng de xiǎng xiang tā men tí chū de yì jiàn huò zhě jiàn yì _", "是否", "应该冷静地想想他们提出的意见或者建议是否正确。", "yīng gāi lěng jìng de xiǎng xiang tā men tí chū de yì jiàn huò zhě jiàn yì shì fǒu zhèng què", "Nên bình tĩnh nghĩ xem ý kiến hay đề nghị họ đưa ra có đúng không."],
+    ["一个人___，对于他离成功的远近有着重要的影响。", "yī ge rén _ duì yú tā lí chéng gōng de yuǎn jìn yǒu zhe zhòng yào de yǐng xiǎng", "是否", "一个人是否有积极的态度，对于他离成功的远近有着重要的影响。", "yī ge rén shì fǒu yǒu jī jí de tài du duì yú tā lí chéng gōng de yuǎn jìn yǒu zhe zhòng yào de yǐng xiǎng", "Một người có thái độ tích cực hay không ảnh hưởng lớn đến việc họ gần hay xa thành công."]
+   ]
+  },
+  {
+   "ten": ["受不了", "Chịu không nổi"],
+   "mau": "受不了 + danh từ/cụm danh từ；…得受不了",
+   "giaiThich": "受不了 biểu thị không chịu đựng được (đau đớn, khổ sở, áp lực, bất hạnh, thái độ, tính khí…), thường đứng trước danh từ hoặc cụm danh từ.",
+   "viDu": [
+    ["A：我们再去对面的商店看看吧。B：我真的受不了你了，你到底还要逛多久？", "wǒ men zài qù duì miàn de shāng diàn kàn kan ba wǒ zhēn de shòu bu liǎo nǐ le nǐ dào dǐ hái yào guàng duō jiǔ", "A: Mình sang cửa hàng đối diện xem nữa đi. B: Mình thật chịu hết nổi cậu rồi, rốt cuộc cậu còn dạo bao lâu nữa?"],
+    ["不过天天对着电脑看，眼睛实在受不了。", "bù guò tiān tiān duì zhe diàn nǎo kàn yǎn jing shí zài shòu bu liǎo", "Có điều ngày nào cũng nhìn máy tính, mắt thật chịu không nổi."],
+    ["A：真受不了这样的老师！一个简单的动作让我们练二三十遍。B：他对你们严格些好，这样可以让你们打好基础。", "zhēn shòu bu liǎo zhè yàng de lǎo shī yī ge jiǎn dān de dòng zuò ràng wǒ men liàn èr sān shí biàn tā duì nǐ men yán gé xiē hǎo zhè yàng kě yǐ ràng nǐ men dǎ hǎo jī chǔ", "A: Không chịu nổi ông thầy kiểu này! Một động tác đơn giản bắt luyện hai ba chục lần. B: Thầy nghiêm với các em thì tốt, giúp các em có nền tảng vững."]
+   ],
+   "luyen": [
+    ["A：___，你桌子上太乱了，找时间好好儿整理一下。B：好的，我现在就收拾，一定弄得整整齐齐。", "_ nǐ zhuō zi shang tài luàn le zhǎo shí jiān hǎo hǎor _ zhěng lǐ yī xià hǎo de wǒ xiàn zài jiù shōu shi yī dìng nòng de zhěng zhěng qí qí", "受不了", "我真受不了你，你桌子上太乱了。", "wǒ zhēn shòu bu liǎo nǐ nǐ zhuō zi shang tài luàn le", "Mình thật chịu hết nổi cậu, bàn cậu bừa quá."],
+    ["A：开一下窗户吧，___。B：是你穿得太多了，把外面那件衣服脱了吧。", "kāi yī xià chuāng hu ba _ shì nǐ chuān de tài duō le bǎ wài miàn nà jiàn yī fu tuō le ba", "受不了", "开一下窗户吧，热得我受不了了。", "kāi yī xià chuāng hu ba rè de wǒ shòu bu liǎo le", "Mở cửa sổ ra đi, nóng chịu không nổi."],
+    ["A：你怎么又想换工作了？这儿的收入不是挺高的吗？B：可是___。", "nǐ zěn me yòu xiǎng huàn gōng zuò le zhèr _ de shōu rù bù shì tǐng gāo de ma kě shì _", "受不了", "可是我实在受不了这儿的工作压力。", "kě shì wǒ shí zài shòu bu liǎo zhèr _ de gōng zuò yā lì", "Nhưng tôi thật không chịu nổi áp lực công việc ở đây."]
+   ]
+  },
+  {
+   "ten": ["接着", "Tiếp theo, liền sau đó"],
+   "mau": "A，接着 B",
+   "giaiThich": "接着 là phó từ, biểu thị (về thời gian) nối tiếp ngay: sau việc trước lập tức xảy ra việc khác; cũng có nghĩa tiếp tục làm tiếp.",
+   "viDu": [
+    ["这本书的内容非常有趣，你看完以后先不要还，我接着看。", "zhè běn shū de nèi róng fēi cháng yǒu qù nǐ kàn wán yǐ hòu xiān bù yào huán wǒ jiē zhe kàn", "Cuốn sách này rất thú vị, bạn đọc xong đừng trả vội, tôi đọc tiếp."],
+    ["我昨天晚上做了一个特别奇怪的梦，梦到自己正在一座桥上走，走着走着，突然开过来一辆车，非常危险，接着又梦见我跳到车上，跟警察一起抓住了一个坏人。", "wǒ zuó tiān wǎn shang zuò le yī ge tè bié qí guài de mèng mèng dào zì jǐ zhèng zài yī zuò qiáo shang zǒu zǒu zhe zǒu zhe tū rán kāi guo lai yī liàng chē fēi cháng wēi xiǎn jiē zhe yòu mèng jiàn wǒ tiào dào chē shang gēn jǐng chá yī qǐ zhuā zhù le yī ge huài rén", "Tối qua tôi mơ một giấc rất lạ, thấy mình đi trên cầu, đi một hồi thì có chiếc xe lao tới, rất nguy hiểm, rồi lại mơ thấy mình nhảy lên xe, cùng cảnh sát bắt được một tên xấu."],
+    ["妻子问：“老公，怎么不见你和老王打网球了呢？”丈夫说：“你愿意和一个赢了就得意，输了就不高兴的人打球吗？”“当然不愿意。我明白了，”妻子接着说，“老王也不愿意跟这样的人打。”", "qī zi wèn lǎo gōng zěn me bù jiàn nǐ hé Lǎo Wáng dǎ wǎng qiú le ne zhàng fu shuō nǐ yuàn yì hé yī ge yíng le jiù dé yì shū le jiù bù gāo xìng de rén dǎ qiú ma dāng rán bù yuàn yì wǒ míng bai le qī zi jiē zhe shuō Lǎo Wáng yě bù yuàn yì gēn zhè yàng de rén dǎ", "Vợ hỏi: \"Anh ơi, sao không thấy anh chơi quần vợt với anh Vương nữa?\" Chồng nói: \"Em có muốn chơi với người thắng thì vênh váo, thua thì khó chịu không?\" \"Tất nhiên không. Em hiểu rồi,\" vợ nói tiếp, \"anh Vương cũng không muốn chơi với người như thế.\""]
+   ],
+   "luyen": [
+    ["A：我刚才去打网球了，热死我了，快给我拿条毛巾吧。B：___。", "wǒ gāng cái qù dǎ wǎng qiú le rè sǐ wǒ le kuài gěi wǒ ná tiáo máo jīn ba _", "接着", "给你毛巾，擦完接着喝杯水吧。", "gěi nǐ máo jīn cā wán jiē zhe hē bēi shuǐ ba", "Khăn đây, lau xong uống luôn cốc nước nhé."],
+    ["他每天很早起床去锻炼，___。", "tā měi tiān hěn zǎo qǐ chuáng qù duàn liàn _", "接着", "他每天很早起床去锻炼，接着吃早饭、去上班。", "tā měi tiān hěn zǎo qǐ chuáng qù duàn liàn jiē zhe chī zǎo fàn qù shàng bān", "Ngày nào anh ấy cũng dậy sớm tập thể dục, rồi ăn sáng, đi làm."],
+    ["遇到不认识的词语，我会马上查词典，___。", "yù dào bù rèn shi de cí yǔ wǒ huì mǎ shàng chá cí diǎn _", "接着", "遇到不认识的词语，我会马上查词典，接着把它写在本子上。", "yù dào bù rèn shi de cí yǔ wǒ huì mǎ shàng chá cí diǎn jiē zhe bǎ tā xiě zài běn zi shang", "Gặp từ không biết, tôi tra từ điển ngay, rồi chép vào sổ."]
+   ]
+  },
+  {
+   "ten": ["除此以外", "Ngoài ra"],
+   "mau": "A。除此以外，(还) B",
+   "giaiThich": "除此以外 tương đương \"除了这个（chỉ nội dung nói ở trước）以外\" (ngoài điều đó ra), thường dùng trong văn viết.",
+   "viDu": [
+    ["他和弟弟同一天出生，兄弟俩长得很像，但除此以外几乎再找不到其他共同点。", "tā hé dì di tóng yī tiān chū shēng xiōng dì liǎ zhǎng de hěn xiàng dàn chú cǐ yǐ wài jī hū zài zhǎo bu dào qí tā gòng tóng diǎn", "Anh ấy và em trai sinh cùng ngày, hai anh em rất giống nhau, nhưng ngoài ra gần như chẳng có điểm chung nào khác."],
+    ["北方人过年时爱吃饺子，是因为饺子味道鲜美，除此以外，还因为人们忙了一年，过年时全家人坐在一起包饺子，是很好的交流机会。", "běi fāng rén guò nián shí ài chī jiǎo zi shì yīn wèi jiǎo zi wèi dào xiān měi chú cǐ yǐ wài hái yīn wèi rén men máng le yī nián guò nián shí quán jiā rén zuò zài yī qǐ bāo jiǎo zi shì hěn hǎo de jiāo liú jī huì", "Người phương Bắc ăn Tết thích ăn sủi cảo vì sủi cảo ngon, ngoài ra còn vì bận rộn cả năm, Tết cả nhà ngồi gói sủi cảo là dịp trò chuyện rất tốt."],
+    ["……打电话、发短信已经成了人们普遍使用的联系方法。除此以外，你还可以用它来听音乐、看电影、阅读、玩儿游戏、付款购物等，这大大方便了人们的生活。", "_ dǎ diàn huà fā duǎn xìn yǐ jīng chéng le rén men pǔ biàn shǐ yòng de lián xì fāng fǎ chú cǐ yǐ wài nǐ hái kě yǐ yòng tā lái tīng yīn yuè kàn diàn yǐng yuè dú wánr _ yóu xì fù kuǎn gòu wù děng zhè dà dà fāng biàn le rén men de shēng huó", "…gọi điện, nhắn tin đã thành cách liên lạc phổ biến. Ngoài ra còn dùng để nghe nhạc, xem phim, đọc sách, chơi game, thanh toán mua sắm…"]
+   ],
+   "luyen": [
+    ["骑自行车是一种很好的、锻炼身体的方式。___。", "qí zì xíng chē shì yī zhǒng hěn hǎo de duàn liàn shēn tǐ de fāng shì _", "除此以外", "除此以外，它还不会污染空气。", "chú cǐ yǐ wài tā hái bù huì wū rǎn kōng qì", "Ngoài ra, nó còn không làm ô nhiễm không khí."],
+    ["冬季皮肤往往容易变得干燥，女性朋友尤其要注意保护皮肤。应该选择保湿的护肤品，___。", "dōng jì pí fū wǎng wǎng róng yì biàn de gān zào nǚ xìng péng you yóu qí yào zhù yì bǎo hù pí fū yīng gāi xuǎn zé bǎo shī de hù fū pǐn _", "除此以外", "应该选择保湿的护肤品，除此以外，还要多喝水。", "yīng gāi xuǎn zé bǎo shī de hù fū pǐn chú cǐ yǐ wài hái yào duō hē shuǐ", "Nên chọn mỹ phẩm dưỡng ẩm, ngoài ra còn phải uống nhiều nước."],
+    ["了解顾客的实际需要十分重要。买东西时，顾客当然会考虑它的质量和价格，___。", "liǎo jiě gù kè de shí jì xū yào shí fēn zhòng yào mǎi dōng xi shí gù kè dāng rán huì kǎo lǜ tā de zhì liàng hé jià gé _", "除此以外", "顾客当然会考虑它的质量和价格，除此以外，还会考虑它是否适合自己。", "gù kè dāng rán huì kǎo lǜ tā de zhì liàng hé jià gé chú cǐ yǐ wài hái huì kǎo lǜ tā shì fǒu shì hé zì jǐ", "Khách tất nhiên cân nhắc chất lượng và giá, ngoài ra còn xem nó có hợp với mình không."]
+   ]
+  },
+  {
+   "ten": ["把……叫作……", "Gọi … là …"],
+   "mau": "把 + A + 叫作 + B（tên gọi của A）",
+   "giaiThich": "Trong \"把……叫作……\", phần sau là tên gọi của phần trước. Sau 把 thường là danh từ, đại từ hoặc cụm danh từ.",
+   "viDu": [
+    ["现代科学技术的发展让世界变得越来越小，所以现在人们都把地球叫作“地球村”。", "xiàn dài kē xué jì shù de fā zhǎn ràng shì jiè biàn de yuè lái yuè xiǎo suǒ yǐ xiàn zài rén men dōu bǎ dì qiú jiào zuò dì qiú cūn", "Khoa học kỹ thuật hiện đại khiến thế giới ngày càng nhỏ, nên giờ người ta gọi Trái Đất là \"ngôi làng toàn cầu\"."],
+    ["黄河是中国第二大河，从中国西部流向东部，全长5464公里，人们把它叫作“母亲河”。", "Huáng Hé shì Zhōng guó dì èr dà hé cóng Zhōng guó xī bù liú xiàng dōng bù quán cháng wǔqiānsìbǎiliùshísì gōng lǐ rén men bǎ tā jiào zuò mǔ qīn hé", "Hoàng Hà là sông lớn thứ hai Trung Quốc, chảy từ tây sang đông, dài 5464 km, người ta gọi nó là \"sông mẹ\"."],
+    ["中国人搬了新家后，一般都会邀请亲戚朋友到家里来吃顿饭，热闹一下。人们把这个习惯叫作“暖房”。", "Zhōng guó rén bān le xīn jiā hòu yī bān dōu huì yāo qǐng qīn qi péng you dào jiā li lái chī dùn fàn rè nao yī xià rén men bǎ zhè ge xí guàn jiào zuò nuǎn fáng", "Người Trung Quốc chuyển nhà mới thường mời họ hàng bạn bè đến ăn bữa cơm cho vui. Người ta gọi tục này là \"làm ấm nhà\"."]
+   ],
+   "luyen": [
+    ["在汉语里，像“海”“河”这些字左边的部分是一样的，___。", "zài Hàn yǔ li xiàng hǎi hé zhè xiē zì zuǒ bian de bù fen shì yī yàng de _", "把……叫作……", "人们把这个部分叫作“三点水”。", "rén men bǎ zhè ge bù fen jiào zuò sān diǎn shuǐ", "Người ta gọi phần này là bộ \"ba chấm thuỷ\"."],
+    ["中国有56个民族，其中汉族人的数量最多，汉族以外的55个民族由于人数较少，___。", "Zhōng guó yǒu wǔshíliù ge mín zú qí zhōng Hàn zú rén de shù liàng zuì duō Hàn zú yǐ wài de wǔshíwǔ ge mín zú yóu yú rén shù jiào shǎo _", "把……叫作……", "人们把它们叫作“少数民族”。", "rén men bǎ tā men jiào zuò shǎo shù mín zú", "Người ta gọi họ là \"dân tộc thiểu số\"."],
+    ["东西的质量和价格是有联系的，质量好的东西一般价格也会比较高。人们习惯上___。", "dōng xi de zhì liàng hé jià gé shì yǒu lián xì de zhì liàng hǎo de dōng xi yī bān jià gé yě huì bǐ jiào gāo rén men xí guàn shang _", "把……叫作……", "人们习惯上把这叫作“一分钱一分货”。", "rén men xí guàn shang bǎ zhè jiào zuò yī fēn qián yī fēn huò", "Người ta quen gọi điều này là \"tiền nào của nấy\"."]
+   ]
+  }
+ ],
+ "soSanh": [
+  {
+   "tu": ["接着", "然后"],
+   "sauNguPhap": 3,
+   "giong": "Đều biểu thị sau việc trước lại xảy ra việc khác.",
+   "viDuGiong": [
+    ["他毕业后在老家工作了一年，接着/然后又考上了北京大学，读研究生。", "tā bì yè hòu zài lǎo jiā gōng zuò le yī nián jiē zhe rán hòu yòu kǎo shang le Běi jīng Dà xué dú yán jiū shēng", "Tốt nghiệp xong anh ấy làm ở quê một năm, rồi thi đỗ Đại học Bắc Kinh, học cao học."]
+   ],
+   "khac": [
+    {"y": "接着 là phó từ, nhấn mạnh nối tiếp ngay về thời gian; 然后 là liên từ, hay dùng trong \"先……然后（再）……\".", "viDu": [["大学毕业后，他接着又考上了研究生。", "dà xué bì yè hòu tā jiē zhe yòu kǎo shang le yán jiū shēng", "Tốt nghiệp đại học xong, anh ấy liền thi đỗ cao học."], ["咱们先去吃晚饭，然后看电影，好不好？", "zán men xiān qù chī wǎn fàn rán hòu kàn diàn yǐng hǎo bu hǎo", "Mình đi ăn tối trước, rồi xem phim, được không?"]]},
+    {"y": "Chủ ngữ hai vế với 接着 có thể giống hoặc khác; với 然后 thường giống nhau.", "viDu": [["他已经学了一年汉语了，明年还要接着学。", "tā yǐ jīng xué le yī nián Hàn yǔ le míng nián hái yào jiē zhe xué", "Anh ấy đã học một năm tiếng Trung, năm sau còn học tiếp."], ["这本书你看完了我接着看吧。", "zhè běn shū nǐ kàn wán le wǒ jiē zhe kàn ba", "Cuốn sách này bạn đọc xong thì tôi đọc tiếp nhé."], ["遇到不认识的词语，我会马上查词典，然后写在本子上。", "yù dào bù rèn shi de cí yǔ wǒ huì mǎ shàng chá cí diǎn rán hòu xiě zài běn zi shang", "Gặp từ không biết, tôi tra từ điển ngay rồi chép vào sổ."]]}
+   ],
+   "baiTap": [
+    ["妹妹刚参加工作一年就买了房子，___就结了婚，今年又生了一个小男孩儿，生活得很幸福。", "mèi mei gāng cān jiā gōng zuò yī nián jiù mǎi le fáng zi _ jiù jié le hūn jīn nián yòu shēng le yī ge xiǎo nán háir _ shēng huó de hěn xìng fú", [true, true]],
+    ["我说完了，你___说吧。", "wǒ shuō wán le nǐ _ shuō ba", [true, false]],
+    ["你先上网看看吧，多比较比较，___再做决定。", "nǐ xiān shàng wǎng kàn kan ba duō bǐ jiào bǐ jiào _ zài zuò jué dìng", [false, true]],
+    ["进了商店，妻子先买了一件衬衫，___又买了一条裤子。", "jìn le shāng diàn qī zi xiān mǎi le yī jiàn chèn shān _ yòu mǎi le yī tiáo kù zi", [true, true]],
+    ["今天的课就到这儿，下节课___讲这个问题。", "jīn tiān de kè jiù dào zhèr _ xià jié kè _ jiǎng zhè ge wèn tí", [true, false]]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo bài khoá",
+   "cau": [
+    ["王静给孙月推荐了一本什么书？为什么给她推荐这本书？", "Wáng Jìng gěi Sūn Yuè tuī jiàn le yī běn shén me shū wèi shén me gěi tā tuī jiàn zhè běn shū", "推荐了《新十万个为什么》。因为孙月的女儿总是有各种各样的“为什么”，这本书里都是儿童想知道的科学知识。", "tuī jiàn le xīn shí wàn ge wèi shén me yīn wèi Sūn Yuè de nǚ ér zǒng shì yǒu gè zhǒng gè yàng de wèi shén me zhè běn shū li dōu shì ér tóng xiǎng zhī dào de kē xué zhī shi", "Giới thiệu cuốn \"Mười vạn câu hỏi vì sao mới\". Vì con gái Tôn Nguyệt luôn có đủ thứ \"tại sao\", sách toàn kiến thức khoa học trẻ muốn biết."],
+    ["这本书都有哪些内容？孙月担心什么？王静觉得这本书怎么样？", "zhè běn shū dōu yǒu nǎ xiē nèi róng Sūn Yuè dān xīn shén me Wáng Jìng jué de zhè běn shū zěn me yàng", "介绍了地球、动物、植物、交通、科学技术、社会和文化等知识。孙月担心女儿太小，读不懂。王静觉得这本书语言简单易懂，能增长孩子的科学知识。", "jiè shào le dì qiú dòng wù zhí wù jiāo tōng kē xué jì shù shè huì hé wén huà děng zhī shi Sūn Yuè dān xīn nǚ ér tài xiǎo dú bu dǒng Wáng Jìng jué de zhè běn shū yǔ yán jiǎn dān yì dǒng néng zēng zhǎng hái zi de kē xué zhī shi", "Giới thiệu kiến thức về Trái Đất, động thực vật, giao thông, khoa học kỹ thuật, xã hội, văn hoá. Tôn Nguyệt lo con còn nhỏ đọc không hiểu. Vương Tĩnh thấy sách dễ hiểu, giúp trẻ tăng hiểu biết khoa học."],
+    ["现在的大学生遇到不明白的问题怎么办？调查结果是什么？", "xiàn zài de dà xué shēng yù dào bù míng bai de wèn tí zěn me bàn diào chá jié guǒ shì shén me", "马上在网上查找答案。70%的人遇到问题时，首先想到的就是上网找答案。", "mǎ shàng zài wǎng shang chá zhǎo dá àn bǎifēnzhīqīshí de rén yù dào wèn tí shí shǒu xiān xiǎng dào de jiù shì shàng wǎng zhǎo dá àn", "Tra ngay trên mạng. 70% người gặp vấn đề nghĩ đến đầu tiên là lên mạng tìm câu trả lời."],
+    ["电脑和互联网技术的发展带来了哪些变化？网上写日记有哪些好处？", "diàn nǎo hé hù lián wǎng jì shù de fā zhǎn dài lái le nǎ xiē biàn huà wǎng shang xiě rì jì yǒu nǎ xiē hǎo chù", "学习方式和生活方式都发生了很大变化。网上写日记可以让朋友及时了解自己的生活，方便交流，还能节约用纸，保护环境。", "xué xí fāng shì hé shēng huó fāng shì dōu fā shēng le hěn dà biàn huà wǎng shang xiě rì jì kě yǐ ràng péng you jí shí liǎo jiě zì jǐ de shēng huó fāng biàn jiāo liú hái néng jié yuē yòng zhǐ bǎo hù huán jìng", "Cách học và cách sống đều thay đổi lớn. Viết nhật ký trên mạng giúp bạn bè kịp biết cuộc sống mình, tiện giao lưu, lại tiết kiệm giấy, bảo vệ môi trường."],
+    ["王静昨天晚上做了个什么样的梦？会有人从来没做过梦吗？", "Wáng Jìng zuó tiān wǎn shang zuò le ge shén me yàng de mèng huì yǒu rén cóng lái méi zuò guo mèng ma", "她梦到自己在桥上走，突然开过来一辆车，接着她跳到车上，跟警察一起抓住了一个坏人。不会，每个人都会做梦，只是有的人醒后忘记了。", "tā mèng dào zì jǐ zài qiáo shang zǒu tū rán kāi guo lai yī liàng chē jiē zhe tā tiào dào chē shang gēn jǐng chá yī qǐ zhuā zhù le yī ge huài rén bù huì měi ge rén dōu huì zuò mèng zhǐ shì yǒu de rén xǐng hòu wàng jì le", "Cô mơ thấy đi trên cầu, bỗng có xe lao tới, rồi cô nhảy lên xe cùng cảnh sát bắt kẻ xấu. Không có, ai cũng mơ, chỉ là có người tỉnh dậy thì quên."],
+    ["人们对梦进行过哪些解释？目前的研究结果是什么？", "rén men duì mèng jìn xíng guo nǎ xiē jiě shì mù qián de yán jiū jié guǒ shì shén me", "很多人认为做梦是上天要告诉他们将来会发生的事情；也有人认为身体感觉到什么，就容易梦到什么。到现在仍然没有一个科学的说法。", "hěn duō rén rèn wéi zuò mèng shì shàng tiān yào gào su tā men jiāng lái huì fā shēng de shì qing yě yǒu rén rèn wéi shēn tǐ gǎn jué dào shén me jiù róng yì mèng dào shén me dào xiàn zài réng rán méi yǒu yī ge kē xué de shuō fǎ", "Nhiều người cho rằng giấc mơ là ông trời báo chuyện tương lai; cũng có người cho rằng cơ thể cảm thấy gì thì dễ mơ thấy cái đó. Đến nay vẫn chưa có giải thích khoa học."],
+    ["手机都有哪些作用？迷路时怎么用手机帮忙？", "shǒu jī dōu yǒu nǎ xiē zuò yòng mí lù shí zěn me yòng shǒu jī bāng máng", "打电话、发短信、听音乐、看电影、阅读、玩儿游戏、付款购物等。迷路时用手机地图查一下地址，就能知道怎么去。", "dǎ diàn huà fā duǎn xìn tīng yīn yuè kàn diàn yǐng yuè dú wánr _ yóu xì fù kuǎn gòu wù děng mí lù shí yòng shǒu jī dì tú chá yī xià dì zhǐ jiù néng zhī dào zěn me qù", "Gọi điện, nhắn tin, nghe nhạc, xem phim, đọc sách, chơi game, thanh toán… Lạc đường thì tra địa chỉ trên bản đồ điện thoại là biết đường đi."],
+    ["为什么说现代人的生活越来越离不开手机了？", "wèi shén me shuō xiàn dài rén de shēng huó yuè lái yuè lí bu kāi shǒu jī le", "因为手机的作用越来越大，更像是一部可以拿在手中的电脑，大大方便了人们的生活。", "yīn wèi shǒu jī de zuò yòng yuè lái yuè dà gèng xiàng shì yī bù kě yǐ ná zài shǒu zhōng de diàn nǎo dà dà fāng biàn le rén men de shēng huó", "Vì điện thoại ngày càng nhiều tác dụng, giống chiếc máy tính cầm tay, khiến cuộc sống tiện lợi hơn nhiều."],
+    ["我们的生活发生了哪些变化？请举例说明。", "wǒ men de shēng huó fā shēng le nǎ xiē biàn huà qǐng jǔ lì shuō míng", "比如去几千公里以外的国家，以前坐船要几个月，现在坐飞机只要十几个小时；以前寄信要好几天，现在发电子邮件用不了一分钟。", "bǐ rú qù jǐ qiān gōng lǐ yǐ wài de guó jiā yǐ qián zuò chuán yào jǐ ge yuè xiàn zài zuò fēi jī zhǐ yào shí jǐ ge xiǎo shí yǐ qián jì xìn yào hǎo jǐ tiān xiàn zài fā diàn zǐ yóu jiàn yòng bu liǎo yī fēn zhōng", "Ví dụ đến nước cách mấy nghìn km, trước đi thuyền mất mấy tháng, nay máy bay chỉ mười mấy tiếng; trước gửi thư mất mấy ngày, nay email chưa đến một phút."],
+    ["为什么人们把地球叫作“地球村”？", "wèi shén me rén men bǎ dì qiú jiào zuò dì qiú cūn", "因为现代科学技术的发展让世界变得越来越小。", "yīn wèi xiàn dài kē xué jì shù de fā zhǎn ràng shì jiè biàn de yuè lái yuè xiǎo", "Vì khoa học kỹ thuật hiện đại khiến thế giới ngày càng nhỏ lại."]
+   ]
+  },
+  {
+   "loai": "ke-lai",
+   "tieuDe": "Kể lại bài khoá (đóng vai nhân vật)",
+   "cau": [
+    ["上次女儿问我飞机是怎么起飞和降落的，……", "shàng cì nǚ ér wèn wǒ fēi jī shì zěn me qǐ fēi hé jiàng luò de _", "Bài khoá 1 · vai Tôn Nguyệt"],
+    ["现在的人们尤其是大学生开始普遍使用电脑，……", "xiàn zài de rén men yóu qí shì dà xué shēng kāi shǐ pǔ biàn shǐ yòng diàn nǎo _", "Bài khoá 2 · vai giáo viên Cao"],
+    ["我昨天晚上做了一个特别奇怪的梦，……", "wǒ zuó tiān wǎn shang zuò le yī ge tè bié qí guài de mèng _", "Bài khoá 3 · vai Vương Tĩnh"]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": ["收", "座", "安全", "危险", "降落"],
+     "cau": [
+      ["北京有一___山，叫香山，非常有名。每到秋天，满山都是红叶，风景特别漂亮。", "Běi jīng yǒu yī _ shān jiào Xiāng Shān fēi cháng yǒu míng měi dào qiū tiān mǎn shān dōu shì hóng yè fēng jǐng tè bié piào liang", "座", "Bắc Kinh có một ngọn núi tên Hương Sơn, rất nổi tiếng. Mùa thu cả núi đầy lá đỏ, phong cảnh rất đẹp."],
+      ["有些人直接拿自己的生日做银行卡或信用卡的密码。其实，这样做很不___。", "yǒu xiē rén zhí jiē ná zì jǐ de shēng rì zuò yín háng kǎ huò xìn yòng kǎ de mì mǎ qí shí zhè yàng zuò hěn bù _", "安全", "Có người lấy luôn ngày sinh làm mật khẩu thẻ ngân hàng hay thẻ tín dụng. Thật ra làm vậy rất không an toàn."],
+      ["无论对自己还是对其他人来说，喝完酒开车都是极其___的。", "wú lùn duì zì jǐ hái shi duì qí tā rén lái shuō hē wán jiǔ kāi chē dōu shì jí qí _ de", "危险", "Dù với mình hay người khác, uống rượu rồi lái xe đều cực kỳ nguy hiểm."],
+      ["说出去的话很难___回。因此，生气时不要随便说话，这时候说的一般都是气话，会给别人留下不好的印象，甚至会伤害别人。", "shuō chu qu de huà hěn nán _ huí yīn cǐ shēng qì shí bù yào suí biàn shuō huà zhè shí hou shuō de yī bān dōu shì qì huà huì gěi bié rén liú xià bù hǎo de yìn xiàng shèn zhì huì shāng hài bié rén", "收", "Lời đã nói ra rất khó rút lại. Vì vậy khi giận đừng nói bừa, lúc đó thường là lời nói trong cơn giận, để lại ấn tượng xấu, thậm chí làm tổn thương người khác."],
+      ["各位乘客，大家好，感谢大家乘坐此次航班，我们的飞机将于20分钟后___在北京首都国际机场。", "gè wèi chéng kè dà jiā hǎo gǎn xiè dà jiā chéng zuò cǐ cì háng bān wǒ men de fēi jī jiāng yú èrshí fēn zhōng hòu _ zài Běi jīng Shǒu dū Guó jì Jī chǎng", "降落", "Kính chào quý hành khách, cảm ơn đã đi chuyến bay này, máy bay sẽ hạ cánh xuống sân bay quốc tế Thủ đô Bắc Kinh sau 20 phút nữa."]
+     ]
+    },
+    {
+     "tu": ["地点", "地址", "技术", "迷路", "咸"],
+     "cau": [
+      ["A：饺子很香，不过鸡蛋汤稍微有点儿___。B：那我下次少放点儿盐。", "jiǎo zi hěn xiāng bù guò jī dàn tāng shāo wēi yǒu diǎnr _ _ nà wǒ xià cì shǎo fàng diǎnr _ yán", "咸", "A: Sủi cảo thơm lắm, có điều canh trứng hơi mặn. B: Vậy lần sau tôi cho ít muối hơn."],
+      ["A：对面那条街上新开了一家理发店，听说那儿的理发师___还不错。B：是吗？正好我也该理发了，那明天下班后我去试试。", "duì miàn nà tiáo jiē shang xīn kāi le yī jiā lǐ fà diàn tīng shuō nàr _ de lǐ fà shī _ hái bù cuò shì ma zhèng hǎo wǒ yě gāi lǐ fà le nà míng tiān xià bān hòu wǒ qù shì shi", "技术", "A: Phố đối diện mới mở tiệm cắt tóc, nghe nói thợ ở đó tay nghề khá. B: Thế à? Đúng lúc tôi cũng phải cắt tóc, mai tan làm tôi đi thử."],
+      ["A：我怎么觉得咱俩好像___了？B：没有，我以前来过这儿，前面路口左转就到了。", "wǒ zěn me jué de zán liǎ hǎo xiàng _ le méi yǒu wǒ yǐ qián lái guo zhèr _ qián miàn lù kǒu zuǒ zhuǎn jiù dào le", "迷路", "A: Sao tôi thấy hai đứa mình hình như lạc đường rồi? B: Không đâu, tôi từng đến đây, ngã tư phía trước rẽ trái là tới."],
+      ["A：能把照片发到我邮箱里吗？B：没问题，把你的邮箱___告诉我，我整理好了就发给你。", "néng bǎ zhào piàn fā dào wǒ yóu xiāng li ma méi wèn tí bǎ nǐ de yóu xiāng _ gào su wǒ wǒ zhěng lǐ hǎo le jiù fā gěi nǐ", "地址", "A: Gửi ảnh vào hộp thư cho tôi được không? B: Được, cho tôi địa chỉ email của bạn, sắp xếp xong tôi gửi."],
+      ["A：今天下午我们还是两点在东门集合吗？B：时间不变，___改在西门了。快去整理一下东西吧，我们马上出发。", "jīn tiān xià wǔ wǒ men hái shi liǎng diǎn zài dōng mén jí hé ma shí jiān bù biàn _ gǎi zài xī mén le kuài qù zhěng lǐ yī xià dōng xi ba wǒ men mǎ shàng chū fā", "地点", "A: Chiều nay vẫn tập trung ở cổng đông lúc hai giờ chứ? B: Giờ không đổi, địa điểm đổi sang cổng tây. Mau thu dọn đồ, chúng ta xuất phát ngay."]
+     ]
+    }
+   ]
+  }
+ ],
+ "moRong": {
+  "chu": "点",
+  "tu": [["地点", "dì diǎn"], ["特点", "tè diǎn"], ["优点", "yōu diǎn"], ["缺点", "quē diǎn"], ["重点", "zhòng diǎn"]],
+  "viDu": [
+   ["A：你联系马记者了吗？B：联系过了，我已经通知他会议地点改到首都饭店了。", "nǐ lián xì Mǎ jì zhě le ma lián xì guo le wǒ yǐ jīng tōng zhī tā huì yì dì diǎn gǎi dào Shǒu dū Fàn diàn le", "A: Bạn liên hệ phóng viên Mã chưa? B: Rồi, tôi đã báo anh ấy địa điểm họp đổi sang khách sạn Thủ Đô."],
+   ["A：你对我们国家的文化了解多少？B：我知道中国功夫很厉害，京剧也很有特点。", "nǐ duì wǒ men guó jiā de wén huà liǎo jiě duō shao wǒ zhī dào Zhōng guó gōng fu hěn lì hai jīng jù yě hěn yǒu tè diǎn", "A: Bạn biết bao nhiêu về văn hoá nước chúng tôi? B: Tôi biết võ Trung Hoa rất giỏi, Kinh kịch cũng rất có nét riêng."],
+   ["人应该学会认识自己。不仅要看到自己的优点，也要了解自己的缺点，并且要努力改掉缺点。只有这样，才会逐渐变得成熟起来。", "rén yīng gāi xué huì rèn shi zì jǐ bù jǐn yào kàn dào zì jǐ de yōu diǎn yě yào liǎo jiě zì jǐ de quē diǎn bìng qiě yào nǔ lì gǎi diào quē diǎn zhǐ yǒu zhè yàng cái huì zhú jiàn biàn de chéng shú qi lai", "Con người nên biết nhìn nhận bản thân. Không chỉ thấy ưu điểm mà còn phải hiểu khuyết điểm, và cố gắng sửa. Chỉ như vậy mới dần trưởng thành."],
+   ["A：材料这么厚，我估计看不完了。B：复习要注意方法，复习重点内容应该来得及。", "cái liào zhè me hòu wǒ gū jì kàn bu wán le fù xí yào zhù yì fāng fǎ fù xí zhòng diǎn nèi róng yīng gāi lái de jí", "A: Tài liệu dày thế, chắc tôi đọc không hết. B: Ôn phải có phương pháp, ôn nội dung trọng tâm thì chắc kịp."]
+  ],
+  "baiTap": {
+   "tu": ["地点", "特点", "优点", "缺点", "重点"],
+   "cau": [
+    ["教育学生时，要根据学生的___选择不同的方法。", "jiào yù xué sheng shí yào gēn jù xué sheng de _ xuǎn zé bù tóng de fāng fǎ", "特点", "Khi dạy học sinh, phải dựa vào đặc điểm của các em mà chọn cách khác nhau."],
+    ["现在有个通知，十一月七日上午八点有中国文化研讨会，___在图书馆三楼会议室，希望大家准时参加。", "xiàn zài yǒu ge tōng zhī shí yī yuè qī rì shàng wǔ bā diǎn yǒu Zhōng guó wén huà yán tǎo huì _ zài tú shū guǎn sān lóu huì yì shì xī wàng dà jiā zhǔn shí cān jiā", "地点", "Có thông báo: 8 giờ sáng ngày 7 tháng 11 có hội thảo văn hoá Trung Quốc, địa điểm ở phòng họp tầng ba thư viện, mong mọi người đến đúng giờ."],
+    ["由于时间限制，这份材料我就不向大家详细介绍了，我只对其中的___简单说明一下。", "yóu yú shí jiān xiàn zhì zhè fèn cái liào wǒ jiù bù xiàng dà jiā xiáng xì jiè shào le wǒ zhǐ duì qí zhōng de _ jiǎn dān shuō míng yī xià", "重点", "Do hạn chế thời gian, tài liệu này tôi không giới thiệu chi tiết, chỉ nói sơ qua phần trọng tâm."],
+    ["A：你对小李的印象怎么样？B：他的___是有礼貌，诚实，能吃苦，缺点是太马虎、太粗心了，不适合我们的工作。", "nǐ duì Xiǎo Lǐ de yìn xiàng zěn me yàng tā de _ shì yǒu lǐ mào chéng shí néng chī kǔ quē diǎn shì tài mǎ hu tài cū xīn le bù shì hé wǒ men de gōng zuò", "优点", "A: Bạn thấy Tiểu Lý thế nào? B: Ưu điểm của cậu ấy là lễ phép, thật thà, chịu khó; khuyết điểm là quá qua loa, cẩu thả, không hợp công việc của chúng ta."]
+   ]
+  }
+ },
+ "vanDung": {
+  "tieuDe": "Hỏi nhau về việc dùng máy tính, Internet; nói về ảnh hưởng của khoa học kỹ thuật",
+  "viDu": [
+   ["", "你常用电脑做什么？", "nǐ cháng yòng diàn nǎo zuò shén me", "Bạn hay dùng máy tính làm gì?"],
+   ["", "你平均每天上网的时间大概是多长？", "nǐ píng jūn měi tiān shàng wǎng de shí jiān dà gài shì duō cháng", "Trung bình mỗi ngày bạn lên mạng bao lâu?"],
+   ["", "互联网对你的生活有哪些影响？", "hù lián wǎng duì nǐ de shēng huó yǒu nǎ xiē yǐng xiǎng", "Internet ảnh hưởng gì đến cuộc sống của bạn?"],
+   ["", "你使用什么聊天工具？", "nǐ shǐ yòng shén me liáo tiān gōng jù", "Bạn dùng công cụ trò chuyện gì?"],
+   ["", "你会因为上网而减少和朋友正常交流的时间吗？", "nǐ huì yīn wèi shàng wǎng ér jiǎn shǎo hé péng you zhèng cháng jiāo liú de shí jiān ma", "Bạn có vì lên mạng mà giảm thời gian giao lưu bình thường với bạn bè không?"]
+  ],
+  "cauTruc": [
+   ["电脑和互联网技术的发展", "diàn nǎo hé hù lián wǎng jì shù de fā zhǎn", "sự phát triển của máy tính và Internet"],
+   ["方便大家的交流", "fāng biàn dà jiā de jiāo liú", "giúp mọi người giao lưu thuận tiện"],
+   ["节约用纸", "jié yuē yòng zhǐ", "tiết kiệm giấy"],
+   ["保护环境", "bǎo hù huán jìng", "bảo vệ môi trường"],
+   ["试着对梦进行解释", "shì zhe duì mèng jìn xíng jiě shì", "thử giải thích giấc mơ"],
+   ["仍然没有一个科学的说法", "réng rán méi yǒu yī ge kē xué de shuō fǎ", "vẫn chưa có cách giải thích khoa học"],
+   ["越来越离不开", "yuè lái yuè lí bu kāi", "ngày càng không rời được"],
+   ["发生了巨大变化", "fā shēng le jù dà biàn huà", "đã thay đổi to lớn"]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": ["微博与微信", "Mạng Weibo và WeChat"],
+  "noiDung": "Weibo (微博, \"blog vi mô\") là nền tảng chia sẻ, lan truyền và tiếp nhận thông tin dựa trên quan hệ người dùng. Người dùng có thể vào bằng máy tính hoặc điện thoại, cập nhật thông tin bằng đoạn chữ khoảng 140 chữ và chia sẻ tức thì. Mạng blog vi mô sớm nhất và nổi tiếng nhất là Twitter của Mỹ. Tháng 8 năm 2009, trang Sina của Trung Quốc trở thành cổng thông tin đầu tiên cung cấp dịch vụ Weibo, từ đó Weibo chính thức đến với đông đảo người dùng mạng tiếng Trung. WeChat (微信) là phần mềm nhắn tin thoại tức thời do công ty Tencent ra mắt năm 2011; người dùng có thể nhanh chóng gửi giọng nói, video, hình ảnh và chữ qua điện thoại. WeChat có tài khoản công chúng, vòng bạn bè, đẩy tin nhắn…; người dùng có thể kết bạn và theo dõi tài khoản công chúng bằng các cách \"lắc\", \"tìm số\", \"người ở gần\", \"quét mã QR\", đồng thời chia sẻ nội dung hay cho bạn bè hoặc lên vòng bạn bè.",
+  "cau": [["微博", "wēi bó"], ["微信", "wēi xìn"]]
+ }
+}

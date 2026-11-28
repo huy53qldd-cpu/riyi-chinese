@@ -1,0 +1,304 @@
+{
+ "bai": 4,
+ "trang": [
+  33,
+  42
+ ],
+ "anhCat": {
+  "bt-04-d1-A": [
+   38,
+   0.221,
+   0.254,
+   0.435,
+   0.342
+  ],
+  "bt-04-d1-B": [
+   38,
+   0.629,
+   0.251,
+   0.843,
+   0.339
+  ],
+  "bt-04-d1-C": [
+   38,
+   0.223,
+   0.374,
+   0.437,
+   0.462
+  ],
+  "bt-04-d1-D": [
+   38,
+   0.709,
+   0.368,
+   0.789,
+   0.463
+  ]
+ },
+ "nhom": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Mở rộng từ: 休息 + 教室 → 休息室, 米饭 + 菜 → 饭菜, 白色 + 猫 → 白猫. Điền từ mới vào câu",
+   "tu": [
+    "休息室",
+    "饭菜",
+    "白猫"
+   ],
+   "cau": [
+    [
+     "我很喜欢吃你做的___。",
+     "饭菜",
+     "Tôi rất thích ăn cơm canh bạn nấu."
+    ],
+    [
+     "小明家有一只黑猫，我家的那只是___。",
+     "白猫",
+     "Nhà Tiểu Minh có một con mèo đen, con nhà tôi là mèo trắng."
+    ],
+    [
+     "这是一间___，工作累了可以来休息休息。",
+     "休息室",
+     "Đây là phòng nghỉ, làm việc mệt thì có thể đến nghỉ một lát."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+   "hinh": [
+    "bt-04-d1-A",
+    "bt-04-d1-B",
+    "bt-04-d1-C",
+    "bt-04-d1-D"
+   ],
+   "cau": [
+    [
+     "孩子是和妈妈一起去的商场。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "A",
+     "Đứa trẻ đi trung tâm thương mại cùng mẹ. (tranh mẹ con chọn quần áo trong cửa hàng)"
+    ],
+    [
+     "我觉得这个杯子的颜色很好看。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "C",
+     "Tôi thấy màu của cái cốc này rất đẹp. (tranh cái cốc)"
+    ],
+    [
+     "我吃过烤鸭，但我不知道烤鸭是怎么做的。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "B",
+     "Tôi từng ăn vịt quay, nhưng tôi không biết vịt quay làm thế nào. (tranh vịt quay Bắc Kinh)"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+   "tu": [
+    "条",
+    "因为",
+    "过去",
+    "书包",
+    "完"
+   ],
+   "cau": [
+    [
+     "我想给孩子买___裤子。",
+     "条",
+     "Tôi muốn mua cho con một chiếc quần."
+    ],
+    [
+     "前边有一家商场，我们___看看吧。",
+     "过去",
+     "Phía trước có một trung tâm thương mại, chúng ta qua đó xem đi."
+    ],
+    [
+     "女：这是你的___吗？男：不是，我的是黑色的。",
+     "书包",
+     "Nữ: Đây là cặp sách của bạn à? Nam: Không phải, cặp của mình màu đen."
+    ],
+    [
+     "男：你们是坐公交车来的吗？女：我们是打车过来的，___公交站有点儿远。",
+     "因为",
+     "Nam: Các bạn đi xe buýt đến à? Nữ: Bọn mình đi taxi đến, vì trạm xe buýt hơi xa."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+   "chung": [
+    "因为工作太累了，我想休息休息。",
+    "有几个包子，还有点儿饺子，你想吃什么？",
+    "去过，学校很漂亮，人也很多。",
+    "我不喜欢这个颜色。",
+    "他出去了，一会儿就回来。"
+   ],
+   "cau": [
+    [
+     "家里还有吃的吗？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "B",
+     "Nhà còn gì ăn không? — Có mấy cái bánh bao, còn ít sủi cảo, bạn muốn ăn gì?"
+    ],
+    [
+     "你去过北京大学吗？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "C",
+     "Bạn đến Đại học Bắc Kinh bao giờ chưa? — Đến rồi, trường rất đẹp, người cũng đông."
+    ],
+    [
+     "你为什么想出去旅游？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "A",
+     "Sao bạn muốn đi du lịch? — Vì công việc mệt quá, tôi muốn nghỉ ngơi."
+    ],
+    [
+     "你看这件怎么样？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "D",
+     "Bạn thấy cái này thế nào? — Tôi không thích màu này."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+   "cau": [
+    [
+     "因为饭店的菜很好吃，也很便宜，所以店里的人非常多。我和朋友要了饺子，还要了两个菜，不到八十块钱。饭店里为什么人很多？",
+     [
+      "饭菜好吃",
+      "饺子不要钱",
+      "能认识新朋友"
+     ],
+     "A",
+     "Vì món ở nhà hàng ngon lại rẻ nên trong quán rất đông. Tôi và bạn gọi sủi cảo và hai món, chưa đến tám mươi đồng. — Vì đồ ăn ngon."
+    ],
+    [
+     "王老师生病了，我和家月去超市买了牛奶和一些好吃的，想去看看她。但我们没去过她家，不知道怎么坐车。他们要去哪儿看王老师？",
+     [
+      "超市",
+      "医院",
+      "王老师家"
+     ],
+     "C",
+     "Cô Vương bị ốm, tôi và Gia Nguyệt đi siêu thị mua sữa và ít đồ ăn ngon, định đến thăm cô. Nhưng chúng tôi chưa đến nhà cô bao giờ, không biết đi xe thế nào. — Họ đến nhà cô Vương."
+    ],
+    [
+     "小王给我介绍了一家新开的商场。商场里卖的衣服颜色很多，也很漂亮。我想买一条红色的裤子，但朋友说白色的好看，所以我就买了白色的。朋友觉得哪个颜色的裤子好看？",
+     [
+      "黑色",
+      "白色",
+      "红色"
+     ],
+     "B",
+     "Tiểu Vương giới thiệu cho tôi một trung tâm thương mại mới mở, quần áo ở đó nhiều màu và rất đẹp. Tôi muốn mua một chiếc quần đỏ nhưng bạn nói màu trắng đẹp, nên tôi mua màu trắng. — Bạn thấy màu trắng đẹp."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+   "luaChonThuong": true,
+   "cau": [
+    [
+     "进去：进 = ？ + 井",
+     [
+      "A 纟",
+      "B 衤",
+      "C 辶",
+      "D 十"
+     ],
+     "C",
+     "进 = 辶 + 井"
+    ],
+    [
+     "裤子：裤 = ？ + 库",
+     [
+      "A 纟",
+      "B 衤",
+      "C 辶",
+      "D 十"
+     ],
+     "B",
+     "裤 = 衤 + 库"
+    ],
+    [
+     "红色：红 = ？ + 工",
+     [
+      "A 纟",
+      "B 衤",
+      "C 辶",
+      "D 十"
+     ],
+     "A",
+     "红 = 纟 + 工"
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+   "cau": [
+    [
+     "她没买（___）绿色的衣服。",
+     "她没买过绿色的衣服。",
+     "Cô ấy chưa từng mua quần áo màu xanh lá.",
+     "Chữ cần viết đọc là guo (thanh nhẹ, chữ này gốc là guò)"
+    ],
+    [
+     "这家商（___）是新开的，我想去看看。",
+     "这家商场是新开的，我想去看看。",
+     "Trung tâm thương mại này mới mở, tôi muốn đến xem.",
+     "Chữ cần viết đọc là chǎng"
+    ],
+    [
+     "因为明天不上班，所（___）今天可以晚点儿睡。",
+     "因为明天不上班，所以今天可以晚点儿睡。",
+     "Vì mai không đi làm nên hôm nay có thể ngủ muộn một chút.",
+     "Chữ cần viết đọc là yǐ"
+    ]
+   ]
+  }
+ ]
+}

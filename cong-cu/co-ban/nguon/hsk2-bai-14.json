@@ -1,0 +1,209 @@
+{
+ "_ghiChu": "Chép tay từ 新HSK教程2 (外研社 2026), bài 14, trang sách 121–129 (trang PDF 136–144). Bài này sách không có phần 小语的彩蛋. Khởi động 2 (tả ảnh) không đưa vào. Pinyin thanh GỐC (一个 yí gè → yī ge; 不错 búcuò → bù). Dịch Việt, đáp án mẫu, đáp án khởi động do Claude làm.",
+ "bai": 14,
+ "ten": ["一个人过年多没意思啊", "yī ge rén guò nián duō méi yì si a", "Đón Tết một mình buồn biết bao"],
+ "khoiDong": {
+  "tieuDe": "Chọn ảnh tương ứng với từ",
+  "trang": 136,
+  "anh": ["A", "B", "C", "D"],
+  "khung": {"A": [0.153, 0.537, 0.326, 0.651], "B": [0.343, 0.537, 0.516, 0.651], "C": [0.533, 0.537, 0.706, 0.651], "D": [0.723, 0.537, 0.897, 0.651]},
+  "tu": [["包", "bāo", "D"], ["女孩儿", "nǚ háir _", "C"], ["跳舞", "tiào wǔ", "A"], ["眼睛", "yǎn jing", "B"]]
+ },
+ "hoiThoai": [
+  {
+   "am": "14-1",
+   "boiCanh": ["在回家路上，李文和王一飞边走边聊。", "zài huí jiā lù shang Lǐ Wén hé Wáng Yī fēi biān zǒu biān liáo", "Trên đường về nhà, Lý Văn và Vương Nhất Phi vừa đi vừa trò chuyện."],
+   "cauHoi": [
+    ["李文看见哪儿有一个人？", "Lǐ Wén kàn jiàn nǎr _ yǒu yī ge rén", [["教室外面", "jiào shì wài miàn"], ["王一飞家里", "Wáng Yī fēi jiā li"], ["王一飞家楼下", "Wáng Yī fēi jiā lóu xià"]], "C"],
+    ["那个人手里拿着什么？", "nà ge rén shǒu li ná zhe shén me", [["黑色的包", "hēi sè de bāo"], ["黑色的裤子", "hēi sè de kù zi"], ["黑色的本子", "hēi sè de běn zi"]], "A"]
+   ],
+   "cau": [
+    ["李文", "王老师，你家楼下站着一个人。", "Wáng lǎo shī nǐ jiā lóu xià zhàn zhe yī ge rén", "Cô Vương, dưới nhà cô có một người đang đứng."],
+    ["王一飞", "我家楼下？我看看。", "wǒ jiā lóu xià wǒ kàn kan", "Dưới nhà cô à? Để cô xem."],
+    ["李文", "那个人穿着黑色的裤子，手里还拿着一个黑色的包。", "nà ge rén chuān zhe hēi sè de kù zi shǒu li hái ná zhe yī ge hēi sè de bāo", "Người đó mặc quần đen, tay còn cầm một cái túi đen."],
+    ["王一飞", "我看见那个人了，他是我男朋友。", "wǒ kàn jiàn nà ge rén le tā shì wǒ nán péng you", "Cô thấy người đó rồi, là bạn trai cô."],
+    ["李文", "那我们快过去吧。", "nà wǒ men kuài guò qù ba", "Vậy mình mau qua đó đi ạ."]
+   ],
+   "tuMoi": [
+    ["站", "zhàn", "động từ", "đứng"],
+    ["包", "bāo", "danh từ / động từ / lượng từ", "túi, cặp; gói; gói (lượng từ)"]
+   ]
+  },
+  {
+   "am": "14-3",
+   "boiCanh": ["在楼下，王一飞见到杨同乐。", "zài lóu xià Wáng Yī fēi jiàn dào Yáng Tóng lè", "Dưới tầng, Vương Nhất Phi gặp Dương Đồng Lạc."],
+   "cauHoi": [
+    ["杨同乐为什么来找王一飞？", "Yáng Tóng lè wèi shén me lái zhǎo Wáng Yī fēi", [["跟她一起过年", "gēn tā yī qǐ guò nián"], ["来见她的朋友", "lái jiàn tā de péng you"], ["送给她新年礼物", "sòng gěi tā xīn nián lǐ wù"]], "A"],
+    ["李文住在哪儿？", "Lǐ Wén zhù zài nǎr _", [["这个楼", "zhè ge lóu"], ["前面那个楼", "qián miàn nà ge lóu"], ["旁边那个楼", "páng biān nà ge lóu"]], "B"]
+   ],
+   "cau": [
+    ["王一飞", "同乐，真是你啊！上次打电话，你说有时间过来看我，没想到这么快就来了！", "Tóng lè zhēn shì nǐ a shàng cì dǎ diàn huà nǐ shuō yǒu shí jiān guò lái kàn wǒ méi xiǎng dào zhè me kuài jiù lái le", "Đồng Lạc, đúng là anh rồi! Lần trước gọi điện, anh nói có thời gian sẽ qua thăm em, không ngờ đến nhanh thế!"],
+    ["杨同乐", "就要过年了，你一个人在这儿多没意思啊，所以我就早早过来了。", "jiù yào guò nián le nǐ yī ge rén zài zhèr _ duō méi yì si a suǒ yǐ wǒ jiù zǎo zǎo guò lái le", "Sắp Tết rồi, em ở đây một mình buồn biết bao, nên anh qua sớm."],
+    ["王一飞", "你能来，我太高兴了！", "nǐ néng lái wǒ tài gāo xìng le", "Anh đến được, em vui quá!"],
+    ["杨同乐", "一飞，你旁边这位是？", "Yī fēi nǐ páng biān zhè wèi shì", "Nhất Phi, vị bên cạnh em đây là…?"],
+    ["王一飞", "同乐，这是李文，他在我们学校学医。李文，这是我男朋友杨同乐。", "Tóng lè zhè shì Lǐ Wén tā zài wǒ men xué xiào xué yī Lǐ Wén zhè shì wǒ nán péng you Yáng Tóng lè", "Đồng Lạc, đây là Lý Văn, cậu ấy học y ở trường em. Lý Văn, đây là bạn trai cô, Dương Đồng Lạc."],
+    ["杨同乐", "李文，很高兴认识你！", "Lǐ Wén hěn gāo xìng rèn shi nǐ", "Lý Văn, rất vui được quen cậu!"],
+    ["李文", "认识你我也很高兴！我家就在前面那个楼，有时间来玩。", "rèn shi nǐ wǒ yě hěn gāo xìng wǒ jiā jiù zài qián miàn nà ge lóu yǒu shí jiān lái wán", "Em cũng rất vui được quen anh! Nhà em ở ngay toà nhà phía trước, có thời gian anh qua chơi."]
+   ],
+   "tuMoi": [
+    ["过年", "guò nián", "động từ", "ăn Tết, đón Tết (Xuân)"],
+    ["没意思", "méi yì si", "tính từ", "chán, không thú vị"],
+    ["位", "wèi", "lượng từ", "vị (lượng từ lịch sự chỉ người)"],
+    ["前面", "qián miàn", "danh từ", "phía trước"]
+   ],
+   "tenRieng": [
+    ["杨同乐", "Yáng Tóng lè", "Dương Đồng Lạc (bạn trai của Vương Nhất Phi)"]
+   ]
+  },
+  {
+   "am": "14-5",
+   "boiCanh": ["在王一飞家里，王一飞和杨同乐在客厅聊天儿。", "zài Wáng Yī fēi jiā li Wáng Yī fēi hé Yáng Tóng lè zài kè tīng liáo tiānr _", "Ở nhà Vương Nhất Phi, hai người đang trò chuyện trong phòng khách."],
+   "cauHoi": [
+    ["王一飞的房子怎么样？", "Wáng Yī fēi de fáng zi zěn me yàng", [["很不错", "hěn bù cuò"], ["不太大", "bù tài dà"], ["离学校不近", "lí xué xiào bù jìn"]], "A"],
+    ["王一飞教楼下的小孩儿做什么？", "Wáng Yī fēi jiāo lóu xià de xiǎo háir _ zuò shén me", [["打篮球", "dǎ lán qiú"], ["学中文", "xué Zhōng wén"], ["做中国菜", "zuò Zhōng guó cài"]], "B"]
+   ],
+   "cau": [
+    ["杨同乐", "一飞，你住的房子真不错，很大，离学校也不远。", "Yī fēi nǐ zhù de fáng zi zhēn bù cuò hěn dà lí xué xiào yě bù yuǎn", "Nhất Phi, nhà em ở đẹp thật, rộng, lại không xa trường."],
+    ["王一飞", "是啊！我楼下还住着一家中国人，他们人很好。", "shì a wǒ lóu xià hái zhù zhe yī jiā Zhōng guó rén tā men rén hěn hǎo", "Đúng vậy! Dưới nhà em còn có một gia đình người Trung Quốc, họ tốt lắm."],
+    ["杨同乐", "这样你有事情就可以找他们帮忙。", "zhè yàng nǐ yǒu shì qing jiù kě yǐ zhǎo tā men bāng máng", "Như vậy em có việc gì thì có thể nhờ họ giúp."],
+    ["王一飞", "对，我也帮他们家的小孩儿学中文。", "duì wǒ yě bāng tā men jiā de xiǎo háir _ xué Zhōng wén", "Đúng, em cũng giúp con nhà họ học tiếng Trung."],
+    ["杨同乐", "我记得你跟我说过，是个女孩儿，学得也很好。", "wǒ jì de nǐ gēn wǒ shuō guo shì ge nǚ háir _ xué de yě hěn hǎo", "Anh nhớ em từng kể, là một bé gái, học cũng giỏi lắm."],
+    ["王一飞", "没错，她经常跑上来找我玩。", "méi cuò tā jīng cháng pǎo shàng lái zhǎo wǒ wán", "Đúng thế, con bé hay chạy lên tìm em chơi."],
+    ["杨同乐", "你问问他们什么时候有时间，我请他们吃个饭。", "nǐ wèn wen tā men shén me shí hou yǒu shí jiān wǒ qǐng tā men chī ge fàn", "Em hỏi xem khi nào họ rảnh, anh mời họ một bữa cơm."]
+   ],
+   "tuMoi": [
+    ["房子", "fáng zi", "danh từ", "nhà, căn nhà"],
+    ["小孩儿", "xiǎo háir _", "danh từ", "trẻ con, đứa bé"],
+    ["女孩儿", "nǚ háir _", "danh từ", "bé gái, cô bé"]
+   ]
+  },
+  {
+   "am": "14-7",
+   "doanVan": true,
+   "dauDoan": [0],
+   "boiCanh": ["在房间，王一飞在写日记。", "zài fáng jiān Wáng Yī fēi zài xiě rì jì", "Trong phòng, Vương Nhất Phi đang viết nhật ký."],
+   "cauHoi": [
+    ["王一飞很喜欢唱歌跳舞。", "Wáng Yī fēi hěn xǐ huan chàng gē tiào wǔ", [["对", "duì"], ["错", "cuò"]], "B"],
+    ["王一飞认识杨同乐的姐姐。", "Wáng Yī fēi rèn shi Yáng Tóng lè de jiě jie", [["对", "duì"], ["错", "cuò"]], "B"],
+    ["杨同乐跟谁一起工作？", "Yáng Tóng lè gēn shéi yī qǐ gōng zuò", [["王一飞", "Wáng Yī fēi"], ["王一飞的姐姐", "Wáng Yī fēi de jiě jie"], ["王一飞的朋友", "Wáng Yī fēi de péng you"]], "B"],
+    ["是谁介绍王一飞和杨同乐认识的？", "shì shéi jiè shào Wáng Yī fēi hé Yáng Tóng lè rèn shi de", [["他们的朋友", "tā men de péng you"], ["王一飞的姐姐", "Wáng Yī fēi de jiě jie"], ["杨同乐的姐姐", "Yáng Tóng lè de jiě jie"]], "B"]
+   ],
+   "cau": [
+    ["", "我男朋友姓杨，叫杨同乐。", "wǒ nán péng you xìng Yáng jiào Yáng Tóng lè", "Bạn trai tôi họ Dương, tên là Dương Đồng Lạc."],
+    ["", "他高个子、大眼睛，唱歌唱得很好，跳舞跳得也不错。", "tā gāo gè zi dà yǎn jing chàng gē chàng de hěn hǎo tiào wǔ tiào de yě bù cuò", "Anh ấy cao ráo, mắt to, hát rất hay, nhảy cũng khá."],
+    ["", "他和我姐姐一起工作，是姐姐介绍我们认识的。", "tā hé wǒ jiě jie yī qǐ gōng zuò shì jiě jie jiè shào wǒ men rèn shi de", "Anh ấy làm cùng chỗ với chị tôi, chính chị giới thiệu chúng tôi quen nhau."],
+    ["", "他告诉我，从见到我的第一天开始，他就喜欢上我了。", "tā gào su wǒ cóng jiàn dào wǒ de dì yī tiān kāi shǐ tā jiù xǐ huan shàng wǒ le", "Anh ấy kể rằng từ ngày đầu tiên gặp tôi, anh đã thích tôi rồi. (喜欢上: bắt đầu thích và thích mãi)"]
+   ],
+   "tuMoi": [
+    ["姓", "xìng", "động từ", "họ là, mang họ"],
+    ["眼睛", "yǎn jing", "danh từ", "mắt"],
+    ["跳舞", "tiào wǔ", "động từ", "nhảy múa"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["存现句（2）", "Câu tồn tại (2): nơi chốn + động từ + 着 + người/vật"],
+   "mau": "Nơi chốn + động từ + 着 + người / vật (không xác định)",
+   "giaiThich": "着 sau động từ tạo thành câu tồn tại: trước động từ là nơi chốn, sau là người hoặc vật chưa xác định (một người, một cốc cà phê…). Tiếng Việt: \"Dưới nhà có một người đang đứng\".",
+   "viDu": [
+    ["你家楼下站着一个人。", "nǐ jiā lóu xià zhàn zhe yī ge rén", "Dưới nhà bạn có một người đang đứng."],
+    ["爸爸手里拿着一杯咖啡。", "bà ba shǒu li ná zhe yī bēi kā fēi", "Trên tay bố cầm một cốc cà phê."],
+    ["那间教室里坐着不少学生。", "nà jiān jiào shì li zuò zhe bù shǎo xué sheng", "Trong phòng học kia có khá nhiều học sinh đang ngồi."]
+   ],
+   "luyen": [
+    ["A：楼下___，他说他是来找你的。B：好，我下去看看。", "lóu xià _ tā shuō tā shì lái zhǎo nǐ de hǎo wǒ xià qù kàn kan", "Có người đứng dưới tầng", "A：楼下站着一个人，他说他是来找你的。B：好，我下去看看。", "lóu xià zhàn zhe yī ge rén tā shuō tā shì lái zhǎo nǐ de hǎo wǒ xià qù kàn kan", "A: Dưới tầng có một người đang đứng, anh ta nói đến tìm bạn. B: Được, tôi xuống xem."],
+    ["A：本子上面写着什么？B：___。", "běn zi shàng miàn xiě zhe shén me _", "Trả lời", "A：本子上面写着什么？B：本子上面写着我的名字。", "běn zi shàng miàn xiě zhe shén me běn zi shàng miàn xiě zhe wǒ de míng zi", "A: Trên vở viết gì vậy? B: Trên vở viết tên tôi."],
+    ["A：天中，你的椅子上___，你认识他吗？B：不认识，我们过去问问他。", "Tiān zhōng nǐ de yǐ zi shang _ nǐ rèn shi tā ma bù rèn shi wǒ men guò qù wèn wen tā", "Có người ngồi", "A：天中，你的椅子上坐着一个人，你认识他吗？B：不认识，我们过去问问他。", "Tiān zhōng nǐ de yǐ zi shang zuò zhe yī ge rén nǐ rèn shi tā ma bù rèn shi wǒ men guò qù wèn wen tā", "A: Thiên Trung, trên ghế của cậu có một người đang ngồi, cậu quen không? B: Không quen, mình qua hỏi thử."]
+   ]
+  },
+  {
+   "ten": ["程度副词“多”", "Phó từ chỉ mức độ 多: … biết bao, … quá!"],
+   "mau": "多 + tính từ + 啊！",
+   "giaiThich": "多 dùng trong câu cảm thán, chỉ mức độ rất cao, thường đi với 啊 ở cuối câu: 多好啊 = tốt biết bao!",
+   "viDu": [
+    ["你一个人在这儿多没意思啊！", "nǐ yī ge rén zài zhèr _ duō méi yì si a", "Bạn ở đây một mình buồn biết bao!"],
+    ["我们一起去多好啊！", "wǒ men yī qǐ qù duō hǎo a", "Chúng ta cùng đi thì hay biết mấy!"],
+    ["多好看啊！买这件吧。", "duō hǎo kàn a mǎi zhè jiàn ba", "Đẹp quá đi! Mua cái này đi."]
+   ],
+   "luyen": [
+    ["A：你这本书___啊！B：是很新，可能没人爱看吧。", "nǐ zhè běn shū _ a shì hěn xīn kě néng méi rén ài kàn ba", "Sách mới quá", "A：你这本书多新啊！B：是很新，可能没人爱看吧。", "nǐ zhè běn shū duō xīn a shì hěn xīn kě néng méi rén ài kàn ba", "A: Quyển sách này của bạn mới quá! B: Mới thật, chắc là chẳng ai thích đọc."],
+    ["A：你看，孩子们___啊！B：是啊，他们最喜欢在外边玩了。", "nǐ kàn hái zi men _ a shì a tā men zuì xǐ huan zài wài bian wán le", "Bọn trẻ vui quá", "A：你看，孩子们多高兴啊！B：是啊，他们最喜欢在外边玩了。", "nǐ kàn hái zi men duō gāo xìng a shì a tā men zuì xǐ huan zài wài bian wán le", "A: Bạn xem, bọn trẻ vui biết bao! B: Đúng vậy, chúng thích chơi ngoài trời nhất."],
+    ["A：别买了，这块手表___！B：没关系，你喜欢就买。", "bié mǎi le zhè kuài shǒu biǎo _ méi guān xi nǐ xǐ huan jiù mǎi", "Đồng hồ đắt quá", "A：别买了，这块手表多贵啊！B：没关系，你喜欢就买。", "bié mǎi le zhè kuài shǒu biǎo duō guì a méi guān xi nǐ xǐ huan jiù mǎi", "A: Đừng mua nữa, chiếc đồng hồ này đắt quá! B: Không sao, em thích thì mua."]
+   ]
+  },
+  {
+   "ten": ["复合趋向补语", "Bổ ngữ xu hướng kép: 上来, 下去, 出来, 起来…"],
+   "mau": "Động từ + 上 / 下 / 进 / 出 / 回 / 过 + 来 / 去; động từ + 起来",
+   "giaiThich": "上, 下, 进, 出, 回, 过 ghép với 来 / 去, cùng với 起来, đặt sau động từ tạo thành bổ ngữ xu hướng kép, chỉ hướng của hành động (跑上来 = chạy lên đây). Khi có tân ngữ: tân ngữ nơi chốn đặt trước 来 / 去 (走出教室去); tân ngữ đồ vật đặt trước hay sau 来 / 去 đều được (买回一些菜来, 找出来一个本子).",
+   "viDu": [
+    ["她经常跑上来找我玩。", "tā jīng cháng pǎo shàng lái zhǎo wǒ wán", "Cô bé hay chạy lên tìm tôi chơi."],
+    ["楼不高，我们走上去吧。", "lóu bù gāo wǒ men zǒu shàng qù ba", "Nhà không cao, chúng ta đi bộ lên đi."],
+    ["一听到老师叫他的名字，他就站起来了。", "yī tīng dào lǎo shī jiào tā de míng zi tā jiù zhàn qǐ lái le", "Vừa nghe thầy gọi tên, cậu ấy liền đứng dậy."],
+    ["同学们都走出教室去了。", "tóng xué men dōu zǒu chū jiào shì qù le", "Các bạn đều đã đi ra khỏi lớp."],
+    ["白家月从书包里找出来一个漂亮的本子。", "Bái Jiā yuè cóng shū bāo li zhǎo chū lái yī ge piào liang de běn zi", "Bạch Gia Nguyệt tìm ra từ trong cặp một quyển sổ đẹp."]
+   ],
+   "luyen": [
+    ["A：小雪呢？她不去商场吗？B：她早都___了，在楼下等我们呢。", "Xiǎo xuě ne tā bù qù shāng chǎng ma tā zǎo dōu _ le zài lóu xià děng wǒ men ne", "Đã xuống rồi", "A：小雪呢？她不去商场吗？B：她早都走下去了，在楼下等我们呢。", "Xiǎo xuě ne tā bù qù shāng chǎng ma tā zǎo dōu zǒu xià qù le zài lóu xià děng wǒ men ne", "A: Tiểu Tuyết đâu? Con bé không đi trung tâm thương mại à? B: Con bé xuống từ lâu rồi, đang đợi mình dưới tầng."],
+    ["A：包里是什么东西，快___吧。B：就是些吃的、喝的，还能有什么？", "bāo li shì shén me dōng xi kuài _ ba jiù shì xiē chī de hē de hái néng yǒu shén me", "Lấy ra", "A：包里是什么东西，快拿出来吧。B：就是些吃的、喝的，还能有什么？", "bāo li shì shén me dōng xi kuài ná chū lái ba jiù shì xiē chī de hē de hái néng yǒu shén me", "A: Trong túi có gì thế, mau lấy ra đi. B: Chỉ là ít đồ ăn đồ uống, còn có gì nữa?"],
+    ["A：家月病了，我买了点儿药，现在给她___。B：你等我一下，我跟你一起过去。", "Jiā yuè bìng le wǒ mǎi le diǎnr _ yào xiàn zài gěi tā _ nǐ děng wǒ yī xià wǒ gēn nǐ yī qǐ guò qù", "Mang qua", "A：家月病了，我买了点儿药，现在给她送过去。B：你等我一下，我跟你一起过去。", "Jiā yuè bìng le wǒ mǎi le diǎnr _ yào xiàn zài gěi tā sòng guò qù nǐ děng wǒ yī xià wǒ gēn nǐ yī qǐ guò qù", "A: Gia Nguyệt ốm rồi, mình mua ít thuốc, giờ mang qua cho cậu ấy. B: Đợi mình một chút, mình đi cùng."]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [["位", "wèi"], ["过年", "guò nián"], ["跳舞", "tiào wǔ"], ["姓", "xìng"], ["眼睛", "yǎn jing"]],
+     "cau": [
+      ["他儿子的___大大的，很漂亮。", "tā ér zi de _ dà dà de hěn piào liang", "眼睛", "Mắt con trai anh ấy to tròn, rất đẹp."],
+      ["他已经几年没回国了，今年想回国___。", "tā yǐ jīng jǐ nián méi huí guó le jīn nián xiǎng huí guó _", "过年", "Anh ấy đã mấy năm không về nước, năm nay muốn về nước ăn Tết."],
+      ["我从小就跟老师学___，学了十多年了。", "wǒ cóng xiǎo jiù gēn lǎo shī xué _ xué le shí duō nián le", "跳舞", "Từ nhỏ tôi đã học múa với cô giáo, học hơn mười năm rồi."],
+      ["A：请你介绍一下自己。B：我___李，叫李明，是从上海来的。", "qǐng nǐ jiè shào yī xià zì jǐ wǒ _ Lǐ jiào Lǐ Míng shì cóng Shàng hǎi lái de", "姓", "A: Mời bạn giới thiệu về bản thân. B: Tôi họ Lý, tên Lý Minh, đến từ Thượng Hải."],
+      ["A：您好！请问，就您一___吗？B：还有个朋友，他一来我们就点菜。", "nín hǎo qǐng wèn jiù nín yī _ ma hái yǒu ge péng you tā yī lái wǒ men jiù diǎn cài", "位", "A: Chào anh! Xin hỏi, chỉ có một mình anh thôi ạ? B: Còn một người bạn nữa, anh ấy đến là chúng tôi gọi món."]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    ["那个人穿着什么？", "nà ge rén chuān zhe shén me", "他穿着黑色的裤子。", "tā chuān zhe hēi sè de kù zi", "Anh ấy mặc quần đen."],
+    ["那个人是来找谁的？", "nà ge rén shì lái zhǎo shéi de", "他是来找王一飞的。", "tā shì lái zhǎo Wáng Yī fēi de", "Anh ấy đến tìm Vương Nhất Phi."],
+    ["杨同乐来了，王一飞高兴吗？", "Yáng Tóng lè lái le Wáng Yī fēi gāo xìng ma", "她非常高兴。", "tā fēi cháng gāo xìng", "Cô ấy rất vui."],
+    ["王一飞家楼下住着什么人？", "Wáng Yī fēi jiā lóu xià zhù zhe shén me rén", "她家楼下住着一家中国人。", "tā jiā lóu xià zhù zhe yī jiā Zhōng guó rén", "Dưới nhà cô ấy có một gia đình người Trung Quốc."],
+    ["杨同乐要请楼下的人做什么？", "Yáng Tóng lè yào qǐng lóu xià de rén zuò shén me", "他要请他们吃饭。", "tā yào qǐng tā men chī fàn", "Anh ấy muốn mời họ ăn cơm."],
+    ["是谁介绍王一飞和杨同乐认识的？", "shì shéi jiè shào Wáng Yī fēi hé Yáng Tóng lè rèn shi de", "是王一飞的姐姐介绍他们认识的。", "shì Wáng Yī fēi de jiě jie jiè shào tā men rèn shi de", "Chị của Vương Nhất Phi giới thiệu họ quen nhau."]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ và ngữ pháp mới của bài để tả tranh",
+   "cau": [
+    ["上课前，她___给大家唱了个歌。", "shàng kè qián tā _ gěi dà jiā chàng le ge gē", "上课前，她站起来给大家唱了个歌。", "shàng kè qián tā zhàn qǐ lái gěi dà jiā chàng le ge gē", "Trước giờ học, cô bé đứng dậy hát cho mọi người một bài.", "ta-tranh-1"],
+    ["跟好朋友一起玩，他___高兴啊！", "gēn hǎo péng you yī qǐ wán tā _ gāo xìng a", "跟好朋友一起玩，他多高兴啊！", "gēn hǎo péng you yī qǐ wán tā duō gāo xìng a", "Được chơi với bạn thân, cậu bé vui biết bao!", "ta-tranh-2"],
+    ["他的本子上___一个房子。", "tā de běn zi shang _ yī ge fáng zi", "他的本子上画着一个房子。", "tā de běn zi shang huà zhe yī ge fáng zi", "Trên vở cậu bé có vẽ một ngôi nhà.", "ta-tranh-3"],
+    ["房子___站着几个人。", "fáng zi _ zhàn zhe jǐ ge rén", "房子前面站着几个人。", "fáng zi qián miàn zhàn zhe jǐ ge rén", "Trước ngôi nhà có mấy người đang đứng.", "ta-tranh-4"]
+   ]
+  }
+ ],
+ "anhCat": {
+  "ta-tranh-1": [144, 0.185, 0.184, 0.513, 0.323],
+  "ta-tranh-2": [144, 0.550, 0.184, 0.877, 0.323],
+  "ta-tranh-3": [144, 0.185, 0.409, 0.513, 0.547],
+  "ta-tranh-4": [144, 0.550, 0.409, 0.877, 0.547]
+ },
+ "vanDung": {
+  "tieuDe": "Giúp bạn xem nhà",
+  "viDu": [
+   ["A", "你帮我看看，这个房子怎么样？", "nǐ bāng wǒ kàn kan zhè ge fáng zi zěn me yàng", "Bạn xem giúp tôi, căn nhà này thế nào?"],
+   ["B", "不错，房子很大，还有两个洗手间。", "bù cuò fáng zi hěn dà hái yǒu liǎng ge xǐ shǒu jiān", "Được đấy, nhà rộng, còn có hai nhà vệ sinh."],
+   ["A", "离学校远不远？", "lí xué xiào yuǎn bu yuǎn", "Có xa trường không?"],
+   ["B", "不远，走路十分钟就到了。", "bù yuǎn zǒu lù shí fēn zhōng jiù dào le", "Không xa, đi bộ mười phút là tới."],
+   ["A", "就是有点儿贵。", "jiù shì yǒu diǎnr _ guì", "Chỉ có điều hơi đắt."]
+  ]
+ }
+}

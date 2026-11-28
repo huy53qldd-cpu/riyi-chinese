@@ -25,14 +25,13 @@ from pathlib import Path
 import imageio_ffmpeg
 
 GOC = Path(__file__).resolve().parent.parent
-BAI = GOC / "public" / "du-lieu" / "co-ban" / "hsk1"
-RA = BAI / "am"
 
 
-def tim_nguon():
-    """{'01-1': mp3 sách giáo khoa, 'bt-01-1': mp3 sách bài tập}."""
+def tim_nguon(cap):
+    """{'01-1': mp3 sách giáo khoa, 'bt-01-1': mp3 sách bài tập} của MỘT cấp (Giao_trinh/HSK<cấp>).
+    Cấp 4: quyển 下 đã đánh số bài thật (11-1…) nên mã không trùng với quyển 上."""
     ra = {}
-    for r, _, fs in os.walk(GOC / "Giao_trinh"):
+    for r, _, fs in os.walk(GOC / "Giao_trinh" / f"HSK{cap}"):
         tien_to = "" if "课本" in r else "bt-" if "练习册" in r else None
         if tien_to is None:
             continue
@@ -48,6 +47,8 @@ def ma_dung(bai):
         for k, v in bai.items():
             if k == "am" and isinstance(v, str):
                 yield v
+            elif k == "am" and isinstance(v, list):  # cấp 4: nhiều file nghe
+                yield from (x for x in v if isinstance(x, str))
             else:
                 yield from ma_dung(v)
     elif isinstance(bai, list):
@@ -55,24 +56,35 @@ def ma_dung(bai):
             yield from ma_dung(x)
 
 
-def main():
-    ff = imageio_ffmpeg.get_ffmpeg_exe()
-    nguon = tim_nguon()
-    RA.mkdir(parents=True, exist_ok=True)
-    can = sorted({m for f in BAI.glob("bai-*.json") for m in ma_dung(json.loads(f.read_text(encoding="utf-8")))})
+def nen_cap(cap, ff):
+    bai_dir = GOC / "public" / "du-lieu" / "co-ban" / f"hsk{cap}"
+    ra_dir = bai_dir / "am"
+    if not any(bai_dir.glob("bai-*.json")):
+        return  # cấp chưa có bài nào
+    nguon = tim_nguon(cap)
+    can = sorted({m for f in bai_dir.glob("bai-*.json") for m in ma_dung(json.loads(f.read_text(encoding="utf-8")))})
+    if not can and not ra_dir.exists():
+        return  # cấp không có âm thanh sách (HSK 2): không tạo thư mục rỗng
+    ra_dir.mkdir(parents=True, exist_ok=True)
     goc = sau = 0
     for m in can:
-        ra = RA / f"{m}.mp3"
+        ra = ra_dir / f"{m}.mp3"
         if not ra.exists():
             subprocess.run([ff, "-v", "error", "-y", "-i", str(nguon[m]), "-ac", "1", "-ar", "24000",
                             "-b:a", "40k", "-map_metadata", "-1", str(ra)], check=True)
         goc += nguon[m].stat().st_size
         sau += ra.stat().st_size
     # Xoá file không còn bài nào dùng
-    for f in RA.glob("*.mp3"):
+    for f in ra_dir.glob("*.mp3"):
         if f.stem not in can:
             f.unlink()
-    print(f"{len(can)} file: {goc / 1e6:.1f} MB -> {sau / 1e6:.1f} MB")
+    print(f"HSK {cap}: {len(can)} file: {goc / 1e6:.1f} MB -> {sau / 1e6:.1f} MB")
+
+
+def main():
+    ff = imageio_ffmpeg.get_ffmpeg_exe()
+    for cap in (1, 2, 3, 4):
+        nen_cap(cap, ff)
 
 
 if __name__ == "__main__":

@@ -14,22 +14,45 @@ import BieuTuong from "../thanh-phan/BieuTuong.jsx";
 import CaiDat from "../man-hinh/CaiDat.jsx";
 import { useNguoiDung } from "../nguoi-dung/NguoiDung.jsx";
 import BaiHocCoBan from "./BaiHocCoBan.jsx";
-import { CAC_BUOI, docTienDo, maBai, taiMucLuc } from "./duLieuCoBan.js";
+import { CAC_CAP, cacBuoiCuaCap, docCapDaChon, docTienDo, ghiCapDaChon, maBai, taiMucLuc } from "./duLieuCoBan.js";
+
+/** Dòng mô tả dưới tiêu đề, theo cấp. */
+const MO_TA_CAP = {
+  1: "HSK 1 · theo giáo trình HSK标准教程 1 · mỗi bài 6 buổi",
+  2: "HSK 2 · theo giáo trình 新HSK教程 2 (HSK 3.0) · 15 bài, mỗi bài 6 buổi",
+  3: "HSK 3 · theo khung giáo trình 新HSK教程 3 · 18 bài, mỗi bài 6 buổi",
+  4: "HSK 4 · theo giáo trình HSK标准教程 4 · 20 bài, mỗi bài 6 buổi",
+};
 
 const amTietTen = (bai) => Array.from(bai.trung).map((chu, i) => ({ chu, pinyin: bai.pinyin?.[i] ?? "" }));
 
 export default function ManCoBan({ thoatKhoa }) {
   const nd = useNguoiDung();
   const uid = nd.daDangNhap ? nd.nguoi?.uid : null;
-  const [mucLuc, setMucLuc] = useState(null);
-  const [loi, setLoi] = useState(false);
+  const [cap, setCap] = useState(docCapDaChon);
+  // Kết quả tải mục lục kèm cấp của nó: đổi cấp thì kết quả cũ không còn hiện
+  const [taiXong, setTaiXong] = useState({ cap: null, mucLuc: null, loi: false });
+  const mucLuc = taiXong.cap === cap ? taiXong.mucLuc : null;
+  const loi = taiXong.cap === cap && taiXong.loi;
   const [tienDo, setTienDo] = useState({});
   const [baiDangMo, setBaiDangMo] = useState(null);
   const [moCaiDat, setMoCaiDat] = useState(false);
 
   useEffect(() => {
-    taiMucLuc().then(setMucLuc, () => setLoi(true));
-  }, []);
+    let conSong = true;
+    taiMucLuc(cap).then(
+      (m) => conSong && setTaiXong({ cap, mucLuc: m, loi: false }),
+      () => conSong && setTaiXong({ cap, mucLuc: null, loi: true }),
+    );
+    return () => {
+      conSong = false;
+    };
+  }, [cap]);
+
+  function chonCap(c) {
+    setCap(c);
+    ghiCapDaChon(c);
+  }
 
   useEffect(() => {
     let conSong = true;
@@ -44,6 +67,7 @@ export default function ManCoBan({ thoatKhoa }) {
   if (baiDangMo != null) {
     return (
       <BaiHocCoBan
+        cap={cap}
         soBai={baiDangMo}
         uid={uid}
         tienDo={tienDo}
@@ -54,7 +78,7 @@ export default function ManCoBan({ thoatKhoa }) {
   }
 
   const baiTheoSo = new Map((mucLuc?.bai ?? []).map((b) => [b.so, b]));
-  const soXong = (so) => (tienDo[maBai(so)] ?? []).length;
+  const soXong = (so) => (tienDo[maBai(so, cap)] ?? []).length;
 
   return (
     <main className="mx-auto flex min-h-dvh w-full max-w-xl flex-col px-5 pt-4 pb-10">
@@ -77,8 +101,26 @@ export default function ManCoBan({ thoatKhoa }) {
       </header>
 
       <h1 className="mt-4 mb-1 text-[length:1.5rem] font-bold">Tiếng Trung cơ bản</h1>
+      {/* Chọn cấp: cấp chưa có dữ liệu thì mờ, không bấm được */}
+      <nav className="-mx-5 mt-3 mb-3 flex gap-2 overflow-x-auto px-5 pb-1" aria-label="Chọn cấp HSK">
+        {CAC_CAP.map((c) => (
+          <button
+            key={c.cap}
+            type="button"
+            disabled={!c.daCo}
+            onClick={() => chonCap(c.cap)}
+            aria-current={cap === c.cap ? "true" : undefined}
+            className={`shrink-0 rounded-[var(--bo-goc-tron)] border px-4 py-1.5 whitespace-nowrap ${
+              cap === c.cap ? "border-nhan bg-nhan-nhat border-2 font-bold" : "border-vien bg-nen-noi"
+            } ${c.daCo ? "" : "opacity-50"}`}
+          >
+            HSK {c.cap}
+            {!c.daCo && <span className="text-chu-mo ml-1.5 text-[length:0.75rem]">Sắp có</span>}
+          </button>
+        ))}
+      </nav>
       <p className="text-chu-mo m-0 text-[length:var(--co-chu-latin-nho)]">
-        HSK 1 · theo giáo trình HSK标准教程 1 · mỗi bài 6 buổi
+        {MO_TA_CAP[cap]}
         {!uid && " · chế độ khách: tiến độ chỉ lưu trên máy này"}
       </p>
 
@@ -130,7 +172,7 @@ export default function ManCoBan({ thoatKhoa }) {
       ))}
 
       <p className="text-chu-mo mt-8 text-[length:var(--co-chu-latin-nho)] leading-relaxed">
-        Mỗi bài gồm: {CAC_BUOI.map((b) => b.ten.toLowerCase()).join(" · ")}. Làm xong buổi nào thì bấm “Hoàn thành
+        Mỗi bài gồm: {cacBuoiCuaCap(cap).map((b) => b.ten.toLowerCase()).join(" · ")}. Làm xong buổi nào thì bấm “Hoàn thành
         buổi” để đánh dấu.
       </p>
     </main>

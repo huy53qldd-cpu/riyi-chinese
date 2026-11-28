@@ -1,0 +1,214 @@
+{
+ "_ghiChu": "Chép tay từ 新HSK教程2 (外研社 2026), bài 8, trang sách 64–72 (trang PDF 79–87). Pinyin thanh GỐC (不错 búcuò, 不少 bù shǎo → bù; 一块 yí kuài → yī). Cụm chữ số (8800, 27) ghi pinyin liền một mục. Dịch Việt, đáp án mẫu, đáp án khởi động, văn hoá do Claude làm.",
+ "bai": 8,
+ "ten": ["虽然你忘了，但是我记得", "suī rán nǐ wàng le dàn shì wǒ jì de", "Tuy bạn quên rồi, nhưng tôi vẫn nhớ"],
+ "khoiDong": {
+  "tieuDe": "Chọn ảnh tương ứng với từ",
+  "trang": 79,
+  "anh": ["A", "B", "C", "D"],
+  "khung": {"A": [0.104, 0.549, 0.277, 0.711], "B": [0.294, 0.549, 0.467, 0.711], "C": [0.484, 0.549, 0.657, 0.711], "D": [0.674, 0.549, 0.847, 0.711]},
+  "tu": [["左边", "zuǒ bian", "C"], ["右边", "yòu bian", "B"], ["妻子", "qī zi", "D"], ["丈夫", "zhàng fu", "A"]]
+ },
+ "hoiThoai": [
+  {
+   "am": "08-1",
+   "boiCanh": ["在商场，王一雪和刘明在购物。", "zài shāng chǎng Wáng Yī xuě hé Liú Míng zài gòu wù", "Ở trung tâm thương mại, Vương Nhất Tuyết và Lưu Minh đang mua sắm."],
+   "cauHoi": [
+    ["王一雪和刘明在看什么？", "Wáng Yī xuě hé Liú Míng zài kàn shén me", [["钱", "qián"], ["手表", "shǒu biǎo"], ["裤子", "kù zi"]], "B"],
+    ["王一雪和刘明看的东西多少钱？", "Wáng Yī xuě hé Liú Míng kàn de dōng xi duō shao qián", [["5800元", "wǔqiānbābǎi yuán"], ["6800元", "liùqiānbābǎi yuán"], ["8800元", "bāqiānbābǎi yuán"]], "C"]
+   ],
+   "cau": [
+    ["王一雪", "你看，这两块手表怎么样？", "nǐ kàn zhè liǎng kuài shǒu biǎo zěn me yàng", "Anh xem, hai chiếc đồng hồ này thế nào?"],
+    ["刘明", "都不错！", "dōu bù cuò", "Đều đẹp cả!"],
+    ["王一雪", "我喜欢左边这个。", "wǒ xǐ huan zuǒ bian zhè ge", "Em thích cái bên trái."],
+    ["刘明", "我也觉得左边的比右边的好看。", "wǒ yě jué de zuǒ bian de bǐ yòu bian de hǎo kàn", "Anh cũng thấy cái bên trái đẹp hơn cái bên phải."],
+    ["王一雪", "你看看要多少钱！", "nǐ kàn kan yào duō shao qián", "Anh xem giá bao nhiêu kìa!"],
+    ["刘明", "真不便宜！八千八！", "zhēn bù pián yi bā qiān bā", "Không rẻ chút nào! Tám nghìn tám!"]
+   ],
+   "tuMoi": [
+    ["手表", "shǒu biǎo", "danh từ", "đồng hồ đeo tay"],
+    ["左边", "zuǒ bian", "danh từ", "bên trái (左 zuǒ: trái)"],
+    ["比", "bǐ", "giới từ / động từ", "so với, hơn; so sánh"],
+    ["右边", "yòu bian", "danh từ", "bên phải (右 yòu: phải)"]
+   ]
+  },
+  {
+   "am": "08-3",
+   "boiCanh": ["在电影院外面，王一雪和刘明在聊天儿。", "zài diàn yǐng yuàn wài miàn Wáng Yī xuě hé Liú Míng zài liáo tiānr _", "Bên ngoài rạp chiếu phim, Vương Nhất Tuyết và Lưu Minh đang trò chuyện."],
+   "cauHoi": [
+    ["王一雪和刘明要去做什么？", "Wáng Yī xuě hé Liú Míng yào qù zuò shén me", [["去吃饭", "qù chī fàn"], ["看电影", "kàn diàn yǐng"], ["买东西", "mǎi dōng xi"]], "B"],
+    ["王一雪要在哪儿买票？", "Wáng Yī xuě yào zài nǎr _ mǎi piào", [["网上", "wǎng shang"], ["电影院", "diàn yǐng yuàn"], ["商场里", "shāng chǎng li"]], "A"]
+   ],
+   "cau": [
+    ["刘明", "今天有不少电影，我们看个电影吧。", "jīn tiān yǒu bù shǎo diàn yǐng wǒ men kàn ge diàn yǐng ba", "Hôm nay có khá nhiều phim, mình xem phim đi."],
+    ["王一雪", "好啊！我们看哪个？", "hǎo a wǒ men kàn nǎ ge", "Được đấy! Mình xem phim nào?"],
+    ["刘明", "我记得你喜欢看爱情片，我们看那个爱情片，怎么样？", "wǒ jì de nǐ xǐ huan kàn ài qíng piàn wǒ men kàn nà ge ài qíng piàn zěn me yàng", "Anh nhớ em thích xem phim tình cảm, mình xem phim tình cảm kia nhé?"],
+    ["王一雪", "还是看这个吧，我看网上说这个电影比那个爱情片更有意思。", "hái shi kàn zhè ge ba wǒ kàn wǎng shang shuō zhè ge diàn yǐng bǐ nà ge ài qíng piàn gèng yǒu yì si", "Hay là xem phim này đi, em thấy trên mạng nói phim này hay hơn phim tình cảm kia."],
+    ["刘明", "好。我去买票。", "hǎo wǒ qù mǎi piào", "Được. Anh đi mua vé."],
+    ["王一雪", "到网上买吧，网上买比在这里买便宜。", "dào wǎng shang mǎi ba wǎng shang mǎi bǐ zài zhè lǐ mǎi pián yi", "Mua trên mạng đi, mua trên mạng rẻ hơn mua ở đây."]
+   ],
+   "tuMoi": [
+    ["记得", "jì de", "động từ", "nhớ"],
+    ["爱情片", "ài qíng piàn", "danh từ", "phim tình cảm"],
+    ["有意思", "yǒu yì si", "tính từ", "thú vị, hay"]
+   ]
+  },
+  {
+   "am": "08-5",
+   "boiCanh": ["在饭馆，王一雪和刘明在点菜。", "zài fàn guǎn Wáng Yī xuě hé Liú Míng zài diǎn cài", "Ở quán ăn, Vương Nhất Tuyết và Lưu Minh đang gọi món."],
+   "cauHoi": [
+    ["今天是几月几号？", "jīn tiān shì jǐ yuè jǐ hào", [["1月21号", "yī yuè èrshíyī hào"], ["1月27号", "yī yuè èrshíqī hào"], ["8月27号", "bā yuè èrshíqī hào"]], "C"],
+    ["刘明给王一雪买了什么礼物？", "Liú Míng gěi Wáng Yī xuě mǎi le shén me lǐ wù", [["手表", "shǒu biǎo"], ["电影票", "diàn yǐng piào"], ["好吃的", "hǎo chī de"]], "A"]
+   ],
+   "cau": [
+    ["刘明", "您好！就要这几个菜吧，谢谢！", "nín hǎo jiù yào zhè jǐ ge cài ba xiè xie", "Chào chị! Lấy mấy món này nhé, cảm ơn!"],
+    ["王一雪", "怎么点这么多菜？", "zěn me diǎn zhè me duō cài", "Sao gọi nhiều món thế?"],
+    ["刘明", "你想想，今天是几月几号？", "nǐ xiǎng xiang jīn tiān shì jǐ yuè jǐ hào", "Em nghĩ xem, hôm nay là ngày mấy tháng mấy?"],
+    ["王一雪", "8月27号。啊！我的生日！", "bā yuè èrshíqī hào a wǒ de shēng rì", "Ngày 27 tháng 8. A! Sinh nhật em!"],
+    ["刘明", "生日快乐！虽然你忘了，但是我记得。看看这是什么？", "shēng rì kuài lè suī rán nǐ wàng le dàn shì wǒ jì de kàn kan zhè shì shén me", "Chúc mừng sinh nhật! Tuy em quên, nhưng anh nhớ. Xem đây là gì này?"],
+    ["王一雪", "手表！吃饭、看电影、买手表，今天花了不少钱吧？", "shǒu biǎo chī fàn kàn diàn yǐng mǎi shǒu biǎo jīn tiān huā le bù shǎo qián ba", "Đồng hồ! Ăn cơm, xem phim, mua đồng hồ, hôm nay tiêu tốn không ít tiền nhỉ?"],
+    ["刘明", "虽然花了一些钱，但是我们过了一个快乐的生日。", "suī rán huā le yī xiē qián dàn shì wǒ men guò le yī ge kuài lè de shēng rì", "Tuy tiêu một ít tiền, nhưng mình có một ngày sinh nhật vui vẻ."]
+   ],
+   "tuMoi": [
+    ["点", "diǎn", "động từ", "gọi (món), chọn"],
+    ["虽然", "suī rán", "liên từ", "tuy, mặc dù"],
+    ["但是", "dàn shì", "liên từ", "nhưng"],
+    ["花", "huā", "động từ", "tiêu (tiền, thời gian)"]
+   ]
+  },
+  {
+   "am": "08-7",
+   "doanVan": true,
+   "dauDoan": [0],
+   "boiCanh": ["小语在讲述王一雪和刘明的一天。", "Xiǎo yǔ zài jiǎng shù Wáng Yī xuě hé Liú Míng de yī tiān", "Tiểu Ngữ kể lại một ngày của Vương Nhất Tuyết và Lưu Minh."],
+   "cauHoi": [
+    ["丈夫忘了妻子的生日。", "zhàng fu wàng le qī zi de shēng rì", [["对", "duì"], ["错", "cuò"]], "B"],
+    ["妻子给丈夫买了一块手表。", "qī zi gěi zhàng fu mǎi le yī kuài shǒu biǎo", [["对", "duì"], ["错", "cuò"]], "B"],
+    ["妻子忘了什么？", "qī zi wàng le shén me", [["自己的生日", "zì jǐ de shēng rì"], ["丈夫的生日", "zhàng fu de shēng rì"], ["孩子的生日", "hái zi de shēng rì"]], "A"],
+    ["丈夫没请妻子做什么？", "zhàng fu méi qǐng qī zi zuò shén me", [["去吃饭", "qù chī fàn"], ["看电影", "kàn diàn yǐng"], ["去唱歌", "qù chàng gē"]], "C"]
+   ],
+   "cau": [
+    ["", "虽然妻子忘了今天是自己的生日，但是丈夫记得。", "suī rán qī zi wàng le jīn tiān shì zì jǐ de shēng rì dàn shì zhàng fu jì de", "Tuy người vợ quên hôm nay là sinh nhật mình, nhưng người chồng vẫn nhớ."],
+    ["", "丈夫请妻子去饭馆吃饭、去电影院看电影，还给妻子买了一块非常漂亮的手表。", "zhàng fu qǐng qī zi qù fàn guǎn chī fàn qù diàn yǐng yuàn kàn diàn yǐng hái gěi qī zi mǎi le yī kuài fēi cháng piào liang de shǒu biǎo", "Người chồng mời vợ đi ăn ở quán, đi rạp xem phim, còn mua cho vợ một chiếc đồng hồ rất đẹp. (请 ở đây là mời, bao: 请客)"],
+    ["", "妻子觉得今天很快乐。", "qī zi jué de jīn tiān hěn kuài lè", "Người vợ thấy hôm nay rất vui."]
+   ],
+   "tuMoi": [
+    ["妻子", "qī zi", "danh từ", "vợ"],
+    ["丈夫", "zhàng fu", "danh từ", "chồng"],
+    ["饭馆", "fàn guǎn", "danh từ", "quán ăn, nhà hàng"]
+   ],
+   "tenRieng": [
+    ["小语", "Xiǎo yǔ", "Tiểu Ngữ (trợ lý AI dẫn bài trong sách)"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["比较句（1）", "Câu so sánh (1): A 比 B + tính từ"],
+   "mau": "A + 比 + B + tính từ / cụm tính từ",
+   "giaiThich": "Dùng giới từ 比 để so sánh tính chất, trạng thái của A và B: A hơn B ở mặt nào đó. Tiếng Việt nói \"A đẹp hơn B\", tiếng Trung nói \"A 比 B 好看\".",
+   "viDu": [
+    ["我也觉得左边的比右边的好看。", "wǒ yě jué de zuǒ bian de bǐ yòu bian de hǎo kàn", "Tôi cũng thấy cái bên trái đẹp hơn cái bên phải."],
+    ["今天比昨天冷。", "jīn tiān bǐ zuó tiān lěng", "Hôm nay lạnh hơn hôm qua."],
+    ["他觉得踢足球比打篮球有意思。", "tā jué de tī zú qiú bǐ dǎ lán qiú yǒu yì si", "Anh ấy thấy đá bóng thú vị hơn chơi bóng rổ."]
+   ],
+   "luyen": [
+    ["A：这家饭店有包子、饺子和面条儿。你想吃什么？B：饺子吧，我觉得___。", "zhè jiā fàn diàn yǒu bāo zi jiǎo zi hé miàn tiáor _ nǐ xiǎng chī shén me jiǎo zi ba wǒ jué de _", "So sánh hai món", "A：这家饭店有包子、饺子和面条儿。你想吃什么？B：饺子吧，我觉得饺子比包子好吃。", "zhè jiā fàn diàn yǒu bāo zi jiǎo zi hé miàn tiáor _ nǐ xiǎng chī shén me jiǎo zi ba wǒ jué de jiǎo zi bǐ bāo zi hǎo chī", "A: Quán này có bánh bao, sủi cảo và mì. Bạn muốn ăn gì? B: Sủi cảo đi, tôi thấy sủi cảo ngon hơn bánh bao."],
+    ["A：这家书店___。B：对，前边那家书店太小了。", "zhè jiā shū diàn _ duì qián bian nà jiā shū diàn tài xiǎo le", "So sánh độ lớn", "A：这家书店比前边那家大。B：对，前边那家书店太小了。", "zhè jiā shū diàn bǐ qián bian nà jiā dà duì qián bian nà jiā shū diàn tài xiǎo le", "A: Hiệu sách này to hơn hiệu phía trước. B: Đúng, hiệu sách phía trước nhỏ quá."],
+    ["A：这条黑色的裤子___。B：是，我也觉得有点儿长，还是买那条白色的吧。", "zhè tiáo hēi sè de kù zi _ shì wǒ yě jué de yǒu diǎnr _ cháng hái shi mǎi nà tiáo bái sè de ba", "So sánh độ dài", "A：这条黑色的裤子比白色的长。B：是，我也觉得有点儿长，还是买那条白色的吧。", "zhè tiáo hēi sè de kù zi bǐ bái sè de cháng shì wǒ yě jué de yǒu diǎnr _ cháng hái shi mǎi nà tiáo bái sè de ba", "A: Cái quần đen này dài hơn cái trắng. B: Đúng, tôi cũng thấy hơi dài, hay là mua cái trắng kia đi."]
+   ]
+  },
+  {
+   "ten": ["比较句（2）", "Câu so sánh (2): 比 … 更 / 还 …"],
+   "mau": "A + 比 + B + 更 / 还 + tính từ (không dùng 很, 非常)",
+   "giaiThich": "Trong câu so sánh với 比, trước tính từ không được dùng 很, 非常. Muốn nói mức độ cao hơn nữa thì dùng 更 hoặc 还 (càng, còn … hơn): ngầm hiểu B đã rất … rồi, A còn hơn thế.",
+   "viDu": [
+    ["我看网上说这个电影比那个爱情片更有意思。", "wǒ kàn wǎng shang shuō zhè ge diàn yǐng bǐ nà ge ài qíng piàn gèng yǒu yì si", "Tôi thấy trên mạng nói phim này còn hay hơn phim tình cảm kia. (phim tình cảm đã hay, phim này hay hơn)"],
+    ["今天比昨天更热。", "jīn tiān bǐ zuó tiān gèng rè", "Hôm nay còn nóng hơn hôm qua. (hôm qua đã nóng)"],
+    ["我觉得奶茶比牛奶还好喝。", "wǒ jué de nǎi chá bǐ niú nǎi hái hǎo hē", "Tôi thấy trà sữa còn ngon hơn sữa. (sữa đã ngon)"]
+   ],
+   "luyen": [
+    ["A：你想不想喝红茶？我家的红茶很好喝。B：我喜欢绿茶，___。", "nǐ xiǎng bu xiǎng hē hóng chá wǒ jiā de hóng chá hěn hǎo hē wǒ xǐ huan lǜ chá _", "Trà xanh ngon hơn", "A：你想不想喝红茶？我家的红茶很好喝。B：我喜欢绿茶，我觉得绿茶比红茶更好喝。", "nǐ xiǎng bu xiǎng hē hóng chá wǒ jiā de hóng chá hěn hǎo hē wǒ xǐ huan lǜ chá wǒ jué de lǜ chá bǐ hóng chá gèng hǎo hē", "A: Bạn có muốn uống hồng trà không? Hồng trà nhà tôi ngon lắm. B: Tôi thích trà xanh, tôi thấy trà xanh còn ngon hơn hồng trà."],
+    ["A：今天晚上真冷啊！B：___，你明天早上起床后多穿点儿。", "jīn tiān wǎn shang zhēn lěng a _ nǐ míng tiān zǎo shang qǐ chuáng hòu duō chuān diǎnr _", "Sáng mai còn lạnh hơn", "A：今天晚上真冷啊！B：明天早上比今天晚上还冷，你明天早上起床后多穿点儿。", "jīn tiān wǎn shang zhēn lěng a míng tiān zǎo shang bǐ jīn tiān wǎn shang hái lěng nǐ míng tiān zǎo shang qǐ chuáng hòu duō chuān diǎnr _", "A: Tối nay lạnh thật! B: Sáng mai còn lạnh hơn tối nay, mai dậy nhớ mặc thêm áo."],
+    ["A：妈妈，您的床___。B：你觉得我的床更舒服，那你就在这儿睡吧。", "mā ma nín de chuáng _ nǐ jué de wǒ de chuáng gèng shū fu nà nǐ jiù zài zhèr _ shuì ba", "Giường mẹ êm hơn", "A：妈妈，您的床比我的床更舒服。B：你觉得我的床更舒服，那你就在这儿睡吧。", "mā ma nín de chuáng bǐ wǒ de chuáng gèng shū fu nǐ jué de wǒ de chuáng gèng shū fu nà nǐ jiù zài zhèr _ shuì ba", "A: Mẹ ơi, giường của mẹ còn êm hơn giường con. B: Con thấy giường mẹ êm hơn thì ngủ ở đây đi."]
+   ]
+  },
+  {
+   "ten": ["转折复句“虽然……，但是……”", "Câu ghép chuyển ý 虽然……，但是……: tuy … nhưng …"],
+   "mau": "虽然 + A，但是 + B",
+   "giaiThich": "虽然 nêu một sự thật, 但是 nêu ý trái ngược với điều người nghe có thể nghĩ. Có thể dùng cả cặp hoặc chỉ dùng một trong hai từ.",
+   "viDu": [
+    ["虽然你忘了，但是我记得。", "suī rán nǐ wàng le dàn shì wǒ jì de", "Tuy em quên, nhưng anh nhớ."],
+    ["外边下雪了，但是不太冷。", "wài bian xià xuě le dàn shì bù tài lěng", "Bên ngoài tuyết rơi, nhưng không lạnh lắm."],
+    ["虽然觉得有点儿累，我还是走回家了。", "suī rán jué de yǒu diǎnr _ lèi wǒ hái shi zǒu huí jiā le", "Tuy thấy hơi mệt, tôi vẫn đi bộ về nhà."]
+   ],
+   "luyen": [
+    ["A：这儿有到学校的公交车吗？B：虽然有，但是___。", "zhèr _ yǒu dào xué xiào de gōng jiāo chē ma suī rán yǒu dàn shì _", "Nêu điểm bất lợi", "A：这儿有到学校的公交车吗？B：虽然有，但是车站有点儿远。", "zhèr _ yǒu dào xué xiào de gōng jiāo chē ma suī rán yǒu dàn shì chē zhàn yǒu diǎnr _ yuǎn", "A: Ở đây có xe buýt đến trường không? B: Tuy có, nhưng bến xe hơi xa."],
+    ["A：你喜欢打篮球吗？B：___，但是打得不太好。", "nǐ xǐ huan dǎ lán qiú ma _ dàn shì dǎ de bù tài hǎo", "Thích nhưng chơi chưa giỏi", "A：你喜欢打篮球吗？B：虽然很喜欢，但是打得不太好。", "nǐ xǐ huan dǎ lán qiú ma suī rán hěn xǐ huan dàn shì dǎ de bù tài hǎo", "A: Bạn có thích chơi bóng rổ không? B: Tuy rất thích, nhưng chơi không giỏi lắm."],
+    ["A：你觉得这条白色的裤子怎么样？B：___。", "nǐ jué de zhè tiáo bái sè de kù zi zěn me yàng _", "Khen và chê", "A：你觉得这条白色的裤子怎么样？B：虽然很好看，但是有点儿贵。", "nǐ jué de zhè tiáo bái sè de kù zi zěn me yàng suī rán hěn hǎo kàn dàn shì yǒu diǎnr _ guì", "A: Bạn thấy cái quần trắng này thế nào? B: Tuy rất đẹp, nhưng hơi đắt."]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [["左边", "zuǒ bian"], ["记得", "jì de"], ["手表", "shǒu biǎo"], ["有意思", "yǒu yì si"], ["花", "huā"]],
+     "cau": [
+      ["我的___在哪儿？你看见了吗？", "wǒ de _ zài nǎr _ nǐ kàn jiàn le ma", "手表", "Đồng hồ của tôi đâu rồi? Bạn có thấy không?"],
+      ["我___那个超市卖画笔，我们过去看看。", "wǒ _ nà ge chāo shì mài huà bǐ wǒ men guò qù kàn kan", "记得", "Tôi nhớ siêu thị kia có bán bút màu, chúng ta qua xem đi."],
+      ["我们在商场买了很多东西，___了很多钱。", "wǒ men zài shāng chǎng mǎi le hěn duō dōng xi _ le hěn duō qián", "花", "Chúng tôi mua rất nhiều đồ ở trung tâm thương mại, tiêu rất nhiều tiền."],
+      ["A：我昨天看的那个电影很___。B：有时间我也去看看。", "wǒ zuó tiān kàn de nà ge diàn yǐng hěn _ yǒu shí jiān wǒ yě qù kàn kan", "有意思", "A: Bộ phim tôi xem hôm qua hay lắm. B: Có thời gian tôi cũng đi xem."],
+      ["A：___这个人是你妹妹吗？B：是我姐姐，她比我大。", "_ zhè ge rén shì nǐ mèi mei ma shì wǒ jiě jie tā bǐ wǒ dà", "左边", "A: Người bên trái này là em gái bạn à? B: Là chị tôi, chị ấy lớn hơn tôi."]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    ["王一雪和刘明觉得哪块手表好看？", "Wáng Yī xuě hé Liú Míng jué de nǎ kuài shǒu biǎo hǎo kàn", "他们觉得左边那块好看。", "tā men jué de zuǒ bian nà kuài hǎo kàn", "Họ thấy chiếc bên trái đẹp."],
+    ["王一雪和刘明觉得手表贵不贵？", "Wáng Yī xuě hé Liú Míng jué de shǒu biǎo guì bu guì", "他们觉得很贵，要八千八。", "tā men jué de hěn guì yào bā qiān bā", "Họ thấy rất đắt, tám nghìn tám."],
+    ["王一雪喜欢看什么电影？", "Wáng Yī xuě xǐ huan kàn shén me diàn yǐng", "她喜欢看爱情片。", "tā xǐ huan kàn ài qíng piàn", "Chị ấy thích xem phim tình cảm."],
+    ["王一雪为什么要到网上买票？", "Wáng Yī xuě wèi shén me yào dào wǎng shang mǎi piào", "因为网上买比在电影院买便宜。", "yīn wèi wǎng shang mǎi bǐ zài diàn yǐng yuàn mǎi pián yi", "Vì mua trên mạng rẻ hơn mua ở rạp."],
+    ["刘明为什么点很多菜？", "Liú Míng wèi shén me diǎn hěn duō cài", "因为今天是王一雪的生日。", "yīn wèi jīn tiān shì Wáng Yī xuě de shēng rì", "Vì hôm nay là sinh nhật Vương Nhất Tuyết."],
+    ["王一雪记得今天是自己的生日吗？", "Wáng Yī xuě jì de jīn tiān shì zì jǐ de shēng rì ma", "不记得，她忘了。", "bù jì de tā wàng le", "Không nhớ, chị ấy quên mất."]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ và ngữ pháp mới của bài để tả tranh",
+   "cau": [
+    ["虽然他___，但是都吃完了。", "suī rán tā _ dàn shì dōu chī wán le", "虽然他点了很多菜，但是都吃完了。", "suī rán tā diǎn le hěn duō cài dàn shì dōu chī wán le", "Tuy anh ấy gọi rất nhiều món, nhưng đều ăn hết.", "ta-tranh-1"],
+    ["___很晚了，___他还在教室里学习。", "_ hěn wǎn le _ tā hái zài jiào shì li xué xí", "虽然很晚了，但是他还在教室里学习。", "suī rán hěn wǎn le dàn shì tā hái zài jiào shì li xué xí", "Tuy đã muộn rồi, nhưng cậu ấy vẫn học trong lớp.", "ta-tranh-2"],
+    ["这两件衣服都不错，但是我觉得黑色的___白色的___好看。", "zhè liǎng jiàn yī fu dōu bù cuò dàn shì wǒ jué de hēi sè de _ bái sè de _ hǎo kàn", "这两件衣服都不错，但是我觉得黑色的比白色的更好看。", "zhè liǎng jiàn yī fu dōu bù cuò dàn shì wǒ jué de hēi sè de bǐ bái sè de gèng hǎo kàn", "Hai cái áo này đều đẹp, nhưng tôi thấy cái đen còn đẹp hơn cái trắng.", "ta-tranh-3"],
+    ["我觉得你做的菜___饭馆的菜还好吃。", "wǒ jué de nǐ zuò de cài _ fàn guǎn de cài hái hǎo chī", "我觉得你做的菜比饭馆的菜还好吃。", "wǒ jué de nǐ zuò de cài bǐ fàn guǎn de cài hái hǎo chī", "Anh thấy món em nấu còn ngon hơn món ở quán.", "ta-tranh-4"]
+   ]
+  }
+ ],
+ "anhCat": {
+  "ta-tranh-1": [86, 0.191, 0.554, 0.544, 0.673],
+  "ta-tranh-2": [86, 0.582, 0.554, 0.883, 0.673],
+  "ta-tranh-3": [86, 0.191, 0.761, 0.544, 0.881],
+  "ta-tranh-4": [86, 0.582, 0.761, 0.883, 0.881]
+ },
+ "vanDung": {
+  "tieuDe": "Đóng vai: gọi món ở quán ăn",
+  "viDu": [
+   ["A", "你好！我们点菜。", "nǐ hǎo wǒ men diǎn cài", "Chào chị! Chúng tôi gọi món."],
+   ["B", "好的。你们想吃点儿什么？", "hǎo de nǐ men xiǎng chī diǎnr _ shén me", "Vâng. Anh chị muốn ăn gì ạ?"],
+   ["A", "这个菜多少钱？", "zhè ge cài duō shao qián", "Món này bao nhiêu tiền?"],
+   ["B", "八十八块。", "bā shí bā kuài", "Tám mươi tám tệ."],
+   ["C", "虽然有点儿贵，但是很好吃。", "suī rán yǒu diǎnr _ guì dàn shì hěn hǎo chī", "Tuy hơi đắt nhưng rất ngon."],
+   ["A", "我觉得这个菜比我家做的好吃。", "wǒ jué de zhè ge cài bǐ wǒ jiā zuò de hǎo chī", "Tôi thấy món này ngon hơn món nhà tôi nấu."]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": ["中国人对数字的喜好", "Người Trung Quốc thích và kiêng những con số nào"],
+  "noiDung": "Người Trung Quốc rất thích số 8 (八 bā) vì đọc gần giống 发 (fā, phát tài), nên giá 8800 hay số điện thoại nhiều số 8 được ưa chuộng. Số 6 (六 liù) gợi ý mọi việc thuận lợi (六六大顺). Số 9 (九 jiǔ) đồng âm với 久 (lâu dài). Ngược lại, nhiều người tránh số 4 (四 sì) vì đọc gần giống 死 (sǐ, chết).",
+  "cau": [["八", "bā"], ["发", "fā"], ["六六大顺", "liù liù dà shùn"]]
+ }
+}

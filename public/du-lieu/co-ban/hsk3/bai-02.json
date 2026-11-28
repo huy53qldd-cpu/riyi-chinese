@@ -1,0 +1,5014 @@
+{
+ "loai": "bai-co-ban",
+ "version": 1,
+ "cap": 3,
+ "bai": 2,
+ "quyen": null,
+ "capNhatLuc": "2026-11-28",
+ "nguon": "Theo khung 新HSK教程 3 (New HSK Course 3), bài 2: chủ đề, từ mới, điểm ngữ pháp. Bài khoá, ví dụ, bài tập do Riyi soạn.",
+ "ten": {
+  "trung": "你们想吃什么就点什么",
+  "pinyin": [
+   "nǐ",
+   "men",
+   "xiǎng",
+   "chī",
+   "shén",
+   "me",
+   "jiù",
+   "diǎn",
+   "shén",
+   "me"
+  ],
+  "viet": "Các bạn muốn ăn gì thì cứ gọi món đó"
+ },
+ "buoi": [
+  {
+   "so": 1,
+   "ten": "Từ vựng",
+   "moTa": "Từ mới của bài, nghĩa theo ngữ cảnh, nhãn HSK 2025, câu kiểm tra"
+  },
+  {
+   "so": 2,
+   "ten": "Ngữ pháp",
+   "moTa": "Các điểm ngữ pháp, câu tự luyện, câu kiểm tra"
+  },
+  {
+   "so": 3,
+   "ten": "Chữ Hán",
+   "moTa": "Chữ HSK 3 mới của bài, chữ dễ nhầm, chữ đa âm, tập viết, câu kiểm tra"
+  },
+  {
+   "so": 4,
+   "ten": "Bài khoá",
+   "moTa": "Đọc bốn bài khoá, câu hỏi đọc hiểu"
+  },
+  {
+   "so": 5,
+   "ten": "Luyện tập",
+   "moTa": "Chọn từ điền, nối câu, đọc hiểu, trả lời câu hỏi dạng đề HSK 3"
+  },
+  {
+   "so": 6,
+   "ten": "Ôn tập",
+   "moTa": "Kiểm tra nhanh nghĩa, từ hay đi cùng nhau, đóng vai, văn hoá"
+  }
+ ],
+ "hoiThoai": [
+  {
+   "so": 1,
+   "am": null,
+   "boiCanh": {
+    "trung": "在饭馆，王一雪和刘明请白家月、李文吃饭，大家在看菜单。",
+    "pinyin": [
+     "zài",
+     "fàn",
+     "guǎn",
+     "",
+     "Wáng",
+     "Yī",
+     "xuě",
+     "hé",
+     "Liú",
+     "Míng",
+     "qǐng",
+     "Bái",
+     "Jiā",
+     "yuè",
+     "",
+     "Lǐ",
+     "Wén",
+     "chī",
+     "fàn",
+     "",
+     "dà",
+     "jiā",
+     "zài",
+     "kàn",
+     "cài",
+     "dān",
+     ""
+    ],
+    "viet": "Ở nhà hàng, Vương Nhất Tuyết và Lưu Minh mời Bạch Gia Nguyệt và Lý Văn ăn cơm, mọi người đang xem thực đơn."
+   },
+   "cau": [
+    {
+     "trung": "家月、李文，菜单在这儿，你们先看看。",
+     "pinyin": [
+      "Jiā",
+      "yuè",
+      "",
+      "Lǐ",
+      "Wén",
+      "",
+      "cài",
+      "dān",
+      "zài",
+      "zhèr",
+      "",
+      "",
+      "nǐ",
+      "men",
+      "xiān",
+      "kàn",
+      "kan",
+      ""
+     ],
+     "nguoi": "王一雪",
+     "viet": "Gia Nguyệt, Lý Văn, thực đơn đây, các em xem trước đi.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "谢谢一雪姐。今天走了一天，我现在又饿又渴。",
+     "pinyin": [
+      "xiè",
+      "xie",
+      "Yī",
+      "xuě",
+      "jiě",
+      "",
+      "jīn",
+      "tiān",
+      "zǒu",
+      "le",
+      "yī",
+      "tiān",
+      "",
+      "wǒ",
+      "xiàn",
+      "zài",
+      "yòu",
+      "è",
+      "yòu",
+      "kě",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (天). 雪 đọc thành thanh 2 khi đứng trước thanh 3 (姐).",
+     "nguoi": "白家月",
+     "viet": "Cảm ơn chị Nhất Tuyết. Hôm nay đi bộ cả ngày, giờ em vừa đói vừa khát.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "那先点饮料吧。你们想喝点儿什么？",
+     "pinyin": [
+      "nà",
+      "xiān",
+      "diǎn",
+      "yǐn",
+      "liào",
+      "ba",
+      "",
+      "nǐ",
+      "men",
+      "xiǎng",
+      "hē",
+      "diǎnr",
+      "",
+      "shén",
+      "me",
+      ""
+     ],
+     "ghiChuBienDieu": "点 đọc thành thanh 2 khi đứng trước thanh 3 (饮).",
+     "nguoi": "刘明",
+     "viet": "Vậy gọi đồ uống trước đi. Các em muốn uống gì?",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "我好久没喝绿茶了，就要一杯绿茶吧。",
+     "pinyin": [
+      "wǒ",
+      "hǎo",
+      "jiǔ",
+      "méi",
+      "hē",
+      "lǜ",
+      "chá",
+      "le",
+      "",
+      "jiù",
+      "yào",
+      "yī",
+      "bēi",
+      "lǜ",
+      "chá",
+      "ba",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (杯). 我好久: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "nguoi": "李文",
+     "viet": "Lâu lắm rồi em chưa uống trà xanh, cho em một cốc trà xanh.",
+     "nguoiPinyin": [
+      "Lǐ",
+      "Wén"
+     ]
+    },
+    {
+     "trung": "我也要绿茶。一雪姐，这儿什么菜好吃？",
+     "pinyin": [
+      "wǒ",
+      "yě",
+      "yào",
+      "lǜ",
+      "chá",
+      "",
+      "Yī",
+      "xuě",
+      "jiě",
+      "",
+      "zhèr",
+      "",
+      "shén",
+      "me",
+      "cài",
+      "hǎo",
+      "chī",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (也). 雪 đọc thành thanh 2 khi đứng trước thanh 3 (姐).",
+     "nguoi": "白家月",
+     "viet": "Em cũng uống trà xanh. Chị Nhất Tuyết, ở đây món gì ngon ạ?",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "这家的菜哪个都好吃。你们想吃什么就点什么，别客气。",
+     "pinyin": [
+      "zhè",
+      "jiā",
+      "de",
+      "cài",
+      "nǎ",
+      "ge",
+      "dōu",
+      "hǎo",
+      "chī",
+      "",
+      "nǐ",
+      "men",
+      "xiǎng",
+      "chī",
+      "shén",
+      "me",
+      "jiù",
+      "diǎn",
+      "shén",
+      "me",
+      "",
+      "bié",
+      "kè",
+      "qi",
+      ""
+     ],
+     "nguoi": "王一雪",
+     "viet": "Món nào của quán này cũng ngon. Các em muốn ăn gì thì cứ gọi món đó, đừng khách sáo.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "那我想吃面条儿。",
+     "pinyin": [
+      "nà",
+      "wǒ",
+      "xiǎng",
+      "chī",
+      "miàn",
+      "tiáor",
+      "",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (想).",
+     "nguoi": "白家月",
+     "viet": "Vậy em muốn ăn mì.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "我吃什么都行。刘哥，您来点吧。",
+     "pinyin": [
+      "wǒ",
+      "chī",
+      "shén",
+      "me",
+      "dōu",
+      "xíng",
+      "",
+      "Liú",
+      "gē",
+      "",
+      "nín",
+      "lái",
+      "diǎn",
+      "ba",
+      ""
+     ],
+     "nguoi": "李文",
+     "viet": "Em ăn gì cũng được. Anh Lưu, anh gọi đi ạ.",
+     "nguoiPinyin": [
+      "Lǐ",
+      "Wén"
+     ]
+    },
+    {
+     "trung": "好，那我再点几个大家都爱吃的菜。",
+     "pinyin": [
+      "hǎo",
+      "",
+      "nà",
+      "wǒ",
+      "zài",
+      "diǎn",
+      "jǐ",
+      "ge",
+      "dà",
+      "jiā",
+      "dōu",
+      "ài",
+      "chī",
+      "de",
+      "cài",
+      ""
+     ],
+     "ghiChuBienDieu": "点 đọc thành thanh 2 khi đứng trước thanh 3 (几).",
+     "nguoi": "刘明",
+     "viet": "Được, vậy anh gọi thêm mấy món mọi người đều thích.",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "饿了就多吃点儿，不够再点。",
+     "pinyin": [
+      "è",
+      "le",
+      "jiù",
+      "duō",
+      "chī",
+      "diǎnr",
+      "",
+      "",
+      "bù",
+      "gòu",
+      "zài",
+      "diǎn",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (够).",
+     "nguoi": "王一雪",
+     "viet": "Đói thì ăn nhiều vào, không đủ thì gọi thêm.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "菜单",
+     "pinyin": [
+      "cài",
+      "dān"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "thực đơn",
+     "idTuVung": "tu-0545",
+     "capHsk": 3
+    },
+    {
+     "trung": "又",
+     "pinyin": [
+      "yòu"
+     ],
+     "tuLoai": "phó từ",
+     "viet": "vừa … (vừa …); lại",
+     "idTuVung": "tu-0942",
+     "capHsk": 3
+    },
+    {
+     "trung": "饿",
+     "pinyin": [
+      "è"
+     ],
+     "tuLoai": "tính từ",
+     "viet": "đói",
+     "idTuVung": "tu-0610",
+     "capHsk": 3
+    },
+    {
+     "trung": "渴",
+     "pinyin": [
+      "kě"
+     ],
+     "tuLoai": "tính từ",
+     "viet": "khát",
+     "idTuVung": "tu-0733",
+     "capHsk": 3
+    },
+    {
+     "trung": "客气",
+     "pinyin": [
+      "kè",
+      "qi"
+     ],
+     "tuLoai": "động từ / tính từ",
+     "viet": "khách sáo; lịch sự",
+     "idTuVung": "tu-1430",
+     "capHsk": 4
+    },
+    {
+     "trung": "饮料",
+     "pinyin": [
+      "yǐn",
+      "liào"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "đồ uống",
+     "idTuVung": "tu-0932",
+     "capHsk": 3
+    },
+    {
+     "trung": "好久",
+     "pinyin": [
+      "hǎo",
+      "jiǔ"
+     ],
+     "ghiChuBienDieu": "好 đọc thành thanh 2 khi đứng trước thanh 3 (久).",
+     "tuLoai": "tính từ",
+     "viet": "lâu lắm, đã lâu",
+     "idTuVung": "tu-0664",
+     "capHsk": 3
+    }
+   ],
+   "tenRieng": [
+    {
+     "trung": "王一雪",
+     "pinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ],
+     "viet": "Vương Nhất Tuyết (chị họ của cô Vương Nhất Phi)"
+    },
+    {
+     "trung": "刘明",
+     "pinyin": [
+      "Liú",
+      "Míng"
+     ],
+     "viet": "Lưu Minh (chồng của Vương Nhất Tuyết)"
+    },
+    {
+     "trung": "白家月",
+     "pinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ],
+     "viet": "Bạch Gia Nguyệt"
+    },
+    {
+     "trung": "李文",
+     "pinyin": [
+      "Lǐ",
+      "Wén"
+     ],
+     "viet": "Lý Văn"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": {
+      "trung": "白家月现在怎么样？",
+      "pinyin": [
+       "Bái",
+       "Jiā",
+       "yuè",
+       "xiàn",
+       "zài",
+       "zěn",
+       "me",
+       "yàng",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "很累",
+       "pinyin": [
+        "hěn",
+        "lèi"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "又饿又渴",
+       "pinyin": [
+        "yòu",
+        "è",
+        "yòu",
+        "kě"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "不想吃饭",
+       "pinyin": [
+        "bù",
+        "xiǎng",
+        "chī",
+        "fàn"
+       ]
+      }
+     ],
+     "dapAn": "B"
+    },
+    {
+     "hoi": {
+      "trung": "李文想喝什么？",
+      "pinyin": [
+       "Lǐ",
+       "Wén",
+       "xiǎng",
+       "hē",
+       "shén",
+       "me",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "绿茶",
+       "pinyin": [
+        "lǜ",
+        "chá"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "咖啡",
+       "pinyin": [
+        "kā",
+        "fēi"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "奶茶",
+       "pinyin": [
+        "nǎi",
+        "chá"
+       ]
+      }
+     ],
+     "dapAn": "A"
+    }
+   ]
+  },
+  {
+   "so": 2,
+   "am": null,
+   "boiCanh": {
+    "trung": "在饭馆，菜上来了，大家一起吃饭。",
+    "pinyin": [
+     "zài",
+     "fàn",
+     "guǎn",
+     "",
+     "cài",
+     "shàng",
+     "lái",
+     "le",
+     "",
+     "dà",
+     "jiā",
+     "yī",
+     "qǐ",
+     "chī",
+     "fàn",
+     ""
+    ],
+    "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (起).",
+    "viet": "Ở nhà hàng, món ăn đã được mang lên, mọi người cùng ăn."
+   },
+   "cau": [
+    {
+     "trung": "服务员，你好！我们这儿少一双筷子，再拿两个勺子吧。",
+     "pinyin": [
+      "fú",
+      "wù",
+      "yuán",
+      "",
+      "nǐ",
+      "hǎo",
+      "",
+      "wǒ",
+      "men",
+      "zhèr",
+      "",
+      "shǎo",
+      "yī",
+      "shuāng",
+      "kuài",
+      "zi",
+      "",
+      "zài",
+      "ná",
+      "liǎng",
+      "ge",
+      "sháo",
+      "zi",
+      "ba",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (双). 你 đọc thành thanh 2 khi đứng trước thanh 3 (好).",
+     "nguoi": "王一雪",
+     "viet": "Em phục vụ ơi! Bàn chị thiếu một đôi đũa, lấy thêm cho chị hai cái thìa nhé.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "好的，我马上去拿。",
+     "pinyin": [
+      "hǎo",
+      "de",
+      "",
+      "wǒ",
+      "mǎ",
+      "shàng",
+      "qù",
+      "ná",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (马).",
+     "nguoi": "服务员",
+     "viet": "Vâng, em đi lấy ngay ạ.",
+     "nguoiPinyin": [
+      "fú",
+      "wù",
+      "yuán"
+     ]
+    },
+    {
+     "trung": "筷子和勺子来了。菜有点儿多，我再给你们拿几个小碗吧。",
+     "pinyin": [
+      "kuài",
+      "zi",
+      "hé",
+      "sháo",
+      "zi",
+      "lái",
+      "le",
+      "",
+      "cài",
+      "yǒu",
+      "diǎnr",
+      "",
+      "duō",
+      "",
+      "wǒ",
+      "zài",
+      "gěi",
+      "nǐ",
+      "men",
+      "ná",
+      "jǐ",
+      "ge",
+      "xiǎo",
+      "wǎn",
+      "ba",
+      ""
+     ],
+     "ghiChuBienDieu": "有 đọc thành thanh 2 khi đứng trước thanh 3 (点). 给 đọc thành thanh 2 khi đứng trước thanh 3 (你). 小 đọc thành thanh 2 khi đứng trước thanh 3 (碗).",
+     "nguoi": "服务员",
+     "viet": "Đũa và thìa đây ạ. Món hơi nhiều, để em lấy thêm cho mọi người mấy cái bát nhỏ.",
+     "nguoiPinyin": [
+      "fú",
+      "wù",
+      "yuán"
+     ]
+    },
+    {
+     "trung": "谢谢您！这里的服务真好。",
+     "pinyin": [
+      "xiè",
+      "xie",
+      "nín",
+      "",
+      "zhè",
+      "lǐ",
+      "de",
+      "fú",
+      "wù",
+      "zhēn",
+      "hǎo",
+      ""
+     ],
+     "nguoi": "白家月",
+     "viet": "Cảm ơn anh! Phục vụ ở đây tốt thật.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "是啊，这儿的服务员都很热情。家月，你尝尝这个鱼。",
+     "pinyin": [
+      "shì",
+      "a",
+      "",
+      "zhèr",
+      "",
+      "de",
+      "fú",
+      "wù",
+      "yuán",
+      "dōu",
+      "hěn",
+      "rè",
+      "qíng",
+      "",
+      "Jiā",
+      "yuè",
+      "",
+      "nǐ",
+      "cháng",
+      "chang",
+      "zhè",
+      "ge",
+      "yú",
+      ""
+     ],
+     "nguoi": "刘明",
+     "viet": "Đúng vậy, nhân viên ở đây ai cũng nhiệt tình. Gia Nguyệt, em nếm thử món cá này đi.",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "真不错，这个鱼又好看又好吃！",
+     "pinyin": [
+      "zhēn",
+      "bù",
+      "cuò",
+      "",
+      "zhè",
+      "ge",
+      "yú",
+      "yòu",
+      "hǎo",
+      "kàn",
+      "yòu",
+      "hǎo",
+      "chī",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (错).",
+     "nguoi": "白家月",
+     "viet": "Ngon thật, món cá này vừa đẹp mắt vừa ngon!",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "我们常来这儿，服务员都能记住我们点的菜。",
+     "pinyin": [
+      "wǒ",
+      "men",
+      "cháng",
+      "lái",
+      "zhèr",
+      "",
+      "",
+      "fú",
+      "wù",
+      "yuán",
+      "dōu",
+      "néng",
+      "jì",
+      "zhù",
+      "wǒ",
+      "men",
+      "diǎn",
+      "de",
+      "cài",
+      ""
+     ],
+     "nguoi": "王一雪",
+     "viet": "Bọn chị hay đến đây, nhân viên nhớ được cả những món bọn chị hay gọi.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "王姐，这是我们送的水果，请大家慢用。",
+     "pinyin": [
+      "Wáng",
+      "jiě",
+      "",
+      "zhè",
+      "shì",
+      "wǒ",
+      "men",
+      "sòng",
+      "de",
+      "shuǐ",
+      "guǒ",
+      "",
+      "qǐng",
+      "dà",
+      "jiā",
+      "màn",
+      "yòng",
+      ""
+     ],
+     "ghiChuBienDieu": "水 đọc thành thanh 2 khi đứng trước thanh 3 (果).",
+     "nguoi": "服务员",
+     "viet": "Chị Vương, đây là hoa quả quán tặng, mời mọi người dùng ạ.",
+     "nguoiPinyin": [
+      "fú",
+      "wù",
+      "yuán"
+     ]
+    },
+    {
+     "trung": "谢谢！下次我也带朋友来这儿吃饭。",
+     "pinyin": [
+      "xiè",
+      "xie",
+      "",
+      "xià",
+      "cì",
+      "wǒ",
+      "yě",
+      "dài",
+      "péng",
+      "you",
+      "lái",
+      "zhèr",
+      "",
+      "chī",
+      "fàn",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (也).",
+     "nguoi": "李文",
+     "viet": "Cảm ơn! Lần sau em cũng dẫn bạn đến đây ăn.",
+     "nguoiPinyin": [
+      "Lǐ",
+      "Wén"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "服务",
+     "pinyin": [
+      "fú",
+      "wù"
+     ],
+     "tuLoai": "động từ / danh từ",
+     "viet": "phục vụ; sự phục vụ",
+     "idTuVung": "tu-0633",
+     "capHsk": 3
+    },
+    {
+     "trung": "员",
+     "pinyin": [
+      "yuán"
+     ],
+     "tuLoai": "hậu tố",
+     "viet": "người (làm việc gì), như 服务员 nhân viên phục vụ",
+     "idTuVung": "tu-0951",
+     "capHsk": 3
+    },
+    {
+     "trung": "双",
+     "pinyin": [
+      "shuāng"
+     ],
+     "tuLoai": "lượng từ",
+     "viet": "đôi",
+     "idTuVung": "tu-0843",
+     "capHsk": 3
+    },
+    {
+     "trung": "筷子",
+     "pinyin": [
+      "kuài",
+      "zi"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "đũa",
+     "idTuVung": "tu-0741",
+     "capHsk": 3
+    },
+    {
+     "trung": "勺子",
+     "pinyin": [
+      "sháo",
+      "zi"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "thìa",
+     "idTuVung": "tu-0825",
+     "capHsk": 3
+    },
+    {
+     "trung": "碗",
+     "pinyin": [
+      "wǎn"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "bát",
+     "idTuVung": "tu-0868",
+     "capHsk": 3
+    },
+    {
+     "trung": "马上",
+     "pinyin": [
+      "mǎ",
+      "shàng"
+     ],
+     "tuLoai": "phó từ",
+     "viet": "ngay, lập tức",
+     "idTuVung": "tu-0768",
+     "capHsk": 3
+    },
+    {
+     "trung": "热情",
+     "pinyin": [
+      "rè",
+      "qíng"
+     ],
+     "tuLoai": "tính từ",
+     "viet": "nhiệt tình",
+     "idTuVung": "tu-0817",
+     "capHsk": 3
+    },
+    {
+     "trung": "尝",
+     "pinyin": [
+      "cháng"
+     ],
+     "tuLoai": "động từ",
+     "viet": "nếm, ăn thử",
+     "idTuVung": "tu-0553",
+     "capHsk": 3
+    },
+    {
+     "trung": "记",
+     "pinyin": [
+      "jì"
+     ],
+     "tuLoai": "động từ",
+     "viet": "nhớ, ghi nhớ",
+     "idTuVung": "tu-0689",
+     "capHsk": 3
+    },
+    {
+     "trung": "用",
+     "pinyin": [
+      "yòng"
+     ],
+     "tuLoai": "động từ",
+     "viet": "dùng (lời mời lịch sự: ăn, uống)",
+     "idTuVung": "tu-0941",
+     "capHsk": 3
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": {
+      "trung": "王一雪让服务员拿什么？",
+      "pinyin": [
+       "Wáng",
+       "Yī",
+       "xuě",
+       "ràng",
+       "fú",
+       "wù",
+       "yuán",
+       "ná",
+       "shén",
+       "me",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "一双筷子和两个勺子",
+       "pinyin": [
+        "yī",
+        "shuāng",
+        "kuài",
+        "zi",
+        "hé",
+        "liǎng",
+        "ge",
+        "sháo",
+        "zi"
+       ],
+       "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (双)."
+      },
+      {
+       "ma": "B",
+       "trung": "两双筷子",
+       "pinyin": [
+        "liǎng",
+        "shuāng",
+        "kuài",
+        "zi"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "几个小碗",
+       "pinyin": [
+        "jǐ",
+        "ge",
+        "xiǎo",
+        "wǎn"
+       ],
+       "ghiChuBienDieu": "小 đọc thành thanh 2 khi đứng trước thanh 3 (碗)."
+      }
+     ],
+     "dapAn": "A"
+    },
+    {
+     "hoi": {
+      "trung": "白家月觉得这家饭馆怎么样？",
+      "pinyin": [
+       "Bái",
+       "Jiā",
+       "yuè",
+       "jué",
+       "de",
+       "zhè",
+       "jiā",
+       "fàn",
+       "guǎn",
+       "zěn",
+       "me",
+       "yàng",
+       ""
+      ],
+      "ghiChuBienDieu": "馆 đọc thành thanh 2 khi đứng trước thanh 3 (怎)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "服务很好",
+       "pinyin": [
+        "fú",
+        "wù",
+        "hěn",
+        "hǎo"
+       ],
+       "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (好)."
+      },
+      {
+       "ma": "B",
+       "trung": "菜不太好吃",
+       "pinyin": [
+        "cài",
+        "bù",
+        "tài",
+        "hǎo",
+        "chī"
+       ],
+       "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (太)."
+      },
+      {
+       "ma": "C",
+       "trung": "服务员很慢",
+       "pinyin": [
+        "fú",
+        "wù",
+        "yuán",
+        "hěn",
+        "màn"
+       ]
+      }
+     ],
+     "dapAn": "A"
+    }
+   ]
+  },
+  {
+   "so": 3,
+   "am": null,
+   "boiCanh": {
+    "trung": "吃完饭，大家还在饭馆里聊天儿。",
+    "pinyin": [
+     "chī",
+     "wán",
+     "fàn",
+     "",
+     "dà",
+     "jiā",
+     "hái",
+     "zài",
+     "fàn",
+     "guǎn",
+     "li",
+     "liáo",
+     "tiānr",
+     "",
+     ""
+    ],
+    "viet": "Ăn xong, mọi người vẫn ngồi trò chuyện trong nhà hàng."
+   },
+   "cau": [
+    {
+     "trung": "这个鸡肉饭太好吃了，我想给安妮带一个回去。",
+     "pinyin": [
+      "zhè",
+      "ge",
+      "jī",
+      "ròu",
+      "fàn",
+      "tài",
+      "hǎo",
+      "chī",
+      "le",
+      "",
+      "wǒ",
+      "xiǎng",
+      "gěi",
+      "Ān",
+      "nī",
+      "dài",
+      "yī",
+      "ge",
+      "huí",
+      "qù",
+      ""
+     ],
+     "ghiChuBienDieu": "我想给: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "nguoi": "白家月",
+     "viet": "Cơm gà này ngon quá, em muốn mang một phần về cho Annie.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "不用带，这家饭馆能送外卖。",
+     "pinyin": [
+      "bù",
+      "yòng",
+      "dài",
+      "",
+      "zhè",
+      "jiā",
+      "fàn",
+      "guǎn",
+      "néng",
+      "sòng",
+      "wài",
+      "mài",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (用).",
+     "nguoi": "王一雪",
+     "viet": "Không cần mang đâu, quán này có giao đồ ăn tận nơi.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "真的吗？那怎么点呢？",
+     "pinyin": [
+      "zhēn",
+      "de",
+      "ma",
+      "",
+      "nà",
+      "zěn",
+      "me",
+      "diǎn",
+      "ne",
+      ""
+     ],
+     "nguoi": "白家月",
+     "viet": "Thật ạ? Vậy gọi thế nào ạ?",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "在手机上就能看菜单，你想吃哪个就选哪个。",
+     "pinyin": [
+      "zài",
+      "shǒu",
+      "jī",
+      "shang",
+      "jiù",
+      "néng",
+      "kàn",
+      "cài",
+      "dān",
+      "",
+      "nǐ",
+      "xiǎng",
+      "chī",
+      "nǎ",
+      "ge",
+      "jiù",
+      "xuǎn",
+      "nǎ",
+      "ge",
+      ""
+     ],
+     "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (想). 选 đọc thành thanh 2 khi đứng trước thanh 3 (哪).",
+     "nguoi": "刘明",
+     "viet": "Xem thực đơn ngay trên điện thoại, em muốn ăn món nào thì chọn món đó.",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    },
+    {
+     "trung": "送到学校也可以吗？",
+     "pinyin": [
+      "sòng",
+      "dào",
+      "xué",
+      "xiào",
+      "yě",
+      "kě",
+      "yǐ",
+      "ma",
+      ""
+     ],
+     "ghiChuBienDieu": "也可以: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "nguoi": "白家月",
+     "viet": "Giao đến trường cũng được ạ?",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "可以，你在哪儿，他们就送到哪儿。",
+     "pinyin": [
+      "kě",
+      "yǐ",
+      "",
+      "nǐ",
+      "zài",
+      "nǎr",
+      "",
+      "",
+      "tā",
+      "men",
+      "jiù",
+      "sòng",
+      "dào",
+      "nǎr",
+      "",
+      ""
+     ],
+     "ghiChuBienDieu": "可 đọc thành thanh 2 khi đứng trước thanh 3 (以).",
+     "nguoi": "王一雪",
+     "viet": "Được, em ở đâu thì họ giao đến đó.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "xuě"
+     ]
+    },
+    {
+     "trung": "我在学校也常点外卖，又快又方便。",
+     "pinyin": [
+      "wǒ",
+      "zài",
+      "xué",
+      "xiào",
+      "yě",
+      "cháng",
+      "diǎn",
+      "wài",
+      "mài",
+      "",
+      "yòu",
+      "kuài",
+      "yòu",
+      "fāng",
+      "biàn",
+      ""
+     ],
+     "nguoi": "李文",
+     "viet": "Ở trường em cũng hay gọi đồ ăn, vừa nhanh vừa tiện.",
+     "nguoiPinyin": [
+      "Lǐ",
+      "Wén"
+     ]
+    },
+    {
+     "trung": "太好了！那明天我就给安妮点一个鸡肉饭。",
+     "pinyin": [
+      "tài",
+      "hǎo",
+      "le",
+      "",
+      "nà",
+      "míng",
+      "tiān",
+      "wǒ",
+      "jiù",
+      "gěi",
+      "Ān",
+      "nī",
+      "diǎn",
+      "yī",
+      "ge",
+      "jī",
+      "ròu",
+      "fàn",
+      ""
+     ],
+     "nguoi": "白家月",
+     "viet": "Tốt quá! Vậy mai em gọi cho Annie một phần cơm gà.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "这张纸上有饭馆的名字，你拿着吧。",
+     "pinyin": [
+      "zhè",
+      "zhāng",
+      "zhǐ",
+      "shang",
+      "yǒu",
+      "fàn",
+      "guǎn",
+      "de",
+      "míng",
+      "zi",
+      "",
+      "nǐ",
+      "ná",
+      "zhe",
+      "ba",
+      ""
+     ],
+     "nguoi": "刘明",
+     "viet": "Tờ giấy này có tên quán, em cầm lấy đi.",
+     "nguoiPinyin": [
+      "Liú",
+      "Míng"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "鸡",
+     "pinyin": [
+      "jī"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "gà (鸡肉: thịt gà)",
+     "idTuVung": "tu-0691",
+     "capHsk": 3
+    },
+    {
+     "trung": "张",
+     "pinyin": [
+      "zhāng"
+     ],
+     "tuLoai": "lượng từ",
+     "viet": "tờ, tấm (giấy, ảnh, bàn…)",
+     "idTuVung": "tu-0968",
+     "capHsk": 3
+    },
+    {
+     "trung": "不用",
+     "pinyin": [
+      "bù",
+      "yòng"
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (用).",
+     "tuLoai": "phó từ",
+     "viet": "không cần",
+     "idTuVung": "tu-0543",
+     "capHsk": 3
+    },
+    {
+     "trung": "选",
+     "pinyin": [
+      "xuǎn"
+     ],
+     "tuLoai": "động từ",
+     "viet": "chọn",
+     "idTuVung": "tu-0912",
+     "capHsk": 3
+    },
+    {
+     "trung": "外卖",
+     "pinyin": [
+      "wài",
+      "mài"
+     ],
+     "tuLoai": "danh từ / động từ",
+     "viet": "đồ ăn giao tận nơi; bán mang đi",
+     "idTuVung": "tu-0866",
+     "capHsk": 3
+    },
+    {
+     "trung": "方便",
+     "pinyin": [
+      "fāng",
+      "biàn"
+     ],
+     "tuLoai": "tính từ",
+     "viet": "tiện, thuận tiện",
+     "idTuVung": "tu-0616",
+     "capHsk": 3
+    }
+   ],
+   "tenRieng": [
+    {
+     "trung": "安妮",
+     "pinyin": [
+      "Ān",
+      "nī"
+     ],
+     "viet": "Annie"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": {
+      "trung": "白家月想给谁点外卖？",
+      "pinyin": [
+       "Bái",
+       "Jiā",
+       "yuè",
+       "xiǎng",
+       "gěi",
+       "shéi",
+       "diǎn",
+       "wài",
+       "mài",
+       ""
+      ],
+      "ghiChuBienDieu": "想 đọc thành thanh 2 khi đứng trước thanh 3 (给)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "安妮",
+       "pinyin": [
+        "Ān",
+        "nī"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "李文",
+       "pinyin": [
+        "Lǐ",
+        "Wén"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "王一雪",
+       "pinyin": [
+        "Wáng",
+        "Yī",
+        "xuě"
+       ]
+      }
+     ],
+     "dapAn": "A"
+    },
+    {
+     "hoi": {
+      "trung": "在这家饭馆怎么点外卖？",
+      "pinyin": [
+       "zài",
+       "zhè",
+       "jiā",
+       "fàn",
+       "guǎn",
+       "zěn",
+       "me",
+       "diǎn",
+       "wài",
+       "mài",
+       ""
+      ],
+      "ghiChuBienDieu": "馆 đọc thành thanh 2 khi đứng trước thanh 3 (怎)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "打电话",
+       "pinyin": [
+        "dǎ",
+        "diàn",
+        "huà"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "在手机上选",
+       "pinyin": [
+        "zài",
+        "shǒu",
+        "jī",
+        "shang",
+        "xuǎn"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "去饭馆拿",
+       "pinyin": [
+        "qù",
+        "fàn",
+        "guǎn",
+        "ná"
+       ]
+      }
+     ],
+     "dapAn": "B"
+    }
+   ]
+  },
+  {
+   "so": 4,
+   "am": null,
+   "boiCanh": {
+    "trung": "晚上回到家，李文在写日记。",
+    "pinyin": [
+     "wǎn",
+     "shang",
+     "huí",
+     "dào",
+     "jiā",
+     "",
+     "Lǐ",
+     "Wén",
+     "zài",
+     "xiě",
+     "rì",
+     "jì",
+     ""
+    ],
+    "viet": "Tối về đến nhà, Lý Văn viết nhật ký."
+   },
+   "doanVan": true,
+   "dauDoan": [
+    0
+   ],
+   "cau": [
+    {
+     "trung": "今天一雪姐和刘哥请我和家月吃饭，菜又多又好吃。",
+     "pinyin": [
+      "jīn",
+      "tiān",
+      "Yī",
+      "xuě",
+      "jiě",
+      "hé",
+      "Liú",
+      "gē",
+      "qǐng",
+      "wǒ",
+      "hé",
+      "Jiā",
+      "yuè",
+      "chī",
+      "fàn",
+      "",
+      "cài",
+      "yòu",
+      "duō",
+      "yòu",
+      "hǎo",
+      "chī",
+      ""
+     ],
+     "ghiChuBienDieu": "雪 đọc thành thanh 2 khi đứng trước thanh 3 (姐). 请 đọc thành thanh 2 khi đứng trước thanh 3 (我).",
+     "viet": "Hôm nay chị Nhất Tuyết và anh Lưu mời tôi và Gia Nguyệt ăn cơm, món ăn vừa nhiều vừa ngon."
+    },
+    {
+     "trung": "在国外读书的时候，我吃得很简单。",
+     "pinyin": [
+      "zài",
+      "guó",
+      "wài",
+      "dú",
+      "shū",
+      "de",
+      "shí",
+      "hou",
+      "",
+      "wǒ",
+      "chī",
+      "de",
+      "hěn",
+      "jiǎn",
+      "dān",
+      ""
+     ],
+     "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (简).",
+     "viet": "Hồi đi học ở nước ngoài, tôi ăn uống rất đơn giản."
+    },
+    {
+     "trung": "早上我常常只喝一杯咖啡，吃一块蛋糕。",
+     "pinyin": [
+      "zǎo",
+      "shang",
+      "wǒ",
+      "cháng",
+      "cháng",
+      "zhǐ",
+      "hē",
+      "yī",
+      "bēi",
+      "kā",
+      "fēi",
+      "",
+      "chī",
+      "yī",
+      "kuài",
+      "dàn",
+      "gāo",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (杯). 一 đọc thành yí vì đứng trước thanh 4 (块).",
+     "viet": "Buổi sáng tôi thường chỉ uống một cốc cà phê, ăn một miếng bánh ngọt."
+    },
+    {
+     "trung": "学习忙的时候，晚饭也只吃一碗方便面。",
+     "pinyin": [
+      "xué",
+      "xí",
+      "máng",
+      "de",
+      "shí",
+      "hou",
+      "",
+      "wǎn",
+      "fàn",
+      "yě",
+      "zhǐ",
+      "chī",
+      "yī",
+      "wǎn",
+      "fāng",
+      "biàn",
+      "miàn",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (碗). 也 đọc thành thanh 2 khi đứng trước thanh 3 (只).",
+     "viet": "Lúc học bận, bữa tối cũng chỉ ăn một bát mì ăn liền."
+    },
+    {
+     "trung": "那时候我觉得，吃什么都可以，不饿就行。",
+     "pinyin": [
+      "nà",
+      "shí",
+      "hou",
+      "wǒ",
+      "jué",
+      "de",
+      "",
+      "chī",
+      "shén",
+      "me",
+      "dōu",
+      "kě",
+      "yǐ",
+      "",
+      "bù",
+      "è",
+      "jiù",
+      "xíng",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (饿). 可 đọc thành thanh 2 khi đứng trước thanh 3 (以).",
+     "viet": "Hồi đó tôi nghĩ ăn gì cũng được, không đói là được."
+    },
+    {
+     "trung": "今天和大家一起吃饭，我才知道好好吃饭也是一件快乐的事。",
+     "pinyin": [
+      "jīn",
+      "tiān",
+      "hé",
+      "dà",
+      "jiā",
+      "yī",
+      "qǐ",
+      "chī",
+      "fàn",
+      "",
+      "wǒ",
+      "cái",
+      "zhī",
+      "dào",
+      "hǎo",
+      "hǎo",
+      "chī",
+      "fàn",
+      "yě",
+      "shì",
+      "yī",
+      "jiàn",
+      "kuài",
+      "lè",
+      "de",
+      "shì",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (起). 一 đọc thành yí vì đứng trước thanh 4 (件). 好 đọc thành thanh 2 khi đứng trước thanh 3 (好).",
+     "viet": "Hôm nay ăn cùng mọi người, tôi mới biết ăn uống đàng hoàng cũng là một niềm vui."
+    },
+    {
+     "trung": "以后我想自己学做几个简单的菜，想吃什么就做什么。",
+     "pinyin": [
+      "yǐ",
+      "hòu",
+      "wǒ",
+      "xiǎng",
+      "zì",
+      "jǐ",
+      "xué",
+      "zuò",
+      "jǐ",
+      "ge",
+      "jiǎn",
+      "dān",
+      "de",
+      "cài",
+      "",
+      "xiǎng",
+      "chī",
+      "shén",
+      "me",
+      "jiù",
+      "zuò",
+      "shén",
+      "me",
+      ""
+     ],
+     "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (想).",
+     "viet": "Sau này tôi muốn tự học nấu vài món đơn giản, muốn ăn gì thì nấu món đó."
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "蛋糕",
+     "pinyin": [
+      "dàn",
+      "gāo"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "bánh ngọt, bánh kem",
+     "idTuVung": "tu-0573",
+     "capHsk": 3
+    },
+    {
+     "trung": "只",
+     "pinyin": [
+      "zhǐ"
+     ],
+     "tuLoai": "phó từ",
+     "viet": "chỉ",
+     "idTuVung": "tu-0287",
+     "capHsk": 1
+    },
+    {
+     "trung": "方便面",
+     "pinyin": [
+      "fāng",
+      "biàn",
+      "miàn"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "mì ăn liền",
+     "idTuVung": "tu-0617",
+     "capHsk": 3
+    },
+    {
+     "trung": "简单",
+     "pinyin": [
+      "jiǎn",
+      "dān"
+     ],
+     "tuLoai": "tính từ",
+     "viet": "đơn giản",
+     "idTuVung": "tu-0695",
+     "capHsk": 3
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": {
+      "trung": "李文在国外的时候，饭吃得很简单。",
+      "pinyin": [
+       "Lǐ",
+       "Wén",
+       "zài",
+       "guó",
+       "wài",
+       "de",
+       "shí",
+       "hou",
+       "",
+       "fàn",
+       "chī",
+       "de",
+       "hěn",
+       "jiǎn",
+       "dān",
+       ""
+      ],
+      "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (简)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "对",
+       "pinyin": [
+        "duì"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "错",
+       "pinyin": [
+        "cuò"
+       ]
+      }
+     ],
+     "dapAn": "A"
+    },
+    {
+     "hoi": {
+      "trung": "李文在国外的时候，每天都吃方便面。",
+      "pinyin": [
+       "Lǐ",
+       "Wén",
+       "zài",
+       "guó",
+       "wài",
+       "de",
+       "shí",
+       "hou",
+       "",
+       "měi",
+       "tiān",
+       "dōu",
+       "chī",
+       "fāng",
+       "biàn",
+       "miàn",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "对",
+       "pinyin": [
+        "duì"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "错",
+       "pinyin": [
+        "cuò"
+       ]
+      }
+     ],
+     "dapAn": "B"
+    },
+    {
+     "hoi": {
+      "trung": "在国外的时候，李文早上常常吃什么？",
+      "pinyin": [
+       "zài",
+       "guó",
+       "wài",
+       "de",
+       "shí",
+       "hou",
+       "",
+       "Lǐ",
+       "Wén",
+       "zǎo",
+       "shang",
+       "cháng",
+       "cháng",
+       "chī",
+       "shén",
+       "me",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "一块蛋糕",
+       "pinyin": [
+        "yī",
+        "kuài",
+        "dàn",
+        "gāo"
+       ],
+       "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (块)."
+      },
+      {
+       "ma": "B",
+       "trung": "一碗方便面",
+       "pinyin": [
+        "yī",
+        "wǎn",
+        "fāng",
+        "biàn",
+        "miàn"
+       ],
+       "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (碗)."
+      },
+      {
+       "ma": "C",
+       "trung": "鸡肉饭",
+       "pinyin": [
+        "jī",
+        "ròu",
+        "fàn"
+       ]
+      }
+     ],
+     "dapAn": "A"
+    },
+    {
+     "hoi": {
+      "trung": "李文以后想做什么？",
+      "pinyin": [
+       "Lǐ",
+       "Wén",
+       "yǐ",
+       "hòu",
+       "xiǎng",
+       "zuò",
+       "shén",
+       "me",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "常点外卖",
+       "pinyin": [
+        "cháng",
+        "diǎn",
+        "wài",
+        "mài"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "自己做简单的菜",
+       "pinyin": [
+        "zì",
+        "jǐ",
+        "zuò",
+        "jiǎn",
+        "dān",
+        "de",
+        "cài"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "每天去饭馆吃饭",
+       "pinyin": [
+        "měi",
+        "tiān",
+        "qù",
+        "fàn",
+        "guǎn",
+        "chī",
+        "fàn"
+       ]
+      }
+     ],
+     "dapAn": "B"
+    }
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": {
+    "trung": "并列复句“又……又……”",
+    "viet": "Câu ghép song song 又……又……: vừa … vừa …"
+   },
+   "mau": "又 + tính từ 1 + 又 + tính từ 2",
+   "giaiThich": "Đặt 又 trước hai tính từ để nói một người hay một vật cùng lúc có hai đặc điểm, giống \"vừa … vừa …\" trong tiếng Việt. Hai đặc điểm thường cùng là điều tốt hoặc cùng là điều không tốt (又便宜又好吃, 又饿又渴).",
+   "viDu": [
+    {
+     "trung": "我现在又饿又渴。",
+     "pinyin": [
+      "wǒ",
+      "xiàn",
+      "zài",
+      "yòu",
+      "è",
+      "yòu",
+      "kě",
+      ""
+     ],
+     "viet": "Bây giờ tôi vừa đói vừa khát."
+    },
+    {
+     "trung": "她的房间又大又干净。",
+     "pinyin": [
+      "tā",
+      "de",
+      "fáng",
+      "jiān",
+      "yòu",
+      "dà",
+      "yòu",
+      "gān",
+      "jìng",
+      ""
+     ],
+     "viet": "Phòng của cô ấy vừa rộng vừa sạch."
+    },
+    {
+     "trung": "点外卖又快又方便。",
+     "pinyin": [
+      "diǎn",
+      "wài",
+      "mài",
+      "yòu",
+      "kuài",
+      "yòu",
+      "fāng",
+      "biàn",
+      ""
+     ],
+     "viet": "Gọi đồ ăn giao tận nơi vừa nhanh vừa tiện."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "A：今天你走了多少路？B：走了一天，现在___。",
+      "pinyin": [
+       "",
+       "",
+       "jīn",
+       "tiān",
+       "nǐ",
+       "zǒu",
+       "le",
+       "duō",
+       "shao",
+       "lù",
+       "",
+       "",
+       "",
+       "zǒu",
+       "le",
+       "yī",
+       "tiān",
+       "",
+       "xiàn",
+       "zài",
+       "",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (天). 你 đọc thành thanh 2 khi đứng trước thanh 3 (走)."
+     },
+     "goiY": "Vừa mệt vừa đói",
+     "mau": {
+      "trung": "A：今天你走了多少路？B：走了一天，现在又累又饿。",
+      "pinyin": [
+       "",
+       "",
+       "jīn",
+       "tiān",
+       "nǐ",
+       "zǒu",
+       "le",
+       "duō",
+       "shao",
+       "lù",
+       "",
+       "",
+       "",
+       "zǒu",
+       "le",
+       "yī",
+       "tiān",
+       "",
+       "xiàn",
+       "zài",
+       "yòu",
+       "lèi",
+       "yòu",
+       "è",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (天). 你 đọc thành thanh 2 khi đứng trước thanh 3 (走).",
+      "viet": "A: Hôm nay bạn đi bộ bao nhiêu? B: Đi cả ngày, giờ vừa mệt vừa đói."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：你的新手机怎么样？B：___，我很喜欢。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "de",
+       "xīn",
+       "shǒu",
+       "jī",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "wǒ",
+       "hěn",
+       "xǐ",
+       "huan",
+       ""
+      ],
+      "ghiChuBienDieu": "我很喜: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu."
+     },
+     "goiY": "Vừa đẹp vừa rẻ",
+     "mau": {
+      "trung": "A：你的新手机怎么样？B：又好看又便宜，我很喜欢。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "de",
+       "xīn",
+       "shǒu",
+       "jī",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "yòu",
+       "hǎo",
+       "kàn",
+       "yòu",
+       "pián",
+       "yi",
+       "",
+       "wǒ",
+       "hěn",
+       "xǐ",
+       "huan",
+       ""
+      ],
+      "ghiChuBienDieu": "我很喜: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+      "viet": "A: Điện thoại mới của bạn thế nào? B: Vừa đẹp vừa rẻ, mình rất thích."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：学校旁边那家饭馆怎么样？B：那里的菜___。",
+      "pinyin": [
+       "",
+       "",
+       "xué",
+       "xiào",
+       "páng",
+       "biān",
+       "nà",
+       "jiā",
+       "fàn",
+       "guǎn",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "nà",
+       "lǐ",
+       "de",
+       "cài",
+       "",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "馆 đọc thành thanh 2 khi đứng trước thanh 3 (怎)."
+     },
+     "goiY": "Vừa rẻ vừa ngon",
+     "mau": {
+      "trung": "A：学校旁边那家饭馆怎么样？B：那里的菜又便宜又好吃。",
+      "pinyin": [
+       "",
+       "",
+       "xué",
+       "xiào",
+       "páng",
+       "biān",
+       "nà",
+       "jiā",
+       "fàn",
+       "guǎn",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "nà",
+       "lǐ",
+       "de",
+       "cài",
+       "yòu",
+       "pián",
+       "yi",
+       "yòu",
+       "hǎo",
+       "chī",
+       ""
+      ],
+      "ghiChuBienDieu": "馆 đọc thành thanh 2 khi đứng trước thanh 3 (怎).",
+      "viet": "A: Quán ăn cạnh trường thế nào? B: Món ở đó vừa rẻ vừa ngon."
+     }
+    }
+   ]
+  },
+  {
+   "ten": {
+    "trung": "疑问代词的非疑问用法（2）",
+    "viet": "Đại từ nghi vấn không dùng để hỏi (2): chỉ \"bất kỳ\" + 都"
+   },
+   "mau": "谁 / 什么 / 哪 / 哪儿 / 什么时候 / 怎么 + 都 + động từ / tính từ",
+   "giaiThich": "Đại từ nghi vấn không dùng để hỏi mà chỉ \"bất kỳ\": 谁 là bất kỳ ai, 什么 là bất cứ cái gì, 哪儿 là bất cứ đâu… Phía sau thường có 都. Giống tiếng Việt \"ai cũng…\", \"gì cũng…\", \"đâu cũng…\". Câu phủ định: 什么都不…, 谁都没….",
+   "viDu": [
+    {
+     "trung": "这家的菜哪个都好吃。",
+     "pinyin": [
+      "zhè",
+      "jiā",
+      "de",
+      "cài",
+      "nǎ",
+      "ge",
+      "dōu",
+      "hǎo",
+      "chī",
+      ""
+     ],
+     "viet": "Món nào của quán này cũng ngon."
+    },
+    {
+     "trung": "我周末有时间，你什么时候来都可以。",
+     "pinyin": [
+      "wǒ",
+      "zhōu",
+      "mò",
+      "yǒu",
+      "shí",
+      "jiān",
+      "",
+      "nǐ",
+      "shén",
+      "me",
+      "shí",
+      "hou",
+      "lái",
+      "dōu",
+      "kě",
+      "yǐ",
+      ""
+     ],
+     "ghiChuBienDieu": "可 đọc thành thanh 2 khi đứng trước thanh 3 (以).",
+     "viet": "Cuối tuần tôi rảnh, bạn đến lúc nào cũng được."
+    },
+    {
+     "trung": "他太累了，什么都不想吃。",
+     "pinyin": [
+      "tā",
+      "tài",
+      "lèi",
+      "le",
+      "",
+      "shén",
+      "me",
+      "dōu",
+      "bù",
+      "xiǎng",
+      "chī",
+      ""
+     ],
+     "viet": "Anh ấy mệt quá, chẳng muốn ăn gì cả."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "A：你想喝什么饮料？B：___，你选吧。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "xiǎng",
+       "hē",
+       "shén",
+       "me",
+       "yǐn",
+       "liào",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "nǐ",
+       "xuǎn",
+       "ba",
+       ""
+      ],
+      "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (想). 你 đọc thành thanh 2 khi đứng trước thanh 3 (选)."
+     },
+     "goiY": "Uống gì cũng được",
+     "mau": {
+      "trung": "A：你想喝什么饮料？B：我喝什么都可以，你选吧。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "xiǎng",
+       "hē",
+       "shén",
+       "me",
+       "yǐn",
+       "liào",
+       "",
+       "",
+       "",
+       "wǒ",
+       "hē",
+       "shén",
+       "me",
+       "dōu",
+       "kě",
+       "yǐ",
+       "",
+       "nǐ",
+       "xuǎn",
+       "ba",
+       ""
+      ],
+      "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (想). 可 đọc thành thanh 2 khi đứng trước thanh 3 (以). 你 đọc thành thanh 2 khi đứng trước thanh 3 (选).",
+      "viet": "A: Bạn muốn uống gì? B: Mình uống gì cũng được, bạn chọn đi."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：这个问题难吗？B：不难，___。",
+      "pinyin": [
+       "",
+       "",
+       "zhè",
+       "ge",
+       "wèn",
+       "tí",
+       "nán",
+       "ma",
+       "",
+       "",
+       "",
+       "bù",
+       "nán",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "Ai cũng biết",
+     "mau": {
+      "trung": "A：这个问题难吗？B：不难，谁都会。",
+      "pinyin": [
+       "",
+       "",
+       "zhè",
+       "ge",
+       "wèn",
+       "tí",
+       "nán",
+       "ma",
+       "",
+       "",
+       "",
+       "bù",
+       "nán",
+       "",
+       "shéi",
+       "dōu",
+       "huì",
+       ""
+      ],
+      "viet": "A: Câu hỏi này có khó không? B: Không khó, ai cũng làm được."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：周末我们去哪儿玩？B：___，听你的。",
+      "pinyin": [
+       "",
+       "",
+       "zhōu",
+       "mò",
+       "wǒ",
+       "men",
+       "qù",
+       "nǎr",
+       "",
+       "wán",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "tīng",
+       "nǐ",
+       "de",
+       ""
+      ]
+     },
+     "goiY": "Đi đâu cũng được",
+     "mau": {
+      "trung": "A：周末我们去哪儿玩？B：去哪儿都行，听你的。",
+      "pinyin": [
+       "",
+       "",
+       "zhōu",
+       "mò",
+       "wǒ",
+       "men",
+       "qù",
+       "nǎr",
+       "",
+       "wán",
+       "",
+       "",
+       "",
+       "qù",
+       "nǎr",
+       "",
+       "dōu",
+       "xíng",
+       "",
+       "tīng",
+       "nǐ",
+       "de",
+       ""
+      ],
+      "viet": "A: Cuối tuần chúng ta đi đâu chơi? B: Đi đâu cũng được, nghe theo bạn."
+     }
+    }
+   ]
+  },
+  {
+   "ten": {
+    "trung": "疑问代词的非疑问用法（3）",
+    "viet": "Đại từ nghi vấn không dùng để hỏi (3): hai đại từ giống nhau hô ứng"
+   },
+   "mau": "(Chủ ngữ 1) + … đại từ nghi vấn …，(chủ ngữ 2) + 就 + … cùng đại từ đó …",
+   "giaiThich": "Cùng một đại từ nghi vấn dùng ở hai vế, chỉ cùng một người, một vật, một nơi, một lúc hay một cách. Giống tiếng Việt \"muốn ăn gì thì gọi nấy\", \"ở đâu thì giao đến đó\". Hai vế cùng chủ ngữ thì vế sau có thể bỏ chủ ngữ; khác chủ ngữ thì chủ ngữ thứ hai đặt trước 就.",
+   "viDu": [
+    {
+     "trung": "你们想吃什么就点什么。",
+     "pinyin": [
+      "nǐ",
+      "men",
+      "xiǎng",
+      "chī",
+      "shén",
+      "me",
+      "jiù",
+      "diǎn",
+      "shén",
+      "me",
+      ""
+     ],
+     "viet": "Các em muốn ăn gì thì cứ gọi món đó."
+    },
+    {
+     "trung": "你在哪儿，他们就送到哪儿。",
+     "pinyin": [
+      "nǐ",
+      "zài",
+      "nǎr",
+      "",
+      "",
+      "tā",
+      "men",
+      "jiù",
+      "sòng",
+      "dào",
+      "nǎr",
+      "",
+      ""
+     ],
+     "viet": "Bạn ở đâu thì họ giao đến đó."
+    },
+    {
+     "trung": "谁先到，谁就先点菜。",
+     "pinyin": [
+      "shéi",
+      "xiān",
+      "dào",
+      "",
+      "shéi",
+      "jiù",
+      "xiān",
+      "diǎn",
+      "cài",
+      ""
+     ],
+     "viet": "Ai đến trước thì người đó gọi món trước."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "A：这么多蛋糕，我吃哪个？B：___。",
+      "pinyin": [
+       "",
+       "",
+       "zhè",
+       "me",
+       "duō",
+       "dàn",
+       "gāo",
+       "",
+       "wǒ",
+       "chī",
+       "nǎ",
+       "ge",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "Thích cái nào thì ăn cái đó",
+     "mau": {
+      "trung": "A：这么多蛋糕，我吃哪个？B：你喜欢哪个就吃哪个。",
+      "pinyin": [
+       "",
+       "",
+       "zhè",
+       "me",
+       "duō",
+       "dàn",
+       "gāo",
+       "",
+       "wǒ",
+       "chī",
+       "nǎ",
+       "ge",
+       "",
+       "",
+       "",
+       "nǐ",
+       "xǐ",
+       "huan",
+       "nǎ",
+       "ge",
+       "jiù",
+       "chī",
+       "nǎ",
+       "ge",
+       ""
+      ],
+      "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (喜).",
+      "viet": "A: Nhiều bánh thế này, em ăn cái nào? B: Em thích cái nào thì ăn cái đó."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：我们怎么去饭馆？B：___。",
+      "pinyin": [
+       "",
+       "",
+       "wǒ",
+       "men",
+       "zěn",
+       "me",
+       "qù",
+       "fàn",
+       "guǎn",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "Cách nào tiện thì đi cách đó",
+     "mau": {
+      "trung": "A：我们怎么去饭馆？B：怎么方便就怎么去。",
+      "pinyin": [
+       "",
+       "",
+       "wǒ",
+       "men",
+       "zěn",
+       "me",
+       "qù",
+       "fàn",
+       "guǎn",
+       "",
+       "",
+       "",
+       "zěn",
+       "me",
+       "fāng",
+       "biàn",
+       "jiù",
+       "zěn",
+       "me",
+       "qù",
+       ""
+      ],
+      "viet": "A: Chúng ta đến nhà hàng bằng cách nào? B: Cách nào tiện thì đi cách đó."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：明天我几点来找你？B：___。",
+      "pinyin": [
+       "",
+       "",
+       "míng",
+       "tiān",
+       "wǒ",
+       "jǐ",
+       "diǎn",
+       "lái",
+       "zhǎo",
+       "nǐ",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "我几点: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu. 找 đọc thành thanh 2 khi đứng trước thanh 3 (你)."
+     },
+     "goiY": "Lúc nào rảnh thì đến lúc đó",
+     "mau": {
+      "trung": "A：明天我几点来找你？B：你什么时候有时间就什么时候来。",
+      "pinyin": [
+       "",
+       "",
+       "míng",
+       "tiān",
+       "wǒ",
+       "jǐ",
+       "diǎn",
+       "lái",
+       "zhǎo",
+       "nǐ",
+       "",
+       "",
+       "",
+       "nǐ",
+       "shén",
+       "me",
+       "shí",
+       "hou",
+       "yǒu",
+       "shí",
+       "jiān",
+       "jiù",
+       "shén",
+       "me",
+       "shí",
+       "hou",
+       "lái",
+       ""
+      ],
+      "ghiChuBienDieu": "我几点: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu. 找 đọc thành thanh 2 khi đứng trước thanh 3 (你).",
+      "viet": "A: Mai mấy giờ mình đến tìm bạn? B: Bạn rảnh lúc nào thì đến lúc đó."
+     }
+    }
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [
+      {
+       "trung": "菜单",
+       "pinyin": [
+        "cài",
+        "dān"
+       ]
+      },
+      {
+       "trung": "饮料",
+       "pinyin": [
+        "yǐn",
+        "liào"
+       ]
+      },
+      {
+       "trung": "筷子",
+       "pinyin": [
+        "kuài",
+        "zi"
+       ]
+      },
+      {
+       "trung": "尝",
+       "pinyin": [
+        "cháng"
+       ]
+      },
+      {
+       "trung": "记",
+       "pinyin": [
+        "jì"
+       ]
+      }
+     ],
+     "cau": [
+      {
+       "trung": "我还不会用___，能给我一个勺子吗？",
+       "pinyin": [
+        "wǒ",
+        "hái",
+        "bù",
+        "huì",
+        "yòng",
+        "",
+        "",
+        "",
+        "",
+        "néng",
+        "gěi",
+        "wǒ",
+        "yī",
+        "ge",
+        "sháo",
+        "zi",
+        "ma",
+        ""
+       ],
+       "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (会). 给 đọc thành thanh 2 khi đứng trước thanh 3 (我).",
+       "dapAn": "筷子",
+       "viet": "Tôi vẫn chưa biết dùng đũa, có thể cho tôi một cái thìa không?"
+      },
+      {
+       "trung": "这个蛋糕是我自己做的，你___一下。",
+       "pinyin": [
+        "zhè",
+        "ge",
+        "dàn",
+        "gāo",
+        "shì",
+        "wǒ",
+        "zì",
+        "jǐ",
+        "zuò",
+        "de",
+        "",
+        "nǐ",
+        "",
+        "",
+        "",
+        "yī",
+        "xià",
+        ""
+       ],
+       "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (下).",
+       "dapAn": "尝",
+       "viet": "Cái bánh này tôi tự làm, bạn nếm thử đi."
+      },
+      {
+       "trung": "服务员，请给我们看看___。",
+       "pinyin": [
+        "fú",
+        "wù",
+        "yuán",
+        "",
+        "qǐng",
+        "gěi",
+        "wǒ",
+        "men",
+        "kàn",
+        "kan",
+        "",
+        "",
+        "",
+        ""
+       ],
+       "ghiChuBienDieu": "请给我: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+       "dapAn": "菜单",
+       "viet": "Em ơi, cho chúng tôi xem thực đơn."
+      },
+      {
+       "trung": "天太热了，我们去超市买点儿___吧。",
+       "pinyin": [
+        "tiān",
+        "tài",
+        "rè",
+        "le",
+        "",
+        "wǒ",
+        "men",
+        "qù",
+        "chāo",
+        "shì",
+        "mǎi",
+        "diǎnr",
+        "",
+        "",
+        "",
+        "",
+        "ba",
+        ""
+       ],
+       "ghiChuBienDieu": "买 đọc thành thanh 2 khi đứng trước thanh 3 (点).",
+       "dapAn": "饮料",
+       "viet": "Trời nóng quá, chúng ta đi siêu thị mua ít đồ uống đi."
+      },
+      {
+       "trung": "他的电话号码太长了，我___不住。",
+       "pinyin": [
+        "tā",
+        "de",
+        "diàn",
+        "huà",
+        "hào",
+        "mǎ",
+        "tài",
+        "cháng",
+        "le",
+        "",
+        "wǒ",
+        "",
+        "",
+        "",
+        "bù",
+        "zhù",
+        ""
+       ],
+       "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (住).",
+       "dapAn": "记",
+       "viet": "Số điện thoại của anh ấy dài quá, tôi không nhớ nổi."
+      }
+     ]
+    },
+    {
+     "tu": [
+      {
+       "trung": "马上",
+       "pinyin": [
+        "mǎ",
+        "shàng"
+       ]
+      },
+      {
+       "trung": "不用",
+       "pinyin": [
+        "bù",
+        "yòng"
+       ]
+      },
+      {
+       "trung": "简单",
+       "pinyin": [
+        "jiǎn",
+        "dān"
+       ]
+      },
+      {
+       "trung": "好久",
+       "pinyin": [
+        "hǎo",
+        "jiǔ"
+       ]
+      },
+      {
+       "trung": "热情",
+       "pinyin": [
+        "rè",
+        "qíng"
+       ]
+      }
+     ],
+     "cau": [
+      {
+       "trung": "我___没见到他了，不知道他现在怎么样。",
+       "pinyin": [
+        "wǒ",
+        "",
+        "",
+        "",
+        "méi",
+        "jiàn",
+        "dào",
+        "tā",
+        "le",
+        "",
+        "bù",
+        "zhī",
+        "dào",
+        "tā",
+        "xiàn",
+        "zài",
+        "zěn",
+        "me",
+        "yàng",
+        ""
+       ],
+       "dapAn": "好久",
+       "viet": "Lâu lắm rồi tôi không gặp anh ấy, không biết giờ anh ấy thế nào."
+      },
+      {
+       "trung": "你别走，我___就到。",
+       "pinyin": [
+        "nǐ",
+        "bié",
+        "zǒu",
+        "",
+        "wǒ",
+        "",
+        "",
+        "",
+        "jiù",
+        "dào",
+        ""
+       ],
+       "dapAn": "马上",
+       "viet": "Bạn đừng đi, tôi đến ngay đây."
+      },
+      {
+       "trung": "这个问题很___，大家都会。",
+       "pinyin": [
+        "zhè",
+        "ge",
+        "wèn",
+        "tí",
+        "hěn",
+        "",
+        "",
+        "",
+        "",
+        "dà",
+        "jiā",
+        "dōu",
+        "huì",
+        ""
+       ],
+       "dapAn": "简单",
+       "viet": "Câu hỏi này rất đơn giản, ai cũng biết."
+      },
+      {
+       "trung": "她对每个人都很___，大家都喜欢她。",
+       "pinyin": [
+        "tā",
+        "duì",
+        "měi",
+        "ge",
+        "rén",
+        "dōu",
+        "hěn",
+        "",
+        "",
+        "",
+        "",
+        "dà",
+        "jiā",
+        "dōu",
+        "xǐ",
+        "huan",
+        "tā",
+        ""
+       ],
+       "dapAn": "热情",
+       "viet": "Cô ấy nhiệt tình với tất cả mọi người, ai cũng quý cô ấy."
+      },
+      {
+       "trung": "我自己能做好，___帮忙了。",
+       "pinyin": [
+        "wǒ",
+        "zì",
+        "jǐ",
+        "néng",
+        "zuò",
+        "hǎo",
+        "",
+        "",
+        "",
+        "",
+        "bāng",
+        "máng",
+        "le",
+        ""
+       ],
+       "dapAn": "不用",
+       "viet": "Tôi tự làm được, không cần giúp đâu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Chọn câu trả lời thích hợp (A–E)",
+   "chung": [
+    {
+     "trung": "不用了，我用勺子就可以。",
+     "pinyin": [
+      "bù",
+      "yòng",
+      "le",
+      "",
+      "wǒ",
+      "yòng",
+      "sháo",
+      "zi",
+      "jiù",
+      "kě",
+      "yǐ",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (用). 可 đọc thành thanh 2 khi đứng trước thanh 3 (以)."
+    },
+    {
+     "trung": "又便宜又好吃，我们常去。",
+     "pinyin": [
+      "yòu",
+      "pián",
+      "yi",
+      "yòu",
+      "hǎo",
+      "chī",
+      "",
+      "wǒ",
+      "men",
+      "cháng",
+      "qù",
+      ""
+     ]
+    },
+    {
+     "trung": "好啊，你想吃什么就点什么。",
+     "pinyin": [
+      "hǎo",
+      "a",
+      "",
+      "nǐ",
+      "xiǎng",
+      "chī",
+      "shén",
+      "me",
+      "jiù",
+      "diǎn",
+      "shén",
+      "me",
+      ""
+     ],
+     "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (想)."
+    },
+    {
+     "trung": "他说马上就到。",
+     "pinyin": [
+      "tā",
+      "shuō",
+      "mǎ",
+      "shàng",
+      "jiù",
+      "dào",
+      ""
+     ]
+    },
+    {
+     "trung": "不太饿，喝杯饮料就行。",
+     "pinyin": [
+      "bù",
+      "tài",
+      "è",
+      "",
+      "hē",
+      "bēi",
+      "yǐn",
+      "liào",
+      "jiù",
+      "xíng",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (太)."
+    }
+   ],
+   "cau": [
+    {
+     "hoi": {
+      "trung": "你饿不饿？要不要吃点儿东西？",
+      "pinyin": [
+       "nǐ",
+       "è",
+       "bu",
+       "è",
+       "",
+       "yào",
+       "bu",
+       "yào",
+       "chī",
+       "diǎnr",
+       "",
+       "dōng",
+       "xi",
+       ""
+      ],
+      "ghiChuBienDieu": "不 trong 饿不饿 đọc nhẹ (thanh nhẹ). 不 trong 要不要 đọc nhẹ (thanh nhẹ)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "E",
+     "viet": "Bạn có đói không? Có muốn ăn chút gì không?"
+    },
+    {
+     "hoi": {
+      "trung": "你还要一双筷子吗？",
+      "pinyin": [
+       "nǐ",
+       "hái",
+       "yào",
+       "yī",
+       "shuāng",
+       "kuài",
+       "zi",
+       "ma",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (双)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "A",
+     "viet": "Bạn có cần thêm một đôi đũa không?"
+    },
+    {
+     "hoi": {
+      "trung": "你们学校旁边那家饭馆怎么样？",
+      "pinyin": [
+       "nǐ",
+       "men",
+       "xué",
+       "xiào",
+       "páng",
+       "biān",
+       "nà",
+       "jiā",
+       "fàn",
+       "guǎn",
+       "zěn",
+       "me",
+       "yàng",
+       ""
+      ],
+      "ghiChuBienDieu": "馆 đọc thành thanh 2 khi đứng trước thanh 3 (怎)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "B",
+     "viet": "Quán ăn cạnh trường các bạn thế nào?"
+    },
+    {
+     "hoi": {
+      "trung": "刘明怎么还没来？",
+      "pinyin": [
+       "Liú",
+       "Míng",
+       "zěn",
+       "me",
+       "hái",
+       "méi",
+       "lái",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "D",
+     "viet": "Sao Lưu Minh vẫn chưa đến?"
+    },
+    {
+     "hoi": {
+      "trung": "今天我请你吃饭吧！",
+      "pinyin": [
+       "jīn",
+       "tiān",
+       "wǒ",
+       "qǐng",
+       "nǐ",
+       "chī",
+       "fàn",
+       "ba",
+       ""
+      ],
+      "ghiChuBienDieu": "我请你: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "C",
+     "viet": "Hôm nay để tôi mời bạn ăn cơm nhé!"
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc đoạn văn, chọn đáp án đúng",
+   "cau": [
+    {
+     "hoi": {
+      "trung": "我很喜欢吃面条儿。学校旁边有一家小饭馆，那里的面条儿又便宜又好吃，我差不多每天都去。★那家小饭馆的面条儿怎么样？",
+      "pinyin": [
+       "wǒ",
+       "hěn",
+       "xǐ",
+       "huan",
+       "chī",
+       "miàn",
+       "tiáor",
+       "",
+       "",
+       "xué",
+       "xiào",
+       "páng",
+       "biān",
+       "yǒu",
+       "yī",
+       "jiā",
+       "xiǎo",
+       "fàn",
+       "guǎn",
+       "",
+       "nà",
+       "lǐ",
+       "de",
+       "miàn",
+       "tiáor",
+       "",
+       "yòu",
+       "pián",
+       "yi",
+       "yòu",
+       "hǎo",
+       "chī",
+       "",
+       "wǒ",
+       "chà",
+       "bu",
+       "duō",
+       "měi",
+       "tiān",
+       "dōu",
+       "qù",
+       "",
+       "",
+       "nà",
+       "jiā",
+       "xiǎo",
+       "fàn",
+       "guǎn",
+       "de",
+       "miàn",
+       "tiáor",
+       "",
+       "zěn",
+       "me",
+       "yàng",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (家). 我很喜: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "又便宜又好吃",
+       "pinyin": [
+        "yòu",
+        "pián",
+        "yi",
+        "yòu",
+        "hǎo",
+        "chī"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "有点儿贵",
+       "pinyin": [
+        "yǒu",
+        "diǎnr",
+        "",
+        "guì"
+       ],
+       "ghiChuBienDieu": "有 đọc thành thanh 2 khi đứng trước thanh 3 (点)."
+      },
+      {
+       "ma": "C",
+       "trung": "不太好吃",
+       "pinyin": [
+        "bù",
+        "tài",
+        "hǎo",
+        "chī"
+       ],
+       "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (太)."
+      }
+     ],
+     "dapAn": "A",
+     "viet": "Tôi rất thích ăn mì. Cạnh trường có một quán ăn nhỏ, mì ở đó vừa rẻ vừa ngon, gần như ngày nào tôi cũng đến. ★ Mì ở quán nhỏ đó thế nào?"
+    },
+    {
+     "hoi": {
+      "trung": "小王很少自己做饭。下班以后，他常常在手机上点外卖，他觉得这样又快又方便。★小王下班以后常常怎么吃饭？",
+      "pinyin": [
+       "Xiǎo",
+       "Wáng",
+       "hěn",
+       "shǎo",
+       "zì",
+       "jǐ",
+       "zuò",
+       "fàn",
+       "",
+       "xià",
+       "bān",
+       "yǐ",
+       "hòu",
+       "",
+       "tā",
+       "cháng",
+       "cháng",
+       "zài",
+       "shǒu",
+       "jī",
+       "shang",
+       "diǎn",
+       "wài",
+       "mài",
+       "",
+       "tā",
+       "jué",
+       "de",
+       "zhè",
+       "yàng",
+       "yòu",
+       "kuài",
+       "yòu",
+       "fāng",
+       "biàn",
+       "",
+       "",
+       "Xiǎo",
+       "Wáng",
+       "xià",
+       "bān",
+       "yǐ",
+       "hòu",
+       "cháng",
+       "cháng",
+       "zěn",
+       "me",
+       "chī",
+       "fàn",
+       ""
+      ],
+      "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (少)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "自己做饭",
+       "pinyin": [
+        "zì",
+        "jǐ",
+        "zuò",
+        "fàn"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "点外卖",
+       "pinyin": [
+        "diǎn",
+        "wài",
+        "mài"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "去饭馆吃",
+       "pinyin": [
+        "qù",
+        "fàn",
+        "guǎn",
+        "chī"
+       ]
+      }
+     ],
+     "dapAn": "B",
+     "viet": "Tiểu Vương ít khi tự nấu ăn. Tan làm, anh ấy thường gọi đồ ăn trên điện thoại, anh ấy thấy như vậy vừa nhanh vừa tiện. ★ Tan làm Tiểu Vương thường ăn uống thế nào?"
+    },
+    {
+     "hoi": {
+      "trung": "今天是妹妹的生日，妈妈买了一个大蛋糕，还做了很多菜。妹妹只吃了蛋糕，别的什么都没吃。★妹妹吃了什么？",
+      "pinyin": [
+       "jīn",
+       "tiān",
+       "shì",
+       "mèi",
+       "mei",
+       "de",
+       "shēng",
+       "rì",
+       "",
+       "mā",
+       "ma",
+       "mǎi",
+       "le",
+       "yī",
+       "ge",
+       "dà",
+       "dàn",
+       "gāo",
+       "",
+       "hái",
+       "zuò",
+       "le",
+       "hěn",
+       "duō",
+       "cài",
+       "",
+       "mèi",
+       "mei",
+       "zhǐ",
+       "chī",
+       "le",
+       "dàn",
+       "gāo",
+       "",
+       "bié",
+       "de",
+       "shén",
+       "me",
+       "dōu",
+       "méi",
+       "chī",
+       "",
+       "",
+       "mèi",
+       "mei",
+       "chī",
+       "le",
+       "shén",
+       "me",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "只吃了蛋糕",
+       "pinyin": [
+        "zhǐ",
+        "chī",
+        "le",
+        "dàn",
+        "gāo"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "吃了很多菜",
+       "pinyin": [
+        "chī",
+        "le",
+        "hěn",
+        "duō",
+        "cài"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "什么都没吃",
+       "pinyin": [
+        "shén",
+        "me",
+        "dōu",
+        "méi",
+        "chī"
+       ]
+      }
+     ],
+     "dapAn": "A",
+     "viet": "Hôm nay là sinh nhật em gái, mẹ mua một cái bánh kem to, còn nấu rất nhiều món. Em gái chỉ ăn bánh kem, không ăn gì khác. ★ Em gái đã ăn gì?"
+    },
+    {
+     "hoi": {
+      "trung": "这个星期我都在家，你想什么时候来就什么时候来。★说话人是什么意思？",
+      "pinyin": [
+       "zhè",
+       "ge",
+       "xīng",
+       "qī",
+       "wǒ",
+       "dōu",
+       "zài",
+       "jiā",
+       "",
+       "nǐ",
+       "xiǎng",
+       "shén",
+       "me",
+       "shí",
+       "hou",
+       "lái",
+       "jiù",
+       "shén",
+       "me",
+       "shí",
+       "hou",
+       "lái",
+       "",
+       "",
+       "shuō",
+       "huà",
+       "rén",
+       "shì",
+       "shén",
+       "me",
+       "yì",
+       "si",
+       ""
+      ],
+      "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (想)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "他这个星期很忙",
+       "pinyin": [
+        "tā",
+        "zhè",
+        "ge",
+        "xīng",
+        "qī",
+        "hěn",
+        "máng"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "什么时候来都可以",
+       "pinyin": [
+        "shén",
+        "me",
+        "shí",
+        "hou",
+        "lái",
+        "dōu",
+        "kě",
+        "yǐ"
+       ],
+       "ghiChuBienDieu": "可 đọc thành thanh 2 khi đứng trước thanh 3 (以)."
+      },
+      {
+       "ma": "C",
+       "trung": "只能星期天来",
+       "pinyin": [
+        "zhǐ",
+        "néng",
+        "xīng",
+        "qī",
+        "tiān",
+        "lái"
+       ]
+      }
+     ],
+     "dapAn": "B",
+     "viet": "Tuần này tôi đều ở nhà, bạn muốn đến lúc nào thì đến lúc đó. ★ Người nói có ý gì?"
+    },
+    {
+     "hoi": {
+      "trung": "这家饭馆的服务员很热情，菜也做得不错，就是吃饭的人太多，常常要等很长时间。★这家饭馆有什么问题？",
+      "pinyin": [
+       "zhè",
+       "jiā",
+       "fàn",
+       "guǎn",
+       "de",
+       "fú",
+       "wù",
+       "yuán",
+       "hěn",
+       "rè",
+       "qíng",
+       "",
+       "cài",
+       "yě",
+       "zuò",
+       "de",
+       "bù",
+       "cuò",
+       "",
+       "jiù",
+       "shì",
+       "chī",
+       "fàn",
+       "de",
+       "rén",
+       "tài",
+       "duō",
+       "",
+       "cháng",
+       "cháng",
+       "yào",
+       "děng",
+       "hěn",
+       "cháng",
+       "shí",
+       "jiān",
+       "",
+       "",
+       "zhè",
+       "jiā",
+       "fàn",
+       "guǎn",
+       "yǒu",
+       "shén",
+       "me",
+       "wèn",
+       "tí",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (错). 等 đọc thành thanh 2 khi đứng trước thanh 3 (很). 馆 đọc thành thanh 2 khi đứng trước thanh 3 (有)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "服务员不热情",
+       "pinyin": [
+        "fú",
+        "wù",
+        "yuán",
+        "bù",
+        "rè",
+        "qíng"
+       ],
+       "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (热)."
+      },
+      {
+       "ma": "B",
+       "trung": "菜做得不好",
+       "pinyin": [
+        "cài",
+        "zuò",
+        "de",
+        "bù",
+        "hǎo"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "要等很长时间",
+       "pinyin": [
+        "yào",
+        "děng",
+        "hěn",
+        "cháng",
+        "shí",
+        "jiān"
+       ],
+       "ghiChuBienDieu": "等 đọc thành thanh 2 khi đứng trước thanh 3 (很)."
+      }
+     ],
+     "dapAn": "C",
+     "viet": "Nhân viên quán này rất nhiệt tình, món ăn cũng nấu khá ngon, chỉ có điều khách đông quá, thường phải đợi rất lâu. ★ Quán này có vấn đề gì?"
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    {
+     "hoi": {
+      "trung": "王一雪让大家怎么点菜？",
+      "pinyin": [
+       "Wáng",
+       "Yī",
+       "xuě",
+       "ràng",
+       "dà",
+       "jiā",
+       "zěn",
+       "me",
+       "diǎn",
+       "cài",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "她让大家想吃什么就点什么。",
+      "pinyin": [
+       "tā",
+       "ràng",
+       "dà",
+       "jiā",
+       "xiǎng",
+       "chī",
+       "shén",
+       "me",
+       "jiù",
+       "diǎn",
+       "shén",
+       "me",
+       ""
+      ],
+      "viet": "Chị ấy bảo mọi người muốn ăn gì thì cứ gọi món đó."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "刘明觉得这家饭馆的服务员怎么样？",
+      "pinyin": [
+       "Liú",
+       "Míng",
+       "jué",
+       "de",
+       "zhè",
+       "jiā",
+       "fàn",
+       "guǎn",
+       "de",
+       "fú",
+       "wù",
+       "yuán",
+       "zěn",
+       "me",
+       "yàng",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "他觉得这儿的服务员都很热情。",
+      "pinyin": [
+       "tā",
+       "jué",
+       "de",
+       "zhèr",
+       "",
+       "de",
+       "fú",
+       "wù",
+       "yuán",
+       "dōu",
+       "hěn",
+       "rè",
+       "qíng",
+       ""
+      ],
+      "viet": "Anh ấy thấy nhân viên ở đây ai cũng nhiệt tình."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "服务员为什么能记住王一雪他们点的菜？",
+      "pinyin": [
+       "fú",
+       "wù",
+       "yuán",
+       "wèi",
+       "shén",
+       "me",
+       "néng",
+       "jì",
+       "zhù",
+       "Wáng",
+       "Yī",
+       "xuě",
+       "tā",
+       "men",
+       "diǎn",
+       "de",
+       "cài",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "因为他们常来这家饭馆吃饭。",
+      "pinyin": [
+       "yīn",
+       "wèi",
+       "tā",
+       "men",
+       "cháng",
+       "lái",
+       "zhè",
+       "jiā",
+       "fàn",
+       "guǎn",
+       "chī",
+       "fàn",
+       ""
+      ],
+      "viet": "Vì họ hay đến quán này ăn."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "白家月想怎么让安妮吃到鸡肉饭？",
+      "pinyin": [
+       "Bái",
+       "Jiā",
+       "yuè",
+       "xiǎng",
+       "zěn",
+       "me",
+       "ràng",
+       "Ān",
+       "nī",
+       "chī",
+       "dào",
+       "jī",
+       "ròu",
+       "fàn",
+       ""
+      ],
+      "ghiChuBienDieu": "想 đọc thành thanh 2 khi đứng trước thanh 3 (怎)."
+     },
+     "mau": {
+      "trung": "她想明天在手机上给安妮点外卖。",
+      "pinyin": [
+       "tā",
+       "xiǎng",
+       "míng",
+       "tiān",
+       "zài",
+       "shǒu",
+       "jī",
+       "shang",
+       "gěi",
+       "Ān",
+       "nī",
+       "diǎn",
+       "wài",
+       "mài",
+       ""
+      ],
+      "viet": "Cô ấy định mai gọi đồ ăn trên điện thoại giao cho Annie."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "李文在国外的时候，早饭常常吃什么？",
+      "pinyin": [
+       "Lǐ",
+       "Wén",
+       "zài",
+       "guó",
+       "wài",
+       "de",
+       "shí",
+       "hou",
+       "",
+       "zǎo",
+       "fàn",
+       "cháng",
+       "cháng",
+       "chī",
+       "shén",
+       "me",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "他常常只喝一杯咖啡，吃一块蛋糕。",
+      "pinyin": [
+       "tā",
+       "cháng",
+       "cháng",
+       "zhǐ",
+       "hē",
+       "yī",
+       "bēi",
+       "kā",
+       "fēi",
+       "",
+       "chī",
+       "yī",
+       "kuài",
+       "dàn",
+       "gāo",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (杯). 一 đọc thành yí vì đứng trước thanh 4 (块).",
+      "viet": "Anh ấy thường chỉ uống một cốc cà phê, ăn một miếng bánh ngọt."
+     }
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ cho sẵn đặt câu",
+   "cau": [
+    {
+     "hoi": {
+      "trung": "用“又……又……”说说你喜欢的一家饭馆。",
+      "pinyin": [
+       "yòng",
+       "",
+       "yòu",
+       "",
+       "",
+       "yòu",
+       "",
+       "",
+       "",
+       "shuō",
+       "shuo",
+       "nǐ",
+       "xǐ",
+       "huan",
+       "de",
+       "yī",
+       "jiā",
+       "fàn",
+       "guǎn",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (家). 你 đọc thành thanh 2 khi đứng trước thanh 3 (喜)."
+     },
+     "mau": {
+      "trung": "我家旁边那家饭馆的菜又便宜又好吃。",
+      "pinyin": [
+       "wǒ",
+       "jiā",
+       "páng",
+       "biān",
+       "nà",
+       "jiā",
+       "fàn",
+       "guǎn",
+       "de",
+       "cài",
+       "yòu",
+       "pián",
+       "yi",
+       "yòu",
+       "hǎo",
+       "chī",
+       ""
+      ],
+      "viet": "Món ăn ở quán cạnh nhà tôi vừa rẻ vừa ngon."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "用“什么……都……”说一句话。",
+      "pinyin": [
+       "yòng",
+       "",
+       "shén",
+       "me",
+       "",
+       "",
+       "dōu",
+       "",
+       "",
+       "",
+       "shuō",
+       "yī",
+       "jù",
+       "huà",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (句)."
+     },
+     "mau": {
+      "trung": "我今天太累了，什么都不想做。",
+      "pinyin": [
+       "wǒ",
+       "jīn",
+       "tiān",
+       "tài",
+       "lèi",
+       "le",
+       "",
+       "shén",
+       "me",
+       "dōu",
+       "bù",
+       "xiǎng",
+       "zuò",
+       ""
+      ],
+      "viet": "Hôm nay tôi mệt quá, chẳng muốn làm gì cả."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "用“怎么……就怎么……”说一句话。",
+      "pinyin": [
+       "yòng",
+       "",
+       "zěn",
+       "me",
+       "",
+       "",
+       "jiù",
+       "zěn",
+       "me",
+       "",
+       "",
+       "",
+       "shuō",
+       "yī",
+       "jù",
+       "huà",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (句)."
+     },
+     "mau": {
+      "trung": "怎么方便就怎么去吧，坐地铁、打车都可以。",
+      "pinyin": [
+       "zěn",
+       "me",
+       "fāng",
+       "biàn",
+       "jiù",
+       "zěn",
+       "me",
+       "qù",
+       "ba",
+       "",
+       "zuò",
+       "dì",
+       "tiě",
+       "",
+       "dǎ",
+       "chē",
+       "dōu",
+       "kě",
+       "yǐ",
+       ""
+      ],
+      "ghiChuBienDieu": "可 đọc thành thanh 2 khi đứng trước thanh 3 (以).",
+      "viet": "Cách nào tiện thì đi cách đó, đi tàu điện ngầm hay taxi đều được."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "用“马上”说一句话。",
+      "pinyin": [
+       "yòng",
+       "",
+       "mǎ",
+       "shàng",
+       "",
+       "shuō",
+       "yī",
+       "jù",
+       "huà",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (句)."
+     },
+     "mau": {
+      "trung": "你在楼下等我一下，我马上就下去。",
+      "pinyin": [
+       "nǐ",
+       "zài",
+       "lóu",
+       "xià",
+       "děng",
+       "wǒ",
+       "yī",
+       "xià",
+       "",
+       "wǒ",
+       "mǎ",
+       "shàng",
+       "jiù",
+       "xià",
+       "qù",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (下). 等 đọc thành thanh 2 khi đứng trước thanh 3 (我). 我 đọc thành thanh 2 khi đứng trước thanh 3 (马).",
+      "viet": "Bạn đợi mình dưới nhà một lát, mình xuống ngay đây."
+     }
+    }
+   ]
+  }
+ ],
+ "vanDung": {
+  "tieuDe": "Đóng vai: gọi món ở nhà hàng",
+  "viDu": [
+   {
+    "trung": "您好，这是菜单，您看看想吃点儿什么。",
+    "pinyin": [
+     "nín",
+     "hǎo",
+     "",
+     "zhè",
+     "shì",
+     "cài",
+     "dān",
+     "",
+     "nín",
+     "kàn",
+     "kan",
+     "xiǎng",
+     "chī",
+     "diǎnr",
+     "",
+     "shén",
+     "me",
+     ""
+    ],
+    "nguoi": "A",
+    "viet": "Chào anh, đây là thực đơn, anh xem muốn ăn gì ạ."
+   },
+   {
+    "trung": "你们这儿什么菜最好吃？",
+    "pinyin": [
+     "nǐ",
+     "men",
+     "zhèr",
+     "",
+     "shén",
+     "me",
+     "cài",
+     "zuì",
+     "hǎo",
+     "chī",
+     ""
+    ],
+    "nguoi": "B",
+    "viet": "Ở đây món gì ngon nhất?"
+   },
+   {
+    "trung": "我们的鸡肉饭和饺子都很不错。",
+    "pinyin": [
+     "wǒ",
+     "men",
+     "de",
+     "jī",
+     "ròu",
+     "fàn",
+     "hé",
+     "jiǎo",
+     "zi",
+     "dōu",
+     "hěn",
+     "bù",
+     "cuò",
+     ""
+    ],
+    "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (错).",
+    "nguoi": "A",
+    "viet": "Cơm gà và sủi cảo của quán đều rất ngon ạ."
+   },
+   {
+    "trung": "那来一个鸡肉饭吧。有什么饮料？",
+    "pinyin": [
+     "nà",
+     "lái",
+     "yī",
+     "ge",
+     "jī",
+     "ròu",
+     "fàn",
+     "ba",
+     "",
+     "yǒu",
+     "shén",
+     "me",
+     "yǐn",
+     "liào",
+     ""
+    ],
+    "nguoi": "B",
+    "viet": "Vậy cho tôi một phần cơm gà. Có đồ uống gì?"
+   },
+   {
+    "trung": "有绿茶、咖啡，还有奶茶。",
+    "pinyin": [
+     "yǒu",
+     "lǜ",
+     "chá",
+     "",
+     "kā",
+     "fēi",
+     "",
+     "hái",
+     "yǒu",
+     "nǎi",
+     "chá",
+     ""
+    ],
+    "ghiChuBienDieu": "有 đọc thành thanh 2 khi đứng trước thanh 3 (奶).",
+    "nguoi": "A",
+    "viet": "Có trà xanh, cà phê, còn có trà sữa ạ."
+   },
+   {
+    "trung": "要一杯绿茶。请再给我一双筷子。",
+    "pinyin": [
+     "yào",
+     "yī",
+     "bēi",
+     "lǜ",
+     "chá",
+     "",
+     "qǐng",
+     "zài",
+     "gěi",
+     "wǒ",
+     "yī",
+     "shuāng",
+     "kuài",
+     "zi",
+     ""
+    ],
+    "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (杯). 一 đọc thành yì vì đứng trước thanh 1 (双). 给 đọc thành thanh 2 khi đứng trước thanh 3 (我).",
+    "nguoi": "B",
+    "viet": "Cho một cốc trà xanh. Lấy thêm cho tôi một đôi đũa nhé."
+   },
+   {
+    "trung": "好的，马上就来。",
+    "pinyin": [
+     "hǎo",
+     "de",
+     "",
+     "mǎ",
+     "shàng",
+     "jiù",
+     "lái",
+     ""
+    ],
+    "nguoi": "A",
+    "viet": "Vâng, có ngay ạ."
+   }
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": {
+   "trung": "中国人吃饭用的餐具",
+   "viet": "Bát đũa trong bữa ăn của người Trung Quốc"
+  },
+  "noiDung": "Người Trung Quốc ăn cơm chủ yếu bằng đũa (筷子), ăn canh bằng thìa (勺子), cơm và canh đựng trong bát (碗). Trong bữa ăn gia đình hay khi đi nhà hàng cùng nhau, các món thường đặt chung ở giữa bàn để mọi người cùng gắp. Khi ăn, người ta kiêng cắm đũa thẳng đứng vào bát cơm vì trông giống nén hương cắm cúng người đã mất; cũng không nên gõ đũa vào bát.",
+  "cau": [
+   {
+    "trung": "筷子",
+    "pinyin": [
+     "kuài",
+     "zi"
+    ]
+   },
+   {
+    "trung": "勺子",
+    "pinyin": [
+     "sháo",
+     "zi"
+    ]
+   },
+   {
+    "trung": "碗",
+    "pinyin": [
+     "wǎn"
+    ]
+   }
+  ]
+ },
+ "chuHanSach": {
+  "hinhGan": [
+   {
+    "chu": [
+     {
+      "trung": "喝",
+      "pinyin": [
+       "hē"
+      ],
+      "viet": "uống"
+     },
+     {
+      "trung": "渴",
+      "pinyin": [
+       "kě"
+      ],
+      "viet": "khát"
+     }
+    ],
+    "phanBiet": "Hai chữ có chung phần bên phải 曷, chỉ khác bộ bên trái. 喝 có bộ khẩu 口 (miệng): uống thì dùng miệng. 渴 có bộ ba chấm thủy 氵(nước): thiếu nước thì khát.",
+    "viDu": [
+     {
+      "trung": "喝饮料",
+      "pinyin": [
+       "hē",
+       "yǐn",
+       "liào"
+      ],
+      "viet": "uống đồ uống"
+     },
+     {
+      "trung": "口渴",
+      "pinyin": [
+       "kǒu",
+       "kě"
+      ],
+      "ghiChuBienDieu": "口 đọc thành thanh 2 khi đứng trước thanh 3 (渴).",
+      "viet": "khát nước"
+     },
+     {
+      "trung": "天太热了，我又渴又累。",
+      "pinyin": [
+       "tiān",
+       "tài",
+       "rè",
+       "le",
+       "",
+       "wǒ",
+       "yòu",
+       "kě",
+       "yòu",
+       "lèi",
+       ""
+      ],
+      "viet": "Trời nóng quá, tôi vừa khát vừa mệt."
+     },
+     {
+      "trung": "渴了就多喝点儿水。",
+      "pinyin": [
+       "kě",
+       "le",
+       "jiù",
+       "duō",
+       "hē",
+       "diǎnr",
+       "",
+       "shuǐ",
+       ""
+      ],
+      "viet": "Khát thì uống nhiều nước vào."
+     }
+    ]
+   }
+  ],
+  "daAm": [
+   {
+    "chu": "便",
+    "am": [
+     {
+      "pinyin": "pián",
+      "viet": "rẻ (trong 便宜)",
+      "viDu": {
+       "trung": "这里的水果很便宜。",
+       "pinyin": [
+        "zhè",
+        "lǐ",
+        "de",
+        "shuǐ",
+        "guǒ",
+        "hěn",
+        "pián",
+        "yi",
+        ""
+       ],
+       "ghiChuBienDieu": "水果很: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+       "viet": "Hoa quả ở đây rất rẻ."
+      }
+     },
+     {
+      "pinyin": "biàn",
+      "viet": "tiện (trong 方便)",
+      "viDu": {
+       "trung": "在手机上点菜很方便。",
+       "pinyin": [
+        "zài",
+        "shǒu",
+        "jī",
+        "shang",
+        "diǎn",
+        "cài",
+        "hěn",
+        "fāng",
+        "biàn",
+        ""
+       ],
+       "viet": "Gọi món trên điện thoại rất tiện."
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "cumTu": [
+  {
+   "trung": "包饺子",
+   "pinyin": [
+    "bāo",
+    "jiǎo",
+    "zi"
+   ],
+   "viet": "gói sủi cảo"
+  },
+  {
+   "trung": "喝饮料",
+   "pinyin": [
+    "hē",
+    "yǐn",
+    "liào"
+   ],
+   "viet": "uống đồ uống"
+  },
+  {
+   "trung": "又渴又饿",
+   "pinyin": [
+    "yòu",
+    "kě",
+    "yòu",
+    "è"
+   ],
+   "viet": "vừa khát vừa đói"
+  },
+  {
+   "trung": "点外卖",
+   "pinyin": [
+    "diǎn",
+    "wài",
+    "mài"
+   ],
+   "viet": "gọi đồ ăn giao tận nơi"
+  },
+  {
+   "trung": "看菜单",
+   "pinyin": [
+    "kàn",
+    "cài",
+    "dān"
+   ],
+   "viet": "xem thực đơn"
+  },
+  {
+   "trung": "点菜",
+   "pinyin": [
+    "diǎn",
+    "cài"
+   ],
+   "viet": "gọi món"
+  },
+  {
+   "trung": "一碗方便面",
+   "pinyin": [
+    "yī",
+    "wǎn",
+    "fāng",
+    "biàn",
+    "miàn"
+   ],
+   "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (碗).",
+   "viet": "một bát mì ăn liền"
+  },
+  {
+   "trung": "一块蛋糕",
+   "pinyin": [
+    "yī",
+    "kuài",
+    "dàn",
+    "gāo"
+   ],
+   "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (块).",
+   "viet": "một miếng bánh ngọt"
+  },
+  {
+   "trung": "一个碗",
+   "pinyin": [
+    "yī",
+    "ge",
+    "wǎn"
+   ],
+   "viet": "một cái bát"
+  },
+  {
+   "trung": "一双筷子",
+   "pinyin": [
+    "yī",
+    "shuāng",
+    "kuài",
+    "zi"
+   ],
+   "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (双).",
+   "viet": "một đôi đũa"
+  },
+  {
+   "trung": "两个勺子",
+   "pinyin": [
+    "liǎng",
+    "ge",
+    "sháo",
+    "zi"
+   ],
+   "viet": "hai cái thìa"
+  },
+  {
+   "trung": "一瓶酒",
+   "pinyin": [
+    "yī",
+    "píng",
+    "jiǔ"
+   ],
+   "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (瓶).",
+   "viet": "một chai rượu"
+  }
+ ],
+ "tuBoSung2025": [
+  {
+   "trung": "安全",
+   "pinyin": [
+    "ān",
+    "quán"
+   ],
+   "idTuVung": "tu-0504",
+   "capHsk": 3,
+   "viet": "an toàn"
+  },
+  {
+   "trung": "冰激凌",
+   "pinyin": [
+    "bīng",
+    "jī",
+    "líng"
+   ],
+   "idTuVung": "tu-0531",
+   "capHsk": 3,
+   "viet": "kem"
+  }
+ ],
+ "canKiemTra": [
+  "Bản dịch tiếng Việt, giải thích ngữ pháp, đáp án mẫu là bản nháp của Claude, chưa có người duyệt.",
+  "Pinyin chép tay từ sách (đã đối chiếu tự động với từ điển); ghi chú biến điệu do máy sinh theo quy tắc.",
+  "Nghĩa Việt của từ mới là nghĩa theo ngữ cảnh bài (sách in nghĩa tiếng Anh); sách theo đại cương HSK mới."
+ ],
+ "chuHanBai": [
+  {
+   "chu": "单",
+   "tu": {
+    "trung": "菜单",
+    "pinyin": [
+     "cài",
+     "dān"
+    ],
+    "viet": "thực đơn"
+   }
+  },
+  {
+   "chu": "又",
+   "tu": {
+    "trung": "又",
+    "pinyin": [
+     "yòu"
+    ],
+    "viet": "vừa … (vừa …); lại"
+   }
+  },
+  {
+   "chu": "饿",
+   "tu": {
+    "trung": "饿",
+    "pinyin": [
+     "è"
+    ],
+    "viet": "đói"
+   }
+  },
+  {
+   "chu": "渴",
+   "tu": {
+    "trung": "渴",
+    "pinyin": [
+     "kě"
+    ],
+    "viet": "khát"
+   }
+  },
+  {
+   "chu": "饮",
+   "tu": {
+    "trung": "饮料",
+    "pinyin": [
+     "yǐn",
+     "liào"
+    ],
+    "viet": "đồ uống"
+   }
+  },
+  {
+   "chu": "料",
+   "tu": {
+    "trung": "饮料",
+    "pinyin": [
+     "yǐn",
+     "liào"
+    ],
+    "viet": "đồ uống"
+   }
+  },
+  {
+   "chu": "久",
+   "tu": {
+    "trung": "好久",
+    "pinyin": [
+     "hǎo",
+     "jiǔ"
+    ],
+    "viet": "lâu lắm, đã lâu"
+   }
+  },
+  {
+   "chu": "员",
+   "tu": {
+    "trung": "员",
+    "pinyin": [
+     "yuán"
+    ],
+    "viet": "người (làm việc gì), như 服务员 nhân viên phục vụ"
+   }
+  },
+  {
+   "chu": "双",
+   "tu": {
+    "trung": "双",
+    "pinyin": [
+     "shuāng"
+    ],
+    "viet": "đôi"
+   }
+  },
+  {
+   "chu": "筷",
+   "tu": {
+    "trung": "筷子",
+    "pinyin": [
+     "kuài",
+     "zi"
+    ],
+    "viet": "đũa"
+   }
+  },
+  {
+   "chu": "勺",
+   "tu": {
+    "trung": "勺子",
+    "pinyin": [
+     "sháo",
+     "zi"
+    ],
+    "viet": "thìa"
+   }
+  },
+  {
+   "chu": "碗",
+   "tu": {
+    "trung": "碗",
+    "pinyin": [
+     "wǎn"
+    ],
+    "viet": "bát"
+   }
+  },
+  {
+   "chu": "马",
+   "tu": {
+    "trung": "马上",
+    "pinyin": [
+     "mǎ",
+     "shàng"
+    ],
+    "viet": "ngay, lập tức"
+   }
+  },
+  {
+   "chu": "尝",
+   "tu": {
+    "trung": "尝",
+    "pinyin": [
+     "cháng"
+    ],
+    "viet": "nếm, ăn thử"
+   }
+  },
+  {
+   "chu": "用",
+   "tu": {
+    "trung": "用",
+    "pinyin": [
+     "yòng"
+    ],
+    "viet": "dùng (lời mời lịch sự: ăn, uống)"
+   }
+  },
+  {
+   "chu": "张",
+   "tu": {
+    "trung": "张",
+    "pinyin": [
+     "zhāng"
+    ],
+    "viet": "tờ, tấm (giấy, ảnh, bàn…)"
+   }
+  },
+  {
+   "chu": "选",
+   "tu": {
+    "trung": "选",
+    "pinyin": [
+     "xuǎn"
+    ],
+    "viet": "chọn"
+   }
+  },
+  {
+   "chu": "方",
+   "tu": {
+    "trung": "方便",
+    "pinyin": [
+     "fāng",
+     "biàn"
+    ],
+    "viet": "tiện, thuận tiện"
+   }
+  },
+  {
+   "chu": "糕",
+   "tu": {
+    "trung": "蛋糕",
+    "pinyin": [
+     "dàn",
+     "gāo"
+    ],
+    "viet": "bánh ngọt, bánh kem"
+   }
+  },
+  {
+   "chu": "简",
+   "tu": {
+    "trung": "简单",
+    "pinyin": [
+     "jiǎn",
+     "dān"
+    ],
+    "viet": "đơn giản"
+   }
+  },
+  {
+   "chu": "安",
+   "tu": {
+    "trung": "安全",
+    "pinyin": [
+     "ān",
+     "quán"
+    ],
+    "viet": "an toàn"
+   }
+  },
+  {
+   "chu": "全",
+   "tu": {
+    "trung": "安全",
+    "pinyin": [
+     "ān",
+     "quán"
+    ],
+    "viet": "an toàn"
+   }
+  },
+  {
+   "chu": "冰",
+   "tu": {
+    "trung": "冰激凌",
+    "pinyin": [
+     "bīng",
+     "jī",
+     "líng"
+    ],
+    "viet": "kem"
+   }
+  },
+  {
+   "chu": "激",
+   "tu": {
+    "trung": "冰激凌",
+    "pinyin": [
+     "bīng",
+     "jī",
+     "líng"
+    ],
+    "viet": "kem"
+   }
+  },
+  {
+   "chu": "凌",
+   "tu": {
+    "trung": "冰激凌",
+    "pinyin": [
+     "bīng",
+     "jī",
+     "líng"
+    ],
+    "viet": "kem"
+   }
+  }
+ ]
+}

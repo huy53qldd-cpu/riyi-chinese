@@ -1,0 +1,6078 @@
+{
+ "_ghiChu": "Sinh tự động từ nguon/hsk2-sach-bai-tap/bai-XX.json, đừng sửa tay.",
+ "1": {
+  "anhCat": {
+   "bt-01-d1-A": [
+    8,
+    0.235,
+    0.257,
+    0.449,
+    0.345
+   ],
+   "bt-01-d1-B": [
+    8,
+    0.642,
+    0.257,
+    0.856,
+    0.345
+   ],
+   "bt-01-d1-C": [
+    8,
+    0.235,
+    0.379,
+    0.449,
+    0.466
+   ],
+   "bt-01-d1-D": [
+    8,
+    0.7,
+    0.372,
+    0.802,
+    0.469
+   ]
+  },
+  "nhom": [
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Mở rộng từ: 好吃 → 好喝, 茶 + 杯子 → 茶杯, 雨 + 衣服 → 雨衣. Điền từ mới vào câu",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "好喝",
+        "hǎo hē"
+       ],
+       [
+        "茶杯",
+        "chá bēi"
+       ],
+       [
+        "雨衣",
+        "yǔ yī"
+       ]
+      ],
+      "cau": [
+       [
+        "他喜欢喝茶，我就给他买了个___。",
+        "tā xǐ huan hē chá wǒ jiù gěi tā mǎi le ge _",
+        "茶杯",
+        "Anh ấy thích uống trà, nên tôi mua cho anh ấy một cái chén trà."
+       ],
+       [
+        "下雨了，她穿了一件___。",
+        "xià yǔ le tā chuān le yī jiàn _",
+        "雨衣",
+        "Trời mưa, cô ấy mặc một chiếc áo mưa."
+       ],
+       [
+        "牛奶很___，你是在哪儿买的？",
+        "niú nǎi hěn _ nǐ shì zài nǎr _ mǎi de",
+        "好喝",
+        "Sữa ngon quá, bạn mua ở đâu vậy?"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+    "hinh": [
+     "bt-01-d1-A",
+     "bt-01-d1-B",
+     "bt-01-d1-C",
+     "bt-01-d1-D"
+    ],
+    "cau": [
+     [
+      "我们是来旅游的。",
+      "wǒ men shì lái lǚ yóu de",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "B",
+      "Chúng tôi đến để du lịch. (tranh gia đình kéo vali ở sân bay)"
+     ],
+     [
+      "我给你介绍几个新朋友。",
+      "wǒ gěi nǐ jiè shào jǐ ge xīn péng you",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "C",
+      "Để tôi giới thiệu với bạn mấy người bạn mới."
+     ],
+     [
+      "天中，请你说一下这个字的意思。",
+      "Tiān zhōng qǐng nǐ shuō yī xià zhè ge zì de yì si",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "A",
+      "Thiên Trung, cậu nói xem chữ này nghĩa là gì. (tranh viết chữ 福)"
+     ]
+    ]
+   },
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "次",
+        "cì"
+       ],
+       [
+        "懂",
+        "dǒng"
+       ],
+       [
+        "给",
+        "gěi"
+       ],
+       [
+        "不好意思",
+        "bù hǎo yì si"
+       ],
+       [
+        "完",
+        "wán"
+       ]
+      ],
+      "cau": [
+       [
+        "我是昨天___妈妈打的电话。",
+        "wǒ shì zuó tiān _ mā ma dǎ de diàn huà",
+        "给",
+        "Tôi gọi điện cho mẹ hôm qua."
+       ],
+       [
+        "这已经是我第三___来西安旅游了。",
+        "zhè yǐ jīng shì wǒ dì sān _ lái Xī ān lǚ yóu le",
+        "次",
+        "Đây đã là lần thứ ba tôi đến Tây An du lịch."
+       ],
+       [
+        "女：这几个字的意思我都不___。男：我们去找老师问一下吧。",
+        "nǚ zhè jǐ ge zì de yì si wǒ dōu bù _ nán wǒ men qù zhǎo lǎo shī wèn yī xià ba",
+        "懂",
+        "Nữ: Nghĩa của mấy chữ này mình đều không hiểu. Nam: Mình đi hỏi thầy đi."
+       ],
+       [
+        "男：___，我家里有点儿事，今天不能去了。女：好的，那你就明天再来吧。",
+        "nán _ wǒ jiā li yǒu diǎnr _ shì jīn tiān bù néng qù le nǚ hǎo de nà nǐ jiù míng tiān zài lái ba",
+        "不好意思",
+        "Nam: Ngại quá, nhà mình có chút việc, hôm nay không đi được. Nữ: Được, vậy mai cậu lại đến nhé."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+    "chung": [
+     [
+      "不是，我是来上学的。",
+      "bù shì wǒ shì lái shàng xué de"
+     ],
+     [
+      "不客气，有事就给我打电话。",
+      "bù kè qi yǒu shì jiù gěi wǒ dǎ diàn huà"
+     ],
+     [
+      "王老师，她说这儿的饺子非常好吃。",
+      "Wáng lǎo shī tā shuō zhèr _ de jiǎo zi fēi cháng hǎo chī"
+     ],
+     [
+      "我爸爸，他是中国人。",
+      "wǒ bà ba tā shì Zhōng guó rén"
+     ],
+     [
+      "他出去了，一会儿就回来。",
+      "tā chū qù le yī huìr _ jiù huí lái"
+     ]
+    ],
+    "cau": [
+     [
+      "你是来旅游的吧？",
+      "nǐ shì lái lǚ yóu de ba",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "A",
+      "Bạn đến du lịch phải không? — Không, tôi đến để đi học."
+     ],
+     [
+      "是谁给你介绍的这家饭店？",
+      "shì shéi gěi nǐ jiè shào de zhè jiā fàn diàn",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "C",
+      "Ai giới thiệu cho bạn quán này? — Cô Vương, cô nói sủi cảo ở đây rất ngon."
+     ],
+     [
+      "谢谢你这几天都来帮忙。",
+      "xiè xie nǐ zhè jǐ tiān dōu lái bāng máng",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "B",
+      "Cảm ơn bạn mấy hôm nay đều đến giúp. — Không có gì, có việc cứ gọi tôi."
+     ],
+     [
+      "是谁让你学中文的？",
+      "shì shéi ràng nǐ xué Zhōng wén de",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "D",
+      "Ai bảo bạn học tiếng Trung? — Bố tôi, bố là người Trung Quốc."
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+    "cau": [
+     [
+      "到了西安，朋友来接我们，还给我们介绍了一家饭店。我们开车去了那里，菜都很好吃。朋友介绍了什么？",
+      "dào le Xī ān péng you lái jiē wǒ men hái gěi wǒ men jiè shào le yī jiā fàn diàn wǒ men kāi chē qù le nà lǐ cài dōu hěn hǎo chī péng you jiè shào le shén me",
+      [
+       [
+        "车",
+        "chē"
+       ],
+       [
+        "饭店",
+        "fàn diàn"
+       ],
+       [
+        "西安",
+        "Xī ān"
+       ]
+      ],
+      "B",
+      "Đến Tây An, bạn ra đón, còn giới thiệu một quán ăn; chúng tôi lái xe đến đó, món nào cũng ngon. Bạn giới thiệu gì? — Một quán ăn."
+     ],
+     [
+      "我在北京旅游的时候，一雪姐请我吃了烤鸭，还给我介绍了很多东西。现在，我们已经是好朋友了。他在北京旅游时，一雪：",
+      "wǒ zài Běi jīng lǚ yóu de shí hou Yī xuě jiě qǐng wǒ chī le kǎo yā hái gěi wǒ jiè shào le hěn duō dōng xi xiàn zài wǒ men yǐ jīng shì hǎo péng you le tā zài Běi jīng lǚ yóu shí Yī xuě",
+      [
+       [
+        "请他吃饭",
+        "qǐng tā chī fàn"
+       ],
+       [
+        "开车接他",
+        "kāi chē jiē tā"
+       ],
+       [
+        "不在北京",
+        "bù zài Běi jīng"
+       ]
+      ],
+      "A",
+      "Lúc đi du lịch Bắc Kinh, chị Nhất Tuyết mời tôi ăn vịt quay, còn giới thiệu nhiều thứ; giờ chúng tôi đã là bạn thân. — Nhất Tuyết mời anh ấy ăn cơm."
+     ],
+     [
+      "我家在北京，我爸爸现在在上海工作，他让我和妈妈这个星期六坐火车去上海看他。爸爸说，他会接我们。爸爸现在在哪儿工作？",
+      "wǒ jiā zài Běi jīng wǒ bà ba xiàn zài zài Shàng hǎi gōng zuò tā ràng wǒ hé mā ma zhè ge xīng qī liù zuò huǒ chē qù Shàng hǎi kàn tā bà ba shuō tā huì jiē wǒ men bà ba xiàn zài zài nǎr _ gōng zuò",
+      [
+       [
+        "北京",
+        "Běi jīng"
+       ],
+       [
+        "上海",
+        "Shàng hǎi"
+       ],
+       [
+        "西安",
+        "Xī ān"
+       ]
+      ],
+      "B",
+      "Nhà tôi ở Bắc Kinh, bố tôi đang làm việc ở Thượng Hải, bố bảo tôi và mẹ thứ Bảy này đi tàu đến Thượng Hải thăm bố. — Bố đang làm ở Thượng Hải."
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+    "luaChonThuong": true,
+    "cau": [
+     [
+      "不懂：懂 = ？ + 董",
+      "bù dǒng dǒng dǒng",
+      [
+       "冫",
+       "纟",
+       "忄",
+       "十"
+      ],
+      "C",
+      "懂 = 忄 + 董"
+     ],
+     [
+      "给他：给 = ？ + 合",
+      "gěi tā gěi hé",
+      [
+       "冫",
+       "纟",
+       "忄",
+       "十"
+      ],
+      "B",
+      "给 = 纟 + 合"
+     ],
+     [
+      "两次：次 = ？ + 欠",
+      "liǎng cì cì qiàn",
+      [
+       "冫",
+       "纟",
+       "忄",
+       "十"
+      ],
+      "A",
+      "次 = 冫 + 欠"
+     ]
+    ]
+   },
+   {
+    "loai": "tra-loi-tu-do",
+    "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+    "cau": [
+     [
+      "他（___）时候不吃晚饭。",
+      "tā _ shí hou bù chī wǎn fàn",
+      "他有时候不吃晚饭。",
+      "tā yǒu shí hou bù chī wǎn fàn",
+      "Có lúc anh ấy không ăn tối.",
+      {
+       "goiY": "Chữ cần viết đọc là yǒu"
+      }
+     ],
+     [
+      "我现在（___）经到北京了。",
+      "wǒ xiàn zài _ jīng dào Běi jīng le",
+      "我现在已经到北京了。",
+      "wǒ xiàn zài yǐ jīng dào Běi jīng le",
+      "Giờ tôi đã đến Bắc Kinh rồi.",
+      {
+       "goiY": "Chữ cần viết đọc là yǐ"
+      }
+     ],
+     [
+      "这个不太贵，（___）我们买这个吧。",
+      "zhè ge bù tài guì _ wǒ men mǎi zhè ge ba",
+      "这个不太贵，那我们买这个吧。",
+      "zhè ge bù tài guì nà wǒ men mǎi zhè ge ba",
+      "Cái này không đắt lắm, vậy chúng ta mua cái này đi.",
+      {
+       "goiY": "Chữ cần viết đọc là nà"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "2": {
+  "anhCat": {
+   "bt-02-d1-A": [
+    18,
+    0.225,
+    0.26,
+    0.437,
+    0.346
+   ],
+   "bt-02-d1-B": [
+    18,
+    0.63,
+    0.259,
+    0.843,
+    0.346
+   ],
+   "bt-02-d1-C": [
+    18,
+    0.224,
+    0.379,
+    0.437,
+    0.466
+   ],
+   "bt-02-d1-D": [
+    18,
+    0.708,
+    0.375,
+    0.787,
+    0.47
+   ]
+  },
+  "nhom": [
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Mở rộng từ: 公交车 + 车站 → 公交站, 火车 + 车站 → 火车站, 下 + 次 → 下次. Điền từ mới vào câu",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "公交站",
+        "gōng jiāo zhàn"
+       ],
+       [
+        "火车站",
+        "huǒ chē zhàn"
+       ],
+       [
+        "下次",
+        "xià cì"
+       ]
+      ],
+      "cau": [
+       [
+        "我们还是___再去饭店吃饭吧。",
+        "wǒ men hái shi _ zài qù fàn diàn chī fàn ba",
+        "下次",
+        "Thôi để lần sau chúng ta lại đi nhà hàng ăn nhé."
+       ],
+       [
+        "前边有个___，我们去看一下有没有到学校的车。",
+        "qián bian yǒu ge _ wǒ men qù kàn yī xià yǒu méi yǒu dào xué xiào de chē",
+        "公交站",
+        "Phía trước có một trạm xe buýt, chúng ta ra xem có xe đến trường không."
+       ],
+       [
+        "我们的火车是十点的，现在九点多了，打车去___吧。",
+        "wǒ men de huǒ chē shì shí diǎn de xiàn zài jiǔ diǎn duō le dǎ chē qù _ ba",
+        "火车站",
+        "Tàu của chúng ta lúc mười giờ, giờ đã hơn chín giờ rồi, đi taxi ra ga tàu đi."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+    "hinh": [
+     "bt-02-d1-A",
+     "bt-02-d1-B",
+     "bt-02-d1-C",
+     "bt-02-d1-D"
+    ],
+    "cau": [
+     [
+      "我和朋友去看电影了，是她买的票。",
+      "wǒ hé péng you qù kàn diàn yǐng le shì tā mǎi de piào",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "A",
+      "Tôi và bạn đi xem phim, vé là cô ấy mua. (tranh cô gái cầm bắp rang và ly nước ở rạp phim)"
+     ],
+     [
+      "这是我们的教室，但学生们都去外边玩了。",
+      "zhè shì wǒ men de jiào shì dàn xué sheng men dōu qù wài bian wán le",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "B",
+      "Đây là phòng học của chúng tôi, nhưng học sinh đều ra ngoài chơi rồi. (tranh phòng học không có người)"
+     ],
+     [
+      "这家饭店的菜都不贵，一个菜十多块钱，还很好吃。",
+      "zhè jiā fàn diàn de cài dōu bù guì yī ge cài shí duō kuài qián hái hěn hǎo chī",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "C",
+      "Món ở nhà hàng này đều không đắt, một món hơn mười đồng, lại còn ngon. (tranh mẹ con ăn ở nhà hàng)"
+     ]
+    ]
+   },
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "万",
+        "wàn"
+       ],
+       [
+        "远",
+        "yuǎn"
+       ],
+       [
+        "教室",
+        "jiào shì"
+       ],
+       [
+        "车站",
+        "chē zhàn"
+       ],
+       [
+        "完",
+        "wán"
+       ]
+      ],
+      "cau": [
+       [
+        "下课了，但外边下雨了，我还是在___里看书吧。",
+        "xià kè le dàn wài bian xià yǔ le wǒ hái shi zài _ lǐ kàn shū ba",
+        "教室",
+        "Tan học rồi, nhưng bên ngoài mưa, thôi mình ở trong lớp đọc sách vậy."
+       ],
+       [
+        "那个___没有到北京大学的公交车。",
+        "nà ge _ méi yǒu dào Běi jīng Dà xué de gōng jiāo chē",
+        "车站",
+        "Bến xe đó không có xe buýt đến Đại học Bắc Kinh."
+       ],
+       [
+        "女：我让一雪来接我们吧。男：一雪家有点儿___，别让她来接我们了。",
+        "nǚ wǒ ràng Yī xuě lái jiē wǒ men ba nán Yī xuě jiā yǒu diǎnr _ _ bié ràng tā lái jiē wǒ men le",
+        "远",
+        "Nữ: Để mình bảo Nhất Tuyết đến đón chúng ta nhé. Nam: Nhà Nhất Tuyết hơi xa, đừng bảo chị ấy đến đón nữa."
+       ],
+       [
+        "男：你们学校有多少学生？女：有一___多名中国学生，还有两千多名外国学生。",
+        "nán nǐ men xué xiào yǒu duō shao xué sheng nǚ yǒu yī _ duō míng Zhōng guó xué sheng hái yǒu liǎng qiān duō míng wài guó xué sheng",
+        "万",
+        "Nam: Trường các bạn có bao nhiêu sinh viên? Nữ: Có hơn một vạn (mười nghìn) sinh viên Trung Quốc, còn có hơn hai nghìn sinh viên nước ngoài."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+    "chung": [
+     [
+      "我去找几个人过来帮忙。",
+      "wǒ qù zhǎo jǐ ge rén guò lái bāng máng"
+     ],
+     [
+      "他五岁多了。",
+      "tā wǔ suì duō le"
+     ],
+     [
+      "天气不好，我们还是在家看电视吧。",
+      "tiān qì bù hǎo wǒ men hái shi zài jiā kàn diàn shì ba"
+     ],
+     [
+      "我没事，你别过来了。",
+      "wǒ méi shì nǐ bié guò lái le"
+     ],
+     [
+      "他出去了，一会儿就回来。",
+      "tā chū qù le yī huìr _ jiù huí lái"
+     ]
+    ],
+    "cau": [
+     [
+      "小王说你生病了，我下班后就去看你。",
+      "Xiǎo Wáng shuō nǐ shēng bìng le wǒ xià bān hòu jiù qù kàn nǐ",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "D",
+      "Tiểu Vương nói bạn bị ốm, tan làm mình sẽ đến thăm bạn. — Mình không sao, bạn đừng qua nữa."
+     ],
+     [
+      "王老师，你儿子几岁了？",
+      "Wáng lǎo shī nǐ ér zi jǐ suì le",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "B",
+      "Thầy Vương, con trai thầy mấy tuổi rồi? — Cháu hơn năm tuổi rồi."
+     ],
+     [
+      "今天星期天，我们去看电影吧。",
+      "jīn tiān xīng qī tiān wǒ men qù kàn diàn yǐng ba",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "C",
+      "Hôm nay Chủ nhật, chúng ta đi xem phim đi. — Thời tiết không tốt, thôi chúng ta ở nhà xem tivi."
+     ],
+     [
+      "今天工作太多了。",
+      "jīn tiān gōng zuò tài duō le",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "A",
+      "Hôm nay việc nhiều quá. — Để tôi đi tìm mấy người qua giúp."
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+    "cau": [
+     [
+      "我今年要去外国上大学，我妈有个朋友在那儿工作，她让我有事就给她的朋友打电话。他要到外国做什么？",
+      "wǒ jīn nián yào qù wài guó shàng dà xué wǒ mā yǒu ge péng you zài nàr _ gōng zuò tā ràng wǒ yǒu shì jiù gěi tā de péng you dǎ diàn huà tā yào dào wài guó zuò shén me",
+      [
+       [
+        "找朋友",
+        "zhǎo péng you"
+       ],
+       [
+        "上大学",
+        "shàng dà xué"
+       ],
+       [
+        "打电话",
+        "dǎ diàn huà"
+       ]
+      ],
+      "B",
+      "Năm nay tôi sẽ ra nước ngoài học đại học, mẹ tôi có một người bạn làm việc ở đó, mẹ bảo có việc gì thì gọi cho bạn của mẹ. — Anh ấy ra nước ngoài để học đại học."
+     ],
+     [
+      "我在网上认识了一个外国朋友。他九月要来北京学中文，他说到时候来西安找我玩。外国朋友来北京做什么？",
+      "wǒ zài wǎng shang rèn shi le yī ge wài guó péng you tā jiǔ yuè yào lái Běi jīng xué Zhōng wén tā shuō dào shí hou lái Xī ān zhǎo wǒ wán wài guó péng you lái Běi jīng zuò shén me",
+      [
+       [
+        "旅游",
+        "lǚ yóu"
+       ],
+       [
+        "找朋友",
+        "zhǎo péng you"
+       ],
+       [
+        "学中文",
+        "xué Zhōng wén"
+       ]
+      ],
+      "C",
+      "Tôi quen một người bạn nước ngoài trên mạng. Tháng Chín bạn ấy sẽ đến Bắc Kinh học tiếng Trung, bạn ấy nói lúc đó sẽ đến Tây An chơi với tôi. — Bạn ấy đến Bắc Kinh để học tiếng Trung."
+     ],
+     [
+      "下雪天不好打车，但坐公交车太冷。爸爸说：“你还是去学开车吧，开车上下班就不会冷了。”爸爸让他：",
+      "xià xuě tiān bù hǎo dǎ chē dàn zuò gōng jiāo chē tài lěng bà ba shuō nǐ hái shi qù xué kāi chē ba kāi chē shàng xià bān jiù bù huì lěng le bà ba ràng tā",
+      [
+       [
+        "开车上班",
+        "kāi chē shàng bān"
+       ],
+       [
+        "打车上学",
+        "dǎ chē shàng xué"
+       ],
+       [
+        "坐公交车上班",
+        "zuò gōng jiāo chē shàng bān"
+       ]
+      ],
+      "A",
+      "Trời tuyết khó bắt taxi, mà đi xe buýt thì lạnh quá. Bố nói: “Con đi học lái xe đi, lái xe đi làm sẽ không lạnh nữa.” — Bố bảo anh ấy lái xe đi làm."
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+    "luaChonThuong": true,
+    "cau": [
+     [
+      "很远：远 = ？ + 元",
+      "hěn yuǎn yuǎn yuán",
+      [
+       "攵",
+       "辶",
+       "刂",
+       "十"
+      ],
+      "B",
+      "远 = 辶 + 元"
+     ],
+     [
+      "教室：教 = 孝 + ？",
+      "jiào shì jiào xiào",
+      [
+       "攵",
+       "辶",
+       "刂",
+       "十"
+      ],
+      "A",
+      "教 = 孝 + 攵"
+     ],
+     [
+      "别去：别 = 另 + ？",
+      "bié qù bié lìng",
+      [
+       "攵",
+       "辶",
+       "刂",
+       "十"
+      ],
+      "C",
+      "别 = 另 + 刂"
+     ]
+    ]
+   },
+   {
+    "loai": "tra-loi-tu-do",
+    "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+    "cau": [
+     [
+      "我是在（___）上买的电影票。",
+      "wǒ shì zài _ shang mǎi de diàn yǐng piào",
+      "我是在网上买的电影票。",
+      "wǒ shì zài wǎng shang mǎi de diàn yǐng piào",
+      "Tôi mua vé xem phim trên mạng.",
+      {
+       "goiY": "Chữ cần viết đọc là wǎng"
+      }
+     ],
+     [
+      "王老师在那（___）教室上课。",
+      "Wáng lǎo shī zài nà _ jiào shì shàng kè",
+      "王老师在那间教室上课。",
+      "Wáng lǎo shī zài nà jiān jiào shì shàng kè",
+      "Thầy Vương dạy ở phòng học kia.",
+      {
+       "goiY": "Chữ cần viết đọc là jiān"
+      }
+     ],
+     [
+      "我们下次再过（___）看电影吧。",
+      "wǒ men xià cì zài guò _ kàn diàn yǐng ba",
+      "我们下次再过来看电影吧。",
+      "wǒ men xià cì zài guò lái kàn diàn yǐng ba",
+      "Lần sau chúng ta lại qua đây xem phim nhé.",
+      {
+       "goiY": "Chữ cần viết đọc là lái"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "3": {
+  "anhCat": {
+   "bt-03-d1-A": [
+    28,
+    0.233,
+    0.254,
+    0.447,
+    0.341
+   ],
+   "bt-03-d1-B": [
+    28,
+    0.642,
+    0.252,
+    0.856,
+    0.34
+   ],
+   "bt-03-d1-C": [
+    28,
+    0.232,
+    0.374,
+    0.447,
+    0.462
+   ],
+   "bt-03-d1-D": [
+    28,
+    0.72,
+    0.37,
+    0.801,
+    0.464
+   ]
+  },
+  "nhom": [
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Mở rộng từ: 书 + 桌子 → 书桌, 洗 + 公交车 → 洗车, 回来 + 中国 → 回国. Điền từ mới vào câu",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "书桌",
+        "shū zhuō"
+       ],
+       [
+        "洗车",
+        "xǐ chē"
+       ],
+       [
+        "回国",
+        "huí guó"
+       ]
+      ],
+      "cau": [
+       [
+        "明天有雨，你别去___了。",
+        "míng tiān yǒu yǔ nǐ bié qù _ le",
+        "洗车",
+        "Mai có mưa, bạn đừng đi rửa xe nữa."
+       ],
+       [
+        "我的___是在网上买的。",
+        "wǒ de _ shì zài wǎng shang mǎi de",
+        "书桌",
+        "Bàn học của tôi mua trên mạng."
+       ],
+       [
+        "安妮有点儿事，她明天要___。",
+        "Ān nī yǒu diǎnr _ shì tā míng tiān yào _",
+        "回国",
+        "Annie có chút việc, mai cô ấy phải về nước."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+    "hinh": [
+     "bt-03-d1-A",
+     "bt-03-d1-B",
+     "bt-03-d1-C",
+     "bt-03-d1-D"
+    ],
+    "cau": [
+     [
+      "去洗洗手吧，洗完手来吃饭。",
+      "qù xǐ xǐ shǒu ba xǐ wán shǒu lái chī fàn",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "B",
+      "Đi rửa tay đi, rửa tay xong thì đến ăn cơm. (tranh rửa tay ở bồn)"
+     ],
+     [
+      "不到五点，她就做完工作了。",
+      "bù dào wǔ diǎn tā jiù zuò wán gōng zuò le",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "A",
+      "Chưa đến năm giờ cô ấy đã làm xong việc. (tranh cô gái vươn vai bên máy tính)"
+     ],
+     [
+      "这家饭店的菜很不错，你看看想吃什么。",
+      "zhè jiā fàn diàn de cài hěn bù cuò nǐ kàn kan xiǎng chī shén me",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "C",
+      "Món ở nhà hàng này rất ngon, bạn xem muốn ăn gì. (tranh hai người xem thực đơn ở nhà hàng)"
+     ]
+    ]
+   },
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "每",
+        "měi"
+       ],
+       [
+        "自己",
+        "zì jǐ"
+       ],
+       [
+        "这么",
+        "zhè me"
+       ],
+       [
+        "出去",
+        "chū qù"
+       ],
+       [
+        "完",
+        "wán"
+       ]
+      ],
+      "cau": [
+       [
+        "学校里___间教室都有学生在上课。",
+        "xué xiào li _ jiān jiào shì dōu yǒu xué sheng zài shàng kè",
+        "每",
+        "Mỗi phòng học trong trường đều có học sinh đang học."
+       ],
+       [
+        "这几天工作忙，我都是早上七点多___，晚上八点多回来的。",
+        "zhè jǐ tiān gōng zuò máng wǒ dōu shì zǎo shang qī diǎn duō _ wǎn shang bā diǎn duō huí lái de",
+        "出去",
+        "Mấy hôm nay công việc bận, sáng nào tôi cũng hơn bảy giờ ra khỏi nhà, tối hơn tám giờ mới về."
+       ],
+       [
+        "女：在我们学校，二十多块钱就能看个电影。男：学校电影院的电影票___便宜啊！",
+        "nǚ zài wǒ men xué xiào èr shí duō kuài qián jiù néng kàn ge diàn yǐng nán xué xiào diàn yǐng yuàn de diàn yǐng piào _ pián yi a",
+        "这么",
+        "Nữ: Ở trường mình, hơn hai mươi đồng là xem được một bộ phim. Nam: Vé xem phim ở rạp của trường rẻ thế cơ à!"
+       ],
+       [
+        "男：今天接你吗？女：今天下班后我___回去，你别来接我了。",
+        "nán jīn tiān jiē nǐ ma nǚ jīn tiān xià bān hòu wǒ _ huí qù nǐ bié lái jiē wǒ le",
+        "自己",
+        "Nam: Hôm nay có đón em không? Nữ: Hôm nay tan làm em tự về, anh đừng đến đón nữa."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+    "chung": [
+     [
+      "她去医院看病了。",
+      "tā qù yī yuàn kàn bìng le"
+     ],
+     [
+      "我这个星期工作太多了。",
+      "wǒ zhè ge xīng qī gōng zuò tài duō le"
+     ],
+     [
+      "给我吧，我去洗一洗。",
+      "gěi wǒ ba wǒ qù xǐ yī xǐ"
+     ],
+     [
+      "是的，今天的菜非常好吃。",
+      "shì de jīn tiān de cài fēi cháng hǎo chī"
+     ],
+     [
+      "他出去了，一会儿就回来。",
+      "tā chū qù le yī huìr _ jiù huí lái"
+     ]
+    ],
+    "cau": [
+     [
+      "你们都吃好了吗？",
+      "nǐ men dōu chī hǎo le ma",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "D",
+      "Các bạn ăn xong cả chưa? — Rồi, món hôm nay rất ngon."
+     ],
+     [
+      "家月为什么没有来上课？",
+      "Jiā yuè wèi shén me méi yǒu lái shàng kè",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "A",
+      "Sao Gia Nguyệt không đến lớp? — Cô ấy đi bệnh viện khám bệnh rồi."
+     ],
+     [
+      "你看，我今天买了这么多苹果。",
+      "nǐ kàn wǒ jīn tiān mǎi le zhè me duō píng guǒ",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "C",
+      "Bạn xem, hôm nay mình mua nhiều táo thế này. — Đưa mình, mình đi rửa."
+     ],
+     [
+      "你为什么每天都这么晚回来啊？",
+      "nǐ wèi shén me měi tiān dōu zhè me wǎn huí lái a",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "B",
+      "Sao ngày nào bạn cũng về muộn thế? — Tuần này mình nhiều việc quá."
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+    "cau": [
+     [
+      "我这几天看完了一本书。这本书很不错，我想给我的学生们介绍一下，让他们也看看。他想让谁看看那本书？",
+      "wǒ zhè jǐ tiān kàn wán le yī běn shū zhè běn shū hěn bù cuò wǒ xiǎng gěi wǒ de xué sheng men jiè shào yī xià ràng tā men yě kàn kan tā xiǎng ràng shuí kàn kan nà běn shū",
+      [
+       [
+        "朋友",
+        "péng you"
+       ],
+       [
+        "学生",
+        "xué sheng"
+       ],
+       [
+        "老师",
+        "lǎo shī"
+       ]
+      ],
+      "B",
+      "Mấy hôm nay tôi đọc xong một cuốn sách. Cuốn này rất hay, tôi muốn giới thiệu cho học sinh của mình để các em cũng đọc. — Anh ấy muốn học sinh đọc."
+     ],
+     [
+      "我买了这个星期六的电影票，想和女朋友一起去看电影，但她公司有事，我就和同学去看电影了。他是和谁一起看的电影？",
+      "wǒ mǎi le zhè ge xīng qī liù de diàn yǐng piào xiǎng hé nǚ péng you yī qǐ qù kàn diàn yǐng dàn tā gōng sī yǒu shì wǒ jiù hé tóng xué qù kàn diàn yǐng le tā shì hé shéi yī qǐ kàn de diàn yǐng",
+      [
+       [
+        "自己",
+        "zì jǐ"
+       ],
+       [
+        "同学",
+        "tóng xué"
+       ],
+       [
+        "女朋友",
+        "nǚ péng you"
+       ]
+      ],
+      "B",
+      "Tôi mua vé xem phim thứ Bảy này, định đi xem cùng bạn gái, nhưng công ty cô ấy có việc nên tôi đi xem với bạn học. — Anh ấy xem phim cùng bạn học."
+     ],
+     [
+      "我是和朋友一起来北京旅游的。昨天我们到北京大学看了看。北京大学很大，人也很多。网上说有三千多名外国学生在这里学习。他到北京大学做什么？",
+      "wǒ shì hé péng you yī qǐ lái Běi jīng lǚ yóu de zuó tiān wǒ men dào Běi jīng Dà xué kàn le kàn Běi jīng Dà xué hěn dà rén yě hěn duō wǎng shang shuō yǒu sān qiān duō míng wài guó xué sheng zài zhè lǐ xué xí tā dào Běi jīng Dà xué zuò shén me",
+      [
+       [
+        "旅游",
+        "lǚ yóu"
+       ],
+       [
+        "学习",
+        "xué xí"
+       ],
+       [
+        "看朋友",
+        "kàn péng you"
+       ]
+      ],
+      "A",
+      "Tôi cùng bạn đến Bắc Kinh du lịch. Hôm qua chúng tôi đến Đại học Bắc Kinh xem một chút. Trường rất rộng, người cũng đông. Trên mạng nói có hơn ba nghìn sinh viên nước ngoài học ở đây. — Anh ấy đến đó để du lịch (tham quan)."
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+    "luaChonThuong": true,
+    "cau": [
+     [
+      "送你：送 = ？ + 关",
+      "sòng nǐ sòng guān",
+      [
+       "辶",
+       "宀",
+       "氵",
+       "十"
+      ],
+      "A",
+      "送 = 辶 + 关"
+     ],
+     [
+      "洗手：洗 = ？ + 先",
+      "xǐ shǒu xǐ xiān",
+      [
+       "辶",
+       "宀",
+       "氵",
+       "十"
+      ],
+      "C",
+      "洗 = 氵 + 先"
+     ],
+     [
+      "写完：完 = ？ + 元",
+      "xiě wán wán yuán",
+      [
+       "辶",
+       "宀",
+       "氵",
+       "十"
+      ],
+      "B",
+      "完 = 宀 + 元"
+     ]
+    ]
+   },
+   {
+    "loai": "tra-loi-tu-do",
+    "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+    "cau": [
+     [
+      "你今天（___）什么来晚了？",
+      "nǐ jīn tiān _ shén me lái wǎn le",
+      "你今天为什么来晚了？",
+      "nǐ jīn tiān wèi shén me lái wǎn le",
+      "Hôm nay sao bạn đến muộn?",
+      {
+       "goiY": "Chữ cần viết đọc là wèi"
+      }
+     ],
+     [
+      "外边（___）么热，我们还是回去吧。",
+      "wài bian _ me rè wǒ men hái shi huí qù ba",
+      "外边这么热，我们还是回去吧。",
+      "wài bian zhè me rè wǒ men hái shi huí qù ba",
+      "Bên ngoài nóng thế này, thôi chúng ta về đi.",
+      {
+       "goiY": "Chữ cần viết đọc là zhè"
+      }
+     ],
+     [
+      "这个电影很（___）错，你也可以看看。",
+      "zhè ge diàn yǐng hěn _ cuò nǐ yě kě yǐ kàn kan",
+      "这个电影很不错，你也可以看看。",
+      "zhè ge diàn yǐng hěn bù cuò nǐ yě kě yǐ kàn kan",
+      "Bộ phim này rất hay, bạn cũng có thể xem thử.",
+      {
+       "goiY": "Chữ cần viết đọc là bù (ở đây đọc biến điệu bú)"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "4": {
+  "anhCat": {
+   "bt-04-d1-A": [
+    38,
+    0.221,
+    0.254,
+    0.435,
+    0.342
+   ],
+   "bt-04-d1-B": [
+    38,
+    0.629,
+    0.251,
+    0.843,
+    0.339
+   ],
+   "bt-04-d1-C": [
+    38,
+    0.223,
+    0.374,
+    0.437,
+    0.462
+   ],
+   "bt-04-d1-D": [
+    38,
+    0.709,
+    0.368,
+    0.789,
+    0.463
+   ]
+  },
+  "nhom": [
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Mở rộng từ: 休息 + 教室 → 休息室, 米饭 + 菜 → 饭菜, 白色 + 猫 → 白猫. Điền từ mới vào câu",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "休息室",
+        "xiū xi shì"
+       ],
+       [
+        "饭菜",
+        "fàn cài"
+       ],
+       [
+        "白猫",
+        "bái māo"
+       ]
+      ],
+      "cau": [
+       [
+        "我很喜欢吃你做的___。",
+        "wǒ hěn xǐ huan chī nǐ zuò de _",
+        "饭菜",
+        "Tôi rất thích ăn cơm canh bạn nấu."
+       ],
+       [
+        "小明家有一只黑猫，我家的那只是___。",
+        "Xiǎo míng jiā yǒu yī zhī hēi māo wǒ jiā de nà zhī shì _",
+        "白猫",
+        "Nhà Tiểu Minh có một con mèo đen, con nhà tôi là mèo trắng."
+       ],
+       [
+        "这是一间___，工作累了可以来休息休息。",
+        "zhè shì yī jiān _ gōng zuò lèi le kě yǐ lái xiū xi xiū xi",
+        "休息室",
+        "Đây là phòng nghỉ, làm việc mệt thì có thể đến nghỉ một lát."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+    "hinh": [
+     "bt-04-d1-A",
+     "bt-04-d1-B",
+     "bt-04-d1-C",
+     "bt-04-d1-D"
+    ],
+    "cau": [
+     [
+      "孩子是和妈妈一起去的商场。",
+      "hái zi shì hé mā ma yī qǐ qù de shāng chǎng",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "A",
+      "Đứa trẻ đi trung tâm thương mại cùng mẹ. (tranh mẹ con chọn quần áo trong cửa hàng)"
+     ],
+     [
+      "我觉得这个杯子的颜色很好看。",
+      "wǒ jué de zhè ge bēi zi de yán sè hěn hǎo kàn",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "C",
+      "Tôi thấy màu của cái cốc này rất đẹp. (tranh cái cốc)"
+     ],
+     [
+      "我吃过烤鸭，但我不知道烤鸭是怎么做的。",
+      "wǒ chī guo kǎo yā dàn wǒ bù zhī dào kǎo yā shì zěn me zuò de",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "B",
+      "Tôi từng ăn vịt quay, nhưng tôi không biết vịt quay làm thế nào. (tranh vịt quay Bắc Kinh)"
+     ]
+    ]
+   },
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "条",
+        "tiáo"
+       ],
+       [
+        "因为",
+        "yīn wèi"
+       ],
+       [
+        "过去",
+        "guò qù"
+       ],
+       [
+        "书包",
+        "shū bāo"
+       ],
+       [
+        "完",
+        "wán"
+       ]
+      ],
+      "cau": [
+       [
+        "我想给孩子买___裤子。",
+        "wǒ xiǎng gěi hái zi mǎi _ kù zi",
+        "条",
+        "Tôi muốn mua cho con một chiếc quần."
+       ],
+       [
+        "前边有一家商场，我们___看看吧。",
+        "qián bian yǒu yī jiā shāng chǎng wǒ men _ kàn kan ba",
+        "过去",
+        "Phía trước có một trung tâm thương mại, chúng ta qua đó xem đi."
+       ],
+       [
+        "女：这是你的___吗？男：不是，我的是黑色的。",
+        "nǚ zhè shì nǐ de _ ma nán bù shì wǒ de shì hēi sè de",
+        "书包",
+        "Nữ: Đây là cặp sách của bạn à? Nam: Không phải, cặp của mình màu đen."
+       ],
+       [
+        "男：你们是坐公交车来的吗？女：我们是打车过来的，___公交站有点儿远。",
+        "nán nǐ men shì zuò gōng jiāo chē lái de ma nǚ wǒ men shì dǎ chē guò lái de _ gōng jiāo zhàn yǒu diǎnr _ yuǎn",
+        "因为",
+        "Nam: Các bạn đi xe buýt đến à? Nữ: Bọn mình đi taxi đến, vì trạm xe buýt hơi xa."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+    "chung": [
+     [
+      "因为工作太累了，我想休息休息。",
+      "yīn wèi gōng zuò tài lèi le wǒ xiǎng xiū xi xiū xi"
+     ],
+     [
+      "有几个包子，还有点儿饺子，你想吃什么？",
+      "yǒu jǐ ge bāo zi hái yǒu diǎnr _ jiǎo zi nǐ xiǎng chī shén me"
+     ],
+     [
+      "去过，学校很漂亮，人也很多。",
+      "qù guo xué xiào hěn piào liang rén yě hěn duō"
+     ],
+     [
+      "我不喜欢这个颜色。",
+      "wǒ bù xǐ huan zhè ge yán sè"
+     ],
+     [
+      "他出去了，一会儿就回来。",
+      "tā chū qù le yī huìr _ jiù huí lái"
+     ]
+    ],
+    "cau": [
+     [
+      "家里还有吃的吗？",
+      "jiā li hái yǒu chī de ma",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "B",
+      "Nhà còn gì ăn không? — Có mấy cái bánh bao, còn ít sủi cảo, bạn muốn ăn gì?"
+     ],
+     [
+      "你去过北京大学吗？",
+      "nǐ qù guo Běi jīng Dà xué ma",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "C",
+      "Bạn đến Đại học Bắc Kinh bao giờ chưa? — Đến rồi, trường rất đẹp, người cũng đông."
+     ],
+     [
+      "你为什么想出去旅游？",
+      "nǐ wèi shén me xiǎng chū qù lǚ yóu",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "A",
+      "Sao bạn muốn đi du lịch? — Vì công việc mệt quá, tôi muốn nghỉ ngơi."
+     ],
+     [
+      "你看这件怎么样？",
+      "nǐ kàn zhè jiàn zěn me yàng",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "D",
+      "Bạn thấy cái này thế nào? — Tôi không thích màu này."
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+    "cau": [
+     [
+      "因为饭店的菜很好吃，也很便宜，所以店里的人非常多。我和朋友要了饺子，还要了两个菜，不到八十块钱。饭店里为什么人很多？",
+      "yīn wèi fàn diàn de cài hěn hǎo chī yě hěn pián yi suǒ yǐ diàn li de rén fēi cháng duō wǒ hé péng you yào le jiǎo zi hái yào le liǎng ge cài bù dào bā shí kuài qián fàn diàn li wèi shén me rén hěn duō",
+      [
+       [
+        "饭菜好吃",
+        "fàn cài hǎo chī"
+       ],
+       [
+        "饺子不要钱",
+        "jiǎo zi bù yào qián"
+       ],
+       [
+        "能认识新朋友",
+        "néng rèn shi xīn péng you"
+       ]
+      ],
+      "A",
+      "Vì món ở nhà hàng ngon lại rẻ nên trong quán rất đông. Tôi và bạn gọi sủi cảo và hai món, chưa đến tám mươi đồng. — Vì đồ ăn ngon."
+     ],
+     [
+      "王老师生病了，我和家月去超市买了牛奶和一些好吃的，想去看看她。但我们没去过她家，不知道怎么坐车。他们要去哪儿看王老师？",
+      "Wáng lǎo shī shēng bìng le wǒ hé Jiā yuè qù chāo shì mǎi le niú nǎi hé yī xiē hǎo chī de xiǎng qù kàn kan tā dàn wǒ men méi qù guo tā jiā bù zhī dào zěn me zuò chē tā men yào qù nǎr _ kàn Wáng lǎo shī",
+      [
+       [
+        "超市",
+        "chāo shì"
+       ],
+       [
+        "医院",
+        "yī yuàn"
+       ],
+       [
+        "王老师家",
+        "Wáng lǎo shī jiā"
+       ]
+      ],
+      "C",
+      "Cô Vương bị ốm, tôi và Gia Nguyệt đi siêu thị mua sữa và ít đồ ăn ngon, định đến thăm cô. Nhưng chúng tôi chưa đến nhà cô bao giờ, không biết đi xe thế nào. — Họ đến nhà cô Vương."
+     ],
+     [
+      "小王给我介绍了一家新开的商场。商场里卖的衣服颜色很多，也很漂亮。我想买一条红色的裤子，但朋友说白色的好看，所以我就买了白色的。朋友觉得哪个颜色的裤子好看？",
+      "Xiǎo Wáng gěi wǒ jiè shào le yī jiā xīn kāi de shāng chǎng shāng chǎng li mài de yī fu yán sè hěn duō yě hěn piào liang wǒ xiǎng mǎi yī tiáo hóng sè de kù zi dàn péng you shuō bái sè de hǎo kàn suǒ yǐ wǒ jiù mǎi le bái sè de péng you jué de nǎ ge yán sè de kù zi hǎo kàn",
+      [
+       [
+        "黑色",
+        "hēi sè"
+       ],
+       [
+        "白色",
+        "bái sè"
+       ],
+       [
+        "红色",
+        "hóng sè"
+       ]
+      ],
+      "B",
+      "Tiểu Vương giới thiệu cho tôi một trung tâm thương mại mới mở, quần áo ở đó nhiều màu và rất đẹp. Tôi muốn mua một chiếc quần đỏ nhưng bạn nói màu trắng đẹp, nên tôi mua màu trắng. — Bạn thấy màu trắng đẹp."
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+    "luaChonThuong": true,
+    "cau": [
+     [
+      "进去：进 = ？ + 井",
+      "jìn qù jìn jǐng",
+      [
+       "纟",
+       "衤",
+       "辶",
+       "十"
+      ],
+      "C",
+      "进 = 辶 + 井"
+     ],
+     [
+      "裤子：裤 = ？ + 库",
+      "kù zi kù kù",
+      [
+       "纟",
+       "衤",
+       "辶",
+       "十"
+      ],
+      "B",
+      "裤 = 衤 + 库"
+     ],
+     [
+      "红色：红 = ？ + 工",
+      "hóng sè hóng gōng",
+      [
+       "纟",
+       "衤",
+       "辶",
+       "十"
+      ],
+      "A",
+      "红 = 纟 + 工"
+     ]
+    ]
+   },
+   {
+    "loai": "tra-loi-tu-do",
+    "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+    "cau": [
+     [
+      "她没买（___）绿色的衣服。",
+      "tā méi mǎi _ lǜ sè de yī fu",
+      "她没买过绿色的衣服。",
+      "tā méi mǎi guo lǜ sè de yī fu",
+      "Cô ấy chưa từng mua quần áo màu xanh lá.",
+      {
+       "goiY": "Chữ cần viết đọc là guo (thanh nhẹ, chữ này gốc là guò)"
+      }
+     ],
+     [
+      "这家商（___）是新开的，我想去看看。",
+      "zhè jiā shāng _ shì xīn kāi de wǒ xiǎng qù kàn kan",
+      "这家商场是新开的，我想去看看。",
+      "zhè jiā shāng chǎng shì xīn kāi de wǒ xiǎng qù kàn kan",
+      "Trung tâm thương mại này mới mở, tôi muốn đến xem.",
+      {
+       "goiY": "Chữ cần viết đọc là chǎng"
+      }
+     ],
+     [
+      "因为明天不上班，所（___）今天可以晚点儿睡。",
+      "yīn wèi míng tiān bù shàng bān suǒ _ jīn tiān kě yǐ wǎn diǎnr _ shuì",
+      "因为明天不上班，所以今天可以晚点儿睡。",
+      "yīn wèi míng tiān bù shàng bān suǒ yǐ jīn tiān kě yǐ wǎn diǎnr _ shuì",
+      "Vì mai không đi làm nên hôm nay có thể ngủ muộn một chút.",
+      {
+       "goiY": "Chữ cần viết đọc là yǐ"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "5": {
+  "anhCat": {
+   "bt-05-d1-A": [
+    48,
+    0.232,
+    0.257,
+    0.447,
+    0.344
+   ],
+   "bt-05-d1-B": [
+    48,
+    0.641,
+    0.256,
+    0.856,
+    0.344
+   ],
+   "bt-05-d1-C": [
+    48,
+    0.233,
+    0.377,
+    0.447,
+    0.465
+   ],
+   "bt-05-d1-D": [
+    48,
+    0.72,
+    0.373,
+    0.8,
+    0.468
+   ]
+  },
+  "nhom": [
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Mở rộng từ: 等 + 公交车 → 等车, 请 + 进来 → 请进, 奶茶 + 商店 → 奶茶店. Điền từ mới vào câu",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "等车",
+        "děng chē"
+       ],
+       [
+        "请进",
+        "qǐng jìn"
+       ],
+       [
+        "奶茶店",
+        "nǎi chá diàn"
+       ]
+      ],
+      "cau": [
+       [
+        "这就是我的家，___。",
+        "zhè jiù shì wǒ de jiā _",
+        "请进",
+        "Đây là nhà tôi, mời vào."
+       ],
+       [
+        "前边有一家___，你去过吗？",
+        "qián bian yǒu yī jiā _ nǐ qù guo ma",
+        "奶茶店",
+        "Phía trước có một quán trà sữa, bạn đến đó chưa?"
+       ],
+       [
+        "你到了吗？我___呢，公交车还没来。",
+        "nǐ dào le ma wǒ _ ne gōng jiāo chē hái méi lái",
+        "等车",
+        "Bạn đến chưa? Mình đang đợi xe, xe buýt vẫn chưa tới."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+    "hinh": [
+     "bt-05-d1-A",
+     "bt-05-d1-B",
+     "bt-05-d1-C",
+     "bt-05-d1-D"
+    ],
+    "cau": [
+     [
+      "儿子给我拿来一个苹果。",
+      "ér zi gěi wǒ ná lái yī ge píng guǒ",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "B",
+      "Con trai mang đến cho tôi một quả táo. (tranh cậu bé cầm quả táo)"
+     ],
+     [
+      "孩子跟妈妈一起走出了酒店。",
+      "hái zi gēn mā ma yī qǐ zǒu chū le jiǔ diàn",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "C",
+      "Đứa trẻ cùng mẹ đi ra khỏi khách sạn. (tranh mẹ con kéo vali trong sảnh khách sạn)"
+     ],
+     [
+      "她拿出一本书，问我这是谁的书。",
+      "tā ná chū yī běn shū wèn wǒ zhè shì shéi de shū",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "A",
+      "Cô ấy lấy ra một quyển sách, hỏi tôi đây là sách của ai. (tranh người phụ nữ lấy sách từ thùng giấy)"
+     ]
+    ]
+   },
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "等",
+        "děng"
+       ],
+       [
+        "跟",
+        "gēn"
+       ],
+       [
+        "下去",
+        "xià qù"
+       ],
+       [
+        "进来",
+        "jìn lái"
+       ],
+       [
+        "完",
+        "wán"
+       ]
+      ],
+      "cau": [
+       [
+        "同学们在教室里___老师来上课。",
+        "tóng xué men zài jiào shì li _ lǎo shī lái shàng kè",
+        "等",
+        "Các bạn học sinh ở trong lớp đợi thầy giáo đến dạy."
+       ],
+       [
+        "外边太冷了，你___喝杯热茶吧。",
+        "wài bian tài lěng le nǐ _ hē bēi rè chá ba",
+        "进来",
+        "Bên ngoài lạnh quá, bạn vào đây uống cốc trà nóng đi."
+       ],
+       [
+        "女：下面怎么有那么多人？男：我们___看看吧。",
+        "nǚ xià miàn zěn me yǒu nà me duō rén nán wǒ men _ kàn kan ba",
+        "下去",
+        "Nữ: Sao bên dưới đông người thế? Nam: Chúng ta xuống xem đi."
+       ],
+       [
+        "男：你快吃，吃完饭___我去超市买点儿东西。女：好，你等我一下。",
+        "nán nǐ kuài chī chī wán fàn _ wǒ qù chāo shì mǎi diǎnr _ dōng xi nǚ hǎo nǐ děng wǒ yī xià",
+        "跟",
+        "Nam: Em ăn nhanh lên, ăn xong đi siêu thị mua ít đồ với anh. Nữ: Được, anh đợi em một chút."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+    "chung": [
+     [
+      "我跟他说过，他不来。",
+      "wǒ gēn tā shuō guo tā bù lái"
+     ],
+     [
+      "不是我买的，是小王送来的。",
+      "bù shì wǒ mǎi de shì Xiǎo Wáng sòng lái de"
+     ],
+     [
+      "他打电话了，说还在公司。",
+      "tā dǎ diàn huà le shuō hái zài gōng sī"
+     ],
+     [
+      "今天星期天，你能不能别叫我起床？",
+      "jīn tiān xīng qī tiān nǐ néng bù néng bié jiào wǒ qǐ chuáng"
+     ],
+     [
+      "他出去了，一会儿就回来。",
+      "tā chū qù le yī huìr _ jiù huí lái"
+     ]
+    ],
+    "cau": [
+     [
+      "你怎么买这么多水果？",
+      "nǐ zěn me mǎi zhè me duō shuǐ guǒ",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "B",
+      "Sao bạn mua nhiều hoa quả thế? — Không phải mình mua, là Tiểu Vương mang đến tặng."
+     ],
+     [
+      "都十点了，快起来吧！",
+      "dōu shí diǎn le kuài qǐ lái ba",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "D",
+      "Mười giờ rồi, mau dậy đi! — Hôm nay Chủ nhật, đừng gọi con dậy được không?"
+     ],
+     [
+      "让爷爷过来跟我们一起住吧。",
+      "ràng yé ye guò lái gēn wǒ men yī qǐ zhù ba",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "A",
+      "Để ông qua ở cùng chúng ta đi. — Tôi nói với ông rồi, ông không đến."
+     ],
+     [
+      "都八点了，爸爸还没回家。",
+      "dōu bā diǎn le bà ba hái méi huí jiā",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "C",
+      "Tám giờ rồi mà bố vẫn chưa về nhà. — Bố gọi điện rồi, nói vẫn còn ở công ty."
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+    "cau": [
+     [
+      "我的小猫生病了，但我要去上班。爷爷跟我说，小猫可以送他那儿去，下班后，我再接小猫回来。他为什么送小猫去爷爷那儿？",
+      "wǒ de xiǎo māo shēng bìng le dàn wǒ yào qù shàng bān yé ye gēn wǒ shuō xiǎo māo kě yǐ sòng tā nàr _ qù xià bān hòu wǒ zài jiē xiǎo māo huí lái tā wèi shén me sòng xiǎo māo qù yé ye nàr _",
+      [
+       [
+        "有好吃的",
+        "yǒu hǎo chī de"
+       ],
+       [
+        "小猫生病了",
+        "xiǎo māo shēng bìng le"
+       ],
+       [
+        "爷爷想小猫了",
+        "yé ye xiǎng xiǎo māo le"
+       ]
+      ],
+      "B",
+      "Mèo con của tôi bị ốm nhưng tôi phải đi làm. Ông bảo có thể mang mèo sang chỗ ông, tan làm tôi lại đón về. — Vì mèo con bị ốm."
+     ],
+     [
+      "今天中午李文打来电话，让我晚上去他家吃饭。晚上，天中也过来了。李文做菜，我洗水果，天中出去买奶茶。李文做什么了？",
+      "jīn tiān zhōng wǔ Lǐ Wén dǎ lái diàn huà ràng wǒ wǎn shang qù tā jiā chī fàn wǎn shang Tiān zhōng yě guò lái le Lǐ Wén zuò cài wǒ xǐ shuǐ guǒ Tiān zhōng chū qù mǎi nǎi chá Lǐ Wén zuò shén me le",
+      [
+       [
+        "做菜",
+        "zuò cài"
+       ],
+       [
+        "买奶茶",
+        "mǎi nǎi chá"
+       ],
+       [
+        "洗水果",
+        "xǐ shuǐ guǒ"
+       ]
+      ],
+      "A",
+      "Trưa nay Lý Văn gọi điện, bảo tối tôi đến nhà cậu ấy ăn cơm. Buổi tối Thiên Trung cũng qua. Lý Văn nấu ăn, tôi rửa hoa quả, Thiên Trung ra ngoài mua trà sữa. — Lý Văn nấu ăn."
+     ],
+     [
+      "我第一次去男朋友家，他们一家人都下来接我，让我觉得很不好意思。他的家人都很好，还送了我礼物。她为什么觉得不好意思？",
+      "wǒ dì yī cì qù nán péng you jiā tā men yī jiā rén dōu xià lái jiē wǒ ràng wǒ jué de hěn bù hǎo yì si tā de jiā rén dōu hěn hǎo hái sòng le wǒ lǐ wù tā wèi shén me jué de bù hǎo yì si",
+      [
+       [
+        "来晚了",
+        "lái wǎn le"
+       ],
+       [
+        "没准备礼物",
+        "méi zhǔn bèi lǐ wù"
+       ],
+       [
+        "很多人来接她",
+        "hěn duō rén lái jiē tā"
+       ]
+      ],
+      "C",
+      "Lần đầu tôi đến nhà bạn trai, cả nhà anh ấy đều xuống đón tôi khiến tôi rất ngại. Người nhà anh ấy đều rất tốt, còn tặng quà cho tôi. — Vì nhiều người ra đón cô ấy."
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+    "luaChonThuong": true,
+    "cau": [
+     [
+      "等一下：等 = ？ + 寺",
+      "děng yī xià děng sì",
+      [
+       "⺮",
+       "冫",
+       "女",
+       "十"
+      ],
+      "A",
+      "等 = ⺮ + 寺"
+     ],
+     [
+      "奶茶：奶 = ？ + 乃",
+      "nǎi chá nǎi nǎi",
+      [
+       "⺮",
+       "冫",
+       "女",
+       "十"
+      ],
+      "C",
+      "奶 = 女 + 乃"
+     ],
+     [
+      "准备：准 = ？ + 隹",
+      "zhǔn bèi zhǔn zhuī",
+      [
+       "⺮",
+       "冫",
+       "女",
+       "十"
+      ],
+      "B",
+      "准 = 冫 + 隹"
+     ]
+    ]
+   },
+   {
+    "loai": "tra-loi-tu-do",
+    "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+    "cau": [
+     [
+      "你（___）来吧，我已经到了。",
+      "nǐ _ lái ba wǒ yǐ jīng dào le",
+      "你下来吧，我已经到了。",
+      "nǐ xià lái ba wǒ yǐ jīng dào le",
+      "Bạn xuống đi, tôi đến rồi.",
+      {
+       "goiY": "Chữ cần viết đọc là xià"
+      }
+     ],
+     [
+      "你今天（___）我一起去爷爷家吗？",
+      "nǐ jīn tiān _ wǒ yī qǐ qù yé ye jiā ma",
+      "你今天跟我一起去爷爷家吗？",
+      "nǐ jīn tiān gēn wǒ yī qǐ qù yé ye jiā ma",
+      "Hôm nay bạn đi cùng tôi đến nhà ông không?",
+      {
+       "goiY": "Chữ cần viết đọc là gēn"
+      }
+     ],
+     [
+      "我一（___）儿就下去，你等一下。",
+      "wǒ yī _ ér jiù xià qù nǐ děng yī xià",
+      "我一会儿就下去，你等一下。",
+      "wǒ yī huìr _ jiù xià qù nǐ děng yī xià",
+      "Tôi xuống ngay đây, bạn đợi một chút.",
+      {
+       "goiY": "Chữ cần viết đọc là huì"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "6": {
+  "anhCat": {
+   "bt-06-d1-A": [
+    58,
+    0.239,
+    0.256,
+    0.454,
+    0.344
+   ],
+   "bt-06-d1-B": [
+    58,
+    0.648,
+    0.255,
+    0.863,
+    0.343
+   ],
+   "bt-06-d1-C": [
+    58,
+    0.239,
+    0.377,
+    0.455,
+    0.464
+   ],
+   "bt-06-d1-D": [
+    58,
+    0.726,
+    0.372,
+    0.807,
+    0.469
+   ]
+  },
+  "nhom": [
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Mở rộng từ: 打开 + 手机 → 开机, 鸡蛋 + 肉 → 鸡肉, 红色 + 画笔 → 红笔. Điền từ mới vào câu",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "开机",
+        "kāi jī"
+       ],
+       [
+        "鸡肉",
+        "jī ròu"
+       ],
+       [
+        "红笔",
+        "hóng bǐ"
+       ]
+      ],
+      "cau": [
+       [
+        "我很喜欢吃___，你呢？",
+        "wǒ hěn xǐ huan chī _ nǐ ne",
+        "鸡肉",
+        "Tôi rất thích ăn thịt gà, còn bạn?"
+       ],
+       [
+        "你有___吗？我想写几个字。",
+        "nǐ yǒu _ ma wǒ xiǎng xiě jǐ ge zì",
+        "红笔",
+        "Bạn có bút đỏ không? Mình muốn viết mấy chữ."
+       ],
+       [
+        "我的手机不能___了，你能帮忙看看吗？",
+        "wǒ de shǒu jī bù néng _ le nǐ néng bāng máng kàn kan ma",
+        "开机",
+        "Điện thoại của tôi không mở máy được nữa, bạn xem giúp được không?"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+    "hinh": [
+     "bt-06-d1-A",
+     "bt-06-d1-B",
+     "bt-06-d1-C",
+     "bt-06-d1-D"
+    ],
+    "cau": [
+     [
+      "妈妈今天做了几个肉菜。",
+      "mā ma jīn tiān zuò le jǐ ge ròu cài",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "C",
+      "Hôm nay mẹ nấu mấy món thịt. (tranh bàn đầy món ăn)"
+     ],
+     [
+      "他打开书包，拿出一本书。",
+      "tā dǎ kāi shū bāo ná chū yī běn shū",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "B",
+      "Cậu ấy mở cặp sách, lấy ra một quyển sách. (tranh cậu bé ngồi lấy đồ trong cặp)"
+     ],
+     [
+      "孩子们高高兴兴地去学校了。",
+      "hái zi men gāo gāo xìng xìng de qù xué xiào le",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "A",
+      "Bọn trẻ vui vẻ đi đến trường. (tranh ba bé gái đeo cặp đi học)"
+     ]
+    ]
+   },
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "长",
+        "cháng"
+       ],
+       [
+        "忘",
+        "wàng"
+       ],
+       [
+        "过",
+        "guò"
+       ],
+       [
+        "画笔",
+        "huà bǐ"
+       ],
+       [
+        "完",
+        "wán"
+       ]
+      ],
+      "cau": [
+       [
+        "书啊、___啊什么的都在书包里。",
+        "shū a _ a shén me de dōu zài shū bāo li",
+        "画笔",
+        "Sách này, bút vẽ này… đều ở trong cặp sách."
+       ],
+       [
+        "爷爷，今年生日您想怎么___？",
+        "yé ye jīn nián shēng rì nín xiǎng zěn me _",
+        "过",
+        "Ông ơi, sinh nhật năm nay ông muốn tổ chức thế nào ạ?"
+       ],
+       [
+        "女：很___时间没吃鱼了。男：那今天晚上我做条鱼。",
+        "nǚ hěn _ shí jiān méi chī yú le nán nà jīn tiān wǎn shang wǒ zuò tiáo yú",
+        "长",
+        "Nữ: Lâu lắm rồi không được ăn cá. Nam: Vậy tối nay anh làm một con cá."
+       ],
+       [
+        "男：生日快乐！这是送你的蛋糕。女：啊！我都___了今天是我的生日。",
+        "nán shēng rì kuài lè zhè shì sòng nǐ de dàn gāo nǚ a wǒ dōu _ le jīn tiān shì wǒ de shēng rì",
+        "忘",
+        "Nam: Chúc mừng sinh nhật! Đây là bánh kem tặng em. Nữ: Ôi! Em quên mất hôm nay là sinh nhật mình."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+    "chung": [
+     [
+      "这么长时间？我们去北京旅游吧？",
+      "zhè me cháng shí jiān wǒ men qù Běi jīng lǚ yóu ba"
+     ],
+     [
+      "我们能吃完吗？",
+      "wǒ men néng chī wán ma"
+     ],
+     [
+      "喜欢，我和弟弟都很喜欢。",
+      "xǐ huan wǒ hé dì di dōu hěn xǐ huan"
+     ],
+     [
+      "他累了，早早地去睡觉了。",
+      "tā lèi le zǎo zǎo de qù shuì jiào le"
+     ],
+     [
+      "他出去了，一会儿就回来。",
+      "tā chū qù le yī huìr _ jiù huí lái"
+     ]
+    ],
+    "cau": [
+     [
+      "爸爸为什么不来看电视？",
+      "bà ba wèi shén me bù lái kàn diàn shì",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "D",
+      "Sao bố không đến xem tivi? — Bố mệt rồi, đi ngủ sớm rồi."
+     ],
+     [
+      "你喜欢学画画吗？",
+      "nǐ xǐ huan xué huà huà ma",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "C",
+      "Bạn có thích học vẽ không? — Thích, tôi và em trai đều rất thích."
+     ],
+     [
+      "你看，我给你买了一个大大的生日蛋糕。",
+      "nǐ kàn wǒ gěi nǐ mǎi le yī ge dà dà de shēng rì dàn gāo",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "B",
+      "Nhìn này, anh mua cho em một cái bánh sinh nhật thật to. — Chúng ta ăn hết được không?"
+     ],
+     [
+      "公司让我休息一下，下个星期再上班。",
+      "gōng sī ràng wǒ xiū xi yī xià xià ge xīng qī zài shàng bān",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "A",
+      "Công ty cho tôi nghỉ một thời gian, tuần sau mới đi làm lại. — Lâu vậy à? Chúng ta đi Bắc Kinh du lịch nhé?"
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+    "cau": [
+     [
+      "今年过生日，爷爷给我买了新的画笔，有36个颜色。有了新画笔后，我每次都高高兴兴地去上画画课。爷爷为什么给他买画笔？",
+      "jīn nián guò shēng rì yé ye gěi wǒ mǎi le xīn de huà bǐ yǒu sānshíliù gè yán sè yǒu le xīn huà bǐ hòu wǒ měi cì dōu gāo gāo xìng xìng de qù shàng huà huà kè yé ye wèi shén me gěi tā mǎi huà bǐ",
+      [
+       [
+        "他过生日",
+        "tā guò shēng rì"
+       ],
+       [
+        "老师让买的",
+        "lǎo shī ràng mǎi de"
+       ],
+       [
+        "他的画笔颜色少",
+        "tā de huà bǐ yán sè shǎo"
+       ]
+      ],
+      "A",
+      "Sinh nhật năm nay ông mua cho tôi bộ bút vẽ mới có 36 màu; từ khi có bút mới, lần nào tôi cũng vui vẻ đi học vẽ. Vì sao ông mua bút vẽ cho cậu ấy? — Vì cậu ấy sinh nhật."
+     ],
+     [
+      "我的小猫每天都要到我的床上来跟我玩。今天我不太舒服，没让它上来。它有点儿不高兴，自己到床下面睡觉去了。他今天为什么不跟小猫玩？",
+      "wǒ de xiǎo māo měi tiān dōu yào dào wǒ de chuáng shang lái gēn wǒ wán jīn tiān wǒ bù tài shū fu méi ràng tā shàng lái tā yǒu diǎnr _ bù gāo xìng zì jǐ dào chuáng xià miàn shuì jiào qù le tā jīn tiān wèi shén me bù gēn xiǎo māo wán",
+      [
+       [
+        "他不高兴",
+        "tā bù gāo xìng"
+       ],
+       [
+        "他不舒服",
+        "tā bù shū fu"
+       ],
+       [
+        "他想睡觉",
+        "tā xiǎng shuì jiào"
+       ]
+      ],
+      "B",
+      "Con mèo nhỏ của tôi ngày nào cũng lên giường chơi với tôi; hôm nay tôi hơi mệt nên không cho nó lên, nó hơi giận, tự chui xuống gầm giường ngủ. Vì sao hôm nay cậu ấy không chơi với mèo? — Vì cậu ấy không khỏe."
+     ],
+     [
+      "小李生病了，今天没去上班，在家好好地睡了一觉。起床后，他去超市买了点儿水果、面包和奶茶什么的。小李为什么没去上班？",
+      "Xiǎo Lǐ shēng bìng le jīn tiān méi qù shàng bān zài jiā hǎo hǎo de shuì le yī jiào qǐ chuáng hòu tā qù chāo shì mǎi le diǎnr _ shuǐ guǒ miàn bāo hé nǎi chá shén me de Xiǎo Lǐ wèi shén me méi qù shàng bān",
+      [
+       [
+        "生病了",
+        "shēng bìng le"
+       ],
+       [
+        "去超市了",
+        "qù chāo shì le"
+       ],
+       [
+        "要买东西",
+        "yào mǎi dōng xi"
+       ]
+      ],
+      "A",
+      "Tiểu Lý bị ốm, hôm nay không đi làm, ở nhà ngủ một giấc thật ngon; dậy rồi đi siêu thị mua ít hoa quả, bánh mì, trà sữa. Vì sao Tiểu Lý không đi làm? — Vì bị ốm."
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+    "luaChonThuong": true,
+    "cau": [
+     [
+      "快乐：快 = ？ + 夬",
+      "kuài lè kuài guài",
+      [
+       "辶",
+       "忄",
+       "月",
+       "十"
+      ],
+      "B",
+      "快 = 忄 + 夬"
+     ],
+     [
+      "过生日：过 = ？ + 寸",
+      "guò shēng rì guò cùn",
+      [
+       "辶",
+       "忄",
+       "月",
+       "十"
+      ],
+      "A",
+      "过 = 辶 + 寸"
+     ],
+     [
+      "舒服：服 = ？ + ……",
+      "shū fu fú _",
+      [
+       "辶",
+       "忄",
+       "月",
+       "十"
+      ],
+      "C",
+      "服 = 月 + phần bên phải"
+     ]
+    ]
+   },
+   {
+    "loai": "tra-loi-tu-do",
+    "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+    "cau": [
+     [
+      "他舒舒服服（___）睡了一觉。",
+      "tā shū shū fú fú _ shuì le yī jiào",
+      "他舒舒服服地睡了一觉。",
+      "tā shū shū fú fú de shuì le yī jiào",
+      "Anh ấy ngủ một giấc thật thoải mái.",
+      {
+       "goiY": "Chữ cần viết đọc là de"
+      }
+     ],
+     [
+      "我妈妈做的鸡（___）饭很好吃。",
+      "wǒ mā ma zuò de jī _ fàn hěn hǎo chī",
+      "我妈妈做的鸡肉饭很好吃。",
+      "wǒ mā ma zuò de jī ròu fàn hěn hǎo chī",
+      "Cơm gà mẹ tôi nấu rất ngon.",
+      {
+       "goiY": "Chữ cần viết đọc là ròu"
+      }
+     ],
+     [
+      "这条裤子有点儿（___）。",
+      "zhè tiáo kù zi yǒu diǎnr _ _",
+      "这条裤子有点儿长。",
+      "zhè tiáo kù zi yǒu diǎnr _ cháng",
+      "Cái quần này hơi dài.",
+      {
+       "goiY": "Chữ cần viết đọc là cháng"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "7": {
+  "anhCat": {
+   "bt-07-d1-A": [
+    68,
+    0.234,
+    0.259,
+    0.447,
+    0.345
+   ],
+   "bt-07-d1-B": [
+    68,
+    0.639,
+    0.257,
+    0.851,
+    0.344
+   ],
+   "bt-07-d1-C": [
+    68,
+    0.235,
+    0.378,
+    0.448,
+    0.465
+   ],
+   "bt-07-d1-D": [
+    68,
+    0.716,
+    0.37,
+    0.797,
+    0.467
+   ]
+  },
+  "nhom": [
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Mở rộng từ: 鱼 + 肉 → 鱼肉, 运动 + 衣服 → 运动服, 画 + 老师 → 画师. Điền từ mới vào câu",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "鱼肉",
+        "yú ròu"
+       ],
+       [
+        "运动服",
+        "yùn dòng fú"
+       ],
+       [
+        "画师",
+        "huà shī"
+       ]
+      ],
+      "cau": [
+       [
+        "今天吃___饺子，好不好？",
+        "jīn tiān chī _ jiǎo zi hǎo bù hǎo",
+        "鱼肉",
+        "Hôm nay ăn sủi cảo nhân cá nhé, được không?"
+       ],
+       [
+        "我认识那个___。",
+        "wǒ rèn shi nà ge _",
+        "画师",
+        "Tôi quen người họa sĩ đó."
+       ],
+       [
+        "这是姐姐新买的___。",
+        "zhè shì jiě jie xīn mǎi de _",
+        "运动服",
+        "Đây là bộ đồ thể thao chị gái mới mua."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+    "hinh": [
+     "bt-07-d1-A",
+     "bt-07-d1-B",
+     "bt-07-d1-C",
+     "bt-07-d1-D"
+    ],
+    "cau": [
+     [
+      "他字写得很漂亮。",
+      "tā zì xiě de hěn piào liang",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "C",
+      "Anh ấy viết chữ rất đẹp. (tranh chữ 茶 viết bút lông bên bộ ấm trà)"
+     ],
+     [
+      "孩子们玩得很高兴。",
+      "hái zi men wán de hěn gāo xìng",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "A",
+      "Bọn trẻ chơi rất vui. (tranh trẻ em đội mũ tiệc phóng máy bay giấy)"
+     ],
+     [
+      "她一有时间就去旅游。",
+      "tā yī yǒu shí jiān jiù qù lǚ yóu",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "B",
+      "Hễ có thời gian là cô ấy đi du lịch. (tranh cô gái chụp ảnh trước tường thành cổ)"
+     ]
+    ]
+   },
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "往",
+        "wǎng"
+       ],
+       [
+        "爱好",
+        "ài hào"
+       ],
+       [
+        "运动",
+        "yùn dòng"
+       ],
+       [
+        "跑步",
+        "pǎo bù"
+       ],
+       [
+        "完",
+        "wán"
+       ]
+      ],
+      "cau": [
+       [
+        "你___前走，那边有一个公交站。",
+        "nǐ _ qián zǒu nà biān yǒu yī ge gōng jiāo zhàn",
+        "往",
+        "Bạn đi thẳng về phía trước, bên kia có một trạm xe buýt."
+       ],
+       [
+        "爷爷、奶奶的___是看书、画画和写字。",
+        "yé ye nǎi nai de _ shì kàn shū huà huà hé xiě zì",
+        "爱好",
+        "Sở thích của ông bà là đọc sách, vẽ tranh và viết chữ."
+       ],
+       [
+        "女：你的爱好是什么？男：我喜欢运动，游泳、___什么的。",
+        "nǚ nǐ de ài hào shì shén me nán wǒ xǐ huan yùn dòng yóu yǒng _ shén me de",
+        "跑步",
+        "Nữ: Sở thích của bạn là gì? Nam: Mình thích vận động, bơi lội, chạy bộ các kiểu."
+       ],
+       [
+        "男：我们叫小李一起去打篮球吧？女：他不爱___，还是我们去打吧。",
+        "nán wǒ men jiào Xiǎo Lǐ yī qǐ qù dǎ lán qiú ba nǚ tā bù ài _ hái shi wǒ men qù dǎ ba",
+        "运动",
+        "Nam: Mình rủ Tiểu Lý cùng đi chơi bóng rổ nhé? Nữ: Cậu ấy không thích vận động, thôi hai chúng mình đi chơi đi."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+    "chung": [
+     [
+      "鱼做得很好，这两个菜也可以。",
+      "yú zuò de hěn hǎo zhè liǎng ge cài yě kě yǐ"
+     ],
+     [
+      "会，但踢得不太好。",
+      "huì dàn tī de bù tài hǎo"
+     ],
+     [
+      "那我们出去运动运动吧。",
+      "nà wǒ men chū qù yùn dòng yùn dòng ba"
+     ],
+     [
+      "是，我一下班就过来。",
+      "shì wǒ yī xià bān jiù guò lái"
+     ],
+     [
+      "他出去了，一会儿就回来。",
+      "tā chū qù le yī huìr _ jiù huí lái"
+     ]
+    ],
+    "cau": [
+     [
+      "你会踢球吗？",
+      "nǐ huì tī qiú ma",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "B",
+      "Bạn biết đá bóng không? — Biết, nhưng đá không giỏi lắm."
+     ],
+     [
+      "今天晚上的菜怎么样？",
+      "jīn tiān wǎn shang de cài zěn me yàng",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "A",
+      "Món ăn tối nay thế nào? — Cá làm rất ngon, hai món này cũng được."
+     ],
+     [
+      "你每天都来这儿游泳吗？",
+      "nǐ měi tiān dōu lái zhèr _ yóu yǒng ma",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "D",
+      "Ngày nào bạn cũng đến đây bơi à? — Đúng, tan làm là tôi qua đây ngay."
+     ],
+     [
+      "你们不要在家看电视、玩手机了。",
+      "nǐ men bù yào zài jiā kàn diàn shì wán shǒu jī le",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "C",
+      "Các con đừng ở nhà xem tivi, chơi điện thoại nữa. — Vậy chúng con ra ngoài vận động một chút nhé."
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+    "cau": [
+     [
+      "朋友们都知道我是学中文的，他们问我中文说得怎么样，我会跟他们说不太好，但我的中文老师觉得我说得不错。老师觉得他的中文怎么样？",
+      "péng you men dōu zhī dào wǒ shì xué Zhōng wén de tā men wèn wǒ Zhōng wén shuō de zěn me yàng wǒ huì gēn tā men shuō bù tài hǎo dàn wǒ de Zhōng wén lǎo shī jué de wǒ shuō de bù cuò lǎo shī jué de tā de Zhōng wén zěn me yàng",
+      [
+       [
+        "不错",
+        "bù cuò"
+       ],
+       [
+        "不好",
+        "bù hǎo"
+       ],
+       [
+        "不太好",
+        "bù tài hǎo"
+       ]
+      ],
+      "A",
+      "Bạn bè đều biết tôi học tiếng Trung; họ hỏi tôi nói thế nào thì tôi bảo không giỏi lắm, nhưng cô giáo tiếng Trung thấy tôi nói khá tốt. Cô giáo thấy tiếng Trung của cậu ấy thế nào? — Khá tốt."
+     ],
+     [
+      "我喜欢旅游，一有时间就往外跑。我去过泰国、加拿大，但我还没去过中国。今年我想去中国看一看。他想去哪儿旅游？",
+      "wǒ xǐ huan lǚ yóu yī yǒu shí jiān jiù wǎng wài pǎo wǒ qù guo Tài guó Jiā ná dà dàn wǒ hái méi qù guo Zhōng guó jīn nián wǒ xiǎng qù Zhōng guó kàn yī kàn tā xiǎng qù nǎr _ lǚ yóu",
+      [
+       [
+        "泰国",
+        "Tài guó"
+       ],
+       [
+        "中国",
+        "Zhōng guó"
+       ],
+       [
+        "加拿大",
+        "Jiā ná dà"
+       ]
+      ],
+      "B",
+      "Tôi thích du lịch, hễ rảnh là đi ra ngoài; tôi đã đến Thái Lan, Canada nhưng chưa đến Trung Quốc, năm nay tôi muốn đi Trung Quốc xem sao. Cậu ấy muốn đi du lịch ở đâu? — Trung Quốc."
+     ],
+     [
+      "今天是奶奶的80岁生日。爸爸、妈妈从早上起床就开始准备饭菜，有鱼、肉什么的，妈妈还做了长长的生日面。奶奶说这个生日过得很高兴。生日面是谁做的？",
+      "jīn tiān shì nǎi nai de bāshí suì shēng rì bà ba mā ma cóng zǎo shang qǐ chuáng jiù kāi shǐ zhǔn bèi fàn cài yǒu yú ròu shén me de mā ma hái zuò le cháng cháng de shēng rì miàn nǎi nai shuō zhè ge shēng rì guò de hěn gāo xìng shēng rì miàn shì shéi zuò de",
+      [
+       [
+        "爸爸",
+        "bà ba"
+       ],
+       [
+        "爷爷",
+        "yé ye"
+       ],
+       [
+        "妈妈",
+        "mā ma"
+       ]
+      ],
+      "C",
+      "Hôm nay là sinh nhật 80 tuổi của bà; bố mẹ từ sáng dậy đã chuẩn bị cơm nước, có cá, thịt…, mẹ còn làm mì trường thọ thật dài; bà nói sinh nhật này rất vui. Mì sinh nhật do ai làm? — Mẹ."
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+    "luaChonThuong": true,
+    "cau": [
+     [
+      "往前：往 = ？ + 主",
+      "wǎng qián wǎng zhǔ",
+      [
+       "彳",
+       "王",
+       "⻊",
+       "十"
+      ],
+      "A",
+      "往 = 彳 + 主"
+     ],
+     [
+      "跑步：跑 = ？ + 包",
+      "pǎo bù pǎo bāo",
+      [
+       "彳",
+       "王",
+       "⻊",
+       "十"
+      ],
+      "C",
+      "跑 = ⻊ + 包"
+     ],
+     [
+      "篮球：球 = ？ + 求",
+      "lán qiú qiú qiú",
+      [
+       "彳",
+       "王",
+       "⻊",
+       "十"
+      ],
+      "B",
+      "球 = 王 + 求"
+     ]
+    ]
+   },
+   {
+    "loai": "tra-loi-tu-do",
+    "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+    "cau": [
+     [
+      "你汉字写（___）怎么样？",
+      "nǐ Hàn zì xiě _ zěn me yàng",
+      "你汉字写得怎么样？",
+      "nǐ Hàn zì xiě de zěn me yàng",
+      "Bạn viết chữ Hán thế nào?",
+      {
+       "goiY": "Chữ cần viết đọc là de"
+      }
+     ],
+     [
+      "我爸爸的（___）好是游泳。",
+      "wǒ bà ba de _ hào shì yóu yǒng",
+      "我爸爸的爱好是游泳。",
+      "wǒ bà ba de ài hào shì yóu yǒng",
+      "Sở thích của bố tôi là bơi lội.",
+      {
+       "goiY": "Chữ cần viết đọc là ài"
+      }
+     ],
+     [
+      "我现在在足球场（___）球呢。",
+      "wǒ xiàn zài zài zú qiú chǎng _ qiú ne",
+      "我现在在足球场踢球呢。",
+      "wǒ xiàn zài zài zú qiú chǎng tī qiú ne",
+      "Bây giờ tôi đang đá bóng ở sân bóng đá.",
+      {
+       "goiY": "Chữ cần viết đọc là tī"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "8": {
+  "anhCat": {
+   "bt-08-d1-A": [
+    78,
+    0.227,
+    0.255,
+    0.441,
+    0.343
+   ],
+   "bt-08-d1-B": [
+    78,
+    0.635,
+    0.254,
+    0.849,
+    0.342
+   ],
+   "bt-08-d1-C": [
+    78,
+    0.227,
+    0.376,
+    0.442,
+    0.464
+   ],
+   "bt-08-d1-D": [
+    78,
+    0.714,
+    0.369,
+    0.796,
+    0.466
+   ]
+  },
+  "nhom": [
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Mở rộng từ: 丈夫 + 妻子 → 夫妻, 桌子 + 椅子 → 桌椅, 茶 + 饭馆 → 茶馆. Điền từ mới vào câu",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "夫妻",
+        "fū qī"
+       ],
+       [
+        "桌椅",
+        "zhuō yǐ"
+       ],
+       [
+        "茶馆",
+        "chá guǎn"
+       ]
+      ],
+      "cau": [
+       [
+        "今天下午我们去___喝茶吧。",
+        "jīn tiān xià wǔ wǒ men qù _ hē chá ba",
+        "茶馆",
+        "Chiều nay chúng ta đến quán trà uống trà nhé."
+       ],
+       [
+        "教室里的___都很新，也很舒服。",
+        "jiào shì li de _ dōu hěn xīn yě hěn shū fu",
+        "桌椅",
+        "Bàn ghế trong lớp học đều rất mới, ngồi cũng rất thoải mái."
+       ],
+       [
+        "他们___两个每星期都会来这家饭馆吃饭。",
+        "tā men _ liǎng ge měi xīng qī dōu huì lái zhè jiā fàn guǎn chī fàn",
+        "夫妻",
+        "Hai vợ chồng họ tuần nào cũng đến quán này ăn cơm."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+    "hinh": [
+     "bt-08-d1-A",
+     "bt-08-d1-B",
+     "bt-08-d1-C",
+     "bt-08-d1-D"
+    ],
+    "cau": [
+     [
+      "你看看手表，都几点了？",
+      "nǐ kàn kan shǒu biǎo dōu jǐ diǎn le",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "B",
+      "Bạn xem đồng hồ đi, mấy giờ rồi? (tranh tay chỉ vào đồng hồ đeo tay)"
+     ],
+     [
+      "我点了几个菜，还要了一条鱼。",
+      "wǒ diǎn le jǐ ge cài hái yào le yī tiáo yú",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "C",
+      "Tôi gọi mấy món, còn gọi thêm một con cá. (tranh bàn ăn có đĩa cá)"
+     ],
+     [
+      "你往左边走，一会儿就能看见那家商场。",
+      "nǐ wǎng zuǒ bian zǒu yī huìr _ jiù néng kàn jiàn nà jiā shāng chǎng",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "A",
+      "Bạn đi về bên trái, một lát là thấy trung tâm thương mại đó. (tranh biển báo rẽ trái)"
+     ]
+    ]
+   },
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "点",
+        "diǎn"
+       ],
+       [
+        "手表",
+        "shǒu biǎo"
+       ],
+       [
+        "右边",
+        "yòu bian"
+       ],
+       [
+        "饭馆",
+        "fàn guǎn"
+       ],
+       [
+        "完",
+        "wán"
+       ]
+      ],
+      "cau": [
+       [
+        "丈夫跟妻子看完电影就去___吃饭了。",
+        "zhàng fu gēn qī zi kàn wán diàn yǐng jiù qù _ chī fàn le",
+        "饭馆",
+        "Chồng và vợ xem phim xong thì đi quán ăn cơm."
+       ],
+       [
+        "你看看，我___这个人是不是你的中学同学？",
+        "nǐ kàn kan wǒ _ zhè ge rén shì bù shì nǐ de zhōng xué tóng xué",
+        "右边",
+        "Bạn xem này, người bên phải tôi có phải bạn học cấp hai của bạn không?"
+       ],
+       [
+        "女：我___了一条鱼。男：好，我看看再要点儿什么。",
+        "nǚ wǒ _ le yī tiáo yú nán hǎo wǒ kàn kan zài yào diǎnr _ shén me",
+        "点",
+        "Nữ: Em gọi một con cá rồi. Nam: Được, để anh xem gọi thêm gì nữa."
+       ],
+       [
+        "男：你们今天做什么了？女：我们去新开的商场买了一块___。",
+        "nán nǐ men jīn tiān zuò shén me le nǚ wǒ men qù xīn kāi de shāng chǎng mǎi le yī kuài _",
+        "手表",
+        "Nam: Hôm nay các em làm gì? Nữ: Bọn em đến trung tâm thương mại mới mở mua một cái đồng hồ đeo tay."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+    "chung": [
+     [
+      "我觉得比昨天冷。",
+      "wǒ jué de bǐ zuó tiān lěng"
+     ],
+     [
+      "是啊，网上的东西比超市的便宜。",
+      "shì a wǎng shang de dōng xi bǐ chāo shì de pián yi"
+     ],
+     [
+      "没事，你来了我们再点菜。",
+      "méi shì nǐ lái le wǒ men zài diǎn cài"
+     ],
+     [
+      "我准备给她唱个歌，歌的名字叫《爱你一万年》。",
+      "wǒ zhǔn bèi gěi tā chàng ge gē gē de míng zi jiào ài nǐ yī wàn nián"
+     ],
+     [
+      "他出去了，一会儿就回来。",
+      "tā chū qù le yī huìr _ jiù huí lái"
+     ]
+    ],
+    "cau": [
+     [
+      "这些都是在网上买的吗？",
+      "zhè xiē dōu shì zài wǎng shang mǎi de ma",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "B",
+      "Mấy thứ này đều mua trên mạng à? — Đúng vậy, đồ trên mạng rẻ hơn ở siêu thị."
+     ],
+     [
+      "今天天气怎么样？",
+      "jīn tiān tiān qì zěn me yàng",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "A",
+      "Thời tiết hôm nay thế nào? — Tôi thấy lạnh hơn hôm qua."
+     ],
+     [
+      "不好意思，我一会儿就到。",
+      "bù hǎo yì si wǒ yī huìr _ jiù dào",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "C",
+      "Xin lỗi, một lát nữa tôi đến. — Không sao, bạn đến rồi chúng ta gọi món."
+     ],
+     [
+      "今天是我妻子的生日。",
+      "jīn tiān shì wǒ qī zi de shēng rì",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "D",
+      "Hôm nay là sinh nhật vợ tôi. — Tôi định hát tặng cô ấy một bài, tên là \"Yêu em vạn năm\"."
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+    "cau": [
+     [
+      "这几天天气都很冷，今天比昨天更冷。但是爸爸还是早早地叫我起床，让我跟他一起去跑步。爸爸早早叫他起床去做什么？",
+      "zhè jǐ tiān tiān qì dōu hěn lěng jīn tiān bǐ zuó tiān gèng lěng dàn shì bà ba hái shi zǎo zǎo de jiào wǒ qǐ chuáng ràng wǒ gēn tā yī qǐ qù pǎo bù bà ba zǎo zǎo jiào tā qǐ chuáng qù zuò shén me",
+      [
+       [
+        "看病",
+        "kàn bìng"
+       ],
+       [
+        "跑步",
+        "pǎo bù"
+       ],
+       [
+        "吃早饭",
+        "chī zǎo fàn"
+       ]
+      ],
+      "B",
+      "Mấy hôm nay trời đều lạnh, hôm nay còn lạnh hơn hôm qua, nhưng bố vẫn gọi tôi dậy từ sớm, bảo tôi cùng bố đi chạy bộ. Bố gọi cậu ấy dậy sớm để làm gì? — Đi chạy bộ."
+     ],
+     [
+      "今天我是坐出租车去的公司，一个人坐在车上玩玩手机、听听歌，很快就到了。但是不能每天都坐出租车，因为坐出租车比坐公交车贵。他觉得坐出租车怎么样？",
+      "jīn tiān wǒ shì zuò chū zū chē qù de gōng sī yī ge rén zuò zài chē shang wán wán shǒu jī tīng tīng gē hěn kuài jiù dào le dàn shì bù néng měi tiān dōu zuò chū zū chē yīn wèi zuò chū zū chē bǐ zuò gōng jiāo chē guì tā jué de zuò chū zū chē zěn me yàng",
+      [
+       [
+        "很贵",
+        "hěn guì"
+       ],
+       [
+        "没意思",
+        "méi yì si"
+       ],
+       [
+        "不太快",
+        "bù tài kuài"
+       ]
+      ],
+      "A",
+      "Hôm nay tôi đi taxi đến công ty, một mình ngồi trên xe chơi điện thoại, nghe nhạc, chẳng mấy chốc đã đến; nhưng không thể ngày nào cũng đi taxi vì đi taxi đắt hơn xe buýt. Cậu ấy thấy đi taxi thế nào? — Rất đắt."
+     ],
+     [
+      "我喜欢请朋友们来家里吃饭，但是我不会做菜，所以每次我都在网上点好菜，让他们送家里来。鱼啊肉啊什么的都可以点，比自己做的还好吃。朋友来家里吃饭，他会：",
+      "wǒ xǐ huan qǐng péng you men lái jiā li chī fàn dàn shì wǒ bù huì zuò cài suǒ yǐ měi cì wǒ dōu zài wǎng shang diǎn hǎo cài ràng tā men sòng jiā li lái yú a ròu a shén me de dōu kě yǐ diǎn bǐ zì jǐ zuò de hái hǎo chī péng you lái jiā li chī fàn tā huì",
+      [
+       [
+        "自己做",
+        "zì jǐ zuò"
+       ],
+       [
+        "去饭馆买",
+        "qù fàn guǎn mǎi"
+       ],
+       [
+        "在网上点",
+        "zài wǎng shang diǎn"
+       ]
+      ],
+      "C",
+      "Tôi thích mời bạn bè đến nhà ăn cơm nhưng tôi không biết nấu, nên lần nào cũng đặt món trên mạng cho họ giao đến nhà; cá, thịt gì cũng đặt được, còn ngon hơn tự nấu. Bạn bè đến nhà ăn cơm thì anh ấy sẽ: — Đặt món trên mạng."
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+    "luaChonThuong": true,
+    "cau": [
+     [
+      "虽然：然 = 肰 + ？",
+      "suī rán rán rán",
+      [
+       "灬",
+       "艹",
+       "饣",
+       "十"
+      ],
+      "A",
+      "然 = 肰 + 灬"
+     ],
+     [
+      "花钱：花 = ？ + 化",
+      "huā qián huā huà",
+      [
+       "灬",
+       "艹",
+       "饣",
+       "十"
+      ],
+      "B",
+      "花 = 艹 + 化"
+     ],
+     [
+      "饭馆：饭 = ？ + 反",
+      "fàn guǎn fàn fǎn",
+      [
+       "灬",
+       "艹",
+       "饣",
+       "十"
+      ],
+      "C",
+      "饭 = 饣 + 反"
+     ]
+    ]
+   },
+   {
+    "loai": "tra-loi-tu-do",
+    "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+    "cau": [
+     [
+      "小王坐在小红的左（___）。",
+      "Xiǎo Wáng zuò zài Xiǎo hóng de zuǒ _",
+      "小王坐在小红的左边。",
+      "Xiǎo Wáng zuò zài Xiǎo hóng de zuǒ bian",
+      "Tiểu Vương ngồi bên trái Tiểu Hồng.",
+      {
+       "goiY": "Chữ cần viết đọc là bian"
+      }
+     ],
+     [
+      "今天他们（___）了很多菜。",
+      "jīn tiān tā men _ le hěn duō cài",
+      "今天他们点了很多菜。",
+      "jīn tiān tā men diǎn le hěn duō cài",
+      "Hôm nay họ gọi rất nhiều món.",
+      {
+       "goiY": "Chữ cần viết đọc là diǎn"
+      }
+     ],
+     [
+      "红色的衣服（___）黑色的贵。",
+      "hóng sè de yī fu _ hēi sè de guì",
+      "红色的衣服比黑色的贵。",
+      "hóng sè de yī fu bǐ hēi sè de guì",
+      "Áo màu đỏ đắt hơn áo màu đen.",
+      {
+       "goiY": "Chữ cần viết đọc là bǐ"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "9": {
+  "anhCat": {
+   "bt-09-d1-A": [
+    88,
+    0.241,
+    0.253,
+    0.456,
+    0.341
+   ],
+   "bt-09-d1-B": [
+    88,
+    0.649,
+    0.252,
+    0.865,
+    0.339
+   ],
+   "bt-09-d1-C": [
+    88,
+    0.241,
+    0.374,
+    0.456,
+    0.461
+   ],
+   "bt-09-d1-D": [
+    88,
+    0.727,
+    0.368,
+    0.809,
+    0.464
+   ]
+  },
+  "nhom": [
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Mở rộng từ: 咖啡 + 商店 → 咖啡店, 男孩儿 + 学生 → 男生, 咖啡 + 杯子 → 咖啡杯. Điền từ mới vào câu",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "咖啡店",
+        "kā fēi diàn"
+       ],
+       [
+        "男生",
+        "nán shēng"
+       ],
+       [
+        "咖啡杯",
+        "kā fēi bēi"
+       ]
+      ],
+      "cau": [
+       [
+        "您好，这个___多少钱？",
+        "nín hǎo zhè ge _ duō shao qián",
+        "咖啡杯",
+        "Chào anh/chị, cái cốc cà phê này bao nhiêu tiền?"
+       ],
+       [
+        "我认识那个___，我们是同学。",
+        "wǒ rèn shi nà ge _ wǒ men shì tóng xué",
+        "男生",
+        "Tôi quen bạn nam đó, chúng tôi là bạn cùng lớp."
+       ],
+       [
+        "我有点儿累了，我们去___里休息一下吧。",
+        "wǒ yǒu diǎnr _ lèi le wǒ men qù _ lǐ xiū xi yī xià ba",
+        "咖啡店",
+        "Mình hơi mệt rồi, chúng ta vào quán cà phê nghỉ một chút đi."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+    "hinh": [
+     "bt-09-d1-A",
+     "bt-09-d1-B",
+     "bt-09-d1-C",
+     "bt-09-d1-D"
+    ],
+    "cau": [
+     [
+      "商场旁边是一家饭馆。",
+      "shāng chǎng páng biān shì yī jiā fàn guǎn",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "C",
+      "Bên cạnh trung tâm thương mại là một quán ăn. (tranh bên trong quán ăn có bàn ghế)"
+     ],
+     [
+      "那个男孩儿坐在咖啡店门口看书。",
+      "nà ge nán háir _ zuò zài kā fēi diàn mén kǒu kàn shū",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "B",
+      "Cậu con trai đó ngồi đọc sách ở cửa quán cà phê. (tranh chàng trai đọc sách cạnh cốc cà phê)"
+     ],
+     [
+      "学校离家很近，所以他们每天一起走路上学。",
+      "xué xiào lí jiā hěn jìn suǒ yǐ tā men měi tiān yī qǐ zǒu lù shàng xué",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "A",
+      "Trường ở gần nhà nên ngày nào họ cũng cùng nhau đi bộ đến trường. (tranh học sinh đeo cặp đi bộ)"
+     ]
+    ]
+   },
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "离",
+        "lí"
+       ],
+       [
+        "周",
+        "zhōu"
+       ],
+       [
+        "走路",
+        "zǒu lù"
+       ],
+       [
+        "这样",
+        "zhè yàng"
+       ],
+       [
+        "完",
+        "wán"
+       ]
+      ],
+      "cau": [
+       [
+        "你看，我___写，对吗？",
+        "nǐ kàn wǒ _ xiě duì ma",
+        "这样",
+        "Bạn xem, mình viết thế này có đúng không?"
+       ],
+       [
+        "车站___酒店很近，从酒店出去往左边走五分钟就能到。",
+        "chē zhàn _ jiǔ diàn hěn jìn cóng jiǔ diàn chū qù wǎng zuǒ bian zǒu wǔ fēn zhōng jiù néng dào",
+        "离",
+        "Bến xe cách khách sạn rất gần, từ khách sạn ra rẽ trái đi năm phút là tới."
+       ],
+       [
+        "女：下___我休息，我们出去旅游吧。男：你休息几天？时间长我们可以去上海。",
+        "nǚ xià _ wǒ xiū xi wǒ men chū qù lǚ yóu ba nán nǐ xiū xi jǐ tiān shí jiān cháng wǒ men kě yǐ qù Shàng hǎi",
+        "周",
+        "Nữ: Tuần sau em được nghỉ, chúng ta đi du lịch đi. Nam: Em nghỉ mấy ngày? Nếu lâu thì mình có thể đi Thượng Hải."
+       ],
+       [
+        "男：你每天怎么上下班？女：因为公司离家很近，所以我每天___上下班。",
+        "nán nǐ měi tiān zěn me shàng xià bān nǚ yīn wèi gōng sī lí jiā hěn jìn suǒ yǐ wǒ měi tiān _ shàng xià bān",
+        "走路",
+        "Nam: Hằng ngày bạn đi làm bằng gì? Nữ: Vì công ty gần nhà nên ngày nào tôi cũng đi bộ đi làm."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+    "chung": [
+     [
+      "来了两周了。",
+      "lái le liǎng zhōu le"
+     ],
+     [
+      "没问题，这儿没人。",
+      "méi wèn tí zhèr _ méi rén"
+     ],
+     [
+      "不知道为什么，我觉得没有昨天好。",
+      "bù zhī dào wèi shén me wǒ jué de méi yǒu zuó tiān hǎo"
+     ],
+     [
+      "你都看了一天了，休息休息吧。",
+      "nǐ dōu kàn le yī tiān le xiū xi xiū xi ba"
+     ],
+     [
+      "他出去了，一会儿就回来。",
+      "tā chū qù le yī huìr _ jiù huí lái"
+     ]
+    ],
+    "cau": [
+     [
+      "这本书真有意思。",
+      "zhè běn shū zhēn yǒu yì si",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "D",
+      "Quyển sách này hay thật. — Bạn đọc cả ngày rồi, nghỉ ngơi chút đi."
+     ],
+     [
+      "你今天好点儿了吧？",
+      "nǐ jīn tiān hǎo diǎnr _ le ba",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "C",
+      "Hôm nay bạn đỡ hơn rồi chứ? — Không biết sao, tôi thấy không bằng hôm qua."
+     ],
+     [
+      "我可以坐在你旁边吗？",
+      "wǒ kě yǐ zuò zài nǐ páng biān ma",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "B",
+      "Tôi ngồi cạnh bạn được không? — Được chứ, chỗ này không có ai."
+     ],
+     [
+      "你什么时候来上海的？",
+      "nǐ shén me shí hou lái Shàng hǎi de",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "A",
+      "Bạn đến Thượng Hải lúc nào? — Đến được hai tuần rồi."
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+    "cau": [
+     [
+      "我家离爷爷、奶奶家不远，我每个星期六都去。每次奶奶都会给我做好吃的，爷爷会跟我一起看书、写字。爷爷：",
+      "wǒ jiā lí yé ye nǎi nai jiā bù yuǎn wǒ měi ge xīng qī liù dōu qù měi cì nǎi nai dōu huì gěi wǒ zuò hǎo chī de yé ye huì gēn wǒ yī qǐ kàn shū xiě zì yé ye",
+      [
+       [
+        "走路来看他",
+        "zǒu lù lái kàn tā"
+       ],
+       [
+        "给他做吃的",
+        "gěi tā zuò chī de"
+       ],
+       [
+        "和他一起学习",
+        "hé tā yī qǐ xué xí"
+       ]
+      ],
+      "C",
+      "Nhà tôi không xa nhà ông bà, thứ Bảy nào tôi cũng sang; lần nào bà cũng nấu đồ ngon cho tôi, ông thì cùng tôi đọc sách, viết chữ. Ông: — Cùng cậu ấy học."
+     ],
+     [
+      "老师打来电话，说我儿子不舒服，让我过去接孩子。我公司离儿子的学校很近，走十分钟就到了。我走到学校，就看见儿子已经在门口等我了。他是怎么去儿子学校的？",
+      "lǎo shī dǎ lái diàn huà shuō wǒ ér zi bù shū fu ràng wǒ guò qù jiē hái zi wǒ gōng sī lí ér zi de xué xiào hěn jìn zǒu shí fēn zhōng jiù dào le wǒ zǒu dào xué xiào jiù kàn jiàn ér zi yǐ jīng zài mén kǒu děng wǒ le tā shì zěn me qù ér zi xué xiào de",
+      [
+       [
+        "走路",
+        "zǒu lù"
+       ],
+       [
+        "跑步",
+        "pǎo bù"
+       ],
+       [
+        "打车",
+        "dǎ chē"
+       ]
+      ],
+      "A",
+      "Cô giáo gọi điện nói con trai tôi không khỏe, bảo tôi đến đón; công ty tôi gần trường con, đi mười phút là tới; tôi đi bộ đến trường thì thấy con đã đợi ở cổng. Anh ấy đến trường con bằng cách nào? — Đi bộ."
+     ],
+     [
+      "我女儿今年15岁，她爱好运动，一下课就去打篮球，所以个子高高的，很多男同学都没她高。女儿喜欢做什么？",
+      "wǒ nǚ ér jīn nián shíwǔ suì tā ài hào yùn dòng yī xià kè jiù qù dǎ lán qiú suǒ yǐ gè zi gāo gāo de hěn duō nán tóng xué dōu méi tā gāo nǚ ér xǐ huan zuò shén me",
+      [
+       [
+        "上课",
+        "shàng kè"
+       ],
+       [
+        "睡觉",
+        "shuì jiào"
+       ],
+       [
+        "打篮球",
+        "dǎ lán qiú"
+       ]
+      ],
+      "C",
+      "Con gái tôi năm nay 15 tuổi, thích thể thao, tan học là đi chơi bóng rổ nên dáng người cao, nhiều bạn nam còn không cao bằng cháu. Con gái thích làm gì? — Chơi bóng rổ."
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+    "luaChonThuong": true,
+    "cau": [
+     [
+      "走路：路 = ？ + 各",
+      "zǒu lù lù gè",
+      [
+       "⻊",
+       "木",
+       "方",
+       "十"
+      ],
+      "A",
+      "路 = ⻊ + 各"
+     ],
+     [
+      "这样：样 = ？ + 羊",
+      "zhè yàng yàng yáng",
+      [
+       "⻊",
+       "木",
+       "方",
+       "十"
+      ],
+      "B",
+      "样 = 木 + 羊"
+     ],
+     [
+      "旁边：旁 = …… + ？",
+      "páng biān páng _",
+      [
+       "⻊",
+       "木",
+       "方",
+       "十"
+      ],
+      "C",
+      "旁 = phần trên + 方"
+     ]
+    ]
+   },
+   {
+    "loai": "tra-loi-tu-do",
+    "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+    "cau": [
+     [
+      "我的（___）子比爸爸还高。",
+      "wǒ de _ zi bǐ bà ba hái gāo",
+      "我的个子比爸爸还高。",
+      "wǒ de gè zi bǐ bà ba hái gāo",
+      "Tôi còn cao hơn cả bố.",
+      {
+       "goiY": "Chữ cần viết đọc là gè"
+      }
+     ],
+     [
+      "我的手表（___）了。",
+      "wǒ de shǒu biǎo _ le",
+      "我的手表坏了。",
+      "wǒ de shǒu biǎo huài le",
+      "Đồng hồ của tôi hỏng rồi.",
+      {
+       "goiY": "Chữ cần viết đọc là huài"
+      }
+     ],
+     [
+      "丈夫这两（___）太忙了，每天都很晚回家。",
+      "zhàng fu zhè liǎng _ tài máng le měi tiān dōu hěn wǎn huí jiā",
+      "丈夫这两周太忙了，每天都很晚回家。",
+      "zhàng fu zhè liǎng zhōu tài máng le měi tiān dōu hěn wǎn huí jiā",
+      "Hai tuần nay chồng tôi bận quá, ngày nào cũng về nhà rất muộn.",
+      {
+       "goiY": "Chữ cần viết đọc là zhōu"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "10": {
+  "anhCat": {
+   "bt-10-d1-A": [
+    98,
+    0.242,
+    0.259,
+    0.456,
+    0.347
+   ],
+   "bt-10-d1-B": [
+    98,
+    0.647,
+    0.259,
+    0.86,
+    0.347
+   ],
+   "bt-10-d1-C": [
+    98,
+    0.242,
+    0.38,
+    0.456,
+    0.467
+   ],
+   "bt-10-d1-D": [
+    98,
+    0.702,
+    0.373,
+    0.809,
+    0.472
+   ]
+  },
+  "nhom": [
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Mở rộng từ: 说话 + 错 → 说错, 门 + 后面 → 门后, 汉字 + 本子 → 汉字本. Điền từ mới vào câu",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "说错",
+        "shuō cuò"
+       ],
+       [
+        "门后",
+        "mén hòu"
+       ],
+       [
+        "汉字本",
+        "Hàn zì běn"
+       ]
+      ],
+      "cau": [
+       [
+        "你看见我的___了吗？",
+        "nǐ kàn jiàn wǒ de _ le ma",
+        "汉字本",
+        "Bạn có thấy quyển vở tập viết chữ Hán của tôi không?"
+       ],
+       [
+        "考试一点开始，不是七点，她___了。",
+        "kǎo shì yī diǎn kāi shǐ bù shì qī diǎn tā _ le",
+        "说错",
+        "Kỳ thi bắt đầu lúc một giờ, không phải bảy giờ, cô ấy nói nhầm rồi."
+       ],
+       [
+        "篮球在___，你别忘了拿。",
+        "lán qiú zài _ nǐ bié wàng le ná",
+        "门后",
+        "Quả bóng rổ ở sau cửa, bạn đừng quên mang theo nhé."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+    "hinh": [
+     "bt-10-d1-A",
+     "bt-10-d1-B",
+     "bt-10-d1-C",
+     "bt-10-d1-D"
+    ],
+    "cau": [
+     [
+      "就要开学了，今天我去买了一个新书包。",
+      "jiù yào kāi xué le jīn tiān wǒ qù mǎi le yī ge xīn shū bāo",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "C",
+      "Sắp khai giảng rồi, hôm nay tôi đi mua một cái cặp sách mới. (tranh cậu bé chọn cặp trong cửa hàng)"
+     ],
+     [
+      "请帮我拿一下本子。",
+      "qǐng bāng wǒ ná yī xià běn zi",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "A",
+      "Làm ơn lấy giúp tôi quyển vở. (tranh quyển vở gáy lò xo)"
+     ],
+     [
+      "这次考试我考得非常好。",
+      "zhè cì kǎo shì wǒ kǎo de fēi cháng hǎo",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "B",
+      "Lần thi này tôi làm bài rất tốt. (tranh bé gái cầm bài thi điểm 优)"
+     ]
+    ]
+   },
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "题",
+        "tí"
+       ],
+       [
+        "考试",
+        "kǎo shì"
+       ],
+       [
+        "本子",
+        "běn zi"
+       ],
+       [
+        "后面",
+        "hòu miàn"
+       ],
+       [
+        "完",
+        "wán"
+       ]
+      ],
+      "cau": [
+       [
+        "这个___你做错了，再看一下。",
+        "zhè ge _ nǐ zuò cuò le zài kàn yī xià",
+        "题",
+        "Câu này bạn làm sai rồi, xem lại đi."
+       ],
+       [
+        "这是你的___吧？上边有你的名字。",
+        "zhè shì nǐ de _ ba shàng biān yǒu nǐ de míng zi",
+        "本子",
+        "Đây là quyển vở của bạn phải không? Trên đó có tên bạn."
+       ],
+       [
+        "女：这次___你考得怎么样？男：这次比上次好。",
+        "nǚ zhè cì _ nǐ kǎo de zěn me yàng nán zhè cì bǐ shàng cì hǎo",
+        "考试",
+        "Nữ: Kỳ thi lần này bạn làm thế nào? Nam: Lần này tốt hơn lần trước."
+       ],
+       [
+        "男：小红坐在哪儿？女：她个子比我高，坐在我___。",
+        "nán Xiǎo hóng zuò zài nǎr _ nǚ tā gè zi bǐ wǒ gāo zuò zài wǒ _",
+        "后面",
+        "Nam: Tiểu Hồng ngồi ở đâu? Nữ: Bạn ấy cao hơn mình, ngồi phía sau mình."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+    "chung": [
+     [
+      "我二十六号回去。",
+      "wǒ èr shí liù hào huí qù"
+     ],
+     [
+      "我也不知道，你去问问老师吧。",
+      "wǒ yě bù zhī dào nǐ qù wèn wen lǎo shī ba"
+     ],
+     [
+      "都不是，是我自己。",
+      "dōu bù shì shì wǒ zì jǐ"
+     ],
+     [
+      "别去了，我有两个本子，给你一个。",
+      "bié qù le wǒ yǒu liǎng ge běn zi gěi nǐ yī ge"
+     ],
+     [
+      "他出去了，一会儿就回来。",
+      "tā chū qù le yī huìr _ jiù huí lái"
+     ]
+    ],
+    "cau": [
+     [
+      "谁帮你准备的画笔？是爸爸还是妈妈？",
+      "shéi bāng nǐ zhǔn bèi de huà bǐ shì bà ba hái shi mā ma",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "C",
+      "Ai chuẩn bị bút vẽ cho bạn? Bố hay mẹ? — Đều không phải, là tự tôi."
+     ],
+     [
+      "你看，这个题做对了还是做错了？",
+      "nǐ kàn zhè ge tí zuò duì le hái shi zuò cuò le",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "B",
+      "Bạn xem, câu này làm đúng hay sai? — Tôi cũng không biết, bạn đi hỏi thầy cô đi."
+     ],
+     [
+      "我忘了拿本子，现在去商店买一个。",
+      "wǒ wàng le ná běn zi xiàn zài qù shāng diàn mǎi yī ge",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "D",
+      "Tôi quên mang vở, giờ đi cửa hàng mua một quyển. — Đừng đi nữa, tôi có hai quyển, cho bạn một quyển."
+     ],
+     [
+      "快要开学了，你什么时候回来？",
+      "kuài yào kāi xué le nǐ shén me shí hou huí lái",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "A",
+      "Sắp khai giảng rồi, khi nào bạn về? — Ngày 26 tôi về."
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+    "cau": [
+     [
+      "女儿已经上小学了，她学习不错，她的本子我看过，错题不多，字写得也很好。女儿现在：",
+      "nǚ ér yǐ jīng shàng xiǎo xué le tā xué xí bù cuò tā de běn zi wǒ kàn guo cuò tí bù duō zì xiě de yě hěn hǎo nǚ ér xiàn zài",
+      [
+       [
+        "很少写字",
+        "hěn shǎo xiě zì"
+       ],
+       [
+        "是小学生",
+        "shì xiǎo xué sheng"
+       ],
+       [
+        "没有本子",
+        "méi yǒu běn zi"
+       ]
+      ],
+      "B",
+      "Con gái đã học tiểu học rồi, học khá tốt; tôi đã xem vở của con, ít câu sai, chữ viết cũng đẹp. — Con gái bây giờ là học sinh tiểu học."
+     ],
+     [
+      "还有一个星期爷爷就要过生日了。爸爸想去饭馆给爷爷过生日，但是爷爷觉得饭馆的菜没有家里的好吃，所以今年还是在家里过。爷爷要在家里过生日，因为：",
+      "hái yǒu yī ge xīng qī yé ye jiù yào guò shēng rì le bà ba xiǎng qù fàn guǎn gěi yé ye guò shēng rì dàn shì yé ye jué de fàn guǎn de cài méi yǒu jiā li de hǎo chī suǒ yǐ jīn nián hái shi zài jiā li guò yé ye yào zài jiā li guò shēng rì yīn wèi",
+      [
+       [
+        "饭馆人太多",
+        "fàn guǎn rén tài duō"
+       ],
+       [
+        "爸爸不去饭馆",
+        "bà ba bù qù fàn guǎn"
+       ],
+       [
+        "家里的菜好吃",
+        "jiā li de cài hǎo chī"
+       ]
+      ],
+      "C",
+      "Còn một tuần nữa là sinh nhật ông. Bố muốn tổ chức ở nhà hàng, nhưng ông thấy món ở nhà hàng không ngon bằng ở nhà, nên năm nay vẫn tổ chức ở nhà. — Vì món ăn ở nhà ngon."
+     ],
+     [
+      "就要开学了，儿子的笔、本子什么的都没有准备好。我在网上看了看，网上有很多，今天买完，明天就能送到家，真不错！他在网上给儿子买什么？",
+      "jiù yào kāi xué le ér zi de bǐ běn zi shén me de dōu méi yǒu zhǔn bèi hǎo wǒ zài wǎng shang kàn le kàn wǎng shang yǒu hěn duō jīn tiān mǎi wán míng tiān jiù néng sòng dào jiā zhēn bù cuò tā zài wǎng shang gěi ér zi mǎi shén me",
+      [
+       [
+        "笔",
+        "bǐ"
+       ],
+       [
+        "衣服",
+        "yī fu"
+       ],
+       [
+        "电影票",
+        "diàn yǐng piào"
+       ]
+      ],
+      "A",
+      "Sắp khai giảng mà bút, vở… của con trai đều chưa chuẩn bị xong. Tôi xem trên mạng, trên mạng có nhiều lắm, hôm nay mua xong mai đã giao đến nhà, tốt thật! — Mua bút."
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+    "luaChonThuong": true,
+    "cau": [
+     [
+      "写错：错 = ？ + 昔",
+      "xiě cuò cuò xī",
+      [
+       "是",
+       "钅",
+       "⺮",
+       "十"
+      ],
+      "B",
+      "错 = 钅 + 昔"
+     ],
+     [
+      "做题：题 = ？ + 页",
+      "zuò tí tí yè",
+      [
+       "是",
+       "钅",
+       "⺮",
+       "十"
+      ],
+      "A",
+      "题 = 是 + 页"
+     ],
+     [
+      "笑了：笑 = ？ + 夭",
+      "xiào le xiào yāo",
+      [
+       "是",
+       "钅",
+       "⺮",
+       "十"
+      ],
+      "C",
+      "笑 = ⺮ + 夭"
+     ]
+    ]
+   },
+   {
+    "loai": "tra-loi-tu-do",
+    "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+    "cau": [
+     [
+      "你的书包在门（___）面呢。",
+      "nǐ de shū bāo zài mén _ miàn ne",
+      "你的书包在门后面呢。",
+      "nǐ de shū bāo zài mén hòu miàn ne",
+      "Cặp sách của bạn ở sau cửa đấy.",
+      {
+       "goiY": "Chữ cần viết đọc là hòu"
+      }
+     ],
+     [
+      "我们明天就要开（___）了。",
+      "wǒ men míng tiān jiù yào kāi _ le",
+      "我们明天就要开学了。",
+      "wǒ men míng tiān jiù yào kāi xué le",
+      "Ngày mai chúng ta khai giảng rồi.",
+      {
+       "goiY": "Chữ cần viết đọc là xué"
+      }
+     ],
+     [
+      "这个（___）写得对还是错？",
+      "zhè ge _ xiě de duì hái shi cuò",
+      "这个词写得对还是错？",
+      "zhè ge cí xiě de duì hái shi cuò",
+      "Từ này viết đúng hay sai?",
+      {
+       "goiY": "Chữ cần viết đọc là cí"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "11": {
+  "anhCat": {
+   "bt-11-d1-A": [
+    108,
+    0.256,
+    0.259,
+    0.468,
+    0.346
+   ],
+   "bt-11-d1-B": [
+    108,
+    0.661,
+    0.258,
+    0.874,
+    0.344
+   ],
+   "bt-11-d1-C": [
+    108,
+    0.256,
+    0.379,
+    0.469,
+    0.466
+   ],
+   "bt-11-d1-D": [
+    108,
+    0.736,
+    0.372,
+    0.82,
+    0.469
+   ]
+  },
+  "nhom": [
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Mở rộng từ: 身体 + 旁边 → 身旁, 水果 + 药店 → 水果店, 游泳 + 裤子 → 泳裤. Điền từ mới vào câu",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "身旁",
+        "shēn páng"
+       ],
+       [
+        "水果店",
+        "shuǐ guǒ diàn"
+       ],
+       [
+        "泳裤",
+        "yǒng kù"
+       ]
+      ],
+      "cau": [
+       [
+        "妈妈给小明买了一条黑色的___，他很喜欢。",
+        "mā ma gěi Xiǎo míng mǎi le yī tiáo hēi sè de _ tā hěn xǐ huan",
+        "泳裤",
+        "Mẹ mua cho Tiểu Minh một chiếc quần bơi màu đen, cậu ấy rất thích."
+       ],
+       [
+        "我___的那个男孩儿就是你男朋友吧？",
+        "wǒ _ de nà ge nán háir _ jiù shì nǐ nán péng you ba",
+        "身旁",
+        "Cậu con trai bên cạnh tôi là bạn trai của bạn phải không?"
+       ],
+       [
+        "我们问问前边那个人吧，看看去___要往哪边走。",
+        "wǒ men wèn wen qián bian nà ge rén ba kàn kan qù _ yào wǎng nǎ bian zǒu",
+        "水果店",
+        "Chúng ta hỏi người phía trước kia đi, xem đến cửa hàng hoa quả phải đi lối nào."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+    "hinh": [
+     "bt-11-d1-A",
+     "bt-11-d1-B",
+     "bt-11-d1-C",
+     "bt-11-d1-D"
+    ],
+    "cau": [
+     [
+      "这是我们店里最贵的手表。",
+      "zhè shì wǒ men diàn li zuì guì de shǒu biǎo",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "C",
+      "Đây là chiếc đồng hồ đeo tay đắt nhất trong cửa hàng chúng tôi. (tranh đồng hồ)"
+     ],
+     [
+      "下雪时，路上的车都开得很慢。",
+      "xià xuě shí lù shang de chē dōu kāi de hěn màn",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "A",
+      "Khi tuyết rơi, xe trên đường đều chạy rất chậm. (tranh đường tuyết có xe)"
+     ],
+     [
+      "虽然吃了药，但她还是觉得疼。",
+      "suī rán chī le yào dàn tā hái shi jué de téng",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "B",
+      "Tuy đã uống thuốc nhưng cô ấy vẫn thấy đau. (tranh người phụ nữ ôm má)"
+     ]
+    ]
+   },
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "药店",
+        "yào diàn"
+       ],
+       [
+        "疼",
+        "téng"
+       ],
+       [
+        "最",
+        "zuì"
+       ],
+       [
+        "进",
+        "jìn"
+       ],
+       [
+        "完",
+        "wán"
+       ]
+      ],
+      "cau": [
+       [
+        "我一___门就看见爷爷在那儿坐着。",
+        "wǒ yī _ mén jiù kàn jiàn yé ye zài nàr _ zuò zhe",
+        "进",
+        "Tôi vừa vào cửa đã thấy ông đang ngồi ở đó."
+       ],
+       [
+        "我儿子是学校里个子___高的男孩儿。",
+        "wǒ ér zi shì xué xiào li gè zi _ gāo de nán háir _",
+        "最",
+        "Con trai tôi là cậu bé cao nhất trường."
+       ],
+       [
+        "女：你怎么了？男：这几天我晚上没睡好，现在头很___。",
+        "nǚ nǐ zěn me le nán zhè jǐ tiān wǒ wǎn shang méi shuì hǎo xiàn zài tóu hěn _",
+        "疼",
+        "Nữ: Bạn sao vậy? Nam: Mấy hôm nay tối tôi ngủ không ngon, giờ đầu đau quá."
+       ],
+       [
+        "男：请问，这儿有___吗？女：有一个，从这儿往右走，十分钟就到了。",
+        "nán qǐng wèn zhèr _ yǒu _ ma nǚ yǒu yī ge cóng zhèr _ wǎng yòu zǒu shí fēn zhōng jiù dào le",
+        "药店",
+        "Nam: Xin hỏi, ở đây có hiệu thuốc không? Nữ: Có một hiệu, từ đây đi về bên phải, mười phút là tới."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+    "chung": [
+     [
+      "你打电话时，我正在上课呢。",
+      "nǐ dǎ diàn huà shí wǒ zhèng zài shàng kè ne"
+     ],
+     [
+      "没事，我慢点儿开。",
+      "méi shì wǒ màn diǎnr _ kāi"
+     ],
+     [
+      "好的，我会跟他说的。",
+      "hǎo de wǒ huì gēn tā shuō de"
+     ],
+     [
+      "现在没有昨天那么疼了。",
+      "xiàn zài méi yǒu zuó tiān nà me téng le"
+     ],
+     [
+      "他出去了，一会儿就回来。",
+      "tā chū qù le yī huìr _ jiù huí lái"
+     ]
+    ],
+    "cau": [
+     [
+      "你怎么没接电话？",
+      "nǐ zěn me méi jiē diàn huà",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "A",
+      "Sao bạn không nghe điện thoại? — Lúc bạn gọi, tôi đang học trên lớp."
+     ],
+     [
+      "外边下着雪，你别开车了。",
+      "wài bian xià zhe xuě nǐ bié kāi chē le",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "B",
+      "Bên ngoài đang có tuyết, bạn đừng lái xe nữa. — Không sao, tôi lái chậm một chút."
+     ],
+     [
+      "你现在动一动手，看看还疼不疼。",
+      "nǐ xiàn zài dòng yī dòng shǒu kàn kan hái téng bù téng",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "D",
+      "Bây giờ bạn cử động tay thử xem còn đau không. — Bây giờ không đau như hôm qua nữa."
+     ],
+     [
+      "爷爷身体不好，你记得让他吃药。",
+      "yé ye shēn tǐ bù hǎo nǐ jì de ràng tā chī yào",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "C",
+      "Ông không khỏe, bạn nhớ nhắc ông uống thuốc. — Được, tôi sẽ nói với ông."
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+    "cau": [
+     [
+      "女儿生病了，医生开了很多药。白色的药一天三次，绿色的药一天两次，红色的药一天一次。白色的药怎么吃？",
+      "nǚ ér shēng bìng le yī shēng kāi le hěn duō yào bái sè de yào yī tiān sān cì lǜ sè de yào yī tiān liǎng cì hóng sè de yào yī tiān yī cì bái sè de yào zěn me chī",
+      [
+       [
+        "一天一次",
+        "yī tiān yī cì"
+       ],
+       [
+        "一天两次",
+        "yī tiān liǎng cì"
+       ],
+       [
+        "一天三次",
+        "yī tiān sān cì"
+       ]
+      ],
+      "C",
+      "Con gái bị ốm, bác sĩ kê nhiều thuốc: thuốc trắng ngày ba lần, thuốc xanh lá ngày hai lần, thuốc đỏ ngày một lần. Thuốc trắng uống thế nào? — Ngày ba lần."
+     ],
+     [
+      "上小学时，爷爷经常走路送我上学。上中学后，爷爷就没送过我了，学校离家远，我都是自己坐车去。上小学时，爷爷是怎么送他的？",
+      "shàng xiǎo xué shí yé ye jīng cháng zǒu lù sòng wǒ shàng xué shàng zhōng xué hòu yé ye jiù méi sòng guo wǒ le xué xiào lí jiā yuǎn wǒ dōu shì zì jǐ zuò chē qù shàng xiǎo xué shí yé ye shì zěn me sòng tā de",
+      [
+       [
+        "开车",
+        "kāi chē"
+       ],
+       [
+        "坐车",
+        "zuò chē"
+       ],
+       [
+        "走路",
+        "zǒu lù"
+       ]
+      ],
+      "C",
+      "Hồi tiểu học, ông thường đi bộ đưa tôi đi học. Lên trung học ông không đưa nữa, trường xa nhà nên tôi tự đi xe. Hồi tiểu học ông đưa cậu ấy bằng cách nào? — Đi bộ."
+     ],
+     [
+      "我经常早早地到公司。但是今天早上我头疼，路上我开得很慢，是最晚到公司的。他今天：",
+      "wǒ jīng cháng zǎo zǎo de dào gōng sī dàn shì jīn tiān zǎo shang wǒ tóu téng lù shang wǒ kāi de hěn màn shì zuì wǎn dào gōng sī de tā jīn tiān",
+      [
+       [
+        "头疼",
+        "tóu téng"
+       ],
+       [
+        "起床晚了",
+        "qǐ chuáng wǎn le"
+       ],
+       [
+        "没休息好",
+        "méi xiū xi hǎo"
+       ]
+      ],
+      "A",
+      "Tôi thường đến công ty sớm. Nhưng sáng nay tôi đau đầu, trên đường lái rất chậm, nên là người đến công ty muộn nhất. — Hôm nay anh ấy đau đầu."
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+    "luaChonThuong": true,
+    "cau": [
+     [
+      "头疼：疼 = ？ + 冬",
+      "tóu téng téng dōng",
+      [
+       "纟",
+       "艹",
+       "疒",
+       "十"
+      ],
+      "C",
+      "疼 = 疒 + 冬"
+     ],
+     [
+      "经常：经 = ？ + ……",
+      "jīng cháng jīng _",
+      [
+       "纟",
+       "艹",
+       "疒",
+       "十"
+      ],
+      "A",
+      "经 = 纟 + phần bên phải"
+     ],
+     [
+      "药店：药 = ？ + 约",
+      "yào diàn yào yuē",
+      [
+       "纟",
+       "艹",
+       "疒",
+       "十"
+      ],
+      "B",
+      "药 = 艹 + 约"
+     ]
+    ]
+   },
+   {
+    "loai": "tra-loi-tu-do",
+    "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+    "cau": [
+     [
+      "李爷爷，您请（___）。",
+      "Lǐ yé ye nín qǐng _",
+      "李爷爷，您请进。",
+      "Lǐ yé ye nín qǐng jìn",
+      "Ông Lý, mời ông vào.",
+      {
+       "goiY": "Chữ cần viết đọc là jìn"
+      }
+     ],
+     [
+      "我到家（___），妈妈已经做好了饭菜。",
+      "wǒ dào jiā _ mā ma yǐ jīng zuò hǎo le fàn cài",
+      "我到家时，妈妈已经做好了饭菜。",
+      "wǒ dào jiā shí mā ma yǐ jīng zuò hǎo le fàn cài",
+      "Lúc tôi về đến nhà, mẹ đã nấu xong cơm.",
+      {
+       "goiY": "Chữ cần viết đọc là shí"
+      }
+     ],
+     [
+      "我每天都去跑步，但是跑得很（___）。",
+      "wǒ měi tiān dōu qù pǎo bù dàn shì pǎo de hěn _",
+      "我每天都去跑步，但是跑得很慢。",
+      "wǒ měi tiān dōu qù pǎo bù dàn shì pǎo de hěn màn",
+      "Ngày nào tôi cũng đi chạy bộ, nhưng chạy rất chậm.",
+      {
+       "goiY": "Chữ cần viết đọc là màn"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "12": {
+  "anhCat": {
+   "bt-12-d1-A": [
+    118,
+    0.234,
+    0.258,
+    0.449,
+    0.345
+   ],
+   "bt-12-d1-B": [
+    118,
+    0.642,
+    0.256,
+    0.857,
+    0.343
+   ],
+   "bt-12-d1-C": [
+    118,
+    0.235,
+    0.378,
+    0.45,
+    0.465
+   ],
+   "bt-12-d1-D": [
+    118,
+    0.72,
+    0.371,
+    0.803,
+    0.469
+   ]
+  },
+  "nhom": [
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Mở rộng từ: 阴 + 天气 → 阴天, 晴 + 天气 → 晴天, 地铁 + 车站 → 地铁站. Điền từ mới vào câu",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "阴天",
+        "yīn tiān"
+       ],
+       [
+        "晴天",
+        "qíng tiān"
+       ],
+       [
+        "地铁站",
+        "dì tiě zhàn"
+       ]
+      ],
+      "cau": [
+       [
+        "今天是个___，我们出去玩吧。",
+        "jīn tiān shì ge _ wǒ men chū qù wán ba",
+        "晴天",
+        "Hôm nay trời nắng đẹp, chúng ta ra ngoài chơi đi."
+       ],
+       [
+        "现在___了，要下雨了，我们回家吧。",
+        "xiàn zài _ le yào xià yǔ le wǒ men huí jiā ba",
+        "阴天",
+        "Trời âm u rồi, sắp mưa đấy, chúng ta về nhà thôi."
+       ],
+       [
+        "我已经从___出来了，没看到你，你到哪儿了？",
+        "wǒ yǐ jīng cóng _ chū lái le méi kàn dào nǐ nǐ dào nǎr _ le",
+        "地铁站",
+        "Tôi ra khỏi ga tàu điện ngầm rồi mà không thấy bạn, bạn đến đâu rồi?"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+    "hinh": [
+     "bt-12-d1-A",
+     "bt-12-d1-B",
+     "bt-12-d1-C",
+     "bt-12-d1-D"
+    ],
+    "cau": [
+     [
+      "你看，小狗跑得比他还快。",
+      "nǐ kàn xiǎo gǒu pǎo de bǐ tā hái kuài",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "B",
+      "Bạn xem, chú chó chạy còn nhanh hơn cậu ấy. (tranh cậu bé chạy cùng chó)"
+     ],
+     [
+      "他正开着车呢，你一会儿再打来吧。",
+      "tā zhèng kāi zhe chē ne nǐ yī huìr _ zài dǎ lái ba",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "C",
+      "Anh ấy đang lái xe, lát nữa bạn gọi lại nhé. (tranh người cầm vô lăng)"
+     ],
+     [
+      "上午还是个大晴天，现在天就阴了。",
+      "shàng wǔ hái shi ge dà qíng tiān xiàn zài tiān jiù yīn le",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "A",
+      "Buổi sáng còn nắng to, giờ trời đã âm u rồi. (tranh mặt hồ trời âm u)"
+     ]
+    ]
+   },
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "晴",
+        "qíng"
+       ],
+       [
+        "地铁",
+        "dì tiě"
+       ],
+       [
+        "楼",
+        "lóu"
+       ],
+       [
+        "从小",
+        "cóng xiǎo"
+       ],
+       [
+        "完",
+        "wán"
+       ]
+      ],
+      "cau": [
+       [
+        "我家就在电影院后面那个___里。",
+        "wǒ jiā jiù zài diàn yǐng yuàn hòu miàn nà ge _ li",
+        "楼",
+        "Nhà tôi ở ngay trong tòa nhà phía sau rạp chiếu phim."
+       ],
+       [
+        "他___就爱吃肉，不爱吃菜。",
+        "tā _ jiù ài chī ròu bù ài chī cài",
+        "从小",
+        "Từ nhỏ cậu ấy đã thích ăn thịt, không thích ăn rau."
+       ],
+       [
+        "女：你每天怎么上下班？男：我每天都坐___上下班。",
+        "nǚ nǐ měi tiān zěn me shàng xià bān nán wǒ měi tiān dōu zuò _ shàng xià bān",
+        "地铁",
+        "Nữ: Hằng ngày bạn đi làm bằng gì? Nam: Ngày nào tôi cũng đi tàu điện ngầm đi làm."
+       ],
+       [
+        "男：下午我们做什么？女：外面天气好，是个___天，我们去踢球吧。",
+        "nán xià wǔ wǒ men zuò shén me nǚ wài miàn tiān qì hǎo shì ge _ tiān wǒ men qù tī qiú ba",
+        "晴",
+        "Nam: Chiều nay chúng ta làm gì? Nữ: Bên ngoài thời tiết đẹp, trời nắng, mình đi đá bóng đi."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+    "chung": [
+     [
+      "我觉得比昨天好多了。",
+      "wǒ jué de bǐ zuó tiān hǎo duō le"
+     ],
+     [
+      "不太远，坐三站地铁就到了。",
+      "bù tài yuǎn zuò sān zhàn dì tiě jiù dào le"
+     ],
+     [
+      "我喜欢游泳，每个星期天都跟爸爸去游泳。",
+      "wǒ xǐ huan yóu yǒng měi ge xīng qī tiān dōu gēn bà ba qù yóu yǒng"
+     ],
+     [
+      "我觉得红色的比黑色的好看多了。",
+      "wǒ jué de hóng sè de bǐ hēi sè de hǎo kàn duō le"
+     ],
+     [
+      "他出去了，一会儿就回来。",
+      "tā chū qù le yī huìr _ jiù huí lái"
+     ]
+    ],
+    "cau": [
+     [
+      "你家离学校远不远？",
+      "nǐ jiā lí xué xiào yuǎn bù yuǎn",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "B",
+      "Nhà bạn có xa trường không? — Không xa lắm, đi tàu điện ngầm ba ga là tới."
+     ],
+     [
+      "你小时候有什么爱好？",
+      "nǐ xiǎo shí hou yǒu shén me ài hào",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "C",
+      "Hồi nhỏ bạn có sở thích gì? — Tôi thích bơi, Chủ nhật nào cũng đi bơi với bố."
+     ],
+     [
+      "你今天身体好一些了吗？",
+      "nǐ jīn tiān shēn tǐ hǎo yī xiē le ma",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "A",
+      "Hôm nay bạn đỡ hơn chút nào chưa? — Tôi thấy đỡ hơn hôm qua nhiều rồi."
+     ],
+     [
+      "这两个杯子哪个好看？",
+      "zhè liǎng ge bēi zi nǎ ge hǎo kàn",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "D",
+      "Hai cái cốc này cái nào đẹp? — Tôi thấy cái màu đỏ đẹp hơn cái màu đen nhiều."
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+    "cau": [
+     [
+      "我觉得一个人旅游比跟朋友一起旅游好得多。一个人旅游，玩累了，我就在酒店休息，读读书，看看电视，休息好再出去。他为什么喜欢一个人旅游？",
+      "wǒ jué de yī ge rén lǚ yóu bǐ gēn péng you yī qǐ lǚ yóu hǎo de duō yī ge rén lǚ yóu wán lèi le wǒ jiù zài jiǔ diàn xiū xi dú dú shū kàn kan diàn shì xiū xi hǎo zài chū qù tā wèi shén me xǐ huan yī ge rén lǚ yóu",
+      [
+       [
+        "不会累",
+        "bù huì lèi"
+       ],
+       [
+        "有更多时间",
+        "yǒu gèng duō shí jiān"
+       ],
+       [
+        "能做想做的事",
+        "néng zuò xiǎng zuò de shì"
+       ]
+      ],
+      "C",
+      "Tôi thấy đi du lịch một mình hay hơn đi với bạn nhiều. Đi một mình, chơi mệt thì về khách sạn nghỉ, đọc sách, xem ti vi, nghỉ khỏe rồi lại đi. Vì sao anh ấy thích đi du lịch một mình? — Vì có thể làm điều mình muốn."
+     ],
+     [
+      "我经常走路去上学。但是今天是阴天，电视上说会下雨，所以我就坐地铁去学校了。坐地铁比走路快多了，我今天是第一个到教室的。他今天为什么很早就到学校了？",
+      "wǒ jīng cháng zǒu lù qù shàng xué dàn shì jīn tiān shì yīn tiān diàn shì shang shuō huì xià yǔ suǒ yǐ wǒ jiù zuò dì tiě qù xué xiào le zuò dì tiě bǐ zǒu lù kuài duō le wǒ jīn tiān shì dì yī ge dào jiào shì de tā jīn tiān wèi shén me hěn zǎo jiù dào xué xiào le",
+      [
+       [
+        "地铁很快",
+        "dì tiě hěn kuài"
+       ],
+       [
+        "今天没下雨",
+        "jīn tiān méi xià yǔ"
+       ],
+       [
+        "他走路很快",
+        "tā zǒu lù hěn kuài"
+       ]
+      ],
+      "A",
+      "Tôi thường đi bộ đến trường. Nhưng hôm nay trời âm u, ti vi nói sẽ mưa nên tôi đi tàu điện ngầm. Đi tàu điện ngầm nhanh hơn đi bộ nhiều, hôm nay tôi là người đến lớp đầu tiên. Vì sao hôm nay cậu ấy đến trường sớm? — Vì tàu điện ngầm nhanh."
+     ],
+     [
+      "我从小个子就高。上小学时，我就坐在教室最后面。到了中学，我还是比同学们高得多，所以老师就让我学习打篮球。老师为什么让他学习打篮球？",
+      "wǒ cóng xiǎo gè zi jiù gāo shàng xiǎo xué shí wǒ jiù zuò zài jiào shì zuì hòu miàn dào le zhōng xué wǒ hái shi bǐ tóng xué men gāo de duō suǒ yǐ lǎo shī jiù ràng wǒ xué xí dǎ lán qiú lǎo shī wèi shén me ràng tā xué xí dǎ lán qiú",
+      [
+       [
+        "他爱打球",
+        "tā ài dǎ qiú"
+       ],
+       [
+        "他学习好",
+        "tā xué xí hǎo"
+       ],
+       [
+        "他个子很高",
+        "tā gè zi hěn gāo"
+       ]
+      ],
+      "C",
+      "Từ nhỏ tôi đã cao. Hồi tiểu học tôi ngồi cuối lớp. Lên trung học tôi vẫn cao hơn các bạn nhiều, nên thầy cho tôi học bóng rổ. Vì sao thầy cho cậu ấy học bóng rổ? — Vì cậu ấy rất cao."
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+    "luaChonThuong": true,
+    "cau": [
+     [
+      "阴天：阴 = ？ + 月",
+      "yīn tiān yīn yuè",
+      [
+       "阝",
+       "日",
+       "木",
+       "十"
+      ],
+      "A",
+      "阴 = 阝 + 月"
+     ],
+     [
+      "大楼：楼 = ？ + 娄",
+      "dà lóu lóu lóu",
+      [
+       "阝",
+       "日",
+       "木",
+       "十"
+      ],
+      "C",
+      "楼 = 木 + 娄"
+     ],
+     [
+      "小时候：时 = ？ + 寸",
+      "xiǎo shí hou shí cùn",
+      [
+       "阝",
+       "日",
+       "木",
+       "十"
+      ],
+      "B",
+      "时 = 日 + 寸"
+     ]
+    ]
+   },
+   {
+    "loai": "tra-loi-tu-do",
+    "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+    "cau": [
+     [
+      "我（___）小就经常来这里玩。",
+      "wǒ _ xiǎo jiù jīng cháng lái zhè lǐ wán",
+      "我从小就经常来这里玩。",
+      "wǒ cóng xiǎo jiù jīng cháng lái zhè lǐ wán",
+      "Từ nhỏ tôi đã thường đến đây chơi.",
+      {
+       "goiY": "Chữ cần viết đọc là cóng"
+      }
+     ],
+     [
+      "坐（___）铁比坐公交车快多了。",
+      "zuò _ tiě bǐ zuò gōng jiāo chē kuài duō le",
+      "坐地铁比坐公交车快多了。",
+      "zuò dì tiě bǐ zuò gōng jiāo chē kuài duō le",
+      "Đi tàu điện ngầm nhanh hơn đi xe buýt nhiều.",
+      {
+       "goiY": "Chữ cần viết đọc là dì"
+      }
+     ],
+     [
+      "小李个子（___）高啊！",
+      "Xiǎo Lǐ gè zi _ gāo a",
+      "小李个子好高啊！",
+      "Xiǎo Lǐ gè zi hǎo gāo a",
+      "Tiểu Lý cao quá!",
+      {
+       "goiY": "Chữ cần viết đọc là hǎo"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "13": {
+  "anhCat": {
+   "bt-13-d1-A": [
+    128,
+    0.238,
+    0.255,
+    0.454,
+    0.343
+   ],
+   "bt-13-d1-B": [
+    128,
+    0.647,
+    0.253,
+    0.864,
+    0.342
+   ],
+   "bt-13-d1-C": [
+    128,
+    0.239,
+    0.376,
+    0.455,
+    0.464
+   ],
+   "bt-13-d1-D": [
+    128,
+    0.728,
+    0.371,
+    0.807,
+    0.466
+   ]
+  },
+  "nhom": [
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Mở rộng từ: 上网 + 名字 → 网名, 红色 + 花 → 红花, 大 + 楼 → 大楼. Điền từ mới vào câu",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "网名",
+        "wǎng míng"
+       ],
+       [
+        "红花",
+        "hóng huā"
+       ],
+       [
+        "大楼",
+        "dà lóu"
+       ]
+      ],
+      "cau": [
+       [
+        "这些___真漂亮，你想不想买一些？",
+        "zhè xiē _ zhēn piào liang nǐ xiǎng bù xiǎng mǎi yī xiē",
+        "红花",
+        "Những bông hoa đỏ này đẹp thật, bạn có muốn mua một ít không?"
+       ],
+       [
+        "你的___叫什么？是“小月”吗？",
+        "nǐ de _ jiào shén me shì Xiǎo yuè ma",
+        "网名",
+        "Tên trên mạng của bạn là gì? Là “Tiểu Nguyệt” à?"
+       ],
+       [
+        "旁边那个___里可能有洗手间，你去那里找找吧。",
+        "páng biān nà ge _ lǐ kě néng yǒu xǐ shǒu jiān nǐ qù nà lǐ zhǎo zhao ba",
+        "大楼",
+        "Trong tòa nhà lớn bên cạnh có lẽ có nhà vệ sinh, bạn đến đó tìm thử đi."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+    "hinh": [
+     "bt-13-d1-A",
+     "bt-13-d1-B",
+     "bt-13-d1-C",
+     "bt-13-d1-D"
+    ],
+    "cau": [
+     [
+      "学生们都在教室里面坐着。",
+      "xué sheng men dōu zài jiào shì li miàn zuò zhe",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "C",
+      "Học sinh đều đang ngồi trong lớp học. (tranh lớp học có cô giáo đứng trước bảng)"
+     ],
+     [
+      "左边是男洗手间，右边是女洗手间。",
+      "zuǒ bian shì nán xǐ shǒu jiān yòu bian shì nǚ xǐ shǒu jiān",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "A",
+      "Bên trái là nhà vệ sinh nam, bên phải là nhà vệ sinh nữ. (tranh hành lang có biển nam/nữ)"
+     ],
+     [
+      "桌子上的花好漂亮，是谁送的？",
+      "zhuō zi shang de huā hǎo piào liang shì shéi sòng de",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "B",
+      "Hoa trên bàn đẹp quá, ai tặng vậy? (tranh lẵng hoa hướng dương)"
+     ]
+    ]
+   },
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "教",
+        "jiào"
+       ],
+       [
+        "那样",
+        "nà yàng"
+       ],
+       [
+        "上面",
+        "shàng miàn"
+       ],
+       [
+        "新年",
+        "xīn nián"
+       ],
+       [
+        "完",
+        "wán"
+       ]
+      ],
+      "cau": [
+       [
+        "我送你一个本子，___你就可以写字了。",
+        "wǒ sòng nǐ yī ge běn zi _ nǐ jiù kě yǐ xiě zì le",
+        "那样",
+        "Mình tặng bạn một cuốn vở, như vậy bạn có thể viết chữ rồi."
+       ],
+       [
+        "桌子___的咖啡和奶茶都是我点的。",
+        "zhuō zi _ de kā fēi hé nǎi chá dōu shì wǒ diǎn de",
+        "上面",
+        "Cà phê và trà sữa trên bàn đều là tôi gọi."
+       ],
+       [
+        "女：你们喜欢上谁的课？男：我们都喜欢上王老师的课，因为她___得很好。",
+        "nǚ nǐ men xǐ huan shàng shéi de kè nán wǒ men dōu xǐ huan shàng Wáng lǎo shī de kè yīn wèi tā _ de hěn hǎo",
+        "教",
+        "Nữ: Các bạn thích học tiết của ai? Nam: Bọn mình đều thích học tiết của cô Vương, vì cô dạy rất hay."
+       ],
+       [
+        "男：你下午要去商场吗？女：对，___快要到了，我想给奶奶准备一个礼物。",
+        "nán nǐ xià wǔ yào qù shāng chǎng ma nǚ duì _ kuài yào dào le wǒ xiǎng gěi nǎi nai zhǔn bèi yī ge lǐ wù",
+        "新年",
+        "Nam: Chiều nay bạn đi trung tâm thương mại à? Nữ: Ừ, sắp đến năm mới rồi, mình muốn chuẩn bị một món quà cho bà."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+    "chung": [
+     [
+      "但是我没有女朋友，找谁一起去看电影呢？",
+      "dàn shì wǒ méi yǒu nǚ péng you zhǎo shéi yī qǐ qù kàn diàn yǐng ne"
+     ],
+     [
+      "可能会下雨。",
+      "kě néng huì xià yǔ"
+     ],
+     [
+      "没有，我还比他高一点儿呢。",
+      "méi yǒu wǒ hái bǐ tā gāo yī diǎnr _ ne"
+     ],
+     [
+      "我就是想告诉你，我要去上海旅游了。",
+      "wǒ jiù shì xiǎng gào su nǐ wǒ yào qù Shàng hǎi lǚ yóu le"
+     ],
+     [
+      "他出去了，一会儿就回来。",
+      "tā chū qù le yī huìr _ jiù huí lái"
+     ]
+    ],
+    "cau": [
+     [
+      "你找我有什么事情吗？",
+      "nǐ zhǎo wǒ yǒu shén me shì qing ma",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "D",
+      "Bạn tìm tôi có việc gì không? — Tôi chỉ muốn nói với bạn là tôi sắp đi Thượng Hải du lịch."
+     ],
+     [
+      "明天天气怎么样？",
+      "míng tiān tiān qì zěn me yàng",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "B",
+      "Thời tiết ngày mai thế nào? — Có thể sẽ mưa."
+     ],
+     [
+      "你儿子现在比你高了吧？",
+      "nǐ ér zi xiàn zài bǐ nǐ gāo le ba",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "C",
+      "Con trai bạn giờ cao hơn bạn rồi nhỉ? — Chưa đâu, tôi còn cao hơn nó một chút đấy."
+     ],
+     [
+      "家月送了我两张电影票。",
+      "Jiā yuè sòng le wǒ liǎng zhāng diàn yǐng piào",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "A",
+      "Gia Nguyệt tặng tôi hai vé xem phim. — Nhưng tôi không có bạn gái, rủ ai đi xem phim cùng đây?"
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+    "cau": [
+     [
+      "我教会奶奶上网买东西了，她很高兴。她说：“在家就能买东西，还比去商场买便宜一些，真不错！”奶奶为什么很高兴？",
+      "wǒ jiāo huì nǎi nai shàng wǎng mǎi dōng xi le tā hěn gāo xìng tā shuō zài jiā jiù néng mǎi dōng xi hái bǐ qù shāng chǎng mǎi pián yi yī xiē zhēn bù cuò nǎi nai wèi shén me hěn gāo xìng",
+      [
+       [
+        "买的东西好",
+        "mǎi de dōng xi hǎo"
+       ],
+       [
+        "能去商场了",
+        "néng qù shāng chǎng le"
+       ],
+       [
+        "会上网买东西了",
+        "huì shàng wǎng mǎi dōng xi le"
+       ]
+      ],
+      "C",
+      "Tôi dạy bà cách mua đồ trên mạng, bà rất vui; bà nói ở nhà cũng mua được, lại rẻ hơn mua ở trung tâm thương mại. Vì sao bà vui? — Vì bà đã biết mua đồ trên mạng."
+     ],
+     [
+      "过完新年，我们就要开学了。陈天中告诉我，李老师要回国了，我们班会有一个新老师。他说新老师比李老师小两岁，个子高高的，还很爱笑。新老师：",
+      "guò wán xīn nián wǒ men jiù yào kāi xué le Chén Tiān zhōng gào su wǒ Lǐ lǎo shī yào huí guó le wǒ men bān huì yǒu yī ge xīn lǎo shī tā shuō xīn lǎo shī bǐ Lǐ lǎo shī xiǎo liǎng suì gè zi gāo gāo de hái hěn ài xiào xīn lǎo shī",
+      [
+       [
+        "回国了",
+        "huí guó le"
+       ],
+       [
+        "个子高",
+        "gè zi gāo"
+       ],
+       [
+        "比我们大两岁",
+        "bǐ wǒ men dà liǎng suì"
+       ]
+      ],
+      "B",
+      "Qua năm mới là chúng tôi khai giảng; Trần Thiên Trung bảo thầy Lý sắp về nước, lớp sẽ có giáo viên mới, kém thầy Lý hai tuổi, dáng cao, rất hay cười. — Giáo viên mới dáng cao."
+     ],
+     [
+      "今天下班回到家，我一开门，丈夫就送给我一个礼物。没想到，他记得我的生日，早早地回来做了生日面，还给我准备了生日礼物。丈夫：",
+      "jīn tiān xià bān huí dào jiā wǒ yī kāi mén zhàng fu jiù sòng gěi wǒ yī ge lǐ wù méi xiǎng dào tā jì de wǒ de shēng rì zǎo zǎo de huí lái zuò le shēng rì miàn hái gěi wǒ zhǔn bèi le shēng rì lǐ wù zhàng fu",
+      [
+       [
+        "没有去上班",
+        "méi yǒu qù shàng bān"
+       ],
+       [
+        "没有准备礼物",
+        "méi yǒu zhǔn bèi lǐ wù"
+       ],
+       [
+        "记得妻子生日",
+        "jì de qī zi shēng rì"
+       ]
+      ],
+      "C",
+      "Hôm nay tan làm về nhà, vừa mở cửa chồng đã tặng tôi một món quà; không ngờ anh nhớ sinh nhật tôi, về sớm nấu mì sinh nhật và chuẩn bị quà. — Người chồng nhớ sinh nhật vợ."
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+    "luaChonThuong": true,
+    "cau": [
+     [
+      "写一笔：笔 = ？ + 毛",
+      "xiě yī bǐ bǐ máo",
+      [
+       "讠",
+       "阝",
+       "⺮",
+       "十"
+      ],
+      "C",
+      "笔 = ⺮ + 毛"
+     ],
+     [
+      "那样：那 = …… + ？",
+      "nà yàng nà _",
+      [
+       "讠",
+       "阝",
+       "⺮",
+       "十"
+      ],
+      "B",
+      "那 = phần bên trái + 阝"
+     ],
+     [
+      "告诉：诉 = ？ + 斥",
+      "gào su sù chì",
+      [
+       "讠",
+       "阝",
+       "⺮",
+       "十"
+      ],
+      "A",
+      "诉 = 讠 + 斥"
+     ]
+    ]
+   },
+   {
+    "loai": "tra-loi-tu-do",
+    "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+    "cau": [
+     [
+      "（___）望能再见到你。",
+      "_ wàng néng zài jiàn dào nǐ",
+      "希望能再见到你。",
+      "xī wàng néng zài jiàn dào nǐ",
+      "Mong là có thể gặp lại bạn.",
+      {
+       "goiY": "Chữ cần viết đọc là xī"
+      }
+     ],
+     [
+      "朋友送给我一个新（___）礼物。",
+      "péng you sòng gěi wǒ yī ge xīn _ lǐ wù",
+      "朋友送给我一个新年礼物。",
+      "péng you sòng gěi wǒ yī ge xīn nián lǐ wù",
+      "Bạn tặng tôi một món quà năm mới.",
+      {
+       "goiY": "Chữ cần viết đọc là nián"
+      }
+     ],
+     [
+      "我还不舒服，（___）能下周再去上班。",
+      "wǒ hái bù shū fu _ néng xià zhōu zài qù shàng bān",
+      "我还不舒服，可能下周再去上班。",
+      "wǒ hái bù shū fu kě néng xià zhōu zài qù shàng bān",
+      "Tôi vẫn chưa khỏe, có lẽ tuần sau mới đi làm lại.",
+      {
+       "goiY": "Chữ cần viết đọc là kě"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "14": {
+  "anhCat": {
+   "bt-14-d1-A": [
+    138,
+    0.246,
+    0.259,
+    0.46,
+    0.346
+   ],
+   "bt-14-d1-B": [
+    138,
+    0.652,
+    0.258,
+    0.866,
+    0.345
+   ],
+   "bt-14-d1-C": [
+    138,
+    0.246,
+    0.378,
+    0.461,
+    0.466
+   ],
+   "bt-14-d1-D": [
+    138,
+    0.732,
+    0.374,
+    0.811,
+    0.469
+   ]
+  },
+  "nhom": [
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Mở rộng từ: 女孩儿 + 学生 → 女生, 楼 + 前面 → 楼前, 钱 + 包 → 钱包. Điền từ mới vào câu",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "女生",
+        "nǚ shēng"
+       ],
+       [
+        "楼前",
+        "lóu qián"
+       ],
+       [
+        "钱包",
+        "qián bāo"
+       ]
+      ],
+      "cau": [
+       [
+        "你们班有多少个___？",
+        "nǐ men bān yǒu duō shao ge _",
+        "女生",
+        "Lớp các bạn có bao nhiêu bạn nữ?"
+       ],
+       [
+        "你看见我的___了吗？",
+        "nǐ kàn jiàn wǒ de _ le ma",
+        "钱包",
+        "Bạn có thấy cái ví của tôi không?"
+       ],
+       [
+        "你看，___站着一个人，手里还拿着花。是来找你的吗？",
+        "nǐ kàn _ zhàn zhe yī ge rén shǒu li hái ná zhe huā shì lái zhǎo nǐ de ma",
+        "楼前",
+        "Nhìn kìa, trước tòa nhà có một người đứng, tay còn cầm hoa. Đến tìm bạn à?"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+    "hinh": [
+     "bt-14-d1-A",
+     "bt-14-d1-B",
+     "bt-14-d1-C",
+     "bt-14-d1-D"
+    ],
+    "cau": [
+     [
+      "买吧，这条裤子多好看啊。",
+      "mǎi ba zhè tiáo kù zi duō hǎo kàn a",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "C",
+      "Mua đi, cái quần này đẹp biết bao. (tranh cô gái cầm quần trong cửa hàng quần áo)"
+     ],
+     [
+      "男朋友来接我了，手里还拿着花。",
+      "nán péng you lái jiē wǒ le shǒu li hái ná zhe huā",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "B",
+      "Bạn trai đến đón tôi rồi, tay còn cầm hoa. (tranh người ngồi cầm bó hoa)"
+     ],
+     [
+      "你好好看看，小猫这边的眼睛比那边的眼睛大一点儿。",
+      "nǐ hǎo hǎo kàn kan xiǎo māo zhè bian de yǎn jing bǐ nà bian de yǎn jing dà yī diǎnr _",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "A",
+      "Bạn nhìn kỹ xem, mắt bên này của con mèo to hơn mắt bên kia một chút. (tranh con mèo)"
+     ]
+    ]
+   },
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "包",
+        "bāo"
+       ],
+       [
+        "小孩儿",
+        "xiǎo háir _"
+       ],
+       [
+        "前面",
+        "qián miàn"
+       ],
+       [
+        "没意思",
+        "méi yì si"
+       ],
+       [
+        "完",
+        "wán"
+       ]
+      ],
+      "cau": [
+       [
+        "他家___今年七岁，已经上小学了。",
+        "tā jiā _ jīn nián qī suì yǐ jīng shàng xiǎo xué le",
+        "小孩儿",
+        "Con nhà anh ấy năm nay bảy tuổi, đã đi học tiểu học rồi."
+       ],
+       [
+        "你个子没有他高，就站在他___吧。",
+        "nǐ gè zi méi yǒu tā gāo jiù zhàn zài tā _ ba",
+        "前面",
+        "Bạn không cao bằng anh ấy, cứ đứng phía trước anh ấy đi."
+       ],
+       [
+        "女：你___里有吃的？快拿出来吧。男：好，这些都是给你准备的。",
+        "nǚ nǐ _ li yǒu chī de kuài ná chū lái ba nán hǎo zhè xiē dōu shì gěi nǐ zhǔn bèi de",
+        "包",
+        "Nữ: Trong túi của bạn có đồ ăn à? Lấy ra nhanh đi. Nam: Được, mấy thứ này đều chuẩn bị cho bạn đấy."
+       ],
+       [
+        "男：这个电影你看过了吧？觉得怎么样？女：你别看了，这个电影___。",
+        "nán zhè ge diàn yǐng nǐ kàn guo le ba jué de zěn me yàng nǚ nǐ bié kàn le zhè ge diàn yǐng _",
+        "没意思",
+        "Nam: Phim này bạn xem rồi nhỉ? Thấy thế nào? Nữ: Bạn đừng xem, phim này chán lắm."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+    "chung": [
+     [
+      "是啊，一看就知道她是从小学的。",
+      "shì a yī kàn jiù zhī dào tā shì cóng xiǎo xué de"
+     ],
+     [
+      "太好了，我们多准备点儿他们爱吃的东西。",
+      "tài hǎo le wǒ men duō zhǔn bèi diǎnr _ tā men ài chī de dōng xi"
+     ],
+     [
+      "电视前面那个是你的吗？",
+      "diàn shì qián miàn nà ge shì nǐ de ma"
+     ],
+     [
+      "从这儿走过去，十分钟就到了。",
+      "cóng zhèr _ zǒu guò qù shí fēn zhōng jiù dào le"
+     ],
+     [
+      "他出去了，一会儿就回来。",
+      "tā chū qù le yī huìr _ jiù huí lái"
+     ]
+    ],
+    "cau": [
+     [
+      "那个女孩儿跳舞跳得真好！",
+      "nà ge nǚ háir _ tiào wǔ tiào de zhēn hǎo",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "A",
+      "Cô bé kia nhảy đẹp thật! — Đúng vậy, nhìn là biết cô ấy học từ nhỏ."
+     ],
+     [
+      "我的手表呢？你看见了吗？",
+      "wǒ de shǒu biǎo ne nǐ kàn jiàn le ma",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "C",
+      "Đồng hồ của tôi đâu? Bạn có thấy không? — Cái ở trước tivi có phải của bạn không?"
+     ],
+     [
+      "今年过年，女儿和儿子都会回来。",
+      "jīn nián guò nián nǚ ér hé ér zi dōu huì huí lái",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "B",
+      "Tết năm nay con gái và con trai đều sẽ về. — Tuyệt quá, mình chuẩn bị thêm những món chúng thích ăn."
+     ],
+     [
+      "你的新房子真不错，离公司很近。",
+      "nǐ de xīn fáng zi zhēn bù cuò lí gōng sī hěn jìn",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "D",
+      "Nhà mới của bạn đẹp thật, gần công ty. — Từ đây đi bộ qua, mười phút là tới."
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+    "cau": [
+     [
+      "弟弟经常很晚睡觉，还喜欢玩手机。他经常说眼睛很累，很不舒服。弟弟：",
+      "dì di jīng cháng hěn wǎn shuì jiào hái xǐ huan wán shǒu jī tā jīng cháng shuō yǎn jing hěn lèi hěn bù shū fu dì di",
+      [
+       [
+        "睡得很早",
+        "shuì de hěn zǎo"
+       ],
+       [
+        "眼睛不舒服",
+        "yǎn jing bù shū fu"
+       ],
+       [
+        "不爱玩手机",
+        "bù ài wán shǒu jī"
+       ]
+      ],
+      "B",
+      "Em trai thường ngủ rất muộn, lại thích chơi điện thoại; cậu ấy hay nói mắt rất mỏi, rất khó chịu. — Em trai bị khó chịu ở mắt."
+     ],
+     [
+      "中国人过年的时候，孩子们都会回到爸妈家里。爸妈会做很多好吃的，在家等孩子们回来。孩子们会送给爸妈礼物。大家在一起高高兴兴地过个年。过年时，爸妈会做什么？",
+      "Zhōng guó rén guò nián de shí hou hái zi men dōu huì huí dào bà mā jiā li bà mā huì zuò hěn duō hǎo chī de zài jiā děng hái zi men huí lái hái zi men huì sòng gěi bà mā lǐ wù dà jiā zài yī qǐ gāo gāo xìng xìng de guò ge nián guò nián shí bà mā huì zuò shén me",
+      [
+       [
+        "准备礼物",
+        "zhǔn bèi lǐ wù"
+       ],
+       [
+        "准备好吃的",
+        "zhǔn bèi hǎo chī de"
+       ],
+       [
+        "跟孩子一起回家",
+        "gēn hái zi yī qǐ huí jiā"
+       ]
+      ],
+      "B",
+      "Người Trung Quốc ăn Tết, con cái đều về nhà bố mẹ; bố mẹ nấu nhiều món ngon ở nhà chờ con về, con cái tặng quà bố mẹ, cả nhà vui vẻ đón Tết. Bố mẹ làm gì? — Chuẩn bị đồ ăn ngon."
+     ],
+     [
+      "家月有一个好看的新包，上面还写着她的名字。她告诉我，这个包是在网上买的，那家店还卖本子和咖啡杯什么的，上面可以写些自己喜欢的字。家月的包上面有什么？",
+      "Jiā yuè yǒu yī ge hǎo kàn de xīn bāo shàng miàn hái xiě zhe tā de míng zi tā gào su wǒ zhè ge bāo shì zài wǎng shang mǎi de nà jiā diàn hái mài běn zi hé kā fēi bēi shén me de shàng miàn kě yǐ xiě xiē zì jǐ xǐ huan de zì Jiā yuè de bāo shàng miàn yǒu shén me",
+      [
+       [
+        "漂亮的花",
+        "piào liang de huā"
+       ],
+       [
+        "好看的画",
+        "hǎo kàn de huà"
+       ],
+       [
+        "她的名字",
+        "tā de míng zi"
+       ]
+      ],
+      "C",
+      "Gia Nguyệt có một cái túi mới đẹp, trên đó còn viết tên cô ấy; cô ấy bảo túi mua trên mạng, cửa hàng đó còn bán vở, cốc cà phê…, có thể viết chữ mình thích lên. Trên túi có gì? — Tên của cô ấy."
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+    "luaChonThuong": true,
+    "cau": [
+     [
+      "一位：位 = ？ + 立",
+      "yī wèi wèi lì",
+      [
+       "目",
+       "亻",
+       "⻊",
+       "十"
+      ],
+      "B",
+      "位 = 亻 + 立"
+     ],
+     [
+      "眼睛：睛 = ？ + 青",
+      "yǎn jing jīng qīng",
+      [
+       "目",
+       "亻",
+       "⻊",
+       "十"
+      ],
+      "A",
+      "睛 = 目 + 青"
+     ],
+     [
+      "跳舞：跳 = ？ + 兆",
+      "tiào wǔ tiào zhào",
+      [
+       "目",
+       "亻",
+       "⻊",
+       "十"
+      ],
+      "C",
+      "跳 = ⻊ + 兆"
+     ]
+    ]
+   },
+   {
+    "loai": "tra-loi-tu-do",
+    "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+    "cau": [
+     [
+      "我（___）王，叫王一飞。",
+      "wǒ _ wáng jiào Wáng Yī fēi",
+      "我姓王，叫王一飞。",
+      "wǒ xìng Wáng jiào Wáng Yī fēi",
+      "Tôi họ Vương, tên là Vương Nhất Phi.",
+      {
+       "goiY": "Chữ cần viết đọc là xìng"
+      }
+     ],
+     [
+      "我们班男孩儿比（___）孩儿少。",
+      "wǒ men bān nán háir _ bǐ _ háir _ shǎo",
+      "我们班男孩儿比女孩儿少。",
+      "wǒ men bān nán háir _ bǐ nǚ háir _ shǎo",
+      "Lớp chúng tôi con trai ít hơn con gái.",
+      {
+       "goiY": "Chữ cần viết đọc là nǚ"
+      }
+     ],
+     [
+      "这本书（___）意思，我不想看了。",
+      "zhè běn shū _ yì si wǒ bù xiǎng kàn le",
+      "这本书没意思，我不想看了。",
+      "zhè běn shū méi yì si wǒ bù xiǎng kàn le",
+      "Cuốn sách này chán quá, tôi không muốn đọc nữa.",
+      {
+       "goiY": "Chữ cần viết đọc là méi"
+      }
+     ]
+    ]
+   }
+  ]
+ },
+ "15": {
+  "anhCat": {
+   "bt-15-d1-A": [
+    148,
+    0.217,
+    0.255,
+    0.433,
+    0.343
+   ],
+   "bt-15-d1-B": [
+    148,
+    0.627,
+    0.254,
+    0.842,
+    0.343
+   ],
+   "bt-15-d1-C": [
+    148,
+    0.217,
+    0.376,
+    0.433,
+    0.464
+   ],
+   "bt-15-d1-D": [
+    148,
+    0.706,
+    0.372,
+    0.786,
+    0.467
+   ]
+  },
+  "nhom": [
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Mở rộng từ: 车 + 机票 → 车票, 书 + 姓名 → 书名, 高中 + 学生 → 高中生. Điền từ mới vào câu",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "车票",
+        "chē piào"
+       ],
+       [
+        "书名",
+        "shū míng"
+       ],
+       [
+        "高中生",
+        "gāo zhōng shēng"
+       ]
+      ],
+      "cau": [
+       [
+        "你记得那本书的___吗？",
+        "nǐ jì de nà běn shū de _ ma",
+        "书名",
+        "Bạn có nhớ tên cuốn sách đó không?"
+       ],
+       [
+        "我哥比我大两岁，是一个___。",
+        "wǒ gē bǐ wǒ dà liǎng suì shì yī ge _",
+        "高中生",
+        "Anh tôi lớn hơn tôi hai tuổi, là học sinh cấp ba."
+       ],
+       [
+        "我买好___了，我们坐车去吧。",
+        "wǒ mǎi hǎo _ le wǒ men zuò chē qù ba",
+        "车票",
+        "Tôi mua vé xe rồi, chúng ta đi xe nhé."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+    "hinh": [
+     "bt-15-d1-A",
+     "bt-15-d1-B",
+     "bt-15-d1-C",
+     "bt-15-d1-D"
+    ],
+    "cau": [
+     [
+      "我这个月已经出国两次了。",
+      "wǒ zhè ge yuè yǐ jīng chū guó liǎng cì le",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "B",
+      "Tháng này tôi đã ra nước ngoài hai lần rồi. (tranh máy bay đồ chơi, hộ chiếu và vé máy bay)"
+     ],
+     [
+      "不到七点，他就出门上班了。",
+      "bù dào qī diǎn tā jiù chū mén shàng bān le",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "A",
+      "Chưa đến bảy giờ anh ấy đã ra khỏi nhà đi làm. (tranh người đàn ông đeo ba lô đi qua đường)"
+     ],
+     [
+      "这些鸟每天都来，因为奶奶会给它们准备吃的。",
+      "zhè xiē niǎo měi tiān dōu lái yīn wèi nǎi nai huì gěi tā men zhǔn bèi chī de",
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "C",
+      "Mấy con chim này ngày nào cũng đến, vì bà chuẩn bị đồ ăn cho chúng. (tranh đàn chim sẻ)"
+     ]
+    ]
+   },
+   {
+    "loai": "chon-tu-dien",
+    "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+    "nhom": [
+     {
+      "tu": [
+       [
+        "路",
+        "lù"
+       ],
+       [
+        "出国",
+        "chū guó"
+       ],
+       [
+        "机票",
+        "jī piào"
+       ],
+       [
+        "高中",
+        "gāo zhōng"
+       ],
+       [
+        "完",
+        "wán"
+       ]
+      ],
+      "cau": [
+       [
+        "这条___很长，我每天都来这里跑步。",
+        "zhè tiáo _ hěn cháng wǒ měi tiān dōu lái zhè lǐ pǎo bù",
+        "路",
+        "Con đường này rất dài, ngày nào tôi cũng đến đây chạy bộ."
+       ],
+       [
+        "姐姐比我大三岁，我上___时，她都上大学了。",
+        "jiě jie bǐ wǒ dà sān suì wǒ shàng _ shí tā dōu shàng dà xué le",
+        "高中",
+        "Chị hơn tôi ba tuổi, lúc tôi học cấp ba thì chị đã học đại học rồi."
+       ],
+       [
+        "女：请问，有没有明天到上海的___？男：我看一下。",
+        "nǚ qǐng wèn yǒu méi yǒu míng tiān dào Shàng hǎi de _ nán wǒ kàn yī xià",
+        "机票",
+        "Nữ: Xin hỏi, có vé máy bay đi Thượng Hải ngày mai không? Nam: Để tôi xem một chút."
+       ],
+       [
+        "男：你是第一次___吗？女：不是，出过一次了。",
+        "nán nǐ shì dì yī cì _ ma nǚ bù shì chū guo yī cì le",
+        "出国",
+        "Nam: Bạn ra nước ngoài lần đầu à? Nữ: Không, mình đi một lần rồi."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+    "chung": [
+     [
+      "没有，她就比我大四岁。",
+      "méi yǒu tā jiù bǐ wǒ dà sì suì"
+     ],
+     [
+      "是的，她说要去中国上大学。",
+      "shì de tā shuō yào qù Zhōng guó shàng dà xué"
+     ],
+     [
+      "这条路我开过很多次，没事。",
+      "zhè tiáo lù wǒ kāi guo hěn duō cì méi shì"
+     ],
+     [
+      "我们一起去买吧。",
+      "wǒ men yī qǐ qù mǎi ba"
+     ],
+     [
+      "他出去了，一会儿就回来。",
+      "tā chū qù le yī huìr _ jiù huí lái"
+     ]
+    ],
+    "cau": [
+     [
+      "你在这儿等着，我去买门票。",
+      "nǐ zài zhèr _ děng zhe wǒ qù mǎi mén piào",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "D",
+      "Bạn đợi ở đây, tôi đi mua vé vào cửa. — Chúng ta cùng đi mua đi."
+     ],
+     [
+      "你们的中文老师有30岁吗？",
+      "nǐ men de Zhōng wén lǎo shī yǒu sānshí suì ma",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "A",
+      "Cô giáo tiếng Trung của các bạn có 30 tuổi không? — Không, cô ấy chỉ hơn tôi bốn tuổi."
+     ],
+     [
+      "安妮就要出国了，她告诉你了吗？",
+      "Ān nī jiù yào chū guó le tā gào su nǐ le ma",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "B",
+      "Annie sắp ra nước ngoài rồi, cô ấy đã nói với bạn chưa? — Rồi, cô ấy nói sẽ sang Trung Quốc học đại học."
+     ],
+     [
+      "可能要下雨了，你别开车了。",
+      "kě néng yào xià yǔ le nǐ bié kāi chē le",
+      [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "C",
+      "Có lẽ sắp mưa, bạn đừng lái xe nữa. — Con đường này tôi lái nhiều lần rồi, không sao đâu."
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+    "cau": [
+     [
+      "大家都说坐飞机比坐火车贵，但是有时候机票比火车票还便宜。你早一点儿买，就可能买到便宜的机票。机票：",
+      "dà jiā dōu shuō zuò fēi jī bǐ zuò huǒ chē guì dàn shì yǒu shí hou jī piào bǐ huǒ chē piào hái pián yi nǐ zǎo yī diǎnr _ mǎi jiù kě néng mǎi dào pián yi de jī piào jī piào",
+      [
+       [
+        "都很贵",
+        "dōu hěn guì"
+       ],
+       [
+        "都很便宜",
+        "dōu hěn pián yi"
+       ],
+       [
+        "有时很便宜",
+        "yǒu shí hěn pián yi"
+       ]
+      ],
+      "C",
+      "Ai cũng nói đi máy bay đắt hơn đi tàu, nhưng có khi vé máy bay còn rẻ hơn vé tàu; mua sớm thì có thể mua được vé rẻ. — Vé máy bay có lúc rất rẻ."
+     ],
+     [
+      "我去过一次北京的新机场。新机场很大，也很漂亮。网上说每天有十多万人在那里坐飞机。北京的新机场怎么样？",
+      "wǒ qù guo yī cì Běi jīng de xīn jī chǎng xīn jī chǎng hěn dà yě hěn piào liang wǎng shang shuō měi tiān yǒu shí duō wàn rén zài nà lǐ zuò fēi jī Běi jīng de xīn jī chǎng zěn me yàng",
+      [
+       [
+        "人不多",
+        "rén bù duō"
+       ],
+       [
+        "很漂亮",
+        "hěn piào liang"
+       ],
+       [
+        "不太大",
+        "bù tài dà"
+       ]
+      ],
+      "B",
+      "Tôi đã đến sân bay mới của Bắc Kinh một lần; sân bay mới rất lớn, cũng rất đẹp, trên mạng nói mỗi ngày có hơn một trăm nghìn người đi máy bay ở đó. Sân bay mới thế nào? — Rất đẹp."
+     ],
+     [
+      "我每个星期上七次中文课，每天上午都有课，有时候下午也上课。我们的老师是从中国来的。她教得很好，所以我很喜欢上她的中文课。他为什么喜欢那位中文老师的课？",
+      "wǒ měi ge xīng qī shàng qī cì Zhōng wén kè měi tiān shàng wǔ dōu yǒu kè yǒu shí hou xià wǔ yě shàng kè wǒ men de lǎo shī shì cóng Zhōng guó lái de tā jiāo de hěn hǎo suǒ yǐ wǒ hěn xǐ huan shàng tā de Zhōng wén kè tā wèi shén me xǐ huan nà wèi Zhōng wén lǎo shī de kè",
+      [
+       [
+        "她的课多",
+        "tā de kè duō"
+       ],
+       [
+        "她是中国人",
+        "tā shì Zhōng guó rén"
+       ],
+       [
+        "她教得很好",
+        "tā jiāo de hěn hǎo"
+       ]
+      ],
+      "C",
+      "Mỗi tuần tôi học bảy buổi tiếng Trung, sáng nào cũng có tiết, có khi chiều cũng học; cô giáo đến từ Trung Quốc, dạy rất hay nên tôi rất thích học tiết của cô. Vì sao thích? — Vì cô dạy rất hay."
+     ]
+    ]
+   },
+   {
+    "loai": "chon",
+    "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+    "luaChonThuong": true,
+    "cau": [
+     [
+      "门票：票 = ？ + 示",
+      "mén piào piào shì",
+      [
+       "木",
+       "夕",
+       "覀",
+       "十"
+      ],
+      "C",
+      "票 = 覀 + 示"
+     ],
+     [
+      "机场：机 = ？ + 几",
+      "jī chǎng jī jǐ",
+      [
+       "木",
+       "夕",
+       "覀",
+       "十"
+      ],
+      "A",
+      "机 = 木 + 几"
+     ],
+     [
+      "姓名：名 = ？ + 口",
+      "xìng míng míng kǒu",
+      [
+       "木",
+       "夕",
+       "覀",
+       "十"
+      ],
+      "B",
+      "名 = 夕 + 口"
+     ]
+    ]
+   },
+   {
+    "loai": "tra-loi-tu-do",
+    "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+    "cau": [
+     [
+      "小月是我的高（___）同学。",
+      "Xiǎo yuè shì wǒ de gāo _ tóng xué",
+      "小月是我的高中同学。",
+      "Xiǎo yuè shì wǒ de gāo zhōng tóng xué",
+      "Tiểu Nguyệt là bạn học cấp ba của tôi.",
+      {
+       "goiY": "Chữ cần viết đọc là zhōng"
+      }
+     ],
+     [
+      "这条到学校的（___），我每天都要走。",
+      "zhè tiáo dào xué xiào de _ wǒ měi tiān dōu yào zǒu",
+      "这条到学校的路，我每天都要走。",
+      "zhè tiáo dào xué xiào de lù wǒ měi tiān dōu yào zǒu",
+      "Con đường đến trường này ngày nào tôi cũng phải đi.",
+      {
+       "goiY": "Chữ cần viết đọc là lù"
+      }
+     ],
+     [
+      "还有半个月，我就要出（___）上学了。",
+      "hái yǒu bàn ge yuè wǒ jiù yào chū _ shàng xué le",
+      "还有半个月，我就要出国上学了。",
+      "hái yǒu bàn ge yuè wǒ jiù yào chū guó shàng xué le",
+      "Còn nửa tháng nữa là tôi ra nước ngoài đi học rồi.",
+      {
+       "goiY": "Chữ cần viết đọc là guó"
+      }
+     ]
+    ]
+   }
+  ]
+ }
+}

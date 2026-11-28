@@ -119,9 +119,15 @@ def ghi_chu_bien_dieu(chuoi, am_tiet):
         if i + 1 >= n or not am_tiet[i + 1]:
             continue
         sau, chu_sau = thanh_dieu(am_tiet[i + 1]), chuoi[i + 1]
-        if chu == "不" and sau == 4:
+        if chu == "不" and 0 < i and chuoi[i - 1] == chu_sau:
+            # Câu hỏi chính phản (去不去, 是不是): 不 đọc nhẹ
+            ghi.append(f"不 trong {chuoi[i - 1]}不{chu_sau} đọc nhẹ (thanh nhẹ).")
+        elif chu == "不" and sau == 4:
             ghi.append(f"不 đọc thành bú vì đứng trước thanh 4 ({chu_sau}).")
-        if chu == "一" and sau in (1, 2, 3, 4):
+        if chu == "一" and 0 < i and chuoi[i - 1] == chu_sau:
+            # Động từ lặp có 一 ở giữa (说一说, 看一看): 一 đọc nhẹ, không theo quy tắc yí/yì
+            ghi.append(f"一 trong {chuoi[i - 1]}一{chu_sau} đọc nhẹ (thanh nhẹ).")
+        elif chu == "一" and sau in (1, 2, 3, 4):
             doc = "yí" if sau == 4 else "yì"
             ghi.append(f"一 đọc thành {doc} vì đứng trước thanh {sau} ({chu_sau}).")
     # Các đoạn thanh 3 liền nhau

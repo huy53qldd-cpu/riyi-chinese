@@ -1,0 +1,336 @@
+{
+ "_ghiChu": "Chép tay từ HSK标准教程4（上）, bài 4 (trang sách 40–51 = trang PDF 52–63). Pinyin theo 拼音课文 của sách, thanh GỐC; 12 → shí'èr (một mục). Bản dịch Việt, giải thích ngữ pháp, đáp án mẫu là bản nháp của Claude. Đáp án khởi động suy từ ảnh. Bài tập so sánh 原来—本来 câu 4: Claude chấm cả hai đều được (sách không in đáp án). Bỏ: khởi động 2 (thảo luận).",
+ "bai": 4,
+ "quyen": "上",
+ "ten": ["不要太着急赚钱", "bù yào tài zháo jí zhuàn qián", "Đừng quá vội kiếm tiền"],
+ "trangPdf": [52, 63],
+ "khoiDong": {
+  "tieuDe": "Ghép từ với ảnh",
+  "trang": 52,
+  "anh": ["A", "B", "C", "D", "E", "F"],
+  "khung": {
+   "A": [0.221, 0.209, 0.436, 0.311],
+   "B": [0.463, 0.209, 0.677, 0.311],
+   "C": [0.704, 0.209, 0.918, 0.311],
+   "D": [0.221, 0.337, 0.436, 0.438],
+   "E": [0.463, 0.337, 0.677, 0.438],
+   "F": [0.704, 0.337, 0.918, 0.438]
+  },
+  "tu": [
+   ["感谢", "gǎn xiè", "D"],
+   ["谈生意", "tán shēng yi", "F"],
+   ["知识", "zhī shi", "E"],
+   ["按时", "àn shí", "A"],
+   ["赚钱", "zhuàn qián", "B"],
+   ["手忙脚乱", "shǒu máng jiǎo luàn", "C"]
+  ]
+ },
+ "hoiThoai": [
+  {
+   "am": "04-1",
+   "boiCanh": ["小林和小李聊小李的工作", "xiǎo Lín hé xiǎo Lǐ liáo xiǎo Lǐ de gōng zuò", "Tiểu Lâm và Tiểu Lý nói chuyện về công việc của Tiểu Lý"],
+   "cau": [
+    ["小林", "听说你又换工作了？今年已经换了三次工作了吧？", "tīng shuō nǐ yòu huàn gōng zuò le jīn nián yǐ jīng huàn le sān cì gōng zuò le ba", "Nghe nói cậu lại đổi việc à? Năm nay đổi việc ba lần rồi nhỉ?"],
+    ["小李", "别提了！我以为新工作比以前的好，没想到还没有以前好呢。", "bié tí le wǒ yǐ wéi xīn gōng zuò bǐ yǐ qián de hǎo méi xiǎng dào hái méi yǒu yǐ qián hǎo ne", "Đừng nhắc nữa! Mình tưởng việc mới tốt hơn việc cũ, ai ngờ còn không bằng."],
+    ["小林", "上次那份工作你只做了两个月就离开了，其实，完全适应一个新的工作需要一年时间，所以，经常换工作不一定好。", "shàng cì nà fèn gōng zuò nǐ zhǐ zuò le liǎng ge yuè jiù lí kāi le qí shí wán quán shì yìng yī ge xīn de gōng zuò xū yào yī nián shí jiān suǒ yǐ jīng cháng huàn gōng zuò bù yī dìng hǎo", "Công việc lần trước cậu chỉ làm hai tháng là nghỉ. Thật ra để hoàn toàn thích nghi với một công việc mới cần một năm, nên hay đổi việc chưa chắc đã tốt."],
+    ["小李", "我也明白。但是那份工作的收入太少了！", "wǒ yě míng bai dàn shì nà fèn gōng zuò de shōu rù tài shǎo le", "Mình cũng hiểu. Nhưng thu nhập của việc đó ít quá!"],
+    ["小林", "你才到新公司，不要太急着赚钱，多学习才是最重要的。", "nǐ cái dào xīn gōng sī bù yào tài jí zhe zhuàn qián duō xué xí cái shì zuì zhòng yào de", "Cậu mới đến công ty mới, đừng vội kiếm tiền quá, học hỏi nhiều mới là quan trọng nhất."],
+    ["小李", "好。我一定会努力把现在这份工作做好。", "hǎo wǒ yī dìng huì nǔ lì bǎ xiàn zài zhè fèn gōng zuò zuò hǎo", "Ừ. Mình nhất định sẽ cố gắng làm tốt công việc hiện tại."]
+   ],
+   "tuMoi": [
+    ["提", "tí", "động từ", "nhắc đến"],
+    ["以为", "yǐ wéi", "động từ", "tưởng (là)"],
+    ["份", "fèn", "lượng từ", "(lượng từ cho công việc, tài liệu, quà…)"],
+    ["完全", "wán quán", "phó từ", "hoàn toàn"],
+    ["赚", "zhuàn", "động từ", "kiếm (tiền)"]
+   ]
+  },
+  {
+   "am": "04-2",
+   "boiCanh": ["王经理和小李在说工作", "Wáng jīng lǐ hé xiǎo Lǐ zài shuō gōng zuò", "Giám đốc Vương và Tiểu Lý nói chuyện công việc"],
+   "cau": [
+    ["王经理", "那份调查还要多长时间才能做完？", "nà fèn diào chá hái yào duō cháng shí jiān cái néng zuò wán", "Bản khảo sát đó còn bao lâu nữa mới làm xong?"],
+    ["小李", "按原来的计划应该是两周，但是我们可以提前完成，周末保证做完。", "àn yuán lái de jì huà yīng gāi shì liǎng zhōu dàn shì wǒ men kě yǐ tí qián wán chéng zhōu mò bǎo zhèng zuò wán", "Theo kế hoạch ban đầu là hai tuần, nhưng chúng tôi có thể xong sớm hơn, cuối tuần đảm bảo làm xong."],
+    ["王经理", "虽然最近工作很忙，但你们也要注意身体啊。", "suī rán zuì jìn gōng zuò hěn máng dàn nǐ men yě yào zhù yì shēn tǐ a", "Tuy dạo này công việc bận, nhưng các cậu cũng phải chú ý sức khoẻ nhé."],
+    ["小李", "谢谢您！现在有很多事情等着我做，真不知道该先做哪个好。", "xiè xie nín xiàn zài yǒu hěn duō shì qing děng zhe wǒ zuò zhēn bù zhī dào gāi xiān zuò nǎ ge hǎo", "Cảm ơn anh! Giờ có rất nhiều việc chờ tôi làm, thật không biết nên làm việc nào trước."],
+    ["王经理", "每天早上我都把当天计划要做的事情写在笔记本上，提醒自己安排好时间。你也可以试试这样做。", "měi tiān zǎo shang wǒ dōu bǎ dàng tiān jì huà yào zuò de shì qing xiě zài bǐ jì běn shang tí xǐng zì jǐ ān pái hǎo shí jiān nǐ yě kě yǐ shì shi zhè yàng zuò", "Sáng nào tôi cũng ghi những việc định làm trong ngày vào sổ tay, nhắc mình sắp xếp thời gian cho tốt. Cậu cũng thử làm vậy xem."],
+    ["小李", "这个办法真不错！这样我就不会手忙脚乱了。", "zhè ge bàn fǎ zhēn bù cuò zhè yàng wǒ jiù bù huì shǒu máng jiǎo luàn le", "Cách này hay thật! Như vậy tôi sẽ không cuống cuồng nữa."]
+   ],
+   "tuMoi": [
+    ["调查", "diào chá", "động từ", "điều tra, khảo sát"],
+    ["原来", "yuán lái", "tính từ", "ban đầu, vốn có"],
+    ["计划", "jì huà", "danh từ / động từ", "kế hoạch; dự định"],
+    ["提前", "tí qián", "động từ", "làm trước, sớm hơn dự kiến"],
+    ["保证", "bǎo zhèng", "động từ", "đảm bảo"],
+    ["提醒", "tí xǐng", "động từ", "nhắc nhở"],
+    ["乱", "luàn", "tính từ", "lộn xộn, rối"]
+   ],
+   "tenRieng": [
+    ["王", "Wáng", "Vương (họ)"]
+   ]
+  },
+  {
+   "am": "04-3",
+   "boiCanh": ["王经理和马经理在说工作", "Wáng jīng lǐ hé Mǎ jīng lǐ zài shuō gōng zuò", "Giám đốc Vương và giám đốc Mã nói chuyện công việc"],
+   "cau": [
+    ["王经理", "什么事让你这么高兴啊？", "shén me shì ràng nǐ zhè me gāo xìng a", "Chuyện gì khiến anh vui thế?"],
+    ["马经理", "我们和上次那个公司的生意终于谈成了。", "wǒ men hé shàng cì nà ge gōng sī de shēng yi zhōng yú tán chéng le", "Vụ làm ăn với công ty lần trước cuối cùng đã đàm phán thành công."],
+    ["王经理", "太好了！你工作那么努力，公司会越来越好的。", "tài hǎo le nǐ gōng zuò nà me nǔ lì gōng sī huì yuè lái yuè hǎo de", "Tốt quá! Anh làm việc chăm chỉ như vậy, công ty sẽ ngày càng tốt."],
+    ["马经理", "我原来以为做生意很简单，后来才发现其实并不容易，现在赚钱越来越难了。", "wǒ yuán lái yǐ wéi zuò shēng yi hěn jiǎn dān hòu lái cái fā xiàn qí shí bìng bù róng yì xiàn zài zhuàn qián yuè lái yuè nán le", "Trước kia tôi tưởng làm ăn đơn giản lắm, sau mới phát hiện thật ra chẳng dễ chút nào, giờ kiếm tiền ngày càng khó."],
+    ["王经理", "慢慢来，万事开头难，重要的是要多积累经验。", "màn màn lái wàn shì kāi tóu nán zhòng yào de shì yào duō jī lěi jīng yàn", "Cứ từ từ, vạn sự khởi đầu nan, quan trọng là phải tích luỹ nhiều kinh nghiệm."],
+    ["马经理", "我相信经过我们大家的努力，公司的生意会越做越大，一切都会好的。", "wǒ xiāng xìn jīng guò wǒ men dà jiā de nǔ lì gōng sī de shēng yi huì yuè zuò yuè dà yī qiè dōu huì hǎo de", "Tôi tin qua sự cố gắng của mọi người, việc kinh doanh của công ty sẽ ngày càng lớn, mọi thứ sẽ tốt đẹp."]
+   ],
+   "tuMoi": [
+    ["生意", "shēng yi", "danh từ", "việc buôn bán, làm ăn"],
+    ["谈", "tán", "động từ", "bàn bạc, đàm phán"],
+    ["并", "bìng", "phó từ", "(nhấn mạnh phủ định) hoàn toàn (không)", "boSung"],
+    ["积累", "jī lěi", "động từ", "tích luỹ"],
+    ["经验", "jīng yàn", "danh từ", "kinh nghiệm"],
+    ["一切", "yī qiè", "đại từ", "tất cả, mọi thứ"]
+   ]
+  },
+  {
+   "am": "04-4",
+   "doanVan": true,
+   "dauDoan": [0],
+   "cau": [
+    ["", "我们今年的工作都已经按照计划完成了。", "wǒ men jīn nián de gōng zuò dōu yǐ jīng àn zhào jì huà wán chéng le", "Công việc năm nay của chúng ta đều đã hoàn thành theo kế hoạch."],
+    ["", "这一段时间，尽管工作很紧张，中间也遇到了很多困难，但是因为有大家的努力，我们成功地解决了问题，顺利地完成了工作，非常感谢大家对我的帮助！", "zhè yī duàn shí jiān jǐn guǎn gōng zuò hěn jǐn zhāng zhōng jiān yě yù dào le hěn duō kùn nan dàn shì yīn wèi yǒu dà jiā de nǔ lì wǒ men chéng gōng de jiě jué le wèn tí shùn lì de wán chéng le gōng zuò fēi cháng gǎn xiè dà jiā duì wǒ de bāng zhù", "Thời gian qua, tuy công việc rất căng, giữa chừng cũng gặp nhiều khó khăn, nhưng nhờ sự cố gắng của mọi người, chúng ta đã giải quyết thành công các vấn đề, hoàn thành công việc suôn sẻ, rất cảm ơn mọi người đã giúp đỡ tôi!"],
+    ["", "另外，马经理让我告诉大家一个好消息，因为大家按时完成了工作，公司决定这个月给每人多发三千元奖金。", "lìng wài Mǎ jīng lǐ ràng wǒ gào su dà jiā yī ge hǎo xiāo xi yīn wèi dà jiā àn shí wán chéng le gōng zuò gōng sī jué dìng zhè ge yuè gěi měi rén duō fā sān qiān yuán jiǎng jīn", "Ngoài ra, giám đốc Mã nhờ tôi báo mọi người một tin vui: vì mọi người hoàn thành công việc đúng hạn, công ty quyết định tháng này thưởng thêm cho mỗi người ba nghìn tệ."],
+    ["", "感谢大家这三个多月的努力工作，希望明年能有更大的成绩！", "gǎn xiè dà jiā zhè sān ge duō yuè de nǔ lì gōng zuò xī wàng míng nián néng yǒu gèng dà de chéng jì", "Cảm ơn mọi người đã làm việc chăm chỉ hơn ba tháng qua, mong năm sau sẽ có thành tích lớn hơn!"]
+   ],
+   "tuMoi": [
+    ["按照", "àn zhào", "giới từ", "theo, dựa theo"],
+    ["成功", "chéng gōng", "tính từ", "thành công"],
+    ["顺利", "shùn lì", "tính từ", "thuận lợi, suôn sẻ"],
+    ["感谢", "gǎn xiè", "động từ", "cảm ơn"],
+    ["消息", "xiāo xi", "danh từ", "tin tức"],
+    ["按时", "àn shí", "phó từ", "đúng hạn, đúng giờ"],
+    ["奖金", "jiǎng jīn", "danh từ", "tiền thưởng"]
+   ]
+  },
+  {
+   "am": "04-5",
+   "doanVan": true,
+   "dauDoan": [0],
+   "cau": [
+    ["", "年轻人刚开始工作的时候，不要太急着赚钱，不要眼睛里只有工资和奖金。", "nián qīng rén gāng kāi shǐ gōng zuò de shí hou bù yào tài jí zhe zhuàn qián bù yào yǎn jing li zhǐ yǒu gōng zī hé jiǎng jīn", "Người trẻ khi mới đi làm, đừng quá vội kiếm tiền, đừng chỉ chăm chăm vào lương và thưởng."],
+    ["", "在工作的前几年，重要的是丰富自己的工作经验，学习与同事交流的方法，积累专业知识，这些比收入重要多了。", "zài gōng zuò de qián jǐ nián zhòng yào de shì fēng fù zì jǐ de gōng zuò jīng yàn xué xí yǔ tóng shì jiāo liú de fāng fǎ jī lěi zhuān yè zhī shi zhè xiē bǐ shōu rù zhòng yào duō le", "Mấy năm đầu đi làm, quan trọng là làm giàu kinh nghiệm, học cách giao tiếp với đồng nghiệp, tích luỹ kiến thức chuyên môn; những điều này quan trọng hơn thu nhập nhiều."],
+    ["", "但是很多时候，我们不得不去做一些自己不愿意做甚至是非常不喜欢的工作。", "dàn shì hěn duō shí hou wǒ men bù dé bù qù zuò yī xiē zì jǐ bù yuàn yì zuò shèn zhì shì fēi cháng bù xǐ huan de gōng zuò", "Nhưng nhiều khi chúng ta buộc phải làm những việc mình không muốn làm, thậm chí rất không thích."],
+    ["", "这时，我们最需要的就是对工作的责任心。", "zhè shí wǒ men zuì xū yào de jiù shì duì gōng zuò de zé rèn xīn", "Lúc đó, điều chúng ta cần nhất là tinh thần trách nhiệm với công việc."],
+    ["", "一个人即使能力再高，经验再丰富，如果对工作没有责任心，也很难把工作做好。", "yī ge rén jí shǐ néng lì zài gāo jīng yàn zài fēng fù rú guǒ duì gōng zuò méi yǒu zé rèn xīn yě hěn nán bǎ gōng zuò zuò hǎo", "Một người dù năng lực cao đến mấy, kinh nghiệm phong phú đến mấy, nếu không có trách nhiệm với công việc thì cũng khó làm tốt."]
+   ],
+   "tuMoi": [
+    ["工资", "gōng zī", "danh từ", "tiền lương"],
+    ["方法", "fāng fǎ", "danh từ", "phương pháp, cách"],
+    ["知识", "zhī shi", "danh từ", "kiến thức, tri thức"],
+    ["不得不", "bù dé bù", "cụm từ", "buộc phải, đành phải"],
+    ["甚至", "shèn zhì", "liên từ", "thậm chí"],
+    ["责任", "zé rèn", "danh từ", "trách nhiệm"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["以为", "Tưởng (là)"],
+   "mau": "Chủ ngữ + 以为 + điều đã nghĩ (nhưng không đúng)",
+   "giaiThich": "Động từ 以为: người nói từng nghĩ như vậy nhưng điều đó KHÔNG khớp với sự thật (tưởng là…, hoá ra không phải). Vì vậy câu với 以为 thường có vế sau nói ra sự thật (没想到…, 原来…, 其实…).",
+   "viDu": [
+    ["她汉语说得那么好，我还以为她是中国人。", "tā Hàn yǔ shuō de nà me hǎo wǒ hái yǐ wéi tā shì Zhōng guó rén", "Cô ấy nói tiếng Trung giỏi thế, tôi còn tưởng cô ấy là người Trung Quốc."],
+    ["马克以为今天是星期一，到了学校一看，没人来上课，才发现今天是星期天。", "Mǎ kè yǐ wéi jīn tiān shì xīng qī yī dào le xué xiào yī kàn méi rén lái shàng kè cái fā xiàn jīn tiān shì xīng qī tiān", "Mark tưởng hôm nay là thứ Hai, đến trường thấy chẳng ai đi học mới biết hôm nay là chủ nhật."],
+    ["我以为新工作比以前的好，没想到还没有以前好呢。", "wǒ yǐ wéi xīn gōng zuò bǐ yǐ qián de hǎo méi xiǎng dào hái méi yǒu yǐ qián hǎo ne", "Tôi tưởng việc mới tốt hơn việc cũ, không ngờ còn không bằng."]
+   ],
+   "luyen": [
+    ["还有半小时就到了，___。", "hái yǒu bàn xiǎo shí jiù dào le _", "以为", "还有半小时就到了，我以为还要很久呢。", "hái yǒu bàn xiǎo shí jiù dào le wǒ yǐ wéi hái yào hěn jiǔ ne", "Nửa tiếng nữa là đến rồi, tôi cứ tưởng còn lâu lắm."],
+    ["___，其实很容易。", "_ qí shí hěn róng yì", "以为", "我以为这次考试会很难，其实很容易。", "wǒ yǐ wéi zhè cì kǎo shì huì hěn nán qí shí hěn róng yì", "Tôi tưởng kỳ thi lần này sẽ rất khó, thật ra rất dễ."],
+    ["___，没想到他们一直留在北京。", "_ méi xiǎng dào tā men yī zhí liú zài Běi jīng", "以为", "我以为他们毕业后回国了，没想到他们一直留在北京。", "wǒ yǐ wéi tā men bì yè hòu huí guó le méi xiǎng dào tā men yī zhí liú zài Běi jīng", "Tôi tưởng họ tốt nghiệp xong đã về nước, không ngờ họ vẫn ở lại Bắc Kinh."]
+   ]
+  },
+  {
+   "ten": ["原来", "Ban đầu, trước kia; hoá ra"],
+   "mau": "原来…，现在…; 原来的 + danh từ; 原来 + (chủ ngữ) + sự thật mới biết",
+   "giaiThich": "原来 có mấy cách dùng. (1) Danh từ: lúc đầu, trước kia — vế sau nói tình hình đã khác trước. (2) Tính từ: vốn có, chưa thay đổi; không làm vị ngữ một mình, bổ nghĩa cho danh từ thì phải thêm 的. (3) Phó từ: một thời kỳ trước kia (hàm ý nay đã khác). (4) Phó từ: phát hiện ra điều trước đó chưa biết (hoá ra), đứng trước hoặc sau chủ ngữ đều được.",
+   "viDu": [
+    ["坐火车从北京到上海，原来最快差不多需要12个小时，现在有了高铁，5个小时就能到。", "zuò huǒ chē cóng Běi jīng dào Shàng hǎi yuán lái zuì kuài chà bu duō xū yào shí'èr ge xiǎo shí xiàn zài yǒu le gāo tiě wǔ ge xiǎo shí jiù néng dào", "Đi tàu từ Bắc Kinh đến Thượng Hải, trước kia nhanh nhất cũng mất khoảng 12 tiếng, giờ có tàu cao tốc, 5 tiếng là tới."],
+    ["按原来的计划应该是两周，但是我们可以提前完成。", "àn yuán lái de jì huà yīng gāi shì liǎng zhōu dàn shì wǒ men kě yǐ tí qián wán chéng", "Theo kế hoạch ban đầu là hai tuần, nhưng chúng tôi có thể xong sớm."],
+    ["她原来是汉语老师，现在已经成了一名律师。", "tā yuán lái shì Hàn yǔ lǎo shī xiàn zài yǐ jīng chéng le yī míng lǜ shī", "Trước kia cô ấy là giáo viên tiếng Trung, giờ đã thành luật sư."],
+    ["马克一直等李明回电话，可是电话一晚上都没来，原来李明把马克的电话号码记错了。", "Mǎ kè yī zhí děng Lǐ Míng huí diàn huà kě shì diàn huà yī wǎn shang dōu méi lái yuán lái Lǐ Míng bǎ Mǎ kè de diàn huà hào mǎ jì cuò le", "Mark cứ chờ Lý Minh gọi lại, nhưng cả tối không có cuộc gọi nào, hoá ra Lý Minh ghi nhầm số điện thoại của Mark."]
+   ],
+   "luyen": [
+    ["___，我几乎没认出来。", "_ wǒ jī hū méi rèn chu lai", "原来", "你比原来瘦多了，我几乎没认出来。", "nǐ bǐ yuán lái shòu duō le wǒ jī hū méi rèn chu lai", "Bạn gầy hơn trước nhiều quá, tôi suýt không nhận ra."],
+    ["___，不过后来发现新闻专业更适合他。", "_ bù guò hòu lái fā xiàn xīn wén zhuān yè gèng shì hé tā", "原来", "他原来学的是法律，不过后来发现新闻专业更适合他。", "tā yuán lái xué de shì fǎ lǜ bù guò hòu lái fā xiàn xīn wén zhuān yè gèng shì hé tā", "Lúc đầu anh ấy học luật, nhưng sau phát hiện ngành báo chí hợp với anh ấy hơn."],
+    ["今天晚上怎么这么冷？___。", "jīn tiān wǎn shang zěn me zhè me lěng _", "原来", "原来是窗户没关。", "yuán lái shì chuāng hu méi guān", "Hoá ra là cửa sổ chưa đóng."]
+   ]
+  },
+  {
+   "ten": ["并", "(Nhấn mạnh phủ định) chẳng hề, hoàn toàn không"],
+   "mau": "并 + 不 / 没(有) + …",
+   "giaiThich": "Phó từ 并 đặt trước từ phủ định 不, 没(有) để tăng sắc thái phủ định (chẳng hề, hoàn toàn không). Thường dùng trong câu chuyển ý, để bác bỏ một ý kiến và nói rõ sự thật.",
+   "viDu": [
+    ["其实，人们将来做什么工作可能和上学学的专业并没有太大关系。", "qí shí rén men jiāng lái zuò shén me gōng zuò kě néng hé shàng xué xué de zhuān yè bìng méi yǒu tài dà guān xi", "Thật ra, sau này người ta làm nghề gì có lẽ chẳng liên quan mấy đến chuyên ngành đã học."],
+    ["我原来以为做生意很简单，后来才发现其实并不容易。", "wǒ yuán lái yǐ wéi zuò shēng yi hěn jiǎn dān hòu lái cái fā xiàn qí shí bìng bù róng yì", "Trước kia tôi tưởng làm ăn đơn giản, sau mới phát hiện thật ra chẳng dễ chút nào."],
+    ["根据调查，人每天晚上最少应该睡7个小时，但是这并不适合每一个人。", "gēn jù diào chá rén měi tiān wǎn shang zuì shǎo yīng gāi shuì qī ge xiǎo shí dàn shì zhè bìng bù shì hé měi yī ge rén", "Theo khảo sát, mỗi tối nên ngủ ít nhất 7 tiếng, nhưng điều này đâu phải hợp với tất cả mọi người."]
+   ],
+   "luyen": [
+    ["A：咱们明天下午两点去看电影，马克没告诉你吗？B：___。", "zán men míng tiān xià wǔ liǎng diǎn qù kàn diàn yǐng Mǎ kè méi gào su nǐ ma _", "并", "他并没有告诉我这件事。", "tā bìng méi yǒu gào su wǒ zhè jiàn shì", "Cậu ấy hoàn toàn không nói với tôi chuyện này."],
+    ["A：不管是冬天还是夏天，我都习惯在早上锻炼身体。B：___。", "bù guǎn shì dōng tiān hái shì xià tiān wǒ dōu xí guàn zài zǎo shang duàn liàn shēn tǐ _", "并", "其实早上锻炼身体并不适合每一个人。", "qí shí zǎo shang duàn liàn shēn tǐ bìng bù shì hé měi yī ge rén", "Thật ra tập thể dục buổi sáng đâu phải hợp với tất cả mọi người."],
+    ["A：我跟你的学习方法差不多，为什么我的汉语水平没有提高呢？B：___。", "wǒ gēn nǐ de xué xí fāng fǎ chà bu duō wèi shén me wǒ de Hàn yǔ shuǐ píng méi yǒu tí gāo ne _", "并", "我们的学习方法并不一样，我每天都跟中国朋友聊天儿。", "wǒ men de xué xí fāng fǎ bìng bù yī yàng wǒ měi tiān dōu gēn Zhōng guó péng you liáo tiānr _", "Cách học của chúng ta đâu có giống nhau, ngày nào tôi cũng nói chuyện với bạn Trung Quốc."]
+   ]
+  },
+  {
+   "ten": ["按照", "Theo, dựa theo"],
+   "mau": "按照 + kế hoạch / yêu cầu / kinh nghiệm… + động từ",
+   "giaiThich": "Giới từ 按照 nghĩa giống 根据: theo, dựa theo (kế hoạch, yêu cầu, quy định, kinh nghiệm…).",
+   "viDu": [
+    ["我们今年的工作都已经按照计划完成了。", "wǒ men jīn nián de gōng zuò dōu yǐ jīng àn zhào jì huà wán chéng le", "Công việc năm nay của chúng ta đều đã hoàn thành theo kế hoạch."],
+    ["这回材料都按照银行的要求准备好了吧？", "zhè huí cái liào dōu àn zhào yín háng de yāo qiú zhǔn bèi hǎo le ba", "Lần này hồ sơ đều đã chuẩn bị theo yêu cầu của ngân hàng rồi chứ?"],
+    ["按照经验，这个问题应该可以很快解决，请大家放心。", "àn zhào jīng yàn zhè ge wèn tí yīng gāi kě yǐ hěn kuài jiě jué qǐng dà jiā fàng xīn", "Theo kinh nghiệm, vấn đề này chắc sẽ giải quyết nhanh thôi, mọi người yên tâm."]
+   ],
+   "luyen": [
+    ["___别再写错了。", "_ bié zài xiě cuò le", "按照", "你按照我写的再写一遍，别再写错了。", "nǐ àn zhào wǒ xiě de zài xiě yī biàn bié zài xiě cuò le", "Bạn viết lại một lần theo mẫu tôi viết, đừng viết sai nữa."],
+    ["___，我们可能完不成今年的工作了。", "_ wǒ men kě néng wán bu chéng jīn nián de gōng zuò le", "按照", "如果不按照计划做，我们可能完不成今年的工作了。", "rú guǒ bù àn zhào jì huà zuò wǒ men kě néng wán bu chéng jīn nián de gōng zuò le", "Nếu không làm theo kế hoạch, có lẽ chúng ta không hoàn thành được công việc năm nay."],
+    ["经理说得对，___。", "jīng lǐ shuō de duì _", "按照", "经理说得对，我们就按照他说的办吧。", "jīng lǐ shuō de duì wǒ men jiù àn zhào tā shuō de bàn ba", "Giám đốc nói đúng, chúng ta cứ làm theo lời ông ấy."]
+   ]
+  },
+  {
+   "ten": ["甚至", "Thậm chí"],
+   "mau": "A、B，甚至 C",
+   "giaiThich": "甚至 nhấn mạnh trường hợp nổi bật nhất: đặt trước mục cuối trong một chuỗi danh từ, động từ hoặc vế câu song song để làm nổi bật mục đó. Gần giống \"thậm chí\" trong tiếng Việt.",
+   "viDu": [
+    ["这个房子离您公司也不远，您可以坐公共汽车甚至可以骑自行车上班。", "zhè ge fáng zi lí nín gōng sī yě bù yuǎn nín kě yǐ zuò gōng gòng qì chē shèn zhì kě yǐ qí zì xíng chē shàng bān", "Căn nhà này cũng không xa công ty anh, anh có thể đi xe buýt, thậm chí đạp xe đi làm."],
+    ["很多时候，我们不得不去做一些自己不愿意做甚至是非常不喜欢的工作。", "hěn duō shí hou wǒ men bù dé bù qù zuò yī xiē zì jǐ bù yuàn yì zuò shèn zhì shì fēi cháng bù xǐ huan de gōng zuò", "Nhiều khi chúng ta buộc phải làm những việc mình không muốn làm, thậm chí rất không thích."],
+    ["迟到会让别人觉得你没有责任心，使你错过重要的机会，甚至会让别人不再相信你。", "chí dào huì ràng bié rén jué de nǐ méi yǒu zé rèn xīn shǐ nǐ cuò guò zhòng yào de jī huì shèn zhì huì ràng bié rén bù zài xiāng xìn nǐ", "Đi muộn khiến người khác thấy bạn thiếu trách nhiệm, làm bạn lỡ cơ hội quan trọng, thậm chí khiến người khác không tin bạn nữa."]
+   ],
+   "luyen": [
+    ["她们俩长得太像了，___。", "tā men liǎ zhǎng de tài xiàng le _", "甚至", "她们俩长得太像了，甚至她们的妈妈有时候也会认错。", "tā men liǎ zhǎng de tài xiàng le shèn zhì tā men de mā ma yǒu shí hou yě huì rèn cuò", "Hai cô ấy giống nhau quá, thậm chí mẹ họ đôi khi cũng nhận nhầm."],
+    ["你怎么可能不认识他呢？___。", "nǐ zěn me kě néng bù rèn shi tā ne _", "甚至", "他很有名，大人、孩子甚至老人都认识他。", "tā hěn yǒu míng dà ren hái zi shèn zhì lǎo rén dōu rèn shi tā", "Anh ấy rất nổi tiếng, người lớn, trẻ em, thậm chí người già đều biết anh ấy."],
+    ["A：马克怎么这么早就睡觉了？B：___。", "Mǎ kè zěn me zhè me zǎo jiù shuì jiào le _", "甚至", "他今天太累了，甚至连晚饭都没吃就睡了。", "tā jīn tiān tài lèi le shèn zhì lián wǎn fàn dōu méi chī jiù shuì le", "Hôm nay cậu ấy mệt quá, thậm chí chưa ăn tối đã ngủ."]
+   ]
+  }
+ ],
+ "soSanh": [
+  {
+   "tu": ["原来", "本来"],
+   "sauNguPhap": 2,
+   "giong": "(1) Đều làm tính từ được: vốn có, chưa thay đổi. (2) Đều làm phó từ được: tình hình trước kia khác bây giờ.",
+   "viDuGiong": [
+    ["这是它原来/本来的颜色，不过现在已经穿了好几年，颜色都变了。", "zhè shì tā yuán lái běn lái de yán sè bù guò xiàn zài yǐ jīng chuān le hǎo jǐ nián yán sè dōu biàn le", "Đây là màu ban đầu của nó, nhưng giờ đã mặc mấy năm, màu đã đổi rồi."],
+    ["我家原来/本来住这儿附近，不过这里以前不像现在有这么多楼房。", "wǒ jiā yuán lái běn lái zhù zhèr _ fù jìn bù guò zhè li yǐ qián bù xiàng xiàn zài yǒu zhè me duō lóu fáng", "Nhà tôi trước kia ở gần đây, nhưng hồi đó ở đây không nhiều nhà cao tầng như bây giờ."]
+   ],
+   "khac": [
+    {
+     "y": "Làm phó từ, 原来 có thể chỉ việc phát hiện ra điều trước đó chưa biết (hoá ra); còn 本来 có thể chỉ \"theo lẽ phải như vậy\" (lẽ ra).",
+     "viDu": [
+      ["我还以为是谁帮我打扫房间呢，原来是你啊！", "wǒ hái yǐ wéi shì shéi bāng wǒ dǎ sǎo fáng jiān ne yuán lái shì nǐ a", "Tôi còn tưởng ai dọn phòng giúp tôi, hoá ra là bạn!"],
+      ["这本书本来应该昨天还给你，真不好意思。", "zhè běn shū běn lái yīng gāi zuó tiān huán gěi nǐ zhēn bù hǎo yì si", "Cuốn sách này lẽ ra phải trả bạn hôm qua, thật ngại quá."]
+     ]
+    }
+   ],
+   "baiTap": [
+    ["事情总是变化着的，我们需要及时对___的计划做出改变。", "shì qing zǒng shì biàn huà zhe de wǒ men xū yào jí shí duì _ de jì huà zuò chū gǎi biàn", [true, true]],
+    ["___是你啊，我差点儿没认出来。", "_ shì nǐ a wǒ chà diǎnr _ méi rèn chu lai", [true, false]],
+    ["___我大学是学中文专业的，只是后来当了律师。", "_ wǒ dà xué shì xué Zhōng wén zhuān yè de zhǐ shì hòu lái dāng le lǜ shī", [true, true]],
+    ["我___星期二就能回来，但是公司让我再调查一下，所以我就留下继续工作了。", "wǒ _ xīng qī èr jiù néng huí lai dàn shì gōng sī ràng wǒ zài diào chá yī xià suǒ yǐ wǒ jiù liú xià jì xù gōng zuò le", [true, true]],
+    ["我在后面叫她，可她一直没回头。等到了她身边，才发现___我认错人了。", "wǒ zài hòu miàn jiào tā kě tā yī zhí méi huí tóu děng dào le tā shēn biān cái fā xiàn _ wǒ rèn cuò rén le", [true, false]]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo bài khoá",
+   "cau": [
+    ["你觉得小李为什么总是换工作？", "nǐ jué de xiǎo Lǐ wèi shén me zǒng shì huàn gōng zuò", "因为他觉得以前工作的收入太少了。", "yīn wèi tā jué de yǐ qián gōng zuò de shōu rù tài shǎo le", "Vì anh ấy thấy thu nhập của công việc trước quá ít."],
+    ["“如果认为新工作不适合你，就应该马上换。”这句话对吗？为什么？", "rú guǒ rèn wéi xīn gōng zuò bù shì hé nǐ jiù yīng gāi mǎ shàng huàn zhè jù huà duì ma wèi shén me", "不一定对，因为完全适应一个新的工作需要一年时间。", "bù yī dìng duì yīn wèi wán quán shì yìng yī ge xīn de gōng zuò xū yào yī nián shí jiān", "Chưa chắc đúng, vì để hoàn toàn thích nghi với công việc mới cần một năm."],
+    ["那份调查的完成时间有什么变化？最晚什么时候可以完成？", "nà fèn diào chá de wán chéng shí jiān yǒu shén me biàn huà zuì wǎn shén me shí hou kě yǐ wán chéng", "原来计划两周，现在可以提前完成，最晚周末做完。", "yuán lái jì huà liǎng zhōu xiàn zài kě yǐ tí qián wán chéng zuì wǎn zhōu mò zuò wán", "Ban đầu dự kiến hai tuần, giờ có thể xong sớm, muộn nhất là cuối tuần."],
+    ["每天把计划要做的事情记下来有什么好处？", "měi tiān bǎ jì huà yào zuò de shì qing jì xia lai yǒu shén me hǎo chù", "可以提醒自己安排好时间，不会手忙脚乱。", "kě yǐ tí xǐng zì jǐ ān pái hǎo shí jiān bù huì shǒu máng jiǎo luàn", "Có thể nhắc mình sắp xếp thời gian hợp lý, không bị cuống cuồng."],
+    ["马经理觉得做生意容易吗？为什么？", "Mǎ jīng lǐ jué de zuò shēng yi róng yì ma wèi shén me", "不容易，因为现在赚钱越来越难了。", "bù róng yì yīn wèi xiàn zài zhuàn qián yuè lái yuè nán le", "Không dễ, vì bây giờ kiếm tiền ngày càng khó."],
+    ["“万事开头难”是什么意思？你会在什么时候用这句话？", "wàn shì kāi tóu nán shì shén me yì si nǐ huì zài shén me shí hou yòng zhè jù huà", "意思是做什么事情刚开始的时候都比较难。朋友刚开始做一件新的事情遇到困难时，我会用这句话。", "yì si shì zuò shén me shì qing gāng kāi shǐ de shí hou dōu bǐ jiào nán péng you gāng kāi shǐ zuò yī jiàn xīn de shì qing yù dào kùn nan shí wǒ huì yòng zhè jù huà", "Nghĩa là làm việc gì lúc mới bắt đầu cũng khó. Khi bạn bè mới làm việc mới mà gặp khó khăn, tôi sẽ dùng câu này."],
+    ["他们今年工作的完成情况怎么样？", "tā men jīn nián gōng zuò de wán chéng qíng kuàng zěn me yàng", "他们按照计划顺利地完成了今年的工作。", "tā men àn zhào jì huà shùn lì de wán chéng le jīn nián de gōng zuò", "Họ đã hoàn thành suôn sẻ công việc năm nay theo kế hoạch."],
+    ["公司用什么方法来感谢大家的努力工作？", "gōng sī yòng shén me fāng fǎ lái gǎn xiè dà jiā de nǔ lì gōng zuò", "公司决定这个月给每人多发三千元奖金。", "gōng sī jué dìng zhè ge yuè gěi měi rén duō fā sān qiān yuán jiǎng jīn", "Công ty quyết định tháng này thưởng thêm cho mỗi người ba nghìn tệ."],
+    ["刚开始工作的时候，什么最重要？", "gāng kāi shǐ gōng zuò de shí hou shén me zuì zhòng yào", "丰富工作经验，学习与同事交流的方法，积累专业知识。", "fēng fù gōng zuò jīng yàn xué xí yǔ tóng shì jiāo liú de fāng fǎ jī lěi zhuān yè zhī shi", "Làm giàu kinh nghiệm, học cách giao tiếp với đồng nghiệp, tích luỹ kiến thức chuyên môn."],
+    ["我们遇到不愿意做的工作时应该怎么办？", "wǒ men yù dào bù yuàn yì zuò de gōng zuò shí yīng gāi zěn me bàn", "要对工作有责任心，努力把工作做好。", "yào duì gōng zuò yǒu zé rèn xīn nǔ lì bǎ gōng zuò zuò hǎo", "Phải có trách nhiệm với công việc, cố gắng làm tốt."]
+   ]
+  },
+  {
+   "loai": "ke-lai",
+   "tieuDe": "Kể lại bài khoá (đóng vai nhân vật)",
+   "cau": [
+    ["今年我已经换了三次工作了，……", "jīn nián wǒ yǐ jīng huàn le sān cì gōng zuò le _", "Bài khoá 1 · vai Tiểu Lý"],
+    ["那份调查这么快就能做完，……", "nà fèn diào chá zhè me kuài jiù néng zuò wán _", "Bài khoá 2 · vai giám đốc Vương"],
+    ["我们和那个公司的生意终于谈成了，……", "wǒ men hé nà ge gōng sī de shēng yi zhōng yú tán chéng le _", "Bài khoá 3 · vai giám đốc Mã"]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": ["完全", "责任", "顺利", "按时", "不得不"],
+     "cau": [
+      ["飞机10点___起飞，请大家不要着急。", "fēi jī shí diǎn _ qǐ fēi qǐng dà jiā bù yào zháo jí", "按时", "Máy bay sẽ cất cánh đúng 10 giờ, mọi người đừng sốt ruột."],
+      ["她们虽然是姐妹，但是性格___不一样。", "tā men suī rán shì jiě mèi dàn shì xìng gé _ bù yī yàng", "完全", "Họ tuy là chị em nhưng tính cách hoàn toàn khác nhau."],
+      ["我本来以为这件事情会很___，没想到遇到这么多困难。", "wǒ běn lái yǐ wéi zhè jiàn shì qing huì hěn _ méi xiǎng dào yù dào zhè me duō kùn nan", "顺利", "Tôi vốn tưởng việc này sẽ rất suôn sẻ, không ngờ gặp nhiều khó khăn thế."],
+      ["没想到那天突然下起了大雨，所以他___又在这里住了一晚上。", "méi xiǎng dào nà tiān tū rán xià qi le dà yǔ suǒ yǐ tā _ yòu zài zhè li zhù le yī wǎn shang", "不得不", "Không ngờ hôm đó đột nhiên mưa to, nên anh ấy đành ở lại đây thêm một đêm."],
+      ["两个人在一起生活，都要对家有___感。", "liǎng ge rén zài yī qǐ shēng huó dōu yào duì jiā yǒu _ gǎn", "责任", "Hai người sống chung, ai cũng phải có trách nhiệm với gia đình."]
+     ]
+    },
+    {
+     "tu": ["提前", "一切", "积累", "提醒", "保证"],
+     "cau": [
+      ["A：希望我们的工作能让您满意。B：我非常满意，___都安排得很好。", "xī wàng wǒ men de gōng zuò néng ràng nín mǎn yì wǒ fēi cháng mǎn yì _ dōu ān pái de hěn hǎo", "一切", "A: Mong công việc của chúng tôi làm ông hài lòng. B: Tôi rất hài lòng, mọi thứ đều sắp xếp rất tốt."],
+      ["A：这份调查明天上午交，你写好了吗？B：还差一点儿，您放心，我___明天9点前给您。", "zhè fèn diào chá míng tiān shàng wǔ jiāo nǐ xiě hǎo le ma hái chà yī diǎnr _ nín fàng xīn wǒ _ míng tiān jiǔ diǎn qián gěi nín", "保证", "A: Bản khảo sát này sáng mai nộp, cậu viết xong chưa? B: Còn thiếu một chút, anh yên tâm, tôi đảm bảo trước 9 giờ mai gửi anh."],
+      ["A：今天下午的会议___一个小时，改在两点开。B：我已经看到通知了，谢谢你。", "jīn tiān xià wǔ de huì yì _ yī ge xiǎo shí gǎi zài liǎng diǎn kāi wǒ yǐ jīng kàn dào tōng zhī le xiè xie nǐ", "提前", "A: Cuộc họp chiều nay dời sớm một tiếng, đổi sang hai giờ. B: Tôi thấy thông báo rồi, cảm ơn bạn."],
+      ["A：听说你大学二年级的时候就开始在这个公司工作了。B：是的，这让我___了很多工作经验。", "tīng shuō nǐ dà xué èr nián jí de shí hou jiù kāi shǐ zài zhè ge gōng sī gōng zuò le shì de zhè ràng wǒ _ le hěn duō gōng zuò jīng yàn", "积累", "A: Nghe nói từ năm hai đại học bạn đã bắt đầu làm ở công ty này. B: Vâng, nhờ vậy tôi tích luỹ được nhiều kinh nghiệm."],
+      ["A：今天是王红的生日，记得给她打个电话。B：谢谢你的___，我差点儿忘记了。", "jīn tiān shì Wáng Hóng de shēng rì jì de gěi tā dǎ ge diàn huà xiè xie nǐ de _ wǒ chà diǎnr _ wàng jì le", "提醒", "A: Hôm nay sinh nhật Vương Hồng, nhớ gọi điện cho cô ấy. B: Cảm ơn bạn đã nhắc, tôi suýt quên mất."]
+     ]
+    }
+   ]
+  }
+ ],
+ "moRong": {
+  "chu": "法",
+  "tu": [["办法", "bàn fǎ"], ["法律", "fǎ lǜ"], ["方法", "fāng fǎ"]],
+  "viDu": [
+   ["要想完全解决这个难题，还需要找更好的办法。", "yào xiǎng wán quán jiě jué zhè ge nán tí hái xū yào zhǎo gèng hǎo de bàn fǎ", "Muốn giải quyết triệt để bài toán khó này, còn cần tìm cách tốt hơn."],
+   ["我希望能够用法律来帮助别人，所以上大学的时候，我选择了法律专业。", "wǒ xī wàng néng gòu yòng fǎ lǜ lái bāng zhù bié rén suǒ yǐ shàng dà xué de shí hou wǒ xuǎn zé le fǎ lǜ zhuān yè", "Tôi mong có thể dùng pháp luật để giúp người khác, nên khi vào đại học tôi chọn ngành luật."],
+   ["在工作中，应该根据不同的人、不同的事选择不同的方法。", "zài gōng zuò zhōng yīng gāi gēn jù bù tóng de rén bù tóng de shì xuǎn zé bù tóng de fāng fǎ", "Trong công việc, nên tuỳ người, tuỳ việc mà chọn cách làm khác nhau."]
+  ],
+  "baiTap": {
+   "tu": ["办法", "法律", "方法"],
+   "cau": [
+    ["如果你在___上有什么问题，我可以给你介绍一位律师。", "rú guǒ nǐ zài _ shang yǒu shén me wèn tí wǒ kě yǐ gěi nǐ jiè shào yī wèi lǜ shī", "法律", "Nếu bạn có vấn đề gì về pháp luật, tôi có thể giới thiệu cho bạn một luật sư."],
+    ["关于这件事情，你有没有去问问叔叔？可能他有好___。", "guān yú zhè jiàn shì qing nǐ yǒu méi yǒu qù wèn wen shū shu kě néng tā yǒu hǎo _", "办法", "Về việc này, bạn đã hỏi chú chưa? Có lẽ chú có cách hay."],
+    ["要了解每个人的脾气、性格、能力等，这样才能在他们出错时选择合适的___帮助他们解决问题。", "yào liǎo jiě měi ge rén de pí qi xìng gé néng lì děng zhè yàng cái néng zài tā men chū cuò shí xuǎn zé hé shì de _ bāng zhù tā men jiě jué wèn tí", "方法", "Phải hiểu tính khí, tính cách, năng lực… của từng người, như vậy khi họ mắc lỗi mới chọn được cách phù hợp để giúp họ giải quyết vấn đề."]
+   ]
+  }
+ },
+ "vanDung": {
+  "tieuDe": "Hỏi nhau về thái độ với công việc",
+  "viDu": [
+   ["", "你最希望做哪种工作？", "nǐ zuì xī wàng zuò nǎ zhǒng gōng zuò", "Bạn mong làm công việc nào nhất?"],
+   ["", "你想自己开公司还是想找工作？", "nǐ xiǎng zì jǐ kāi gōng sī hái shì xiǎng zhǎo gōng zuò", "Bạn muốn tự mở công ty hay đi tìm việc?"],
+   ["", "你觉得做生意容易吗？为什么？", "nǐ jué de zuò shēng yi róng yì ma wèi shén me", "Bạn thấy làm ăn có dễ không? Vì sao?"],
+   ["", "你认为找工作时什么最重要？", "nǐ rèn wéi zhǎo gōng zuò shí shén me zuì zhòng yào", "Bạn cho rằng khi tìm việc điều gì quan trọng nhất?"],
+   ["", "如果工资比较低，你会换工作吗？", "rú guǒ gōng zī bǐ jiào dī nǐ huì huàn gōng zuò ma", "Nếu lương khá thấp, bạn có đổi việc không?"],
+   ["", "你觉得常常换工作的人没有责任心吗？", "nǐ jué de cháng cháng huàn gōng zuò de rén méi yǒu zé rèn xīn ma", "Bạn có thấy người hay đổi việc là thiếu trách nhiệm không?"]
+  ],
+  "cauTruc": [
+   ["成功解决问题", "chéng gōng jiě jué wèn tí", "giải quyết vấn đề thành công"],
+   ["万事开头难", "wàn shì kāi tóu nán", "vạn sự khởi đầu nan"],
+   ["一切都会好的", "yī qiè dōu huì hǎo de", "mọi chuyện sẽ ổn"],
+   ["顺利完成工作", "shùn lì wán chéng gōng zuò", "hoàn thành công việc suôn sẻ"],
+   ["原来以为很简单", "yuán lái yǐ wéi hěn jiǎn dān", "lúc đầu tưởng rất đơn giản"],
+   ["不得不去做", "bù dé bù qù zuò", "buộc phải làm"],
+   ["积累专业知识", "jī lěi zhuān yè zhī shi", "tích luỹ kiến thức chuyên môn"],
+   ["手忙脚乱", "shǒu máng jiǎo luàn", "cuống cuồng, luống cuống"]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": ["授人以鱼不如授人以渔", "Cho cá không bằng dạy cách câu cá"],
+  "noiDung": "Người Trung Quốc có câu \"授人以鱼不如授人以渔\" (cho người con cá không bằng dạy người cách câu cá): truyền cho người khác kiến thức hay của cải có sẵn không bằng dạy họ cách học kiến thức, cách làm ra của cải. \"Cá\" là mục đích, \"câu cá\" là phương pháp; muốn lúc nào cũng có cá ăn thì phải học cách câu. Trong công việc cũng vậy: khi người khác gặp khó khăn, cách giúp tốt nhất không phải làm thay họ, mà là chỉ cho họ cách giải quyết vấn đề, vượt qua khó khăn.",
+  "cau": [
+   ["授人以鱼不如授人以渔", "shòu rén yǐ yú bù rú shòu rén yǐ yú"]
+  ]
+ }
+}

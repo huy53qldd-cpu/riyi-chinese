@@ -1,0 +1,327 @@
+{
+ "_ghiChu": "Chép tay từ HSK标准教程4（下）, bài 14 (trang sách 42–55 = trang PDF 55–68). Pinyin theo 拼音课文 của sách, thanh GỐC. Bản dịch Việt, giải thích ngữ pháp, đáp án mẫu là bản nháp của Claude. Đáp án khởi động suy từ ảnh. Bỏ: khởi động 2 (phiếu điều tra ô nhiễm). Bài tập 于是—因此 câu 3–5 sách để trống, Claude tự chấm.",
+ "bai": 14,
+ "quyen": "下",
+ "ten": ["保护地球母亲", "bǎo hù dì qiú mǔ qīn", "Bảo vệ Mẹ Trái Đất"],
+ "trangPdf": [55, 68],
+ "khoiDong": {
+  "tieuDe": "Ghép từ với ảnh",
+  "trang": 55,
+  "anh": ["A", "B", "C", "D", "E", "F"],
+  "khung": {
+   "A": [0.217, 0.198, 0.433, 0.300],
+   "B": [0.459, 0.198, 0.674, 0.300],
+   "C": [0.700, 0.198, 0.915, 0.300],
+   "D": [0.217, 0.312, 0.433, 0.415],
+   "E": [0.459, 0.312, 0.674, 0.415],
+   "F": [0.700, 0.312, 0.915, 0.415]
+  },
+  "tu": [
+   ["温度", "wēn dù", "F"],
+   ["地球", "dì qiú", "E"],
+   ["垃圾桶", "lā jī tǒng", "A"],
+   ["速度", "sù dù", "D"],
+   ["污染", "wū rǎn", "B"],
+   ["塑料袋", "sù liào dài", "C"]
+  ]
+ },
+ "hoiThoai": [
+  {
+   "am": "14-1",
+   "boiCanh": ["李进要出差，王静和李进在聊天儿", "Lǐ Jìn yào chū chāi Wáng Jìng hé Lǐ Jìn zài liáo tiānr _", "Lý Tiến sắp đi công tác, Vương Tĩnh và Lý Tiến đang nói chuyện"],
+   "cau": [
+    ["王静", "这是明天你出差要带的毛巾、牙膏和牙刷，把它们放到箱子里吧。", "zhè shì míng tiān nǐ chū chāi yào dài de máo jīn yá gāo hé yá shuā bǎ tā men fàng dào xiāng zi li ba", "Đây là khăn mặt, kem đánh răng và bàn chải anh mang đi công tác ngày mai, cho vào va li đi."],
+    ["李进", "不用拿这些，宾馆都会免费提供的。再说，箱子已经够重的了！", "bù yòng ná zhè xiē bīn guǎn dōu huì miǎn fèi tí gōng de zài shuō xiāng zi yǐ jīng gòu zhòng de le", "Không cần mang mấy thứ này, khách sạn đều cung cấp miễn phí. Vả lại va li đã nặng lắm rồi!"],
+    ["王静", "我当然知道宾馆里有。你不是一直说要保护环境吗？现在就从身边的小事做起吧。", "wǒ dāng rán zhī dào bīn guǎn li yǒu nǐ bù shì yī zhí shuō yào bǎo hù huán jìng ma xiàn zài jiù cóng shēn biān de xiǎo shì zuò qi ba", "Em tất nhiên biết khách sạn có. Chẳng phải anh luôn nói phải bảo vệ môi trường sao? Thì bắt đầu ngay từ việc nhỏ quanh mình đi."],
+    ["李进", "行，没问题。我明天上午10点的飞机，你能开车把我送到机场吗？", "xíng méi wèn tí wǒ míng tiān shàng wǔ shí diǎn de fēi jī nǐ néng kāi chē bǎ wǒ sòng dào jī chǎng ma", "Được, không vấn đề. Mai anh bay chuyến 10 giờ sáng, em lái xe đưa anh ra sân bay được không?"],
+    ["王静", "那个时间路上堵车多严重啊！你还是坐地铁去机场吧。这样不仅省油钱，而且还不会污染空气。", "nà ge shí jiān lù shang dǔ chē duō yán zhòng a nǐ hái shi zuò dì tiě qù jī chǎng ba zhè yàng bù jǐn shěng yóu qián ér qiě hái bù huì wū rǎn kōng qì", "Giờ đó đường tắc kinh lắm! Anh đi tàu điện ngầm ra sân bay thì hơn. Như vậy không những đỡ tiền xăng mà còn không làm ô nhiễm không khí."],
+    ["李进", "好，那就听你的。", "hǎo nà jiù tīng nǐ de", "Được, vậy nghe em."]
+   ],
+   "tuMoi": [
+    ["出差", "chū chāi", "động từ", "đi công tác"],
+    ["毛巾", "máo jīn", "danh từ", "khăn mặt"],
+    ["牙膏", "yá gāo", "danh từ", "kem đánh răng"],
+    ["重", "zhòng", "tính từ", "nặng"],
+    ["行", "xíng", "động từ", "được, ổn"],
+    ["省", "shěng", "động từ", "tiết kiệm, đỡ tốn"],
+    ["污染", "wū rǎn", "động từ", "làm ô nhiễm"]
+   ]
+  },
+  {
+   "am": "14-2",
+   "boiCanh": ["经理和服务员在谈工作", "jīng lǐ hé fú wù yuán zài tán gōng zuò", "Quản lý và nhân viên phục vụ bàn chuyện công việc"],
+   "cau": [
+    ["经理", "小王，卫生间怎么那么脏啊？这会给客人留下不好的印象，快去打扫一下。", "Xiǎo Wáng wèi shēng jiān zěn me nà me zāng a zhè huì gěi kè rén liú xià bù hǎo de yìn xiàng kuài qù dǎ sǎo yī xià", "Tiểu Vương, nhà vệ sinh sao bẩn thế? Thế này sẽ để lại ấn tượng xấu cho khách, mau đi dọn đi."],
+    ["服务员", "经理，实在抱歉。今天店里太忙了，我还没来得及打扫。", "jīng lǐ shí zài bào qiàn jīn tiān diàn li tài máng le wǒ hái méi lái de jí dǎ sǎo", "Thưa quản lý, thật xin lỗi. Hôm nay quán đông quá, tôi chưa kịp dọn."],
+    ["经理", "那张桌子下面还有一些空饮料瓶子和纸盒子。", "nà zhāng zhuō zi xià miàn hái yǒu yī xiē kōng yǐn liào píng zi hé zhǐ hé zi", "Dưới cái bàn kia còn mấy chai nước rỗng và hộp giấy."],
+    ["服务员", "好的，我马上就去把它们扔掉。", "hǎo de wǒ mǎ shàng jiù qù bǎ tā men rēng diào", "Vâng, tôi đi vứt chúng ngay."],
+    ["经理", "以后你一定得注意这个问题，不管客人多多，生意多忙，我们都要保证餐厅干净卫生。", "yǐ hòu nǐ yī dìng děi zhù yì zhè ge wèn tí bù guǎn kè rén duō duō shēng yi duō máng wǒ men dōu yào bǎo zhèng cān tīng gān jìng wèi shēng", "Sau này cậu nhất định phải chú ý việc này, khách đông đến mấy, bận đến mấy, chúng ta cũng phải giữ nhà hàng sạch sẽ, vệ sinh."],
+    ["服务员", "经理您放心，我一定以最快的速度完成。不过咱们真的应该再多招聘几个服务员了。", "jīng lǐ nín fàng xīn wǒ yī dìng yǐ zuì kuài de sù dù wán chéng bù guò zán men zhēn de yīng gāi zài duō zhāo pìn jǐ ge fú wù yuán le", "Quản lý yên tâm, tôi nhất định làm xong nhanh nhất. Có điều quán mình thật sự nên tuyển thêm vài nhân viên nữa."]
+   ],
+   "tuMoi": [
+    ["卫生间", "wèi shēng jiān", "danh từ", "nhà vệ sinh"],
+    ["脏", "zāng", "tính từ", "bẩn"],
+    ["抱歉", "bào qiàn", "động từ", "xin lỗi, áy náy"],
+    ["空", "kōng", "tính từ", "rỗng, trống"],
+    ["盒子", "hé zi", "danh từ", "hộp"],
+    ["扔", "rēng", "động từ", "vứt, ném"],
+    ["以", "yǐ", "giới từ", "bằng, với (cách thức)"],
+    ["速度", "sù dù", "danh từ", "tốc độ"]
+   ]
+  },
+  {
+   "am": "14-3",
+   "boiCanh": ["孙月和王静在聊关于环保的事情", "Sūn Yuè hé Wáng Jìng zài liáo guān yú huán bǎo de shì qing", "Tôn Nguyệt và Vương Tĩnh nói chuyện về bảo vệ môi trường"],
+   "cau": [
+    ["孙月", "早上听新闻说明天有一个叫“地球一小时”的活动，你对这个活动了解吗？", "zǎo shang tīng xīn wén shuō míng tiān yǒu yī ge jiào dì qiú yī xiǎo shí de huó dòng nǐ duì zhè ge huó dòng liǎo jiě ma", "Sáng nay nghe tin nói ngày mai có hoạt động gọi là \"Giờ Trái Đất\", cậu có biết về hoạt động này không?"],
+    ["王静", "这个活动年年都有，最早是从2007年开始的。明天晚上很多人都会关灯一小时，支持这个活动。你没看到门口的通知吗？我们公司也参加。", "zhè ge huó dòng nián nián dōu yǒu zuì zǎo shì cóng èrlínglíngqī nián kāi shǐ de míng tiān wǎn shang hěn duō rén dōu huì guān dēng yī xiǎo shí zhī chí zhè ge huó dòng nǐ méi kàn dào mén kǒu de tōng zhī ma wǒ men gōng sī yě cān jiā", "Hoạt động này năm nào cũng có, bắt đầu sớm nhất từ năm 2007. Tối mai nhiều người sẽ tắt đèn một tiếng để ủng hộ. Cậu không thấy thông báo ở cửa à? Công ty mình cũng tham gia."],
+    ["孙月", "真的吗？太好了！既然明天晚上公司会关灯停电，那么我们肯定不用加班了。", "zhēn de ma tài hǎo le jì rán míng tiān wǎn shang gōng sī huì guān dēng tíng diàn nà me wǒ men kěn dìng bù yòng jiā bān le", "Thật à? Tuyệt quá! Tối mai công ty đã tắt đèn ngắt điện thì chắc chắn bọn mình khỏi phải tăng ca."],
+    ["王静", "看你得意的样子！还以为你高兴是为了支持环保，原来是因为不用加班啊！", "kàn nǐ dé yì de yàng zi hái yǐ wéi nǐ gāo xìng shì wèi le zhī chí huán bǎo yuán lái shì yīn wèi bù yòng jiā bān a", "Nhìn cái vẻ đắc ý của cậu kìa! Mình còn tưởng cậu vui vì ủng hộ bảo vệ môi trường, hoá ra vì khỏi tăng ca!"],
+    ["孙月", "环境保护我当然也支持了！对了，为什么会有这么一个活动啊？", "huán jìng bǎo hù wǒ dāng rán yě zhī chí le duì le wèi shén me huì yǒu zhè me yī ge huó dòng a", "Bảo vệ môi trường thì mình tất nhiên cũng ủng hộ rồi! À mà sao lại có hoạt động như thế?"],
+    ["王静", "其实目的挺简单的，就是提醒人们节约用电，希望引起人们对气候变暖问题的关注。", "qí shí mù dì tǐng jiǎn dān de jiù shì tí xǐng rén men jié yuē yòng diàn xī wàng yǐn qǐ rén men duì qì hòu biàn nuǎn wèn tí de guān zhù", "Thật ra mục đích khá đơn giản, là nhắc mọi người tiết kiệm điện, mong mọi người quan tâm đến vấn đề khí hậu ấm lên."]
+   ],
+   "tuMoi": [
+    ["地球", "dì qiú", "danh từ", "Trái Đất"],
+    ["既然", "jì rán", "liên từ", "đã… thì…"],
+    ["停", "tíng", "động từ", "ngừng, dừng"],
+    ["得意", "dé yì", "tính từ", "đắc ý"],
+    ["目的", "mù dì", "danh từ", "mục đích"],
+    ["暖", "nuǎn", "tính từ", "ấm"]
+   ]
+  },
+  {
+   "am": "14-4",
+   "doanVan": true,
+   "dauDoan": [0],
+   "cau": [
+    ["", "塑料袋给人们的生活带来方便，受到人们的普遍欢迎，可是，它的大量使用也带来了严重的环境污染问题。", "sù liào dài gěi rén men de shēng huó dài lái fāng biàn shòu dào rén men de pǔ biàn huān yíng kě shì tā de dà liàng shǐ yòng yě dài lái le yán zhòng de huán jìng wū rǎn wèn tí", "Túi ni lông mang lại tiện lợi cho cuộc sống, được mọi người ưa chuộng, nhưng việc dùng quá nhiều cũng gây ra vấn đề ô nhiễm môi trường nghiêm trọng."],
+    ["", "于是，一些国家规定，超市、商场不能为顾客提供免费塑料袋，并且鼓励大家购买可以多次使用的购物袋。", "yú shì yī xiē guó jiā guī dìng chāo shì shāng chǎng bù néng wèi gù kè tí gōng miǎn fèi sù liào dài bìng qiě gǔ lì dà jiā gòu mǎi kě yǐ duō cì shǐ yòng de gòu wù dài", "Vì thế một số nước quy định siêu thị, trung tâm thương mại không được phát túi ni lông miễn phí cho khách, và khuyến khích mọi người mua túi mua sắm dùng được nhiều lần."],
+    ["", "我们每个人都有责任保护环境，因此，请大家节约使用塑料袋，或者购物时自备购物袋，甚至拒绝使用塑料袋。", "wǒ men měi ge rén dōu yǒu zé rèn bǎo hù huán jìng yīn cǐ qǐng dà jiā jié yuē shǐ yòng sù liào dài huò zhě gòu wù shí zì bèi gòu wù dài shèn zhì jù jué shǐ yòng sù liào dài", "Mỗi người chúng ta đều có trách nhiệm bảo vệ môi trường, vì vậy mong mọi người dùng tiết kiệm túi ni lông, hoặc tự mang túi khi mua sắm, thậm chí từ chối dùng túi ni lông."],
+    ["", "虽然这是一件很小的事，但这样做可以减少塑料袋的使用数量，对环境保护有很大的作用。", "suī rán zhè shì yī jiàn hěn xiǎo de shì dàn zhè yàng zuò kě yǐ jiǎn shǎo sù liào dài de shǐ yòng shù liàng duì huán jìng bǎo hù yǒu hěn dà de zuò yòng", "Tuy đây là việc rất nhỏ, nhưng làm vậy có thể giảm số túi ni lông được dùng, có tác dụng lớn với việc bảo vệ môi trường."]
+   ],
+   "tuMoi": [
+    ["塑料袋", "sù liào dài", "danh từ", "túi ni lông"],
+    ["于是", "yú shì", "liên từ", "thế là, vì thế"],
+    ["鼓励", "gǔ lì", "động từ", "khuyến khích, động viên"],
+    ["拒绝", "jù jué", "động từ", "từ chối"],
+    ["减少", "jiǎn shǎo", "động từ", "giảm bớt"],
+    ["数量", "shù liàng", "danh từ", "số lượng"]
+   ]
+  },
+  {
+   "am": "14-5",
+   "doanVan": true,
+   "dauDoan": [0],
+   "cau": [
+    ["", "保护地球环境，并不是一件离我们很远、很难做到的事情。", "bǎo hù dì qiú huán jìng bìng bù shì yī jiàn lí wǒ men hěn yuǎn hěn nán zuò dào de shì qing", "Bảo vệ môi trường Trái Đất không phải việc xa vời, khó làm."],
+    ["", "实际上，我们只需注意一下身边的小事就可以。", "shí jì shang wǒ men zhǐ xū zhù yì yī xià shēn biān de xiǎo shì jiù kě yǐ", "Thật ra ta chỉ cần chú ý những việc nhỏ quanh mình là được."],
+    ["", "例如，夏天把空调的温度开得高一些，出门时记得关空调和电脑，这样可以节约用电；", "lì rú xià tiān bǎ kōng tiáo de wēn dù kāi de gāo yī xiē chū mén shí jì de guān kōng tiáo hé diàn nǎo zhè yàng kě yǐ jié yuē yòng diàn", "Ví dụ, mùa hè để điều hoà ở nhiệt độ cao hơn một chút, ra khỏi nhà nhớ tắt điều hoà và máy tính, như vậy tiết kiệm được điện;"],
+    ["", "少开车，多骑车或者乘坐地铁和公共汽车，这样能降低空气污染；", "shǎo kāi chē duō qí chē huò zhě chéng zuò dì tiě hé gōng gòng qì chē zhè yàng néng jiàng dī kōng qì wū rǎn", "ít lái xe, đi xe đạp nhiều hoặc đi tàu điện ngầm và xe buýt, như vậy giảm được ô nhiễm không khí;"],
+    ["", "还有养成把垃圾丢进垃圾桶的习惯什么的。", "hái yǒu yǎng chéng bǎ lā jī diū jìn lā jī tǒng de xí guàn shén me de", "còn có tập thói quen bỏ rác vào thùng rác, vân vân."],
+    ["", "这些是我们每个人都能够做到的小事，但却有实实在在的效果。", "zhè xiē shì wǒ men měi ge rén dōu néng gòu zuò dào de xiǎo shì dàn què yǒu shí shí zài zài de xiào guǒ", "Đây là những việc nhỏ ai cũng làm được, nhưng lại có hiệu quả thiết thực."],
+    ["", "地球是我们共同的家，只有大家共同努力，减少污染、保护环境，才能使我们的家变得更美丽。", "dì qiú shì wǒ men gòng tóng de jiā zhǐ yǒu dà jiā gòng tóng nǔ lì jiǎn shǎo wū rǎn bǎo hù huán jìng cái néng shǐ wǒ men de jiā biàn de gèng měi lì", "Trái Đất là ngôi nhà chung của chúng ta, chỉ khi mọi người cùng cố gắng giảm ô nhiễm, bảo vệ môi trường thì ngôi nhà mới trở nên đẹp hơn."]
+   ],
+   "tuMoi": [
+    ["温度", "wēn dù", "danh từ", "nhiệt độ"],
+    ["乘坐", "chéng zuò", "động từ", "đi (xe, tàu)"],
+    ["丢", "diū", "động từ", "vứt, ném; đánh mất"],
+    ["垃圾桶", "lā jī tǒng", "danh từ", "thùng rác"],
+    ["美丽", "měi lì", "tính từ", "đẹp"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["够", "Đủ; khá, rất"],
+   "mau": "động từ + 够 / 够 + danh từ（động từ）; 够 + tính từ + 的（phó từ）",
+   "giaiThich": "够 làm động từ: biểu thị số lượng đáp ứng được, đủ. 够 làm phó từ: biểu thị mức độ đạt tới một tiêu chuẩn nhất định; \"够 + tính từ\" dùng trong câu khẳng định thì sau tính từ thường thêm 的 (够重的了 = nặng lắm rồi).",
+   "viDu": [
+    ["客人来了，中国人一定要把家里最好吃的东西拿出来请客人吃，并且让客人吃够、吃饱。", "kè rén lái le Zhōng guó rén yī dìng yào bǎ jiā li zuì hǎo chī de dōng xi ná chu lai qǐng kè rén chī bìng qiě ràng kè rén chī gòu chī bǎo", "Khách đến, người Trung Quốc nhất định đem đồ ngon nhất trong nhà ra mời khách, và để khách ăn đủ, ăn no."],
+    ["医生提醒我们，睡觉时间太长并不好，有时甚至会引起头疼，一般睡够八小时就可以了。", "yī shēng tí xǐng wǒ men shuì jiào shí jiān tài cháng bìng bù hǎo yǒu shí shèn zhì huì yǐn qǐ tóu téng yī bān shuì gòu bā xiǎo shí jiù kě yǐ le", "Bác sĩ nhắc chúng ta, ngủ quá lâu không tốt, có khi còn gây đau đầu, thường ngủ đủ tám tiếng là được."],
+    ["不用拿这些，宾馆都会免费提供的。再说，箱子已经够重的了！", "bù yòng ná zhè xiē bīn guǎn dōu huì miǎn fèi tí gōng de zài shuō xiāng zi yǐ jīng gòu zhòng de le", "Không cần mang mấy thứ này, khách sạn đều cung cấp miễn phí. Vả lại va li đã nặng lắm rồi!"],
+    ["有的人害怕失败，无法接受失败。这不仅是因为他们不够勇敢，还因为他们对自己要求太高。", "yǒu de rén hài pà shī bài wú fǎ jiē shòu shī bài zhè bù jǐn shì yīn wèi tā men bù gòu yǒng gǎn hái yīn wèi tā men duì zì jǐ yāo qiú tài gāo", "Có người sợ thất bại, không chấp nhận được thất bại. Không chỉ vì họ chưa đủ dũng cảm, mà còn vì họ đòi hỏi bản thân quá cao."]
+   ],
+   "luyen": [
+    ["A：一共两百三十九块七。您付现金还是刷卡？B：___，还是刷卡吧。", "yī gòng liǎng bǎi sān shí jiǔ kuài qī nín fù xiàn jīn hái shi shuā kǎ _ hái shi shuā kǎ ba", "够", "我带的现金不够，还是刷卡吧。", "wǒ dài de xiàn jīn bù gòu hái shi shuā kǎ ba", "Tiền mặt tôi mang không đủ, thôi quẹt thẻ vậy."],
+    ["A：你来得___，正好8点。B：那就好，我还以为迟到了。", "nǐ lái de _ zhèng hǎo bā diǎn nà jiù hǎo wǒ hái yǐ wéi chí dào le", "够……的", "你来得够准时的，正好8点。", "nǐ lái de gòu zhǔn shí de zhèng hǎo bā diǎn", "Bạn đến đúng giờ ghê, vừa đúng 8 giờ."],
+    ["这些菜___，咱们俩肯定吃不了。", "zhè xiē cài _ zán men liǎ kěn dìng chī bu liǎo", "够", "这些菜够四个人吃的，咱们俩肯定吃不了。", "zhè xiē cài gòu sì ge rén chī de zán men liǎ kěn dìng chī bu liǎo", "Chỗ món này đủ cho bốn người ăn, hai đứa mình chắc chắn ăn không hết."]
+   ]
+  },
+  {
+   "ten": ["以", "Bằng, lấy; để"],
+   "mau": "以 + cách thức/tiêu chuẩn + động từ；以 A 为 B；……，以 + mục đích",
+   "giaiThich": "以 làm giới từ: biểu thị dựa vào, có nghĩa \"用, 拿\" (bằng, lấy), hay dùng \"以…… + động từ\". Cấu trúc \"以……为……\" nghĩa là \"把……作为……\" (lấy… làm…) hoặc \"认为……是……\". 以 làm liên từ: biểu thị mục đích, tương đương \"用来, 为的是\" (để), thường đứng đầu vế sau, hai vế cùng chủ ngữ.",
+   "viDu": [
+    ["经理您放心，我一定以最快的速度完成。", "jīng lǐ nín fàng xīn wǒ yī dìng yǐ zuì kuài de sù dù wán chéng", "Quản lý yên tâm, tôi nhất định làm xong với tốc độ nhanh nhất."],
+    ["事情做到“差不多”就觉得满意的人往往不会成功，只有以严格的标准来要求自己才会让自己变得更优秀。", "shì qing zuò dào chà bu duō jiù jué de mǎn yì de rén wǎng wǎng bù huì chéng gōng zhǐ yǒu yǐ yán gé de biāo zhǔn lái yāo qiú zì jǐ cái huì ràng zì jǐ biàn de gèng yōu xiù", "Người làm việc \"tàm tạm\" đã thấy hài lòng thường không thành công, chỉ khi lấy tiêu chuẩn nghiêm khắc để yêu cầu bản thân mới khiến mình giỏi hơn."],
+    ["我们应该以那些敢说真话的人为镜子，这样才能及时发现自己的缺点。", "wǒ men yīng gāi yǐ nà xiē gǎn shuō zhēn huà de rén wéi jìng zi zhè yàng cái néng jí shí fā xiàn zì jǐ de quē diǎn", "Ta nên lấy những người dám nói thật làm tấm gương, như vậy mới kịp thời phát hiện khuyết điểm của mình."],
+    ["如果是十分重要的朋友，中国人往往会请他们去饭店或餐厅吃饭，以表示对客人的尊重和礼貌。", "rú guǒ shì shí fēn zhòng yào de péng you Zhōng guó rén wǎng wǎng huì qǐng tā men qù fàn diàn huò cān tīng chī fàn yǐ biǎo shì duì kè rén de zūn zhòng hé lǐ mào", "Nếu là bạn rất quan trọng, người Trung Quốc thường mời đi ăn ở khách sạn hay nhà hàng để tỏ lòng tôn trọng và lịch sự với khách."]
+   ],
+   "luyen": [
+    ["___，解决这个问题还有点儿困难。", "_ jiě jué zhè ge wèn tí hái yǒu diǎnr _ kùn nan", "以", "以我们现在的经济条件，解决这个问题还有点儿困难。", "yǐ wǒ men xiàn zài de jīng jì tiáo jiàn jiě jué zhè ge wèn tí hái yǒu diǎnr _ kùn nan", "Với điều kiện kinh tế hiện giờ của chúng ta, giải quyết vấn đề này còn hơi khó."],
+    ["汉语普通话___。", "Hàn yǔ pǔ tōng huà _", "以……为……", "汉语普通话以北京语音为标准音。", "Hàn yǔ pǔ tōng huà yǐ Běi jīng yǔ yīn wéi biāo zhǔn yīn", "Tiếng phổ thông Trung Quốc lấy ngữ âm Bắc Kinh làm âm chuẩn."],
+    ["我觉得应该降低公园门票价格，___。", "wǒ jué de yīng gāi jiàng dī gōng yuán mén piào jià gé _", "以", "我觉得应该降低公园门票价格，以吸引更多的游客。", "wǒ jué de yīng gāi jiàng dī gōng yuán mén piào jià gé yǐ xī yǐn gèng duō de yóu kè", "Tôi thấy nên hạ giá vé công viên để thu hút thêm du khách."]
+   ]
+  },
+  {
+   "ten": ["既然", "Đã… thì…"],
+   "mau": "既然 A，(那么) 就/也/还 B",
+   "giaiThich": "既然 là liên từ, dùng ở vế đầu câu ghép, nghĩa là \"vì sự thật đã như vậy rồi\". Vế sau thường có 就, 也, 还… phối hợp, biểu thị kết luận rút ra từ tình hình nêu trước.",
+   "viDu": [
+    ["A：你既然不愿意打球，为什么还要打？B：我是不得不打啊，因为这些天我又胖了好几斤。", "nǐ jì rán bù yuàn yì dǎ qiú wèi shén me hái yào dǎ wǒ shì bù dé bù dǎ a yīn wèi zhè xiē tiān wǒ yòu pàng le hǎo jǐ jīn", "A: Bạn đã không muốn chơi bóng thì sao còn chơi? B: Tôi buộc phải chơi, vì mấy hôm nay lại béo thêm mấy cân."],
+    ["A：真抱歉，明天我得出差，不能参加明天的会议了。B：既然这样，就只好安排在下周了。", "zhēn bào qiàn míng tiān wǒ děi chū chāi bù néng cān jiā míng tiān de huì yì le jì rán zhè yàng jiù zhǐ hǎo ān pái zài xià zhōu le", "A: Thật xin lỗi, mai tôi phải đi công tác, không dự họp được. B: Đã vậy thì đành dời sang tuần sau."],
+    ["既然明天晚上公司会关灯停电，那么我们肯定不用加班了。", "jì rán míng tiān wǎn shang gōng sī huì guān dēng tíng diàn nà me wǒ men kěn dìng bù yòng jiā bān le", "Tối mai công ty đã tắt đèn ngắt điện thì chắc chắn bọn mình khỏi phải tăng ca."]
+   ],
+   "luyen": [
+    ["A：这里的景色确实很不错。阳光好，空气新鲜，来这儿散步真舒服。B：___，以后我们可以常来。", "zhè lǐ de jǐng sè què shí hěn bù cuò yáng guāng hǎo kōng qì xīn xiān lái zhèr _ sàn bù zhēn shū fu _ yǐ hòu wǒ men kě yǐ cháng lái", "既然", "既然你这么喜欢这儿，以后我们可以常来。", "jì rán nǐ zhè me xǐ huan zhèr _ yǐ hòu wǒ men kě yǐ cháng lái", "Bạn đã thích chỗ này đến vậy thì sau này mình có thể đến thường xuyên."],
+    ["我刚才看了一下，一共二十个人，有十五个人同意这个计划，___，那我们就通过这个计划了。", "wǒ gāng cái kàn le yī xià yī gòng èr shí ge rén yǒu shí wǔ ge rén tóng yì zhè ge jì huà _ nà wǒ men jiù tōng guò zhè ge jì huà le", "既然", "既然大部分人都同意，那我们就通过这个计划了。", "jì rán dà bù fen rén dōu tóng yì nà wǒ men jiù tōng guò zhè ge jì huà le", "Đã phần lớn mọi người đồng ý thì chúng ta thông qua kế hoạch này."],
+    ["有些事情过去了就是过去了，再也不能回头。___，那么就把那些过去的事情放在心里，当成一种回忆，然后勇敢地抬起头向前看，走好以后的路。", "yǒu xiē shì qing guò qù le jiù shì guò qù le zài yě bù néng huí tóu _ nà me jiù bǎ nà xiē guò qù de shì qing fàng zài xīn li dàng chéng yī zhǒng huí yì rán hòu yǒng gǎn de tái qǐ tóu xiàng qián kàn zǒu hǎo yǐ hòu de lù", "既然", "既然不能改变过去，那么就把那些过去的事情放在心里，当成一种回忆。", "jì rán bù néng gǎi biàn guò qù nà me jiù bǎ nà xiē guò qù de shì qing fàng zài xīn li dàng chéng yī zhǒng huí yì", "Đã không thể thay đổi quá khứ thì hãy cất những chuyện đã qua trong lòng, coi như một kỷ niệm."]
+   ]
+  },
+  {
+   "ten": ["于是", "Thế là, vì thế"],
+   "mau": "A，于是 B",
+   "giaiThich": "于是 là liên từ, dùng ở vế sau câu ghép, biểu thị việc phía sau xảy ra tiếp ngay sau việc phía trước, thường có quan hệ nối tiếp.",
+   "viDu": [
+    ["听爷爷奶奶说，我妹妹出生那天，正好下了一场大雪，于是我爸妈就给她取名叫夏雪。", "tīng yé ye nǎi nai shuō wǒ mèi mei chū shēng nà tiān zhèng hǎo xià le yī cháng dà xuě yú shì wǒ bà mā jiù gěi tā qǔ míng jiào Xià Xuě", "Nghe ông bà kể, hôm em gái tôi ra đời trời đổ một trận tuyết lớn, thế là bố mẹ tôi đặt tên em là Hạ Tuyết."],
+    ["他是一位著名的记者，五年里，他去了亚洲许多国家，尝遍了各地的美食。回国后，他用一年的时间整理材料，于是就有了这本关于亚洲美食的书。", "tā shì yī wèi zhù míng de jì zhě wǔ nián li tā qù le Yà zhōu xǔ duō guó jiā cháng biàn le gè dì de měi shí huí guó hòu tā yòng yī nián de shí jiān zhěng lǐ cái liào yú shì jiù yǒu le zhè běn guān yú Yà zhōu měi shí de shū", "Ông là một phóng viên nổi tiếng, trong năm năm đã đi nhiều nước châu Á, nếm khắp món ngon các nơi. Về nước, ông dành một năm sắp xếp tư liệu, thế là có cuốn sách về ẩm thực châu Á này."],
+    ["……可是，它的大量使用也带来了严重的环境污染问题。于是，一些国家规定，超市、商场不能为顾客提供免费塑料袋，并且鼓励大家购买可以多次使用的购物袋。", "_ kě shì tā de dà liàng shǐ yòng yě dài lái le yán zhòng de huán jìng wū rǎn wèn tí yú shì yī xiē guó jiā guī dìng chāo shì shāng chǎng bù néng wèi gù kè tí gōng miǎn fèi sù liào dài bìng qiě gǔ lì dà jiā gòu mǎi kě yǐ duō cì shǐ yòng de gòu wù dài", "…nhưng việc dùng quá nhiều cũng gây ô nhiễm môi trường nghiêm trọng. Vì thế một số nước quy định siêu thị, trung tâm thương mại không được phát túi ni lông miễn phí, và khuyến khích mua túi dùng được nhiều lần."]
+   ],
+   "luyen": [
+    ["我约了朋友在商场门口见面，我早到了一会儿，___。", "wǒ yuē le péng you zài shāng chǎng mén kǒu jiàn miàn wǒ zǎo dào le yī huìr _ _", "于是", "我早到了一会儿，于是就先进商场逛了逛。", "wǒ zǎo dào le yī huìr _ yú shì jiù xiān jìn shāng chǎng guàng le guàng", "Tôi đến sớm một chút, thế là vào trung tâm dạo trước."],
+    ["最近几年，笔记本电脑的价格大大降低，___。", "zuì jìn jǐ nián bǐ jì běn diàn nǎo de jià gé dà dà jiàng dī _", "于是", "最近几年，笔记本电脑的价格大大降低，于是买的人越来越多。", "zuì jìn jǐ nián bǐ jì běn diàn nǎo de jià gé dà dà jiàng dī yú shì mǎi de rén yuè lái yuè duō", "Mấy năm gần đây giá máy tính xách tay giảm mạnh, thế là người mua ngày càng nhiều."],
+    ["学习一种语言不是简单的事情，许多人在开始学的时候觉得很困难，___。", "xué xí yī zhǒng yǔ yán bù shì jiǎn dān de shì qing xǔ duō rén zài kāi shǐ xué de shí hou jué de hěn kùn nan _", "于是", "许多人在开始学的时候觉得很困难，于是就放弃了。", "xǔ duō rén zài kāi shǐ xué de shí hou jué de hěn kùn nan yú shì jiù fàng qì le", "Nhiều người lúc mới học thấy rất khó, thế là bỏ cuộc."]
+   ]
+  },
+  {
+   "ten": ["什么的", "… vân vân, chẳng hạn"],
+   "mau": "A、B 什么的",
+   "giaiThich": "什么的 là trợ từ, đặt sau các ví dụ được liệt kê, biểu thị còn những thứ tương tự khác, hay dùng trong khẩu ngữ.",
+   "viDu": [
+    ["既然你不喜欢新闻专业，那就考虑考虑其他专业吧，中文、国际关系什么的，我和你爸都不反对。", "jì rán nǐ bù xǐ huan xīn wén zhuān yè nà jiù kǎo lǜ kǎo lǜ qí tā zhuān yè ba Zhōng wén guó jì guān xi shén me de wǒ hé nǐ bà dōu bù fǎn duì", "Con đã không thích ngành báo chí thì cân nhắc ngành khác đi, tiếng Trung, quan hệ quốc tế chẳng hạn, bố mẹ đều không phản đối."],
+    ["A：我们去趟超市吧，明天出去玩儿得买点儿饼干和面包。B：好，还有矿泉水、果汁什么的。", "wǒ men qù tàng chāo shì ba míng tiān chū qu wánr _ děi mǎi diǎnr _ bǐng gān hé miàn bāo hǎo hái yǒu kuàng quán shuǐ guǒ zhī shén me de", "A: Mình đi siêu thị một chuyến đi, mai đi chơi phải mua ít bánh quy với bánh mì. B: Ừ, còn nước khoáng, nước ép các thứ nữa."],
+    ["例如，夏天把空调的温度开得高一些……还有养成把垃圾丢进垃圾桶的习惯什么的。", "lì rú xià tiān bǎ kōng tiáo de wēn dù kāi de gāo yī xiē _ hái yǒu yǎng chéng bǎ lā jī diū jìn lā jī tǒng de xí guàn shén me de", "Ví dụ, mùa hè để điều hoà cao hơn một chút… còn có tập thói quen bỏ rác vào thùng rác, vân vân."]
+   ],
+   "luyen": [
+    ["我们有很多共同的爱好，经常一起___。", "wǒ men yǒu hěn duō gòng tóng de ài hào jīng cháng yī qǐ _", "什么的", "我们有很多共同的爱好，经常一起打球、爬山什么的。", "wǒ men yǒu hěn duō gòng tóng de ài hào jīng cháng yī qǐ dǎ qiú pá shān shén me de", "Chúng tôi có nhiều sở thích chung, hay cùng nhau chơi bóng, leo núi các thứ."],
+    ["很多东西是用钱买不到的，比如___。", "hěn duō dōng xi shì yòng qián mǎi bu dào de bǐ rú _", "什么的", "很多东西是用钱买不到的，比如时间、友谊、健康什么的。", "hěn duō dōng xi shì yòng qián mǎi bu dào de bǐ rú shí jiān yǒu yì jiàn kāng shén me de", "Nhiều thứ không mua được bằng tiền, như thời gian, tình bạn, sức khoẻ chẳng hạn."],
+    ["现在手机的作用越来越大，人们可以用它来___。", "xiàn zài shǒu jī de zuò yòng yuè lái yuè dà rén men kě yǐ yòng tā lái _", "什么的", "人们可以用它来上网、拍照、听音乐什么的。", "rén men kě yǐ yòng tā lái shàng wǎng pāi zhào tīng yīn yuè shén me de", "Người ta có thể dùng nó để lên mạng, chụp ảnh, nghe nhạc các thứ."]
+   ]
+  }
+ ],
+ "soSanh": [
+  {
+   "tu": ["于是", "因此"],
+   "sauNguPhap": 4,
+   "giong": "Đều là liên từ, dùng được trong cấu trúc \"A，于是/因此 B\", biểu thị A dẫn đến B.",
+   "viDuGiong": [
+    ["小时候，他经常生病，于是/因此每天都去跑步锻炼身体。", "xiǎo shí hou tā jīng cháng shēng bìng yú shì yīn cǐ měi tiān dōu qù pǎo bù duàn liàn shēn tǐ", "Hồi nhỏ anh ấy hay ốm, vì thế ngày nào cũng đi chạy bộ rèn luyện thân thể."]
+   ],
+   "khac": [
+    {"y": "Với nghĩa trên, 于是 nhấn mạnh A xảy ra trước, B xảy ra sau (nối tiếp thời gian); 因此 nhấn mạnh A là nguyên nhân, B là kết quả.", "viDu": [["大家都同意寒假去旅行，于是，我们开始讨论去哪里旅行的问题。", "dà jiā dōu tóng yì hán jià qù lǚ xíng yú shì wǒ men kāi shǐ tǎo lùn qù nǎ lǐ lǚ xíng de wèn tí", "Mọi người đều đồng ý nghỉ đông đi du lịch, thế là chúng tôi bắt đầu bàn đi đâu."], ["他三岁跟父亲母亲一起来到这儿，就再也没离开过这里。因此，他对这个地方感情很深。", "tā sān suì gēn fù qīn mǔ qīn yī qǐ lái dào zhèr _ jiù zài yě méi lí kāi guo zhè lǐ yīn cǐ tā duì zhè ge dì fang gǎn qíng hěn shēn", "Ba tuổi anh ấy theo bố mẹ đến đây, từ đó không rời đi nữa. Vì vậy anh ấy rất gắn bó với nơi này."]]}
+   ],
+   "baiTap": [
+    ["有些年轻人申请了信用卡，但在购物时却没有考虑自己的经济能力，最后不能按时还银行的钱，___出现严重的信用问题。", "yǒu xiē nián qīng rén shēn qǐng le xìn yòng kǎ dàn zài gòu wù shí què méi yǒu kǎo lǜ zì jǐ de jīng jì néng lì zuì hòu bù néng àn shí huán yín háng de qián _ chū xiàn yán zhòng de xìn yòng wèn tí", [true, true]],
+    ["习惯是不容易改变的，___，在孩子小的时候，父母要帮他们养成好的生活、学习习惯。", "xí guàn shì bù róng yì gǎi biàn de _ zài hái zi xiǎo de shí hou fù mǔ yào bāng tā men yǎng chéng hǎo de shēng huó xué xí xí guàn", [false, true]],
+    ["不少人刚开始运动时，会感觉十分无聊，___很快就放弃了。", "bù shǎo rén gāng kāi shǐ yùn dòng shí huì gǎn jué shí fēn wú liáo _ hěn kuài jiù fàng qì le", [true, true]],
+    ["那是1994年的冬天，那场雪下得特别大。大家都很激动，___都跑到外面去玩儿雪。", "nà shì yījiǔjiǔsì nián de dōng tiān nà cháng xuě xià de tè bié dà dà jiā dōu hěn jī dòng _ dōu pǎo dào wài miàn qù wánr _ xuě", [true, true]],
+    ["生活往往不会按照我们的计划来进行。___，光有计划还不行，还需要我们能及时地对原来的计划做出改变。", "shēng huó wǎng wǎng bù huì àn zhào wǒ men de jì huà lái jìn xíng _ guāng yǒu jì huà hái bù xíng hái xū yào wǒ men néng jí shí de duì yuán lái de jì huà zuò chū gǎi biàn", [false, true]]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo bài khoá",
+   "cau": [
+    ["李进开始为什么不想带毛巾、牙膏和牙刷？后来为什么又带了？", "Lǐ Jìn kāi shǐ wèi shén me bù xiǎng dài máo jīn yá gāo hé yá shuā hòu lái wèi shén me yòu dài le", "因为宾馆会免费提供，而且箱子已经够重了。后来因为王静说要保护环境，从身边的小事做起。", "yīn wèi bīn guǎn huì miǎn fèi tí gōng ér qiě xiāng zi yǐ jīng gòu zhòng le hòu lái yīn wèi Wáng Jìng shuō yào bǎo hù huán jìng cóng shēn biān de xiǎo shì zuò qǐ", "Vì khách sạn có cung cấp miễn phí, lại thêm va li đã nặng. Sau vì Vương Tĩnh nói phải bảo vệ môi trường, bắt đầu từ việc nhỏ."],
+    ["王静为什么建议李进坐地铁去机场？", "Wáng Jìng wèi shén me jiàn yì Lǐ Jìn zuò dì tiě qù jī chǎng", "因为那个时间路上堵车很严重，坐地铁不仅省油钱，而且不会污染空气。", "yīn wèi nà ge shí jiān lù shang dǔ chē hěn yán zhòng zuò dì tiě bù jǐn shěng yóu qián ér qiě bù huì wū rǎn kōng qì", "Vì giờ đó tắc đường nặng, đi tàu điện ngầm vừa đỡ tiền xăng vừa không gây ô nhiễm không khí."],
+    ["经理希望小王做什么？店里哪些地方需要打扫？", "jīng lǐ xī wàng Xiǎo Wáng zuò shén me diàn li nǎ xiē dì fang xū yào dǎ sǎo", "希望他快去打扫卫生间，还要把桌子下面的空饮料瓶子和纸盒子扔掉。", "xī wàng tā kuài qù dǎ sǎo wèi shēng jiān hái yào bǎ zhuō zi xià miàn de kōng yǐn liào píng zi hé zhǐ hé zi rēng diào", "Muốn cậu ấy mau dọn nhà vệ sinh, còn phải vứt chai rỗng và hộp giấy dưới gầm bàn."],
+    ["经理有什么要求？小王打算怎么做？", "jīng lǐ yǒu shén me yāo qiú Xiǎo Wáng dǎ suàn zěn me zuò", "不管客人多多、生意多忙，都要保证餐厅干净卫生。小王打算以最快的速度完成。", "bù guǎn kè rén duō duō shēng yi duō máng dōu yào bǎo zhèng cān tīng gān jìng wèi shēng Xiǎo Wáng dǎ suàn yǐ zuì kuài de sù dù wán chéng", "Khách đông, bận mấy cũng phải giữ nhà hàng sạch sẽ. Tiểu Vương định làm xong nhanh nhất."],
+    ["明天晚上孙月的公司会做什么？孙月为什么很高兴？", "míng tiān wǎn shang Sūn Yuè de gōng sī huì zuò shén me Sūn Yuè wèi shén me hěn gāo xìng", "公司会关灯停电，参加“地球一小时”活动。孙月高兴是因为不用加班了。", "gōng sī huì guān dēng tíng diàn cān jiā dì qiú yī xiǎo shí huó dòng Sūn Yuè gāo xìng shì yīn wèi bù yòng jiā bān le", "Công ty sẽ tắt đèn ngắt điện, tham gia \"Giờ Trái Đất\". Tôn Nguyệt vui vì khỏi tăng ca."],
+    ["“地球一小时”是个什么活动？这个活动的目的是什么？", "dì qiú yī xiǎo shí shì ge shén me huó dòng zhè ge huó dòng de mù dì shì shén me", "这个活动年年都有，很多人会关灯一小时来支持。目的是提醒人们节约用电，引起人们对气候变暖问题的关注。", "zhè ge huó dòng nián nián dōu yǒu hěn duō rén huì guān dēng yī xiǎo shí lái zhī chí mù dì shì tí xǐng rén men jié yuē yòng diàn yǐn qǐ rén men duì qì hòu biàn nuǎn wèn tí de guān zhù", "Hoạt động có hằng năm, nhiều người tắt đèn một tiếng để ủng hộ. Mục đích là nhắc tiết kiệm điện, khiến mọi người quan tâm đến khí hậu ấm lên."],
+    ["塑料袋有什么好处？有什么坏处？", "sù liào dài yǒu shén me hǎo chù yǒu shén me huài chù", "好处是给生活带来方便；坏处是大量使用带来了严重的环境污染问题。", "hǎo chù shì gěi shēng huó dài lái fāng biàn huài chù shì dà liàng shǐ yòng dài lái le yán zhòng de huán jìng wū rǎn wèn tí", "Lợi là tiện cho cuộc sống; hại là dùng nhiều gây ô nhiễm môi trường nghiêm trọng."],
+    ["怎样解决使用塑料袋带来的污染问题？", "zěn yàng jiě jué shǐ yòng sù liào dài dài lái de wū rǎn wèn tí", "节约使用塑料袋，购物时自备购物袋，甚至拒绝使用塑料袋。", "jié yuē shǐ yòng sù liào dài gòu wù shí zì bèi gòu wù dài shèn zhì jù jué shǐ yòng sù liào dài", "Dùng tiết kiệm túi ni lông, tự mang túi khi mua sắm, thậm chí từ chối dùng túi ni lông."],
+    ["我们需要注意哪些事情来保护地球环境？", "wǒ men xū yào zhù yì nǎ xiē shì qing lái bǎo hù dì qiú huán jìng", "夏天把空调温度开高一些，出门关空调和电脑；少开车，多骑车或乘坐地铁、公共汽车；把垃圾丢进垃圾桶。", "xià tiān bǎ kōng tiáo wēn dù kāi gāo yī xiē chū mén guān kōng tiáo hé diàn nǎo shǎo kāi chē duō qí chē huò chéng zuò dì tiě gōng gòng qì chē bǎ lā jī diū jìn lā jī tǒng", "Mùa hè để điều hoà cao hơn, ra ngoài tắt điều hoà và máy tính; ít lái xe, đi xe đạp hoặc tàu điện, xe buýt; bỏ rác vào thùng."],
+    ["怎样才能使地球变得更美丽？", "zěn yàng cái néng shǐ dì qiú biàn de gèng měi lì", "只有大家共同努力，减少污染、保护环境，才能使地球变得更美丽。", "zhǐ yǒu dà jiā gòng tóng nǔ lì jiǎn shǎo wū rǎn bǎo hù huán jìng cái néng shǐ dì qiú biàn de gèng měi lì", "Chỉ khi mọi người cùng cố gắng giảm ô nhiễm, bảo vệ môi trường thì Trái Đất mới đẹp hơn."]
+   ]
+  },
+  {
+   "loai": "ke-lai",
+   "tieuDe": "Kể lại bài khoá (đóng vai nhân vật)",
+   "cau": [
+    ["我明天要出差，妻子帮我把毛巾、牙膏和牙刷都放到了箱子里。……", "wǒ míng tiān yào chū chāi qī zi bāng wǒ bǎ máo jīn yá gāo hé yá shuā dōu fàng dào le xiāng zi li _", "Bài khoá 1 · vai Lý Tiến"],
+    ["今天店里太忙了，卫生间很脏，我也没来得及打扫。……", "jīn tiān diàn li tài máng le wèi shēng jiān hěn zāng wǒ yě méi lái de jí dǎ sǎo _", "Bài khoá 2 · vai Tiểu Vương"],
+    ["早上听新闻说明天有一个叫“地球一小时”的活动，……", "zǎo shang tīng xīn wén shuō míng tiān yǒu yī ge jiào dì qiú yī xiǎo shí de huó dòng _", "Bài khoá 3 · vai Tôn Nguyệt"]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": ["拒绝", "鼓励", "得意", "省", "重"],
+     "cau": [
+      ["为了___大家少抽烟，人们将每年的4月7日定为“世界无烟日”。", "wèi le _ dà jiā shǎo chōu yān rén men jiāng měi nián de sì yuè qī rì dìng wéi shì jiè wú yān rì", "鼓励", "Để khuyến khích mọi người hút thuốc ít đi, người ta lấy ngày 7 tháng 4 hằng năm làm \"Ngày thế giới không thuốc lá\"."],
+      ["有的人总是不好意思___朋友的要求，害怕这样会影响两个人的感情。", "yǒu de rén zǒng shì bù hǎo yì si _ péng you de yāo qiú hài pà zhè yàng huì yǐng xiǎng liǎng ge rén de gǎn qíng", "拒绝", "Có người luôn ngại từ chối yêu cầu của bạn bè, sợ làm vậy ảnh hưởng tình cảm hai người."],
+      ["按照规定，您只能免费带20公斤的行李，超___的部分每公斤加收全部票价的1.5%。", "àn zhào guī dìng nín zhǐ néng miǎn fèi dài èrshí gōng jīn de xíng li chāo _ de bù fen měi gōng jīn jiā shōu quán bù piào jià de bǎifēnzhīyī diǎnwǔ", "重", "Theo quy định, quý khách chỉ được mang miễn phí 20 cân hành lý, phần quá cân mỗi cân thu thêm 1,5% giá vé."],
+      ["不要因一时的成功而___，也不要因一时的失败而伤心，因为那些都已经过去，重要的是怎样过好将来的生活。", "bù yào yīn yī shí de chéng gōng ér _ yě bù yào yīn yī shí de shī bài ér shāng xīn yīn wèi nà xiē dōu yǐ jīng guò qù zhòng yào de shì zěn yàng guò hǎo jiāng lái de shēng huó", "得意", "Đừng vì thành công nhất thời mà đắc ý, cũng đừng vì thất bại nhất thời mà buồn, vì những thứ đó đều đã qua, quan trọng là sống tốt những ngày sau."],
+      ["山东___烟台市是中国著名的“苹果之都”。由于气候等自然条件较好，那儿的苹果个儿大，味道香甜，颜色也漂亮。", "Shān dōng _ Yān tái Shì shì Zhōng guó zhù míng de píng guǒ zhī dū yóu yú qì hòu děng zì rán tiáo jiàn jiào hǎo nàr _ de píng guǒ gèr _ dà wèi dào xiāng tián yán sè yě piào liang", "省", "Thành phố Yên Đài, tỉnh Sơn Đông là \"thủ phủ táo\" nổi tiếng của Trung Quốc. Nhờ khí hậu và điều kiện tự nhiên khá tốt, táo ở đó quả to, vị ngọt thơm, màu cũng đẹp."]
+     ]
+    },
+    {
+     "tu": ["扔", "丢", "行", "出差", "抱歉"],
+     "cau": [
+      ["A：打扰一下，请问李老师在吗？B：他___了。你找他有事吗？", "dǎ rǎo yī xià qǐng wèn Lǐ lǎo shī zài ma tā _ le nǐ zhǎo tā yǒu shì ma", "出差", "A: Xin lỗi làm phiền, thầy Lý có ở đây không? B: Thầy đi công tác rồi. Bạn tìm thầy có việc gì?"],
+      ["A：喂，你还在逛街吗？我的钥匙___了，进不了门，你快回来吧。B：好，我马上就回去。", "wèi nǐ hái zài guàng jiē ma wǒ de yào shi _ le jìn bu liǎo mén nǐ kuài huí lai ba hǎo wǒ mǎ shàng jiù huí qu", "丢", "A: Alô, bạn còn đang dạo phố à? Mình mất chìa khoá rồi, không vào nhà được, bạn về nhanh đi. B: Ừ, mình về ngay."],
+      ["A：实在___，我来晚了。今天路上有点儿堵。B：没关系，请坐。你喝果汁还是咖啡？", "shí zài _ wǒ lái wǎn le jīn tiān lù shang yǒu diǎnr _ dǔ méi guān xi qǐng zuò nǐ hē guǒ zhī hái shi kā fēi", "抱歉", "A: Thật xin lỗi, tôi đến muộn. Hôm nay đường hơi tắc. B: Không sao, mời ngồi. Bạn uống nước ép hay cà phê?"],
+      ["A：垃圾桶又满了，你去___一下垃圾吧。B：好的，看完这个节目我就去。", "lā jī tǒng yòu mǎn le nǐ qù _ yī xià lā jī ba hǎo de kàn wán zhè ge jié mù wǒ jiù qù", "扔", "A: Thùng rác lại đầy rồi, bạn đi đổ rác đi. B: Được, xem xong chương trình này mình đi."],
+      ["A：马上就要毕业了，你准备在学校附近租房子吗？B：学校附近房子太贵。离学校远点儿没关系，只要离地铁或者公交车站近就___。", "mǎ shàng jiù yào bì yè le nǐ zhǔn bèi zài xué xiào fù jìn zū fáng zi ma xué xiào fù jìn fáng zi tài guì lí xué xiào yuǎn diǎnr _ méi guān xi zhǐ yào lí dì tiě huò zhě gōng jiāo chē zhàn jìn jiù _", "行", "A: Sắp tốt nghiệp rồi, bạn định thuê nhà gần trường à? B: Nhà gần trường đắt quá. Xa trường chút không sao, miễn gần tàu điện ngầm hoặc bến xe buýt là được."]
+     ]
+    }
+   ]
+  }
+ ],
+ "moRong": {
+  "chu": "度",
+  "tu": [["速度", "sù dù"], ["温度", "wēn dù"], ["态度", "tài du"]],
+  "viDu": [
+   ["现在火车的速度非常快，有时乘坐火车甚至比乘坐飞机更节约时间，因为一般来说，去火车站比去机场的距离要近得多。", "xiàn zài huǒ chē de sù dù fēi cháng kuài yǒu shí chéng zuò huǒ chē shèn zhì bǐ chéng zuò fēi jī gèng jié yuē shí jiān yīn wèi yī bān lái shuō qù huǒ chē zhàn bǐ qù jī chǎng de jù lí yào jìn de duō", "Bây giờ tàu hoả chạy rất nhanh, có khi đi tàu còn tiết kiệm thời gian hơn đi máy bay, vì thường thì ra ga gần hơn ra sân bay nhiều."],
+   ["很多人习惯在早上锻炼身体，但室外锻炼并不是越早越好，尤其是冬天，日出前温度较低，并不适合运动。", "hěn duō rén xí guàn zài zǎo shang duàn liàn shēn tǐ dàn shì wài duàn liàn bìng bù shì yuè zǎo yuè hǎo yóu qí shì dōng tiān rì chū qián wēn dù jiào dī bìng bù shì hé yùn dòng", "Nhiều người quen tập thể dục buổi sáng, nhưng tập ngoài trời không phải càng sớm càng tốt, nhất là mùa đông, trước khi mặt trời mọc nhiệt độ khá thấp, không hợp để vận động."],
+   ["人们都希望生活会向着好的方向变化，当我们开始改变自己的态度时，这种变化就开始发生了。", "rén men dōu xī wàng shēng huó huì xiàng zhe hǎo de fāng xiàng biàn huà dāng wǒ men kāi shǐ gǎi biàn zì jǐ de tài du shí zhè zhǒng biàn huà jiù kāi shǐ fā shēng le", "Ai cũng mong cuộc sống thay đổi theo hướng tốt, khi ta bắt đầu thay đổi thái độ của mình thì sự thay đổi ấy đã bắt đầu xảy ra."]
+  ],
+  "baiTap": {
+   "tu": ["速度", "温度", "态度"],
+   "cau": [
+    ["这个月底，我和丈夫准备开车去长白山，那边___比较低，所以要提前准备几件厚一些的衣服。", "zhè ge yuè dǐ wǒ hé zhàng fu zhǔn bèi kāi chē qù Cháng bái Shān nà biān _ bǐ jiào dī suǒ yǐ yào tí qián zhǔn bèi jǐ jiàn hòu yī xiē de yī fu", "温度", "Cuối tháng này tôi và chồng định lái xe đi núi Trường Bạch, ở đó nhiệt độ khá thấp, nên phải chuẩn bị trước mấy bộ quần áo dày."],
+    ["A：小张，你有什么意见？B：按照现在的___，想要在规定时间内完成计划，好像有点儿困难。", "Xiǎo Zhāng nǐ yǒu shén me yì jiàn àn zhào xiàn zài de _ xiǎng yào zài guī dìng shí jiān nèi wán chéng jì huà hǎo xiàng yǒu diǎnr _ kùn nan", "速度", "A: Tiểu Trương, bạn có ý kiến gì? B: Theo tốc độ hiện nay, muốn hoàn thành kế hoạch đúng hạn có vẻ hơi khó."],
+    ["幽默是一种积极的生活___，不但可以减轻你工作上的压力，还可以拉近人与人之间的距离。", "yōu mò shì yī zhǒng jī jí de shēng huó _ bù dàn kě yǐ jiǎn qīng nǐ gōng zuò shang de yā lì hái kě yǐ lā jìn rén yǔ rén zhī jiān de jù lí", "态度", "Hài hước là một thái độ sống tích cực, không những giảm áp lực công việc mà còn kéo gần khoảng cách giữa người với người."]
+   ]
+  }
+ },
+ "vanDung": {
+  "tieuDe": "Hỏi nhau về bảo vệ môi trường, nêu ý kiến cách giảm ô nhiễm",
+  "viDu": [
+   ["", "你认为在生活中哪些方面会产生污染？", "nǐ rèn wéi zài shēng huó zhōng nǎ xiē fāng miàn huì chǎn shēng wū rǎn", "Theo bạn, trong cuộc sống những mặt nào gây ô nhiễm?"],
+   ["", "污染对你的生活有哪些影响？", "wū rǎn duì nǐ de shēng huó yǒu nǎ xiē yǐng xiǎng", "Ô nhiễm ảnh hưởng gì đến cuộc sống của bạn?"],
+   ["", "你认为造成污染的原因是什么？", "nǐ rèn wéi zào chéng wū rǎn de yuán yīn shì shén me", "Theo bạn nguyên nhân gây ô nhiễm là gì?"],
+   ["", "你认为一个国家应该有哪些规定来保护环境？", "nǐ rèn wéi yī ge guó jiā yīng gāi yǒu nǎ xiē guī dìng lái bǎo hù huán jìng", "Theo bạn một quốc gia nên có những quy định gì để bảo vệ môi trường?"],
+   ["", "我们应该做些什么来保护环境？", "wǒ men yīng gāi zuò xiē shén me lái bǎo hù huán jìng", "Chúng ta nên làm gì để bảo vệ môi trường?"]
+  ],
+  "cauTruc": [
+   ["免费提供", "miǎn fèi tí gōng", "cung cấp miễn phí"],
+   ["从身边的小事做起", "cóng shēn biān de xiǎo shì zuò qǐ", "bắt đầu từ việc nhỏ quanh mình"],
+   ["污染空气", "wū rǎn kōng qì", "làm ô nhiễm không khí"],
+   ["一定得注意", "yī dìng děi zhù yì", "nhất định phải chú ý"],
+   ["节约用电", "jié yuē yòng diàn", "tiết kiệm điện"],
+   ["对气候变暖问题的关注", "duì qì hòu biàn nuǎn wèn tí de guān zhù", "sự quan tâm đến khí hậu ấm lên"],
+   ["有责任保护环境", "yǒu zé rèn bǎo hù huán jìng", "có trách nhiệm bảo vệ môi trường"],
+   ["减少污染", "jiǎn shǎo wū rǎn", "giảm ô nhiễm"]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": ["天人合一——中国人的“人与自然观”", "Thiên nhân hợp nhất: quan niệm của người Trung Quốc về con người và tự nhiên"],
+  "noiDung": "\"天人合一\" (âm Hán Việt: thiên nhân hợp nhất) là một quan điểm của triết học Trung Quốc về quan hệ giữa con người và tự nhiên, nghĩa là con người và thiên nhiên phải \"hợp làm một\", chung sống hoà bình. Quan điểm này sớm nhất do Trang Tử (369–286 trước Công nguyên) đề xuất. Học giả nổi tiếng thời nay Quý Tiện Lâm giải thích: \"thiên\" là thiên nhiên; \"nhân\" là loài người; \"hợp\" là hiểu nhau, kết bạn với nhau. Người xưa dạy rằng loài người chỉ là một phần trong vạn vật trời đất, con người và tự nhiên gắn bó mật thiết làm một. Cùng với sự phát triển kinh tế, vấn đề bảo vệ môi trường ngày càng được coi trọng. Ngày 5 tháng 6 hằng năm là Ngày Môi trường Thế giới, thể hiện nhận thức và thái độ của người dân các nước về vấn đề môi trường, và khát vọng của loài người hướng tới một môi trường tốt đẹp.",
+  "cau": [["天人合一", "tiān rén hé yī"], ["庄子", "Zhuāng zǐ"]]
+ }
+}

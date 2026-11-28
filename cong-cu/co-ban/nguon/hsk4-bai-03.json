@@ -1,0 +1,367 @@
+{
+ "_ghiChu": "Chép tay từ HSK标准教程4（上）, bài 3 (trang sách 26–39 = trang PDF 38–51). Pinyin theo 拼音课文 của sách, thanh GỐC; số nhiều chữ số ghi một mục pinyin (15 → shíwǔ). Bản dịch Việt, giải thích ngữ pháp, đáp án mẫu là bản nháp của Claude. Đáp án khởi động suy từ ảnh. Bỏ: khởi động 2 (bảng tự chọn).",
+ "bai": 3,
+ "quyen": "上",
+ "ten": ["经理对我印象不错", "jīng lǐ duì wǒ yìn xiàng bù cuò", "Giám đốc có ấn tượng tốt về tôi"],
+ "trangPdf": [38, 51],
+ "khoiDong": {
+  "tieuDe": "Ghép từ với ảnh",
+  "trang": 38,
+  "anh": ["A", "B", "C", "D", "E", "F"],
+  "khung": {
+   "A": [0.229, 0.210, 0.444, 0.312],
+   "B": [0.471, 0.210, 0.685, 0.312],
+   "C": [0.713, 0.210, 0.926, 0.312],
+   "D": [0.229, 0.338, 0.444, 0.438],
+   "E": [0.471, 0.338, 0.685, 0.438],
+   "F": [0.713, 0.338, 0.926, 0.438]
+  },
+  "tu": [
+   ["紧张", "jǐn zhāng", "F"],
+   ["面试", "miàn shì", "D"],
+   ["律师", "lǜ shī", "A"],
+   ["笔试", "bǐ shì", "E"],
+   ["应聘", "yìng pìn", "C"],
+   ["通知", "tōng zhī", "B"]
+  ]
+ },
+ "hoiThoai": [
+  {
+   "am": "03-1",
+   "boiCanh": ["小夏和小雨聊小雨面试的情况", "xiǎo Xià hé Xiǎo yǔ liáo Xiǎo yǔ miàn shì de qíng kuàng", "Tiểu Hạ và Tiểu Vũ nói chuyện về buổi phỏng vấn của Tiểu Vũ"],
+   "cau": [
+    ["小夏", "你上午的面试怎么样？", "nǐ shàng wǔ de miàn shì zěn me yàng", "Buổi phỏng vấn sáng nay của cậu thế nào?"],
+    ["小雨", "还可以，他们问的问题都挺容易的，就是我有点儿紧张。", "hái kě yǐ tā men wèn de wèn tí dōu tǐng róng yì de jiù shì wǒ yǒu diǎnr _ jǐn zhāng", "Cũng được, các câu họ hỏi đều khá dễ, chỉ là mình hơi căng thẳng."],
+    ["小夏", "面试的时候，一定要对自己有信心，要相信自己的能力。", "miàn shì de shí hou yī dìng yào duì zì jǐ yǒu xìn xīn yào xiāng xìn zì jǐ de néng lì", "Lúc phỏng vấn nhất định phải tự tin, phải tin vào năng lực của mình."],
+    ["小雨", "你说的对！3月15号上午8点在学校体育馆还有一个招聘会，你去吗？", "nǐ shuō de duì sān yuè shíwǔ hào shàng wǔ bā diǎn zài xué xiào tǐ yù guǎn hái yǒu yī ge zhāo pìn huì nǐ qù ma", "Cậu nói đúng! 8 giờ sáng ngày 15 tháng 3 ở nhà thi đấu của trường còn có một hội chợ việc làm, cậu đi không?"],
+    ["小夏", "我还没决定呢。", "wǒ hái méi jué dìng ne", "Mình chưa quyết định."],
+    ["小雨", "听说这次招聘会提供的工作机会很多，我们一起去看看吧。", "tīng shuō zhè cì zhāo pìn huì tí gōng de gōng zuò jī huì hěn duō wǒ men yī qǐ qù kàn kan ba", "Nghe nói hội chợ việc làm lần này có nhiều cơ hội việc làm lắm, bọn mình cùng đi xem đi."]
+   ],
+   "tuMoi": [
+    ["挺", "tǐng", "phó từ", "khá, rất"],
+    ["紧张", "jǐn zhāng", "tính từ", "căng thẳng, hồi hộp"],
+    ["信心", "xìn xīn", "danh từ", "lòng tin, sự tự tin"],
+    ["能力", "néng lì", "danh từ", "năng lực"],
+    ["招聘", "zhāo pìn", "động từ", "tuyển dụng"],
+    ["提供", "tí gōng", "động từ", "cung cấp"]
+   ],
+   "tenRieng": [
+    ["小雨", "Xiǎo yǔ", "Tiểu Vũ (tên người)"]
+   ]
+  },
+  {
+   "am": "03-2",
+   "boiCanh": ["马经理和小林聊招聘的事情", "Mǎ jīng lǐ hé xiǎo Lín liáo zhāo pìn de shì qing", "Giám đốc Mã và Tiểu Lâm nói chuyện về việc tuyển dụng"],
+   "cau": [
+    ["马经理", "小林，这次招聘不是小李负责吗？", "xiǎo Lín zhè cì zhāo pìn bù shì xiǎo Lǐ fù zé ma", "Tiểu Lâm, đợt tuyển dụng này chẳng phải Tiểu Lý phụ trách sao?"],
+    ["小林", "本来是小李负责的，但是他突然生病住院了，所以就交给我来做了。", "běn lái shì xiǎo Lǐ fù zé de dàn shì tā tū rán shēng bìng zhù yuàn le suǒ yǐ jiù jiāo gěi wǒ lái zuò le", "Vốn là Tiểu Lý phụ trách, nhưng anh ấy đột nhiên ốm phải nằm viện, nên giao cho tôi làm."],
+    ["马经理", "哦，这次应聘的人多吗？", "ò zhè cì yìng pìn de rén duō ma", "Ồ, lần này người ứng tuyển có đông không?"],
+    ["小林", "经理，这次来应聘的一共有15人。经过笔试和面试，有两个不错。这是他们的材料，您看看。", "jīng lǐ zhè cì lái yìng pìn de yī gòng yǒu shíwǔ rén jīng guò bǐ shì hé miàn shì yǒu liǎng ge bù cuò zhè shì tā men de cái liào nín kàn kan", "Thưa giám đốc, lần này có tổng cộng 15 người ứng tuyển. Qua thi viết và phỏng vấn, có hai người khá được. Đây là hồ sơ của họ, mời anh xem."],
+    ["马经理", "这两个人的能力都比较符合我们的要求。你通知他们下周一上午九点来我办公室吧。", "zhè liǎng ge rén de néng lì dōu bǐ jiào fú hé wǒ men de yāo qiú nǐ tōng zhī tā men xià zhōu yī shàng wǔ jiǔ diǎn lái wǒ bàn gōng shì ba", "Năng lực hai người này đều khá phù hợp yêu cầu của chúng ta. Cậu báo họ 9 giờ sáng thứ Hai tuần sau đến văn phòng tôi."],
+    ["小林", "好的，那我马上跟他们联系。", "hǎo de nà wǒ mǎ shàng gēn tā men lián xì", "Vâng, tôi liên lạc với họ ngay."]
+   ],
+   "tuMoi": [
+    ["负责", "fù zé", "động từ", "phụ trách, chịu trách nhiệm"],
+    ["本来", "běn lái", "phó từ", "vốn dĩ, lúc đầu"],
+    ["应聘", "yìng pìn", "động từ", "ứng tuyển"],
+    ["材料", "cái liào", "danh từ", "tài liệu, hồ sơ"],
+    ["符合", "fú hé", "động từ", "phù hợp, đúng với"],
+    ["通知", "tōng zhī", "động từ", "thông báo"]
+   ],
+   "tenRieng": [
+    ["马", "Mǎ", "Mã (họ)"]
+   ]
+  },
+  {
+   "am": "03-3",
+   "boiCanh": ["小林和王静聊王静的工作情况", "xiǎo Lín hé Wáng Jìng liáo Wáng Jìng de gōng zuò qíng kuàng", "Tiểu Lâm và Vương Tĩnh nói chuyện về công việc của Vương Tĩnh"],
+   "cau": [
+    ["小林", "王静，好久不见了！大学毕业后就没联系了，你现在在哪儿工作呢？", "Wáng Jìng hǎo jiǔ bù jiàn le dà xué bì yè hòu jiù méi lián xì le nǐ xiàn zài zài nǎr _ gōng zuò ne", "Vương Tĩnh, lâu lắm không gặp! Tốt nghiệp đại học xong là mất liên lạc, giờ cậu làm ở đâu?"],
+    ["王静", "我一毕业就去上海当律师了。", "wǒ yī bì yè jiù qù Shàng hǎi dāng lǜ shī le", "Vừa tốt nghiệp là mình đi Thượng Hải làm luật sư."],
+    ["小林", "你对现在的工作一定非常满意吧？", "nǐ duì xiàn zài de gōng zuò yī dìng fēi cháng mǎn yì ba", "Chắc cậu rất hài lòng với công việc hiện giờ nhỉ?"],
+    ["王静", "我很喜欢现在的工作，因为我学的就是法律专业，而且同事们都很喜欢我。另外，收入也不错。", "wǒ hěn xǐ huan xiàn zài de gōng zuò yīn wèi wǒ xué de jiù shì fǎ lǜ zhuān yè ér qiě tóng shì men dōu hěn xǐ huan wǒ lìng wài shōu rù yě bù cuò", "Mình rất thích công việc hiện tại, vì mình học đúng chuyên ngành luật, hơn nữa đồng nghiệp đều quý mình. Ngoài ra thu nhập cũng khá."],
+    ["小林", "星期天咱们同学聚会，你能来参加吗？", "xīng qī tiān zán men tóng xué jù huì nǐ néng lái cān jiā ma", "Chủ nhật lớp mình họp mặt, cậu đến được không?"],
+    ["王静", "能来。虽然这次来北京，时间安排得很紧张，但我一定借这次机会去跟大家见见面。", "néng lái suī rán zhè cì lái Běi jīng shí jiān ān pái de hěn jǐn zhāng dàn wǒ yī dìng jiè zhè cì jī huì qù gēn dà jiā jiàn jian miàn", "Đến được. Tuy lần này đến Bắc Kinh lịch rất kín, nhưng mình nhất định nhân dịp này đến gặp mọi người."]
+   ],
+   "tuMoi": [
+    ["律师", "lǜ shī", "danh từ", "luật sư"],
+    ["专业", "zhuān yè", "danh từ", "chuyên ngành"],
+    ["另外", "lìng wài", "liên từ", "ngoài ra"],
+    ["收入", "shōu rù", "danh từ", "thu nhập"],
+    ["咱们", "zán men", "đại từ", "chúng ta (gồm cả người nghe)"],
+    ["安排", "ān pái", "động từ", "sắp xếp"]
+   ]
+  },
+  {
+   "am": "03-4",
+   "doanVan": true,
+   "dauDoan": [0],
+   "cau": [
+    ["", "面试的时候，经理对我印象不错，还通知我明天就可以上班了。", "miàn shì de shí hou jīng lǐ duì wǒ yìn xiàng bù cuò hái tōng zhī wǒ míng tiān jiù kě yǐ shàng bān le", "Lúc phỏng vấn, giám đốc có ấn tượng tốt về tôi, còn báo tôi ngày mai có thể đi làm."],
+    ["", "真没想到，找工作这么顺利。", "zhēn méi xiǎng dào zhǎo gōng zuò zhè me shùn lì", "Thật không ngờ tìm việc lại suôn sẻ thế."],
+    ["", "你想知道面试需要注意什么吗？", "nǐ xiǎng zhī dào miàn shì xū yào zhù yì shén me ma", "Bạn có muốn biết phỏng vấn cần chú ý gì không?"],
+    ["", "首先，要穿正式的衣服，这会给面试者留下一个好的印象，让他觉得你是一个认真的人。", "shǒu xiān yào chuān zhèng shì de yī fu zhè huì gěi miàn shì zhě liú xià yī ge hǎo de yìn xiàng ràng tā jué de nǐ shì yī ge rèn zhēn de rén", "Trước hết, phải mặc trang phục trang trọng, như vậy sẽ để lại ấn tượng tốt cho người phỏng vấn, khiến họ thấy bạn là người nghiêm túc."],
+    ["", "其次，应聘时不要紧张。", "qí cì yìng pìn shí bù yào jǐn zhāng", "Thứ hai, khi ứng tuyển đừng căng thẳng."],
+    ["", "回答问题时，说得不要太快，声音也不要太小，要相信自己有能力做好。", "huí dá wèn tí shí shuō de bù yào tài kuài shēng yīn yě bù yào tài xiǎo yào xiāng xìn zì jǐ yǒu néng lì zuò hǎo", "Khi trả lời câu hỏi, đừng nói quá nhanh, giọng cũng đừng quá nhỏ, phải tin mình có năng lực làm tốt."],
+    ["", "当然，最重要的是回答问题要诚实。", "dāng rán zuì zhòng yào de shì huí dá wèn tí yào chéng shí", "Tất nhiên, quan trọng nhất là trả lời phải trung thực."]
+   ],
+   "tuMoi": [
+    ["首先", "shǒu xiān", "đại từ", "trước hết, đầu tiên"],
+    ["正式", "zhèng shì", "tính từ", "trang trọng, chính thức"],
+    ["留", "liú", "động từ", "để lại"],
+    ["其次", "qí cì", "đại từ", "thứ hai, tiếp theo"],
+    ["诚实", "chéng shí", "tính từ", "trung thực, thật thà"]
+   ]
+  },
+  {
+   "am": "03-5",
+   "doanVan": true,
+   "dauDoan": [0],
+   "cau": [
+    ["", "第一印象就是在第一次见面时给别人留下的印象。", "dì yī yìn xiàng jiù shì zài dì yī cì jiàn miàn shí gěi bié rén liú xià de yìn xiàng", "Ấn tượng đầu tiên là ấn tượng để lại cho người khác trong lần gặp đầu."],
+    ["", "虽然第一印象不总是对的，但如果想改变却很困难。", "suī rán dì yī yìn xiàng bù zǒng shì duì de dàn rú guǒ xiǎng gǎi biàn què hěn kùn nan", "Tuy ấn tượng đầu không phải lúc nào cũng đúng, nhưng muốn thay đổi lại rất khó."],
+    ["", "你给别人的第一印象会影响他们以后对你的感觉和判断。", "nǐ gěi bié rén de dì yī yìn xiàng huì yǐng xiǎng tā men yǐ hòu duì nǐ de gǎn jué hé pàn duàn", "Ấn tượng đầu bạn để lại sẽ ảnh hưởng đến cảm nhận và đánh giá của họ về bạn sau này."],
+    ["", "所以，给第一次见面的同事留下好的印象，以后的工作可能会更顺利；", "suǒ yǐ gěi dì yī cì jiàn miàn de tóng shì liú xià hǎo de yìn xiàng yǐ hòu de gōng zuò kě néng huì gèng shùn lì", "Vì vậy, để lại ấn tượng tốt với đồng nghiệp lần đầu gặp, công việc sau này có thể suôn sẻ hơn;"],
+    ["", "给第一次见面的顾客留下好的印象，你可能会卖出更多的东西。", "gěi dì yī cì jiàn miàn de gù kè liú xià hǎo de yìn xiàng nǐ kě néng huì mài chū gèng duō de dōng xi", "để lại ấn tượng tốt với khách hàng lần đầu gặp, bạn có thể bán được nhiều hàng hơn."],
+    ["", "但是，如果第一次见面给别人留下像不准时这样的坏印象，那么以后就很难让别人相信你。", "dàn shì rú guǒ dì yī cì jiàn miàn gěi bié rén liú xià xiàng bù zhǔn shí zhè yàng de huài yìn xiàng nà me yǐ hòu jiù hěn nán ràng bié rén xiāng xìn nǐ", "Nhưng nếu lần đầu gặp để lại ấn tượng xấu như không đúng giờ, thì sau này rất khó khiến người khác tin bạn."],
+    ["", "所以不管是上课、上班，还是与别人约会，准时都非常重要。", "suǒ yǐ bù guǎn shì shàng kè shàng bān hái shì yǔ bié rén yuē huì zhǔn shí dōu fēi cháng zhòng yào", "Vì thế dù là đi học, đi làm hay hẹn gặp người khác, đúng giờ đều vô cùng quan trọng."]
+   ],
+   "tuMoi": [
+    ["改变", "gǎi biàn", "động từ", "thay đổi"],
+    ["感觉", "gǎn jué", "danh từ", "cảm giác, cảm nhận"],
+    ["判断", "pàn duàn", "động từ", "phán đoán, đánh giá"],
+    ["顾客", "gù kè", "danh từ", "khách hàng"],
+    ["准时", "zhǔn shí", "tính từ", "đúng giờ"],
+    ["不管", "bù guǎn", "liên từ", "bất kể, dù"],
+    ["与", "yǔ", "giới từ", "với, cùng"],
+    ["约会", "yuē huì", "động từ", "hẹn gặp, hẹn hò"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["挺", "Khá, rất"],
+   "mau": "挺 + tính từ / động từ tâm lý + 的",
+   "giaiThich": "Phó từ 挺 nghĩa giống 很 (khá, rất), hay dùng trong khẩu ngữ, thường theo cấu trúc 挺……的.",
+   "viDu": [
+    ["他们问的问题都挺容易的。", "tā men wèn de wèn tí dōu tǐng róng yì de", "Câu họ hỏi đều khá dễ."],
+    ["这家店的东西挺好的，我经常来这儿买东西。", "zhè jiā diàn de dōng xi tǐng hǎo de wǒ jīng cháng lái zhèr _ mǎi dōng xi", "Đồ ở cửa hàng này khá tốt, tôi hay đến đây mua."],
+    ["我挺喜欢这个地方的，周围环境比以前住的地方安静很多。", "wǒ tǐng xǐ huan zhè ge dì fang de zhōu wéi huán jìng bǐ yǐ qián zhù de dì fang ān jìng hěn duō", "Tôi khá thích chỗ này, xung quanh yên tĩnh hơn chỗ ở trước nhiều."]
+   ],
+   "luyen": [
+    ["这几天___，你不用穿这么多衣服。", "zhè jǐ tiān _ nǐ bù yòng chuān zhè me duō yī fu", "挺", "这几天挺暖和的，你不用穿这么多衣服。", "zhè jǐ tiān tǐng nuǎn huo de nǐ bù yòng chuān zhè me duō yī fu", "Mấy hôm nay khá ấm, bạn không cần mặc nhiều thế."],
+    ["那个房间又安静又干净，___。", "nà ge fáng jiān yòu ān jìng yòu gān jìng _", "挺", "那个房间又安静又干净，价格也挺便宜的。", "nà ge fáng jiān yòu ān jìng yòu gān jìng jià gé yě tǐng pián yi de", "Căn phòng đó vừa yên tĩnh vừa sạch, giá cũng khá rẻ."],
+    ["他们俩的性格差不多，___。", "tā men liǎ de xìng gé chà bu duō _", "挺", "他们俩的性格差不多，都挺幽默的。", "tā men liǎ de xìng gé chà bu duō dōu tǐng yōu mò de", "Tính cách hai người họ gần giống nhau, đều khá hài hước."]
+   ]
+  },
+  {
+   "ten": ["本来", "Vốn dĩ, lúc đầu; lẽ ra"],
+   "mau": "本来 + động từ / 本来是……的",
+   "giaiThich": "Phó từ 本来 có hai nghĩa: (1) theo lẽ thường thì vốn phải như vậy (lẽ ra); (2) ban đầu, trước kia (nay đã khác).",
+   "viDu": [
+    ["这件事本来应该听他的。", "zhè jiàn shì běn lái yīng gāi tīng tā de", "Việc này lẽ ra phải nghe theo anh ấy."],
+    ["我本来不会开车，但现在开得特别好。", "wǒ běn lái bù huì kāi chē dàn xiàn zài kāi de tè bié hǎo", "Trước kia tôi không biết lái xe, nhưng giờ lái rất giỏi."],
+    ["（这次招聘）本来是小李负责的。", "zhè cì zhāo pìn běn lái shì xiǎo Lǐ fù zé de", "(Đợt tuyển dụng này) vốn là Tiểu Lý phụ trách."]
+   ],
+   "luyen": [
+    ["A：你怎么没去爬山呢？B：___。", "nǐ zěn me méi qù pá shān ne _", "本来", "我本来想去，可是突然下雨了。", "wǒ běn lái xiǎng qù kě shì tū rán xià yǔ le", "Tôi vốn định đi, nhưng tự nhiên trời mưa."],
+    ["A：附近那家银行5点就下班了！B：那我不去了，___。", "fù jìn nà jiā yín háng wǔ diǎn jiù xià bān le nà wǒ bù qù le _", "本来", "那我不去了，本来想去取点儿钱。", "nà wǒ bù qù le běn lái xiǎng qù qǔ diǎnr _ qián", "Thế thôi tôi không đi nữa, vốn định đi rút ít tiền."],
+    ["A：___。B：没关系，我从那儿打车回来很方便。", "_ méi guān xi wǒ cóng nàr _ dǎ chē huí lai hěn fāng biàn", "本来", "我本来想开车去接你，可是车坏了。", "wǒ běn lái xiǎng kāi chē qù jiē nǐ kě shì chē huài le", "Tôi vốn định lái xe đi đón bạn, nhưng xe hỏng rồi."]
+   ]
+  },
+  {
+   "ten": ["另外", "Khác; ngoài ra"],
+   "mau": "另外 (+的) + số lượng (+ danh từ); 另外 + 还/再/又 + động từ; ……。另外，……",
+   "giaiThich": "另外 có ba cách dùng. (1) Đại từ: người/vật khác ngoài phạm vi vừa nói, theo cấu trúc 另外 (+的) + số lượng (+ danh từ) hoặc 另外 + 的 (+ danh từ). (2) Phó từ: ngoài phạm vi vừa nói, thường đi với 还, 再, 又. (3) Liên từ: ngoài ra (nối vế câu hoặc câu).",
+   "viDu": [
+    ["前面车有点儿多，我们走另外一条路，不会迟到的。", "qián miàn chē yǒu diǎnr _ duō wǒ men zǒu lìng wài yī tiáo lù bù huì chí dào de", "Phía trước hơi đông xe, mình đi đường khác, sẽ không muộn đâu."],
+    ["这件衣服有点儿大，你试试另外的那件吧。", "zhè jiàn yī fu yǒu diǎnr _ dà nǐ shì shi lìng wài de nà jiàn ba", "Cái áo này hơi rộng, bạn thử cái kia xem."],
+    ["除了她说的，我另外又补充了几条意见。", "chú le tā shuō de wǒ lìng wài yòu bǔ chōng le jǐ tiáo yì jiàn", "Ngoài những gì cô ấy nói, tôi còn bổ sung thêm vài ý kiến."],
+    ["家里的空调坏了，咱们另外再买一个吧。", "jiā li de kōng tiáo huài le zán men lìng wài zài mǎi yī ge ba", "Điều hoà ở nhà hỏng rồi, mình mua thêm cái khác đi."],
+    ["我学的就是法律专业，而且同事们都很喜欢我。另外，收入也不错。", "wǒ xué de jiù shì fǎ lǜ zhuān yè ér qiě tóng shì men dōu hěn xǐ huan wǒ lìng wài shōu rù yě bù cuò", "Tôi học đúng chuyên ngành luật, hơn nữa đồng nghiệp đều quý tôi. Ngoài ra, thu nhập cũng khá."],
+    ["现在上网买东西很方便，卖家可以把你买的东西送到你办公室或者家里。另外，还比较便宜。", "xiàn zài shàng wǎng mǎi dōng xi hěn fāng biàn mài jiā kě yǐ bǎ nǐ mǎi de dōng xi sòng dào nǐ bàn gōng shì huò zhě jiā li lìng wài hái bǐ jiào pián yi", "Bây giờ mua hàng qua mạng rất tiện, người bán có thể giao đồ đến văn phòng hoặc nhà bạn. Ngoài ra còn khá rẻ."]
+   ],
+   "luyen": [
+    ["A：同学们在体育馆做什么？B：___。", "tóng xué men zài tǐ yù guǎn zuò shén me _", "另外", "一些同学在打篮球，另外一些同学在踢足球。", "yī xiē tóng xué zài dǎ lán qiú lìng wài yī xiē tóng xué zài tī zú qiú", "Một số bạn đang chơi bóng rổ, một số khác đang đá bóng."],
+    ["A：你通知小王明天开会的时间了吗？B：我让小夏告诉他了，___。", "nǐ tōng zhī xiǎo Wáng míng tiān kāi huì de shí jiān le ma wǒ ràng xiǎo Xià gào su tā le _", "另外", "我让小夏告诉他了，另外还给他发了短信。", "wǒ ràng xiǎo Xià gào su tā le lìng wài hái gěi tā fā le duǎn xìn", "Tôi nhờ Tiểu Hạ báo cậu ấy rồi, ngoài ra còn nhắn tin cho cậu ấy nữa."],
+    ["A：你最近怎么总是生病呢？B：___。", "nǐ zuì jìn zěn me zǒng shì shēng bìng ne _", "另外", "最近工作太忙，经常睡不好。另外，我也很少锻炼身体。", "zuì jìn gōng zuò tài máng jīng cháng shuì bu hǎo lìng wài wǒ yě hěn shǎo duàn liàn shēn tǐ", "Dạo này công việc bận quá, thường ngủ không ngon. Ngoài ra tôi cũng ít tập thể dục."]
+   ]
+  },
+  {
+   "ten": ["首先……其次……", "Trước hết… thứ hai…"],
+   "mau": "首先 A，其次 B",
+   "giaiThich": "首先 và 其次 là đại từ, hay dùng thành cặp trong văn viết để liệt kê theo thứ tự. 首先 còn làm phó từ: trước tiên, sớm nhất.",
+   "viDu": [
+    ["不管做什么事情，首先应该明白你为什么要做，其次要知道怎么做。", "bù guǎn zuò shén me shì qing shǒu xiān yīng gāi míng bai nǐ wèi shén me yào zuò qí cì yào zhī dào zěn me zuò", "Dù làm việc gì, trước hết phải hiểu vì sao mình làm, sau đó phải biết làm thế nào."],
+    ["首先，要穿正式的衣服，这会给面试者留下一个好的印象，让他觉得你是一个认真的人。其次，应聘时不要紧张。", "shǒu xiān yào chuān zhèng shì de yī fu zhè huì gěi miàn shì zhě liú xià yī ge hǎo de yìn xiàng ràng tā jué de nǐ shì yī ge rèn zhēn de rén qí cì yìng pìn shí bù yào jǐn zhāng", "Trước hết, phải mặc trang phục trang trọng, như vậy sẽ để lại ấn tượng tốt cho người phỏng vấn. Thứ hai, khi ứng tuyển đừng căng thẳng."],
+    ["不管以后做什么工作，你首先应该有一个好身体。", "bù guǎn yǐ hòu zuò shén me gōng zuò nǐ shǒu xiān yīng gāi yǒu yī ge hǎo shēn tǐ", "Dù sau này làm nghề gì, trước tiên bạn phải có sức khoẻ tốt."],
+    ["很多人遇到不明白的地方，首先想到的是上网查一查。", "hěn duō rén yù dào bù míng bai de dì fang shǒu xiān xiǎng dào de shì shàng wǎng chá yī chá", "Nhiều người gặp chỗ không hiểu, điều đầu tiên nghĩ đến là lên mạng tra."]
+   ],
+   "luyen": [
+    ["要想学好汉语，___，其次，应该常常复习。", "yào xiǎng xué hǎo Hàn yǔ _ qí cì yīng gāi cháng cháng fù xí", "首先", "要想学好汉语，首先要多听多说，其次，应该常常复习。", "yào xiǎng xué hǎo Hàn yǔ shǒu xiān yào duō tīng duō shuō qí cì yīng gāi cháng cháng fù xí", "Muốn học tốt tiếng Trung, trước hết phải nghe nhiều nói nhiều, thứ hai nên thường xuyên ôn tập."],
+    ["我不同意你这么做，首先你不了解他，___。", "wǒ bù tóng yì nǐ zhè me zuò shǒu xiān nǐ bù liǎo jiě tā _", "其次", "我不同意你这么做，首先你不了解他，其次这件事也太危险了。", "wǒ bù tóng yì nǐ zhè me zuò shǒu xiān nǐ bù liǎo jiě tā qí cì zhè jiàn shì yě tài wēi xiǎn le", "Tôi không đồng ý bạn làm thế, thứ nhất bạn không hiểu anh ta, thứ hai việc này cũng quá nguy hiểm."],
+    ["每次游泳前___。", "měi cì yóu yǒng qián _", "首先", "每次游泳前首先要做好准备活动。", "měi cì yóu yǒng qián shǒu xiān yào zuò hǎo zhǔn bèi huó dòng", "Mỗi lần trước khi bơi, trước tiên phải khởi động kỹ."]
+   ]
+  },
+  {
+   "ten": ["不管", "Bất kể, dù… cũng…"],
+   "mau": "不管 + (什么/谁/怎么/多… ; A 还是 B ; V 不 V)，都……",
+   "giaiThich": "Liên từ 不管: trong bất kỳ trường hợp giả định nào, kết luận hay kết quả cũng không đổi. Thường đi với đại từ nghi vấn 什么, 怎么, 谁, 哪儿, 多(么), hoặc với 还是, hoặc dạng khẳng định – phủ định (忙不忙); vế sau thường có 都.",
+   "viDu": [
+    ["山本不管做什么事都非常认真。", "Shān běn bù guǎn zuò shén me shì dōu fēi cháng rèn zhēn", "Yamamoto làm việc gì cũng rất nghiêm túc."],
+    ["不管是上课、上班，还是与别人约会，准时都非常重要。", "bù guǎn shì shàng kè shàng bān hái shì yǔ bié rén yuē huì zhǔn shí dōu fēi cháng zhòng yào", "Dù là đi học, đi làm hay hẹn gặp người khác, đúng giờ đều vô cùng quan trọng."],
+    ["不管忙不忙，他每天都要锻炼一个小时身体。", "bù guǎn máng bu máng tā měi tiān dōu yào duàn liàn yī ge xiǎo shí shēn tǐ", "Dù bận hay không, ngày nào anh ấy cũng tập thể dục một tiếng."]
+   ],
+   "luyen": [
+    ["___，他每天都去打篮球。", "_ tā měi tiān dōu qù dǎ lán qiú", "不管、还是", "不管是晴天还是下雨，他每天都去打篮球。", "bù guǎn shì qíng tiān hái shì xià yǔ tā měi tiān dōu qù dǎ lán qiú", "Dù trời nắng hay mưa, ngày nào anh ấy cũng đi chơi bóng rổ."],
+    ["A：这次你一定要帮我！B：放心吧，___。", "zhè cì nǐ yī dìng yào bāng wǒ fàng xīn ba _", "不管、多", "放心吧，不管多难，我都会帮你的。", "fàng xīn ba bù guǎn duō nán wǒ dōu huì bāng nǐ de", "Yên tâm, dù khó đến đâu tôi cũng sẽ giúp bạn."],
+    ["A：小林这个人真好！每次他都热情地帮我。B：___。", "xiǎo Lín zhè ge rén zhēn hǎo měi cì tā dōu rè qíng de bāng wǒ _", "不管、V不V", "是啊，不管忙不忙，他都愿意帮助别人。", "shì a bù guǎn máng bu máng tā dōu yuàn yì bāng zhù bié rén", "Đúng vậy, dù bận hay không, cậu ấy đều sẵn lòng giúp người khác."]
+   ]
+  }
+ ],
+ "soSanh": [
+  {
+   "tu": ["另外", "另"],
+   "sauNguPhap": 3,
+   "giong": "(1) Đều làm đại từ được: người/vật khác ngoài phạm vi vừa nói. (2) Đều làm phó từ được: ngoài phạm vi vừa nói.",
+   "viDuGiong": [
+    ["他一边说谢谢，一边从手里拿出另外/另一本书。", "tā yī biān shuō xiè xie yī biān cóng shǒu li ná chū lìng wài lìng yī běn shū", "Anh ấy vừa nói cảm ơn vừa lấy ra một cuốn sách khác."],
+    ["我今天晚上另外/另有安排，我们明天再一起吃饭吧。", "wǒ jīn tiān wǎn shang lìng wài lìng yǒu ān pái wǒ men míng tiān zài yī qǐ chī fàn ba", "Tối nay tôi có việc khác rồi, mai mình cùng ăn cơm nhé."]
+   ],
+   "khac": [
+    {
+     "y": "Khi làm đại từ: 另外 dùng 另外 (+的) + số lượng (+ danh từ) — có hay không có 的 đều được — hoặc 另外 + 的 (+ danh từ); còn 另 dùng 另 + số lượng (+ danh từ), KHÔNG thêm 的.",
+     "viDu": [
+      ["刚才马克把车借走了，你骑另外/另一辆吧。", "gāng cái Mǎ kè bǎ chē jiè zǒu le nǐ qí lìng wài lìng yī liàng ba", "Lúc nãy Mark mượn xe đi rồi, bạn đi chiếc khác nhé."],
+      ["刚才马克把车借走了，你骑另外的一辆吧。", "gāng cái Mǎ kè bǎ chē jiè zǒu le nǐ qí lìng wài de yī liàng ba", "Lúc nãy Mark mượn xe đi rồi, bạn đi chiếc khác nhé."],
+      ["刚才马克把车借走了，你骑另外的车吧。", "gāng cái Mǎ kè bǎ chē jiè zǒu le nǐ qí lìng wài de chē ba", "Lúc nãy Mark mượn xe đi rồi, bạn đi xe khác nhé."]
+     ]
+    },
+    {
+     "y": "Khi làm phó từ: 另 thường bổ nghĩa cho động từ một âm tiết; 另外 không bị hạn chế này.",
+     "viDu": [
+      ["最近小雨太忙了，没时间帮你，你还是另外/另找别人吧。", "zuì jìn Xiǎo yǔ tài máng le méi shí jiān bāng nǐ nǐ hái shì lìng wài lìng zhǎo bié rén ba", "Dạo này Tiểu Vũ bận quá, không có thời gian giúp bạn, bạn tìm người khác thì hơn."],
+      ["他这次来参加会议，不但帮我们解决了现在的问题，还另外提供了不少新的材料。", "tā zhè cì lái cān jiā huì yì bù dàn bāng wǒ men jiě jué le xiàn zài de wèn tí hái lìng wài tí gōng le bù shǎo xīn de cái liào", "Lần này anh ấy đến dự họp, không những giúp chúng tôi giải quyết vấn đề hiện tại mà còn cung cấp thêm không ít tài liệu mới."]
+     ]
+    },
+    {
+     "y": "另外 làm liên từ được; 另 thì không.",
+     "viDu": [
+      ["冬季应该注意多吃水果。另外，还要记得多喝水。", "dōng jì yīng gāi zhù yì duō chī shuǐ guǒ lìng wài hái yào jì de duō hē shuǐ", "Mùa đông nên chú ý ăn nhiều hoa quả. Ngoài ra còn phải nhớ uống nhiều nước."]
+     ]
+    }
+   ],
+   "baiTap": [
+    ["他叫马克，___一个同学叫安娜。", "tā jiào Mǎ kè _ yī ge tóng xué jiào Ān nà", [true, true]],
+    ["这次聚会需要买一些水果，___再准备一些啤酒。", "zhè cì jù huì xū yào mǎi yī xiē shuǐ guǒ _ zài zhǔn bèi yī xiē pí jiǔ", [true, false]],
+    ["上个月经理去上海参加了___的一个重要会议。", "shàng ge yuè jīng lǐ qù Shàng hǎi cān jiā le _ de yī ge zhòng yào huì yì", [true, false]],
+    ["等一会儿吧，我先看看菜单。___，给我来杯绿茶。", "děng yī huìr _ ba wǒ xiān kàn kan cài dān _ gěi wǒ lái bēi lǜ chá", [true, false]],
+    ["衬衫没问题，但是裤子颜色不太好，你___换一条吧。", "chèn shān méi wèn tí dàn shì kù zi yán sè bù tài hǎo nǐ _ huàn yī tiáo ba", [true, true]]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo bài khoá",
+   "cau": [
+    ["小雨面试时紧张吗？面试时应该怎样？", "Xiǎo yǔ miàn shì shí jǐn zhāng ma miàn shì shí yīng gāi zěn yàng", "她有点儿紧张。面试时一定要对自己有信心，要相信自己的能力。", "tā yǒu diǎnr _ jǐn zhāng miàn shì shí yī dìng yào duì zì jǐ yǒu xìn xīn yào xiāng xìn zì jǐ de néng lì", "Cô ấy hơi căng thẳng. Khi phỏng vấn nhất định phải tự tin, tin vào năng lực của mình."],
+    ["体育馆的招聘会是在什么时候？", "tǐ yù guǎn de zhāo pìn huì shì zài shén me shí hou", "3月15号上午8点。", "sān yuè shíwǔ hào shàng wǔ bā diǎn", "8 giờ sáng ngày 15 tháng 3."],
+    ["谁负责过这次招聘工作？", "shéi fù zé guo zhè cì zhāo pìn gōng zuò", "本来是小李负责的，后来交给小林了。", "běn lái shì xiǎo Lǐ fù zé de hòu lái jiāo gěi xiǎo Lín le", "Ban đầu Tiểu Lý phụ trách, sau giao cho Tiểu Lâm."],
+    ["参加应聘的两个人适合不适合这个工作？为什么？", "cān jiā yìng pìn de liǎng ge rén shì hé bu shì hé zhè ge gōng zuò wèi shén me", "适合，因为他们的能力都比较符合公司的要求。", "shì hé yīn wèi tā men de néng lì dōu bǐ jiào fú hé gōng sī de yāo qiú", "Phù hợp, vì năng lực họ khá phù hợp yêu cầu của công ty."],
+    ["王静为什么很喜欢她现在的工作？", "Wáng Jìng wèi shén me hěn xǐ huan tā xiàn zài de gōng zuò", "因为她学的就是法律专业，同事们都很喜欢她，另外收入也不错。", "yīn wèi tā xué de jiù shì fǎ lǜ zhuān yè tóng shì men dōu hěn xǐ huan tā lìng wài shōu rù yě bù cuò", "Vì cô ấy học đúng chuyên ngành luật, đồng nghiệp đều quý cô, ngoài ra thu nhập cũng khá."],
+    ["王静这次来北京是为了参加同学聚会吗？为什么？", "Wáng Jìng zhè cì lái Běi jīng shì wèi le cān jiā tóng xué jù huì ma wèi shén me", "不是。她这次是来旅游的，正好借这次机会跟同学们见见面。", "bù shì tā zhè cì shì lái lǚ yóu de zhèng hǎo jiè zhè cì jī huì gēn tóng xué men jiàn jian miàn", "Không. Lần này cô ấy đến du lịch, nhân dịp này gặp mặt các bạn."],
+    ["面试时如果穿正式的衣服，会给人带来什么好处？", "miàn shì shí rú guǒ chuān zhèng shì de yī fu huì gěi rén dài lái shén me hǎo chù", "会给面试者留下一个好的印象，让他觉得你是一个认真的人。", "huì gěi miàn shì zhě liú xià yī ge hǎo de yìn xiàng ràng tā jué de nǐ shì yī ge rèn zhēn de rén", "Sẽ để lại ấn tượng tốt cho người phỏng vấn, khiến họ thấy bạn là người nghiêm túc."],
+    ["回答问题时应该注意哪些问题？", "huí dá wèn tí shí yīng gāi zhù yì nǎ xiē wèn tí", "说得不要太快，声音不要太小，最重要的是要诚实。", "shuō de bù yào tài kuài shēng yīn bù yào tài xiǎo zuì zhòng yào de shì yào chéng shí", "Đừng nói quá nhanh, giọng đừng quá nhỏ, quan trọng nhất là trung thực."],
+    ["第一印象是什么意思？", "dì yī yìn xiàng shì shén me yì si", "第一印象就是第一次见面时给别人留下的印象。", "dì yī yìn xiàng jiù shì dì yī cì jiàn miàn shí gěi bié rén liú xià de yìn xiàng", "Là ấn tượng để lại cho người khác trong lần gặp đầu tiên."],
+    ["你给别人的第一印象对你有哪些影响？", "nǐ gěi bié rén de dì yī yìn xiàng duì nǐ yǒu nǎ xiē yǐng xiǎng", "它会影响别人以后对你的感觉和判断。", "tā huì yǐng xiǎng bié rén yǐ hòu duì nǐ de gǎn jué hé pàn duàn", "Nó ảnh hưởng đến cảm nhận và đánh giá của người khác về bạn sau này."]
+   ]
+  },
+  {
+   "loai": "ke-lai",
+   "tieuDe": "Kể lại bài khoá (đóng vai nhân vật)",
+   "cau": [
+    ["今天上午我参加了一个面试，……", "jīn tiān shàng wǔ wǒ cān jiā le yī ge miàn shì _", "Bài khoá 1 · vai Tiểu Vũ"],
+    ["这次招聘本来是小李负责的，可是……", "zhè cì zhāo pìn běn lái shì xiǎo Lǐ fù zé de kě shì _", "Bài khoá 2 · vai Tiểu Lâm"],
+    ["我一毕业就去上海当律师了，……", "wǒ yī bì yè jiù qù Shàng hǎi dāng lǜ shī le _", "Bài khoá 3 · vai Vương Tĩnh"]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": ["紧张", "提供", "符合", "安排", "判断"],
+     "cau": [
+      ["他们这次招聘的要求虽然高，但是那些要求你都___，你应该去试试。", "tā men zhè cì zhāo pìn de yāo qiú suī rán gāo dàn shì nà xiē yāo qiú nǐ dōu _ nǐ yīng gāi qù shì shi", "符合", "Yêu cầu tuyển dụng lần này của họ tuy cao, nhưng bạn đều đáp ứng được, bạn nên thử."],
+      ["看一个人怎么说话，常可以比较容易地___出他是一个什么样的人。", "kàn yī ge rén zěn me shuō huà cháng kě yǐ bǐ jiào róng yì de _ chū tā shì yī ge shén me yàng de rén", "判断", "Nhìn cách một người nói chuyện, thường có thể khá dễ đoán ra người đó thế nào."],
+      ["第一次跟女朋友见面的时候，他___得脸和耳朵都红了。", "dì yī cì gēn nǚ péng you jiàn miàn de shí hou tā _ de liǎn hé ěr duo dōu hóng le", "紧张", "Lần đầu gặp bạn gái, anh ấy căng thẳng đến đỏ cả mặt và tai."],
+      ["她想借这次机会去长城看看，可是公司的事情很多，时间___得很紧张。", "tā xiǎng jiè zhè cì jī huì qù Cháng chéng kàn kan kě shì gōng sī de shì qing hěn duō shí jiān _ de hěn jǐn zhāng", "安排", "Cô ấy muốn nhân dịp này đi thăm Vạn Lý Trường Thành, nhưng việc công ty nhiều, thời gian sắp xếp rất kín."],
+      ["这里___的工作机会是最多的，每天都有很多公司在上面发招聘通知。", "zhè li _ de gōng zuò jī huì shì zuì duō de měi tiān dōu yǒu hěn duō gōng sī zài shàng miàn fā zhāo pìn tōng zhī", "提供", "Nơi này cung cấp nhiều cơ hội việc làm nhất, ngày nào cũng có nhiều công ty đăng thông báo tuyển dụng."]
+     ]
+    },
+    {
+     "tu": ["感觉", "材料", "咱们", "准时", "留"],
+     "cau": [
+      ["A：走，___一起去跑步吧，锻炼锻炼身体。B：好主意，我很久没去运动了。你等我几分钟，我去换双运动鞋。", "zǒu _ yī qǐ qù pǎo bù ba duàn liàn duàn liàn shēn tǐ hǎo zhǔ yi wǒ hěn jiǔ méi qù yùn dòng le nǐ děng wǒ jǐ fēn zhōng wǒ qù huàn shuāng yùn dòng xié", "咱们", "A: Đi nào, mình cùng chạy bộ, rèn luyện thân thể. B: Ý hay, lâu rồi mình không vận động. Đợi mình mấy phút, mình đi thay giày thể thao."],
+      ["A：这次工作虽然时间非常紧张，但是___不是很难。B：一开始还担心完不成呢，现在好了，可以休息一下了。", "zhè cì gōng zuò suī rán shí jiān fēi cháng jǐn zhāng dàn shì _ bù shì hěn nán yī kāi shǐ hái dān xīn wán bu chéng ne xiàn zài hǎo le kě yǐ xiū xi yī xià le", "感觉", "A: Lần này tuy thời gian rất gấp nhưng cảm giác không khó lắm. B: Lúc đầu còn lo không làm xong, giờ ổn rồi, có thể nghỉ một chút."],
+      ["A：校长，这份___我已经按照您的要求改好了。B：好的，先放我办公桌上吧，你再帮我发一份电子邮件。", "xiào zhǎng zhè fèn _ wǒ yǐ jīng àn zhào nín de yāo qiú gǎi hǎo le hǎo de xiān fàng wǒ bàn gōng zhuō shang ba nǐ zài bāng wǒ fā yī fèn diàn zǐ yóu jiàn", "材料", "A: Thưa hiệu trưởng, tài liệu này tôi đã sửa xong theo yêu cầu của thầy. B: Được, cứ để trên bàn làm việc của tôi, cậu gửi giúp tôi một email nữa."],
+      ["A：你不是去打篮球了吗？怎么还在上网？B：外面刮大风了，现在只好___在家里上网了。", "nǐ bù shì qù dǎ lán qiú le ma zěn me hái zài shàng wǎng wài miàn guā dà fēng le xiàn zài zhǐ hǎo _ zài jiā li shàng wǎng le", "留", "A: Chẳng phải cậu đi chơi bóng rổ sao? Sao còn lên mạng? B: Ngoài trời gió to, giờ đành ở nhà lên mạng thôi."],
+      ["A：王老师真是一个特别___的人。B：对，我还从来没见他迟到过呢。", "Wáng lǎo shī zhēn shì yī ge tè bié _ de rén duì wǒ hái cóng lái méi jiàn tā chí dào guo ne", "准时", "A: Thầy Vương đúng là người cực kỳ đúng giờ. B: Đúng thế, tôi chưa từng thấy thầy đến muộn."]
+     ]
+    }
+   ]
+  }
+ ],
+ "moRong": {
+  "chu": "时",
+  "tu": [["时候", "shí hou"], ["时间", "shí jiān"], ["及时", "jí shí"], ["平时", "píng shí"], ["准时", "zhǔn shí"]],
+  "viDu": [
+   ["他特别幽默，跟他在一起的时候，总是感觉时间过得很快。", "tā tè bié yōu mò gēn tā zài yī qǐ de shí hou zǒng shì gǎn jué shí jiān guò de hěn kuài", "Anh ấy rất hài hước, ở bên anh ấy luôn thấy thời gian trôi rất nhanh."],
+   ["真不好意思，我和同学约好了去看电影，咱们换个时间吧。", "zhēn bù hǎo yì si wǒ hé tóng xué yuē hǎo le qù kàn diàn yǐng zán men huàn ge shí jiān ba", "Thật ngại quá, tôi hẹn bạn đi xem phim rồi, mình đổi giờ khác nhé."],
+   ["在你遇到困难的时候，真正的朋友会站出来，及时给你帮助。", "zài nǐ yù dào kùn nan de shí hou zhēn zhèng de péng you huì zhàn chu lai jí shí gěi nǐ bāng zhù", "Khi bạn gặp khó khăn, người bạn thật sự sẽ đứng ra giúp bạn kịp thời."],
+   ["平时安娜总是在学校上课，学习很紧张，很少有时间出去玩儿。", "píng shí Ān nà zǒng shì zài xué xiào shàng kè xué xí hěn jǐn zhāng hěn shǎo yǒu shí jiān chū qu wánr _", "Ngày thường Anna luôn học ở trường, việc học rất căng, hiếm khi có thời gian đi chơi."],
+   ["明天上午8点50我们在学校西门见，大家可以准备点儿吃的东西和饮料，9点咱们准时出发。", "míng tiān shàng wǔ bā diǎn wǔshí wǒ men zài xué xiào xī mén jiàn dà jiā kě yǐ zhǔn bèi diǎnr _ chī de dōng xi hé yǐn liào jiǔ diǎn zán men zhǔn shí chū fā", "8 giờ 50 sáng mai chúng ta gặp ở cổng tây của trường, mọi người có thể chuẩn bị chút đồ ăn và đồ uống, 9 giờ chúng ta xuất phát đúng giờ."]
+  ],
+  "baiTap": {
+   "tu": ["时候", "时间", "及时", "平时", "准时"],
+   "cau": [
+    ["午饭后不要马上睡午觉，另外，午睡的___太长也会影响健康。", "wǔ fàn hòu bù yào mǎ shàng shuì wǔ jiào lìng wài wǔ shuì de _ tài cháng yě huì yǐng xiǎng jiàn kāng", "时间", "Ăn trưa xong đừng ngủ trưa ngay, ngoài ra ngủ trưa quá lâu cũng ảnh hưởng sức khoẻ."],
+    ["___我骑自行车上下班，可是今天起晚了，所以就打车来公司了。", "_ wǒ qí zì xíng chē shàng xià bān kě shì jīn tiān qǐ wǎn le suǒ yǐ jiù dǎ chē lái gōng sī le", "平时", "Ngày thường tôi đạp xe đi làm, nhưng hôm nay dậy muộn nên bắt taxi đến công ty."],
+    ["当你想发脾气的___，试试在心里数数。从1数到10，之后你会发现自己没有那么生气了。", "dāng nǐ xiǎng fā pí qi de _ shì shi zài xīn li shǔ shù cóng yī shǔ dào shí zhī hòu nǐ huì fā xiàn zì jǐ méi yǒu nà me shēng qì le", "时候", "Khi bạn muốn nổi cáu, hãy thử đếm thầm. Đếm từ 1 đến 10, sau đó bạn sẽ thấy mình không còn tức giận như thế nữa."],
+    ["每个人都有缺点，但我们应该努力发现自己的缺点，___去改。", "měi ge rén dōu yǒu quē diǎn dàn wǒ men yīng gāi nǔ lì fā xiàn zì jǐ de quē diǎn _ qù gǎi", "及时", "Ai cũng có khuyết điểm, nhưng ta nên cố phát hiện khuyết điểm của mình và kịp thời sửa."],
+    ["上个星期去北京，飞机不仅___起飞，而且还早到了十分钟。", "shàng ge xīng qī qù Běi jīng fēi jī bù jǐn _ qǐ fēi ér qiě hái zǎo dào le shí fēn zhōng", "准时", "Tuần trước đi Bắc Kinh, máy bay không những cất cánh đúng giờ mà còn đến sớm mười phút."]
+   ]
+  }
+ },
+ "vanDung": {
+  "tieuDe": "Hỏi nhau chuyện xin việc, kể về ấn tượng đầu tiên",
+  "viDu": [
+   ["", "你找过工作吗？", "nǐ zhǎo guo gōng zuò ma", "Bạn đã từng đi xin việc chưa?"],
+   ["", "你应聘的是什么工作？", "nǐ yìng pìn de shì shén me gōng zuò", "Bạn ứng tuyển công việc gì?"],
+   ["", "那份工作有什么招聘要求？", "nà fèn gōng zuò yǒu shén me zhāo pìn yāo qiú", "Công việc đó có yêu cầu tuyển dụng gì?"],
+   ["", "你在面试时紧张吗？为什么？", "nǐ zài miàn shì shí jǐn zhāng ma wèi shén me", "Lúc phỏng vấn bạn có căng thẳng không? Vì sao?"],
+   ["", "你认为自己适合什么工作？", "nǐ rèn wéi zì jǐ shì hé shén me gōng zuò", "Bạn nghĩ mình hợp với công việc gì?"],
+   ["", "你觉得面试时应该注意什么问题？", "nǐ jué de miàn shì shí yīng gāi zhù yì shén me wèn tí", "Bạn thấy khi phỏng vấn nên chú ý điều gì?"]
+  ],
+  "cauTruc": [
+   ["留下的印象", "liú xià de yìn xiàng", "ấn tượng để lại"],
+   ["对自己有信心", "duì zì jǐ yǒu xìn xīn", "tự tin vào bản thân"],
+   ["挺容易的", "tǐng róng yì de", "khá dễ"],
+   ["借这次机会", "jiè zhè cì jī huì", "nhân dịp này"],
+   ["安排得很紧张", "ān pái de hěn jǐn zhāng", "sắp xếp rất kín"],
+   ["最重要的是", "zuì zhòng yào de shì", "quan trọng nhất là"],
+   ["穿正式的衣服", "chuān zhèng shì de yī fu", "mặc trang phục trang trọng"],
+   ["感觉和判断", "gǎn jué hé pàn duàn", "cảm nhận và đánh giá"]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": ["中山装和旗袍", "Áo Tôn Trung Sơn và sườn xám"],
+  "noiDung": "Áo Tôn Trung Sơn (中山装) và sườn xám (旗袍) lần lượt là trang phục trang trọng truyền thống của nam và nữ Trung Quốc. Áo Tôn Trung Sơn do ông Tôn Trung Sơn (Tôn Dật Tiên), người mở đường cho cách mạng dân chủ Trung Quốc, thiết kế bằng cách kết hợp đặc điểm trang phục phương Tây và Trung Quốc. Cổ áo đứng tượng trưng cho tư tưởng trị nước nghiêm cẩn của ông, bốn túi áo tượng trưng cho bốn đức truyền thống: lễ, nghĩa, liêm, sỉ (礼、义、廉、耻). Sườn xám được giới thời trang quốc tế xem là đại diện của \"trang phục phụ nữ phương Đông\": dáng áo ôm theo vóc người, đường nét đơn giản, thanh lịch. Ngày nay sườn xám thường xuất hiện trong phim ảnh, truyền hình, các buổi trình diễn thời trang, và phụ nữ mặc sườn xám đã thành một trào lưu.",
+  "cau": [
+   ["中山装", "zhōng shān zhuāng"],
+   ["旗袍", "qí páo"],
+   ["礼、义、廉、耻", "lǐ yì lián chǐ"]
+  ]
+ }
+}

@@ -1,0 +1,305 @@
+{
+ "_ghiChu": "Sách bài tập 《新HSK教程2》学练手册 (外研社 2026), chủ dự án cung cấp; quyết định 18.87. Mỗi bài lấy: 字词拓展 (câu hoàn thành), 阅读 Part I–IV, 书写 Part I–II. KHÔNG lấy 听力 (không có file nghe của sách bài tập, sách không in lời nghe) và phần tập viết chữ (app đã có Tab chữ Hán). Sách không có đáp án: Claude tự giải. Dịch Việt do Claude làm. Pinyin sinh bằng cong-cu/sinh-pinyin-luyen-them.py. anhCat: [trang PDF sách bài tập (từ 1), x0, y0, x1, y1] theo tỉ lệ trang.",
+ "bai": 1,
+ "trang": [
+  3,
+  12
+ ],
+ "anhCat": {
+  "bt-01-d1-A": [
+   8,
+   0.235,
+   0.257,
+   0.449,
+   0.345
+  ],
+  "bt-01-d1-B": [
+   8,
+   0.642,
+   0.257,
+   0.856,
+   0.345
+  ],
+  "bt-01-d1-C": [
+   8,
+   0.235,
+   0.379,
+   0.449,
+   0.466
+  ],
+  "bt-01-d1-D": [
+   8,
+   0.7,
+   0.372,
+   0.802,
+   0.469
+  ]
+ },
+ "nhom": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Mở rộng từ: 好吃 → 好喝, 茶 + 杯子 → 茶杯, 雨 + 衣服 → 雨衣. Điền từ mới vào câu",
+   "tu": [
+    "好喝",
+    "茶杯",
+    "雨衣"
+   ],
+   "cau": [
+    [
+     "他喜欢喝茶，我就给他买了个___。",
+     "茶杯",
+     "Anh ấy thích uống trà, nên tôi mua cho anh ấy một cái chén trà."
+    ],
+    [
+     "下雨了，她穿了一件___。",
+     "雨衣",
+     "Trời mưa, cô ấy mặc một chiếc áo mưa."
+    ],
+    [
+     "牛奶很___，你是在哪儿买的？",
+     "好喝",
+     "Sữa ngon quá, bạn mua ở đâu vậy?"
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+   "hinh": [
+    "bt-01-d1-A",
+    "bt-01-d1-B",
+    "bt-01-d1-C",
+    "bt-01-d1-D"
+   ],
+   "cau": [
+    [
+     "我们是来旅游的。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "B",
+     "Chúng tôi đến để du lịch. (tranh gia đình kéo vali ở sân bay)"
+    ],
+    [
+     "我给你介绍几个新朋友。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "C",
+     "Để tôi giới thiệu với bạn mấy người bạn mới."
+    ],
+    [
+     "天中，请你说一下这个字的意思。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "A",
+     "Thiên Trung, cậu nói xem chữ này nghĩa là gì. (tranh viết chữ 福)"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+   "tu": [
+    "次",
+    "懂",
+    "给",
+    "不好意思",
+    "完"
+   ],
+   "cau": [
+    [
+     "我是昨天___妈妈打的电话。",
+     "给",
+     "Tôi gọi điện cho mẹ hôm qua."
+    ],
+    [
+     "这已经是我第三___来西安旅游了。",
+     "次",
+     "Đây đã là lần thứ ba tôi đến Tây An du lịch."
+    ],
+    [
+     "女：这几个字的意思我都不___。男：我们去找老师问一下吧。",
+     "懂",
+     "Nữ: Nghĩa của mấy chữ này mình đều không hiểu. Nam: Mình đi hỏi thầy đi."
+    ],
+    [
+     "男：___，我家里有点儿事，今天不能去了。女：好的，那你就明天再来吧。",
+     "不好意思",
+     "Nam: Ngại quá, nhà mình có chút việc, hôm nay không đi được. Nữ: Được, vậy mai cậu lại đến nhé."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+   "chung": [
+    "不是，我是来上学的。",
+    "不客气，有事就给我打电话。",
+    "王老师，她说这儿的饺子非常好吃。",
+    "我爸爸，他是中国人。",
+    "他出去了，一会儿就回来。"
+   ],
+   "cau": [
+    [
+     "你是来旅游的吧？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "A",
+     "Bạn đến du lịch phải không? — Không, tôi đến để đi học."
+    ],
+    [
+     "是谁给你介绍的这家饭店？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "C",
+     "Ai giới thiệu cho bạn quán này? — Cô Vương, cô nói sủi cảo ở đây rất ngon."
+    ],
+    [
+     "谢谢你这几天都来帮忙。",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "B",
+     "Cảm ơn bạn mấy hôm nay đều đến giúp. — Không có gì, có việc cứ gọi tôi."
+    ],
+    [
+     "是谁让你学中文的？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "D",
+     "Ai bảo bạn học tiếng Trung? — Bố tôi, bố là người Trung Quốc."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+   "cau": [
+    [
+     "到了西安，朋友来接我们，还给我们介绍了一家饭店。我们开车去了那里，菜都很好吃。朋友介绍了什么？",
+     [
+      "车",
+      "饭店",
+      "西安"
+     ],
+     "B",
+     "Đến Tây An, bạn ra đón, còn giới thiệu một quán ăn; chúng tôi lái xe đến đó, món nào cũng ngon. Bạn giới thiệu gì? — Một quán ăn."
+    ],
+    [
+     "我在北京旅游的时候，一雪姐请我吃了烤鸭，还给我介绍了很多东西。现在，我们已经是好朋友了。他在北京旅游时，一雪：",
+     [
+      "请他吃饭",
+      "开车接他",
+      "不在北京"
+     ],
+     "A",
+     "Lúc đi du lịch Bắc Kinh, chị Nhất Tuyết mời tôi ăn vịt quay, còn giới thiệu nhiều thứ; giờ chúng tôi đã là bạn thân. — Nhất Tuyết mời anh ấy ăn cơm."
+    ],
+    [
+     "我家在北京，我爸爸现在在上海工作，他让我和妈妈这个星期六坐火车去上海看他。爸爸说，他会接我们。爸爸现在在哪儿工作？",
+     [
+      "北京",
+      "上海",
+      "西安"
+     ],
+     "B",
+     "Nhà tôi ở Bắc Kinh, bố tôi đang làm việc ở Thượng Hải, bố bảo tôi và mẹ thứ Bảy này đi tàu đến Thượng Hải thăm bố. — Bố đang làm ở Thượng Hải."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+   "luaChonThuong": true,
+   "cau": [
+    [
+     "不懂：懂 = ？ + 董",
+     [
+      "A 冫",
+      "B 纟",
+      "C 忄",
+      "D 十"
+     ],
+     "C",
+     "懂 = 忄 + 董"
+    ],
+    [
+     "给他：给 = ？ + 合",
+     [
+      "A 冫",
+      "B 纟",
+      "C 忄",
+      "D 十"
+     ],
+     "B",
+     "给 = 纟 + 合"
+    ],
+    [
+     "两次：次 = ？ + 欠",
+     [
+      "A 冫",
+      "B 纟",
+      "C 忄",
+      "D 十"
+     ],
+     "A",
+     "次 = 冫 + 欠"
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+   "cau": [
+    [
+     "他（___）时候不吃晚饭。",
+     "他有时候不吃晚饭。",
+     "Có lúc anh ấy không ăn tối.",
+     "Chữ cần viết đọc là yǒu"
+    ],
+    [
+     "我现在（___）经到北京了。",
+     "我现在已经到北京了。",
+     "Giờ tôi đã đến Bắc Kinh rồi.",
+     "Chữ cần viết đọc là yǐ"
+    ],
+    [
+     "这个不太贵，（___）我们买这个吧。",
+     "这个不太贵，那我们买这个吧。",
+     "Cái này không đắt lắm, vậy chúng ta mua cái này đi.",
+     "Chữ cần viết đọc là nà"
+    ]
+   ]
+  }
+ ]
+}

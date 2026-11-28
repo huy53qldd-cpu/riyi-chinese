@@ -1,0 +1,335 @@
+{
+ "_ghiChu": "Chép tay từ HSK标准教程4（下）, bài 17 (trang sách 86–99 = trang PDF 99–112). Pinyin theo 拼音课文 của sách, thanh GỐC. Bản dịch Việt, giải thích ngữ pháp, đáp án mẫu là bản nháp của Claude. Đáp án khởi động suy từ ảnh. Bỏ: khởi động 2 (bảng con vật yêu thích). Bài tập 趟—次 câu 3–5 sách để trống, Claude tự chấm.",
+ "bai": 17,
+ "quyen": "下",
+ "ten": ["人与自然", "rén yǔ zì rán", "Con người và thiên nhiên"],
+ "trangPdf": [99, 112],
+ "khoiDong": {
+  "tieuDe": "Ghép từ với ảnh",
+  "trang": 99,
+  "anh": ["A", "B", "C", "D", "E", "F"],
+  "khung": {
+   "A": [0.233, 0.221, 0.449, 0.326],
+   "B": [0.477, 0.221, 0.692, 0.326],
+   "C": [0.721, 0.221, 0.936, 0.326],
+   "D": [0.233, 0.352, 0.449, 0.456],
+   "E": [0.477, 0.352, 0.692, 0.456],
+   "F": [0.721, 0.352, 0.936, 0.456]
+  },
+  "tu": [
+   ["热闹", "rè nao", "F"],
+   ["森林", "sēn lín", "C"],
+   ["云", "yún", "B"],
+   ["活泼", "huó pō", "A"],
+   ["老虎", "lǎo hǔ", "D"],
+   ["海洋", "hǎi yáng", "E"]
+  ]
+ },
+ "hoiThoai": [
+  {
+   "am": "17-1",
+   "boiCanh": ["小夏和安娜在聊天气", "Xiǎo Xià hé Ān nà zài liáo tiān qì", "Tiểu Hạ và Anna nói chuyện thời tiết"],
+   "cau": [
+    ["小夏", "最近天气越来越凉快了，风一刮，草地上就会有一层厚厚的黄叶，看来秋天已经到了。", "zuì jìn tiān qì yuè lái yuè liáng kuai le fēng yī guā cǎo dì shang jiù huì yǒu yī céng hòu hòu de huáng yè kàn lái qiū tiān yǐ jīng dào le", "Dạo này trời ngày càng mát, gió thổi một cái là trên bãi cỏ có cả lớp lá vàng dày, xem ra mùa thu đến rồi."],
+    ["安娜", "这几天香山特别热闹，随着气温的降低，那里许多植物的叶子都由绿变黄或者变红，吸引了很多游客参观，咱们今天也去看看吧。", "zhè jǐ tiān Xiāng Shān tè bié rè nao suí zhe qì wēn de jiàng dī nà lǐ xǔ duō zhí wù de yè zi dōu yóu lǜ biàn huáng huò zhě biàn hóng xī yǐn le hěn duō yóu kè cān guān zán men jīn tiān yě qù kàn kan ba", "Mấy hôm nay Hương Sơn đông vui lắm, nhiệt độ giảm nên lá nhiều cây ở đó chuyển từ xanh sang vàng hoặc đỏ, thu hút rất nhiều du khách, hôm nay mình cũng đi xem đi."],
+    ["小夏", "你看天上的云，今天肯定有大雨。再说，香山上看红叶的人太多了。咱们改天去长城吧，广播里说那里也有不少专门看红叶的好地方。", "nǐ kàn tiān shang de yún jīn tiān kěn dìng yǒu dà yǔ zài shuō Xiāng Shān shang kàn hóng yè de rén tài duō le zán men gǎi tiān qù Cháng chéng ba guǎng bō li shuō nà lǐ yě yǒu bù shǎo zhuān mén kàn hóng yè de hǎo dì fang", "Cậu nhìn mây trên trời kìa, hôm nay chắc chắn mưa to. Vả lại người lên Hương Sơn ngắm lá đỏ đông quá. Hôm khác mình đi Trường Thành đi, đài nói ở đó cũng có nhiều chỗ ngắm lá đỏ đẹp."],
+    ["安娜", "真可惜，我还想多照点儿香山的照片呢。去长城倒是一个好主意，那我们明天去吧。", "zhēn kě xī wǒ hái xiǎng duō zhào diǎnr _ Xiāng Shān de zhào piàn ne qù Cháng chéng dào shì yī ge hǎo zhǔ yi nà wǒ men míng tiān qù ba", "Tiếc thật, mình còn muốn chụp thêm ảnh Hương Sơn. Đi Trường Thành thì cũng là ý hay, vậy mai mình đi nhé."],
+    ["小夏", "明天恐怕也不行，明天是我爸的生日。", "míng tiān kǒng pà yě bù xíng míng tiān shì wǒ bà de shēng rì", "Mai e cũng không được, mai là sinh nhật bố mình."],
+    ["安娜", "没关系，那我们再约时间。", "méi guān xi nà wǒ men zài yuē shí jiān", "Không sao, vậy mình hẹn hôm khác."]
+   ],
+   "tuMoi": [
+    ["凉快", "liáng kuai", "tính từ", "mát mẻ"],
+    ["热闹", "rè nao", "tính từ", "náo nhiệt, đông vui"],
+    ["云", "yún", "danh từ", "mây"],
+    ["广播", "guǎng bō", "danh từ", "đài phát thanh, chương trình phát thanh"],
+    ["照", "zhào", "động từ", "chụp (ảnh); chiếu"],
+    ["倒", "dào", "phó từ", "lại, thì cũng (trái ý / nhượng bộ)"]
+   ],
+   "tenRieng": [
+    ["安娜", "Ān nà", "Anna (tên người)"],
+    ["香山", "Xiāng Shān", "Hương Sơn (núi ở Bắc Kinh)"],
+    ["长城", "Cháng chéng", "Trường Thành"]
+   ]
+  },
+  {
+   "am": "17-2",
+   "boiCanh": ["小林和小李在聊小李的狗", "Xiǎo Lín hé Xiǎo Lǐ zài liáo Xiǎo Lǐ de gǒu", "Tiểu Lâm và Tiểu Lý nói chuyện về con chó của Tiểu Lý"],
+   "cau": [
+    ["小林", "你的这只大黑狗毛真漂亮，而且这么聪明，每次见了都想抱一抱它。", "nǐ de zhè zhī dà hēi gǒu máo zhēn piào liang ér qiě zhè me cōng ming měi cì jiàn le dōu xiǎng bào yī bào tā", "Con chó mực to của cậu lông đẹp thật, lại thông minh thế, lần nào gặp cũng muốn ôm nó một cái."],
+    ["小李", "狗是很聪明的动物，只要稍微花点儿时间教教它，它就能学会很多东西。", "gǒu shì hěn cōng ming de dòng wù zhǐ yào shāo wēi huā diǎnr _ shí jiān jiāo jiao tā tā jiù néng xué huì hěn duō dōng xi", "Chó là loài rất thông minh, chỉ cần bỏ chút thời gian dạy, nó học được nhiều thứ lắm."],
+    ["小林", "听你这么一说，我现在也想养一只狗了。每次你让它干什么，它就像能听懂你的话一样去做。你教它是不是用了什么特别的方法？", "tīng nǐ zhè me yī shuō wǒ xiàn zài yě xiǎng yǎng yī zhī gǒu le měi cì nǐ ràng tā gàn shén me tā jiù xiàng néng tīng dǒng nǐ de huà yī yàng qù zuò nǐ jiāo tā shì bu shì yòng le shén me tè bié de fāng fǎ", "Nghe cậu nói vậy giờ mình cũng muốn nuôi một con. Lần nào cậu bảo nó làm gì, nó cũng làm như thể hiểu lời cậu. Cậu dạy nó có dùng cách gì đặc biệt không?"],
+    ["小李", "要让它完成一些任务，只教一次是不够的，应该耐心地一遍一遍地教给它，使它熟悉，然后它就会严格按照你的要求做了。", "yào ràng tā wán chéng yī xiē rèn wu zhǐ jiāo yī cì shì bù gòu de yīng gāi nài xīn de yī biàn yī biàn de jiāo gěi tā shǐ tā shú xi rán hòu tā jiù huì yán gé àn zhào nǐ de yāo qiú zuò le", "Muốn nó làm được việc gì, dạy một lần không đủ, phải kiên nhẫn dạy đi dạy lại cho nó quen, rồi nó sẽ làm đúng theo yêu cầu của cậu."],
+    ["小林", "看来没有想的那么容易。", "kàn lái méi yǒu xiǎng de nà me róng yì", "Xem ra không dễ như mình nghĩ."],
+    ["小李", "狗是我们的好朋友，它能听懂人的话，明白人的心情。在你心里难受的时候，它会一直陪着你。", "gǒu shì wǒ men de hǎo péng you tā néng tīng dǒng rén de huà míng bai rén de xīn qíng zài nǐ xīn li nán shòu de shí hou tā huì yī zhí péi zhe nǐ", "Chó là bạn tốt của chúng ta, nó hiểu lời người, hiểu tâm trạng người. Lúc cậu buồn, nó sẽ luôn ở bên cậu."]
+   ],
+   "tuMoi": [
+    ["毛", "máo", "danh từ", "lông"],
+    ["抱", "bào", "động từ", "ôm, bế"],
+    ["干", "gàn", "động từ", "làm"],
+    ["严格", "yán gé", "tính từ", "nghiêm ngặt, đúng"],
+    ["难受", "nán shòu", "tính từ", "khó chịu, buồn"]
+   ]
+  },
+  {
+   "am": "17-3",
+   "boiCanh": ["马克和小夏在聊动物", "Mǎ kè hé Xiǎo Xià zài liáo dòng wù", "Mark và Tiểu Hạ nói chuyện về động vật"],
+   "cau": [
+    ["马克", "上个月我去了趟北京动物园，那里约有500种动物，听导游说北京动物园是亚洲最大的动物园之一。", "shàng ge yuè wǒ qù le tàng Běi jīng Dòng wù yuán nà lǐ yuē yǒu wǔbǎi zhǒng dòng wù tīng dǎo yóu shuō Běi jīng Dòng wù yuán shì Yà zhōu zuì dà de dòng wù yuán zhī yī", "Tháng trước mình đi một chuyến vườn thú Bắc Kinh, ở đó có khoảng 500 loài, nghe hướng dẫn viên nói vườn thú Bắc Kinh là một trong những vườn thú lớn nhất châu Á."],
+    ["小夏", "去年放暑假的时候，我也去过一次，我在那儿看了马、熊猫、老虎等动物。我特别喜欢熊猫，可惜它们当时大多在睡觉。", "qù nián fàng shǔ jià de shí hou wǒ yě qù guo yī cì wǒ zài nàr _ kàn le mǎ xióng māo lǎo hǔ děng dòng wù wǒ tè bié xǐ huan xióng māo kě xī tā men dāng shí dà duō zài shuì jiào", "Nghỉ hè năm ngoái mình cũng đi một lần, xem ngựa, gấu trúc, hổ… Mình đặc biệt thích gấu trúc, tiếc là lúc đó phần lớn chúng đang ngủ."],
+    ["马克", "我去的那天正赶上六一儿童节，许多父母带着孩子去动物园。入口处排队的人很多，动物园里热闹极了。熊猫们也变得特别活泼，我还给它们照了不少照片呢。", "wǒ qù de nà tiān zhèng gǎn shang Liù Yī Ér tóng jié xǔ duō fù mǔ dài zhe hái zi qù dòng wù yuán rù kǒu chù pái duì de rén hěn duō dòng wù yuán li rè nao jí le xióng māo men yě biàn de tè bié huó pō wǒ hái gěi tā men zhào le bù shǎo zhào piàn ne", "Hôm mình đi đúng dịp Tết Thiếu nhi 1/6, nhiều bố mẹ đưa con đi vườn thú. Ở cổng vào người xếp hàng đông lắm, trong vườn náo nhiệt cực kỳ. Gấu trúc cũng hoạt bát hẳn, mình còn chụp cho chúng khá nhiều ảnh."],
+    ["小夏", "大熊猫身子胖胖的，样子可爱极了。", "dà xióng māo shēn zi pàng pàng de yàng zi kě ài jí le", "Gấu trúc mình mẩy mũm mĩm, trông đáng yêu hết sức."],
+    ["马克", "不过，它们数量不多，现在全世界一共才有一千多只吧。", "bù guò tā men shù liàng bù duō xiàn zài quán shì jiè yī gòng cái yǒu yī qiān duō zhī ba", "Có điều số lượng không nhiều, giờ cả thế giới chỉ có hơn một nghìn con thôi."],
+    ["小夏", "以前只有中国有大熊猫，为了表示友好，从1957年开始，中国把大熊猫作为礼物送给其他一些国家。现在，很多国家的人们在本国都能看到大熊猫了。", "yǐ qián zhǐ yǒu Zhōng guó yǒu dà xióng māo wèi le biǎo shì yǒu hǎo cóng yījiǔwǔqī nián kāi shǐ Zhōng guó bǎ dà xióng māo zuò wéi lǐ wù sòng gěi qí tā yī xiē guó jiā xiàn zài hěn duō guó jiā de rén men zài běn guó dōu néng kàn dào dà xióng māo le", "Trước kia chỉ Trung Quốc có gấu trúc, để thể hiện tình hữu nghị, từ năm 1957 Trung Quốc tặng gấu trúc cho một số nước khác. Giờ người dân nhiều nước đã được xem gấu trúc ngay tại nước mình."]
+   ],
+   "tuMoi": [
+    ["趟", "tàng", "lượng từ", "chuyến (đi về)"],
+    ["放暑假", "fàng shǔ jià", "động từ", "nghỉ hè"],
+    ["老虎", "lǎo hǔ", "danh từ", "con hổ"],
+    ["入口", "rù kǒu", "danh từ", "lối vào"],
+    ["排队", "pái duì", "động từ", "xếp hàng"],
+    ["活泼", "huó pō", "tính từ", "hoạt bát"]
+   ],
+   "tenRieng": [
+    ["亚洲", "Yà zhōu", "châu Á"],
+    ["六一儿童节", "Liù Yī Ér tóng jié", "Tết Thiếu nhi (1/6)"]
+   ]
+  },
+  {
+   "am": "17-4",
+   "doanVan": true,
+   "dauDoan": [0],
+   "cau": [
+    ["", "不仅社会上的人与人之间有竞争，森林里的各种植物之间也有竞争，这一点儿也不奇怪。", "bù jǐn shè huì shang de rén yǔ rén zhī jiān yǒu jìng zhēng sēn lín li de gè zhǒng zhí wù zhī jiān yě yǒu jìng zhēng zhè yī diǎnr _ yě bù qí guài", "Không chỉ giữa người với người trong xã hội có cạnh tranh, mà giữa các loài cây trong rừng cũng có, chẳng có gì lạ."],
+    ["", "植物会为了阳光、空气和水而竞争。", "zhí wù huì wèi le yáng guāng kōng qì hé shuǐ ér jìng zhēng", "Cây cối cạnh tranh để giành ánh nắng, không khí và nước."],
+    ["", "一些高大的植物往往能获得更多的阳光、空气和水，而剩下的一些比较低矮的植物就只能长在这些高大植物的下面。", "yī xiē gāo dà de zhí wù wǎng wǎng néng huò dé gèng duō de yáng guāng kōng qì hé shuǐ ér shèng xià de yī xiē bǐ jiào dī ǎi de zhí wù jiù zhǐ néng zhǎng zài zhè xiē gāo dà zhí wù de xià miàn", "Những cây cao lớn thường giành được nhiều nắng, không khí và nước hơn, còn những cây thấp bé còn lại chỉ có thể mọc dưới tán cây cao."],
+    ["", "由于气候条件不同，世界各地植物叶子的样子也很不相同。", "yóu yú qì hòu tiáo jiàn bù tóng shì jiè gè dì zhí wù yè zi de yàng zi yě hěn bù xiāng tóng", "Do điều kiện khí hậu khác nhau, hình dạng lá cây ở các nơi trên thế giới cũng rất khác nhau."],
+    ["", "在暖和、水分比较多的地方，叶子往往长得又大又厚；在阳光特别厉害、水分少的地方，叶子就会长得又细又长。", "zài nuǎn huo shuǐ fèn bǐ jiào duō de dì fang yè zi wǎng wǎng zhǎng de yòu dà yòu hòu zài yáng guāng tè bié lì hai shuǐ fèn shǎo de dì fang yè zi jiù huì zhǎng de yòu xì yòu cháng", "Ở nơi ấm áp, nhiều nước, lá thường to và dày; ở nơi nắng gắt, ít nước, lá sẽ nhỏ và dài."]
+   ],
+   "tuMoi": [
+    ["社会", "shè huì", "danh từ", "xã hội"],
+    ["竞争", "jìng zhēng", "động từ", "cạnh tranh"],
+    ["森林", "sēn lín", "danh từ", "rừng"],
+    ["剩", "shèng", "động từ", "còn lại, thừa"],
+    ["暖和", "nuǎn huo", "tính từ", "ấm áp"]
+   ]
+  },
+  {
+   "am": "17-5",
+   "doanVan": true,
+   "dauDoan": [0],
+   "cau": [
+    ["", "地球上大约71%的地方是蓝色的海洋，在美丽的海底世界里，生活着各种各样的植物和动物。", "dì qiú shang dà yuē bǎifēnzhīqīshíyī de dì fang shì lán sè de hǎi yáng zài měi lì de hǎi dǐ shì jiè li shēng huó zhe gè zhǒng gè yàng de zhí wù hé dòng wù", "Khoảng 71% bề mặt Trái Đất là biển xanh, trong thế giới đáy biển xinh đẹp có đủ loại thực vật và động vật sinh sống."],
+    ["", "我们小时候都听过美人鱼的故事，其实真正的海底世界比故事里写的更美。", "wǒ men xiǎo shí hou dōu tīng guo Měi rén yú de gù shi qí shí zhēn zhèng de hǎi dǐ shì jiè bǐ gù shi li xiě de gèng měi", "Hồi nhỏ ai cũng từng nghe chuyện nàng tiên cá, thật ra thế giới đáy biển thật còn đẹp hơn trong truyện."],
+    ["", "科学研究发现，海洋底部看上去非常安静，然而却不是一点儿声音也没有，海底的动物们一直在“说话”，只不过人的耳朵是听不到的。", "kē xué yán jiū fā xiàn hǎi yáng dǐ bù kàn shang qu fēi cháng ān jìng rán ér què bù shì yī diǎnr _ shēng yīn yě méi yǒu hǎi dǐ de dòng wù men yī zhí zài shuō huà zhǐ bù guò rén de ěr duo shì tīng bu dào de", "Khoa học phát hiện đáy biển trông rất yên tĩnh, nhưng không phải hoàn toàn không có âm thanh, các loài vật dưới đáy biển vẫn luôn \"nói chuyện\", chỉ là tai người không nghe được."],
+    ["", "另外，就算在几公里深的海底也仍然能看到东西，许多鱼会发出各种颜色的亮光，像一个个排列起来的灯，美极了，就像在梦里一样。", "lìng wài jiù suàn zài jǐ gōng lǐ shēn de hǎi dǐ yě réng rán néng kàn dào dōng xi xǔ duō yú huì fā chū gè zhǒng yán sè de liàng guāng xiàng yī gè gè pái liè qi lai de dēng měi jí le jiù xiàng zài mèng li yī yàng", "Ngoài ra, dù ở đáy biển sâu mấy kilômét vẫn nhìn thấy được, nhiều loài cá phát ra ánh sáng đủ màu, như những ngọn đèn xếp hàng, đẹp vô cùng, như trong mơ."]
+   ],
+   "tuMoi": [
+    ["海洋", "hǎi yáng", "danh từ", "biển, đại dương"],
+    ["底", "dǐ", "danh từ", "đáy"],
+    ["美人鱼", "Měi rén yú", "danh từ", "nàng tiên cá", "boSung"],
+    ["公里", "gōng lǐ", "lượng từ", "kilômét"],
+    ["仍然", "réng rán", "phó từ", "vẫn"],
+    ["排列", "pái liè", "động từ", "xếp hàng, sắp xếp"],
+    ["梦", "mèng", "danh từ", "giấc mơ"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["倒", "Rót; lại, thì cũng"],
+   "mau": "倒 + nước/trà（động từ, dào）；倒（是）+ …（phó từ）",
+   "giaiThich": "倒 làm động từ: nghiêng đồ đựng cho thứ bên trong chảy ra (rót, đổ). Làm phó từ: biểu thị trái với dự đoán, mang giọng trách móc, hoặc biểu thị nhượng bộ; có khi nói \"倒是\".",
+   "viDu": [
+    ["麻烦你给我倒杯咖啡吧，困死我了。", "má fan nǐ gěi wǒ dào bēi kā fēi ba kùn sǐ wǒ le", "Phiền bạn rót cho tôi cốc cà phê, tôi buồn ngủ chết mất."],
+    ["我以为坐出租车会快些，没想到倒比骑车还慢。", "wǒ yǐ wéi zuò chū zū chē huì kuài xiē méi xiǎng dào dào bǐ qí chē hái màn", "Tôi tưởng đi taxi sẽ nhanh hơn, không ngờ lại chậm hơn đi xe đạp. (trái dự đoán)"],
+    ["你说得倒是容易，做起来可就难了！", "nǐ shuō de dào shì róng yì zuò qi lai kě jiù nán le", "Bạn nói thì dễ lắm, làm mới khó! (trách móc)"],
+    ["去长城倒是一个好主意，就是太远了。", "qù Cháng chéng dào shì yī ge hǎo zhǔ yi jiù shì tài yuǎn le", "Đi Trường Thành thì cũng là ý hay, chỉ có điều xa quá. (nhượng bộ)"]
+   ],
+   "luyen": [
+    ["A：___。B：好的。你想喝红茶还是绿茶？", "_ hǎo de nǐ xiǎng hē hóng chá hái shi lǜ chá", "倒", "麻烦你给我倒杯茶吧。", "má fan nǐ gěi wǒ dào bēi chá ba", "Phiền bạn rót cho tôi chén trà."],
+    ["我的房间不大，___。", "wǒ de fáng jiān bù dà _", "倒", "我的房间不大，倒挺干净的。", "wǒ de fáng jiān bù dà dào tǐng gān jìng de", "Phòng tôi không to, nhưng lại khá sạch sẽ."],
+    ["A：您儿子跟我聊天儿时告诉我，他想大学毕业后就去当演员。B：他___。", "nín ér zi gēn wǒ liáo tiānr _ shí gào su wǒ tā xiǎng dà xué bì yè hòu jiù qù dāng yǎn yuán tā _", "倒是", "他想得倒是挺好，可是哪有那么容易。", "tā xiǎng de dào shì tǐng hǎo kě shì nǎ yǒu nà me róng yì", "Nó nghĩ thì hay đấy, nhưng đâu có dễ thế."]
+   ]
+  },
+  {
+   "ten": ["干", "Làm (gàn); khô (gān)"],
+   "mau": "干 + việc/công việc（gàn）",
+   "giaiThich": "干 (gàn) là động từ, nghĩa là làm (việc), biểu thị tham gia một sự nghiệp, công việc, hoạt động. Lưu ý: 干 đọc gān là tính từ, nghĩa là khô, không có hoặc ít nước; 干（儿）(gānr) là danh từ, chỉ đồ ăn đã làm khô.",
+   "viDu": [
+    ["每次你让它干什么，它就像能听懂你的话一样去做。", "měi cì nǐ ràng tā gàn shén me tā jiù xiàng néng tīng dǒng nǐ de huà yī yàng qù zuò", "Lần nào bạn bảo nó làm gì, nó cũng làm như thể hiểu lời bạn."],
+    ["A：你这篇报道写得很好，以后要继续努力。B：谢谢您，我一定会好好儿干的。", "nǐ zhè piān bào dào xiě de hěn hǎo yǐ hòu yào jì xù nǔ lì xiè xie nín wǒ yī dìng huì hǎo hǎor _ gàn de", "A: Bài phóng sự này bạn viết rất tốt, sau này tiếp tục cố gắng nhé. B: Cảm ơn anh, tôi nhất định sẽ làm tốt."],
+    ["干工作的时候一定要认真、仔细，要注意到计划上的每一个地方，否则就很容易出问题。", "gàn gōng zuò de shí hou yī dìng yào rèn zhēn zǐ xì yào zhù yì dào jì huà shang de měi yī ge dì fang fǒu zé jiù hěn róng yì chū wèn tí", "Khi làm việc nhất định phải nghiêm túc, cẩn thận, chú ý từng chỗ trong kế hoạch, nếu không rất dễ có sự cố."],
+    ["A：妈，帮我拿条毛巾，外面雨真大啊！B：又忘记带伞了吧？头发都湿了，先把头发擦干，别感冒了。", "mā bāng wǒ ná tiáo máo jīn wài miàn yǔ zhēn dà a yòu wàng jì dài sǎn le ba tóu fa dōu shī le xiān bǎ tóu fa cā gān bié gǎn mào le", "A: Mẹ ơi, lấy giúp con cái khăn, ngoài trời mưa to quá! B: Lại quên mang ô rồi phải không? Tóc ướt hết rồi, lau khô tóc trước đi, kẻo cảm. (干 đọc gān: khô)"]
+   ],
+   "luyen": [
+    ["A：___？要我帮忙吗？B：我想在这面墙上挂一张中国地图，那面墙上挂一张世界地图。", "_ yào wǒ bāng máng ma wǒ xiǎng zài zhè miàn qiáng shang guà yī zhāng Zhōng guó dì tú nà miàn qiáng shang guà yī zhāng shì jiè dì tú", "干", "你在干什么呢？", "nǐ zài gàn shén me ne", "Bạn đang làm gì đấy?"],
+    ["新来的服务员___，来吃饭的客人都十分满意。", "xīn lái de fú wù yuán _ lái chī fàn de kè rén dōu shí fēn mǎn yì", "干", "新来的服务员干得很不错，来吃饭的客人都十分满意。", "xīn lái de fú wù yuán gàn de hěn bù cuò lái chī fàn de kè rén dōu shí fēn mǎn yì", "Nhân viên mới làm rất tốt, khách đến ăn ai cũng hài lòng."],
+    ["你们有时间的话多帮帮小王，他手里的工作又多又难，___。", "nǐ men yǒu shí jiān de huà duō bāng bang Xiǎo Wáng tā shǒu li de gōng zuò yòu duō yòu nán _", "干", "他手里的工作又多又难，一个人恐怕干不完。", "tā shǒu li de gōng zuò yòu duō yòu nán yī ge rén kǒng pà gàn bu wán", "Việc trong tay cậu ấy vừa nhiều vừa khó, một mình e là làm không xuể."]
+   ]
+  },
+  {
+   "ten": ["趟", "Chuyến"],
+   "mau": "động từ + 了 + (一)趟 + nơi chốn",
+   "giaiThich": "趟 là lượng từ, biểu thị số lần đi và về.",
+   "viDu": [
+    ["上个月我去了趟北京动物园，那里约有500多种动物。", "shàng ge yuè wǒ qù le tàng Běi jīng Dòng wù yuán nà lǐ yuē yǒu wǔbǎi duō zhǒng dòng wù", "Tháng trước tôi đi một chuyến vườn thú Bắc Kinh, ở đó có hơn 500 loài."],
+    ["我要出趟差，你能帮我照顾一下我的小狗吗？", "wǒ yào chū tàng chāi nǐ néng bāng wǒ zhào gù yī xià wǒ de xiǎo gǒu ma", "Tôi phải đi công tác một chuyến, bạn trông giúp con chó nhỏ của tôi được không?"],
+    ["A：马上就要放暑假了，你有什么安排吗？B：我打算先回一趟家，看看我奶奶，然后回学校准备研究生考试。", "mǎ shàng jiù yào fàng shǔ jià le nǐ yǒu shén me ān pái ma wǒ dǎ suàn xiān huí yī tàng jiā kàn kan wǒ nǎi nai rán hòu huí xué xiào zhǔn bèi yán jiū shēng kǎo shì", "A: Sắp nghỉ hè rồi, bạn có dự định gì không? B: Tôi định về nhà một chuyến thăm bà, rồi quay lại trường ôn thi cao học."]
+   ],
+   "luyen": [
+    ["A：___，你有什么要买的吗？B：买点儿饼干和巧克力回来吧。", "_ nǐ yǒu shén me yào mǎi de ma mǎi diǎnr _ bǐng gān hé qiǎo kè lì huí lai ba", "趟", "我要去趟超市，你有什么要买的吗？", "wǒ yào qù tàng chāo shì nǐ yǒu shén me yào mǎi de ma", "Tôi đi siêu thị một chuyến, bạn có cần mua gì không?"],
+    ["A：经理，___，我想请一天假可以吗？B：当然可以。怎么了？身体不舒服？", "jīng lǐ _ wǒ xiǎng qǐng yī tiān jià kě yǐ ma dāng rán kě yǐ zěn me le shēn tǐ bù shū fu", "趟", "经理，我明天要去趟医院，我想请一天假可以吗？", "jīng lǐ wǒ míng tiān yào qù tàng yī yuàn wǒ xiǎng qǐng yī tiān jià kě yǐ ma", "Thưa giám đốc, mai tôi phải đi bệnh viện một chuyến, tôi xin nghỉ một ngày được không?"],
+    ["今年寒假___，那里的气候和北方不同，尽管现在是冬天，但那儿非常暖和，还能吃到许多新鲜的水果。", "jīn nián hán jià _ nà lǐ de qì hòu hé běi fāng bù tóng jǐn guǎn xiàn zài shì dōng tiān dàn nàr _ fēi cháng nuǎn huo hái néng chī dào xǔ duō xīn xiān de shuǐ guǒ", "趟", "今年寒假我去了一趟海南。", "jīn nián hán jià wǒ qù le yī tàng Hǎi nán", "Nghỉ đông năm nay tôi đi Hải Nam một chuyến."]
+   ]
+  },
+  {
+   "ten": ["为了……而……", "Vì… mà…"],
+   "mau": "为了 + mục đích + 而 + hành động",
+   "giaiThich": "Trong cấu trúc \"为了……而……\", vế trước nêu mục đích của hành động ở vế sau. Sau 为了 là từ hoặc cụm từ.",
+   "viDu": [
+    ["植物会为了阳光、空气和水而竞争。", "zhí wù huì wèi le yáng guāng kōng qì hé shuǐ ér jìng zhēng", "Cây cối cạnh tranh để giành ánh nắng, không khí và nước."],
+    ["北风与南风为了比谁更有能力而吵了起来。它们决定，谁能把人们身上的大衣脱掉，谁就赢了。", "běi fēng yǔ nán fēng wèi le bǐ shéi gèng yǒu néng lì ér chǎo le qi lai tā men jué dìng shéi néng bǎ rén men shēn shang de dà yī tuō diào shéi jiù yíng le", "Gió bắc và gió nam cãi nhau vì muốn so xem ai giỏi hơn. Chúng quyết định, ai làm người ta cởi được áo khoác thì người đó thắng."],
+    ["自然界中，不少动物和植物为了保护自己而改变身体的颜色或样子，使自己成为周围环境的一部分。", "zì rán jiè zhōng bù shǎo dòng wù hé zhí wù wèi le bǎo hù zì jǐ ér gǎi biàn shēn tǐ de yán sè huò yàng zi shǐ zì jǐ chéng wéi zhōu wéi huán jìng de yī bù fen", "Trong tự nhiên, nhiều động vật và thực vật vì bảo vệ mình mà đổi màu sắc hay hình dạng, khiến mình hoà vào môi trường xung quanh."]
+   ],
+   "luyen": [
+    ["胖一点儿没关系，健康最重要，千万不要___。", "pàng yī diǎnr _ méi guān xi jiàn kāng zuì zhòng yào qiān wàn bù yào _", "为了……而……", "千万不要为了减肥而不吃饭。", "qiān wàn bù yào wèi le jiǎn féi ér bù chī fàn", "Nhất định đừng vì giảm cân mà nhịn ăn."],
+    ["我们不应该___，应该让钱为我们工作。", "wǒ men bù yīng gāi _ yīng gāi ràng qián wèi wǒ men gōng zuò", "为了……而……", "我们不应该为了赚钱而工作，应该让钱为我们工作。", "wǒ men bù yīng gāi wèi le zhuàn qián ér gōng zuò yīng gāi ràng qián wèi wǒ men gōng zuò", "Ta không nên làm việc vì tiền, mà nên để tiền làm việc cho ta."],
+    ["不要___，找时间陪陪父母吧，或者给他们打个电话，不要等到来不及的时候才感到后悔。", "bù yào _ zhǎo shí jiān péi pei fù mǔ ba huò zhě gěi tā men dǎ ge diàn huà bù yào děng dào lái bu jí de shí hou cái gǎn dào hòu huǐ", "为了……而……", "不要为了工作而忘了家人，找时间陪陪父母吧。", "bù yào wèi le gōng zuò ér wàng le jiā rén zhǎo shí jiān péi pei fù mǔ ba", "Đừng vì công việc mà quên người nhà, hãy dành thời gian ở bên bố mẹ."]
+   ]
+  },
+  {
+   "ten": ["仍然", "Vẫn"],
+   "mau": "仍然 + động từ/tính từ",
+   "giaiThich": "仍然 là phó từ, biểu thị tình hình giống như trước, không thay đổi.",
+   "viDu": [
+    ["就算在几公里深的海底也仍然能看到东西。", "jiù suàn zài jǐ gōng lǐ shēn de hǎi dǐ yě réng rán néng kàn dào dōng xi", "Dù ở đáy biển sâu mấy kilômét vẫn nhìn thấy được."],
+    ["人比动物聪明，但动物仍然有很多值得人学习的地方。", "rén bǐ dòng wù cōng ming dàn dòng wù réng rán yǒu hěn duō zhí de rén xué xí de dì fang", "Người thông minh hơn động vật, nhưng động vật vẫn có nhiều điều đáng để người học."],
+    ["足球决赛时，如果90分钟后仍然是0比0，按照规定，可以进行加时赛来决定输赢。", "zú qiú jué sài shí rú guǒ jiǔshí fēn zhōng hòu réng rán shì líng bǐ líng àn zhào guī dìng kě yǐ jìn xíng jiā shí sài lái jué dìng shū yíng", "Trận chung kết bóng đá, nếu sau 90 phút vẫn 0–0 thì theo quy định có thể đá hiệp phụ để phân thắng thua."]
+   ],
+   "luyen": [
+    ["A：我又跟我丈夫谈了这件事，___。B：你再跟他好好儿商量一下。", "wǒ yòu gēn wǒ zhàng fu tán le zhè jiàn shì _ nǐ zài gēn tā hǎo hǎor _ shāng liang yī xià", "仍然", "我又跟我丈夫谈了这件事，他仍然不同意。", "wǒ yòu gēn wǒ zhàng fu tán le zhè jiàn shì tā réng rán bù tóng yì", "Tôi lại nói chuyện này với chồng, anh ấy vẫn không đồng ý."],
+    ["尽管这只是一场误会，___。", "jǐn guǎn zhè zhǐ shì yī cháng wù huì _", "仍然", "尽管这只是一场误会，她仍然很生气。", "jǐn guǎn zhè zhǐ shì yī cháng wù huì tā réng rán hěn shēng qì", "Dù đây chỉ là một sự hiểu lầm, cô ấy vẫn rất giận."],
+    ["一个70岁还有梦的老人，___；一个20岁就放弃了理想的人，心已经老了。", "yī ge qīshí suì hái yǒu mèng de lǎo rén _ yī ge èrshí suì jiù fàng qì le lǐ xiǎng de rén xīn yǐ jīng lǎo le", "仍然", "一个70岁还有梦的老人，心仍然很年轻。", "yī ge qīshí suì hái yǒu mèng de lǎo rén xīn réng rán hěn nián qīng", "Một cụ già 70 tuổi vẫn còn ước mơ thì lòng vẫn rất trẻ."]
+   ]
+  }
+ ],
+ "soSanh": [
+  {
+   "tu": ["趟", "次"],
+   "sauNguPhap": 3,
+   "giong": "Đều chỉ số lần động tác, dùng với động tác đi lại như 来, 去, 走, 跑, 接, 送…, thường thay nhau được.",
+   "viDuGiong": [
+    ["今年寒假我去广东玩儿了一趟/次。", "jīn nián hán jià wǒ qù Guǎng dōng wánr _ le yī tàng cì", "Nghỉ đông năm nay tôi đi Quảng Đông chơi một chuyến/lần."]
+   ],
+   "khac": [
+    {"y": "Với nghĩa trên, 趟 nghĩa là \"một đi một về\", chỉ dùng cho hành động đi lại; 次 chỉ số lần lặp lại của động tác, không nhấn mạnh quá trình đi–về.", "viDu": [["回来的路上我顺便去了趟银行。", "huí lai de lù shang wǒ shùn biàn qù le tàng yín háng", "Trên đường về tôi tiện ghé ngân hàng một chuyến."], ["小时候，爷爷差不多每个月都带我去看一次京剧。", "xiǎo shí hou yé ye chà bu duō měi ge yuè dōu dài wǒ qù kàn yī cì jīng jù", "Hồi nhỏ gần như tháng nào ông cũng dẫn tôi đi xem Kinh kịch một lần."]]},
+    {"y": "次 còn chỉ số lần của các hành vi khác như 问, 说, 看, 讨论…; 趟 không dùng như vậy.", "viDu": [["你这么着急去哪儿啊？我刚才叫了你两次，你都没听到。", "nǐ zhè me zháo jí qù nǎr _ a wǒ gāng cái jiào le nǐ liǎng cì nǐ dōu méi tīng dào", "Bạn vội đi đâu thế? Tôi vừa gọi bạn hai lần mà bạn không nghe thấy."]]},
+    {"y": "趟 còn dùng cho chuyến xe buýt hay tàu chạy theo giờ, theo tuyến cố định, tương đương 辆, 列; 次 không dùng như vậy.", "viDu": [["附近有好几趟公共汽车都能到我工作的公司。", "fù jìn yǒu hǎo jǐ tàng gōng gòng qì chē dōu néng dào wǒ gōng zuò de gōng sī", "Gần đây có mấy tuyến xe buýt đều đến được công ty tôi làm."]]}
+   ],
+   "baiTap": [
+    ["去年放暑假的时候，我去了一___北京动物园。", "qù nián fàng shǔ jià de shí hou wǒ qù le yī _ Běi jīng Dòng wù yuán", [true, true]],
+    ["我们去___超市吧，明天出去玩儿得买点儿饼干和面包。", "wǒ men qù _ chāo shì ba míng tiān chū qu wánr _ děi mǎi diǎnr _ bǐng gān hé miàn bāo", [true, false]],
+    ["中午我给你打了好几___电话，你怎么都不接呢？", "zhōng wǔ wǒ gěi nǐ dǎ le hǎo jǐ _ diàn huà nǐ zěn me dōu bù jiē ne", [false, true]],
+    ["他没赶上最后一___公共汽车，只好坐出租车回家了。", "tā méi gǎn shang zuì hòu yī _ gōng gòng qì chē zhǐ hǎo zuò chū zū chē huí jiā le", [true, false]],
+    ["西红柿鸡蛋汤的做法很简单，我保证你一___就能学会。", "xī hóng shì jī dàn tāng de zuò fǎ hěn jiǎn dān wǒ bǎo zhèng nǐ yī _ jiù néng xué huì", [false, true]]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo bài khoá",
+   "cau": [
+    ["现在是什么季节？天气怎么样？", "xiàn zài shì shén me jì jié tiān qì zěn me yàng", "现在是秋天。天气越来越凉快，风一刮，草地上就有一层厚厚的黄叶。", "xiàn zài shì qiū tiān tiān qì yuè lái yuè liáng kuai fēng yī guā cǎo dì shang jiù yǒu yī céng hòu hòu de huáng yè", "Bây giờ là mùa thu. Trời ngày càng mát, gió thổi là trên bãi cỏ có lớp lá vàng dày."],
+    ["安娜打算做什么？小夏为什么不同意？小夏有什么建议？", "Ān nà dǎ suàn zuò shén me Xiǎo Xià wèi shén me bù tóng yì Xiǎo Xià yǒu shén me jiàn yì", "安娜打算去香山看红叶。小夏觉得今天会下大雨，而且香山上看红叶的人太多了。她建议改天去长城。", "Ān nà dǎ suàn qù Xiāng Shān kàn hóng yè Xiǎo Xià jué de jīn tiān huì xià dà yǔ ér qiě Xiāng Shān shang kàn hóng yè de rén tài duō le tā jiàn yì gǎi tiān qù Cháng chéng", "Anna định đi Hương Sơn ngắm lá đỏ. Tiểu Hạ thấy hôm nay sẽ mưa to, lại quá đông người ngắm lá. Cô đề nghị hôm khác đi Trường Thành."],
+    ["小林为什么喜欢小李的狗？他为什么也想养狗？", "Xiǎo Lín wèi shén me xǐ huan Xiǎo Lǐ de gǒu tā wèi shén me yě xiǎng yǎng gǒu", "因为那只狗毛很漂亮，而且很聪明。听小李说狗很聪明，稍微花点儿时间教它，它就能学会很多东西，所以他也想养。", "yīn wèi nà zhī gǒu máo hěn piào liang ér qiě hěn cōng ming tīng Xiǎo Lǐ shuō gǒu hěn cōng ming shāo wēi huā diǎnr _ shí jiān jiāo tā tā jiù néng xué huì hěn duō dōng xi suǒ yǐ tā yě xiǎng yǎng", "Vì con chó lông đẹp lại thông minh. Nghe Tiểu Lý nói chó thông minh, dạy chút là học được nhiều thứ, nên anh cũng muốn nuôi."],
+    ["教狗完成一些任务可以用什么方法？", "jiāo gǒu wán chéng yī xiē rèn wu kě yǐ yòng shén me fāng fǎ", "要耐心地一遍一遍地教它，使它熟悉。", "yào nài xīn de yī biàn yī biàn de jiāo tā shǐ tā shú xi", "Phải kiên nhẫn dạy đi dạy lại cho nó quen."],
+    ["马克什么时候去的北京动物园？他去那儿做什么了？", "Mǎ kè shén me shí hou qù de Běi jīng Dòng wù yuán tā qù nàr _ zuò shén me le", "上个月六一儿童节那天去的。他看了很多动物，还给熊猫照了不少照片。", "shàng ge yuè Liù Yī Ér tóng jié nà tiān qù de tā kàn le hěn duō dòng wù hái gěi xióng māo zhào le bù shǎo zhào piàn", "Đi vào ngày 1/6 tháng trước. Anh xem nhiều con vật, còn chụp nhiều ảnh gấu trúc."],
+    ["请介绍一下小夏最喜欢的动物。", "qǐng jiè shào yī xià Xiǎo Xià zuì xǐ huan de dòng wù", "小夏最喜欢大熊猫。大熊猫身子胖胖的，样子很可爱，数量不多，全世界只有一千多只。", "Xiǎo Xià zuì xǐ huan dà xióng māo dà xióng māo shēn zi pàng pàng de yàng zi hěn kě ài shù liàng bù duō quán shì jiè zhǐ yǒu yī qiān duō zhī", "Tiểu Hạ thích nhất gấu trúc. Gấu trúc mũm mĩm, rất đáng yêu, số lượng ít, cả thế giới chỉ hơn một nghìn con."],
+    ["植物之间会竞争吗？它们会为了什么而竞争？", "zhí wù zhī jiān huì jìng zhēng ma tā men huì wèi le shén me ér jìng zhēng", "会。它们会为了阳光、空气和水而竞争。", "huì tā men huì wèi le yáng guāng kōng qì hé shuǐ ér jìng zhēng", "Có. Chúng cạnh tranh để giành ánh nắng, không khí và nước."],
+    ["为什么世界各地植物叶子的样子会不同？有什么不同？", "wèi shén me shì jiè gè dì zhí wù yè zi de yàng zi huì bù tóng yǒu shén me bù tóng", "因为气候条件不同。在暖和、水分多的地方，叶子又大又厚；在阳光厉害、水分少的地方，叶子又细又长。", "yīn wèi qì hòu tiáo jiàn bù tóng zài nuǎn huo shuǐ fèn duō de dì fang yè zi yòu dà yòu hòu zài yáng guāng lì hai shuǐ fèn shǎo de dì fang yè zi yòu xì yòu cháng", "Vì điều kiện khí hậu khác nhau. Nơi ấm, nhiều nước thì lá to và dày; nơi nắng gắt, ít nước thì lá nhỏ và dài."],
+    ["海洋在地球上占多大比例？海底世界里有什么？", "hǎi yáng zài dì qiú shang zhàn duō dà bǐ lì hǎi dǐ shì jiè li yǒu shén me", "大约71%。海底世界里生活着各种各样的植物和动物。", "dà yuē bǎifēnzhīqīshíyī hǎi dǐ shì jiè li shēng huó zhe gè zhǒng gè yàng de zhí wù hé dòng wù", "Khoảng 71%. Đáy biển có đủ loại thực vật và động vật sinh sống."],
+    ["科学研究发现，在海洋底部能听到什么？能看到什么？", "kē xué yán jiū fā xiàn zài hǎi yáng dǐ bù néng tīng dào shén me néng kàn dào shén me", "海底的动物们一直在“说话”，只不过人的耳朵听不到。还能看到许多鱼发出各种颜色的亮光。", "hǎi dǐ de dòng wù men yī zhí zài shuō huà zhǐ bù guò rén de ěr duo tīng bu dào hái néng kàn dào xǔ duō yú fā chū gè zhǒng yán sè de liàng guāng", "Động vật đáy biển luôn \"nói chuyện\", chỉ là tai người không nghe được. Còn thấy nhiều loài cá phát ánh sáng đủ màu."]
+   ]
+  },
+  {
+   "loai": "ke-lai",
+   "tieuDe": "Kể lại bài khoá (đóng vai nhân vật)",
+   "cau": [
+    ["最近天气越来越凉快了，……", "zuì jìn tiān qì yuè lái yuè liáng kuai le _", "Bài khoá 1 · vai Anna"],
+    ["小李家的大黑狗又聪明又漂亮，……", "Xiǎo Lǐ jiā de dà hēi gǒu yòu cōng ming yòu piào liang _", "Bài khoá 2 · vai Tiểu Lâm"],
+    ["上个月我去了趟北京动物园，……", "shàng ge yuè wǒ qù le tàng Běi jīng Dòng wù yuán _", "Bài khoá 3 · vai Mark"]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": ["广播", "尊重", "剩", "照", "底"],
+     "cau": [
+      ["这本小说就___十几页了，我想看看最后到底怎么样了。", "zhè běn xiǎo shuō jiù _ shí jǐ yè le wǒ xiǎng kàn kan zuì hòu dào dǐ zěn me yàng le", "剩", "Cuốn tiểu thuyết này chỉ còn mười mấy trang, tôi muốn xem cuối cùng rốt cuộc thế nào."],
+      ["刚才听___说明天可能会下大雨，足球比赛恐怕要推迟了。", "gāng cái tīng _ shuō míng tiān kě néng huì xià dà yǔ zú qiú bǐ sài kǒng pà yào tuī chí le", "广播", "Vừa nghe đài nói mai có thể mưa to, trận bóng e phải hoãn."],
+      ["您看这个沙发怎么样？我们年___有活动，正在打折，比平时便宜了一千块。", "nín kàn zhè ge shā fā zěn me yàng wǒ men nián _ yǒu huó dòng zhèng zài dǎ zhé bǐ píng shí pián yi le yī qiān kuài", "底", "Anh xem chiếc sofa này thế nào? Cuối năm chúng tôi có chương trình, đang giảm giá, rẻ hơn ngày thường một nghìn tệ."],
+      ["不管男人还是女人，只要能在自己的工作中取得好的成绩，都应该赢得___。", "bù guǎn nán rén hái shi nǚ rén zhǐ yào néng zài zì jǐ de gōng zuò zhōng qǔ dé hǎo de chéng jì dōu yīng gāi yíng dé _", "尊重", "Dù là nam hay nữ, chỉ cần đạt thành tích tốt trong công việc đều xứng đáng được tôn trọng."],
+      ["很多自行车后面都有一个灯，虽然小，但用处却很大。每当后面汽车的灯光___到它时，它就会反光，这样就能提醒司机前方有人。", "hěn duō zì xíng chē hòu miàn dōu yǒu yī ge dēng suī rán xiǎo dàn yòng chu què hěn dà měi dāng hòu miàn qì chē de dēng guāng _ dào tā shí tā jiù huì fǎn guāng zhè yàng jiù néng tí xǐng sī jī qián fāng yǒu rén", "照", "Nhiều xe đạp có đèn sau, tuy nhỏ nhưng rất có ích. Mỗi khi đèn ô tô phía sau chiếu vào, nó phản quang, nhắc tài xế phía trước có người."]
+     ]
+    },
+    {
+     "tu": ["难受", "暖和", "活泼", "凉快", "热闹"],
+     "cau": [
+      ["A：下了雨，___多了，前几天实在是太热了。B：是啊，前两天晚上热得都睡不着，今天终于能睡个好觉了。", "xià le yǔ _ duō le qián jǐ tiān shí zài shì tài rè le shì a qián liǎng tiān wǎn shang rè de dōu shuì bu zháo jīn tiān zhōng yú néng shuì ge hǎo jiào le", "凉快", "A: Mưa xong mát hẳn, mấy hôm trước nóng quá. B: Ừ, hai tối trước nóng không ngủ được, hôm nay cuối cùng ngủ ngon rồi."],
+      ["A：你经常参加学校举办的舞会吗？B：不，我从来没参加过，我不太喜欢___。", "nǐ jīng cháng cān jiā xué xiào jǔ bàn de wǔ huì ma bù wǒ cóng lái méi cān jiā guo wǒ bù tài xǐ huan _", "热闹", "A: Bạn có hay đi dạ hội trường tổ chức không? B: Không, tôi chưa đi bao giờ, tôi không thích ồn ào lắm."],
+      ["A：工作半天了，起来活动活动。B：好，坐久了确实有些___。", "gōng zuò bàn tiān le qǐ lai huó dòng huó dòng hǎo zuò jiǔ le què shí yǒu xiē _", "难受", "A: Làm cả buổi rồi, đứng dậy vận động chút đi. B: Ừ, ngồi lâu đúng là hơi khó chịu."],
+      ["A：小李，我给你介绍个女朋友吧，说说你有什么条件。B：我，我喜欢___可爱的女孩子。", "Xiǎo Lǐ wǒ gěi nǐ jiè shào ge nǚ péng you ba shuō shuo nǐ yǒu shén me tiáo jiàn wǒ wǒ xǐ huan _ kě ài de nǚ hái zi", "活泼", "A: Tiểu Lý, tôi giới thiệu bạn gái cho cậu nhé, nói xem cậu có tiêu chuẩn gì. B: Tôi… tôi thích cô gái hoạt bát, dễ thương."],
+      ["A：今天很___，外面一点儿也不冷，你不用穿这么多衣服。B：好的，那我脱掉一件。", "jīn tiān hěn _ wài miàn yī diǎnr _ yě bù lěng nǐ bù yòng chuān zhè me duō yī fu hǎo de nà wǒ tuō diào yī jiàn", "暖和", "A: Hôm nay ấm lắm, ngoài trời chẳng lạnh chút nào, bạn không cần mặc nhiều thế. B: Được, vậy tôi cởi bớt một cái."]
+     ]
+    }
+   ]
+  }
+ ],
+ "moRong": {
+  "chu": "然",
+  "tu": [["既然", "jì rán"], ["竟然", "jìng rán"], ["仍然", "réng rán"], ["突然", "tū rán"]],
+  "viDu": [
+   ["既然知道是你错了，那你就该主动向他道歉。", "jì rán zhī dào shì nǐ cuò le nà nǐ jiù gāi zhǔ dòng xiàng tā dào qiàn", "Đã biết là bạn sai thì nên chủ động xin lỗi anh ấy."],
+   ["让人吃惊的是，这本小说的作者竟然是个十几岁的中学生，他写这本书时才上高中二年级。", "ràng rén chī jīng de shì zhè běn xiǎo shuō de zuò zhě jìng rán shì ge shí jǐ suì de zhōng xué shēng tā xiě zhè běn shū shí cái shàng gāo zhōng èr nián jí", "Đáng ngạc nhiên là tác giả cuốn tiểu thuyết này lại là một học sinh mười mấy tuổi, khi viết mới học lớp 11."],
+   ["去年放暑假的时候我去了一趟云南。现在回忆起来，我仍然觉得那是一次愉快的旅行，非常难忘。", "qù nián fàng shǔ jià de shí hou wǒ qù le yī tàng Yún nán xiàn zài huí yì qi lai wǒ réng rán jué de nà shì yī cì yú kuài de lǚ xíng fēi cháng nán wàng", "Nghỉ hè năm ngoái tôi đi Vân Nam một chuyến. Giờ nhớ lại vẫn thấy đó là chuyến đi vui, rất khó quên."],
+   ["那天的事情太突然了，李先生也没想到会弄成这个样子，他当时并不是故意的。", "nà tiān de shì qing tài tū rán le Lǐ xiān sheng yě méi xiǎng dào huì nòng chéng zhè ge yàng zi tā dāng shí bìng bù shì gù yì de", "Chuyện hôm đó đột ngột quá, ông Lý cũng không ngờ thành ra thế này, lúc đó ông không cố ý."]
+  ],
+  "baiTap": {
+   "tu": ["既然", "竟然", "仍然", "突然"],
+   "cau": [
+    ["真是没想到，四年的大学生活___这么快就结束了！", "zhēn shì méi xiǎng dào sì nián de dà xué shēng huó _ zhè me kuài jiù jié shù le", "竟然", "Thật không ngờ bốn năm đại học lại kết thúc nhanh thế!"],
+    ["A：刚才太危险了，那辆车怎么回事？B：不知道，___加速，估计是新手，刚学会开车。", "gāng cái tài wēi xiǎn le nà liàng chē zěn me huí shì bù zhī dào _ jiā sù gū jì shì xīn shǒu gāng xué huì kāi chē", "突然", "A: Vừa rồi nguy hiểm quá, chiếc xe đó bị sao vậy? B: Không biết, đột nhiên tăng tốc, chắc là người mới học lái."],
+    ["只要你不放弃努力，就___有希望。你总会找到一条合适的路，通往成功的目的地。", "zhǐ yào nǐ bù fàng qì nǔ lì jiù _ yǒu xī wàng nǐ zǒng huì zhǎo dào yī tiáo hé shì de lù tōng wǎng chéng gōng de mù dì dì", "仍然", "Chỉ cần bạn không bỏ cố gắng thì vẫn còn hy vọng. Bạn sẽ tìm được con đường phù hợp dẫn tới thành công."],
+    ["世界上有一种药是肯定买不到的，那就是“后悔药”。有些事情过去了就是过去了，再也不能回头。___不能重新来过，那么就把那些过去的事情放在心里，当成一种回忆，然后勇敢地抬起头向前看，走好以后的路。", "shì jiè shang yǒu yī zhǒng yào shì kěn dìng mǎi bu dào de nà jiù shì hòu huǐ yào yǒu xiē shì qing guò qù le jiù shì guò qù le zài yě bù néng huí tóu _ bù néng chóng xīn lái guò nà me jiù bǎ nà xiē guò qù de shì qing fàng zài xīn li dàng chéng yī zhǒng huí yì rán hòu yǒng gǎn de tái qǐ tóu xiàng qián kàn zǒu hǎo yǐ hòu de lù", "既然", "Trên đời có một loại thuốc chắc chắn không mua được, đó là \"thuốc hối hận\". Có những chuyện qua là qua, không thể quay lại. Đã không thể làm lại thì hãy cất chuyện cũ trong lòng như một kỷ niệm, rồi dũng cảm ngẩng đầu nhìn về phía trước, bước tốt con đường sau này."]
+   ]
+  }
+ },
+ "vanDung": {
+  "tieuDe": "Hỏi nhau về bảo vệ thiên nhiên; giới thiệu động vật, thực vật, biển",
+  "viDu": [
+   ["", "哪些动物应该得到保护？为什么？", "nǎ xiē dòng wù yīng gāi dé dào bǎo hù wèi shén me", "Những loài nào cần được bảo vệ? Vì sao?"],
+   ["", "你同意用动物做实验吗？为什么？", "nǐ tóng yì yòng dòng wù zuò shí yàn ma wèi shén me", "Bạn có đồng ý dùng động vật làm thí nghiệm không? Vì sao?"],
+   ["", "植物对你的生活有哪些影响？", "zhí wù duì nǐ de shēng huó yǒu nǎ xiē yǐng xiǎng", "Thực vật ảnh hưởng gì đến cuộc sống của bạn?"],
+   ["", "如果没有森林，世界会变成什么样子？", "rú guǒ méi yǒu sēn lín shì jiè huì biàn chéng shén me yàng zi", "Nếu không có rừng, thế giới sẽ ra sao?"],
+   ["", "海洋跟我们的生活有什么关系？", "hǎi yáng gēn wǒ men de shēng huó yǒu shén me guān xi", "Biển có liên quan gì đến cuộc sống chúng ta?"]
+  ],
+  "cauTruc": [
+   ["随着气温的降低", "suí zhe qì wēn de jiàng dī", "cùng với nhiệt độ giảm"],
+   ["只要稍微花点儿时间", "zhǐ yào shāo wēi huā diǎnr _ shí jiān", "chỉ cần bỏ ra chút thời gian"],
+   ["一直陪着你", "yī zhí péi zhe nǐ", "luôn ở bên bạn"],
+   ["数量不多", "shù liàng bù duō", "số lượng không nhiều"],
+   ["这一点儿也不奇怪", "zhè yī diǎnr _ yě bù qí guài", "điều này chẳng có gì lạ"],
+   ["科学研究发现", "kē xué yán jiū fā xiàn", "nghiên cứu khoa học phát hiện"],
+   ["看来没有想的那么容易", "kàn lái méi yǒu xiǎng de nà me róng yì", "xem ra không dễ như nghĩ"],
+   ["为了表示友好", "wèi le biǎo shì yǒu hǎo", "để thể hiện thiện chí"]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": ["中国国宝大熊猫", "Gấu trúc lớn, quốc bảo của Trung Quốc"],
+  "noiDung": "Gấu trúc lớn là động vật được bảo vệ cấp một của Trung Quốc. Thân nó chỉ có hai màu đen trắng, mặt tròn, quầng mắt đen to, thân hình mũm mĩm, rất đáng yêu. Gấu trúc đã sống trên Trái Đất ít nhất 8 triệu năm, được gọi là \"hoá thạch sống\" và \"quốc bảo Trung Quốc\". Ban đầu gấu trúc ăn thịt, qua tiến hoá, nay 99% thức ăn của chúng là tre trúc. Gấu trúc hoang dã hiện chủ yếu sống ở vùng núi các tỉnh Tứ Xuyên, Thiểm Tây và Cam Túc, thường sống đến 18–20 tuổi; gấu trúc nuôi nhốt có thể sống hơn 30 năm. Mỗi ngày gấu trúc dành một nửa thời gian để ăn, nửa còn lại phần lớn để ngủ. Ngoài tự nhiên, giữa hai bữa ăn gấu trúc ngủ 2–4 tiếng; ngay cả khi ngủ trông chúng cũng rất đáng yêu.",
+  "cau": [["大熊猫", "dà xióng māo"], ["国宝", "guó bǎo"]]
+ }
+}

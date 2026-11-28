@@ -1,0 +1,305 @@
+{
+ "_ghiChu": "Sách bài tập 《新HSK教程2》学练手册 (外研社 2026), chủ dự án cung cấp; quyết định 18.87. Mỗi bài lấy: 字词拓展 (câu hoàn thành), 阅读 Part I–IV, 书写 Part I–II. KHÔNG lấy 听力 (không có file nghe của sách bài tập, sách không in lời nghe) và phần tập viết chữ (app đã có Tab chữ Hán). Sách không có đáp án: Claude tự giải. Dịch Việt do Claude làm. Pinyin sinh bằng cong-cu/sinh-pinyin-luyen-them.py. anhCat: [trang PDF sách bài tập (từ 1), x0, y0, x1, y1] theo tỉ lệ trang.",
+ "bai": 15,
+ "trang": [
+  143,
+  152
+ ],
+ "anhCat": {
+  "bt-15-d1-A": [
+   148,
+   0.217,
+   0.255,
+   0.433,
+   0.343
+  ],
+  "bt-15-d1-B": [
+   148,
+   0.627,
+   0.254,
+   0.842,
+   0.343
+  ],
+  "bt-15-d1-C": [
+   148,
+   0.217,
+   0.376,
+   0.433,
+   0.464
+  ],
+  "bt-15-d1-D": [
+   148,
+   0.706,
+   0.372,
+   0.786,
+   0.467
+  ]
+ },
+ "nhom": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Mở rộng từ: 车 + 机票 → 车票, 书 + 姓名 → 书名, 高中 + 学生 → 高中生. Điền từ mới vào câu",
+   "tu": [
+    "车票",
+    "书名",
+    "高中生"
+   ],
+   "cau": [
+    [
+     "你记得那本书的___吗？",
+     "书名",
+     "Bạn có nhớ tên cuốn sách đó không?"
+    ],
+    [
+     "我哥比我大两岁，是一个___。",
+     "高中生",
+     "Anh tôi lớn hơn tôi hai tuổi, là học sinh cấp ba."
+    ],
+    [
+     "我买好___了，我们坐车去吧。",
+     "车票",
+     "Tôi mua vé xe rồi, chúng ta đi xe nhé."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+   "hinh": [
+    "bt-15-d1-A",
+    "bt-15-d1-B",
+    "bt-15-d1-C",
+    "bt-15-d1-D"
+   ],
+   "cau": [
+    [
+     "我这个月已经出国两次了。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "B",
+     "Tháng này tôi đã ra nước ngoài hai lần rồi. (tranh máy bay đồ chơi, hộ chiếu và vé máy bay)"
+    ],
+    [
+     "不到七点，他就出门上班了。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "A",
+     "Chưa đến bảy giờ anh ấy đã ra khỏi nhà đi làm. (tranh người đàn ông đeo ba lô đi qua đường)"
+    ],
+    [
+     "这些鸟每天都来，因为奶奶会给它们准备吃的。",
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "C",
+     "Mấy con chim này ngày nào cũng đến, vì bà chuẩn bị đồ ăn cho chúng. (tranh đàn chim sẻ)"
+    ]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+   "tu": [
+    "路",
+    "出国",
+    "机票",
+    "高中",
+    "完"
+   ],
+   "cau": [
+    [
+     "这条___很长，我每天都来这里跑步。",
+     "路",
+     "Con đường này rất dài, ngày nào tôi cũng đến đây chạy bộ."
+    ],
+    [
+     "姐姐比我大三岁，我上___时，她都上大学了。",
+     "高中",
+     "Chị hơn tôi ba tuổi, lúc tôi học cấp ba thì chị đã học đại học rồi."
+    ],
+    [
+     "女：请问，有没有明天到上海的___？男：我看一下。",
+     "机票",
+     "Nữ: Xin hỏi, có vé máy bay đi Thượng Hải ngày mai không? Nam: Để tôi xem một chút."
+    ],
+    [
+     "男：你是第一次___吗？女：不是，出过一次了。",
+     "出国",
+     "Nam: Bạn ra nước ngoài lần đầu à? Nữ: Không, mình đi một lần rồi."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+   "chung": [
+    "没有，她就比我大四岁。",
+    "是的，她说要去中国上大学。",
+    "这条路我开过很多次，没事。",
+    "我们一起去买吧。",
+    "他出去了，一会儿就回来。"
+   ],
+   "cau": [
+    [
+     "你在这儿等着，我去买门票。",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "D",
+     "Bạn đợi ở đây, tôi đi mua vé vào cửa. — Chúng ta cùng đi mua đi."
+    ],
+    [
+     "你们的中文老师有30岁吗？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "A",
+     "Cô giáo tiếng Trung của các bạn có 30 tuổi không? — Không, cô ấy chỉ hơn tôi bốn tuổi."
+    ],
+    [
+     "安妮就要出国了，她告诉你了吗？",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "B",
+     "Annie sắp ra nước ngoài rồi, cô ấy đã nói với bạn chưa? — Rồi, cô ấy nói sẽ sang Trung Quốc học đại học."
+    ],
+    [
+     "可能要下雨了，你别开车了。",
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "C",
+     "Có lẽ sắp mưa, bạn đừng lái xe nữa. — Con đường này tôi lái nhiều lần rồi, không sao đâu."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+   "cau": [
+    [
+     "大家都说坐飞机比坐火车贵，但是有时候机票比火车票还便宜。你早一点儿买，就可能买到便宜的机票。机票：",
+     [
+      "都很贵",
+      "都很便宜",
+      "有时很便宜"
+     ],
+     "C",
+     "Ai cũng nói đi máy bay đắt hơn đi tàu, nhưng có khi vé máy bay còn rẻ hơn vé tàu; mua sớm thì có thể mua được vé rẻ. — Vé máy bay có lúc rất rẻ."
+    ],
+    [
+     "我去过一次北京的新机场。新机场很大，也很漂亮。网上说每天有十多万人在那里坐飞机。北京的新机场怎么样？",
+     [
+      "人不多",
+      "很漂亮",
+      "不太大"
+     ],
+     "B",
+     "Tôi đã đến sân bay mới của Bắc Kinh một lần; sân bay mới rất lớn, cũng rất đẹp, trên mạng nói mỗi ngày có hơn một trăm nghìn người đi máy bay ở đó. Sân bay mới thế nào? — Rất đẹp."
+    ],
+    [
+     "我每个星期上七次中文课，每天上午都有课，有时候下午也上课。我们的老师是从中国来的。她教得很好，所以我很喜欢上她的中文课。他为什么喜欢那位中文老师的课？",
+     [
+      "她的课多",
+      "她是中国人",
+      "她教得很好"
+     ],
+     "C",
+     "Mỗi tuần tôi học bảy buổi tiếng Trung, sáng nào cũng có tiết, có khi chiều cũng học; cô giáo đến từ Trung Quốc, dạy rất hay nên tôi rất thích học tiết của cô. Vì sao thích? — Vì cô dạy rất hay."
+    ]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+   "luaChonThuong": true,
+   "cau": [
+    [
+     "门票：票 = ？ + 示",
+     [
+      "A 木",
+      "B 夕",
+      "C 覀",
+      "D 十"
+     ],
+     "C",
+     "票 = 覀 + 示"
+    ],
+    [
+     "机场：机 = ？ + 几",
+     [
+      "A 木",
+      "B 夕",
+      "C 覀",
+      "D 十"
+     ],
+     "A",
+     "机 = 木 + 几"
+    ],
+    [
+     "姓名：名 = ？ + 口",
+     [
+      "A 木",
+      "B 夕",
+      "C 覀",
+      "D 十"
+     ],
+     "B",
+     "名 = 夕 + 口"
+    ]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+   "cau": [
+    [
+     "小月是我的高（___）同学。",
+     "小月是我的高中同学。",
+     "Tiểu Nguyệt là bạn học cấp ba của tôi.",
+     "Chữ cần viết đọc là zhōng"
+    ],
+    [
+     "这条到学校的（___），我每天都要走。",
+     "这条到学校的路，我每天都要走。",
+     "Con đường đến trường này ngày nào tôi cũng phải đi.",
+     "Chữ cần viết đọc là lù"
+    ],
+    [
+     "还有半个月，我就要出（___）上学了。",
+     "还有半个月，我就要出国上学了。",
+     "Còn nửa tháng nữa là tôi ra nước ngoài đi học rồi.",
+     "Chữ cần viết đọc là guó"
+    ]
+   ]
+  }
+ ]
+}

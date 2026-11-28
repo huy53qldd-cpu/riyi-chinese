@@ -1,0 +1,306 @@
+{
+ "_ghiChu": "Khung theo 新HSK教程3 bài 2 (trang sách 10–18): tên bài, từ mới, tên riêng, điểm ngữ pháp; chữ dễ nhầm, chữ đa âm, cụm từ theo sách bài tập. Bài khoá, ví dụ, bài tập, giải thích do Claude soạn.",
+ "bai": 2,
+ "ten": ["你们想吃什么就点什么", "nǐ men xiǎng chī shén me jiù diǎn shén me", "Các bạn muốn ăn gì thì cứ gọi món đó"],
+ "hoiThoai": [
+  {
+   "boiCanh": ["在饭馆，王一雪和刘明请白家月、李文吃饭，大家在看菜单。", "zài fàn guǎn Wáng Yī xuě hé Liú Míng qǐng Bái Jiā yuè Lǐ Wén chī fàn dà jiā zài kàn cài dān", "Ở nhà hàng, Vương Nhất Tuyết và Lưu Minh mời Bạch Gia Nguyệt và Lý Văn ăn cơm, mọi người đang xem thực đơn."],
+   "cauHoi": [
+    ["白家月现在怎么样？", "Bái Jiā yuè xiàn zài zěn me yàng", [["很累", "hěn lèi"], ["又饿又渴", "yòu è yòu kě"], ["不想吃饭", "bù xiǎng chī fàn"]], "B"],
+    ["李文想喝什么？", "Lǐ Wén xiǎng hē shén me", [["绿茶", "lǜ chá"], ["咖啡", "kā fēi"], ["奶茶", "nǎi chá"]], "A"]
+   ],
+   "cau": [
+    ["王一雪", "家月、李文，菜单在这儿，你们先看看。", "Jiā yuè Lǐ Wén cài dān zài zhèr _ nǐ men xiān kàn kan", "Gia Nguyệt, Lý Văn, thực đơn đây, các em xem trước đi."],
+    ["白家月", "谢谢一雪姐。今天走了一天，我现在又饿又渴。", "xiè xie Yī xuě jiě jīn tiān zǒu le yī tiān wǒ xiàn zài yòu è yòu kě", "Cảm ơn chị Nhất Tuyết. Hôm nay đi bộ cả ngày, giờ em vừa đói vừa khát."],
+    ["刘明", "那先点饮料吧。你们想喝点儿什么？", "nà xiān diǎn yǐn liào ba nǐ men xiǎng hē diǎnr _ shén me", "Vậy gọi đồ uống trước đi. Các em muốn uống gì?"],
+    ["李文", "我好久没喝绿茶了，就要一杯绿茶吧。", "wǒ hǎo jiǔ méi hē lǜ chá le jiù yào yī bēi lǜ chá ba", "Lâu lắm rồi em chưa uống trà xanh, cho em một cốc trà xanh."],
+    ["白家月", "我也要绿茶。一雪姐，这儿什么菜好吃？", "wǒ yě yào lǜ chá Yī xuě jiě zhèr _ shén me cài hǎo chī", "Em cũng uống trà xanh. Chị Nhất Tuyết, ở đây món gì ngon ạ?"],
+    ["王一雪", "这家的菜哪个都好吃。你们想吃什么就点什么，别客气。", "zhè jiā de cài nǎ ge dōu hǎo chī nǐ men xiǎng chī shén me jiù diǎn shén me bié kè qi", "Món nào của quán này cũng ngon. Các em muốn ăn gì thì cứ gọi món đó, đừng khách sáo."],
+    ["白家月", "那我想吃面条儿。", "nà wǒ xiǎng chī miàn tiáor _", "Vậy em muốn ăn mì."],
+    ["李文", "我吃什么都行。刘哥，您来点吧。", "wǒ chī shén me dōu xíng Liú gē nín lái diǎn ba", "Em ăn gì cũng được. Anh Lưu, anh gọi đi ạ."],
+    ["刘明", "好，那我再点几个大家都爱吃的菜。", "hǎo nà wǒ zài diǎn jǐ ge dà jiā dōu ài chī de cài", "Được, vậy anh gọi thêm mấy món mọi người đều thích."],
+    ["王一雪", "饿了就多吃点儿，不够再点。", "è le jiù duō chī diǎnr _ bù gòu zài diǎn", "Đói thì ăn nhiều vào, không đủ thì gọi thêm."]
+   ],
+   "tuMoi": [
+    ["菜单", "cài dān", "danh từ", "thực đơn"],
+    ["又", "yòu", "phó từ", "vừa … (vừa …); lại"],
+    ["饿", "è", "tính từ", "đói"],
+    ["渴", "kě", "tính từ", "khát"],
+    ["客气", "kè qi", "động từ / tính từ", "khách sáo; lịch sự"],
+    ["饮料", "yǐn liào", "danh từ", "đồ uống"],
+    ["好久", "hǎo jiǔ", "tính từ", "lâu lắm, đã lâu"]
+   ],
+   "tenRieng": [
+    ["王一雪", "Wáng Yī xuě", "Vương Nhất Tuyết (chị họ của cô Vương Nhất Phi)"],
+    ["刘明", "Liú Míng", "Lưu Minh (chồng của Vương Nhất Tuyết)"],
+    ["白家月", "Bái Jiā yuè", "Bạch Gia Nguyệt"],
+    ["李文", "Lǐ Wén", "Lý Văn"]
+   ]
+  },
+  {
+   "boiCanh": ["在饭馆，菜上来了，大家一起吃饭。", "zài fàn guǎn cài shàng lái le dà jiā yī qǐ chī fàn", "Ở nhà hàng, món ăn đã được mang lên, mọi người cùng ăn."],
+   "cauHoi": [
+    ["王一雪让服务员拿什么？", "Wáng Yī xuě ràng fú wù yuán ná shén me", [["一双筷子和两个勺子", "yī shuāng kuài zi hé liǎng ge sháo zi"], ["两双筷子", "liǎng shuāng kuài zi"], ["几个小碗", "jǐ ge xiǎo wǎn"]], "A"],
+    ["白家月觉得这家饭馆怎么样？", "Bái Jiā yuè jué de zhè jiā fàn guǎn zěn me yàng", [["服务很好", "fú wù hěn hǎo"], ["菜不太好吃", "cài bù tài hǎo chī"], ["服务员很慢", "fú wù yuán hěn màn"]], "A"]
+   ],
+   "cau": [
+    ["王一雪", "服务员，你好！我们这儿少一双筷子，再拿两个勺子吧。", "fú wù yuán nǐ hǎo wǒ men zhèr _ shǎo yī shuāng kuài zi zài ná liǎng ge sháo zi ba", "Em phục vụ ơi! Bàn chị thiếu một đôi đũa, lấy thêm cho chị hai cái thìa nhé."],
+    ["服务员", "好的，我马上去拿。", "hǎo de wǒ mǎ shàng qù ná", "Vâng, em đi lấy ngay ạ."],
+    ["服务员", "筷子和勺子来了。菜有点儿多，我再给你们拿几个小碗吧。", "kuài zi hé sháo zi lái le cài yǒu diǎnr _ duō wǒ zài gěi nǐ men ná jǐ ge xiǎo wǎn ba", "Đũa và thìa đây ạ. Món hơi nhiều, để em lấy thêm cho mọi người mấy cái bát nhỏ."],
+    ["白家月", "谢谢您！这里的服务真好。", "xiè xie nín zhè lǐ de fú wù zhēn hǎo", "Cảm ơn anh! Phục vụ ở đây tốt thật."],
+    ["刘明", "是啊，这儿的服务员都很热情。家月，你尝尝这个鱼。", "shì a zhèr _ de fú wù yuán dōu hěn rè qíng Jiā yuè nǐ cháng chang zhè ge yú", "Đúng vậy, nhân viên ở đây ai cũng nhiệt tình. Gia Nguyệt, em nếm thử món cá này đi."],
+    ["白家月", "真不错，这个鱼又好看又好吃！", "zhēn bù cuò zhè ge yú yòu hǎo kàn yòu hǎo chī", "Ngon thật, món cá này vừa đẹp mắt vừa ngon!"],
+    ["王一雪", "我们常来这儿，服务员都能记住我们点的菜。", "wǒ men cháng lái zhèr _ fú wù yuán dōu néng jì zhù wǒ men diǎn de cài", "Bọn chị hay đến đây, nhân viên nhớ được cả những món bọn chị hay gọi."],
+    ["服务员", "王姐，这是我们送的水果，请大家慢用。", "Wáng jiě zhè shì wǒ men sòng de shuǐ guǒ qǐng dà jiā màn yòng", "Chị Vương, đây là hoa quả quán tặng, mời mọi người dùng ạ."],
+    ["李文", "谢谢！下次我也带朋友来这儿吃饭。", "xiè xie xià cì wǒ yě dài péng you lái zhèr _ chī fàn", "Cảm ơn! Lần sau em cũng dẫn bạn đến đây ăn."]
+   ],
+   "tuMoi": [
+    ["服务", "fú wù", "động từ / danh từ", "phục vụ; sự phục vụ"],
+    ["员", "yuán", "hậu tố", "người (làm việc gì), như 服务员 nhân viên phục vụ"],
+    ["双", "shuāng", "lượng từ", "đôi"],
+    ["筷子", "kuài zi", "danh từ", "đũa"],
+    ["勺子", "sháo zi", "danh từ", "thìa"],
+    ["碗", "wǎn", "danh từ", "bát"],
+    ["马上", "mǎ shàng", "phó từ", "ngay, lập tức"],
+    ["热情", "rè qíng", "tính từ", "nhiệt tình"],
+    ["尝", "cháng", "động từ", "nếm, ăn thử"],
+    ["记", "jì", "động từ", "nhớ, ghi nhớ"],
+    ["用", "yòng", "động từ", "dùng (lời mời lịch sự: ăn, uống)"]
+   ]
+  },
+  {
+   "boiCanh": ["吃完饭，大家还在饭馆里聊天儿。", "chī wán fàn dà jiā hái zài fàn guǎn li liáo tiānr _", "Ăn xong, mọi người vẫn ngồi trò chuyện trong nhà hàng."],
+   "cauHoi": [
+    ["白家月想给谁点外卖？", "Bái Jiā yuè xiǎng gěi shéi diǎn wài mài", [["安妮", "Ān nī"], ["李文", "Lǐ Wén"], ["王一雪", "Wáng Yī xuě"]], "A"],
+    ["在这家饭馆怎么点外卖？", "zài zhè jiā fàn guǎn zěn me diǎn wài mài", [["打电话", "dǎ diàn huà"], ["在手机上选", "zài shǒu jī shang xuǎn"], ["去饭馆拿", "qù fàn guǎn ná"]], "B"]
+   ],
+   "cau": [
+    ["白家月", "这个鸡肉饭太好吃了，我想给安妮带一个回去。", "zhè ge jī ròu fàn tài hǎo chī le wǒ xiǎng gěi Ān nī dài yī ge huí qù", "Cơm gà này ngon quá, em muốn mang một phần về cho Annie."],
+    ["王一雪", "不用带，这家饭馆能送外卖。", "bù yòng dài zhè jiā fàn guǎn néng sòng wài mài", "Không cần mang đâu, quán này có giao đồ ăn tận nơi."],
+    ["白家月", "真的吗？那怎么点呢？", "zhēn de ma nà zěn me diǎn ne", "Thật ạ? Vậy gọi thế nào ạ?"],
+    ["刘明", "在手机上就能看菜单，你想吃哪个就选哪个。", "zài shǒu jī shang jiù néng kàn cài dān nǐ xiǎng chī nǎ ge jiù xuǎn nǎ ge", "Xem thực đơn ngay trên điện thoại, em muốn ăn món nào thì chọn món đó."],
+    ["白家月", "送到学校也可以吗？", "sòng dào xué xiào yě kě yǐ ma", "Giao đến trường cũng được ạ?"],
+    ["王一雪", "可以，你在哪儿，他们就送到哪儿。", "kě yǐ nǐ zài nǎr _ tā men jiù sòng dào nǎr _", "Được, em ở đâu thì họ giao đến đó."],
+    ["李文", "我在学校也常点外卖，又快又方便。", "wǒ zài xué xiào yě cháng diǎn wài mài yòu kuài yòu fāng biàn", "Ở trường em cũng hay gọi đồ ăn, vừa nhanh vừa tiện."],
+    ["白家月", "太好了！那明天我就给安妮点一个鸡肉饭。", "tài hǎo le nà míng tiān wǒ jiù gěi Ān nī diǎn yī ge jī ròu fàn", "Tốt quá! Vậy mai em gọi cho Annie một phần cơm gà."],
+    ["刘明", "这张纸上有饭馆的名字，你拿着吧。", "zhè zhāng zhǐ shang yǒu fàn guǎn de míng zi nǐ ná zhe ba", "Tờ giấy này có tên quán, em cầm lấy đi."]
+   ],
+   "tuMoi": [
+    ["鸡", "jī", "danh từ", "gà (鸡肉: thịt gà)"],
+    ["张", "zhāng", "lượng từ", "tờ, tấm (giấy, ảnh, bàn…)"],
+    ["不用", "bù yòng", "phó từ", "không cần"],
+    ["选", "xuǎn", "động từ", "chọn"],
+    ["外卖", "wài mài", "danh từ / động từ", "đồ ăn giao tận nơi; bán mang đi"],
+    ["方便", "fāng biàn", "tính từ", "tiện, thuận tiện"]
+   ],
+   "tenRieng": [
+    ["安妮", "Ān nī", "Annie"]
+   ]
+  },
+  {
+   "doanVan": true,
+   "dauDoan": [0],
+   "boiCanh": ["晚上回到家，李文在写日记。", "wǎn shang huí dào jiā Lǐ Wén zài xiě rì jì", "Tối về đến nhà, Lý Văn viết nhật ký."],
+   "cauHoi": [
+    ["李文在国外的时候，饭吃得很简单。", "Lǐ Wén zài guó wài de shí hou fàn chī de hěn jiǎn dān", [["对", "duì"], ["错", "cuò"]], "A"],
+    ["李文在国外的时候，每天都吃方便面。", "Lǐ Wén zài guó wài de shí hou měi tiān dōu chī fāng biàn miàn", [["对", "duì"], ["错", "cuò"]], "B"],
+    ["在国外的时候，李文早上常常吃什么？", "zài guó wài de shí hou Lǐ Wén zǎo shang cháng cháng chī shén me", [["一块蛋糕", "yī kuài dàn gāo"], ["一碗方便面", "yī wǎn fāng biàn miàn"], ["鸡肉饭", "jī ròu fàn"]], "A"],
+    ["李文以后想做什么？", "Lǐ Wén yǐ hòu xiǎng zuò shén me", [["常点外卖", "cháng diǎn wài mài"], ["自己做简单的菜", "zì jǐ zuò jiǎn dān de cài"], ["每天去饭馆吃饭", "měi tiān qù fàn guǎn chī fàn"]], "B"]
+   ],
+   "cau": [
+    ["", "今天一雪姐和刘哥请我和家月吃饭，菜又多又好吃。", "jīn tiān Yī xuě jiě hé Liú gē qǐng wǒ hé Jiā yuè chī fàn cài yòu duō yòu hǎo chī", "Hôm nay chị Nhất Tuyết và anh Lưu mời tôi và Gia Nguyệt ăn cơm, món ăn vừa nhiều vừa ngon."],
+    ["", "在国外读书的时候，我吃得很简单。", "zài guó wài dú shū de shí hou wǒ chī de hěn jiǎn dān", "Hồi đi học ở nước ngoài, tôi ăn uống rất đơn giản."],
+    ["", "早上我常常只喝一杯咖啡，吃一块蛋糕。", "zǎo shang wǒ cháng cháng zhǐ hē yī bēi kā fēi chī yī kuài dàn gāo", "Buổi sáng tôi thường chỉ uống một cốc cà phê, ăn một miếng bánh ngọt."],
+    ["", "学习忙的时候，晚饭也只吃一碗方便面。", "xué xí máng de shí hou wǎn fàn yě zhǐ chī yī wǎn fāng biàn miàn", "Lúc học bận, bữa tối cũng chỉ ăn một bát mì ăn liền."],
+    ["", "那时候我觉得，吃什么都可以，不饿就行。", "nà shí hou wǒ jué de chī shén me dōu kě yǐ bù è jiù xíng", "Hồi đó tôi nghĩ ăn gì cũng được, không đói là được."],
+    ["", "今天和大家一起吃饭，我才知道好好吃饭也是一件快乐的事。", "jīn tiān hé dà jiā yī qǐ chī fàn wǒ cái zhī dào hǎo hǎo chī fàn yě shì yī jiàn kuài lè de shì", "Hôm nay ăn cùng mọi người, tôi mới biết ăn uống đàng hoàng cũng là một niềm vui."],
+    ["", "以后我想自己学做几个简单的菜，想吃什么就做什么。", "yǐ hòu wǒ xiǎng zì jǐ xué zuò jǐ ge jiǎn dān de cài xiǎng chī shén me jiù zuò shén me", "Sau này tôi muốn tự học nấu vài món đơn giản, muốn ăn gì thì nấu món đó."]
+   ],
+   "tuMoi": [
+    ["蛋糕", "dàn gāo", "danh từ", "bánh ngọt, bánh kem"],
+    ["只", "zhǐ", "phó từ", "chỉ"],
+    ["方便面", "fāng biàn miàn", "danh từ", "mì ăn liền"],
+    ["简单", "jiǎn dān", "tính từ", "đơn giản"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["并列复句“又……又……”", "Câu ghép song song 又……又……: vừa … vừa …"],
+   "mau": "又 + tính từ 1 + 又 + tính từ 2",
+   "giaiThich": "Đặt 又 trước hai tính từ để nói một người hay một vật cùng lúc có hai đặc điểm, giống \"vừa … vừa …\" trong tiếng Việt. Hai đặc điểm thường cùng là điều tốt hoặc cùng là điều không tốt (又便宜又好吃, 又饿又渴).",
+   "viDu": [
+    ["我现在又饿又渴。", "wǒ xiàn zài yòu è yòu kě", "Bây giờ tôi vừa đói vừa khát."],
+    ["她的房间又大又干净。", "tā de fáng jiān yòu dà yòu gān jìng", "Phòng của cô ấy vừa rộng vừa sạch."],
+    ["点外卖又快又方便。", "diǎn wài mài yòu kuài yòu fāng biàn", "Gọi đồ ăn giao tận nơi vừa nhanh vừa tiện."]
+   ],
+   "luyen": [
+    ["A：今天你走了多少路？B：走了一天，现在___。", "jīn tiān nǐ zǒu le duō shao lù zǒu le yī tiān xiàn zài _", "Vừa mệt vừa đói", "A：今天你走了多少路？B：走了一天，现在又累又饿。", "jīn tiān nǐ zǒu le duō shao lù zǒu le yī tiān xiàn zài yòu lèi yòu è", "A: Hôm nay bạn đi bộ bao nhiêu? B: Đi cả ngày, giờ vừa mệt vừa đói."],
+    ["A：你的新手机怎么样？B：___，我很喜欢。", "nǐ de xīn shǒu jī zěn me yàng _ wǒ hěn xǐ huan", "Vừa đẹp vừa rẻ", "A：你的新手机怎么样？B：又好看又便宜，我很喜欢。", "nǐ de xīn shǒu jī zěn me yàng yòu hǎo kàn yòu pián yi wǒ hěn xǐ huan", "A: Điện thoại mới của bạn thế nào? B: Vừa đẹp vừa rẻ, mình rất thích."],
+    ["A：学校旁边那家饭馆怎么样？B：那里的菜___。", "xué xiào páng biān nà jiā fàn guǎn zěn me yàng nà lǐ de cài _", "Vừa rẻ vừa ngon", "A：学校旁边那家饭馆怎么样？B：那里的菜又便宜又好吃。", "xué xiào páng biān nà jiā fàn guǎn zěn me yàng nà lǐ de cài yòu pián yi yòu hǎo chī", "A: Quán ăn cạnh trường thế nào? B: Món ở đó vừa rẻ vừa ngon."]
+   ]
+  },
+  {
+   "ten": ["疑问代词的非疑问用法（2）", "Đại từ nghi vấn không dùng để hỏi (2): chỉ \"bất kỳ\" + 都"],
+   "mau": "谁 / 什么 / 哪 / 哪儿 / 什么时候 / 怎么 + 都 + động từ / tính từ",
+   "giaiThich": "Đại từ nghi vấn không dùng để hỏi mà chỉ \"bất kỳ\": 谁 là bất kỳ ai, 什么 là bất cứ cái gì, 哪儿 là bất cứ đâu… Phía sau thường có 都. Giống tiếng Việt \"ai cũng…\", \"gì cũng…\", \"đâu cũng…\". Câu phủ định: 什么都不…, 谁都没….",
+   "viDu": [
+    ["这家的菜哪个都好吃。", "zhè jiā de cài nǎ ge dōu hǎo chī", "Món nào của quán này cũng ngon."],
+    ["我周末有时间，你什么时候来都可以。", "wǒ zhōu mò yǒu shí jiān nǐ shén me shí hou lái dōu kě yǐ", "Cuối tuần tôi rảnh, bạn đến lúc nào cũng được."],
+    ["他太累了，什么都不想吃。", "tā tài lèi le shén me dōu bù xiǎng chī", "Anh ấy mệt quá, chẳng muốn ăn gì cả."]
+   ],
+   "luyen": [
+    ["A：你想喝什么饮料？B：___，你选吧。", "nǐ xiǎng hē shén me yǐn liào _ nǐ xuǎn ba", "Uống gì cũng được", "A：你想喝什么饮料？B：我喝什么都可以，你选吧。", "nǐ xiǎng hē shén me yǐn liào wǒ hē shén me dōu kě yǐ nǐ xuǎn ba", "A: Bạn muốn uống gì? B: Mình uống gì cũng được, bạn chọn đi."],
+    ["A：这个问题难吗？B：不难，___。", "zhè ge wèn tí nán ma bù nán _", "Ai cũng biết", "A：这个问题难吗？B：不难，谁都会。", "zhè ge wèn tí nán ma bù nán shéi dōu huì", "A: Câu hỏi này có khó không? B: Không khó, ai cũng làm được."],
+    ["A：周末我们去哪儿玩？B：___，听你的。", "zhōu mò wǒ men qù nǎr _ wán _ tīng nǐ de", "Đi đâu cũng được", "A：周末我们去哪儿玩？B：去哪儿都行，听你的。", "zhōu mò wǒ men qù nǎr _ wán qù nǎr _ dōu xíng tīng nǐ de", "A: Cuối tuần chúng ta đi đâu chơi? B: Đi đâu cũng được, nghe theo bạn."]
+   ]
+  },
+  {
+   "ten": ["疑问代词的非疑问用法（3）", "Đại từ nghi vấn không dùng để hỏi (3): hai đại từ giống nhau hô ứng"],
+   "mau": "(Chủ ngữ 1) + … đại từ nghi vấn …，(chủ ngữ 2) + 就 + … cùng đại từ đó …",
+   "giaiThich": "Cùng một đại từ nghi vấn dùng ở hai vế, chỉ cùng một người, một vật, một nơi, một lúc hay một cách. Giống tiếng Việt \"muốn ăn gì thì gọi nấy\", \"ở đâu thì giao đến đó\". Hai vế cùng chủ ngữ thì vế sau có thể bỏ chủ ngữ; khác chủ ngữ thì chủ ngữ thứ hai đặt trước 就.",
+   "viDu": [
+    ["你们想吃什么就点什么。", "nǐ men xiǎng chī shén me jiù diǎn shén me", "Các em muốn ăn gì thì cứ gọi món đó."],
+    ["你在哪儿，他们就送到哪儿。", "nǐ zài nǎr _ tā men jiù sòng dào nǎr _", "Bạn ở đâu thì họ giao đến đó."],
+    ["谁先到，谁就先点菜。", "shéi xiān dào shéi jiù xiān diǎn cài", "Ai đến trước thì người đó gọi món trước."]
+   ],
+   "luyen": [
+    ["A：这么多蛋糕，我吃哪个？B：___。", "zhè me duō dàn gāo wǒ chī nǎ ge _", "Thích cái nào thì ăn cái đó", "A：这么多蛋糕，我吃哪个？B：你喜欢哪个就吃哪个。", "zhè me duō dàn gāo wǒ chī nǎ ge nǐ xǐ huan nǎ ge jiù chī nǎ ge", "A: Nhiều bánh thế này, em ăn cái nào? B: Em thích cái nào thì ăn cái đó."],
+    ["A：我们怎么去饭馆？B：___。", "wǒ men zěn me qù fàn guǎn _", "Cách nào tiện thì đi cách đó", "A：我们怎么去饭馆？B：怎么方便就怎么去。", "wǒ men zěn me qù fàn guǎn zěn me fāng biàn jiù zěn me qù", "A: Chúng ta đến nhà hàng bằng cách nào? B: Cách nào tiện thì đi cách đó."],
+    ["A：明天我几点来找你？B：___。", "míng tiān wǒ jǐ diǎn lái zhǎo nǐ _", "Lúc nào rảnh thì đến lúc đó", "A：明天我几点来找你？B：你什么时候有时间就什么时候来。", "míng tiān wǒ jǐ diǎn lái zhǎo nǐ nǐ shén me shí hou yǒu shí jiān jiù shén me shí hou lái", "A: Mai mấy giờ mình đến tìm bạn? B: Bạn rảnh lúc nào thì đến lúc đó."]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [["菜单", "cài dān"], ["饮料", "yǐn liào"], ["筷子", "kuài zi"], ["尝", "cháng"], ["记", "jì"]],
+     "cau": [
+      ["我还不会用___，能给我一个勺子吗？", "wǒ hái bù huì yòng _ néng gěi wǒ yī ge sháo zi ma", "筷子", "Tôi vẫn chưa biết dùng đũa, có thể cho tôi một cái thìa không?"],
+      ["这个蛋糕是我自己做的，你___一下。", "zhè ge dàn gāo shì wǒ zì jǐ zuò de nǐ _ yī xià", "尝", "Cái bánh này tôi tự làm, bạn nếm thử đi."],
+      ["服务员，请给我们看看___。", "fú wù yuán qǐng gěi wǒ men kàn kan _", "菜单", "Em ơi, cho chúng tôi xem thực đơn."],
+      ["天太热了，我们去超市买点儿___吧。", "tiān tài rè le wǒ men qù chāo shì mǎi diǎnr _ _ ba", "饮料", "Trời nóng quá, chúng ta đi siêu thị mua ít đồ uống đi."],
+      ["他的电话号码太长了，我___不住。", "tā de diàn huà hào mǎ tài cháng le wǒ _ bù zhù", "记", "Số điện thoại của anh ấy dài quá, tôi không nhớ nổi."]
+     ]
+    },
+    {
+     "tu": [["马上", "mǎ shàng"], ["不用", "bù yòng"], ["简单", "jiǎn dān"], ["好久", "hǎo jiǔ"], ["热情", "rè qíng"]],
+     "cau": [
+      ["我___没见到他了，不知道他现在怎么样。", "wǒ _ méi jiàn dào tā le bù zhī dào tā xiàn zài zěn me yàng", "好久", "Lâu lắm rồi tôi không gặp anh ấy, không biết giờ anh ấy thế nào."],
+      ["你别走，我___就到。", "nǐ bié zǒu wǒ _ jiù dào", "马上", "Bạn đừng đi, tôi đến ngay đây."],
+      ["这个问题很___，大家都会。", "zhè ge wèn tí hěn _ dà jiā dōu huì", "简单", "Câu hỏi này rất đơn giản, ai cũng biết."],
+      ["她对每个人都很___，大家都喜欢她。", "tā duì měi ge rén dōu hěn _ dà jiā dōu xǐ huan tā", "热情", "Cô ấy nhiệt tình với tất cả mọi người, ai cũng quý cô ấy."],
+      ["我自己能做好，___帮忙了。", "wǒ zì jǐ néng zuò hǎo _ bāng máng le", "不用", "Tôi tự làm được, không cần giúp đâu."]
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Chọn câu trả lời thích hợp (A–E)",
+   "chung": [
+    ["不用了，我用勺子就可以。", "bù yòng le wǒ yòng sháo zi jiù kě yǐ"],
+    ["又便宜又好吃，我们常去。", "yòu pián yi yòu hǎo chī wǒ men cháng qù"],
+    ["好啊，你想吃什么就点什么。", "hǎo a nǐ xiǎng chī shén me jiù diǎn shén me"],
+    ["他说马上就到。", "tā shuō mǎ shàng jiù dào"],
+    ["不太饿，喝杯饮料就行。", "bù tài è hē bēi yǐn liào jiù xíng"]
+   ],
+   "cau": [
+    ["你饿不饿？要不要吃点儿东西？", "nǐ è bu è yào bu yào chī diǎnr _ dōng xi", ["A", "B", "C", "D", "E"], "E", "Bạn có đói không? Có muốn ăn chút gì không?"],
+    ["你还要一双筷子吗？", "nǐ hái yào yī shuāng kuài zi ma", ["A", "B", "C", "D", "E"], "A", "Bạn có cần thêm một đôi đũa không?"],
+    ["你们学校旁边那家饭馆怎么样？", "nǐ men xué xiào páng biān nà jiā fàn guǎn zěn me yàng", ["A", "B", "C", "D", "E"], "B", "Quán ăn cạnh trường các bạn thế nào?"],
+    ["刘明怎么还没来？", "Liú Míng zěn me hái méi lái", ["A", "B", "C", "D", "E"], "D", "Sao Lưu Minh vẫn chưa đến?"],
+    ["今天我请你吃饭吧！", "jīn tiān wǒ qǐng nǐ chī fàn ba", ["A", "B", "C", "D", "E"], "C", "Hôm nay để tôi mời bạn ăn cơm nhé!"]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc đoạn văn, chọn đáp án đúng",
+   "cau": [
+    ["我很喜欢吃面条儿。学校旁边有一家小饭馆，那里的面条儿又便宜又好吃，我差不多每天都去。★那家小饭馆的面条儿怎么样？", "wǒ hěn xǐ huan chī miàn tiáor _ xué xiào páng biān yǒu yī jiā xiǎo fàn guǎn nà lǐ de miàn tiáor _ yòu pián yi yòu hǎo chī wǒ chà bu duō měi tiān dōu qù nà jiā xiǎo fàn guǎn de miàn tiáor _ zěn me yàng", [["又便宜又好吃", "yòu pián yi yòu hǎo chī"], ["有点儿贵", "yǒu diǎnr _ guì"], ["不太好吃", "bù tài hǎo chī"]], "A", "Tôi rất thích ăn mì. Cạnh trường có một quán ăn nhỏ, mì ở đó vừa rẻ vừa ngon, gần như ngày nào tôi cũng đến. ★ Mì ở quán nhỏ đó thế nào?"],
+    ["小王很少自己做饭。下班以后，他常常在手机上点外卖，他觉得这样又快又方便。★小王下班以后常常怎么吃饭？", "Xiǎo Wáng hěn shǎo zì jǐ zuò fàn xià bān yǐ hòu tā cháng cháng zài shǒu jī shang diǎn wài mài tā jué de zhè yàng yòu kuài yòu fāng biàn Xiǎo Wáng xià bān yǐ hòu cháng cháng zěn me chī fàn", [["自己做饭", "zì jǐ zuò fàn"], ["点外卖", "diǎn wài mài"], ["去饭馆吃", "qù fàn guǎn chī"]], "B", "Tiểu Vương ít khi tự nấu ăn. Tan làm, anh ấy thường gọi đồ ăn trên điện thoại, anh ấy thấy như vậy vừa nhanh vừa tiện. ★ Tan làm Tiểu Vương thường ăn uống thế nào?"],
+    ["今天是妹妹的生日，妈妈买了一个大蛋糕，还做了很多菜。妹妹只吃了蛋糕，别的什么都没吃。★妹妹吃了什么？", "jīn tiān shì mèi mei de shēng rì mā ma mǎi le yī ge dà dàn gāo hái zuò le hěn duō cài mèi mei zhǐ chī le dàn gāo bié de shén me dōu méi chī mèi mei chī le shén me", [["只吃了蛋糕", "zhǐ chī le dàn gāo"], ["吃了很多菜", "chī le hěn duō cài"], ["什么都没吃", "shén me dōu méi chī"]], "A", "Hôm nay là sinh nhật em gái, mẹ mua một cái bánh kem to, còn nấu rất nhiều món. Em gái chỉ ăn bánh kem, không ăn gì khác. ★ Em gái đã ăn gì?"],
+    ["这个星期我都在家，你想什么时候来就什么时候来。★说话人是什么意思？", "zhè ge xīng qī wǒ dōu zài jiā nǐ xiǎng shén me shí hou lái jiù shén me shí hou lái shuō huà rén shì shén me yì si", [["他这个星期很忙", "tā zhè ge xīng qī hěn máng"], ["什么时候来都可以", "shén me shí hou lái dōu kě yǐ"], ["只能星期天来", "zhǐ néng xīng qī tiān lái"]], "B", "Tuần này tôi đều ở nhà, bạn muốn đến lúc nào thì đến lúc đó. ★ Người nói có ý gì?"],
+    ["这家饭馆的服务员很热情，菜也做得不错，就是吃饭的人太多，常常要等很长时间。★这家饭馆有什么问题？", "zhè jiā fàn guǎn de fú wù yuán hěn rè qíng cài yě zuò de bù cuò jiù shì chī fàn de rén tài duō cháng cháng yào děng hěn cháng shí jiān zhè jiā fàn guǎn yǒu shén me wèn tí", [["服务员不热情", "fú wù yuán bù rè qíng"], ["菜做得不好", "cài zuò de bù hǎo"], ["要等很长时间", "yào děng hěn cháng shí jiān"]], "C", "Nhân viên quán này rất nhiệt tình, món ăn cũng nấu khá ngon, chỉ có điều khách đông quá, thường phải đợi rất lâu. ★ Quán này có vấn đề gì?"]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    ["王一雪让大家怎么点菜？", "Wáng Yī xuě ràng dà jiā zěn me diǎn cài", "她让大家想吃什么就点什么。", "tā ràng dà jiā xiǎng chī shén me jiù diǎn shén me", "Chị ấy bảo mọi người muốn ăn gì thì cứ gọi món đó."],
+    ["刘明觉得这家饭馆的服务员怎么样？", "Liú Míng jué de zhè jiā fàn guǎn de fú wù yuán zěn me yàng", "他觉得这儿的服务员都很热情。", "tā jué de zhèr _ de fú wù yuán dōu hěn rè qíng", "Anh ấy thấy nhân viên ở đây ai cũng nhiệt tình."],
+    ["服务员为什么能记住王一雪他们点的菜？", "fú wù yuán wèi shén me néng jì zhù Wáng Yī xuě tā men diǎn de cài", "因为他们常来这家饭馆吃饭。", "yīn wèi tā men cháng lái zhè jiā fàn guǎn chī fàn", "Vì họ hay đến quán này ăn."],
+    ["白家月想怎么让安妮吃到鸡肉饭？", "Bái Jiā yuè xiǎng zěn me ràng Ān nī chī dào jī ròu fàn", "她想明天在手机上给安妮点外卖。", "tā xiǎng míng tiān zài shǒu jī shang gěi Ān nī diǎn wài mài", "Cô ấy định mai gọi đồ ăn trên điện thoại giao cho Annie."],
+    ["李文在国外的时候，早饭常常吃什么？", "Lǐ Wén zài guó wài de shí hou zǎo fàn cháng cháng chī shén me", "他常常只喝一杯咖啡，吃一块蛋糕。", "tā cháng cháng zhǐ hē yī bēi kā fēi chī yī kuài dàn gāo", "Anh ấy thường chỉ uống một cốc cà phê, ăn một miếng bánh ngọt."]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ cho sẵn đặt câu",
+   "cau": [
+    ["用“又……又……”说说你喜欢的一家饭馆。", "yòng yòu _ yòu _ shuō shuo nǐ xǐ huan de yī jiā fàn guǎn", "我家旁边那家饭馆的菜又便宜又好吃。", "wǒ jiā páng biān nà jiā fàn guǎn de cài yòu pián yi yòu hǎo chī", "Món ăn ở quán cạnh nhà tôi vừa rẻ vừa ngon."],
+    ["用“什么……都……”说一句话。", "yòng shén me _ dōu _ shuō yī jù huà", "我今天太累了，什么都不想做。", "wǒ jīn tiān tài lèi le shén me dōu bù xiǎng zuò", "Hôm nay tôi mệt quá, chẳng muốn làm gì cả."],
+    ["用“怎么……就怎么……”说一句话。", "yòng zěn me _ jiù zěn me _ shuō yī jù huà", "怎么方便就怎么去吧，坐地铁、打车都可以。", "zěn me fāng biàn jiù zěn me qù ba zuò dì tiě dǎ chē dōu kě yǐ", "Cách nào tiện thì đi cách đó, đi tàu điện ngầm hay taxi đều được."],
+    ["用“马上”说一句话。", "yòng mǎ shàng shuō yī jù huà", "你在楼下等我一下，我马上就下去。", "nǐ zài lóu xià děng wǒ yī xià wǒ mǎ shàng jiù xià qù", "Bạn đợi mình dưới nhà một lát, mình xuống ngay đây."]
+   ]
+  }
+ ],
+ "vanDung": {
+  "tieuDe": "Đóng vai: gọi món ở nhà hàng",
+  "viDu": [
+   ["A", "您好，这是菜单，您看看想吃点儿什么。", "nín hǎo zhè shì cài dān nín kàn kan xiǎng chī diǎnr _ shén me", "Chào anh, đây là thực đơn, anh xem muốn ăn gì ạ."],
+   ["B", "你们这儿什么菜最好吃？", "nǐ men zhèr _ shén me cài zuì hǎo chī", "Ở đây món gì ngon nhất?"],
+   ["A", "我们的鸡肉饭和饺子都很不错。", "wǒ men de jī ròu fàn hé jiǎo zi dōu hěn bù cuò", "Cơm gà và sủi cảo của quán đều rất ngon ạ."],
+   ["B", "那来一个鸡肉饭吧。有什么饮料？", "nà lái yī ge jī ròu fàn ba yǒu shén me yǐn liào", "Vậy cho tôi một phần cơm gà. Có đồ uống gì?"],
+   ["A", "有绿茶、咖啡，还有奶茶。", "yǒu lǜ chá kā fēi hái yǒu nǎi chá", "Có trà xanh, cà phê, còn có trà sữa ạ."],
+   ["B", "要一杯绿茶。请再给我一双筷子。", "yào yī bēi lǜ chá qǐng zài gěi wǒ yī shuāng kuài zi", "Cho một cốc trà xanh. Lấy thêm cho tôi một đôi đũa nhé."],
+   ["A", "好的，马上就来。", "hǎo de mǎ shàng jiù lái", "Vâng, có ngay ạ."]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": ["中国人吃饭用的餐具", "Bát đũa trong bữa ăn của người Trung Quốc"],
+  "noiDung": "Người Trung Quốc ăn cơm chủ yếu bằng đũa (筷子), ăn canh bằng thìa (勺子), cơm và canh đựng trong bát (碗). Trong bữa ăn gia đình hay khi đi nhà hàng cùng nhau, các món thường đặt chung ở giữa bàn để mọi người cùng gắp. Khi ăn, người ta kiêng cắm đũa thẳng đứng vào bát cơm vì trông giống nén hương cắm cúng người đã mất; cũng không nên gõ đũa vào bát.",
+  "cau": [["筷子", "kuài zi"], ["勺子", "sháo zi"], ["碗", "wǎn"]]
+ },
+ "chuHanSach": {
+  "hinhGan": [
+   {
+    "chu": [["喝", "hē", "uống"], ["渴", "kě", "khát"]],
+    "phanBiet": "Hai chữ có chung phần bên phải 曷, chỉ khác bộ bên trái. 喝 có bộ khẩu 口 (miệng): uống thì dùng miệng. 渴 có bộ ba chấm thủy 氵(nước): thiếu nước thì khát.",
+    "viDu": [
+     ["喝饮料", "hē yǐn liào", "uống đồ uống"],
+     ["口渴", "kǒu kě", "khát nước"],
+     ["天太热了，我又渴又累。", "tiān tài rè le wǒ yòu kě yòu lèi", "Trời nóng quá, tôi vừa khát vừa mệt."],
+     ["渴了就多喝点儿水。", "kě le jiù duō hē diǎnr _ shuǐ", "Khát thì uống nhiều nước vào."]
+    ]
+   }
+  ],
+  "daAm": [
+   {
+    "chu": "便",
+    "am": [
+     ["pián", "rẻ (trong 便宜)", "这里的水果很便宜。", "zhè lǐ de shuǐ guǒ hěn pián yi", "Hoa quả ở đây rất rẻ."],
+     ["biàn", "tiện (trong 方便)", "在手机上点菜很方便。", "zài shǒu jī shang diǎn cài hěn fāng biàn", "Gọi món trên điện thoại rất tiện."]
+    ]
+   }
+  ]
+ },
+ "cumTu": [
+  ["包饺子", "bāo jiǎo zi", "gói sủi cảo"],
+  ["喝饮料", "hē yǐn liào", "uống đồ uống"],
+  ["又渴又饿", "yòu kě yòu è", "vừa khát vừa đói"],
+  ["点外卖", "diǎn wài mài", "gọi đồ ăn giao tận nơi"],
+  ["看菜单", "kàn cài dān", "xem thực đơn"],
+  ["点菜", "diǎn cài", "gọi món"],
+  ["一碗方便面", "yī wǎn fāng biàn miàn", "một bát mì ăn liền"],
+  ["一块蛋糕", "yī kuài dàn gāo", "một miếng bánh ngọt"],
+  ["一个碗", "yī ge wǎn", "một cái bát"],
+  ["一双筷子", "yī shuāng kuài zi", "một đôi đũa"],
+  ["两个勺子", "liǎng ge sháo zi", "hai cái thìa"],
+  ["一瓶酒", "yī píng jiǔ", "một chai rượu"]
+ ]
+}

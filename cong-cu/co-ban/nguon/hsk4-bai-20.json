@@ -1,0 +1,341 @@
+{
+ "_ghiChu": "Chép tay từ HSK标准教程4（下）, bài 20 (trang sách 127–140 = trang PDF 140–153). Pinyin theo 拼音课文 của sách, thanh GỐC. Bản dịch Việt, giải thích ngữ pháp, đáp án mẫu là bản nháp của Claude. Đáp án khởi động suy từ ảnh. Bỏ: khởi động 2 (bảng cách du lịch lý tưởng). Câu hỏi bài khoá 1 trong sách ghi nhầm tên 李进/王静 (bài khoá là 小张 và 朋友), Claude sửa theo bài khoá. Bài tập 究竟—到底 câu 3–5 sách để trống, Claude tự chấm.",
+ "bai": 20,
+ "quyen": "下",
+ "ten": ["路上的风景", "lù shang de fēng jǐng", "Phong cảnh dọc đường"],
+ "trangPdf": [140, 153],
+ "khoiDong": {
+  "tieuDe": "Ghép từ với ảnh",
+  "trang": 140,
+  "anh": ["A", "B", "C", "D", "E", "F"],
+  "khung": {
+   "A": [0.212, 0.231, 0.427, 0.332],
+   "B": [0.453, 0.231, 0.668, 0.332],
+   "C": [0.694, 0.231, 0.909, 0.332],
+   "D": [0.212, 0.359, 0.427, 0.460],
+   "E": [0.453, 0.359, 0.668, 0.460],
+   "F": [0.694, 0.359, 0.909, 0.460]
+  },
+  "tu": [
+   ["收拾", "shōu shi", "E"],
+   ["小吃", "xiǎo chī", "F"],
+   ["烤鸭", "kǎo yā", "C"],
+   ["加油站", "jiā yóu zhàn", "B"],
+   ["高速公路", "gāo sù gōng lù", "A"],
+   ["干杯", "gān bēi", "D"]
+  ]
+ },
+ "hoiThoai": [
+  {
+   "am": "20-1",
+   "boiCanh": ["小张去北京，朋友送小张去机场", "Xiǎo Zhāng qù Běi jīng péng you sòng Xiǎo Zhāng qù jī chǎng", "Tiểu Trương đi Bắc Kinh, bạn đưa Tiểu Trương ra sân bay"],
+   "cau": [
+    ["朋友", "该加油了，去机场的路上有加油站吗？", "gāi jiā yóu le qù jī chǎng de lù shang yǒu jiā yóu zhàn ma", "Phải đổ xăng rồi, trên đường ra sân bay có trạm xăng không?"],
+    ["小张", "我记得过了长江大桥往右一拐就有一个，大概有四五公里远。", "wǒ jì de guò le Cháng jiāng Dà qiáo wǎng yòu yī guǎi jiù yǒu yī ge dà gài yǒu sì wǔ gōng lǐ yuǎn", "Tôi nhớ qua cầu Trường Giang rẽ phải là có một trạm, xa khoảng bốn năm cây số."],
+    ["朋友", "好，那我就放心了，别开着开着没油了。你去北京的航班是几点的？时间来得及吗？", "hǎo nà wǒ jiù fàng xīn le bié kāi zhe kāi zhe méi yóu le nǐ qù Běi jīng de háng bān shì jǐ diǎn de shí jiān lái de jí ma", "Được, vậy tôi yên tâm, kẻo đang chạy lại hết xăng. Chuyến bay đi Bắc Kinh của cậu mấy giờ? Có kịp không?"],
+    ["小张", "航班本来是十点的，后来机场网站上通知推迟了一个小时，所以九点半以前到就应该没问题。", "háng bān běn lái shì shí diǎn de hòu lái jī chǎng wǎng zhàn shang tōng zhī tuī chí le yī ge xiǎo shí suǒ yǐ jiǔ diǎn bàn yǐ qián dào jiù yīng gāi méi wèn tí", "Chuyến bay vốn lúc mười giờ, sau trang web sân bay báo hoãn một tiếng, nên đến trước chín rưỡi là không sao."],
+    ["朋友", "刚才我还有点儿担心来不及呢。一会儿加完油，往西走五百米就能上高速公路。走高速公路大约半个小时就到了。", "gāng cái wǒ hái yǒu diǎnr _ dān xīn lái bu jí ne yī huìr _ jiā wán yóu wǎng xī zǒu wǔ bǎi mǐ jiù néng shàng gāo sù gōng lù zǒu gāo sù gōng lù dà yuē bàn ge xiǎo shí jiù dào le", "Lúc nãy tôi còn hơi lo không kịp. Lát đổ xăng xong, đi về hướng tây năm trăm mét là lên đường cao tốc. Đi cao tốc khoảng nửa tiếng là tới."],
+    ["小张", "一会儿我自己进去换登机牌，你就不用送我了，等我到了首都机场再给你发短信。", "yī huìr _ wǒ zì jǐ jìn qu huàn dēng jī pái nǐ jiù bù yòng sòng wǒ le děng wǒ dào le Shǒu dū Jī chǎng zài gěi nǐ fā duǎn xìn", "Lát tôi tự vào đổi thẻ lên máy bay, cậu không cần tiễn, đến sân bay Thủ Đô tôi nhắn tin cho cậu."]
+   ],
+   "tuMoi": [
+    ["加油站", "jiā yóu zhàn", "danh từ", "trạm xăng"],
+    ["航班", "háng bān", "danh từ", "chuyến bay"],
+    ["推迟", "tuī chí", "động từ", "hoãn, lùi lại"],
+    ["高速公路", "gāo sù gōng lù", "danh từ", "đường cao tốc"],
+    ["登机牌", "dēng jī pái", "danh từ", "thẻ lên máy bay"],
+    ["首都", "shǒu dū", "danh từ", "thủ đô"]
+   ],
+   "tenRieng": [
+    ["长江", "Cháng jiāng", "sông Trường Giang"],
+    ["长江大桥", "Cháng jiāng Dà qiáo", "cầu Trường Giang"],
+    ["首都机场", "Shǒu dū Jī chǎng", "sân bay Thủ Đô (Bắc Kinh)"]
+   ]
+  },
+  {
+   "am": "20-2",
+   "boiCanh": ["孙月和丈夫计划放寒假带女儿去旅行", "Sūn Yuè hé zhàng fu jì huà fàng hán jià dài nǚ ér qù lǚ xíng", "Tôn Nguyệt và chồng định đưa con gái đi du lịch dịp nghỉ đông"],
+   "cau": [
+    ["孙月", "女儿下个星期就要放寒假了，到时候咱们带她去旅游，放松放松，怎么样？", "nǚ ér xià ge xīng qī jiù yào fàng hán jià le dào shí hou zán men dài tā qù lǚ yóu fàng sōng fàng sōng zěn me yàng", "Tuần sau con gái nghỉ đông rồi, đến lúc đó mình đưa con đi du lịch thư giãn chút, anh thấy sao?"],
+    ["丈夫", "平时女儿那么多课，总是说想去旅行，但是没时间，怪可怜的。这次放假咱们带她去哪儿玩儿比较好呢？", "píng shí nǚ ér nà me duō kè zǒng shì shuō xiǎng qù lǚ xíng dàn shì méi shí jiān guài kě lián de zhè cì fàng jià zán men dài tā qù nǎr _ wánr _ bǐ jiào hǎo ne", "Ngày thường con học nhiều thế, lúc nào cũng nói muốn đi chơi mà không có thời gian, tội nghiệp lắm. Kỳ nghỉ này mình đưa con đi đâu thì hay?"],
+    ["孙月", "去年我同事带她儿子去广西玩儿了一趟，听说很不错，我们就去广西吧。", "qù nián wǒ tóng shì dài tā ér zi qù Guǎng xī wánr _ le yī tàng tīng shuō hěn bù cuò wǒ men jiù qù Guǎng xī ba", "Năm ngoái đồng nghiệp em đưa con trai đi Quảng Tây một chuyến, nghe nói rất hay, mình đi Quảng Tây đi."],
+    ["丈夫", "好啊，那里的气候和北方很不同，即使是冬天，也非常暖和，还能吃到许多新鲜的水果。等女儿一回来我就告诉她这个好消息。", "hǎo a nà lǐ de qì hòu hé běi fāng hěn bù tóng jí shǐ shì dōng tiān yě fēi cháng nuǎn huo hái néng chī dào xǔ duō xīn xiān de shuǐ guǒ děng nǚ ér yī huí lai wǒ jiù gào su tā zhè ge hǎo xiāo xi", "Được đấy, khí hậu ở đó khác hẳn phương Bắc, dù mùa đông cũng rất ấm, còn được ăn nhiều hoa quả tươi. Con về là anh báo tin vui này ngay."],
+    ["孙月", "先别着急说。中午我们不是要去对面的饭店吃烤鸭，祝贺她考试成绩都合格吗？那时候再告诉她，不是更好？", "xiān bié zháo jí shuō zhōng wǔ wǒ men bù shì yào qù duì miàn de fàn diàn chī kǎo yā zhù hè tā kǎo shì chéng jì dōu hé gé ma nà shí hou zài gào su tā bù shì gèng hǎo", "Đừng vội nói. Trưa nay chẳng phải mình đi nhà hàng đối diện ăn vịt quay, chúc mừng con thi đều đạt sao? Lúc đó hãy nói, chẳng phải hay hơn à?"],
+    ["丈夫", "好主意，到时她知道了肯定特别开心。", "hǎo zhǔ yi dào shí tā zhī dào le kěn dìng tè bié kāi xīn", "Ý hay, đến lúc đó con biết chắc vui lắm."]
+   ],
+   "tuMoi": [
+    ["旅行", "lǚ xíng", "động từ", "du lịch"],
+    ["怪", "guài", "phó từ", "khá, rất (khẩu ngữ)", "boSung"],
+    ["可怜", "kě lián", "tính từ", "đáng thương, tội nghiệp"],
+    ["对面", "duì miàn", "danh từ", "đối diện"],
+    ["烤鸭", "kǎo yā", "danh từ", "vịt quay"],
+    ["祝贺", "zhù hè", "động từ", "chúc mừng"],
+    ["合格", "hé gé", "tính từ", "đạt chuẩn, đạt yêu cầu"]
+   ]
+  },
+  {
+   "am": "20-3",
+   "boiCanh": ["安娜向马克介绍去丽江旅行的经验", "Ān nà xiàng Mǎ kè jiè shào qù Lì jiāng lǚ xíng de jīng yàn", "Anna kể với Mark kinh nghiệm đi du lịch Lệ Giang"],
+   "cau": [
+    ["马克", "这么多照片，都是你这次去丽江旅行时照的？那里的自然风景可真美！", "zhè me duō zhào piàn dōu shì nǐ zhè cì qù Lì jiāng lǚ xíng shí zhào de nà lǐ de zì rán fēng jǐng kě zhēn měi", "Nhiều ảnh thế, đều là cậu chụp khi đi Lệ Giang lần này à? Phong cảnh thiên nhiên ở đó đẹp thật!"],
+    ["安娜", "是啊，小城四季的风景都很美，而且环境保护得也很好，因此每年都吸引着成千上万的游客去那儿旅游。", "shì a xiǎo chéng sì jì de fēng jǐng dōu hěn měi ér qiě huán jìng bǎo hù de yě hěn hǎo yīn cǐ měi nián dōu xī yǐn zhe chéng qiān shàng wàn de yóu kè qù nàr _ lǚ yóu", "Đúng vậy, phong cảnh bốn mùa của thị trấn nhỏ ấy đều đẹp, môi trường lại được giữ gìn tốt, nên năm nào cũng thu hút hàng nghìn hàng vạn du khách."],
+    ["马克", "这张照片上和你干杯的那个人是少数民族吗？她打扮得真漂亮。", "zhè zhāng zhào piàn shang hé nǐ gān bēi de nà ge rén shì shǎo shù mín zú ma tā dǎ ban de zhēn piào liang", "Người cụng ly với cậu trong ảnh này là người dân tộc thiểu số à? Cô ấy ăn mặc đẹp thật."],
+    ["安娜", "她是我们的导游，不是少数民族。一路上她给我们讲了很多有趣的笑话。有一次我把存包的钥匙丢了，最后还是她帮我找到的。这张照片就是找到钥匙后，我们一起照的。", "tā shì wǒ men de dǎo yóu bù shì shǎo shù mín zú yī lù shang tā gěi wǒ men jiǎng le hěn duō yǒu qù de xiào hua yǒu yī cì wǒ bǎ cún bāo de yào shi diū le zuì hòu hái shi tā bāng wǒ zhǎo dào de zhè zhāng zhào piàn jiù shì zhǎo dào yào shi hòu wǒ men yī qǐ zhào de", "Cô ấy là hướng dẫn viên của bọn mình, không phải dân tộc thiểu số. Suốt đường cô kể nhiều chuyện cười thú vị. Có lần mình làm mất chìa khoá tủ gửi đồ, cuối cùng cũng là cô giúp tìm được. Ảnh này chụp chung sau khi tìm được chìa khoá."],
+    ["马克", "明年我有机会也去那儿看看，到时把你的导游介绍给我吧。究竟哪个季节去丽江旅游比较好呢？", "míng nián wǒ yǒu jī huì yě qù nàr _ kàn kan dào shí bǎ nǐ de dǎo yóu jiè shào gěi wǒ ba jiū jìng nǎ ge jì jié qù Lì jiāng lǚ yóu bǐ jiào hǎo ne", "Sang năm có dịp mình cũng đến đó xem, lúc ấy giới thiệu hướng dẫn viên của cậu cho mình nhé. Rốt cuộc mùa nào đi Lệ Giang thì hay hơn?"],
+    ["安娜", "那儿最美的季节是春天和秋天，不过那时候人比较多。稍微好一点儿的时间是每年12月到第二年3月。这段时间去丽江的话，无论交通还是吃、住都很便宜。", "nàr _ zuì měi de jì jié shì chūn tiān hé qiū tiān bù guò nà shí hou rén bǐ jiào duō shāo wēi hǎo yī diǎnr _ de shí jiān shì měi nián shí'èr yuè dào dì èr nián sān yuè zhè duàn shí jiān qù Lì jiāng de huà wú lùn jiāo tōng hái shi chī zhù dōu hěn pián yi", "Mùa đẹp nhất ở đó là xuân và thu, có điều lúc đó đông người. Thời gian khá hơn chút là từ tháng 12 đến tháng 3 năm sau. Đi Lệ Giang dịp này thì đi lại hay ăn ở đều rẻ."]
+   ],
+   "tuMoi": [
+    ["干杯", "gān bēi", "động từ", "cạn ly, cụng ly"],
+    ["民族", "mín zú", "danh từ", "dân tộc"],
+    ["打扮", "dǎ ban", "động từ", "ăn mặc, trang điểm"],
+    ["笑话", "xiào hua", "danh từ", "chuyện cười"],
+    ["存", "cún", "động từ", "gửi, cất giữ"],
+    ["钥匙", "yào shi", "danh từ", "chìa khoá"],
+    ["究竟", "jiū jìng", "phó từ", "rốt cuộc"]
+   ],
+   "tenRieng": [
+    ["丽江", "Lì jiāng", "Lệ Giang (thị trấn cổ ở Vân Nam)"]
+   ]
+  },
+  {
+   "am": "20-4",
+   "doanVan": true,
+   "dauDoan": [0],
+   "cau": [
+    ["", "中国南北距离约5500公里，因此南北气候有很大区别。", "Zhōng guó nán běi jù lí yuē wǔqiānwǔbǎi gōng lǐ yīn cǐ nán běi qì hòu yǒu hěn dà qū bié", "Trung Quốc từ nam lên bắc dài khoảng 5500 km, nên khí hậu nam bắc khác nhau nhiều."],
+    ["", "每年三四月份的时候，如果从北方坐火车到南方去旅游，一路上你会发现，不同的地方有不同的风景：", "měi nián sān sì yuè fèn de shí hou rú guǒ cóng běi fāng zuò huǒ chē dào nán fāng qù lǚ yóu yī lù shang nǐ huì fā xiàn bù tóng de dì fang yǒu bù tóng de fēng jǐng", "Tháng ba tháng tư hằng năm, nếu đi tàu từ phương Bắc xuống phương Nam du lịch, dọc đường bạn sẽ thấy mỗi nơi một cảnh:"],
+    ["", "窗外的树一棵一棵地变绿，北方也许还下着雪，南方却已经到处都是绿色了。", "chuāng wài de shù yī kē yī kē de biàn lǜ běi fāng yě xǔ hái xià zhe xuě nán fāng què yǐ jīng dào chù dōu shì lǜ sè le", "cây ngoài cửa sổ lần lượt xanh dần, phương Bắc có khi còn đang có tuyết, phương Nam thì đã xanh khắp nơi."],
+    ["", "南方菜很有特点，特别是汤，味道鲜美，很多北方人都喜欢喝。", "nán fāng cài hěn yǒu tè diǎn tè bié shì tāng wèi dào xiān měi hěn duō běi fāng rén dōu xǐ huan hē", "Món ăn phương Nam rất đặc sắc, nhất là canh, ngon ngọt, nhiều người phương Bắc thích."],
+    ["", "另外，南方和北方的语言也有很大不同。", "lìng wài nán fāng hé běi fāng de yǔ yán yě yǒu hěn dà bù tóng", "Ngoài ra, tiếng nói phương Nam và phương Bắc cũng khác nhau nhiều."],
+    ["", "比如你跟上海人对话时，会发现上海话听起来就像外语一样。", "bǐ rú nǐ gēn Shàng hǎi rén duì huà shí huì fā xiàn Shàng hǎi huà tīng qi lai jiù xiàng wài yǔ yī yàng", "Ví dụ khi nói chuyện với người Thượng Hải, bạn sẽ thấy tiếng Thượng Hải nghe như ngoại ngữ."],
+    ["", "虽然上海人也会讲普通话，可是仔细听，还是有上海味儿。", "suī rán Shàng hǎi rén yě huì jiǎng pǔ tōng huà kě shì zǐ xì tīng hái shi yǒu Shàng hǎi wèir _", "Tuy người Thượng Hải cũng nói tiếng phổ thông, nhưng nghe kỹ vẫn có giọng Thượng Hải."]
+   ],
+   "tuMoi": [
+    ["棵", "kē", "lượng từ", "cây (lượng từ cho cây)"],
+    ["汤", "tāng", "danh từ", "canh"],
+    ["对话", "duì huà", "động từ", "đối thoại, nói chuyện"],
+    ["普通话", "pǔ tōng huà", "danh từ", "tiếng phổ thông"]
+   ]
+  },
+  {
+   "am": "20-5",
+   "doanVan": true,
+   "dauDoan": [0],
+   "cau": [
+    ["", "一个人有时间一定要去旅行，旅行不仅能丰富一个人的经历，而且是很好的减压方法。", "yī ge rén yǒu shí jiān yī dìng yào qù lǚ xíng lǚ xíng bù jǐn néng fēng fù yī ge rén de jīng lì ér qiě shì hěn hǎo de jiǎn yā fāng fǎ", "Có thời gian thì nhất định phải đi du lịch, du lịch không chỉ làm phong phú trải nghiệm mà còn là cách giảm áp lực rất tốt."],
+    ["", "但对我来说，最重要的是旅行能让我有机会尝到各地有名的小吃。", "dàn duì wǒ lái shuō zuì zhòng yào de shì lǚ xíng néng ràng wǒ yǒu jī huì cháng dào gè dì yǒu míng de xiǎo chī", "Nhưng với tôi, quan trọng nhất là du lịch cho tôi cơ hội nếm các món ăn vặt nổi tiếng khắp nơi."],
+    ["", "放假的时候，我会收拾好行李，带上地图，买张火车票，向目的地出发。", "fàng jià de shí hou wǒ huì shōu shi hǎo xíng li dài shang dì tú mǎi zhāng huǒ chē piào xiàng mù dì dì chū fā", "Kỳ nghỉ đến, tôi thu dọn hành lý, mang theo bản đồ, mua vé tàu, lên đường đến nơi mình chọn."],
+    ["", "说起吃的东西，给我印象最深的是湖南菜。", "shuō qǐ chī de dōng xi gěi wǒ yìn xiàng zuì shēn de shì Hú nán cài", "Nhắc đến đồ ăn, ấn tượng nhất với tôi là món Hồ Nam."],
+    ["", "湖南菜的特点就是辣，与其他地方的辣不同，湖南菜的辣主要是咸辣、香辣和酸辣。", "Hú nán cài de tè diǎn jiù shì là yǔ qí tā dì fang de là bù tóng Hú nán cài de là zhǔ yào shì xián là xiāng là hé suān là", "Đặc điểm món Hồ Nam là cay, khác vị cay nơi khác, cay kiểu Hồ Nam chủ yếu là mặn cay, thơm cay và chua cay."],
+    ["", "虽然全国各地都有湖南饭馆儿，但最好还是直接去那里尝一尝。", "suī rán quán guó gè dì dōu yǒu Hú nán fàn guǎnr _ dàn zuì hǎo hái shi zhí jiē qù nà lǐ cháng yī cháng", "Tuy khắp nơi trong nước đều có quán Hồ Nam, nhưng tốt nhất vẫn là đến tận nơi nếm thử."],
+    ["", "每次旅行结束后，我都会精神百倍地开始我的工作。", "měi cì lǚ xíng jié shù hòu wǒ dōu huì jīng shén bǎi bèi de kāi shǐ wǒ de gōng zuò", "Mỗi chuyến đi kết thúc, tôi lại bắt tay vào công việc với tinh thần phấn chấn gấp trăm lần."]
+   ],
+   "tuMoi": [
+    ["小吃", "xiǎo chī", "danh từ", "món ăn vặt"],
+    ["收拾", "shōu shi", "động từ", "thu dọn"],
+    ["出发", "chū fā", "động từ", "xuất phát"],
+    ["辣", "là", "tính từ", "cay"],
+    ["香", "xiāng", "tính từ", "thơm"],
+    ["酸", "suān", "tính từ", "chua"]
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": ["V着V着", "Đang … thì (bỗng) …"],
+   "mau": "động từ đơn + 着 + động từ đơn + 着，động từ khác",
+   "giaiThich": "Cấu trúc \"V着V着\" lặp cùng một động từ, thường là động từ một âm tiết. Phía sau thường là một động từ khác, biểu thị trong lúc một động tác đang diễn ra thì xuất hiện động tác khác.",
+   "viDu": [
+    ["好，那我就放心了，别开着开着没油了。", "hǎo nà wǒ jiù fàng xīn le bié kāi zhe kāi zhe méi yóu le", "Được, vậy tôi yên tâm, kẻo đang chạy lại hết xăng."],
+    ["她讲着讲着自己就先笑了，而大家却不明白她到底为什么笑。", "tā jiǎng zhe jiǎng zhe zì jǐ jiù xiān xiào le ér dà jiā què bù míng bai tā dào dǐ wèi shén me xiào", "Cô ấy đang kể thì tự mình cười trước, còn mọi người chẳng hiểu rốt cuộc cô cười gì."],
+    ["晚上躺在草地上看星星的感觉非常棒，有时候躺着躺着就安静地睡着了。", "wǎn shang tǎng zài cǎo dì shang kàn xīng xing de gǎn jué fēi cháng bàng yǒu shí hou tǎng zhe tǎng zhe jiù ān jìng de shuì zháo le", "Tối nằm trên bãi cỏ ngắm sao cảm giác tuyệt lắm, có khi nằm một lúc là ngủ thiếp đi."]
+   ],
+   "luyen": [
+    ["小时候的记忆总是那么美好，___。", "xiǎo shí hou de jì yì zǒng shì nà me měi hǎo _", "V着V着", "小时候的记忆总是那么美好，想着想着我就笑了。", "xiǎo shí hou de jì yì zǒng shì nà me měi hǎo xiǎng zhe xiǎng zhe wǒ jiù xiào le", "Ký ức tuổi thơ luôn đẹp như thế, nghĩ một hồi tôi bật cười."],
+    ["那天的羊肉饺子太好吃了，___。", "nà tiān de yáng ròu jiǎo zi tài hǎo chī le _", "V着V着", "那天的羊肉饺子太好吃了，吃着吃着就吃了三十个。", "nà tiān de yáng ròu jiǎo zi tài hǎo chī le chī zhe chī zhe jiù chī le sān shí ge", "Sủi cảo thịt cừu hôm đó ngon quá, ăn một hồi đã hết ba mươi cái."],
+    ["这篇小说写得太无聊了，___。", "zhè piān xiǎo shuō xiě de tài wú liáo le _", "V着V着", "这篇小说写得太无聊了，我看着看着就睡着了。", "zhè piān xiǎo shuō xiě de tài wú liáo le wǒ kàn zhe kàn zhe jiù shuì zháo le", "Truyện này viết chán quá, tôi đọc một lúc là ngủ mất."]
+   ]
+  },
+  {
+   "ten": ["一……就……", "Hễ … là …; vừa … đã …"],
+   "mau": "一 + A，就 + B",
+   "giaiThich": "Cấu trúc \"一……就……\" biểu thị hai việc xảy ra liền nhau; chủ ngữ hai việc có thể giống hoặc khác. Cấu trúc này còn mang nghĩa \"要是……就……\": sau 一 là điều kiện, sau 就 là tình huống xảy ra với điều kiện đó.",
+   "viDu": [
+    ["100年前，塑料一出现就受到人们的普遍欢迎。", "yībǎi nián qián sù liào yī chū xiàn jiù shòu dào rén men de pǔ biàn huān yíng", "100 năm trước, nhựa vừa xuất hiện đã được mọi người ưa chuộng."],
+    ["等女儿一回来我就告诉她这个好消息。", "děng nǚ ér yī huí lai wǒ jiù gào su tā zhè ge hǎo xiāo xi", "Con gái vừa về là tôi báo tin vui này ngay."],
+    ["儿子小时候一说话就脸红，回答老师问题的时候声音也很小，我当时很为他担心。", "ér zi xiǎo shí hou yī shuō huà jiù liǎn hóng huí dá lǎo shī wèn tí de shí hou shēng yīn yě hěn xiǎo wǒ dāng shí hěn wèi tā dān xīn", "Hồi nhỏ con trai tôi hễ nói là đỏ mặt, trả lời thầy cô cũng nói rất nhỏ, lúc đó tôi lo cho nó lắm."],
+    ["父母必须让孩子从小就知道，不是所有的东西一哭就能得到。", "fù mǔ bì xū ràng hái zi cóng xiǎo jiù zhī dào bù shì suǒ yǒu de dōng xi yī kū jiù néng dé dào", "Bố mẹ phải cho con biết từ nhỏ rằng không phải thứ gì cứ khóc là có."],
+    ["妈妈一进房间，他就把手机装了起来。", "mā ma yī jìn fáng jiān tā jiù bǎ shǒu jī zhuāng le qi lai", "Mẹ vừa vào phòng là cậu ta cất điện thoại đi."]
+   ],
+   "luyen": [
+    ["明天我要去上海出差，___。", "míng tiān wǒ yào qù Shàng hǎi chū chāi _", "一……就……", "明天我要去上海出差，一到上海就给你打电话。", "míng tiān wǒ yào qù Shàng hǎi chū chāi yī dào Shàng hǎi jiù gěi nǐ dǎ diàn huà", "Mai tôi đi Thượng Hải công tác, đến Thượng Hải là gọi bạn ngay."],
+    ["张阿姨还是不适应北方的气候，___。", "Zhāng ā yí hái shi bù shì yìng běi fāng de qì hòu _", "一……就……", "张阿姨还是不适应北方的气候，一到冬天就感冒。", "Zhāng ā yí hái shi bù shì yìng běi fāng de qì hòu yī dào dōng tiān jiù gǎn mào", "Cô Trương vẫn chưa quen khí hậu phương Bắc, cứ đến mùa đông là bị cảm."],
+    ["马经理上午去开会了，___。", "Mǎ jīng lǐ shàng wǔ qù kāi huì le _", "一……就……", "马经理上午去开会了，他一回来我就告诉他。", "Mǎ jīng lǐ shàng wǔ qù kāi huì le tā yī huí lai wǒ jiù gào su tā", "Giám đốc Mã sáng nay đi họp, anh ấy về là tôi báo ngay."]
+   ]
+  },
+  {
+   "ten": ["究竟", "Rốt cuộc"],
+   "mau": "究竟 + câu hỏi；究竟 + 谁/什么…",
+   "giaiThich": "究竟 là phó từ, dùng trong câu hỏi hoặc câu không hỏi có từ nghi vấn, biểu thị truy hỏi, làm giọng hỏi mạnh hơn, hay dùng trong văn viết. Nếu chủ ngữ là đại từ nghi vấn thì 究竟 chỉ đứng trước chủ ngữ.",
+   "viDu": [
+    ["究竟哪个季节去丽江旅游比较好呢？", "jiū jìng nǎ ge jì jié qù Lì jiāng lǚ yóu bǐ jiào hǎo ne", "Rốt cuộc mùa nào đi Lệ Giang thì hay hơn?"],
+    ["随着科学技术的发展，很多问题已经得到解决。但有些问题我们仍然无法回答，例如，生命究竟从哪里来？", "suí zhe kē xué jì shù de fā zhǎn hěn duō wèn tí yǐ jīng dé dào jiě jué dàn yǒu xiē wèn tí wǒ men réng rán wú fǎ huí dá lì rú shēng mìng jiū jìng cóng nǎ lǐ lái", "Cùng với sự phát triển của khoa học kỹ thuật, nhiều vấn đề đã được giải quyết. Nhưng có những câu ta vẫn chưa trả lời được, như sự sống rốt cuộc từ đâu mà ra?"],
+    ["学习时，不仅要知道答案是什么，还要弄清楚答案究竟是怎么得来的，只有这样，才能把问题真正弄懂。", "xué xí shí bù jǐn yào zhī dào dá àn shì shén me hái yào nòng qīng chu dá àn jiū jìng shì zěn me dé lái de zhǐ yǒu zhè yàng cái néng bǎ wèn tí zhēn zhèng nòng dǒng", "Khi học, không chỉ biết đáp án là gì mà còn phải làm rõ rốt cuộc đáp án có được thế nào, chỉ như vậy mới thật sự hiểu vấn đề."]
+   ],
+   "luyen": [
+    ["___，不同的人可能有不同的理解。", "_ bù tóng de rén kě néng yǒu bù tóng de lǐ jiě", "究竟", "幸福究竟是什么，不同的人可能有不同的理解。", "xìng fú jiū jìng shì shén me bù tóng de rén kě néng yǒu bù tóng de lǐ jiě", "Hạnh phúc rốt cuộc là gì, mỗi người có thể hiểu một khác."],
+    ["我想试试网站上说的这个方法，___。", "wǒ xiǎng shì shi wǎng zhàn shang shuō de zhè ge fāng fǎ _", "究竟", "我想试试网站上说的这个方法，看看它究竟有没有用。", "wǒ xiǎng shì shi wǎng zhàn shang shuō de zhè ge fāng fǎ kàn kan tā jiū jìng yǒu méi yǒu yòng", "Tôi muốn thử cách nói trên trang web, xem rốt cuộc nó có tác dụng không."],
+    ["最近每天来店里的顾客不超过20个，___。", "zuì jìn měi tiān lái diàn li de gù kè bù chāo guò èrshí ge _", "究竟", "最近每天来店里的顾客不超过20个，究竟是什么原因呢？", "zuì jìn měi tiān lái diàn li de gù kè bù chāo guò èrshí ge jiū jìng shì shén me yuán yīn ne", "Dạo này mỗi ngày khách đến tiệm không quá 20 người, rốt cuộc là vì sao?"]
+   ]
+  },
+  {
+   "ten": ["起来", "Lên; bắt đầu…; (xét về mặt nào) thì…"],
+   "mau": "động từ + 起来",
+   "giaiThich": "起来 là động từ, đứng sau động từ khác làm bổ ngữ xu hướng: chỉ hướng động tác từ dưới lên; nghĩa mở rộng là động tác bắt đầu và tiếp diễn; còn biểu thị người nói đánh giá người hay vật về một mặt nào đó (听起来, 看起来).",
+   "viDu": [
+    ["你先把桌子上的东西拿起来，我擦完之后你再放下来。", "nǐ xiān bǎ zhuō zi shang de dōng xi ná qi lai wǒ cā wán zhī hòu nǐ zài fàng xia lai", "Bạn nhấc đồ trên bàn lên trước, tôi lau xong bạn hãy đặt xuống."],
+    ["邻居小王最近一定遇到了很多开心的事，你听，他又唱起来了。", "lín jū Xiǎo Wáng zuì jìn yī dìng yù dào le hěn duō kāi xīn de shì nǐ tīng tā yòu chàng qi lai le", "Tiểu Vương hàng xóm dạo này chắc gặp nhiều chuyện vui, bạn nghe xem, anh ấy lại cất tiếng hát rồi."],
+    ["比如你跟上海人对话时，会发现上海话听起来就像外语一样。", "bǐ rú nǐ gēn Shàng hǎi rén duì huà shí huì fā xiàn Shàng hǎi huà tīng qi lai jiù xiàng wài yǔ yī yàng", "Ví dụ khi nói chuyện với người Thượng Hải, bạn sẽ thấy tiếng Thượng Hải nghe như ngoại ngữ."]
+   ],
+   "luyen": [
+    ["我本来以为做生意很简单，___。", "wǒ běn lái yǐ wéi zuò shēng yi hěn jiǎn dān _", "起来", "我本来以为做生意很简单，没想到做起来这么难。", "wǒ běn lái yǐ wéi zuò shēng yi hěn jiǎn dān méi xiǎng dào zuò qi lai zhè me nán", "Tôi vốn tưởng làm ăn đơn giản, không ngờ bắt tay vào làm lại khó đến thế."],
+    ["公园里每天都有很多老人唱京剧，___。", "gōng yuán li měi tiān dōu yǒu hěn duō lǎo rén chàng jīng jù _", "起来", "公园里每天都有很多老人唱京剧，听起来很有味道。", "gōng yuán li měi tiān dōu yǒu hěn duō lǎo rén chàng jīng jù tīng qi lai hěn yǒu wèi dào", "Trong công viên ngày nào cũng có nhiều cụ hát Kinh kịch, nghe rất có hồn."],
+    ["他的汉语语法虽然有点儿小错误，___。", "tā de Hàn yǔ yǔ fǎ suī rán yǒu diǎnr _ xiǎo cuò wù _", "起来", "他的汉语语法虽然有点儿小错误，但说起来很流利。", "tā de Hàn yǔ yǔ fǎ suī rán yǒu diǎnr _ xiǎo cuò wù dàn shuō qi lai hěn liú lì", "Ngữ pháp tiếng Trung của anh ấy tuy có lỗi nhỏ, nhưng nói rất trôi chảy."]
+   ]
+  },
+  {
+   "ten": ["V+起", "Nhắc đến, nói đến…"],
+   "mau": "说起/谈起/讲起/问起/提起/聊起/回忆起 + danh từ",
+   "giaiThich": "Cấu trúc \"V+起\" biểu thị động tác liên quan đến sự vật nào đó; động từ thường là một số ít ngoại động từ như 说, 谈, 讲, 问, 提, 聊, 回忆. Sau \"V+起\" thường có danh từ.",
+   "viDu": [
+    ["说起吃的东西，给我印象最深的是湖南菜。", "shuō qǐ chī de dōng xi gěi wǒ yìn xiàng zuì shēn de shì Hú nán cài", "Nhắc đến đồ ăn, ấn tượng nhất với tôi là món Hồ Nam."],
+    ["聊起那场网球比赛，他们俩就兴奋得停不下来了。", "liáo qǐ nà chǎng wǎng qiú bǐ sài tā men liǎ jiù xīng fèn de tíng bu xià lái le", "Nói đến trận quần vợt đó, hai người họ phấn khích nói mãi không dừng."],
+    ["要是有人问起那件事，你就告诉他你还没接到通知，也不清楚怎么回事。", "yào shi yǒu rén wèn qǐ nà jiàn shì nǐ jiù gào su tā nǐ hái méi jiē dào tōng zhī yě bù qīng chu zěn me huí shì", "Nếu có ai hỏi đến chuyện đó, bạn cứ nói chưa nhận được thông báo, cũng không rõ chuyện gì."]
+   ],
+   "luyen": [
+    ["___，大家总是有说不完的话。", "_ dà jiā zǒng shì yǒu shuō bu wán de huà", "V+起", "每次谈起大学生活，大家总是有说不完的话。", "měi cì tán qǐ dà xué shēng huó dà jiā zǒng shì yǒu shuō bu wán de huà", "Mỗi lần nhắc đến thời đại học, mọi người lại có chuyện nói mãi không hết."],
+    ["看着这些可爱的孩子，___。", "kàn zhe zhè xiē kě ài de hái zi _", "V+起", "看着这些可爱的孩子，我想起了自己的小时候。", "kàn zhe zhè xiē kě ài de hái zi wǒ xiǎng qǐ le zì jǐ de xiǎo shí hou", "Nhìn những đứa trẻ đáng yêu này, tôi nhớ lại tuổi thơ của mình."],
+    ["尽管已经过去十多年了，___。", "jǐn guǎn yǐ jīng guò qù shí duō nián le _", "V+起", "尽管已经过去十多年了，他每次提起那件事还是很难过。", "jǐn guǎn yǐ jīng guò qù shí duō nián le tā měi cì tí qǐ nà jiàn shì hái shi hěn nán guò", "Dù đã hơn mười năm, mỗi lần nhắc đến chuyện đó anh ấy vẫn rất buồn."]
+   ]
+  }
+ ],
+ "soSanh": [
+  {
+   "tu": ["究竟", "到底"],
+   "sauNguPhap": 3,
+   "giong": "Đều là phó từ, dùng trong câu hỏi hoặc câu không hỏi có từ nghi vấn, biểu thị truy hỏi, làm giọng hỏi mạnh hơn. Nếu chủ ngữ là đại từ nghi vấn thì cả hai chỉ đứng trước chủ ngữ.",
+   "viDuGiong": [
+    ["无论做什么事情，只有试过才知道究竟/到底能不能成功。", "wú lùn zuò shén me shì qing zhǐ yǒu shì guo cái zhī dào jiū jìng dào dǐ néng bu néng chéng gōng", "Làm việc gì cũng phải thử mới biết rốt cuộc có thành công không."],
+    ["人的一生中，究竟什么是最重要的？", "rén de yī shēng zhōng jiū jìng shén me shì zuì zhòng yào de", "Trong đời người, rốt cuộc điều gì là quan trọng nhất?"]
+   ],
+   "khac": [
+    {"y": "到底 còn làm động từ, nghĩa \"đến cùng, đến đích\"; 究竟 không dùng như vậy.", "viDu": [["你耐心点儿！这个电影得看到底，才能知道那件事情的原因。", "nǐ nài xīn diǎnr _ zhè ge diàn yǐng děi kàn dào dǐ cái néng zhī dào nà jiàn shì qing de yuán yīn", "Kiên nhẫn chút! Phim này phải xem đến cuối mới biết nguyên nhân chuyện đó."], ["我们已经做了这么多努力了，一定要把这个计划坚持到底，现在放弃太可惜了。", "wǒ men yǐ jīng zuò le zhè me duō nǔ lì le yī dìng yào bǎ zhè ge jì huà jiān chí dào dǐ xiàn zài fàng qì tài kě xī le", "Chúng ta đã cố gắng nhiều thế rồi, nhất định phải theo kế hoạch đến cùng, bỏ bây giờ thì tiếc quá."]]}
+   ],
+   "baiTap": [
+    ["这场比赛太精彩了，你猜___谁能先进球？", "zhè chǎng bǐ sài tài jīng cǎi le nǐ cāi _ shéi néng xiān jìn qiú", [true, true]],
+    ["她决心一定要将减肥进行___。", "tā jué xīn yī dìng yào jiāng jiǎn féi jìn xíng _", [false, true]],
+    ["这个题我做了三遍，可每次算出来的答案都不一样，真奇怪，___是哪儿出问题了？", "zhè ge tí wǒ zuò le sān biàn kě měi cì suàn chu lai de dá àn dōu bù yī yàng zhēn qí guài _ shì nǎr _ chū wèn tí le", [true, true]],
+    ["无论做什么事情都不会很容易就成功，只有坚持___，才有会有希望。", "wú lùn zuò shén me shì qing dōu bù huì hěn róng yì jiù chéng gōng zhǐ yǒu jiān chí _ cái yǒu huì yǒu xī wàng", [false, true]],
+    ["生气多是由误会引起的，因此当你觉得自己要生气的时候，最好先弄清楚___是怎么回事。", "shēng qì duō shì yóu wù huì yǐn qǐ de yīn cǐ dāng nǐ jué de zì jǐ yào shēng qì de shí hou zuì hǎo xiān nòng qīng chu _ shì zěn me huí shì", [true, true]]
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo bài khoá",
+   "cau": [
+    ["朋友因为什么事情担心？他们是怎么解决的？", "péng you yīn wèi shén me shì qing dān xīn tā men shì zěn me jiě jué de", "担心车开着开着没油了。小张说过了长江大桥往右一拐就有加油站。", "dān xīn chē kāi zhe kāi zhe méi yóu le Xiǎo Zhāng shuō guò le Cháng jiāng Dà qiáo wǎng yòu yī guǎi jiù yǒu jiā yóu zhàn", "Lo xe đang chạy hết xăng. Tiểu Trương nói qua cầu Trường Giang rẽ phải là có trạm xăng."],
+    ["小张坐的航班时间发生了什么变化？他们大约多长时间能到达机场？", "Xiǎo Zhāng zuò de háng bān shí jiān fā shēng le shén me biàn huà tā men dà yuē duō cháng shí jiān néng dào dá jī chǎng", "航班本来是十点的，推迟了一个小时。加完油上高速公路，大约半个小时就到了。", "háng bān běn lái shì shí diǎn de tuī chí le yī ge xiǎo shí jiā wán yóu shàng gāo sù gōng lù dà yuē bàn ge xiǎo shí jiù dào le", "Chuyến bay vốn lúc mười giờ, hoãn một tiếng. Đổ xăng xong lên cao tốc, khoảng nửa tiếng là tới."],
+    ["孙月和丈夫为什么想带女儿去旅行？他们准备去哪儿旅行？", "Sūn Yuè hé zhàng fu wèi shén me xiǎng dài nǚ ér qù lǚ xíng tā men zhǔn bèi qù nǎr _ lǚ xíng", "因为女儿平时课很多，一直想去旅行但没时间。他们准备去广西。", "yīn wèi nǚ ér píng shí kè hěn duō yī zhí xiǎng qù lǚ xíng dàn méi shí jiān tā men zhǔn bèi qù Guǎng xī", "Vì ngày thường con học nhiều, luôn muốn đi chơi mà không có thời gian. Họ định đi Quảng Tây."],
+    ["他们想在什么时候告诉女儿去旅行这个消息？为什么？", "tā men xiǎng zài shén me shí hou gào su nǚ ér qù lǚ xíng zhè ge xiāo xi wèi shén me", "中午在饭店吃烤鸭，祝贺她考试成绩都合格的时候。因为那时候告诉她，她会更开心。", "zhōng wǔ zài fàn diàn chī kǎo yā zhù hè tā kǎo shì chéng jì dōu hé gé de shí hou yīn wèi nà shí hou gào su tā tā huì gèng kāi xīn", "Trưa khi đi ăn vịt quay chúc mừng con thi đều đạt. Vì lúc đó báo thì con sẽ vui hơn."],
+    ["安娜这次去丽江找的那个导游怎么样？", "Ān nà zhè cì qù Lì jiāng zhǎo de nà ge dǎo yóu zěn me yàng", "她一路上讲了很多有趣的笑话，还帮安娜找到了存包的钥匙。", "tā yī lù shang jiǎng le hěn duō yǒu qù de xiào hua hái bāng Ān nà zhǎo dào le cún bāo de yào shi", "Cô kể nhiều chuyện cười thú vị suốt đường, còn giúp Anna tìm lại chìa khoá tủ gửi đồ."],
+    ["为什么丽江值得去旅游？什么时候去那里旅游最好？", "wèi shén me Lì jiāng zhí de qù lǚ yóu shén me shí hou qù nà lǐ lǚ yóu zuì hǎo", "因为那里四季的风景都很美，环境保护得也很好。最美的是春天和秋天，但人多；12月到第二年3月去，交通和吃、住都很便宜。", "yīn wèi nà lǐ sì jì de fēng jǐng dōu hěn měi huán jìng bǎo hù de yě hěn hǎo zuì měi de shì chūn tiān hé qiū tiān dàn rén duō shí'èr yuè dào dì èr nián sān yuè qù jiāo tōng hé chī zhù dōu hěn pián yi", "Vì phong cảnh bốn mùa đều đẹp, môi trường giữ gìn tốt. Đẹp nhất là xuân và thu nhưng đông người; đi từ tháng 12 đến tháng 3 năm sau thì đi lại, ăn ở đều rẻ."],
+    ["要是你三四月份从北方坐火车到南方旅行，路上的风景会有哪些变化？为什么？", "yào shi nǐ sān sì yuè fèn cóng běi fāng zuò huǒ chē dào nán fāng lǚ xíng lù shang de fēng jǐng huì yǒu nǎ xiē biàn huà wèi shén me", "窗外的树一棵一棵地变绿，北方也许还下着雪，南方已经到处都是绿色了。因为中国南北距离很远，气候有很大区别。", "chuāng wài de shù yī kē yī kē de biàn lǜ běi fāng yě xǔ hái xià zhe xuě nán fāng yǐ jīng dào chù dōu shì lǜ sè le yīn wèi Zhōng guó nán běi jù lí hěn yuǎn qì hòu yǒu hěn dà qū bié", "Cây ngoài cửa sổ lần lượt xanh dần, phương Bắc có thể còn tuyết, phương Nam đã xanh khắp nơi. Vì Trung Quốc nam bắc cách xa, khí hậu khác nhiều."],
+    ["一个北方人跟上海人对话时，可能会遇到什么问题？", "yī ge běi fāng rén gēn Shàng hǎi rén duì huà shí kě néng huì yù dào shén me wèn tí", "可能会听不懂，上海话听起来就像外语一样。", "kě néng huì tīng bu dǒng Shàng hǎi huà tīng qi lai jiù xiàng wài yǔ yī yàng", "Có thể nghe không hiểu, tiếng Thượng Hải nghe như ngoại ngữ."],
+    ["对“我”来说，旅行有哪些好处？", "duì wǒ lái shuō lǚ xíng yǒu nǎ xiē hǎo chù", "旅行能丰富经历，是很好的减压方法，最重要的是能尝到各地有名的小吃。", "lǚ xíng néng fēng fù jīng lì shì hěn hǎo de jiǎn yā fāng fǎ zuì zhòng yào de shì néng cháng dào gè dì yǒu míng de xiǎo chī", "Du lịch làm phong phú trải nghiệm, là cách giảm áp lực tốt, quan trọng nhất là được nếm món ăn vặt nổi tiếng các nơi."],
+    ["旅行中什么东西给“我”的印象最深？它有哪些特点？", "lǚ xíng zhōng shén me dōng xi gěi wǒ de yìn xiàng zuì shēn tā yǒu nǎ xiē tè diǎn", "湖南菜。它的特点是辣，主要是咸辣、香辣和酸辣。", "Hú nán cài tā de tè diǎn shì là zhǔ yào shì xián là xiāng là hé suān là", "Món Hồ Nam. Đặc điểm là cay, chủ yếu mặn cay, thơm cay và chua cay."]
+   ]
+  },
+  {
+   "loai": "ke-lai",
+   "tieuDe": "Kể lại bài khoá (đóng vai nhân vật)",
+   "cau": [
+    ["你别担心，航班本来是十点，……", "nǐ bié dān xīn háng bān běn lái shì shí diǎn _", "Bài khoá 1 · vai Tiểu Trương"],
+    ["你看咱们的女儿多辛苦啊，平时有那么多课，……", "nǐ kàn zán men de nǚ ér duō xīn kǔ a píng shí yǒu nà me duō kè _", "Bài khoá 2 · vai người chồng"],
+    ["这是我这次去丽江旅行时的照片，……", "zhè shì wǒ zhè cì qù Lì jiāng lǚ xíng shí de zhào piàn _", "Bài khoá 3 · vai Anna"]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": ["合格", "航班", "对话", "可怜", "旅行"],
+     "cau": [
+      ["乘客，您好！我们很抱歉地通知您，由于天气原因，您乘坐的CA1864___推迟起飞。", "chéng kè nín hǎo wǒ men hěn bào qiàn de tōng zhī nín yóu yú tiān qì yuán yīn nín chéng zuò de yībāliùsì _ tuī chí qǐ fēi", "航班", "Kính chào quý khách! Chúng tôi rất tiếc thông báo, do thời tiết, chuyến bay CA1864 của quý khách bị hoãn cất cánh."],
+      ["我走在回家的路上，突然发现商店门口有一只___的小狗，我心里一软，就把它抱回了家。", "wǒ zǒu zài huí jiā de lù shang tū rán fā xiàn shāng diàn mén kǒu yǒu yī zhī _ de xiǎo gǒu wǒ xīn li yī ruǎn jiù bǎ tā bào huí le jiā", "可怜", "Trên đường về nhà, tôi bỗng thấy trước cửa hàng có một chú chó nhỏ tội nghiệp, lòng mềm lại, tôi bế nó về nhà."],
+      ["欢迎大家来到美丽的海南，___中有任何事您都可以找我商量，希望我的服务能让您满意。", "huān yíng dà jiā lái dào měi lì de Hǎi nán _ zhōng yǒu rèn hé shì nín dōu kě yǐ zhǎo wǒ shāng liang xī wàng wǒ de fú wù néng ràng nín mǎn yì", "旅行", "Chào mừng mọi người đến Hải Nam xinh đẹp, trong chuyến đi có việc gì cứ bàn với tôi, mong dịch vụ của tôi làm quý khách hài lòng."],
+      ["“活到老，学到老”。在现代社会中，我们必须坚持学习。努力获得新的知识，才能适应社会的发展速度，做一个___的现代人。", "huó dào lǎo xué dào lǎo zài xiàn dài shè huì zhōng wǒ men bì xū jiān chí xué xí nǔ lì huò dé xīn de zhī shi cái néng shì yìng shè huì de fā zhǎn sù dù zuò yī ge _ de xiàn dài rén", "合格", "\"Sống đến già, học đến già\". Trong xã hội hiện đại, ta phải kiên trì học tập, cố gắng có kiến thức mới mới theo kịp tốc độ phát triển, làm một người hiện đại đạt chuẩn."],
+      ["上午来应聘的那个小伙子是学电子技术的，成绩很优秀，通过面试时和他的___，感觉他的性格也不错，我觉得他挺适合这份工作的。", "shàng wǔ lái yìng pìn de nà ge xiǎo huǒ zi shì xué diàn zǐ jì shù de chéng jì hěn yōu xiù tōng guò miàn shì shí hé tā de _ gǎn jué tā de xìng gé yě bù cuò wǒ jué de tā tǐng shì hé zhè fèn gōng zuò de", "对话", "Chàng trai đến ứng tuyển sáng nay học kỹ thuật điện tử, thành tích rất tốt, qua cuộc trò chuyện khi phỏng vấn thấy tính cách cũng khá, tôi thấy cậu ấy khá hợp công việc này."]
+     ]
+    },
+    {
+     "tu": ["祝贺", "笑话", "打扮", "普通话", "推迟"],
+     "cau": [
+      ["A：你的___水平考试考得怎么样？B：我这次没考，因为我错过了报名时间，只能等下次了。", "nǐ de _ shuǐ píng kǎo shì kǎo de zěn me yàng wǒ zhè cì méi kǎo yīn wèi wǒ cuò guò le bào míng shí jiān zhǐ néng děng xià cì le", "普通话", "A: Kỳ thi trình độ tiếng phổ thông của bạn thế nào? B: Lần này tôi không thi, vì lỡ hạn đăng ký, đành đợi lần sau."],
+      ["A：今晚我穿这条裙子怎么样？今年最流行的。B：很漂亮，不过我觉得这种___参加正式的舞会可能还是不太合适。", "jīn wǎn wǒ chuān zhè tiáo qún zi zěn me yàng jīn nián zuì liú xíng de hěn piào liang bù guò wǒ jué de zhè zhǒng _ cān jiā zhèng shì de wǔ huì kě néng hái shi bù tài hé shì", "打扮", "A: Tối nay mình mặc váy này thế nào? Mốt nhất năm nay đấy. B: Rất đẹp, nhưng mình thấy kiểu ăn mặc này đi dạ hội trang trọng chắc không hợp lắm."],
+      ["A：小高，听说你出国的时间___了？B：是的，我的签证还没有办好，大概得10月底才能走。", "Xiǎo Gāo tīng shuō nǐ chū guó de shí jiān _ le shì de wǒ de qiān zhèng hái méi yǒu bàn hǎo dà gài děi shí yuè dǐ cái néng zǒu", "推迟", "A: Tiểu Cao, nghe nói ngày bạn ra nước ngoài bị lùi lại à? B: Đúng, thị thực của tôi chưa xong, chắc cuối tháng 10 mới đi được."],
+      ["A：这次活动非常成功，我们顺利完成了公司交给的任务。B：辛苦了，___你们！来，干一杯！", "zhè cì huó dòng fēi cháng chéng gōng wǒ men shùn lì wán chéng le gōng sī jiāo gěi de rèn wu xīn kǔ le _ nǐ men lái gān yī bēi", "祝贺", "A: Hoạt động lần này rất thành công, chúng tôi đã hoàn thành suôn sẻ nhiệm vụ công ty giao. B: Vất vả rồi, chúc mừng các bạn! Nào, cạn một ly!"],
+      ["A：你这一肚子的___，都是从哪儿听来的？B：有个网站上有很多，看到有趣的我就记下来。我把网址发给你，你也去看看吧。", "nǐ zhè yī dù zi de _ dōu shì cóng nǎr _ tīng lái de yǒu ge wǎng zhàn shang yǒu hěn duō kàn dào yǒu qù de wǒ jiù jì xia lai wǒ bǎ wǎng zhǐ fā gěi nǐ nǐ yě qù kàn kan ba", "笑话", "A: Cả bụng chuyện cười của bạn nghe từ đâu ra vậy? B: Có một trang web có nhiều lắm, thấy cái nào hay là tôi ghi lại. Tôi gửi địa chỉ cho bạn, bạn cũng vào xem nhé."]
+     ]
+    }
+   ]
+  }
+ ],
+ "moRong": {
+  "chu": "格",
+  "tu": [["性格", "xìng gé"], ["价格", "jià gé"], ["表格", "biǎo gé"], ["合格", "hé gé"], ["严格", "yán gé"]],
+  "viDu": [
+   ["我的性格很像我父亲，我的理想就是做一个像父亲那样的医生。", "wǒ de xìng gé hěn xiàng wǒ fù qīn wǒ de lǐ xiǎng jiù shì zuò yī ge xiàng fù qīn nà yàng de yī shēng", "Tính tôi rất giống bố, ước mơ của tôi là làm một bác sĩ như bố."],
+   ["我想租一个窗户向南、阳光好的房间，附近最好有超市和医院。当然，价格也要合适。", "wǒ xiǎng zū yī ge chuāng hu xiàng nán yáng guāng hǎo de fáng jiān fù jìn zuì hǎo yǒu chāo shì hé yī yuàn dāng rán jià gé yě yào hé shì", "Tôi muốn thuê một phòng cửa sổ hướng nam, nhiều nắng, gần đó tốt nhất có siêu thị và bệnh viện. Tất nhiên giá cũng phải hợp lý."],
+   ["如果您想办信用卡的话，得先填一下这张表格。", "rú guǒ nín xiǎng bàn xìn yòng kǎ de huà děi xiān tián yī xià zhè zhāng biǎo gé", "Nếu quý khách muốn làm thẻ tín dụng, trước hết phải điền mẫu đơn này."],
+   ["一个合格的公司管理者，一定要允许其他人有反对意见。", "yī ge hé gé de gōng sī guǎn lǐ zhě yī dìng yào yǔn xǔ qí tā rén yǒu fǎn duì yì jiàn", "Một nhà quản lý công ty đạt chuẩn nhất định phải cho phép người khác có ý kiến phản đối."],
+   ["严格地说，地球应该叫“水球”，这是因为从地图上看，大约71%的地方都是蓝色的海洋。", "yán gé de shuō dì qiú yīng gāi jiào shuǐ qiú zhè shì yīn wèi cóng dì tú shang kàn dà yuē bǎifēnzhīqīshíyī de dì fang dōu shì lán sè de hǎi yáng", "Nói cho chính xác, Trái Đất nên gọi là \"Trái Nước\", vì trên bản đồ khoảng 71% là biển xanh."]
+  ],
+  "baiTap": {
+   "tu": ["严格", "表格", "合格", "性格", "价格"],
+   "cau": [
+    ["抱歉，这张___您填得不对，请稍等一下，我再拿一张新的给您，请您重新填写一下。", "bào qiàn zhè zhāng _ nín tián de bù duì qǐng shāo děng yī xià wǒ zài ná yī zhāng xīn de gěi nín qǐng nín chóng xīn tián xiě yī xià", "表格", "Xin lỗi, tờ đơn này quý khách điền chưa đúng, xin đợi chút, tôi lấy tờ mới, mời quý khách điền lại."],
+    ["只要他这次考试的成绩都___，就可以进入高级班学习。", "zhǐ yào tā zhè cì kǎo shì de chéng jì dōu _ jiù kě yǐ jìn rù gāo jí bān xué xí", "合格", "Chỉ cần lần thi này đều đạt, cậu ấy sẽ được vào lớp cao cấp."],
+    ["这家酒店除了房间有点儿小以外，其他方面都还不错，房间里很干净，可以免费上网，___也比较低，对学生来说非常合适。", "zhè jiā jiǔ diàn chú le fáng jiān yǒu diǎnr _ xiǎo yǐ wài qí tā fāng miàn dōu hái bù cuò fáng jiān li hěn gān jìng kě yǐ miǎn fèi shàng wǎng _ yě bǐ jiào dī duì xué sheng lái shuō fēi cháng hé shì", "价格", "Khách sạn này ngoài phòng hơi nhỏ thì mọi mặt khác đều khá, phòng sạch, có mạng miễn phí, giá cũng khá thấp, rất hợp với học sinh sinh viên."],
+    ["他平时就对自己要求很___，尤其是赛前那个星期，他每天都会把全部动作练习好几遍，希望在比赛中做到最好。", "tā píng shí jiù duì zì jǐ yāo qiú hěn _ yóu qí shì sài qián nà ge xīng qī tā měi tiān dōu huì bǎ quán bù dòng zuò liàn xí hǎo jǐ biàn xī wàng zài bǐ sài zhōng zuò dào zuì hǎo", "严格", "Ngày thường anh ấy đã rất nghiêm khắc với bản thân, nhất là tuần trước khi thi, ngày nào cũng luyện toàn bộ động tác mấy lượt, mong thi đấu tốt nhất."],
+    ["他们两个是在国外旅游的时候认识的，他们俩的___都差不多，聊天儿也挺聊得来，所以很快就成了好朋友。", "tā men liǎng ge shì zài guó wài lǚ yóu de shí hou rèn shi de tā men liǎ de _ dōu chà bu duō liáo tiānr _ yě tǐng liáo de lái suǒ yǐ hěn kuài jiù chéng le hǎo péng you", "性格", "Hai người quen nhau khi du lịch nước ngoài, tính cách gần giống nhau, nói chuyện cũng hợp, nên nhanh chóng thành bạn thân."]
+   ]
+  }
+ },
+ "vanDung": {
+  "tieuDe": "Hỏi nhau về miền Nam và miền Bắc Trung Quốc; kể chuyến đi khó quên nhất",
+  "viDu": [
+   ["", "你都去过中国南方和北方的哪些城市？", "nǐ dōu qù guo Zhōng guó nán fāng hé běi fāng de nǎ xiē chéng shì", "Bạn đã đến những thành phố nào ở miền Nam và miền Bắc Trung Quốc?"],
+   ["", "在你的印象中，中国南方和北方的气候有什么不同？", "zài nǐ de yìn xiàng zhōng Zhōng guó nán fāng hé běi fāng de qì hòu yǒu shén me bù tóng", "Theo ấn tượng của bạn, khí hậu miền Nam và miền Bắc Trung Quốc khác nhau thế nào?"],
+   ["", "南方人和北方人说的普通话一样吗？", "nán fāng rén hé běi fāng rén shuō de pǔ tōng huà yī yàng ma", "Người miền Nam và miền Bắc nói tiếng phổ thông có giống nhau không?"],
+   ["", "在你们国家有没有像中国南方、北方这样区别比较大的地方？", "zài nǐ men guó jiā yǒu méi yǒu xiàng Zhōng guó nán fāng běi fāng zhè yàng qū bié bǐ jiào dà de dì fang", "Nước bạn có nơi nào khác nhau nhiều như miền Nam, miền Bắc Trung Quốc không?"],
+   ["", "哪次旅行是你最难忘的？", "nǎ cì lǚ xíng shì nǐ zuì nán wàng de", "Chuyến đi nào khó quên nhất với bạn?"]
+  ],
+  "cauTruc": [
+   ["机场网站上通知", "jī chǎng wǎng zhàn shang tōng zhī", "trang web sân bay thông báo"],
+   ["四季的风景都很美", "sì jì de fēng jǐng dōu hěn měi", "phong cảnh bốn mùa đều đẹp"],
+   ["成千上万的游客", "chéng qiān shàng wàn de yóu kè", "hàng nghìn hàng vạn du khách"],
+   ["有很大区别", "yǒu hěn dà qū bié", "khác nhau nhiều"],
+   ["各地有名的小吃", "gè dì yǒu míng de xiǎo chī", "món ăn vặt nổi tiếng các nơi"],
+   ["向目的地出发", "xiàng mù dì dì chū fā", "lên đường đến nơi đã chọn"],
+   ["给我印象最深的是", "gěi wǒ yìn xiàng zuì shēn de shì", "điều ấn tượng nhất với tôi là"],
+   ["精神百倍", "jīng shén bǎi bèi", "tinh thần phấn chấn"]
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": ["中国的少数民族", "Các dân tộc thiểu số của Trung Quốc"],
+  "noiDung": "Trung Quốc là quốc gia đa dân tộc gồm 56 dân tộc, trong đó người Hán chiếm hơn 90% dân số, là dân tộc đông nhất. 55 dân tộc còn lại như Mông Cổ, Tạng, Hồi… dân số đều khá ít, nên gọi là dân tộc thiểu số. Mỗi dân tộc có văn hoá và lịch sử riêng: mặc trang phục dân tộc riêng, đeo đồ trang sức tinh xảo, múa những điệu múa đẹp, ăn món ăn đặc sắc, nói tiếng của dân tộc mình, đón những lễ hội phong phú. Trung Quốc tuy có 56 dân tộc nhưng không chỉ có 56 thứ tiếng. Theo thống kê, hiện có hơn 80 ngôn ngữ đang được dùng. Trong đó 4 thứ chữ của dân tộc thiểu số được dùng nhiều nhất là chữ Choang, Duy Ngô Nhĩ, Mông Cổ và Tạng, điều này thấy được ngay trên tờ Nhân dân tệ.",
+  "cau": [["少数民族", "shǎo shù mín zú"], ["汉族", "Hàn zú"]]
+ }
+}

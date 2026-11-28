@@ -1,0 +1,88 @@
+{
+ "bai": 12,
+ "trang": [113, 122],
+ "anhCat": {
+  "bt-12-d1-A": [118, 0.234, 0.258, 0.449, 0.345],
+  "bt-12-d1-B": [118, 0.642, 0.256, 0.857, 0.343],
+  "bt-12-d1-C": [118, 0.235, 0.378, 0.45, 0.465],
+  "bt-12-d1-D": [118, 0.72, 0.371, 0.803, 0.469]
+ },
+ "nhom": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Mở rộng từ: 阴 + 天气 → 阴天, 晴 + 天气 → 晴天, 地铁 + 车站 → 地铁站. Điền từ mới vào câu",
+   "tu": ["阴天", "晴天", "地铁站"],
+   "cau": [
+    ["今天是个___，我们出去玩吧。", "晴天", "Hôm nay trời nắng đẹp, chúng ta ra ngoài chơi đi."],
+    ["现在___了，要下雨了，我们回家吧。", "阴天", "Trời âm u rồi, sắp mưa đấy, chúng ta về nhà thôi."],
+    ["我已经从___出来了，没看到你，你到哪儿了？", "地铁站", "Tôi ra khỏi ga tàu điện ngầm rồi mà không thấy bạn, bạn đến đâu rồi?"]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 1: chọn tranh hợp với câu",
+   "hinh": ["bt-12-d1-A", "bt-12-d1-B", "bt-12-d1-C", "bt-12-d1-D"],
+   "cau": [
+    ["你看，小狗跑得比他还快。", ["A", "B", "C", "D"], "B", "Bạn xem, chú chó chạy còn nhanh hơn cậu ấy. (tranh cậu bé chạy cùng chó)"],
+    ["他正开着车呢，你一会儿再打来吧。", ["A", "B", "C", "D"], "C", "Anh ấy đang lái xe, lát nữa bạn gọi lại nhé. (tranh người cầm vô lăng)"],
+    ["上午还是个大晴天，现在天就阴了。", ["A", "B", "C", "D"], "A", "Buổi sáng còn nắng to, giờ trời đã âm u rồi. (tranh mặt hồ trời âm u)"]
+   ]
+  },
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Đọc · Phần 2: chọn từ điền vào chỗ trống",
+   "tu": ["晴", "地铁", "楼", "从小", "完"],
+   "cau": [
+    ["我家就在电影院后面那个___里。", "楼", "Nhà tôi ở ngay trong tòa nhà phía sau rạp chiếu phim."],
+    ["他___就爱吃肉，不爱吃菜。", "从小", "Từ nhỏ cậu ấy đã thích ăn thịt, không thích ăn rau."],
+    ["女：你每天怎么上下班？男：我每天都坐___上下班。", "地铁", "Nữ: Hằng ngày bạn đi làm bằng gì? Nam: Ngày nào tôi cũng đi tàu điện ngầm đi làm."],
+    ["男：下午我们做什么？女：外面天气好，是个___天，我们去踢球吧。", "晴", "Nam: Chiều nay chúng ta làm gì? Nữ: Bên ngoài thời tiết đẹp, trời nắng, mình đi đá bóng đi."]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 3: chọn câu trả lời hợp (A–E)",
+   "chung": [
+    "我觉得比昨天好多了。",
+    "不太远，坐三站地铁就到了。",
+    "我喜欢游泳，每个星期天都跟爸爸去游泳。",
+    "我觉得红色的比黑色的好看多了。",
+    "他出去了，一会儿就回来。"
+   ],
+   "cau": [
+    ["你家离学校远不远？", ["A", "B", "C", "D", "E"], "B", "Nhà bạn có xa trường không? — Không xa lắm, đi tàu điện ngầm ba ga là tới."],
+    ["你小时候有什么爱好？", ["A", "B", "C", "D", "E"], "C", "Hồi nhỏ bạn có sở thích gì? — Tôi thích bơi, Chủ nhật nào cũng đi bơi với bố."],
+    ["你今天身体好一些了吗？", ["A", "B", "C", "D", "E"], "A", "Hôm nay bạn đỡ hơn chút nào chưa? — Tôi thấy đỡ hơn hôm qua nhiều rồi."],
+    ["这两个杯子哪个好看？", ["A", "B", "C", "D", "E"], "D", "Hai cái cốc này cái nào đẹp? — Tôi thấy cái màu đỏ đẹp hơn cái màu đen nhiều."]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc · Phần 4: đọc đoạn ngắn rồi chọn đáp án",
+   "cau": [
+    ["我觉得一个人旅游比跟朋友一起旅游好得多。一个人旅游，玩累了，我就在酒店休息，读读书，看看电视，休息好再出去。他为什么喜欢一个人旅游？", ["不会累", "有更多时间", "能做想做的事"], "C", "Tôi thấy đi du lịch một mình hay hơn đi với bạn nhiều. Đi một mình, chơi mệt thì về khách sạn nghỉ, đọc sách, xem ti vi, nghỉ khỏe rồi lại đi. Vì sao anh ấy thích đi du lịch một mình? — Vì có thể làm điều mình muốn."],
+    ["我经常走路去上学。但是今天是阴天，电视上说会下雨，所以我就坐地铁去学校了。坐地铁比走路快多了，我今天是第一个到教室的。他今天为什么很早就到学校了？", ["地铁很快", "今天没下雨", "他走路很快"], "A", "Tôi thường đi bộ đến trường. Nhưng hôm nay trời âm u, ti vi nói sẽ mưa nên tôi đi tàu điện ngầm. Đi tàu điện ngầm nhanh hơn đi bộ nhiều, hôm nay tôi là người đến lớp đầu tiên. Vì sao hôm nay cậu ấy đến trường sớm? — Vì tàu điện ngầm nhanh."],
+    ["我从小个子就高。上小学时，我就坐在教室最后面。到了中学，我还是比同学们高得多，所以老师就让我学习打篮球。老师为什么让他学习打篮球？", ["他爱打球", "他学习好", "他个子很高"], "C", "Từ nhỏ tôi đã cao. Hồi tiểu học tôi ngồi cuối lớp. Lên trung học tôi vẫn cao hơn các bạn nhiều, nên thầy cho tôi học bóng rổ. Vì sao thầy cho cậu ấy học bóng rổ? — Vì cậu ấy rất cao."]
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Viết · Phần 1: chọn bộ phận ghép thành chữ còn thiếu",
+   "luaChonThuong": true,
+   "cau": [
+    ["阴天：阴 = ？ + 月", ["A 阝", "B 日", "C 木", "D 十"], "A", "阴 = 阝 + 月"],
+    ["大楼：楼 = ？ + 娄", ["A 阝", "B 日", "C 木", "D 十"], "C", "楼 = 木 + 娄"],
+    ["小时候：时 = ？ + 寸", ["A 阝", "B 日", "C 木", "D 十"], "B", "时 = 日 + 寸"]
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Viết · Phần 2: viết chữ Hán theo pinyin trong ngoặc",
+   "cau": [
+    ["我（___）小就经常来这里玩。", "我从小就经常来这里玩。", "Từ nhỏ tôi đã thường đến đây chơi.", "Chữ cần viết đọc là cóng"],
+    ["坐（___）铁比坐公交车快多了。", "坐地铁比坐公交车快多了。", "Đi tàu điện ngầm nhanh hơn đi xe buýt nhiều.", "Chữ cần viết đọc là dì"],
+    ["小李个子（___）高啊！", "小李个子好高啊！", "Tiểu Lý cao quá!", "Chữ cần viết đọc là hǎo"]
+   ]
+  }
+ ]
+}

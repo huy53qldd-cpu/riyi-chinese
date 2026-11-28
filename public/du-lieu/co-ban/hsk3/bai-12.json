@@ -1,0 +1,5532 @@
+{
+ "loai": "bai-co-ban",
+ "version": 1,
+ "cap": 3,
+ "bai": 12,
+ "quyen": null,
+ "capNhatLuc": "2026-11-28",
+ "nguon": "Theo khung 新HSK教程 3 (New HSK Course 3), bài 12: chủ đề, từ mới, điểm ngữ pháp. Bài khoá, ví dụ, bài tập do Riyi soạn.",
+ "ten": {
+  "trung": "这个季节天气变化很快",
+  "pinyin": [
+   "zhè",
+   "ge",
+   "jì",
+   "jié",
+   "tiān",
+   "qì",
+   "biàn",
+   "huà",
+   "hěn",
+   "kuài"
+  ],
+  "viet": "Mùa này thời tiết thay đổi rất nhanh"
+ },
+ "buoi": [
+  {
+   "so": 1,
+   "ten": "Từ vựng",
+   "moTa": "Từ mới của bài, nghĩa theo ngữ cảnh, nhãn HSK 2025, câu kiểm tra"
+  },
+  {
+   "so": 2,
+   "ten": "Ngữ pháp",
+   "moTa": "Các điểm ngữ pháp, câu tự luyện, câu kiểm tra"
+  },
+  {
+   "so": 3,
+   "ten": "Chữ Hán",
+   "moTa": "Chữ HSK 3 mới của bài, chữ dễ nhầm, chữ đa âm, tập viết, câu kiểm tra"
+  },
+  {
+   "so": 4,
+   "ten": "Bài khoá",
+   "moTa": "Đọc bốn bài khoá, câu hỏi đọc hiểu"
+  },
+  {
+   "so": 5,
+   "ten": "Luyện tập",
+   "moTa": "Chọn từ điền, nối câu, đọc hiểu, trả lời câu hỏi dạng đề HSK 3"
+  },
+  {
+   "so": 6,
+   "ten": "Ôn tập",
+   "moTa": "Kiểm tra nhanh nghĩa, từ hay đi cùng nhau, đóng vai, văn hoá"
+  }
+ ],
+ "hoiThoai": [
+  {
+   "so": 1,
+   "am": null,
+   "boiCanh": {
+    "trung": "在街上，白家月和王一飞边走边聊。",
+    "pinyin": [
+     "zài",
+     "jiē",
+     "shang",
+     "",
+     "Bái",
+     "Jiā",
+     "yuè",
+     "hé",
+     "Wáng",
+     "Yī",
+     "fēi",
+     "biān",
+     "zǒu",
+     "biān",
+     "liáo",
+     ""
+    ],
+    "viet": "Trên phố, Bạch Gia Nguyệt và Vương Nhất Phi vừa đi vừa trò chuyện."
+   },
+   "cau": [
+    {
+     "trung": "王老师，春天真的来了！您看，街边的树都开花了。",
+     "pinyin": [
+      "Wáng",
+      "lǎo",
+      "shī",
+      "",
+      "chūn",
+      "tiān",
+      "zhēn",
+      "de",
+      "lái",
+      "le",
+      "",
+      "nín",
+      "kàn",
+      "",
+      "jiē",
+      "biān",
+      "de",
+      "shù",
+      "dōu",
+      "kāi",
+      "huā",
+      "le",
+      ""
+     ],
+     "nguoi": "白家月",
+     "viet": "Cô Vương ơi, mùa xuân đến thật rồi! Cô xem, cây bên đường đều nở hoa rồi.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "是啊，前几天还没开呢，这两天都开了。",
+     "pinyin": [
+      "shì",
+      "a",
+      "",
+      "qián",
+      "jǐ",
+      "tiān",
+      "hái",
+      "méi",
+      "kāi",
+      "ne",
+      "",
+      "zhè",
+      "liǎng",
+      "tiān",
+      "dōu",
+      "kāi",
+      "le",
+      ""
+     ],
+     "nguoi": "王一飞",
+     "viet": "Ừ, mấy hôm trước còn chưa nở, hai hôm nay đã nở hết rồi.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "fēi"
+     ]
+    },
+    {
+     "trung": "我听说公园里可以坐船，您坐过吗？",
+     "pinyin": [
+      "wǒ",
+      "tīng",
+      "shuō",
+      "gōng",
+      "yuán",
+      "li",
+      "kě",
+      "yǐ",
+      "zuò",
+      "chuán",
+      "",
+      "nín",
+      "zuò",
+      "guo",
+      "ma",
+      ""
+     ],
+     "ghiChuBienDieu": "可 đọc thành thanh 2 khi đứng trước thanh 3 (以).",
+     "nguoi": "白家月",
+     "viet": "Em nghe nói trong công viên có thể đi thuyền, cô đi bao giờ chưa ạ?",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "坐过。坐在船上看湖边的花，特别舒服。",
+     "pinyin": [
+      "zuò",
+      "guo",
+      "",
+      "zuò",
+      "zài",
+      "chuán",
+      "shang",
+      "kàn",
+      "hú",
+      "biān",
+      "de",
+      "huā",
+      "",
+      "tè",
+      "bié",
+      "shū",
+      "fu",
+      ""
+     ],
+     "nguoi": "王一飞",
+     "viet": "Cô đi rồi. Ngồi trên thuyền ngắm hoa ven hồ, dễ chịu lắm.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "fēi"
+     ]
+    },
+    {
+     "trung": "那我们今天下午一起去吧？",
+     "pinyin": [
+      "nà",
+      "wǒ",
+      "men",
+      "jīn",
+      "tiān",
+      "xià",
+      "wǔ",
+      "yī",
+      "qǐ",
+      "qù",
+      "ba",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (起).",
+     "nguoi": "白家月",
+     "viet": "Vậy chiều nay mình cùng đi nhé cô?",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "今天是工作日，我下午还有两节课，没有时间。",
+     "pinyin": [
+      "jīn",
+      "tiān",
+      "shì",
+      "gōng",
+      "zuò",
+      "rì",
+      "",
+      "wǒ",
+      "xià",
+      "wǔ",
+      "hái",
+      "yǒu",
+      "liǎng",
+      "jié",
+      "kè",
+      "",
+      "méi",
+      "yǒu",
+      "shí",
+      "jiān",
+      ""
+     ],
+     "ghiChuBienDieu": "有 đọc thành thanh 2 khi đứng trước thanh 3 (两).",
+     "nguoi": "王一飞",
+     "viet": "Hôm nay là ngày làm việc, chiều cô còn hai tiết dạy, không có thời gian.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "fēi"
+     ]
+    },
+    {
+     "trung": "那周末呢？周末公园里的人多不多？",
+     "pinyin": [
+      "nà",
+      "zhōu",
+      "mò",
+      "ne",
+      "",
+      "zhōu",
+      "mò",
+      "gōng",
+      "yuán",
+      "li",
+      "de",
+      "rén",
+      "duō",
+      "bù",
+      "duō",
+      ""
+     ],
+     "ghiChuBienDieu": "不 trong 多不多 đọc nhẹ (thanh nhẹ).",
+     "nguoi": "白家月",
+     "viet": "Thế cuối tuần thì sao ạ? Cuối tuần công viên có đông người không ạ?",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "会多一点儿。我们或者星期六去，或者星期天去，你来选吧。",
+     "pinyin": [
+      "huì",
+      "duō",
+      "yī",
+      "diǎnr",
+      "",
+      "",
+      "wǒ",
+      "men",
+      "huò",
+      "zhě",
+      "xīng",
+      "qī",
+      "liù",
+      "qù",
+      "",
+      "huò",
+      "zhě",
+      "xīng",
+      "qī",
+      "tiān",
+      "qù",
+      "",
+      "nǐ",
+      "lái",
+      "xuǎn",
+      "ba",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (点).",
+     "nguoi": "王一飞",
+     "viet": "Sẽ đông hơn một chút. Mình đi thứ bảy hoặc chủ nhật, em chọn đi.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "fēi"
+     ]
+    },
+    {
+     "trung": "星期六吧，星期天我要在家写作业。",
+     "pinyin": [
+      "xīng",
+      "qī",
+      "liù",
+      "ba",
+      "",
+      "xīng",
+      "qī",
+      "tiān",
+      "wǒ",
+      "yào",
+      "zài",
+      "jiā",
+      "xiě",
+      "zuò",
+      "yè",
+      ""
+     ],
+     "nguoi": "白家月",
+     "viet": "Thứ bảy ạ, chủ nhật em phải ở nhà làm bài tập.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "好。我知道一个地方，那里的花最多，星期六我带你去。",
+     "pinyin": [
+      "hǎo",
+      "",
+      "wǒ",
+      "zhī",
+      "dào",
+      "yī",
+      "ge",
+      "dì",
+      "fang",
+      "",
+      "nà",
+      "lǐ",
+      "de",
+      "huā",
+      "zuì",
+      "duō",
+      "",
+      "xīng",
+      "qī",
+      "liù",
+      "wǒ",
+      "dài",
+      "nǐ",
+      "qù",
+      ""
+     ],
+     "nguoi": "王一飞",
+     "viet": "Được. Cô biết một chỗ hoa nhiều nhất, thứ bảy cô dẫn em đi.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "fēi"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "街",
+     "pinyin": [
+      "jiē"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "phố, đường phố",
+     "idTuVung": "tu-0706",
+     "capHsk": 3
+    },
+    {
+     "trung": "开花",
+     "pinyin": [
+      "kāi",
+      "huā"
+     ],
+     "tuLoai": "động từ",
+     "viet": "nở hoa, ra hoa",
+     "idTuVung": "tu-0726",
+     "capHsk": 3
+    },
+    {
+     "trung": "公园",
+     "pinyin": [
+      "gōng",
+      "yuán"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "công viên",
+     "idTuVung": "tu-0648",
+     "capHsk": 3
+    },
+    {
+     "trung": "船",
+     "pinyin": [
+      "chuán"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "thuyền, tàu thuỷ",
+     "idTuVung": "tu-0562",
+     "capHsk": 3
+    },
+    {
+     "trung": "工作日",
+     "pinyin": [
+      "gōng",
+      "zuò",
+      "rì"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "ngày làm việc (thứ hai đến thứ sáu)",
+     "idTuVung": "tu-0649",
+     "capHsk": 3
+    },
+    {
+     "trung": "地方",
+     "pinyin": [
+      "dì",
+      "fang"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "nơi, chỗ",
+     "idTuVung": "tu-0594",
+     "capHsk": 3
+    }
+   ],
+   "tenRieng": [
+    {
+     "trung": "白家月",
+     "pinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ],
+     "viet": "Bạch Gia Nguyệt"
+    },
+    {
+     "trung": "王一飞",
+     "pinyin": [
+      "Wáng",
+      "Yī",
+      "fēi"
+     ],
+     "viet": "Vương Nhất Phi (cô giáo của Gia Nguyệt)"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": {
+      "trung": "王老师今天下午为什么不能去公园？",
+      "pinyin": [
+       "Wáng",
+       "lǎo",
+       "shī",
+       "jīn",
+       "tiān",
+       "xià",
+       "wǔ",
+       "wèi",
+       "shén",
+       "me",
+       "bù",
+       "néng",
+       "qù",
+       "gōng",
+       "yuán",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "她要上课",
+       "pinyin": [
+        "tā",
+        "yào",
+        "shàng",
+        "kè"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "她要去机场",
+       "pinyin": [
+        "tā",
+        "yào",
+        "qù",
+        "jī",
+        "chǎng"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "天气不好",
+       "pinyin": [
+        "tiān",
+        "qì",
+        "bù",
+        "hǎo"
+       ]
+      }
+     ],
+     "dapAn": "A"
+    },
+    {
+     "hoi": {
+      "trung": "她们打算哪天去公园？",
+      "pinyin": [
+       "tā",
+       "men",
+       "dǎ",
+       "suàn",
+       "nǎ",
+       "tiān",
+       "qù",
+       "gōng",
+       "yuán",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "今天下午",
+       "pinyin": [
+        "jīn",
+        "tiān",
+        "xià",
+        "wǔ"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "星期六",
+       "pinyin": [
+        "xīng",
+        "qī",
+        "liù"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "星期天",
+       "pinyin": [
+        "xīng",
+        "qī",
+        "tiān"
+       ]
+      }
+     ],
+     "dapAn": "B"
+    }
+   ]
+  },
+  {
+   "so": 2,
+   "am": null,
+   "boiCanh": {
+    "trung": "下课以后，王一飞和白家月在街上散步，天突然变了。",
+    "pinyin": [
+     "xià",
+     "kè",
+     "yǐ",
+     "hòu",
+     "",
+     "Wáng",
+     "Yī",
+     "fēi",
+     "hé",
+     "Bái",
+     "Jiā",
+     "yuè",
+     "zài",
+     "jiē",
+     "shang",
+     "sàn",
+     "bù",
+     "",
+     "tiān",
+     "tū",
+     "rán",
+     "biàn",
+     "le",
+     ""
+    ],
+    "viet": "Tan học, Vương Nhất Phi và Bạch Gia Nguyệt đi dạo trên phố thì trời bỗng thay đổi."
+   },
+   "cau": [
+    {
+     "trung": "刚才天还很蓝，怎么突然刮起风来了？",
+     "pinyin": [
+      "gāng",
+      "cái",
+      "tiān",
+      "hái",
+      "hěn",
+      "lán",
+      "",
+      "zěn",
+      "me",
+      "tū",
+      "rán",
+      "guā",
+      "qǐ",
+      "fēng",
+      "lái",
+      "le",
+      ""
+     ],
+     "nguoi": "王一飞",
+     "viet": "Vừa nãy trời còn xanh lắm, sao bỗng nổi gió thế này?",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "fēi"
+     ]
+    },
+    {
+     "trung": "风越来越大了，天也黑了，可能要下雨。",
+     "pinyin": [
+      "fēng",
+      "yuè",
+      "lái",
+      "yuè",
+      "dà",
+      "le",
+      "",
+      "tiān",
+      "yě",
+      "hēi",
+      "le",
+      "",
+      "kě",
+      "néng",
+      "yào",
+      "xià",
+      "yǔ",
+      ""
+     ],
+     "nguoi": "白家月",
+     "viet": "Gió càng lúc càng to, trời cũng tối rồi, có lẽ sắp mưa.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "我今天忘了看天气新闻。新闻里说有雨吗？",
+     "pinyin": [
+      "wǒ",
+      "jīn",
+      "tiān",
+      "wàng",
+      "le",
+      "kàn",
+      "tiān",
+      "qì",
+      "xīn",
+      "wén",
+      "",
+      "xīn",
+      "wén",
+      "li",
+      "shuō",
+      "yǒu",
+      "yǔ",
+      "ma",
+      ""
+     ],
+     "ghiChuBienDieu": "有 đọc thành thanh 2 khi đứng trước thanh 3 (雨).",
+     "nguoi": "王一飞",
+     "viet": "Hôm nay cô quên xem bản tin thời tiết. Bản tin có nói có mưa không em?",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "fēi"
+     ]
+    },
+    {
+     "trung": "说了，下午有大雨。我早上看到了，所以带了伞。",
+     "pinyin": [
+      "shuō",
+      "le",
+      "",
+      "xià",
+      "wǔ",
+      "yǒu",
+      "dà",
+      "yǔ",
+      "",
+      "wǒ",
+      "zǎo",
+      "shang",
+      "kàn",
+      "dào",
+      "le",
+      "",
+      "suǒ",
+      "yǐ",
+      "dài",
+      "le",
+      "sǎn",
+      ""
+     ],
+     "ghiChuBienDieu": "午 đọc thành thanh 2 khi đứng trước thanh 3 (有). 我 đọc thành thanh 2 khi đứng trước thanh 3 (早). 所 đọc thành thanh 2 khi đứng trước thanh 3 (以).",
+     "nguoi": "白家月",
+     "viet": "Có ạ, chiều nay có mưa to. Sáng em xem được nên có mang ô.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "我没带伞，也没带雨衣，一会儿怎么回家呢？",
+     "pinyin": [
+      "wǒ",
+      "méi",
+      "dài",
+      "sǎn",
+      "",
+      "yě",
+      "méi",
+      "dài",
+      "yǔ",
+      "yī",
+      "",
+      "yī",
+      "huìr",
+      "",
+      "zěn",
+      "me",
+      "huí",
+      "jiā",
+      "ne",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (会).",
+     "nguoi": "王一飞",
+     "viet": "Cô không mang ô, cũng không mang áo mưa, lát nữa về nhà thế nào đây?",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "fēi"
+     ]
+    },
+    {
+     "trung": "没关系，我包里有两把伞，借给您一把。",
+     "pinyin": [
+      "méi",
+      "guān",
+      "xi",
+      "",
+      "wǒ",
+      "bāo",
+      "li",
+      "yǒu",
+      "liǎng",
+      "bǎ",
+      "sǎn",
+      "",
+      "jiè",
+      "gěi",
+      "nín",
+      "yī",
+      "bǎ",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (把). 有两把伞: có 4 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "nguoi": "白家月",
+     "viet": "Không sao ạ, trong túi em có hai cái ô, em cho cô mượn một cái.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "你怎么带了两把伞？",
+     "pinyin": [
+      "nǐ",
+      "zěn",
+      "me",
+      "dài",
+      "le",
+      "liǎng",
+      "bǎ",
+      "sǎn",
+      ""
+     ],
+     "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (怎). 两把伞: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "nguoi": "王一飞",
+     "viet": "Sao em lại mang hai cái ô?",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "fēi"
+     ]
+    },
+    {
+     "trung": "一把是安妮的，上星期她借给我，我还没还给她呢。",
+     "pinyin": [
+      "yī",
+      "bǎ",
+      "shì",
+      "Ān",
+      "nī",
+      "de",
+      "",
+      "shàng",
+      "xīng",
+      "qī",
+      "tā",
+      "jiè",
+      "gěi",
+      "wǒ",
+      "",
+      "wǒ",
+      "hái",
+      "méi",
+      "huán",
+      "gěi",
+      "tā",
+      "ne",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (把). 给 đọc thành thanh 2 khi đứng trước thanh 3 (我).",
+     "nguoi": "白家月",
+     "viet": "Một cái là của Annie, tuần trước bạn ấy cho em mượn, em vẫn chưa trả.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "那我先用一下，明天还给你。这个季节天气变得真快！",
+     "pinyin": [
+      "nà",
+      "wǒ",
+      "xiān",
+      "yòng",
+      "yī",
+      "xià",
+      "",
+      "míng",
+      "tiān",
+      "huán",
+      "gěi",
+      "nǐ",
+      "",
+      "zhè",
+      "ge",
+      "jì",
+      "jié",
+      "tiān",
+      "qì",
+      "biàn",
+      "de",
+      "zhēn",
+      "kuài",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (下). 给 đọc thành thanh 2 khi đứng trước thanh 3 (你).",
+     "nguoi": "王一飞",
+     "viet": "Vậy cô dùng tạm, mai cô trả em. Mùa này thời tiết thay đổi nhanh thật!",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "fēi"
+     ]
+    },
+    {
+     "trung": "是啊，春天天气变化很大，早上还热，下午就冷了。",
+     "pinyin": [
+      "shì",
+      "a",
+      "",
+      "chūn",
+      "tiān",
+      "tiān",
+      "qì",
+      "biàn",
+      "huà",
+      "hěn",
+      "dà",
+      "",
+      "zǎo",
+      "shang",
+      "hái",
+      "rè",
+      "",
+      "xià",
+      "wǔ",
+      "jiù",
+      "lěng",
+      "le",
+      ""
+     ],
+     "nguoi": "白家月",
+     "viet": "Vâng ạ, mùa xuân thời tiết thay đổi nhiều lắm, sáng còn nóng mà chiều đã lạnh rồi.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "你听，下起雨来了！我们快走吧。",
+     "pinyin": [
+      "nǐ",
+      "tīng",
+      "",
+      "xià",
+      "qǐ",
+      "yǔ",
+      "lái",
+      "le",
+      "",
+      "wǒ",
+      "men",
+      "kuài",
+      "zǒu",
+      "ba",
+      ""
+     ],
+     "ghiChuBienDieu": "起 đọc thành thanh 2 khi đứng trước thanh 3 (雨).",
+     "nguoi": "王一飞",
+     "viet": "Em nghe kìa, mưa bắt đầu rơi rồi! Mình đi nhanh thôi.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "fēi"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "刚才",
+     "pinyin": [
+      "gāng",
+      "cái"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "vừa nãy, vừa rồi",
+     "idTuVung": "tu-0640",
+     "capHsk": 3
+    },
+    {
+     "trung": "刮",
+     "pinyin": [
+      "guā"
+     ],
+     "tuLoai": "động từ",
+     "viet": "(gió) thổi",
+     "idTuVung": "tu-0650",
+     "capHsk": 3
+    },
+    {
+     "trung": "风",
+     "pinyin": [
+      "fēng"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "gió",
+     "idTuVung": "tu-0628",
+     "capHsk": 3
+    },
+    {
+     "trung": "新闻",
+     "pinyin": [
+      "xīn",
+      "wén"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "tin tức, bản tin",
+     "idTuVung": "tu-0906",
+     "capHsk": 3
+    },
+    {
+     "trung": "伞",
+     "pinyin": [
+      "sǎn"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "ô, dù",
+     "idTuVung": "tu-0820",
+     "capHsk": 3
+    },
+    {
+     "trung": "借",
+     "pinyin": [
+      "jiè"
+     ],
+     "tuLoai": "động từ",
+     "viet": "mượn; cho mượn",
+     "idTuVung": "tu-0704",
+     "capHsk": 3
+    },
+    {
+     "trung": "把",
+     "pinyin": [
+      "bǎ"
+     ],
+     "tuLoai": "lượng từ",
+     "viet": "cái, chiếc (cho đồ vật có cán, tay cầm: ô, ghế, dao…)",
+     "idTuVung": "tu-0506",
+     "capHsk": 3
+    },
+    {
+     "trung": "雨衣",
+     "pinyin": [
+      "yǔ",
+      "yī"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "áo mưa",
+     "idTuVung": "tu-0961",
+     "capHsk": 3
+    },
+    {
+     "trung": "变",
+     "pinyin": [
+      "biàn"
+     ],
+     "tuLoai": "động từ",
+     "viet": "thay đổi, biến đổi",
+     "idTuVung": "tu-0520",
+     "capHsk": 3
+    },
+    {
+     "trung": "季节",
+     "pinyin": [
+      "jì",
+      "jié"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "mùa",
+     "idTuVung": "tu-0715",
+     "capHsk": 3
+    },
+    {
+     "trung": "变化",
+     "pinyin": [
+      "biàn",
+      "huà"
+     ],
+     "tuLoai": "động từ / danh từ",
+     "viet": "thay đổi; sự thay đổi",
+     "idTuVung": "tu-0523",
+     "capHsk": 3
+    }
+   ],
+   "tenRieng": [
+    {
+     "trung": "安妮",
+     "pinyin": [
+      "Ān",
+      "nī"
+     ],
+     "viet": "Annie"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": {
+      "trung": "新闻里说下午天气怎么样？",
+      "pinyin": [
+       "xīn",
+       "wén",
+       "li",
+       "shuō",
+       "xià",
+       "wǔ",
+       "tiān",
+       "qì",
+       "zěn",
+       "me",
+       "yàng",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "有大雨",
+       "pinyin": [
+        "yǒu",
+        "dà",
+        "yǔ"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "会下雪",
+       "pinyin": [
+        "huì",
+        "xià",
+        "xuě"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "是晴天",
+       "pinyin": [
+        "shì",
+        "qíng",
+        "tiān"
+       ]
+      }
+     ],
+     "dapAn": "A"
+    },
+    {
+     "hoi": {
+      "trung": "白家月为什么带了两把伞？",
+      "pinyin": [
+       "Bái",
+       "Jiā",
+       "yuè",
+       "wèi",
+       "shén",
+       "me",
+       "dài",
+       "le",
+       "liǎng",
+       "bǎ",
+       "sǎn",
+       ""
+      ],
+      "ghiChuBienDieu": "两把伞: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "一把是安妮的",
+       "pinyin": [
+        "yī",
+        "bǎ",
+        "shì",
+        "Ān",
+        "nī",
+        "de"
+       ],
+       "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (把)."
+      },
+      {
+       "ma": "B",
+       "trung": "她想卖一把",
+       "pinyin": [
+        "tā",
+        "xiǎng",
+        "mài",
+        "yī",
+        "bǎ"
+       ],
+       "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (把)."
+      },
+      {
+       "ma": "C",
+       "trung": "王老师让她带的",
+       "pinyin": [
+        "Wáng",
+        "lǎo",
+        "shī",
+        "ràng",
+        "tā",
+        "dài",
+        "de"
+       ]
+      }
+     ],
+     "dapAn": "A"
+    }
+   ]
+  },
+  {
+   "so": 3,
+   "am": null,
+   "boiCanh": {
+    "trung": "雨太大了，王一飞和白家月在教室里等雨停。",
+    "pinyin": [
+     "yǔ",
+     "tài",
+     "dà",
+     "le",
+     "",
+     "Wáng",
+     "Yī",
+     "fēi",
+     "hé",
+     "Bái",
+     "Jiā",
+     "yuè",
+     "zài",
+     "jiào",
+     "shì",
+     "li",
+     "děng",
+     "yǔ",
+     "tíng",
+     ""
+    ],
+    "ghiChuBienDieu": "等 đọc thành thanh 2 khi đứng trước thanh 3 (雨).",
+    "viet": "Mưa to quá, Vương Nhất Phi và Bạch Gia Nguyệt vào lớp học đợi tạnh mưa."
+   },
+   "cau": [
+    {
+     "trung": "雨这么大，我们就在教室里等一会儿吧。",
+     "pinyin": [
+      "yǔ",
+      "zhè",
+      "me",
+      "dà",
+      "",
+      "wǒ",
+      "men",
+      "jiù",
+      "zài",
+      "jiào",
+      "shì",
+      "li",
+      "děng",
+      "yī",
+      "huìr",
+      "",
+      "ba",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (会).",
+     "nguoi": "白家月",
+     "viet": "Mưa to thế này, mình cứ ở trong lớp đợi một lát cô nhé.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "好。这里的雨常常是这样，下一会儿就停了。",
+     "pinyin": [
+      "hǎo",
+      "",
+      "zhè",
+      "lǐ",
+      "de",
+      "yǔ",
+      "cháng",
+      "cháng",
+      "shì",
+      "zhè",
+      "yàng",
+      "",
+      "xià",
+      "yī",
+      "huìr",
+      "",
+      "jiù",
+      "tíng",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (会).",
+     "nguoi": "王一飞",
+     "viet": "Ừ. Mưa ở đây hay như thế lắm, mưa một lúc là tạnh.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "fēi"
+     ]
+    },
+    {
+     "trung": "王老师，您从北京来这里多长时间了？",
+     "pinyin": [
+      "Wáng",
+      "lǎo",
+      "shī",
+      "",
+      "nín",
+      "cóng",
+      "Běi",
+      "jīng",
+      "lái",
+      "zhè",
+      "lǐ",
+      "duō",
+      "cháng",
+      "shí",
+      "jiān",
+      "le",
+      ""
+     ],
+     "nguoi": "白家月",
+     "viet": "Cô Vương ơi, cô từ Bắc Kinh đến đây bao lâu rồi ạ?",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "一年多了。吃的、住的我都习惯了，就天气还不太习惯。",
+     "pinyin": [
+      "yī",
+      "nián",
+      "duō",
+      "le",
+      "",
+      "chī",
+      "de",
+      "",
+      "zhù",
+      "de",
+      "wǒ",
+      "dōu",
+      "xí",
+      "guàn",
+      "le",
+      "",
+      "jiù",
+      "tiān",
+      "qì",
+      "hái",
+      "bù",
+      "tài",
+      "xí",
+      "guàn",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (年). 不 đọc thành bú vì đứng trước thanh 4 (太).",
+     "nguoi": "王一飞",
+     "viet": "Hơn một năm rồi. Ăn uống, chỗ ở cô đều quen rồi, chỉ có thời tiết là chưa quen lắm.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "fēi"
+     ]
+    },
+    {
+     "trung": "为什么？这里的冬天不冷啊。",
+     "pinyin": [
+      "wèi",
+      "shén",
+      "me",
+      "",
+      "zhè",
+      "lǐ",
+      "de",
+      "dōng",
+      "tiān",
+      "bù",
+      "lěng",
+      "a",
+      ""
+     ],
+     "nguoi": "白家月",
+     "viet": "Sao vậy ạ? Mùa đông ở đây đâu có lạnh.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "冬天是不冷，可是常常下雨，衣服总是不干。我很想北京的雪。",
+     "pinyin": [
+      "dōng",
+      "tiān",
+      "shì",
+      "bù",
+      "lěng",
+      "",
+      "kě",
+      "shì",
+      "cháng",
+      "cháng",
+      "xià",
+      "yǔ",
+      "",
+      "yī",
+      "fu",
+      "zǒng",
+      "shì",
+      "bù",
+      "gān",
+      "",
+      "wǒ",
+      "hěn",
+      "xiǎng",
+      "Běi",
+      "jīng",
+      "de",
+      "xuě",
+      ""
+     ],
+     "ghiChuBienDieu": "我很想北: có 4 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+     "nguoi": "王一飞",
+     "viet": "Mùa đông thì đúng là không lạnh, nhưng hay mưa, quần áo phơi mãi không khô. Cô nhớ tuyết Bắc Kinh lắm.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "fēi"
+     ]
+    },
+    {
+     "trung": "北京的冬天常常下雪吗？",
+     "pinyin": [
+      "Běi",
+      "jīng",
+      "de",
+      "dōng",
+      "tiān",
+      "cháng",
+      "cháng",
+      "xià",
+      "xuě",
+      "ma",
+      ""
+     ],
+     "nguoi": "白家月",
+     "viet": "Mùa đông Bắc Kinh có hay có tuyết không ạ?",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "我常常关注北京的天气新闻。新闻说，今年冬天北京就下了两次雪。",
+     "pinyin": [
+      "wǒ",
+      "cháng",
+      "cháng",
+      "guān",
+      "zhù",
+      "Běi",
+      "jīng",
+      "de",
+      "tiān",
+      "qì",
+      "xīn",
+      "wén",
+      "",
+      "xīn",
+      "wén",
+      "shuō",
+      "",
+      "jīn",
+      "nián",
+      "dōng",
+      "tiān",
+      "Běi",
+      "jīng",
+      "jiù",
+      "xià",
+      "le",
+      "liǎng",
+      "cì",
+      "xuě",
+      ""
+     ],
+     "nguoi": "王一飞",
+     "viet": "Cô hay theo dõi tin thời tiết Bắc Kinh. Tin nói mùa đông năm nay Bắc Kinh mới có tuyết hai lần.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "fēi"
+     ]
+    },
+    {
+     "trung": "才两次啊？我还没见过雪呢，真想去北京看看。",
+     "pinyin": [
+      "cái",
+      "liǎng",
+      "cì",
+      "a",
+      "",
+      "wǒ",
+      "hái",
+      "méi",
+      "jiàn",
+      "guo",
+      "xuě",
+      "ne",
+      "",
+      "zhēn",
+      "xiǎng",
+      "qù",
+      "Běi",
+      "jīng",
+      "kàn",
+      "kan",
+      ""
+     ],
+     "nguoi": "白家月",
+     "viet": "Mới hai lần thôi ạ? Em còn chưa thấy tuyết bao giờ, thật muốn đến Bắc Kinh xem.",
+     "nguoiPinyin": [
+      "Bái",
+      "Jiā",
+      "yuè"
+     ]
+    },
+    {
+     "trung": "那你冬天跟我回北京吧。你看，雨停了，我们走吧。",
+     "pinyin": [
+      "nà",
+      "nǐ",
+      "dōng",
+      "tiān",
+      "gēn",
+      "wǒ",
+      "huí",
+      "Běi",
+      "jīng",
+      "ba",
+      "",
+      "nǐ",
+      "kàn",
+      "",
+      "yǔ",
+      "tíng",
+      "le",
+      "",
+      "wǒ",
+      "men",
+      "zǒu",
+      "ba",
+      ""
+     ],
+     "nguoi": "王一飞",
+     "viet": "Vậy mùa đông em về Bắc Kinh cùng cô nhé. Em xem, tạnh mưa rồi, mình đi thôi.",
+     "nguoiPinyin": [
+      "Wáng",
+      "Yī",
+      "fēi"
+     ]
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "冬天",
+     "pinyin": [
+      "dōng",
+      "tiān"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "mùa đông",
+     "idTuVung": "tu-0602",
+     "capHsk": 3
+    },
+    {
+     "trung": "常常",
+     "pinyin": [
+      "cháng",
+      "cháng"
+     ],
+     "tuLoai": "phó từ",
+     "viet": "thường, hay",
+     "idTuVung": "tu-0557",
+     "capHsk": 3
+    },
+    {
+     "trung": "关注",
+     "pinyin": [
+      "guān",
+      "zhù"
+     ],
+     "tuLoai": "động từ",
+     "viet": "quan tâm theo dõi, chú ý",
+     "idTuVung": "tu-0656",
+     "capHsk": 3
+    }
+   ],
+   "tenRieng": [
+    {
+     "trung": "北京",
+     "pinyin": [
+      "Běi",
+      "jīng"
+     ],
+     "viet": "Bắc Kinh"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": {
+      "trung": "王老师来这里多长时间了？",
+      "pinyin": [
+       "Wáng",
+       "lǎo",
+       "shī",
+       "lái",
+       "zhè",
+       "lǐ",
+       "duō",
+       "cháng",
+       "shí",
+       "jiān",
+       "le",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "半年",
+       "pinyin": [
+        "bàn",
+        "nián"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "一年多",
+       "pinyin": [
+        "yī",
+        "nián",
+        "duō"
+       ],
+       "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (年)."
+      },
+      {
+       "ma": "C",
+       "trung": "两年多",
+       "pinyin": [
+        "liǎng",
+        "nián",
+        "duō"
+       ]
+      }
+     ],
+     "dapAn": "B"
+    },
+    {
+     "hoi": {
+      "trung": "王老师对这里的什么还不太习惯？",
+      "pinyin": [
+       "Wáng",
+       "lǎo",
+       "shī",
+       "duì",
+       "zhè",
+       "lǐ",
+       "de",
+       "shén",
+       "me",
+       "hái",
+       "bù",
+       "tài",
+       "xí",
+       "guàn",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (太)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "吃的",
+       "pinyin": [
+        "chī",
+        "de"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "住的",
+       "pinyin": [
+        "zhù",
+        "de"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "天气",
+       "pinyin": [
+        "tiān",
+        "qì"
+       ]
+      }
+     ],
+     "dapAn": "C"
+    }
+   ]
+  },
+  {
+   "so": 4,
+   "am": null,
+   "boiCanh": {
+    "trung": "晚上，王一飞在家里写日记。",
+    "pinyin": [
+     "wǎn",
+     "shang",
+     "",
+     "Wáng",
+     "Yī",
+     "fēi",
+     "zài",
+     "jiā",
+     "li",
+     "xiě",
+     "rì",
+     "jì",
+     ""
+    ],
+    "viet": "Buổi tối, Vương Nhất Phi viết nhật ký ở nhà."
+   },
+   "doanVan": true,
+   "dauDoan": [
+    0,
+    2,
+    7
+   ],
+   "cau": [
+    {
+     "trung": "今天下了一天的雨，我坐在窗前，想起了北京的四季。",
+     "pinyin": [
+      "jīn",
+      "tiān",
+      "xià",
+      "le",
+      "yī",
+      "tiān",
+      "de",
+      "yǔ",
+      "",
+      "wǒ",
+      "zuò",
+      "zài",
+      "chuāng",
+      "qián",
+      "",
+      "xiǎng",
+      "qǐ",
+      "le",
+      "Běi",
+      "jīng",
+      "de",
+      "sì",
+      "jì",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (天). 想 đọc thành thanh 2 khi đứng trước thanh 3 (起).",
+     "viet": "Hôm nay mưa cả ngày, tôi ngồi bên cửa sổ, nhớ đến bốn mùa ở Bắc Kinh."
+    },
+    {
+     "trung": "一年多工作下来，我已经习惯了这里的生活，可是我还是更喜欢北京的天气。",
+     "pinyin": [
+      "yī",
+      "nián",
+      "duō",
+      "gōng",
+      "zuò",
+      "xià",
+      "lái",
+      "",
+      "wǒ",
+      "yǐ",
+      "jīng",
+      "xí",
+      "guàn",
+      "le",
+      "zhè",
+      "lǐ",
+      "de",
+      "shēng",
+      "huó",
+      "",
+      "kě",
+      "shì",
+      "wǒ",
+      "hái",
+      "shi",
+      "gèng",
+      "xǐ",
+      "huan",
+      "Běi",
+      "jīng",
+      "de",
+      "tiān",
+      "qì",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (年). 我 đọc thành thanh 2 khi đứng trước thanh 3 (已).",
+     "viet": "Làm việc ở đây hơn một năm, tôi đã quen với cuộc sống nơi này, nhưng tôi vẫn thích thời tiết Bắc Kinh hơn."
+    },
+    {
+     "trung": "北京的春天风比较大，不过公园里的花开得很漂亮。",
+     "pinyin": [
+      "Běi",
+      "jīng",
+      "de",
+      "chūn",
+      "tiān",
+      "fēng",
+      "bǐ",
+      "jiào",
+      "dà",
+      "",
+      "bù",
+      "guò",
+      "gōng",
+      "yuán",
+      "li",
+      "de",
+      "huā",
+      "kāi",
+      "de",
+      "hěn",
+      "piào",
+      "liang",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (过).",
+     "viet": "Mùa xuân Bắc Kinh khá nhiều gió, nhưng hoa trong công viên nở rất đẹp."
+    },
+    {
+     "trung": "夏天很热，不过晚上去湖边走走，就会觉得很凉快。",
+     "pinyin": [
+      "xià",
+      "tiān",
+      "hěn",
+      "rè",
+      "",
+      "bù",
+      "guò",
+      "wǎn",
+      "shang",
+      "qù",
+      "hú",
+      "biān",
+      "zǒu",
+      "zou",
+      "",
+      "jiù",
+      "huì",
+      "jué",
+      "de",
+      "hěn",
+      "liáng",
+      "kuai",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (过).",
+     "viet": "Mùa hè rất nóng, nhưng buổi tối ra bờ hồ đi dạo thì sẽ thấy rất mát mẻ."
+    },
+    {
+     "trung": "我最喜欢北京的秋天，不冷不热，天也特别蓝。",
+     "pinyin": [
+      "wǒ",
+      "zuì",
+      "xǐ",
+      "huan",
+      "Běi",
+      "jīng",
+      "de",
+      "qiū",
+      "tiān",
+      "",
+      "bù",
+      "lěng",
+      "bù",
+      "rè",
+      "",
+      "tiān",
+      "yě",
+      "tè",
+      "bié",
+      "lán",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (热).",
+     "viet": "Tôi thích nhất mùa thu Bắc Kinh, không lạnh không nóng, trời lại đặc biệt xanh."
+    },
+    {
+     "trung": "到了十月，香山上的叶子变成了红色，很多人都去那里看红叶。",
+     "pinyin": [
+      "dào",
+      "le",
+      "shí",
+      "yuè",
+      "",
+      "Xiāng",
+      "shān",
+      "shang",
+      "de",
+      "yè",
+      "zi",
+      "biàn",
+      "chéng",
+      "le",
+      "hóng",
+      "sè",
+      "",
+      "hěn",
+      "duō",
+      "rén",
+      "dōu",
+      "qù",
+      "nà",
+      "lǐ",
+      "kàn",
+      "hóng",
+      "yè",
+      ""
+     ],
+     "viet": "Đến tháng mười, lá trên núi Hương Sơn chuyển sang màu đỏ, rất nhiều người đến đó ngắm lá đỏ."
+    },
+    {
+     "trung": "冬天很冷，可是下雪以后，街上和公园里都是白色的，非常美。",
+     "pinyin": [
+      "dōng",
+      "tiān",
+      "hěn",
+      "lěng",
+      "",
+      "kě",
+      "shì",
+      "xià",
+      "xuě",
+      "yǐ",
+      "hòu",
+      "",
+      "jiē",
+      "shang",
+      "hé",
+      "gōng",
+      "yuán",
+      "li",
+      "dōu",
+      "shì",
+      "bái",
+      "sè",
+      "de",
+      "",
+      "fēi",
+      "cháng",
+      "měi",
+      ""
+     ],
+     "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (冷). 雪 đọc thành thanh 2 khi đứng trước thanh 3 (以).",
+     "viet": "Mùa đông rất lạnh, nhưng sau khi tuyết rơi, đường phố và công viên đều trắng xoá, đẹp vô cùng."
+    },
+    {
+     "trung": "一年四季，北京的每个季节都不一样，我都喜欢。",
+     "pinyin": [
+      "yī",
+      "nián",
+      "sì",
+      "jì",
+      "",
+      "Běi",
+      "jīng",
+      "de",
+      "měi",
+      "ge",
+      "jì",
+      "jié",
+      "dōu",
+      "bù",
+      "yī",
+      "yàng",
+      "",
+      "wǒ",
+      "dōu",
+      "xǐ",
+      "huan",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (年). 一 đọc thành yí vì đứng trước thanh 4 (样).",
+     "viet": "Một năm bốn mùa, mùa nào ở Bắc Kinh cũng mỗi vẻ, mùa nào tôi cũng thích."
+    },
+    {
+     "trung": "放假的时候，我一定要回北京看看。",
+     "pinyin": [
+      "fàng",
+      "jià",
+      "de",
+      "shí",
+      "hou",
+      "",
+      "wǒ",
+      "yī",
+      "dìng",
+      "yào",
+      "huí",
+      "Běi",
+      "jīng",
+      "kàn",
+      "kan",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (定).",
+     "viet": "Đến kỳ nghỉ, tôi nhất định phải về Bắc Kinh thăm."
+    }
+   ],
+   "tuMoi": [
+    {
+     "trung": "四季",
+     "pinyin": [
+      "sì",
+      "jì"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "bốn mùa",
+     "idTuVung": "tu-0847",
+     "capHsk": 3
+    },
+    {
+     "trung": "春天",
+     "pinyin": [
+      "chūn",
+      "tiān"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "mùa xuân",
+     "idTuVung": "tu-0565",
+     "capHsk": 3
+    },
+    {
+     "trung": "夏天",
+     "pinyin": [
+      "xià",
+      "tiān"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "mùa hè",
+     "idTuVung": "tu-0893",
+     "capHsk": 3
+    },
+    {
+     "trung": "凉快",
+     "pinyin": [
+      "liáng",
+      "kuai"
+     ],
+     "tuLoai": "tính từ",
+     "viet": "mát, mát mẻ",
+     "idTuVung": "tu-0750",
+     "capHsk": 3
+    },
+    {
+     "trung": "秋天",
+     "pinyin": [
+      "qiū",
+      "tiān"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "mùa thu",
+     "idTuVung": "tu-0811",
+     "capHsk": 3
+    },
+    {
+     "trung": "叶子",
+     "pinyin": [
+      "yè",
+      "zi"
+     ],
+     "tuLoai": "danh từ",
+     "viet": "lá, lá cây",
+     "idTuVung": "tu-1864",
+     "capHsk": 4
+    },
+    {
+     "trung": "变成",
+     "pinyin": [
+      "biàn",
+      "chéng"
+     ],
+     "tuLoai": "động từ",
+     "viet": "biến thành, trở thành",
+     "idTuVung": "tu-0522",
+     "capHsk": 3
+    }
+   ],
+   "tenRieng": [
+    {
+     "trung": "香山",
+     "pinyin": [
+      "Xiāng",
+      "shān"
+     ],
+     "viet": "Hương Sơn (núi ở phía tây Bắc Kinh)"
+    }
+   ],
+   "cauHoi": [
+    {
+     "hoi": {
+      "trung": "王一飞现在在北京工作。",
+      "pinyin": [
+       "Wáng",
+       "Yī",
+       "fēi",
+       "xiàn",
+       "zài",
+       "zài",
+       "Běi",
+       "jīng",
+       "gōng",
+       "zuò",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "对",
+       "pinyin": [
+        "duì"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "错",
+       "pinyin": [
+        "cuò"
+       ]
+      }
+     ],
+     "dapAn": "B"
+    },
+    {
+     "hoi": {
+      "trung": "王一飞最喜欢北京的哪个季节？",
+      "pinyin": [
+       "Wáng",
+       "Yī",
+       "fēi",
+       "zuì",
+       "xǐ",
+       "huan",
+       "Běi",
+       "jīng",
+       "de",
+       "nǎ",
+       "ge",
+       "jì",
+       "jié",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "春天",
+       "pinyin": [
+        "chūn",
+        "tiān"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "夏天",
+       "pinyin": [
+        "xià",
+        "tiān"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "秋天",
+       "pinyin": [
+        "qiū",
+        "tiān"
+       ]
+      }
+     ],
+     "dapAn": "C"
+    },
+    {
+     "hoi": {
+      "trung": "十月很多人去香山做什么？",
+      "pinyin": [
+       "shí",
+       "yuè",
+       "hěn",
+       "duō",
+       "rén",
+       "qù",
+       "Xiāng",
+       "shān",
+       "zuò",
+       "shén",
+       "me",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "看红叶",
+       "pinyin": [
+        "kàn",
+        "hóng",
+        "yè"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "看雪",
+       "pinyin": [
+        "kàn",
+        "xuě"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "坐船",
+       "pinyin": [
+        "zuò",
+        "chuán"
+       ]
+      }
+     ],
+     "dapAn": "A"
+    },
+    {
+     "hoi": {
+      "trung": "北京夏天的晚上怎么样？",
+      "pinyin": [
+       "Běi",
+       "jīng",
+       "xià",
+       "tiān",
+       "de",
+       "wǎn",
+       "shang",
+       "zěn",
+       "me",
+       "yàng",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "很热",
+       "pinyin": [
+        "hěn",
+        "rè"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "很凉快",
+       "pinyin": [
+        "hěn",
+        "liáng",
+        "kuai"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "常常下雪",
+       "pinyin": [
+        "cháng",
+        "cháng",
+        "xià",
+        "xuě"
+       ]
+      }
+     ],
+     "dapAn": "B"
+    }
+   ]
+  }
+ ],
+ "nguPhap": [
+  {
+   "ten": {
+    "trung": "选择复句“或者……，或者……”",
+    "viet": "Câu ghép lựa chọn 或者……，或者……: hoặc … hoặc …"
+   },
+   "mau": "(Chủ ngữ) + 或者 + lựa chọn 1，或者 + lựa chọn 2 (，或者 + lựa chọn 3)",
+   "giaiThich": "Nêu hai (hoặc nhiều) khả năng để chọn một, giống \"hoặc … hoặc …\" trong tiếng Việt. Hay dùng trong khẩu ngữ, trong câu trần thuật. Muốn HỎI người khác chọn cái nào thì dùng 还是 (你喝茶还是喝咖啡？), không dùng 或者.",
+   "viDu": [
+    {
+     "trung": "我们或者星期六去，或者星期天去，你来选吧。",
+     "pinyin": [
+      "wǒ",
+      "men",
+      "huò",
+      "zhě",
+      "xīng",
+      "qī",
+      "liù",
+      "qù",
+      "",
+      "huò",
+      "zhě",
+      "xīng",
+      "qī",
+      "tiān",
+      "qù",
+      "",
+      "nǐ",
+      "lái",
+      "xuǎn",
+      "ba",
+      ""
+     ],
+     "viet": "Mình đi thứ bảy hoặc chủ nhật, em chọn đi."
+    },
+    {
+     "trung": "周末我或者在家看书，或者去公园跑步。",
+     "pinyin": [
+      "zhōu",
+      "mò",
+      "wǒ",
+      "huò",
+      "zhě",
+      "zài",
+      "jiā",
+      "kàn",
+      "shū",
+      "",
+      "huò",
+      "zhě",
+      "qù",
+      "gōng",
+      "yuán",
+      "pǎo",
+      "bù",
+      ""
+     ],
+     "viet": "Cuối tuần tôi hoặc ở nhà đọc sách, hoặc ra công viên chạy bộ."
+    },
+    {
+     "trung": "去机场或者坐地铁，或者打车，都很方便。",
+     "pinyin": [
+      "qù",
+      "jī",
+      "chǎng",
+      "huò",
+      "zhě",
+      "zuò",
+      "dì",
+      "tiě",
+      "",
+      "huò",
+      "zhě",
+      "dǎ",
+      "chē",
+      "",
+      "dōu",
+      "hěn",
+      "fāng",
+      "biàn",
+      ""
+     ],
+     "ghiChuBienDieu": "者 đọc thành thanh 2 khi đứng trước thanh 3 (打).",
+     "viet": "Ra sân bay đi tàu điện ngầm hay đi taxi đều rất tiện."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "A：放假你打算做什么？B：___。",
+      "pinyin": [
+       "",
+       "",
+       "fàng",
+       "jià",
+       "nǐ",
+       "dǎ",
+       "suàn",
+       "zuò",
+       "shén",
+       "me",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (打)."
+     },
+     "goiY": "Hai lựa chọn",
+     "mau": {
+      "trung": "A：放假你打算做什么？B：我或者回家看看妈妈，或者跟朋友去旅游。",
+      "pinyin": [
+       "",
+       "",
+       "fàng",
+       "jià",
+       "nǐ",
+       "dǎ",
+       "suàn",
+       "zuò",
+       "shén",
+       "me",
+       "",
+       "",
+       "",
+       "wǒ",
+       "huò",
+       "zhě",
+       "huí",
+       "jiā",
+       "kàn",
+       "kan",
+       "mā",
+       "ma",
+       "",
+       "huò",
+       "zhě",
+       "gēn",
+       "péng",
+       "you",
+       "qù",
+       "lǚ",
+       "yóu",
+       ""
+      ],
+      "ghiChuBienDieu": "你 đọc thành thanh 2 khi đứng trước thanh 3 (打).",
+      "viet": "A: Được nghỉ bạn định làm gì? B: Mình hoặc về nhà thăm mẹ, hoặc đi du lịch với bạn bè."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：晚饭我们吃什么？B：___，你说吧。",
+      "pinyin": [
+       "",
+       "",
+       "wǎn",
+       "fàn",
+       "wǒ",
+       "men",
+       "chī",
+       "shén",
+       "me",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "nǐ",
+       "shuō",
+       "ba",
+       ""
+      ]
+     },
+     "goiY": "Hai món để chọn",
+     "mau": {
+      "trung": "A：晚饭我们吃什么？B：或者吃面条，或者吃饺子，你说吧。",
+      "pinyin": [
+       "",
+       "",
+       "wǎn",
+       "fàn",
+       "wǒ",
+       "men",
+       "chī",
+       "shén",
+       "me",
+       "",
+       "",
+       "",
+       "huò",
+       "zhě",
+       "chī",
+       "miàn",
+       "tiáo",
+       "",
+       "huò",
+       "zhě",
+       "chī",
+       "jiǎo",
+       "zi",
+       "",
+       "nǐ",
+       "shuō",
+       "ba",
+       ""
+      ],
+      "viet": "A: Tối nay mình ăn gì? B: Ăn mì hoặc ăn sủi cảo, cậu quyết đi."
+     }
+    }
+   ]
+  },
+  {
+   "ten": {
+    "trung": "趋向补语的引申用法（2）",
+    "viet": "Bổ ngữ xu hướng dùng theo nghĩa mở rộng (2): 起来 – bắt đầu, chuyển sang trạng thái mới"
+   },
+   "mau": "Động từ / tính từ + 起来；động từ + 起 + tân ngữ + 来",
+   "giaiThich": "起来 đặt sau động từ hoặc tính từ, không chỉ hướng \"lên\" mà chỉ hành động BẮT ĐẦU và tiếp tục, hoặc BẮT ĐẦU bước vào một trạng thái mới, giống \"bắt đầu …\", \"… lên\" trong tiếng Việt (天气热起来了: trời bắt đầu nóng lên). Nếu động từ có tân ngữ thì tân ngữ đặt GIỮA 起 và 来: 下起雨来, 刮起风来; không nói 下雨起来.",
+   "viDu": [
+    {
+     "trung": "刚才天还很蓝，怎么突然刮起风来了？",
+     "pinyin": [
+      "gāng",
+      "cái",
+      "tiān",
+      "hái",
+      "hěn",
+      "lán",
+      "",
+      "zěn",
+      "me",
+      "tū",
+      "rán",
+      "guā",
+      "qǐ",
+      "fēng",
+      "lái",
+      "le",
+      ""
+     ],
+     "viet": "Vừa nãy trời còn xanh lắm, sao bỗng nổi gió thế này?"
+    },
+    {
+     "trung": "听到这个好消息，大家都高兴起来了。",
+     "pinyin": [
+      "tīng",
+      "dào",
+      "zhè",
+      "ge",
+      "hǎo",
+      "xiāo",
+      "xi",
+      "",
+      "dà",
+      "jiā",
+      "dōu",
+      "gāo",
+      "xìng",
+      "qǐ",
+      "lái",
+      "le",
+      ""
+     ],
+     "viet": "Nghe tin vui này, mọi người đều vui hẳn lên."
+    },
+    {
+     "trung": "一到春天，公园里的人就多起来了。",
+     "pinyin": [
+      "yī",
+      "dào",
+      "chūn",
+      "tiān",
+      "",
+      "gōng",
+      "yuán",
+      "li",
+      "de",
+      "rén",
+      "jiù",
+      "duō",
+      "qǐ",
+      "lái",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (到).",
+     "viet": "Cứ đến mùa xuân là người trong công viên đông dần lên."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "A：外面怎么了？B：外面___，你快把衣服拿进来。",
+      "pinyin": [
+       "",
+       "",
+       "wài",
+       "miàn",
+       "zěn",
+       "me",
+       "le",
+       "",
+       "",
+       "",
+       "wài",
+       "miàn",
+       "",
+       "",
+       "",
+       "",
+       "nǐ",
+       "kuài",
+       "bǎ",
+       "yī",
+       "fu",
+       "ná",
+       "jìn",
+       "lái",
+       ""
+      ]
+     },
+     "goiY": "Trời bắt đầu mưa",
+     "mau": {
+      "trung": "A：外面怎么了？B：外面下起雨来了，你快把衣服拿进来。",
+      "pinyin": [
+       "",
+       "",
+       "wài",
+       "miàn",
+       "zěn",
+       "me",
+       "le",
+       "",
+       "",
+       "",
+       "wài",
+       "miàn",
+       "xià",
+       "qǐ",
+       "yǔ",
+       "lái",
+       "le",
+       "",
+       "nǐ",
+       "kuài",
+       "bǎ",
+       "yī",
+       "fu",
+       "ná",
+       "jìn",
+       "lái",
+       ""
+      ],
+      "ghiChuBienDieu": "起 đọc thành thanh 2 khi đứng trước thanh 3 (雨).",
+      "viet": "A: Bên ngoài sao thế? B: Ngoài trời bắt đầu mưa rồi, cậu mau mang quần áo vào đi."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：最近天气怎么样？B：春天来了，天气慢慢___。",
+      "pinyin": [
+       "",
+       "",
+       "zuì",
+       "jìn",
+       "tiān",
+       "qì",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "chūn",
+       "tiān",
+       "lái",
+       "le",
+       "",
+       "tiān",
+       "qì",
+       "màn",
+       "màn",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "Ấm dần lên",
+     "mau": {
+      "trung": "A：最近天气怎么样？B：春天来了，天气慢慢暖和起来了。",
+      "pinyin": [
+       "",
+       "",
+       "zuì",
+       "jìn",
+       "tiān",
+       "qì",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "chūn",
+       "tiān",
+       "lái",
+       "le",
+       "",
+       "tiān",
+       "qì",
+       "màn",
+       "màn",
+       "nuǎn",
+       "huo",
+       "qǐ",
+       "lái",
+       "le",
+       ""
+      ],
+      "viet": "A: Dạo này thời tiết thế nào? B: Mùa xuân đến rồi, trời ấm dần lên."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：孩子们听了这个故事，怎么样？B：他们都___。",
+      "pinyin": [
+       "",
+       "",
+       "hái",
+       "zi",
+       "men",
+       "tīng",
+       "le",
+       "zhè",
+       "ge",
+       "gù",
+       "shi",
+       "",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "tā",
+       "men",
+       "dōu",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "Bắt đầu cười",
+     "mau": {
+      "trung": "A：孩子们听了这个故事，怎么样？B：他们都笑了起来。",
+      "pinyin": [
+       "",
+       "",
+       "hái",
+       "zi",
+       "men",
+       "tīng",
+       "le",
+       "zhè",
+       "ge",
+       "gù",
+       "shi",
+       "",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "tā",
+       "men",
+       "dōu",
+       "xiào",
+       "le",
+       "qǐ",
+       "lái",
+       ""
+      ],
+      "viet": "A: Bọn trẻ nghe câu chuyện này thì sao? B: Chúng đều bật cười."
+     }
+    }
+   ]
+  },
+  {
+   "ten": {
+    "trung": "范围副词“就”",
+    "viet": "Phó từ chỉ phạm vi 就: chỉ, mỗi (ít) / chỉ có … (ngoại lệ)"
+   },
+   "mau": "就 + động từ + số lượng (ít)；就 + danh từ / chủ ngữ + … (ngoại lệ)",
+   "giaiThich": "Cách 1: đặt 就 trước động từ có số lượng, người nói cho rằng số lượng ÍT, mức độ nhẹ hoặc thời gian NGẮN, giống \"chỉ, mới có\" (就下了两次雪: chỉ có tuyết hai lần). Cách 2: đặt 就 trước danh từ hoặc chủ ngữ để nêu NGOẠI LỆ, giống \"chỉ có … là …\": 大家都来了，就他没来 (mọi người đều đến, chỉ có anh ấy là không). Khác với 就 chỉ \"sớm, nhanh\" đã học ở bài 3.",
+   "viDu": [
+    {
+     "trung": "新闻说，今年冬天北京就下了两次雪。",
+     "pinyin": [
+      "xīn",
+      "wén",
+      "shuō",
+      "",
+      "jīn",
+      "nián",
+      "dōng",
+      "tiān",
+      "Běi",
+      "jīng",
+      "jiù",
+      "xià",
+      "le",
+      "liǎng",
+      "cì",
+      "xuě",
+      ""
+     ],
+     "viet": "Tin nói mùa đông năm nay Bắc Kinh mới có tuyết hai lần."
+    },
+    {
+     "trung": "我家离公园很近，走路就五分钟。",
+     "pinyin": [
+      "wǒ",
+      "jiā",
+      "lí",
+      "gōng",
+      "yuán",
+      "hěn",
+      "jìn",
+      "",
+      "zǒu",
+      "lù",
+      "jiù",
+      "wǔ",
+      "fēn",
+      "zhōng",
+      ""
+     ],
+     "viet": "Nhà tôi gần công viên lắm, đi bộ chỉ năm phút."
+    },
+    {
+     "trung": "大家都带伞了，就我没带。",
+     "pinyin": [
+      "dà",
+      "jiā",
+      "dōu",
+      "dài",
+      "sǎn",
+      "le",
+      "",
+      "jiù",
+      "wǒ",
+      "méi",
+      "dài",
+      ""
+     ],
+     "viet": "Mọi người đều mang ô, chỉ có tôi là không mang."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "A：这本书你看了多长时间？B：不长，___。",
+      "pinyin": [
+       "",
+       "",
+       "zhè",
+       "běn",
+       "shū",
+       "nǐ",
+       "kàn",
+       "le",
+       "duō",
+       "cháng",
+       "shí",
+       "jiān",
+       "",
+       "",
+       "",
+       "bù",
+       "cháng",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "Thời gian ngắn",
+     "mau": {
+      "trung": "A：这本书你看了多长时间？B：不长，我就看了两天。",
+      "pinyin": [
+       "",
+       "",
+       "zhè",
+       "běn",
+       "shū",
+       "nǐ",
+       "kàn",
+       "le",
+       "duō",
+       "cháng",
+       "shí",
+       "jiān",
+       "",
+       "",
+       "",
+       "bù",
+       "cháng",
+       "",
+       "wǒ",
+       "jiù",
+       "kàn",
+       "le",
+       "liǎng",
+       "tiān",
+       ""
+      ],
+      "viet": "A: Quyển sách này bạn đọc mất bao lâu? B: Không lâu, mình đọc có hai ngày."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：你们班同学都来了吗？B：___，别的同学都来了。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "men",
+       "bān",
+       "tóng",
+       "xué",
+       "dōu",
+       "lái",
+       "le",
+       "ma",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "bié",
+       "de",
+       "tóng",
+       "xué",
+       "dōu",
+       "lái",
+       "le",
+       ""
+      ]
+     },
+     "goiY": "Nêu ngoại lệ",
+     "mau": {
+      "trung": "A：你们班同学都来了吗？B：就小王没来，别的同学都来了。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "men",
+       "bān",
+       "tóng",
+       "xué",
+       "dōu",
+       "lái",
+       "le",
+       "ma",
+       "",
+       "",
+       "",
+       "jiù",
+       "Xiǎo",
+       "Wáng",
+       "méi",
+       "lái",
+       "",
+       "bié",
+       "de",
+       "tóng",
+       "xué",
+       "dōu",
+       "lái",
+       "le",
+       ""
+      ],
+      "viet": "A: Bạn cùng lớp các em đến đủ chưa? B: Chỉ có Tiểu Vương chưa đến, các bạn khác đều đến rồi."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：你昨天睡得好吗？B：不好，___。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "zuó",
+       "tiān",
+       "shuì",
+       "de",
+       "hǎo",
+       "ma",
+       "",
+       "",
+       "",
+       "bù",
+       "hǎo",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     "goiY": "Ngủ ít",
+     "mau": {
+      "trung": "A：你昨天睡得好吗？B：不好，我就睡了四个小时。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "zuó",
+       "tiān",
+       "shuì",
+       "de",
+       "hǎo",
+       "ma",
+       "",
+       "",
+       "",
+       "bù",
+       "hǎo",
+       "",
+       "wǒ",
+       "jiù",
+       "shuì",
+       "le",
+       "sì",
+       "ge",
+       "xiǎo",
+       "shí",
+       ""
+      ],
+      "viet": "A: Hôm qua bạn ngủ ngon không? B: Không, mình chỉ ngủ có bốn tiếng."
+     }
+    }
+   ]
+  },
+  {
+   "ten": {
+    "trung": "趋向补语的引申用法（3）",
+    "viet": "Bổ ngữ xu hướng dùng theo nghĩa mở rộng (3): 下来 – làm trọn một việc tốn thời gian, sức lực"
+   },
+   "mau": "(Khoảng thời gian) + động từ + 下来",
+   "giaiThich": "下来 đặt sau động từ, không chỉ hướng \"xuống\" mà cho biết đã làm TRỌN một việc mất nhiều thời gian, nhiều sức hoặc phải vượt qua khó khăn. Hay đi với một khoảng thời gian ở trước, rồi vế sau nói kết quả: 一年工作下来，… (làm việc suốt một năm, …). Tiếng Việt thường diễn đạt bằng \"sau … (làm) …\", \"(làm) suốt … rồi thì …\".",
+   "viDu": [
+    {
+     "trung": "一年多工作下来，我已经习惯了这里的生活。",
+     "pinyin": [
+      "yī",
+      "nián",
+      "duō",
+      "gōng",
+      "zuò",
+      "xià",
+      "lái",
+      "",
+      "wǒ",
+      "yǐ",
+      "jīng",
+      "xí",
+      "guàn",
+      "le",
+      "zhè",
+      "lǐ",
+      "de",
+      "shēng",
+      "huó",
+      ""
+     ],
+     "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (年). 我 đọc thành thanh 2 khi đứng trước thanh 3 (已).",
+     "viet": "Làm việc hơn một năm, tôi đã quen với cuộc sống ở đây."
+    },
+    {
+     "trung": "一个月练下来，他的汉字写得好多了。",
+     "pinyin": [
+      "yī",
+      "ge",
+      "yuè",
+      "liàn",
+      "xià",
+      "lái",
+      "",
+      "tā",
+      "de",
+      "Hàn",
+      "zì",
+      "xiě",
+      "de",
+      "hǎo",
+      "duō",
+      "le",
+      ""
+     ],
+     "viet": "Luyện suốt một tháng, chữ Hán của cậu ấy viết đẹp hơn nhiều."
+    },
+    {
+     "trung": "两个小时的考试考下来，大家都很累。",
+     "pinyin": [
+      "liǎng",
+      "ge",
+      "xiǎo",
+      "shí",
+      "de",
+      "kǎo",
+      "shì",
+      "kǎo",
+      "xià",
+      "lái",
+      "",
+      "dà",
+      "jiā",
+      "dōu",
+      "hěn",
+      "lèi",
+      ""
+     ],
+     "viet": "Thi xong bài thi hai tiếng, ai cũng mệt."
+    }
+   ],
+   "luyen": [
+    {
+     "de": {
+      "trung": "A：你每天跑步，跑了多长时间了？B：一年了。一年___，我的身体好多了。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "měi",
+       "tiān",
+       "pǎo",
+       "bù",
+       "",
+       "pǎo",
+       "le",
+       "duō",
+       "cháng",
+       "shí",
+       "jiān",
+       "le",
+       "",
+       "",
+       "",
+       "yī",
+       "nián",
+       "le",
+       "",
+       "yī",
+       "nián",
+       "",
+       "",
+       "",
+       "",
+       "wǒ",
+       "de",
+       "shēn",
+       "tǐ",
+       "hǎo",
+       "duō",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (年). 一 đọc thành yì vì đứng trước thanh 2 (年). 你 đọc thành thanh 2 khi đứng trước thanh 3 (每). 体 đọc thành thanh 2 khi đứng trước thanh 3 (好)."
+     },
+     "goiY": "Chạy suốt một năm",
+     "mau": {
+      "trung": "A：你每天跑步，跑了多长时间了？B：一年了。一年跑下来，我的身体好多了。",
+      "pinyin": [
+       "",
+       "",
+       "nǐ",
+       "měi",
+       "tiān",
+       "pǎo",
+       "bù",
+       "",
+       "pǎo",
+       "le",
+       "duō",
+       "cháng",
+       "shí",
+       "jiān",
+       "le",
+       "",
+       "",
+       "",
+       "yī",
+       "nián",
+       "le",
+       "",
+       "yī",
+       "nián",
+       "pǎo",
+       "xià",
+       "lái",
+       "",
+       "wǒ",
+       "de",
+       "shēn",
+       "tǐ",
+       "hǎo",
+       "duō",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (年). 一 đọc thành yì vì đứng trước thanh 2 (年). 你 đọc thành thanh 2 khi đứng trước thanh 3 (每). 体 đọc thành thanh 2 khi đứng trước thanh 3 (好).",
+      "viet": "A: Ngày nào bạn cũng chạy bộ, chạy bao lâu rồi? B: Một năm rồi. Chạy suốt một năm, sức khoẻ mình tốt lên nhiều."
+     }
+    },
+    {
+     "de": {
+      "trung": "A：学了三个月中文，你觉得怎么样？B：三个月___，我已经能用中文点菜了。",
+      "pinyin": [
+       "",
+       "",
+       "xué",
+       "le",
+       "sān",
+       "ge",
+       "yuè",
+       "Zhōng",
+       "wén",
+       "",
+       "nǐ",
+       "jué",
+       "de",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "sān",
+       "ge",
+       "yuè",
+       "",
+       "",
+       "",
+       "",
+       "wǒ",
+       "yǐ",
+       "jīng",
+       "néng",
+       "yòng",
+       "Zhōng",
+       "wén",
+       "diǎn",
+       "cài",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (已)."
+     },
+     "goiY": "Học suốt ba tháng",
+     "mau": {
+      "trung": "A：学了三个月中文，你觉得怎么样？B：三个月学下来，我已经能用中文点菜了。",
+      "pinyin": [
+       "",
+       "",
+       "xué",
+       "le",
+       "sān",
+       "ge",
+       "yuè",
+       "Zhōng",
+       "wén",
+       "",
+       "nǐ",
+       "jué",
+       "de",
+       "zěn",
+       "me",
+       "yàng",
+       "",
+       "",
+       "",
+       "sān",
+       "ge",
+       "yuè",
+       "xué",
+       "xià",
+       "lái",
+       "",
+       "wǒ",
+       "yǐ",
+       "jīng",
+       "néng",
+       "yòng",
+       "Zhōng",
+       "wén",
+       "diǎn",
+       "cài",
+       "le",
+       ""
+      ],
+      "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (已).",
+      "viet": "A: Học tiếng Trung ba tháng rồi, bạn thấy thế nào? B: Học suốt ba tháng, mình đã gọi món được bằng tiếng Trung rồi."
+     }
+    }
+   ]
+  }
+ ],
+ "luyenTap": [
+  {
+   "loai": "chon-tu-dien",
+   "tieuDe": "Chọn từ thích hợp điền vào chỗ trống",
+   "nhom": [
+    {
+     "tu": [
+      {
+       "trung": "刮",
+       "pinyin": [
+        "guā"
+       ]
+      },
+      {
+       "trung": "借",
+       "pinyin": [
+        "jiè"
+       ]
+      },
+      {
+       "trung": "把",
+       "pinyin": [
+        "bǎ"
+       ]
+      },
+      {
+       "trung": "关注",
+       "pinyin": [
+        "guān",
+        "zhù"
+       ]
+      },
+      {
+       "trung": "地方",
+       "pinyin": [
+        "dì",
+        "fang"
+       ]
+      }
+     ],
+     "cau": [
+      {
+       "trung": "外面___起大风来了，你多穿一件衣服吧。",
+       "pinyin": [
+        "wài",
+        "miàn",
+        "",
+        "",
+        "",
+        "qǐ",
+        "dà",
+        "fēng",
+        "lái",
+        "le",
+        "",
+        "nǐ",
+        "duō",
+        "chuān",
+        "yī",
+        "jiàn",
+        "yī",
+        "fu",
+        "ba",
+        ""
+       ],
+       "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (件).",
+       "dapAn": "刮",
+       "viet": "Bên ngoài nổi gió to rồi, bạn mặc thêm một cái áo đi."
+      },
+      {
+       "trung": "你的词典能___我用一下吗？",
+       "pinyin": [
+        "nǐ",
+        "de",
+        "cí",
+        "diǎn",
+        "néng",
+        "",
+        "",
+        "",
+        "wǒ",
+        "yòng",
+        "yī",
+        "xià",
+        "ma",
+        ""
+       ],
+       "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (下).",
+       "dapAn": "借",
+       "viet": "Từ điển của bạn cho mình mượn dùng một chút được không?"
+      },
+      {
+       "trung": "门口有一___伞，是谁的？",
+       "pinyin": [
+        "mén",
+        "kǒu",
+        "yǒu",
+        "yī",
+        "",
+        "",
+        "",
+        "sǎn",
+        "",
+        "shì",
+        "shéi",
+        "de",
+        ""
+       ],
+       "ghiChuBienDieu": "口 đọc thành thanh 2 khi đứng trước thanh 3 (有).",
+       "dapAn": "把",
+       "viet": "Ở cửa có một cái ô, của ai vậy?"
+      },
+      {
+       "trung": "他很喜欢踢足球，每天都___足球新闻。",
+       "pinyin": [
+        "tā",
+        "hěn",
+        "xǐ",
+        "huan",
+        "tī",
+        "zú",
+        "qiú",
+        "",
+        "měi",
+        "tiān",
+        "dōu",
+        "",
+        "",
+        "",
+        "zú",
+        "qiú",
+        "xīn",
+        "wén",
+        ""
+       ],
+       "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (喜).",
+       "dapAn": "关注",
+       "viet": "Anh ấy rất thích đá bóng, ngày nào cũng theo dõi tin bóng đá."
+      },
+      {
+       "trung": "这个___很安静，我们在这儿看书吧。",
+       "pinyin": [
+        "zhè",
+        "ge",
+        "",
+        "",
+        "",
+        "hěn",
+        "ān",
+        "jìng",
+        "",
+        "wǒ",
+        "men",
+        "zài",
+        "zhèr",
+        "",
+        "kàn",
+        "shū",
+        "ba",
+        ""
+       ],
+       "dapAn": "地方",
+       "viet": "Chỗ này rất yên tĩnh, mình đọc sách ở đây nhé."
+      }
+     ]
+    },
+    {
+     "tu": [
+      {
+       "trung": "刚才",
+       "pinyin": [
+        "gāng",
+        "cái"
+       ]
+      },
+      {
+       "trung": "常常",
+       "pinyin": [
+        "cháng",
+        "cháng"
+       ]
+      },
+      {
+       "trung": "变成",
+       "pinyin": [
+        "biàn",
+        "chéng"
+       ]
+      },
+      {
+       "trung": "凉快",
+       "pinyin": [
+        "liáng",
+        "kuai"
+       ]
+      },
+      {
+       "trung": "季节",
+       "pinyin": [
+        "jì",
+        "jié"
+       ]
+      }
+     ],
+     "cau": [
+      {
+       "trung": "你___去哪儿了？我找了你半天。",
+       "pinyin": [
+        "nǐ",
+        "",
+        "",
+        "",
+        "qù",
+        "nǎr",
+        "",
+        "le",
+        "",
+        "wǒ",
+        "zhǎo",
+        "le",
+        "nǐ",
+        "bàn",
+        "tiān",
+        ""
+       ],
+       "ghiChuBienDieu": "我 đọc thành thanh 2 khi đứng trước thanh 3 (找).",
+       "dapAn": "刚才",
+       "viet": "Vừa nãy bạn đi đâu thế? Mình tìm bạn mãi."
+      },
+      {
+       "trung": "他家就在学校旁边，所以他___走路去上课。",
+       "pinyin": [
+        "tā",
+        "jiā",
+        "jiù",
+        "zài",
+        "xué",
+        "xiào",
+        "páng",
+        "biān",
+        "",
+        "suǒ",
+        "yǐ",
+        "tā",
+        "",
+        "",
+        "",
+        "zǒu",
+        "lù",
+        "qù",
+        "shàng",
+        "kè",
+        ""
+       ],
+       "ghiChuBienDieu": "所 đọc thành thanh 2 khi đứng trước thanh 3 (以).",
+       "dapAn": "常常",
+       "viet": "Nhà cậu ấy ngay cạnh trường nên cậu ấy hay đi bộ đến lớp."
+      },
+      {
+       "trung": "十年不见，他已经从一个小孩子___了大学生。",
+       "pinyin": [
+        "shí",
+        "nián",
+        "bù",
+        "jiàn",
+        "",
+        "tā",
+        "yǐ",
+        "jīng",
+        "cóng",
+        "yī",
+        "ge",
+        "xiǎo",
+        "hái",
+        "zi",
+        "",
+        "",
+        "",
+        "le",
+        "dà",
+        "xué",
+        "shēng",
+        ""
+       ],
+       "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (见).",
+       "dapAn": "变成",
+       "viet": "Mười năm không gặp, cậu ấy đã từ một đứa trẻ trở thành sinh viên đại học."
+      },
+      {
+       "trung": "今天有风，比昨天___多了。",
+       "pinyin": [
+        "jīn",
+        "tiān",
+        "yǒu",
+        "fēng",
+        "",
+        "bǐ",
+        "zuó",
+        "tiān",
+        "",
+        "",
+        "",
+        "duō",
+        "le",
+        ""
+       ],
+       "dapAn": "凉快",
+       "viet": "Hôm nay có gió, mát hơn hôm qua nhiều."
+      },
+      {
+       "trung": "一年有四个___，你最喜欢哪个？",
+       "pinyin": [
+        "yī",
+        "nián",
+        "yǒu",
+        "sì",
+        "ge",
+        "",
+        "",
+        "",
+        "",
+        "nǐ",
+        "zuì",
+        "xǐ",
+        "huan",
+        "nǎ",
+        "ge",
+        ""
+       ],
+       "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (年).",
+       "dapAn": "季节",
+       "viet": "Một năm có bốn mùa, bạn thích mùa nào nhất?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Chọn câu trả lời thích hợp (A–E)",
+   "chung": [
+    {
+     "trung": "你用我的吧，我有两把。",
+     "pinyin": [
+      "nǐ",
+      "yòng",
+      "wǒ",
+      "de",
+      "ba",
+      "",
+      "wǒ",
+      "yǒu",
+      "liǎng",
+      "bǎ",
+      ""
+     ],
+     "ghiChuBienDieu": "我有两把: có 4 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu."
+    },
+    {
+     "trung": "或者坐地铁，或者打车，都很快。",
+     "pinyin": [
+      "huò",
+      "zhě",
+      "zuò",
+      "dì",
+      "tiě",
+      "",
+      "huò",
+      "zhě",
+      "dǎ",
+      "chē",
+      "",
+      "dōu",
+      "hěn",
+      "kuài",
+      ""
+     ],
+     "ghiChuBienDieu": "者 đọc thành thanh 2 khi đứng trước thanh 3 (打)."
+    },
+    {
+     "trung": "秋天，不冷不热，特别舒服。",
+     "pinyin": [
+      "qiū",
+      "tiān",
+      "",
+      "bù",
+      "lěng",
+      "bù",
+      "rè",
+      "",
+      "tè",
+      "bié",
+      "shū",
+      "fu",
+      ""
+     ],
+     "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (热)."
+    },
+    {
+     "trung": "刚才还是晴天，现在下起雨来了。",
+     "pinyin": [
+      "gāng",
+      "cái",
+      "hái",
+      "shi",
+      "qíng",
+      "tiān",
+      "",
+      "xiàn",
+      "zài",
+      "xià",
+      "qǐ",
+      "yǔ",
+      "lái",
+      "le",
+      ""
+     ],
+     "ghiChuBienDieu": "起 đọc thành thanh 2 khi đứng trước thanh 3 (雨)."
+    },
+    {
+     "trung": "没有，他们都去了，就我没去。",
+     "pinyin": [
+      "méi",
+      "yǒu",
+      "",
+      "tā",
+      "men",
+      "dōu",
+      "qù",
+      "le",
+      "",
+      "jiù",
+      "wǒ",
+      "méi",
+      "qù",
+      ""
+     ]
+    }
+   ],
+   "cau": [
+    {
+     "hoi": {
+      "trung": "你最喜欢哪个季节？",
+      "pinyin": [
+       "nǐ",
+       "zuì",
+       "xǐ",
+       "huan",
+       "nǎ",
+       "ge",
+       "jì",
+       "jié",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "C",
+     "viet": "Bạn thích mùa nào nhất? — Mùa thu, không lạnh không nóng, dễ chịu lắm."
+    },
+    {
+     "hoi": {
+      "trung": "外面天气怎么样？",
+      "pinyin": [
+       "wài",
+       "miàn",
+       "tiān",
+       "qì",
+       "zěn",
+       "me",
+       "yàng",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "D",
+     "viet": "Ngoài trời thời tiết thế nào? — Vừa nãy còn nắng, giờ bắt đầu mưa rồi."
+    },
+    {
+     "hoi": {
+      "trung": "我忘了带伞，怎么办？",
+      "pinyin": [
+       "wǒ",
+       "wàng",
+       "le",
+       "dài",
+       "sǎn",
+       "",
+       "zěn",
+       "me",
+       "bàn",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "A",
+     "viet": "Mình quên mang ô rồi, làm sao bây giờ? — Cậu dùng của mình đi, mình có hai cái."
+    },
+    {
+     "hoi": {
+      "trung": "去火车站怎么去比较快？",
+      "pinyin": [
+       "qù",
+       "huǒ",
+       "chē",
+       "zhàn",
+       "zěn",
+       "me",
+       "qù",
+       "bǐ",
+       "jiào",
+       "kuài",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "B",
+     "viet": "Ra ga tàu hoả đi thế nào thì nhanh? — Đi tàu điện ngầm hoặc đi taxi đều nhanh."
+    },
+    {
+     "hoi": {
+      "trung": "昨天你们都去公园了吗？",
+      "pinyin": [
+       "zuó",
+       "tiān",
+       "nǐ",
+       "men",
+       "dōu",
+       "qù",
+       "gōng",
+       "yuán",
+       "le",
+       "ma",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "chu": "A"
+      },
+      {
+       "ma": "B",
+       "chu": "B"
+      },
+      {
+       "ma": "C",
+       "chu": "C"
+      },
+      {
+       "ma": "D",
+       "chu": "D"
+      },
+      {
+       "ma": "E",
+       "chu": "E"
+      }
+     ],
+     "dapAn": "E",
+     "viet": "Hôm qua các bạn đều đi công viên à? — Không, họ đều đi, chỉ có mình không đi."
+    }
+   ]
+  },
+  {
+   "loai": "chon",
+   "tieuDe": "Đọc đoạn văn, chọn đáp án đúng",
+   "cau": [
+    {
+     "hoi": {
+      "trung": "我家旁边有一个小公园。春天的时候，公园里的花都开了。周末我或者去那儿跑步，或者带孩子去坐船。★周末他常常去哪儿？",
+      "pinyin": [
+       "wǒ",
+       "jiā",
+       "páng",
+       "biān",
+       "yǒu",
+       "yī",
+       "ge",
+       "xiǎo",
+       "gōng",
+       "yuán",
+       "",
+       "chūn",
+       "tiān",
+       "de",
+       "shí",
+       "hou",
+       "",
+       "gōng",
+       "yuán",
+       "li",
+       "de",
+       "huā",
+       "dōu",
+       "kāi",
+       "le",
+       "",
+       "zhōu",
+       "mò",
+       "wǒ",
+       "huò",
+       "zhě",
+       "qù",
+       "nàr",
+       "",
+       "pǎo",
+       "bù",
+       "",
+       "huò",
+       "zhě",
+       "dài",
+       "hái",
+       "zi",
+       "qù",
+       "zuò",
+       "chuán",
+       "",
+       "",
+       "zhōu",
+       "mò",
+       "tā",
+       "cháng",
+       "cháng",
+       "qù",
+       "nǎr",
+       "",
+       ""
+      ]
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "学校",
+       "pinyin": [
+        "xué",
+        "xiào"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "小公园",
+       "pinyin": [
+        "xiǎo",
+        "gōng",
+        "yuán"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "火车站",
+       "pinyin": [
+        "huǒ",
+        "chē",
+        "zhàn"
+       ]
+      }
+     ],
+     "dapAn": "B",
+     "viet": "Cạnh nhà tôi có một công viên nhỏ. Mùa xuân, hoa trong công viên nở hết. Cuối tuần tôi hoặc ra đó chạy bộ, hoặc dẫn con đi thuyền. ★ Cuối tuần anh ấy hay đi đâu?"
+    },
+    {
+     "hoi": {
+      "trung": "今天早上出门的时候还是晴天，所以我没带伞。没想到下午突然刮起风来，然后就下起了大雨。★他今天为什么没带伞？",
+      "pinyin": [
+       "jīn",
+       "tiān",
+       "zǎo",
+       "shang",
+       "chū",
+       "mén",
+       "de",
+       "shí",
+       "hou",
+       "hái",
+       "shi",
+       "qíng",
+       "tiān",
+       "",
+       "suǒ",
+       "yǐ",
+       "wǒ",
+       "méi",
+       "dài",
+       "sǎn",
+       "",
+       "méi",
+       "xiǎng",
+       "dào",
+       "xià",
+       "wǔ",
+       "tū",
+       "rán",
+       "guā",
+       "qǐ",
+       "fēng",
+       "lái",
+       "",
+       "rán",
+       "hòu",
+       "jiù",
+       "xià",
+       "qǐ",
+       "le",
+       "dà",
+       "yǔ",
+       "",
+       "",
+       "tā",
+       "jīn",
+       "tiān",
+       "wèi",
+       "shén",
+       "me",
+       "méi",
+       "dài",
+       "sǎn",
+       ""
+      ],
+      "ghiChuBienDieu": "所以我: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "早上天气很好",
+       "pinyin": [
+        "zǎo",
+        "shang",
+        "tiān",
+        "qì",
+        "hěn",
+        "hǎo"
+       ],
+       "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (好)."
+      },
+      {
+       "ma": "B",
+       "trung": "伞借给别人了",
+       "pinyin": [
+        "sǎn",
+        "jiè",
+        "gěi",
+        "bié",
+        "rén",
+        "le"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "他没有伞",
+       "pinyin": [
+        "tā",
+        "méi",
+        "yǒu",
+        "sǎn"
+       ],
+       "ghiChuBienDieu": "有 đọc thành thanh 2 khi đứng trước thanh 3 (伞)."
+      }
+     ],
+     "dapAn": "A",
+     "viet": "Sáng nay lúc ra khỏi nhà trời vẫn nắng nên tôi không mang ô. Không ngờ buổi chiều bỗng nổi gió, rồi mưa to. ★ Vì sao hôm nay anh ấy không mang ô?"
+    },
+    {
+     "hoi": {
+      "trung": "我们班的同学都会说一点儿中文，就安妮不会。不过她每天都练习，三个月学下来，已经能用中文买东西了。★关于安妮，可以知道什么？",
+      "pinyin": [
+       "wǒ",
+       "men",
+       "bān",
+       "de",
+       "tóng",
+       "xué",
+       "dōu",
+       "huì",
+       "shuō",
+       "yī",
+       "diǎnr",
+       "",
+       "Zhōng",
+       "wén",
+       "",
+       "jiù",
+       "Ān",
+       "nī",
+       "bù",
+       "huì",
+       "",
+       "bù",
+       "guò",
+       "tā",
+       "měi",
+       "tiān",
+       "dōu",
+       "liàn",
+       "xí",
+       "",
+       "sān",
+       "ge",
+       "yuè",
+       "xué",
+       "xià",
+       "lái",
+       "",
+       "yǐ",
+       "jīng",
+       "néng",
+       "yòng",
+       "Zhōng",
+       "wén",
+       "mǎi",
+       "dōng",
+       "xi",
+       "le",
+       "",
+       "",
+       "guān",
+       "yú",
+       "Ān",
+       "nī",
+       "",
+       "kě",
+       "yǐ",
+       "zhī",
+       "dào",
+       "shén",
+       "me",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (点). 不 đọc thành bú vì đứng trước thanh 4 (会). 不 đọc thành bú vì đứng trước thanh 4 (过). 可 đọc thành thanh 2 khi đứng trước thanh 3 (以)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "她不喜欢中文",
+       "pinyin": [
+        "tā",
+        "bù",
+        "xǐ",
+        "huan",
+        "Zhōng",
+        "wén"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "她学了三个月中文",
+       "pinyin": [
+        "tā",
+        "xué",
+        "le",
+        "sān",
+        "ge",
+        "yuè",
+        "Zhōng",
+        "wén"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "她是中文老师",
+       "pinyin": [
+        "tā",
+        "shì",
+        "Zhōng",
+        "wén",
+        "lǎo",
+        "shī"
+       ]
+      }
+     ],
+     "dapAn": "B",
+     "viet": "Các bạn lớp tôi đều nói được một chút tiếng Trung, chỉ có Annie là không. Nhưng ngày nào bạn ấy cũng luyện, học suốt ba tháng, giờ đã mua đồ được bằng tiếng Trung rồi. ★ Về Annie, có thể biết điều gì?"
+    },
+    {
+     "hoi": {
+      "trung": "这里的夏天很热，白天最好别出门。到了晚上，天气就凉快一点儿了，很多人出来散步。★这里的人夏天常常什么时候散步？",
+      "pinyin": [
+       "zhè",
+       "lǐ",
+       "de",
+       "xià",
+       "tiān",
+       "hěn",
+       "rè",
+       "",
+       "bái",
+       "tiān",
+       "zuì",
+       "hǎo",
+       "bié",
+       "chū",
+       "mén",
+       "",
+       "dào",
+       "le",
+       "wǎn",
+       "shang",
+       "",
+       "tiān",
+       "qì",
+       "jiù",
+       "liáng",
+       "kuai",
+       "yī",
+       "diǎnr",
+       "",
+       "le",
+       "",
+       "hěn",
+       "duō",
+       "rén",
+       "chū",
+       "lái",
+       "sàn",
+       "bù",
+       "",
+       "",
+       "zhè",
+       "lǐ",
+       "de",
+       "rén",
+       "xià",
+       "tiān",
+       "cháng",
+       "cháng",
+       "shén",
+       "me",
+       "shí",
+       "hou",
+       "sàn",
+       "bù",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (点)."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "早上",
+       "pinyin": [
+        "zǎo",
+        "shang"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "中午",
+       "pinyin": [
+        "zhōng",
+        "wǔ"
+       ]
+      },
+      {
+       "ma": "C",
+       "trung": "晚上",
+       "pinyin": [
+        "wǎn",
+        "shang"
+       ]
+      }
+     ],
+     "dapAn": "C",
+     "viet": "Mùa hè ở đây rất nóng, ban ngày tốt nhất đừng ra ngoài. Đến tối trời mát hơn một chút, nhiều người ra ngoài đi dạo. ★ Mùa hè người ở đây hay đi dạo lúc nào?"
+    },
+    {
+     "hoi": {
+      "trung": "北京的冬天一般很冷，风也很大。不过今年冬天不太冷，雪也比去年少，就下了两次。★今年北京的冬天怎么样？",
+      "pinyin": [
+       "Běi",
+       "jīng",
+       "de",
+       "dōng",
+       "tiān",
+       "yī",
+       "bān",
+       "hěn",
+       "lěng",
+       "",
+       "fēng",
+       "yě",
+       "hěn",
+       "dà",
+       "",
+       "bù",
+       "guò",
+       "jīn",
+       "nián",
+       "dōng",
+       "tiān",
+       "bù",
+       "tài",
+       "lěng",
+       "",
+       "xuě",
+       "yě",
+       "bǐ",
+       "qù",
+       "nián",
+       "shǎo",
+       "",
+       "jiù",
+       "xià",
+       "le",
+       "liǎng",
+       "cì",
+       "",
+       "",
+       "jīn",
+       "nián",
+       "Běi",
+       "jīng",
+       "de",
+       "dōng",
+       "tiān",
+       "zěn",
+       "me",
+       "yàng",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 1 (般). 不 đọc thành bú vì đứng trước thanh 4 (过). 不 đọc thành bú vì đứng trước thanh 4 (太). 很 đọc thành thanh 2 khi đứng trước thanh 3 (冷). 也 đọc thành thanh 2 khi đứng trước thanh 3 (很). 雪也比: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu."
+     },
+     "luaChon": [
+      {
+       "ma": "A",
+       "trung": "特别冷",
+       "pinyin": [
+        "tè",
+        "bié",
+        "lěng"
+       ]
+      },
+      {
+       "ma": "B",
+       "trung": "雪比较少",
+       "pinyin": [
+        "xuě",
+        "bǐ",
+        "jiào",
+        "shǎo"
+       ],
+       "ghiChuBienDieu": "雪 đọc thành thanh 2 khi đứng trước thanh 3 (比)."
+      },
+      {
+       "ma": "C",
+       "trung": "常常下雪",
+       "pinyin": [
+        "cháng",
+        "cháng",
+        "xià",
+        "xuě"
+       ]
+      }
+     ],
+     "dapAn": "B",
+     "viet": "Mùa đông Bắc Kinh thường rất lạnh, gió cũng to. Nhưng mùa đông năm nay không lạnh lắm, tuyết cũng ít hơn năm ngoái, chỉ rơi có hai lần. ★ Mùa đông năm nay ở Bắc Kinh thế nào?"
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Trả lời câu hỏi theo nội dung bài khoá",
+   "cau": [
+    {
+     "hoi": {
+      "trung": "白家月和王老师打算什么时候去公园？",
+      "pinyin": [
+       "Bái",
+       "Jiā",
+       "yuè",
+       "hé",
+       "Wáng",
+       "lǎo",
+       "shī",
+       "dǎ",
+       "suàn",
+       "shén",
+       "me",
+       "shí",
+       "hou",
+       "qù",
+       "gōng",
+       "yuán",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "她们打算星期六去公园。",
+      "pinyin": [
+       "tā",
+       "men",
+       "dǎ",
+       "suàn",
+       "xīng",
+       "qī",
+       "liù",
+       "qù",
+       "gōng",
+       "yuán",
+       ""
+      ],
+      "viet": "Họ định đi công viên vào thứ bảy."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "白家月借给王老师什么了？",
+      "pinyin": [
+       "Bái",
+       "Jiā",
+       "yuè",
+       "jiè",
+       "gěi",
+       "Wáng",
+       "lǎo",
+       "shī",
+       "shén",
+       "me",
+       "le",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "她借给王老师一把伞。",
+      "pinyin": [
+       "tā",
+       "jiè",
+       "gěi",
+       "Wáng",
+       "lǎo",
+       "shī",
+       "yī",
+       "bǎ",
+       "sǎn",
+       ""
+      ],
+      "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (把). 把 đọc thành thanh 2 khi đứng trước thanh 3 (伞).",
+      "viet": "Cô ấy cho cô Vương mượn một cái ô."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "王老师为什么不太习惯这里的天气？",
+      "pinyin": [
+       "Wáng",
+       "lǎo",
+       "shī",
+       "wèi",
+       "shén",
+       "me",
+       "bù",
+       "tài",
+       "xí",
+       "guàn",
+       "zhè",
+       "lǐ",
+       "de",
+       "tiān",
+       "qì",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (太)."
+     },
+     "mau": {
+      "trung": "因为这里常常下雨，衣服总是不干。",
+      "pinyin": [
+       "yīn",
+       "wèi",
+       "zhè",
+       "lǐ",
+       "cháng",
+       "cháng",
+       "xià",
+       "yǔ",
+       "",
+       "yī",
+       "fu",
+       "zǒng",
+       "shì",
+       "bù",
+       "gān",
+       ""
+      ],
+      "viet": "Vì ở đây hay mưa, quần áo phơi mãi không khô."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "今年冬天北京下了几次雪？",
+      "pinyin": [
+       "jīn",
+       "nián",
+       "dōng",
+       "tiān",
+       "Běi",
+       "jīng",
+       "xià",
+       "le",
+       "jǐ",
+       "cì",
+       "xuě",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "就下了两次雪。",
+      "pinyin": [
+       "jiù",
+       "xià",
+       "le",
+       "liǎng",
+       "cì",
+       "xuě",
+       ""
+      ],
+      "viet": "Chỉ có tuyết hai lần."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "王一飞为什么最喜欢北京的秋天？",
+      "pinyin": [
+       "Wáng",
+       "Yī",
+       "fēi",
+       "wèi",
+       "shén",
+       "me",
+       "zuì",
+       "xǐ",
+       "huan",
+       "Běi",
+       "jīng",
+       "de",
+       "qiū",
+       "tiān",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "因为秋天不冷不热，天也特别蓝。",
+      "pinyin": [
+       "yīn",
+       "wèi",
+       "qiū",
+       "tiān",
+       "bù",
+       "lěng",
+       "bù",
+       "rè",
+       "",
+       "tiān",
+       "yě",
+       "tè",
+       "bié",
+       "lán",
+       ""
+      ],
+      "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (热).",
+      "viet": "Vì mùa thu không lạnh không nóng, trời lại đặc biệt xanh."
+     }
+    }
+   ]
+  },
+  {
+   "loai": "tra-loi-tu-do",
+   "tieuDe": "Dùng từ cho sẵn đặt câu",
+   "cau": [
+    {
+     "hoi": {
+      "trung": "用两个“或者”造句。",
+      "pinyin": [
+       "yòng",
+       "liǎng",
+       "ge",
+       "",
+       "huò",
+       "zhě",
+       "",
+       "zào",
+       "jù",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "放假的时候，我或者去旅游，或者在家休息。",
+      "pinyin": [
+       "fàng",
+       "jià",
+       "de",
+       "shí",
+       "hou",
+       "",
+       "wǒ",
+       "huò",
+       "zhě",
+       "qù",
+       "lǚ",
+       "yóu",
+       "",
+       "huò",
+       "zhě",
+       "zài",
+       "jiā",
+       "xiū",
+       "xi",
+       ""
+      ],
+      "viet": "Được nghỉ, tôi hoặc đi du lịch, hoặc ở nhà nghỉ ngơi."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "用“起来”说一说天气的变化。",
+      "pinyin": [
+       "yòng",
+       "",
+       "qǐ",
+       "lái",
+       "",
+       "shuō",
+       "yī",
+       "shuō",
+       "tiān",
+       "qì",
+       "de",
+       "biàn",
+       "huà",
+       ""
+      ],
+      "ghiChuBienDieu": "一 trong 说一说 đọc nhẹ (thanh nhẹ)."
+     },
+     "mau": {
+      "trung": "刚才还是晴天，现在刮起风来了。",
+      "pinyin": [
+       "gāng",
+       "cái",
+       "hái",
+       "shi",
+       "qíng",
+       "tiān",
+       "",
+       "xiàn",
+       "zài",
+       "guā",
+       "qǐ",
+       "fēng",
+       "lái",
+       "le",
+       ""
+      ],
+      "viet": "Vừa nãy còn nắng, giờ đã nổi gió rồi."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "用“就”说一个很少的数量。",
+      "pinyin": [
+       "yòng",
+       "",
+       "jiù",
+       "",
+       "shuō",
+       "yī",
+       "ge",
+       "hěn",
+       "shǎo",
+       "de",
+       "shù",
+       "liàng",
+       ""
+      ],
+      "ghiChuBienDieu": "很 đọc thành thanh 2 khi đứng trước thanh 3 (少)."
+     },
+     "mau": {
+      "trung": "昨天我太忙了，就睡了五个小时。",
+      "pinyin": [
+       "zuó",
+       "tiān",
+       "wǒ",
+       "tài",
+       "máng",
+       "le",
+       "",
+       "jiù",
+       "shuì",
+       "le",
+       "wǔ",
+       "ge",
+       "xiǎo",
+       "shí",
+       ""
+      ],
+      "viet": "Hôm qua tôi bận quá, chỉ ngủ có năm tiếng."
+     }
+    },
+    {
+     "hoi": {
+      "trung": "用“下来”造句。",
+      "pinyin": [
+       "yòng",
+       "",
+       "xià",
+       "lái",
+       "",
+       "zào",
+       "jù",
+       ""
+      ]
+     },
+     "mau": {
+      "trung": "一个学期学下来，我认识了很多汉字。",
+      "pinyin": [
+       "yī",
+       "ge",
+       "xué",
+       "qī",
+       "xué",
+       "xià",
+       "lái",
+       "",
+       "wǒ",
+       "rèn",
+       "shi",
+       "le",
+       "hěn",
+       "duō",
+       "Hàn",
+       "zì",
+       ""
+      ],
+      "viet": "Học suốt một học kỳ, tôi đã biết rất nhiều chữ Hán."
+     }
+    }
+   ]
+  }
+ ],
+ "vanDung": {
+  "tieuDe": "Đóng vai: kể cho bạn nghe về các mùa ở quê mình",
+  "viDu": [
+   {
+    "trung": "你是哪里人？你们那儿冬天冷吗？",
+    "pinyin": [
+     "nǐ",
+     "shì",
+     "nǎ",
+     "lǐ",
+     "rén",
+     "",
+     "nǐ",
+     "men",
+     "nàr",
+     "",
+     "dōng",
+     "tiān",
+     "lěng",
+     "ma",
+     ""
+    ],
+    "ghiChuBienDieu": "哪 đọc thành thanh 2 khi đứng trước thanh 3 (里).",
+    "nguoi": "A",
+    "viet": "Bạn là người ở đâu? Chỗ bạn mùa đông có lạnh không?"
+   },
+   {
+    "trung": "我是越南河内人。河内的冬天有点儿冷，可是不下雪。",
+    "pinyin": [
+     "wǒ",
+     "shì",
+     "Yuè",
+     "nán",
+     "Hé",
+     "nèi",
+     "rén",
+     "",
+     "Hé",
+     "nèi",
+     "de",
+     "dōng",
+     "tiān",
+     "yǒu",
+     "diǎnr",
+     "",
+     "lěng",
+     "",
+     "kě",
+     "shì",
+     "bù",
+     "xià",
+     "xuě",
+     ""
+    ],
+    "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (下). 有 đọc thành thanh 2 khi đứng trước thanh 3 (点).",
+    "nguoi": "B",
+    "viet": "Mình là người Hà Nội, Việt Nam. Mùa đông Hà Nội hơi lạnh, nhưng không có tuyết."
+   },
+   {
+    "trung": "河内一年也有四个季节吗？",
+    "pinyin": [
+     "Hé",
+     "nèi",
+     "yī",
+     "nián",
+     "yě",
+     "yǒu",
+     "sì",
+     "ge",
+     "jì",
+     "jié",
+     "ma",
+     ""
+    ],
+    "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (年). 也 đọc thành thanh 2 khi đứng trước thanh 3 (有).",
+    "nguoi": "A",
+    "viet": "Hà Nội một năm cũng có bốn mùa à?"
+   },
+   {
+    "trung": "有，不过春天和秋天都比较短。",
+    "pinyin": [
+     "yǒu",
+     "",
+     "bù",
+     "guò",
+     "chūn",
+     "tiān",
+     "hé",
+     "qiū",
+     "tiān",
+     "dōu",
+     "bǐ",
+     "jiào",
+     "duǎn",
+     ""
+    ],
+    "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (过).",
+    "nguoi": "B",
+    "viet": "Có, nhưng mùa xuân và mùa thu đều khá ngắn."
+   },
+   {
+    "trung": "你最喜欢哪个季节？",
+    "pinyin": [
+     "nǐ",
+     "zuì",
+     "xǐ",
+     "huan",
+     "nǎ",
+     "ge",
+     "jì",
+     "jié",
+     ""
+    ],
+    "nguoi": "A",
+    "viet": "Bạn thích mùa nào nhất?"
+   },
+   {
+    "trung": "我最喜欢秋天，天气凉快，街上也特别漂亮。",
+    "pinyin": [
+     "wǒ",
+     "zuì",
+     "xǐ",
+     "huan",
+     "qiū",
+     "tiān",
+     "",
+     "tiān",
+     "qì",
+     "liáng",
+     "kuai",
+     "",
+     "jiē",
+     "shang",
+     "yě",
+     "tè",
+     "bié",
+     "piào",
+     "liang",
+     ""
+    ],
+    "nguoi": "B",
+    "viet": "Mình thích nhất mùa thu, trời mát mẻ, phố xá cũng đẹp lắm."
+   },
+   {
+    "trung": "那我秋天去河内旅游，你带我去看看吧。",
+    "pinyin": [
+     "nà",
+     "wǒ",
+     "qiū",
+     "tiān",
+     "qù",
+     "Hé",
+     "nèi",
+     "lǚ",
+     "yóu",
+     "",
+     "nǐ",
+     "dài",
+     "wǒ",
+     "qù",
+     "kàn",
+     "kan",
+     "ba",
+     ""
+    ],
+    "nguoi": "A",
+    "viet": "Vậy mùa thu mình sang Hà Nội du lịch, bạn dẫn mình đi xem nhé."
+   },
+   {
+    "trung": "好啊！你或者十月来，或者十一月来，那时候天气最好。",
+    "pinyin": [
+     "hǎo",
+     "a",
+     "",
+     "nǐ",
+     "huò",
+     "zhě",
+     "shí",
+     "yuè",
+     "lái",
+     "",
+     "huò",
+     "zhě",
+     "shí",
+     "yī",
+     "yuè",
+     "lái",
+     "",
+     "nà",
+     "shí",
+     "hou",
+     "tiān",
+     "qì",
+     "zuì",
+     "hǎo",
+     ""
+    ],
+    "ghiChuBienDieu": "一 đọc thành yí vì đứng trước thanh 4 (月).",
+    "nguoi": "B",
+    "viet": "Được thôi! Bạn sang vào tháng mười hoặc tháng mười một nhé, lúc đó thời tiết đẹp nhất."
+   }
+  ]
+ },
+ "vanHoa": {
+  "tieuDe": {
+   "trung": "北京的四季",
+   "viet": "Bốn mùa ở Bắc Kinh"
+  },
+  "noiDung": "Bắc Kinh có bốn mùa rõ rệt. Mùa xuân khá ngắn, khô và nhiều gió. Mùa hè nóng, mưa tập trung nhiều vào khoảng tháng bảy, tháng tám. Mùa thu trời trong, mát, được nhiều người coi là mùa đẹp nhất ở Bắc Kinh; người Trung Quốc hay tả kiểu trời này bằng thành ngữ 秋高气爽 (trời thu cao, khí trời mát mẻ). Khoảng cuối tháng mười, đầu tháng mười một, rất đông người lên núi Hương Sơn (香山) ở phía tây thành phố để ngắm lá đỏ (红叶). Mùa đông lạnh và khô, tuyết thường không nhiều.",
+  "cau": [
+   {
+    "trung": "秋高气爽",
+    "pinyin": [
+     "qiū",
+     "gāo",
+     "qì",
+     "shuǎng"
+    ]
+   },
+   {
+    "trung": "红叶",
+    "pinyin": [
+     "hóng",
+     "yè"
+    ]
+   },
+   {
+    "trung": "香山",
+    "pinyin": [
+     "Xiāng",
+     "shān"
+    ]
+   }
+  ]
+ },
+ "chuHanSach": {
+  "hinhGan": [
+   {
+    "chu": [
+     {
+      "trung": "办",
+      "pinyin": [
+       "bàn"
+      ],
+      "viet": "làm, xử lý"
+     },
+     {
+      "trung": "为",
+      "pinyin": [
+       "wèi"
+      ],
+      "viet": "vì, cho"
+     }
+    ],
+    "phanBiet": "Cả hai chữ đều có phần giống chữ 力 và hai nét chấm, chỉ khác VỊ TRÍ hai chấm. 办: hai chấm nằm ở HAI BÊN, một chấm bên trái, một chấm bên phải phần 力. 为: một chấm ở TRÊN ĐẦU bên trái, một chấm nằm BÊN TRONG phần giữa. Mẹo nhớ: 办 \"hai tay hai bên cùng làm việc\"; 为 \"một chấm trên, một chấm trong\".",
+    "viDu": [
+     {
+      "trung": "怎么办",
+      "pinyin": [
+       "zěn",
+       "me",
+       "bàn"
+      ],
+      "viet": "làm sao bây giờ"
+     },
+     {
+      "trung": "为什么",
+      "pinyin": [
+       "wèi",
+       "shén",
+       "me"
+      ],
+      "viet": "tại sao"
+     },
+     {
+      "trung": "我忘了带伞，怎么办？",
+      "pinyin": [
+       "wǒ",
+       "wàng",
+       "le",
+       "dài",
+       "sǎn",
+       "",
+       "zěn",
+       "me",
+       "bàn",
+       ""
+      ],
+      "viet": "Mình quên mang ô rồi, làm sao bây giờ?"
+     },
+     {
+      "trung": "你为什么不喜欢冬天？",
+      "pinyin": [
+       "nǐ",
+       "wèi",
+       "shén",
+       "me",
+       "bù",
+       "xǐ",
+       "huan",
+       "dōng",
+       "tiān",
+       ""
+      ],
+      "viet": "Sao bạn không thích mùa đông?"
+     }
+    ]
+   }
+  ],
+  "daAm": [
+   {
+    "chu": "着",
+    "am": [
+     {
+      "pinyin": "zháo",
+      "viet": "đạt được, (ngủ) được, (bắt) được; trong 着急: sốt ruột",
+      "viDu": {
+       "trung": "睡着",
+       "pinyin": [
+        "shuì",
+        "zháo"
+       ],
+       "viet": "ngủ được, ngủ thiếp đi"
+      }
+     },
+     {
+      "pinyin": "zhe",
+      "viet": "trợ từ chỉ trạng thái đang kéo dài (đọc nhẹ)",
+      "viDu": {
+       "trung": "放着",
+       "pinyin": [
+        "fàng",
+        "zhe"
+       ],
+       "viet": "đang để, có để sẵn"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "cumTu": [
+  {
+   "trung": "一年四季",
+   "pinyin": [
+    "yī",
+    "nián",
+    "sì",
+    "jì"
+   ],
+   "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (年).",
+   "viet": "một năm bốn mùa, quanh năm"
+  },
+  {
+   "trung": "春夏秋冬",
+   "pinyin": [
+    "chūn",
+    "xià",
+    "qiū",
+    "dōng"
+   ],
+   "viet": "xuân hạ thu đông"
+  },
+  {
+   "trung": "刮起风来",
+   "pinyin": [
+    "guā",
+    "qǐ",
+    "fēng",
+    "lái"
+   ],
+   "viet": "nổi gió, gió bắt đầu thổi"
+  },
+  {
+   "trung": "下大雨",
+   "pinyin": [
+    "xià",
+    "dà",
+    "yǔ"
+   ],
+   "viet": "mưa to"
+  },
+  {
+   "trung": "天气多变",
+   "pinyin": [
+    "tiān",
+    "qì",
+    "duō",
+    "biàn"
+   ],
+   "viet": "thời tiết hay thay đổi"
+  },
+  {
+   "trung": "刮风下雨",
+   "pinyin": [
+    "guā",
+    "fēng",
+    "xià",
+    "yǔ"
+   ],
+   "viet": "gió thổi mưa rơi, mưa gió"
+  },
+  {
+   "trung": "不冷不热",
+   "pinyin": [
+    "bù",
+    "lěng",
+    "bù",
+    "rè"
+   ],
+   "ghiChuBienDieu": "不 đọc thành bú vì đứng trước thanh 4 (热).",
+   "viet": "không lạnh không nóng"
+  },
+  {
+   "trung": "开了很多花",
+   "pinyin": [
+    "kāi",
+    "le",
+    "hěn",
+    "duō",
+    "huā"
+   ],
+   "viet": "nở rất nhiều hoa"
+  },
+  {
+   "trung": "一条小船",
+   "pinyin": [
+    "yī",
+    "tiáo",
+    "xiǎo",
+    "chuán"
+   ],
+   "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 2 (条).",
+   "viet": "một chiếc thuyền nhỏ"
+  },
+  {
+   "trung": "一把雨伞",
+   "pinyin": [
+    "yī",
+    "bǎ",
+    "yǔ",
+    "sǎn"
+   ],
+   "ghiChuBienDieu": "一 đọc thành yì vì đứng trước thanh 3 (把). 把雨伞: có 3 thanh 3 liền nhau, cách biến điệu phụ thuộc cách ngắt nhịp câu.",
+   "viet": "một cái ô"
+  },
+  {
+   "trung": "一个好地方",
+   "pinyin": [
+    "yī",
+    "ge",
+    "hǎo",
+    "dì",
+    "fang"
+   ],
+   "viet": "một nơi tốt, một chỗ đẹp"
+  },
+  {
+   "trung": "街边",
+   "pinyin": [
+    "jiē",
+    "biān"
+   ],
+   "viet": "bên đường, ven phố"
+  }
+ ],
+ "tuBoSung2025": [
+  {
+   "trung": "北",
+   "pinyin": [
+    "běi"
+   ],
+   "idTuVung": "tu-0518",
+   "capHsk": 3,
+   "viet": "phía bắc"
+  },
+  {
+   "trung": "季",
+   "pinyin": [
+    "jì"
+   ],
+   "idTuVung": "tu-0690",
+   "capHsk": 3,
+   "viet": "mùa"
+  }
+ ],
+ "canKiemTra": [
+  "Bản dịch tiếng Việt, giải thích ngữ pháp, đáp án mẫu là bản nháp của Claude, chưa có người duyệt.",
+  "Pinyin chép tay từ sách (đã đối chiếu tự động với từ điển); ghi chú biến điệu do máy sinh theo quy tắc.",
+  "Nghĩa Việt của từ mới là nghĩa theo ngữ cảnh bài (sách in nghĩa tiếng Anh); sách theo đại cương HSK mới."
+ ],
+ "chuHanBai": [
+  {
+   "chu": "街",
+   "tu": {
+    "trung": "街",
+    "pinyin": [
+     "jiē"
+    ],
+    "viet": "phố, đường phố"
+   }
+  },
+  {
+   "chu": "船",
+   "tu": {
+    "trung": "船",
+    "pinyin": [
+     "chuán"
+    ],
+    "viet": "thuyền, tàu thuỷ"
+   }
+  },
+  {
+   "chu": "刚",
+   "tu": {
+    "trung": "刚才",
+    "pinyin": [
+     "gāng",
+     "cái"
+    ],
+    "viet": "vừa nãy, vừa rồi"
+   }
+  },
+  {
+   "chu": "刮",
+   "tu": {
+    "trung": "刮",
+    "pinyin": [
+     "guā"
+    ],
+    "viet": "(gió) thổi"
+   }
+  },
+  {
+   "chu": "风",
+   "tu": {
+    "trung": "风",
+    "pinyin": [
+     "fēng"
+    ],
+    "viet": "gió"
+   }
+  },
+  {
+   "chu": "闻",
+   "tu": {
+    "trung": "新闻",
+    "pinyin": [
+     "xīn",
+     "wén"
+    ],
+    "viet": "tin tức, bản tin"
+   }
+  },
+  {
+   "chu": "伞",
+   "tu": {
+    "trung": "伞",
+    "pinyin": [
+     "sǎn"
+    ],
+    "viet": "ô, dù"
+   }
+  },
+  {
+   "chu": "借",
+   "tu": {
+    "trung": "借",
+    "pinyin": [
+     "jiè"
+    ],
+    "viet": "mượn; cho mượn"
+   }
+  },
+  {
+   "chu": "变",
+   "tu": {
+    "trung": "变",
+    "pinyin": [
+     "biàn"
+    ],
+    "viet": "thay đổi, biến đổi"
+   }
+  },
+  {
+   "chu": "季",
+   "tu": {
+    "trung": "季节",
+    "pinyin": [
+     "jì",
+     "jié"
+    ],
+    "viet": "mùa"
+   }
+  },
+  {
+   "chu": "节",
+   "tu": {
+    "trung": "季节",
+    "pinyin": [
+     "jì",
+     "jié"
+    ],
+    "viet": "mùa"
+   }
+  },
+  {
+   "chu": "化",
+   "tu": {
+    "trung": "变化",
+    "pinyin": [
+     "biàn",
+     "huà"
+    ],
+    "viet": "thay đổi; sự thay đổi"
+   }
+  },
+  {
+   "chu": "冬",
+   "tu": {
+    "trung": "冬天",
+    "pinyin": [
+     "dōng",
+     "tiān"
+    ],
+    "viet": "mùa đông"
+   }
+  },
+  {
+   "chu": "春",
+   "tu": {
+    "trung": "春天",
+    "pinyin": [
+     "chūn",
+     "tiān"
+    ],
+    "viet": "mùa xuân"
+   }
+  },
+  {
+   "chu": "夏",
+   "tu": {
+    "trung": "夏天",
+    "pinyin": [
+     "xià",
+     "tiān"
+    ],
+    "viet": "mùa hè"
+   }
+  },
+  {
+   "chu": "凉",
+   "tu": {
+    "trung": "凉快",
+    "pinyin": [
+     "liáng",
+     "kuai"
+    ],
+    "viet": "mát, mát mẻ"
+   }
+  },
+  {
+   "chu": "秋",
+   "tu": {
+    "trung": "秋天",
+    "pinyin": [
+     "qiū",
+     "tiān"
+    ],
+    "viet": "mùa thu"
+   }
+  },
+  {
+   "chu": "北",
+   "tu": {
+    "trung": "北",
+    "pinyin": [
+     "běi"
+    ],
+    "viet": "phía bắc"
+   }
+  }
+ ]
+}
