@@ -46,19 +46,6 @@
   font-display: swap;
 }
 
-/* Tiêu đề tiếng Việt ở theme Hoa Đăng Dạ Nguyệt: font có chân, gợi không khí
-   truyền thống (quyết định 18.49). Chỉ có chữ Latin/tiếng Việt, không có chữ
-   Hán. Trình duyệt CHỈ tải file này khi có chữ dùng tới nó, tức là khi người
-   dùng chọn theme này; các theme khác không tốn thêm dung lượng. */
-@font-face {
-  font-family: "Noto Serif";
-  src: url("/fonts/noto-serif-subset.woff2") format("woff2");
-  font-weight: 400 900;
-  font-stretch: 62.5% 100%;
-  font-style: normal;
-  font-display: swap;
-}
-
 /* -----------------------------------------------------------------------------
    NỐI BẢNG MÀU VÀO TAILWIND
    Sau khai báo này, trong giao diện có thể viết class kiểu bg-nen, text-chu,
@@ -85,24 +72,19 @@
 
   --color-dung: var(--dung);
   --color-sai: var(--sai);
+  --color-dung-nhat: var(--dung-nhat);
+  --color-sai-nhat: var(--sai-nhat);
+  --color-logo-xanh: var(--logo-xanh);
+  --color-logo-cam: var(--logo-cam);
+  --color-chu-tren-logo: var(--chu-tren-logo);
+  --color-vien-o: var(--vien-o);
+  --color-dap-an-dung-nen: var(--dap-an-dung-nen);
+  --color-dap-an-sai-nen: var(--dap-an-sai-nen);
   --color-canh-bao: var(--canh-bao);
 
   --color-nguy-hiem-nhe: var(--nguy-hiem-nhe);
   --color-nguy-hiem-vua: var(--nguy-hiem-vua);
   --color-nguy-hiem-nang: var(--nguy-hiem-nang);
-
-  /* Màu riêng của theme Hoa Đăng Dạ Nguyệt (quyết định 18.49): bg-lantern-gold,
-     text-lantern-text... Chỉ có giá trị khi đang dùng theme này. */
-  --color-lantern-bg-tren: var(--lantern-bg-tren);
-  --color-lantern-bg-duoi: var(--lantern-bg-duoi);
-  --color-lantern-card-sang: var(--lantern-card-sang);
-  --color-lantern-card-toi: var(--lantern-card-toi);
-  --color-lantern-gold: var(--lantern-gold);
-  --color-lantern-gold-bright: var(--lantern-gold-bright);
-  --color-lantern-text: var(--lantern-text);
-  --color-lantern-text-mo: var(--lantern-text-mo);
-  --color-lantern-cta-sang: var(--lantern-cta-sang);
-  --color-lantern-cta-toi: var(--lantern-cta-toi);
 
   --font-viet: var(--font-viet);
   --font-trung: var(--font-trung);
@@ -174,6 +156,12 @@ nav {
 ruby {
   ruby-align: center;
 }
+/* Chữ Hán đứng đầu một dòng chữ Nhật mà furigana dài hơn (私 わたし): canh trái
+   cả chữ lẫn furigana, để mép trái các dòng trong danh sách thẳng nhau
+   (chép từ Nihongo, quyết định 7.42). Giữa câu vẫn canh giữa như thường. */
+:lang(ja) > ruby:first-child {
+  ruby-align: start;
+}
 
 rt {
   font-size: var(--co-chu-ruby);
@@ -202,6 +190,25 @@ rt {
 :root[data-furigana="tat"] :lang(ja) rt {
   visibility: hidden;
 }
+/* Luyện tập hằng ngày LUÔN bỏ furigana, bất kể Cài đặt (chép từ Nihongo).
+   Bỏ hẳn (không giữ chỗ) vì trong vùng này không bao giờ hiện lại. */
+.khong-furigana rt,
+.khong-furigana rp {
+  display: none;
+}
+/* Riêng phần GIẢI THÍCH sau khi trả lời có furigana; vẫn theo nút furigana
+   trong Cài đặt (data-furigana="tat" ở trên) */
+.khong-furigana .hien-furigana rt {
+  display: ruby-text;
+}
+
+/* Thanh trượt ngang (hàng chọn phần của bài): ẩn thanh cuộn */
+.thanh-truot-ngang {
+  scrollbar-width: none;
+}
+.thanh-truot-ngang::-webkit-scrollbar {
+  display: none;
+}
 
 /* -----------------------------------------------------------------------------
    LOGO THEO THEME
@@ -218,16 +225,6 @@ rt {
 }
 
 :root[data-theme="toi"] .logo-toi {
-  display: block;
-}
-
-/* Theme Hoa Đăng Dạ Nguyệt nền đêm: dùng logo chữ kem như theme Tối
-   (quyết định 18.52; trước đó lỡ dùng logo chữ đen, chữ Riyi biến mất) */
-:root[data-theme="den-long"] .logo-sang {
-  display: none;
-}
-
-:root[data-theme="den-long"] .logo-toi {
   display: block;
 }
 
@@ -261,174 +258,72 @@ rt {
   display: none;
 }
 
-/* Theme Hoa Đăng Dạ Nguyệt (mã "den-long", quyết định 18.41 → 18.49), làm y như trên:
-   .tru-hinh-theme : chỉ hiện ở theme sáng/tối (mặt trời lấy từ logo, dấu sách)
-   .chi-den-long   : chỉ hiện ở theme Hoa Đăng Dạ Nguyệt (vầng trăng, hoa mai) */
-.chi-den-long {
-  display: none;
-}
-
-:root[data-theme="den-long"] .chi-den-long {
-  display: inline-flex;
-}
-
-:root[data-theme="den-long"] .tru-hinh-theme,
+/* .tru-hinh-theme : chỉ hiện ở theme sáng/tối (mặt trời lấy từ logo, dấu sách) */
 :root[data-theme="anh-dao"] .tru-hinh-theme {
   display: none;
 }
 
 /* -----------------------------------------------------------------------------
-   THEME HOA ĐĂNG DẠ NGUYỆT: NỀN ĐÊM, ÁNH TRĂNG, THẺ CÓ CHIỀU SÂU (quyết định 18.49)
-   Màu nằm hết ở tokens.css (các biến --lantern-*); ở đây chỉ ghép thành hiệu ứng.
-   ----------------------------------------------------------------------------- */
-
-/* Tiêu đề tiếng Việt dùng font có chân cho không khí truyền thống. Chữ Hán
-   trong tiêu đề vẫn là Noto Sans SC vì nó nằm trong thẻ có lớp font-trung. */
-:root[data-theme="den-long"] h1,
-:root[data-theme="den-long"] h2 {
-  font-family: var(--font-tieu-de);
-  letter-spacing: 0.01em;
-}
-
-/* Bầu trời đêm ám đỏ + ánh trăng hắt xuống từ góc trên. Vẽ bằng một lớp cố
-   định nằm DƯỚI mọi nội dung, không bắt bấm. Ánh sáng dùng gradient toả tròn
-   (vốn đã mờ dần) thay cho filter: blur(), vì blur một lớp to cả màn hình rất
-   nặng với điện thoại yếu mà nhìn gần như giống hệt. */
-:root[data-theme="den-long"] body {
-  background-color: transparent;
-}
-
-:root[data-theme="den-long"] body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background:
-    radial-gradient(ellipse 65% 38% at 88% -4%, var(--lantern-glow), transparent 70%),
-    radial-gradient(ellipse 55% 32% at 8% 0%, rgba(220, 38, 38, 0.2), transparent 70%),
-    radial-gradient(ellipse 80% 45% at 55% 14%, rgba(245, 158, 11, 0.07), transparent 75%),
-    linear-gradient(180deg, var(--lantern-bg-tren), var(--lantern-bg-duoi));
-}
-
-/* Thẻ không phải đỏ phẳng: gradient chéo tạo độ nổi, thêm một lớp sáng mờ ở
-   góc trên trái như ánh trăng chiếu vào, viền vàng rất mờ. */
-:root[data-theme="den-long"] .bg-nen-noi {
-  background-color: var(--lantern-card-toi);
-  background-image:
-    linear-gradient(145deg, rgba(255, 226, 170, 0.07) 0%, transparent 38%),
-    linear-gradient(145deg, var(--lantern-card-sang), var(--lantern-card-toi));
-}
-
-:root[data-theme="den-long"] .bg-nen-noi.border-vien,
-:root[data-theme="den-long"] .bg-nen-noi .border-vien {
-  border-color: var(--lantern-vien);
-}
-
-/* Nút viền (Xem toàn bộ, Về danh sách...): viền vàng rõ hơn viền thẻ một chút
-   để vẫn nhận ra là nút bấm được trên nền tối */
-:root[data-theme="den-long"] button.border-vien,
-:root[data-theme="den-long"] input.border-vien,
-:root[data-theme="den-long"] select.border-vien {
-  border-color: rgba(245, 197, 99, 0.3);
-}
-
-/* NÚT HÀNH ĐỘNG (mọi nút bg-nhan + text-chu-tren-nhan): đỏ rực có gradient,
-   viền vàng. Màu nhấn chung của theme là vàng trăng, nên chỉ riêng nút mới
-   được tô đỏ ở đây; thanh tiến độ (chỉ có bg-nhan) vẫn là vàng. */
-:root[data-theme="den-long"] .bg-nhan.text-chu-tren-nhan {
-  background-color: var(--lantern-cta-toi);
-  background-image: linear-gradient(135deg, var(--lantern-cta-sang), var(--lantern-cta-toi));
-  border-color: var(--lantern-vien-ro);
-  box-shadow: 0 4px 16px rgba(220, 38, 38, 0.4);
-}
-
-:root[data-theme="den-long"] .bg-nhan.text-chu-tren-nhan:hover,
-:root[data-theme="den-long"] .bg-nhan.text-chu-tren-nhan:active {
-  border-color: var(--lantern-gold);
-  box-shadow:
-    0 4px 20px rgba(220, 38, 38, 0.55),
-    0 0 12px rgba(245, 158, 11, 0.3);
-}
-
-/* Mũi tên ở cuối nút (ví dụ "Bắt đầu học ngay →") nhích sang phải khi rê chuột */
-:root[data-theme="den-long"] .bg-nhan.text-chu-tren-nhan > svg:last-child {
-  transition: transform 0.2s ease;
-}
-
-:root[data-theme="den-long"] .bg-nhan.text-chu-tren-nhan:hover > svg:last-child {
-  transform: translateX(3px);
-}
-
-/* Ô CHỮ HÁN / Ô TỪ (lớp o-hoc) = MỘT CHIẾC ĐÈN LỒNG ĐỎ (quyết định 18.51):
-   thân gradient đỏ son xuống đỏ thẫm, một đốm lửa nến cam mờ sau chữ Hán, viền
-   ánh cam, quầng đỏ toả ra xung quanh. Chữ Hán trắng ngà có quầng sáng như
-   được nến chiếu từ bên trong; pinyin vàng nhạt. Đèn trạng thái ở mép trên
-   (quyết định 18.50) trông như cái chóp vàng của đèn lồng.
-   Đổi biến --chu, --nhan-chu ngay trong ô để các component con tự lấy màu mới.
-   Chạm hoặc rê chuột thì phóng nhẹ và rực sáng hơn. */
-:root[data-theme="den-long"] .o-hoc {
-  --chu: var(--lantern-o-chu);
-  --nhan-chu: var(--lantern-o-pinyin);
-  color: var(--lantern-o-chu);
-  border-radius: 18px;
-  border-color: var(--lantern-o-vien);
-  background-color: var(--lantern-o-tren);
-  background-image:
-    radial-gradient(ellipse 70% 45% at 50% 62%, var(--lantern-o-long), transparent 70%),
-    linear-gradient(180deg, var(--lantern-o-tren) 0%, var(--lantern-o-giua) 55%, var(--lantern-o-duoi) 100%);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 200, 150, 0.3),
-    0 0 14px var(--lantern-o-quang),
-    0 4px 10px rgba(0, 0, 0, 0.35);
-  transition:
-    transform 0.15s ease,
-    box-shadow 0.15s ease,
-    border-color 0.15s ease;
-}
-
-:root[data-theme="den-long"] .o-hoc [lang="zh-CN"] {
-  text-shadow:
-    0 0 6px var(--lantern-o-chu-quang),
-    0 0 16px var(--lantern-o-chu-quang-xa);
-}
-
-:root[data-theme="den-long"] .o-hoc:hover,
-:root[data-theme="den-long"] .o-hoc:active {
-  transform: scale(1.03);
-  border-color: var(--lantern-vien-ro);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 200, 150, 0.4),
-    0 0 0 1px var(--lantern-vien-ro),
-    0 0 22px rgba(245, 120, 40, 0.55),
-    0 4px 10px rgba(0, 0, 0, 0.35);
-}
-
-/* -----------------------------------------------------------------------------
    NÚT CÓ CHỮ (bg-nhan + text-chu-tren-nhan), mọi theme (quyết định 18.50)
-   Nền nút lấy --nen-nut chứ không lấy thẳng màu nhấn, vì ở theme Sáng/Tối
-   chữ kem trên cam thương hiệu chỉ đạt 3.06 : 1. Thanh tiến độ, mặt trời...
-   (chỉ có bg-nhan, không có chữ) vẫn giữ màu nhấn gốc.
+   Nền nút lấy --nen-nut chứ không lấy thẳng màu nhấn, để chữ trên nút đủ
+   tương phản. Thanh tiến độ, mặt trời... (chỉ có bg-nhan, không có chữ) vẫn
+   giữ màu nhấn gốc.
    ----------------------------------------------------------------------------- */
 .bg-nhan.text-chu-tren-nhan {
   background-color: var(--nen-nut);
   border-color: var(--nen-nut);
 }
 
+/* THẺ NỔI BẬT Ở TRANG CHỦ (chép từ Nihongo, quyết định 7.20): tô cùng nền với
+   nút chính, chữ cùng màu chữ trên nút. Furigana và nút loa bên trong đổi
+   theo màu chữ của thẻ. */
+.the-noi-bat {
+  background-color: var(--nen-nut);
+  color: var(--chu-tren-nhan);
+}
+.the-noi-bat rt {
+  color: inherit;
+  opacity: 0.85;
+}
+/* Khối công thức ngữ pháp: furigana cùng màu chữ của khối */
+.khoi-cong-thuc rt {
+  color: inherit;
+}
+/* Thẻ CAM (Ôn tập, Review cuối tuần): cùng cam với mặt trời logo, chữ xanh than đậm */
+.the-cam {
+  background-color: var(--logo-cam);
+  color: var(--chu-tren-logo);
+}
+.the-cam rt {
+  color: inherit;
+  opacity: 0.85;
+}
+/* Giao diện Tối: cam trầm hơn cho đỡ gắt trên nền tối */
+:root[data-theme="toi"] .the-cam {
+  background-color: color-mix(in srgb, var(--logo-cam) 78%, #000);
+}
+/* Bóng cho tiêu đề và biểu tượng bên trái của các nút ngoài trang chủ */
+.bong-chu {
+  text-shadow: 0 1px 3px rgb(0 0 0 / 0.28);
+}
+.bong-icon {
+  filter: drop-shadow(0 2px 3px rgb(0 0 0 / 0.3));
+}
+.nut-loa-tren-nen {
+  color: var(--chu-tren-nhan);
+  border-color: color-mix(in srgb, var(--chu-tren-nhan) 50%, transparent);
+}
+.nut-loa-tren-nen:hover,
+.nut-loa-tren-nen:active {
+  background-color: color-mix(in srgb, var(--chu-tren-nhan) 18%, transparent);
+}
+
 /* NÚT "HOÀN THÀNH" ở chữ cuối của bước Tập viết (quyết định 18.54): màu khác
-   nút hành động thường. Theme Hoa Đăng: vàng trăng gradient xuống hổ phách. */
+   nút hành động thường. */
 .nut-hoan-thanh {
   background-color: var(--nen-nut-xong);
   border-color: var(--nen-nut-xong);
   color: var(--chu-tren-nut-xong);
-}
-
-:root[data-theme="den-long"] .nut-hoan-thanh {
-  background-image: linear-gradient(135deg, var(--lantern-gold-bright), var(--lantern-tertiary));
-  border-color: var(--lantern-trang-tam);
-  box-shadow:
-    0 4px 16px rgba(245, 158, 11, 0.4),
-    0 0 12px rgba(253, 230, 138, 0.3);
 }
 
 /* -----------------------------------------------------------------------------
@@ -469,77 +364,9 @@ rt {
     0 0 12px 3px var(--den-da-hoc-quang);
 }
 
-/* VẦNG TRĂNG RẰM (thay mặt trời mục tiêu, quyết định 18.51): đĩa hổ phách có
-   hào quang nhiều lớp, mờ dần ra xa (vàng sát trăng, đỏ lan xa). */
-.vang-trang {
-  border-radius: 50%;
-  box-shadow:
-    0 0 14px rgba(245, 158, 11, 0.6),
-    0 0 32px rgba(245, 158, 11, 0.32),
-    0 0 56px rgba(220, 38, 38, 0.22);
-}
-
-/* Chưa đạt mục tiêu: trăng vẫn là trăng hổ phách (không xám hẳn như mặt trời)
-   nhưng dịu đi một chút, hào quang chỉ còn một lớp mỏng. Đạt rồi mới rực sáng. */
-.vang-trang.mat-troi-chua-dat {
-  filter: saturate(0.85) brightness(0.85);
-  box-shadow: 0 0 12px rgba(245, 158, 11, 0.25);
-}
-
-/* ĐÈN LỒNG TREO dưới thanh trên (chỉ theme này): lắc nhẹ như gió thổi, mỗi
-   chiếc lệch nhịp nhau; đốm nến bên trong sáng tối nhẹ. Không bắt bấm. */
-.den-long-treo {
-  display: none;
-}
-
-:root[data-theme="den-long"] .den-long-treo {
-  display: block;
-}
-
-.den-long-treo .chiec {
-  transform-origin: top center;
-  animation: den-long-lac 3.6s ease-in-out infinite alternate;
-}
-
-.den-long-treo .nen-den {
-  animation: den-long-nen 2.2s ease-in-out infinite alternate;
-}
-
-@keyframes den-long-lac {
-  from {
-    transform: rotate(-3deg);
-  }
-  to {
-    transform: rotate(3deg);
-  }
-}
-
-@keyframes den-long-nen {
-  from {
-    opacity: 0.6;
-  }
-  to {
-    opacity: 1;
-  }
-}
-
-/* Máy bật "Giảm chuyển động": đèn đứng yên, ô không phóng to */
-@media (prefers-reduced-motion: reduce) {
-  .den-long-treo .chiec,
-  .den-long-treo .nen-den {
-    animation: none;
-  }
-
-  :root[data-theme="den-long"] .o-hoc:hover,
-  :root[data-theme="den-long"] .o-hoc:active {
-    transform: none;
-  }
-}
-
 /* -----------------------------------------------------------------------------
    RUNG NHẸ KHI TRẢ LỜI SAI (quyết định 18.41)
-   Ở theme đèn lồng đỏ, màu "sai" là tím chứ không phải đỏ (vì cả app đang đỏ),
-   nên thêm một cái rung ngắn để báo sai bằng chuyển động, không chỉ bằng màu.
+   Thêm một cái rung ngắn để báo sai bằng chuyển động, không chỉ bằng màu.
    Máy bật "Giảm chuyển động" thì không rung.
    ----------------------------------------------------------------------------- */
 @keyframes riyi-rung {
@@ -565,8 +392,25 @@ rt {
   animation: riyi-rung 0.32s ease-in-out;
 }
 
+/* Chọn ĐÚNG: ô đáp án (và khối chúc mừng) nảy nhẹ một nhịp (chép từ Nihongo).
+   Chọn SAI dùng .rung-bao-sai ở trên. Chỉ đổi transform, không xô lệch bố cục. */
+@keyframes riyi-nay {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  45% {
+    transform: scale(1.035);
+  }
+}
+
+.hieu-ung-dung {
+  animation: riyi-nay 0.34s ease-out;
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .rung-bao-sai {
+  .rung-bao-sai,
+  .hieu-ung-dung {
     animation: none;
   }
 }
@@ -616,6 +460,51 @@ rt {
   animation:
     mat-troi-nay 0.9s cubic-bezier(0.3, 1.6, 0.5, 1) 1,
     mat-troi-toa-sang 2.8s ease-in-out 0.9s infinite;
+}
+
+/* Dấu V "đã học xong 100%" (chép từ Nihongo, quyết định 7.100): nét cọ vàng →
+   cam, bóng đổ sang phải, quầng sáng vàng nhấp nháy nhẹ, đốm sao lấp lánh */
+.dau-xong {
+  display: inline-flex;
+  filter: drop-shadow(3px 4px 3px rgb(0 0 0 / 0.3)) drop-shadow(0 0 8px var(--giua-dau-xong));
+  animation: dau-xong-sang 2.4s ease-in-out infinite;
+}
+@keyframes dau-xong-sang {
+  0%,
+  100% {
+    filter: drop-shadow(3px 4px 3px rgb(0 0 0 / 0.3)) drop-shadow(0 0 6px var(--giua-dau-xong));
+  }
+  50% {
+    filter: drop-shadow(3px 4px 3px rgb(0 0 0 / 0.3)) drop-shadow(0 0 16px var(--giua-dau-xong));
+  }
+}
+.dau-xong-sao {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: dau-xong-lap-lanh 1.8s ease-in-out infinite;
+}
+.dau-xong-sao-2 {
+  animation-delay: 0.6s;
+}
+.dau-xong-sao-3 {
+  animation-delay: 1.2s;
+}
+@keyframes dau-xong-lap-lanh {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(0.6);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dau-xong,
+  .dau-xong-sao {
+    animation: none;
+  }
 }
 
 @keyframes mat-troi-toa-sang {

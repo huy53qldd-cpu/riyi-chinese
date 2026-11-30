@@ -521,11 +521,14 @@ export default function NhomCau({
   loiNghe = {},
   phu = {},
   capNhatPhu = () => {},
+  chiCau = null, // chỉ vẽ MỘT câu (màn xem chi tiết một câu sau khi nộp), kèm đoạn văn chứa nó
 }) {
   const cacSo = nhom.cau.map((c) => c.so);
   const cacMa = (nhom.luaChon ?? []).map((l) => l.ma);
   const chung = (cau) => ({ so: cau.so, gt: traLoi[cau.so], dapAn: cau.dapAn, xemLai, chon });
-  const doanTruoc = (so) => (nhom.doanVan ?? []).find((d) => d.tu === so);
+  // Đoạn văn hiện trước câu đầu của nó; khi chỉ xem một câu thì hiện đoạn chứa câu đó
+  const doanTruoc = (so) =>
+    (nhom.doanVan ?? []).find((d) => (chiCau != null ? d.tu <= so && so <= d.den : d.tu === so));
   const doanCua = (so) => (nhom.doanVan ?? []).find((d) => d.tu <= so && so <= d.den);
 
   return (
@@ -571,8 +574,10 @@ export default function NhomCau({
 
       {/* Các câu */}
       <ol className="m-0 flex list-none flex-col gap-5 p-0">
-        {nhom.cau.map((cau) => (
-          <li key={cau.so} className="flex flex-col gap-2">
+        {nhom.cau
+          .filter((cau) => chiCau == null || cau.so === chiCau)
+          .map((cau) => (
+          <li key={cau.so} id={`cau-${cau.so}`} className="flex scroll-mt-40 flex-col gap-2">
             {/* Đoạn văn chung hiện trước câu đầu tiên của nó */}
             {doanTruoc(cau.so) && <DoanVan maDe={maDe} doan={doanTruoc(cau.so)} />}
 

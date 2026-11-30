@@ -7,7 +7,7 @@ rules_version = '2';
 // (nguoiDung/{uid}), và chỉ khi đã đăng nhập. Mọi nơi khác đều bị chặn.
 //
 // Khi ghi, tài liệu chỉ được có các trường: caiDat, daHoc, tapViet, mucTieu,
-// nhatKy, chuoi, capNhatLuc. Hai bảng daHoc, tapViet không được quá 5000 mục,
+// loTrinh, nhatKy, chuoi, thongBao, thiThu, coBan, hocNgayCoBan, onTapCoBan, capNhatLuc. Hai bảng daHoc, tapViet không được quá 5000 mục,
 // nhật ký không quá 120 ngày (app tự dọn còn 70 ngày), để chặn ghi rác làm đầy
 // dung lượng gói miễn phí.
 //
@@ -22,13 +22,15 @@ service cloud.firestore {
 
       allow write: if request.auth != null
         && request.auth.uid == uid
-        && request.resource.data.keys().hasOnly(['caiDat', 'daHoc', 'tapViet', 'mucTieu', 'loTrinh', 'nhatKy', 'chuoi', 'thongBao', 'thiThu', 'coBan', 'capNhatLuc'])
+        && request.resource.data.keys().hasOnly(['caiDat', 'daHoc', 'tapViet', 'mucTieu', 'loTrinh', 'nhatKy', 'chuoi', 'thongBao', 'thiThu', 'coBan', 'hocNgayCoBan', 'onTapCoBan', 'capNhatLuc'])
         && (!('daHoc' in request.resource.data) || request.resource.data.daHoc.size() <= 5000)
         && (!('tapViet' in request.resource.data) || request.resource.data.tapViet.size() <= 5000)
         && (!('nhatKy' in request.resource.data) || request.resource.data.nhatKy.size() <= 120)
         // Điểm thi thử HSK (quyết định 18.59): mỗi đề một mục, tối đa 500 đề
         && (!('thiThu' in request.resource.data) || request.resource.data.thiThu.size() <= 500)
-        && (!('coBan' in request.resource.data) || request.resource.data.coBan.size() <= 200);
+        && (!('coBan' in request.resource.data) || request.resource.data.coBan.size() <= 200)
+        // Khoá Tiếng Trung cơ bản kiểu Nihongo (quyết định 18.95): lịch ôn câu sai tối đa 6000 mục
+        && (!('onTapCoBan' in request.resource.data) || request.resource.data.onTapCoBan.size() <= 6000);
     }
 
     // Hàng chờ thông báo QUẢN TRỊ (quyết định 18.57). DUY NHẤT tài khoản quản

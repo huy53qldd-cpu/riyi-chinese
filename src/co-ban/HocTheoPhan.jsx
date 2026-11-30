@@ -347,7 +347,8 @@ function ChuDaAm({ ds }) {
   );
 }
 
-export function BuoiChuHanCap4({ bai, hanViet, daDat, onDat }) {
+// anKiemTra = chỉ xem nội dung (tab Bài học), không hiện 5 câu kiểm tra cuối phần
+export function BuoiChuHanCap4({ bai, hanViet, daDat, onDat, anKiemTra = false }) {
   const cap = useCap();
   const [chuCap, setChuCap] = useState(null);
   const [loi, setLoi] = useState(false);
@@ -382,7 +383,7 @@ export function BuoiChuHanCap4({ bai, hanViet, daDat, onDat }) {
           <TheChu key={x.chu} c={theoChu[x.chu]} tu={x.tu} hanViet={hanViet} />
         ))}
       </Muc>
-      <KiemTraBuoi key={`ch-${bai.bai}`} nganHang={nganHang} daDat={daDat} onDat={onDat} />
+      {!anKiemTra && <KiemTraBuoi key={`ch-${bai.bai}`} nganHang={nganHang} daDat={daDat} onDat={onDat} />}
     </div>
   );
 }

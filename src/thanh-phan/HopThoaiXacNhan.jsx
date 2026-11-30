@@ -27,6 +27,9 @@ export default function HopThoaiXacNhan({
   nutHuy,
   khiXacNhan,
   khiHuy,
+  // true: nút chính (màu nhấn) là nút HUỶ ("Ở lại"), nút xác nhận là nút phụ — dùng khi
+  // hành động xác nhận là thoát / mất dữ liệu (chép từ Riyi Nihongo, quyết định 7.106 mục 14)
+  nutChinhLaHuy = false,
 }) {
   return (
     <div
@@ -47,7 +50,11 @@ export default function HopThoaiXacNhan({
             <button
               type="button"
               onClick={khiHuy}
-              className="border-vien inline-flex items-center justify-center gap-1.5 rounded-[var(--bo-goc-tron)] border px-4 py-2.5 text-[length:var(--co-chu-latin-nho)] font-semibold"
+              className={
+                nutChinhLaHuy
+                  ? "border-nhan bg-nhan text-chu-tren-nhan inline-flex items-center justify-center gap-1.5 rounded-[var(--bo-goc-tron)] border px-4 py-2.5 text-[length:var(--co-chu-latin-nho)] font-bold"
+                  : "border-vien inline-flex items-center justify-center gap-1.5 rounded-[var(--bo-goc-tron)] border px-4 py-2.5 text-[length:var(--co-chu-latin-nho)] font-semibold"
+              }
             >
               {nutHuy}
             </button>
@@ -56,9 +63,13 @@ export default function HopThoaiXacNhan({
             <button
               type="button"
               onClick={khiXacNhan}
-              className="border-nhan bg-nhan text-chu-tren-nhan inline-flex items-center justify-center gap-1.5 rounded-[var(--bo-goc-tron)] border px-4 py-2.5 text-[length:var(--co-chu-latin-nho)] font-bold"
+              className={
+                nutChinhLaHuy
+                  ? "border-vien inline-flex items-center justify-center gap-1.5 rounded-[var(--bo-goc-tron)] border px-4 py-2.5 text-[length:var(--co-chu-latin-nho)] font-semibold"
+                  : "border-nhan bg-nhan text-chu-tren-nhan inline-flex items-center justify-center gap-1.5 rounded-[var(--bo-goc-tron)] border px-4 py-2.5 text-[length:var(--co-chu-latin-nho)] font-bold"
+              }
             >
-              <BieuTuong ten="kiem-tra" co={16} />
+              {!nutChinhLaHuy && <BieuTuong ten="kiem-tra" co={16} />}
               {nutXacNhan}
             </button>
           )}

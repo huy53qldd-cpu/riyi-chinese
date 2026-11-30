@@ -43,6 +43,7 @@ import NutDaHoc from "../thanh-phan/NutDaHoc.jsx";
 import NutLoa from "../thanh-phan/NutLoa.jsx";
 import { useThongBao } from "../thanh-phan/ThongBao.jsx";
 import DenTrangThai from "../thanh-phan/DenTrangThai.jsx";
+import { boDongTiengNhat, useChiTraCuu } from "../thanh-phan/chiTraCuu.jsx";
 import VanBanPha from "../thanh-phan/VanBanPha.jsx";
 
 // Danh sách dài (HSK 3 có 500 từ): mỗi lần chỉ vẽ một phần
@@ -76,19 +77,22 @@ function khopTimKiem(muc, tuKhoa) {
 export default function TabTuVung() {
   const nd = useNguoiDung();
   const hienThongBao = useThongBao();
-  const { du, loi, bai, noiDung } = useBaiHomNay();
+  // Chỉ tra cứu (tab Tra cứu của Phần 2): không bài hôm nay, không đổi mục tiêu, xem cấp nào cũng được
+  const chiTraCuu = useChiTraCuu();
+  const { du, loi, bai, noiDung: noiDungP1 } = useBaiHomNay();
+  const noiDung = chiTraCuu ? null : noiDungP1;
   const { batDau, manHinh } = useNhiemVu(noiDung, du, bai?.so);
   const [chuDe, setChuDe] = useState("tat-ca");
-  const [moToanBo, setMoToanBo] = useState(false);
+  const [moToanBo, setMoToanBo] = useState(chiTraCuu);
   const [soHien, setSoHien] = useState(SO_THE_MOI_LAN);
   const [tuDangMo, setTuDangMo] = useState(null);
   const [timKiem, setTimKiem] = useState("");
   const [capMuonDoi, setCapMuonDoi] = useState(null);
   // Cấp chỉ tra cứu đang xem (HSK 4, 5: quyết định 18.75, 18.92); null = xem cấp mục tiêu
-  const [capTraCuu, setCapTraCuu] = useState(null);
+  const [capTraCuu, setCapTraCuu] = useState(chiTraCuu ? 1 : null);
 
   const danhSach = useMemo(() => du?.tuVung.danhSach ?? [], [du]);
-  const tienDoCap = useMemo(() => tinhTienDoCap(danhSach, nd.daHoc), [danhSach, nd.daHoc]);
+  const tienDoCap = useMemo(() => tinhTienDoCap(danhSach, chiTraCuu ? {} : nd.daHoc), [danhSach, nd.daHoc, chiTraCuu]);
 
   if (manHinh) return manHinh;
 
@@ -124,7 +128,7 @@ export default function TabTuVung() {
 
   function chonCap(c) {
     // HSK 4, 5 chỉ tra cứu: mở danh sách, KHÔNG đổi mục tiêu
-    if (CAP_TRA_CUU.includes(c)) {
+    if (chiTraCuu || CAP_TRA_CUU.includes(c)) {
       if (capTraCuu === c) {
         setMoToanBo((m) => !m);
       } else {
@@ -270,7 +274,7 @@ export default function TabTuVung() {
 
           {moToanBo && (
             <div>
-              {capTraCuu && (
+              {capTraCuu && !chiTraCuu && (
                 <p className="text-chu-mo m-0 mb-3 text-[length:var(--co-chu-latin-nho)] leading-relaxed">
                   HSK {capTraCuu} chỉ để tra cứu và luyện thêm, chưa có trong bài học hằng ngày.
                 </p>
@@ -404,6 +408,8 @@ function OTu({ muc, moChiTiet, daHoc = false, onThem = false, hienPinyin = false
    ----------------------------------------------------------------------------- */
 function ChiTietTu({ muc, nhanChuDe, quayLai, chuaXongHomNay = [] }) {
   const [canhBaoDong, setCanhBaoDong] = useState(false);
+  // Tab Tra cứu của Phần 2: ẩn hết tiếng Nhật (quyết định 18.97)
+  const chiTraCuu = useChiTraCuu();
 
   function yeuCauVeDanhSach() {
     if (chuaXongHomNay.length > 0) setCanhBaoDong(true);
@@ -455,7 +461,7 @@ function ChiTietTu({ muc, nhanChuDe, quayLai, chuaXongHomNay = [] }) {
       {/* Nghĩa: Nhật → Việt. Nghĩa tiếng Việt tô màu nhấn (quyết định 18.42/18.46) */}
       <div className={khungMuc}>
         <p className={nhanTieuDe}>Nghĩa</p>
-        <ChuNhat noiDung={muc.nghiaNhat} />
+        {!chiTraCuu && <ChuNhat noiDung={muc.nghiaNhat} />}
         <p className="text-nhan-chu m-0 text-[length:var(--co-chu-latin)] font-bold">
           {muc.nghiaViet}
         </p>
@@ -480,13 +486,13 @@ function ChiTietTu({ muc, nhanChuDe, quayLai, chuaXongHomNay = [] }) {
               amTiet={ghepAmTiet(vd.trung, vd.pinyin)}
               ghiChuBienDieu={vd.ghiChuBienDieu}
             />
-            <ChuNhat noiDung={vd.nhat} />
+            {!chiTraCuu && <ChuNhat noiDung={vd.nhat} />}
             <p className="m-0 text-[length:var(--co-chu-latin)]">{vd.viet}</p>
           </div>
         ))}
       </div>
 
-      <MucChuaKiemTra danhSach={muc.cangKiemTra} />
+      <MucChuaKiemTra danhSach={chiTraCuu ? boDongTiengNhat(muc.cangKiemTra) : muc.cangKiemTra} />
 
       {/* --- Cảnh báo rời trang khi từ hôm nay chưa xong (quyết định 18.42/18.46) --- */}
       {canhBaoDong && (

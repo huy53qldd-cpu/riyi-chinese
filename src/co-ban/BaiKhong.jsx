@@ -290,6 +290,21 @@ function BuoiPinyin({ b }) {
   );
 }
 
+/**
+ * "Luyện thêm" của khoá Pinyin (quyết định 18.96, mục 7): trò chơi nghe chọn thanh nhiều lượt
+ * của Bài 0, mở từ ô Luyện thêm ở trang chủ và từ trang bài Pinyin trong tab Bài học.
+ * `bai` = nội dung Bài 0 (pinyin.json: { buoi: [...] }).
+ */
+export function LuyenThemThanh({ bai }) {
+  const tc = bai.buoi.find((x) => x.so === 1)?.troChoi;
+  if (!tc) return null;
+  return (
+    <Muc tieuDe="Luyện thêm: nghe chọn thanh">
+      <TroChoiThanh tc={tc} />
+    </Muc>
+  );
+}
+
 export default function BaiKhong({ bai, buoi }) {
   const b = useMemo(() => bai.buoi.find((x) => x.so === buoi), [bai, buoi]);
   // Tải sẵn danh sách âm tiết để nút nghe đầu tiên phát ngay

@@ -11,7 +11,8 @@
    ============================================================================= */
 
 import { useNguoiDung } from "../nguoi-dung/NguoiDung.jsx";
-import BieuTuong, { CanhHoa, HoaMai } from "./BieuTuong.jsx";
+import BieuTuong, { CanhHoa } from "./BieuTuong.jsx";
+import { useChiTraCuu } from "./chiTraCuu.jsx";
 
 /** Hình của "đã học": dấu sách ở theme sáng/tối, cánh hoa ở theme hoa anh đào. */
 function HinhDaHoc({ co }) {
@@ -23,9 +24,6 @@ function HinhDaHoc({ co }) {
       <span className="chi-anh-dao">
         <CanhHoa co={co} />
       </span>
-      <span className="chi-den-long">
-        <HoaMai co={co} />
-      </span>
     </>
   );
 }
@@ -33,7 +31,8 @@ function HinhDaHoc({ co }) {
 /** Nút bật/tắt "đã học" trong trang chi tiết. */
 export default function NutDaHoc({ id }) {
   const nd = useNguoiDung();
-  if (!nd.daDangNhap) return null;
+  const chiTraCuu = useChiTraCuu(); // tab Tra cứu của Phần 2: không đụng tiến độ Phần 1
+  if (!nd.daDangNhap || chiTraCuu) return null;
 
   const daHoc = Boolean(nd.daHoc[id]);
   return (
@@ -56,7 +55,8 @@ export default function NutDaHoc({ id }) {
 /** Dấu nhỏ "đã học" trên thẻ ở danh sách. Không hiện gì nếu chưa học. */
 export function DauDaHoc({ id }) {
   const nd = useNguoiDung();
-  if (!nd.daDangNhap || !nd.daHoc[id]) return null;
+  const chiTraCuu = useChiTraCuu();
+  if (!nd.daDangNhap || chiTraCuu || !nd.daHoc[id]) return null;
   return (
     <span className="text-dung inline-flex items-center gap-1 text-[length:var(--co-chu-latin-nho)] font-bold">
       <HinhDaHoc co={14} />

@@ -41,6 +41,7 @@ import MucChuaKiemTra from "../thanh-phan/MucChuaKiemTra.jsx";
 import NutDaHoc from "../thanh-phan/NutDaHoc.jsx";
 import { useThongBao } from "../thanh-phan/ThongBao.jsx";
 import DenTrangThai from "../thanh-phan/DenTrangThai.jsx";
+import { boDongTiengNhat, useChiTraCuu } from "../thanh-phan/chiTraCuu.jsx";
 import VanBanPha from "../thanh-phan/VanBanPha.jsx";
 
 // Nhãn cho từng loại cảnh báo lỗi (khai báo trong dữ liệu bằng mã)
@@ -70,15 +71,19 @@ function khopTimKiem(diem, tuKhoa) {
 export default function TabNguPhap() {
   const nd = useNguoiDung();
   const hienThongBao = useThongBao();
-  const { du, loi, bai, noiDung } = useBaiHomNay();
+  // Chỉ tra cứu (tab Tra cứu của Phần 2): không bài hôm nay, không đổi mục tiêu, xem cấp nào cũng được
+  const chiTraCuu = useChiTraCuu();
+  const { du, loi, bai, noiDung: noiDungP1 } = useBaiHomNay();
+  const noiDung = chiTraCuu ? null : noiDungP1;
   const { batDau, manHinh } = useNhiemVu(noiDung, du, bai?.so);
-  const [moToanBo, setMoToanBo] = useState(false);
+  const [moToanBo, setMoToanBo] = useState(chiTraCuu);
+  const [capXem, setCapXem] = useState(1);
   const [diemDangMo, setDiemDangMo] = useState(null);
   const [timKiem, setTimKiem] = useState("");
   const [capMuonDoi, setCapMuonDoi] = useState(null);
 
   const danhSach = useMemo(() => du?.danhSachNguPhap ?? [], [du]);
-  const tienDoCap = useMemo(() => tinhTienDoCap(danhSach, nd.daHoc), [danhSach, nd.daHoc]);
+  const tienDoCap = useMemo(() => tinhTienDoCap(danhSach, chiTraCuu ? {} : nd.daHoc), [danhSach, nd.daHoc, chiTraCuu]);
 
   if (manHinh) return manHinh;
 
@@ -95,7 +100,7 @@ export default function TabNguPhap() {
     );
   }
 
-  const capHienTai = bai?.capHsk ?? 1;
+  const capHienTai = chiTraCuu ? capXem : (bai?.capHsk ?? 1);
   const hienThi = danhSach.filter((d) => d.capHsk === capHienTai);
   const ketQuaTim = timKiem.trim() ? danhSach.filter((d) => khopTimKiem(d, timKiem)) : null;
 
@@ -103,6 +108,11 @@ export default function TabNguPhap() {
   const hienNutBatDau = Boolean(du && buocKeTiep && npHomNay.length > 0);
 
   function chonCap(c) {
+    if (chiTraCuu && c !== capHienTai) {
+      setCapXem(c);
+      setMoToanBo(true);
+      return;
+    }
     if (c === capHienTai) {
       setMoToanBo((m) => !m);
       return;
@@ -130,13 +140,15 @@ export default function TabNguPhap() {
     <section className="flex flex-col gap-5" style={hienNutBatDau ? { paddingBottom: "5.5rem" } : undefined}>
       <div>
         <h1 className="m-0 text-[length:var(--co-chu-latin)] font-bold">Ngữ pháp</h1>
-        <p className="text-chu-mo mt-1.5 mb-3 text-[length:var(--co-chu-latin-nho)] leading-relaxed">
-          Mỗi điểm ngữ pháp được đối chiếu với cấu trúc tiếng Nhật, kèm chỗ hai
-          bên khác nhau.
-        </p>
+        {!chiTraCuu && (
+          <p className="text-chu-mo mt-1.5 mb-3 text-[length:var(--co-chu-latin-nho)] leading-relaxed">
+            Mỗi điểm ngữ pháp được đối chiếu với cấu trúc tiếng Nhật, kèm chỗ hai
+            bên khác nhau.
+          </p>
+        )}
 
         {/* --- Ô tìm kiếm (GĐ 12) --- */}
-        <div className="relative">
+        <div className={`relative ${chiTraCuu ? "mt-3" : ""}`}>
           <BieuTuong
             ten="tim-kiem"
             co={18}
@@ -233,7 +245,9 @@ export default function TabNguPhap() {
           {moToanBo && (
             <div>
               <p className="text-chu-mo m-0 mb-3 text-[length:var(--co-chu-latin-nho)] leading-relaxed">
-                Bấm vào một điểm để xem giải thích và đối chiếu tiếng Nhật.
+                {chiTraCuu
+                  ? "Bấm vào một điểm để xem giải thích và ví dụ."
+                  : "Bấm vào một điểm để xem giải thích và đối chiếu tiếng Nhật."}
               </p>
               <ul className="m-0 flex list-none flex-col gap-2 p-0">
                 {hienThi.map((d) => (
@@ -330,6 +344,12 @@ function ONguPhap({ diem, moChiTiet, daHoc = false, onThem = false }) {
 function ChiTietNguPhap({ diem, quayLai, chuaXongHomNay = [] }) {
   const dc = diem.doiChieuNhat;
   const [canhBaoDong, setCanhBaoDong] = useState(false);
+  // Tab Tra cứu của Phần 2: ẩn hết tiếng Nhật (quyết định 18.97)
+  const chiTraCuu = useChiTraCuu();
+  // Lỗi "dễ nhầm với tiếng Nhật" và các lỗi có nhắc chữ Nhật cũng ẩn
+  const canhBaoLoi = chiTraCuu
+    ? diem.canhBaoLoi.filter((cb) => cb.loai !== "nham-voi-tieng-nhat" && boDongTiengNhat([cb.noiDung]).length > 0)
+    : diem.canhBaoLoi;
 
   function yeuCauVeDanhSach() {
     if (chuaXongHomNay.length > 0) setCanhBaoDong(true);
@@ -375,38 +395,40 @@ function ChiTietNguPhap({ diem, quayLai, chuaXongHomNay = [] }) {
               amTiet={ghepAmTiet(vd.trung, vd.pinyin)}
               ghiChuBienDieu={vd.ghiChuBienDieu}
             />
-            <ChuNhat noiDung={vd.nhat} />
+            {!chiTraCuu && <ChuNhat noiDung={vd.nhat} />}
             <p className="m-0 text-[length:var(--co-chu-latin)]">{vd.viet}</p>
           </div>
         ))}
       </div>
 
-      {/* ĐỐI CHIẾU TIẾNG NHẬT: phần quan trọng nhất của tab */}
-      <div className={`${khungMuc} border-nhan`}>
-        <p className={nhanTieuDe}>Đối chiếu tiếng Nhật</p>
-        {/* Nhãn "gần tương đương, không trùng khít" lấy từ dữ liệu */}
-        {!dc.coCauTrucTrungKhit && (
-          <span className="border-canh-bao text-canh-bao self-start rounded-[var(--bo-goc-tron)] border px-3 py-1 text-[length:var(--co-chu-latin-nho)] font-bold">
-            {dc.nhan}
-          </span>
-        )}
-        <div>
-          <p className={nhanTieuDe}>Cấu trúc gần nhất</p>
-          <ChuNhat noiDung={dc.cauTruc} />
+      {/* ĐỐI CHIẾU TIẾNG NHẬT: phần quan trọng nhất của tab (ẩn hẳn ở tab Tra cứu của Phần 2, 18.97) */}
+      {!chiTraCuu && (
+        <div className={`${khungMuc} border-nhan`}>
+          <p className={nhanTieuDe}>Đối chiếu tiếng Nhật</p>
+          {/* Nhãn "gần tương đương, không trùng khít" lấy từ dữ liệu */}
+          {!dc.coCauTrucTrungKhit && (
+            <span className="border-canh-bao text-canh-bao self-start rounded-[var(--bo-goc-tron)] border px-3 py-1 text-[length:var(--co-chu-latin-nho)] font-bold">
+              {dc.nhan}
+            </span>
+          )}
+          <div>
+            <p className={nhanTieuDe}>Cấu trúc gần nhất</p>
+            <ChuNhat noiDung={dc.cauTruc} />
+          </div>
+          <div className="bg-nhan-nhat rounded-[var(--bo-goc-nho)] p-3">
+            <p className={nhanTieuDe}>Chỗ lệch</p>
+            <p className="m-0 text-[length:var(--co-chu-latin)] leading-relaxed">
+              <VanBanPha noiDung={dc.choLech} />
+            </p>
+          </div>
         </div>
-        <div className="bg-nhan-nhat rounded-[var(--bo-goc-nho)] p-3">
-          <p className={nhanTieuDe}>Chỗ lệch</p>
-          <p className="m-0 text-[length:var(--co-chu-latin)] leading-relaxed">
-            <VanBanPha noiDung={dc.choLech} />
-          </p>
-        </div>
-      </div>
+      )}
 
       {/* Cảnh báo lỗi hay gặp */}
-      {diem.canhBaoLoi.length > 0 && (
+      {canhBaoLoi.length > 0 && (
         <div className={khungMuc}>
           <p className={nhanTieuDe}>Lỗi hay gặp</p>
-          {diem.canhBaoLoi.map((cb) => (
+          {canhBaoLoi.map((cb) => (
             <div key={cb.noiDung} className="flex flex-col gap-2">
               <p className="m-0 text-[length:var(--co-chu-latin)] font-semibold">
                 {LOAI_LOI[cb.loai] ?? "Lỗi hay gặp"}
@@ -425,7 +447,7 @@ function ChiTietNguPhap({ diem, quayLai, chuaXongHomNay = [] }) {
         </div>
       )}
 
-      <MucChuaKiemTra danhSach={diem.cangKiemTra} />
+      <MucChuaKiemTra danhSach={chiTraCuu ? boDongTiengNhat(diem.cangKiemTra) : diem.cangKiemTra} />
 
       {/* --- Cảnh báo rời trang khi điểm ngữ pháp hôm nay chưa xong --- */}
       {canhBaoDong && (

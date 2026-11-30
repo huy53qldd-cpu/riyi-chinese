@@ -26,6 +26,7 @@
     "tai-am-tu": "python cong-cu/tai-am-tu.py",
     "dung-bang-pinyin": "python cong-cu/dung-bang-pinyin.py",
     "dung-ngay-dac-biet": "python cong-cu/dung-ngay-dac-biet.py",
+    "dung-hoc-ngay": "python cong-cu/dung-hoc-ngay-co-ban.py",
     "thu-thong-bao": "node --test cong-cu/thong-bao/thu.test.js",
     "trien-khai": "vite build && firebase deploy --only hosting,firestore"
   },

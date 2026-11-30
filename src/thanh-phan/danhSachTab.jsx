@@ -63,7 +63,7 @@ function IconKhamPha(props) {
 }
 
 // Tab A — Luyện chữ Hán: ô vuông kẻ ô như giấy tập viết chữ Hán (田字格)
-function IconChuHan(props) {
+export function IconChuHan(props) {
   return (
     <svg {...thuocTinhChung} {...props}>
       <rect x="3" y="3" width="18" height="18" rx="2.5" />
@@ -84,7 +84,7 @@ function IconDongTu(props) {
 }
 
 // Tab C — Từ vựng: chồng thẻ flashcard
-function IconTuVung(props) {
+export function IconTuVung(props) {
   return (
     <svg {...thuocTinhChung} {...props}>
       <rect x="2.5" y="7" width="15" height="12" rx="2" />
@@ -95,7 +95,7 @@ function IconTuVung(props) {
 }
 
 // Tab F — Ngữ pháp: các khối xếp theo trật tự từ trong câu
-function IconNguPhap(props) {
+export function IconNguPhap(props) {
   return (
     <svg {...thuocTinhChung} {...props}>
       <rect x="2.5" y="5" width="6" height="5" rx="1.5" />
@@ -119,7 +119,7 @@ function IconReview(props) {
 }
 
 // Thi thử HSK: tờ đề có dấu tích và bút
-function IconThiThu(props) {
+export function IconThiThu(props) {
   return (
     <svg {...thuocTinhChung} {...props}>
       <rect x="5" y="3" width="14" height="18" rx="2" />

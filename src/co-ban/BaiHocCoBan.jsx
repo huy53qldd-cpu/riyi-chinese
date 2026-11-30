@@ -94,11 +94,11 @@ function NutDocAmTiet({ chuoi }) {
 /* ---------------------------------------------------------------------------
    BUỔI 1 · HỘI THOẠI
    --------------------------------------------------------------------------- */
-function BuoiHoiThoai({ bai }) {
+export function BuoiHoiThoai({ bai }) {
   return (
     <div className="flex flex-col gap-4">
       {/* Khởi động của sách = ghép từ với ảnh A–F (dựng thành nhóm "ghep-hinh") */}
-      <KhoiDong bai={bai} phu="Chọn ảnh hợp với từng từ (đáp án suy từ ảnh, chưa được duyệt)." />
+      <KhoiDong bai={bai} phu="Chọn ảnh hợp với từng từ." />
 
       {bai.hoiThoai.map((h) => (
         <Muc
@@ -131,7 +131,7 @@ function BuoiHoiThoai({ bai }) {
 /* ---------------------------------------------------------------------------
    BUỔI 2 · PHÁT ÂM
    --------------------------------------------------------------------------- */
-function BuoiPhatAm({ bai }) {
+export function BuoiPhatAm({ bai }) {
   return (
     <div className="flex flex-col gap-4">
       {bai.phatAm.map((p, i) => (
@@ -288,12 +288,12 @@ function BuoiPhatAm({ bai }) {
 /* ---------------------------------------------------------------------------
    BUỔI 3 · TỪ VỰNG
    --------------------------------------------------------------------------- */
-function BuoiTuVung({ bai, hanViet }) {
+export function BuoiTuVung({ bai, hanViet }) {
   const tuSach = bai.hoiThoai.flatMap((h) => h.tuMoi);
   const tenRieng = bai.hoiThoai.flatMap((h) => h.tenRieng ?? []);
   return (
     <div className="flex flex-col gap-4">
-      <Muc tieuDe={`Từ mới của bài (${tuSach.length})`} phu="Âm Hán Việt là dữ liệu mở, chưa được duyệt từng chữ.">
+      <Muc tieuDe={`Từ mới của bài (${tuSach.length})`} phu="Âm Hán Việt lấy từ dữ liệu mở (CC BY 4.0).">
         <DanhSachTu ds={tuSach} hanViet={hanViet} />
       </Muc>
       {tenRieng.length > 0 && (
@@ -309,7 +309,7 @@ function BuoiTuVung({ bai, hanViet }) {
       {bai.tuBoSung2025?.length > 0 && (
         <Muc
           tieuDe={`Từ bổ sung HSK 1 bản 2025 (${bai.tuBoSung2025.length})`}
-          phu="Sách không dạy những từ này nhưng đề thi HSK 1 mới có. Nghĩa là bản nháp, chưa duyệt."
+          phu="Sách không dạy những từ này nhưng đề thi HSK 1 mới có."
         >
           <DanhSachTu ds={bai.tuBoSung2025} hanViet={hanViet} />
         </Muc>
@@ -321,7 +321,7 @@ function BuoiTuVung({ bai, hanViet }) {
 /* ---------------------------------------------------------------------------
    BUỔI 4 · CHỮ HÁN & NGỮ PHÁP
    --------------------------------------------------------------------------- */
-function BuoiChuNguPhap({ bai }) {
+export function BuoiChuNguPhap({ bai }) {
   const [idChu, setIdChu] = useState({});
   const [dangViet, setDangViet] = useState(null);
   const [nguPhapHsk, setNguPhapHsk] = useState([]);
@@ -574,7 +574,7 @@ function PhanBaiTap({ phanMa, ten, phan }) {
   const soChacChan = cacCau.filter(([, c]) => c.chacChan === false).length;
 
   return (
-    <Muc tieuDe={ten} phu={soChacChan ? `${soChacChan} câu có đáp án suy từ ảnh, đang chờ duyệt.` : null}>
+    <Muc tieuDe={ten} phu={soChacChan ? `${soChacChan} câu có đáp án suy từ ảnh minh hoạ, nên có thể cần xem lại.` : null}>
       {phan.am && <DoanAm ma={phan.am} />}
       {phan.nhom.map((n, i) =>
         KIEU_RIENG.has(n.kieu) ? (
@@ -607,7 +607,7 @@ function PhanBaiTap({ phanMa, ten, phan }) {
   );
 }
 
-function BuoiLuyenTap({ bai }) {
+export function BuoiLuyenTap({ bai }) {
   const bt = bai.baiTap ?? {};
   return (
     <div className="flex flex-col gap-4">
@@ -630,7 +630,7 @@ function BuoiLuyenTap({ bai }) {
 /* ---------------------------------------------------------------------------
    BUỔI 6 · ÔN TẬP
    --------------------------------------------------------------------------- */
-function BuoiOnTap({ bai }) {
+export function BuoiOnTap({ bai }) {
   return (
     <div className="flex flex-col gap-4">
       {/* Trắc nghiệm nghĩa: mỗi từ mới của bài, chọn nghĩa đúng trong 4 */}

@@ -5,6 +5,10 @@
    ĐÂY LÀ FILE DUY NHẤT CHỨA MÀU CỦA TOÀN BỘ APP.
    Muốn đổi màu cả app thì chỉ sửa ở đây, không sửa chỗ nào khác.
 
+   Bảng màu của ba theme Sáng, Tối, Hoa anh đào được chép GIỐNG HỆT bản của
+   Riyi Nihongo (quyết định của chủ dự án). Khi Nihongo đổi màu thì chép lại.
+   Riêng màu logo (--goc-cam...) giữ của Riyi Chinese.
+
    4 màu thương hiệu bên dưới được lấy TRỰC TIẾP từ file logo
    (thuong-hieu/Riyi Chinese.png), không phải màu tự chọn.
 
@@ -14,7 +18,7 @@
    Màu cam đặt trên nền kem chỉ đạt độ tương phản 3.06:1, KHÔNG đủ để đọc
    chữ nhỏ (chuẩn quốc tế cần 4.5:1). Vì vậy:
 
-     ĐƯỢC dùng cam cho : mặt trời, nút bấm, viền, biểu tượng, tiêu đề to
+     ĐƯỢC dùng cam cho : mặt trời, viền, biểu tượng, tiêu đề to
      KHÔNG dùng cam cho: chữ nhỏ, chữ giải thích, pinyin, furigana
 
    Chữ nhỏ luôn dùng --chu (nâu đậm), đạt 14.94:1 — rất rõ, đọc được cả
@@ -44,6 +48,11 @@
      Tất cả đều xuất phát từ 4 màu gốc ở trên. */
   --goc-cam-dam: #cc4f0b;
   --goc-cam-nhat: #fbe3d2;
+  /* Xanh RiYi (quyết định 7.15 bên Nihongo): màu nhấn của app và màu "ĐÚNG". Cam
+     chỉ còn ở logo, mặt trời mục tiêu và màu "SAI" trong câu hỏi, đáp án. */
+  --goc-xanh: #0891c7;
+  --goc-xanh-dam: #0272ad;
+  --goc-xanh-nhat: #dff1fa;
   --goc-nau-nhat: #5c4a40;
   --goc-nau-rat-dam: #1a120e;
 
@@ -57,35 +66,32 @@
 
   --chu: var(--goc-nau); /* chữ chính */
   --chu-mo: var(--goc-nau-nhat); /* chữ phụ, chú thích, pinyin */
-  --chu-tren-nhan: var(--goc-kem); /* chữ đặt trên nền cam */
-  /* Nền của NÚT có chữ (nút chính, nút đang chọn): cam cháy đậm hơn cam thương
-     hiệu một chút để chữ kem đạt 4.8 : 1 (trên cam #f0600f chỉ 3.06 : 1).
-     Cam thương hiệu vẫn dùng cho mặt trời, thanh tiến độ (quyết định 18.50).
-     Theme Tối dùng chung giá trị này. */
-  --nen-nut: #c2410c;
-  /* Nút "Hoàn thành" ở chữ cuối của bước Tập viết (quyết định 18.54): màu KHÁC
-     nút hành động thường để người học biết đây là bước kết thúc. Xanh lá, chữ
-     kem 4.8 : 1; theme Sáng, Tối, Hoa anh đào dùng chung. */
-  --nen-nut-xong: #15803d;
-  --chu-tren-nut-xong: #fffaf0;
+  --chu-tren-nhan: #ffffff; /* chữ đặt trên nền xanh */
+  /* Nền của NÚT có chữ (nút chính, nút đang chọn): xanh đậm hơn màu nhấn để
+     chữ trắng đạt 5.2 : 1. Màu nhấn --nhan dùng cho thanh tiến độ, biểu tượng.
+     Theme Tối dùng giá trị riêng ở dưới. */
+  --nen-nut: #0272ad;
+  /* Nút "Hoàn thành" ở chữ cuối của bước Tập viết: xanh đậm hơn nút thường để
+     biết đây là bước kết thúc; chữ trắng 7.4 : 1. */
+  --nen-nut-xong: #075985;
+  --chu-tren-nut-xong: #ffffff;
 
-  --nhan: var(--goc-cam); /* màu nhấn: nút chính, mặt trời, thanh tiến độ */
-  --nhan-dam: var(--goc-cam-dam); /* lúc bấm giữ */
-  --nhan-nhat: var(--goc-cam-nhat); /* nền mờ của màu nhấn */
-  /* Chữ nhấn CỠ NHỎ (pinyin trên ô, nghĩa, tên tab đang mở...): cam cháy đậm
-     hơn cam thương hiệu, >= 4.8 : 1 trên mọi nền sáng (quyết định 18.50).
-     Cam thương hiệu --nhan (3.06 : 1) vẫn dùng cho nút, mặt trời, thanh tiến độ. */
-  --nhan-chu: #a63e07;
-  /* Đèn trạng thái trên ô chữ / ô từ / ô ngữ pháp (quyết định 18.50): chưa học
-     là đèn ĐỎ, đã học là đèn XANH, cả hai đều có quầng sáng như đang bật */
-  --den-chua-hoc: #e5383b;
-  --den-chua-hoc-quang: rgba(229, 56, 59, 0.55);
-  --den-da-hoc: #22c55e;
-  --den-da-hoc-quang: rgba(34, 197, 94, 0.55);
+  --nhan: var(--goc-xanh); /* màu nhấn: thanh tiến độ, biểu tượng, viền đang chọn */
+  --nhan-dam: var(--goc-xanh-dam); /* lúc bấm giữ */
+  --nhan-nhat: var(--goc-xanh-nhat); /* nền mờ của màu nhấn */
+  /* Chữ nhấn CỠ NHỎ (pinyin trên ô, nghĩa, tên tab đang mở...): xanh đậm, 7.0 : 1
+     trên nền kem */
+  --nhan-chu: #075985;
+  /* Đèn trạng thái trên ô chữ / ô từ / ô ngữ pháp: chưa học là đèn CAM, đã học
+     là đèn XANH, có quầng sáng như đang bật */
+  --den-chua-hoc: #f97316;
+  --den-chua-hoc-quang: rgba(249, 115, 22, 0.55);
+  --den-da-hoc: #0ea5e9;
+  --den-da-hoc-quang: rgba(14, 165, 233, 0.55);
 
   --vien: #ddd0b8; /* đường kẻ, viền thẻ */
   /* Khung mờ của chữ trong ô tập viết (gợi ý nền để tô theo). Mặc định là màu
-     viền; theme nào có viền quá mờ thì đặt riêng (quyết định 18.52). */
+     viền; theme nào có viền quá mờ thì đặt riêng. */
   --net-goi-y: var(--vien);
   --vien-dam: var(--goc-nau-nhat);
 
@@ -96,15 +102,35 @@
   --mat-troi-chua-dat: #c4bbab;
   --mat-troi-dat: var(--goc-cam);
 
-  /* Màu báo trạng thái. Giữ cùng tông ấm với thương hiệu, không dùng đỏ/xanh gắt. */
-  --dung: #2f7d54;
-  --sai: #c0392b;
-  --canh-bao: #8a5a00; /* 5.5 : 1 trên nền kem (#b8730d cũ chỉ 3.6 : 1) */
+  /* ĐÚNG = XANH, SAI = CAM, cho câu hỏi và đáp án. Chữ và viền dùng --dung /
+     --sai; nền nhạt của ô đáp án dùng --dung-nhat / --sai-nhat. */
+  --dung: #0272ad;
+  --dung-nhat: #e3f3fb;
+  --sai: #b13a08;
+  --sai-nhat: #fde8d8;
+  /* Ô đáp án trắc nghiệm: vòng tròn chữ A B C D và dấu ✓ / ✗ dùng ĐÚNG màu
+     logo — xanh chữ RiYi, cam mặt trời. Chữ trong vòng là xanh than. */
+  --logo-xanh: #0cb5de;
+  --logo-cam: #ffa60e;
+  /* Dấu V "xong 100%": màu NẰM GIỮA bản vàng và bản cam. Đáy cam, thân cam
+     vàng, đầu nhọn vàng nhạt; vệt sáng và đốm sao kem sáng */
+  --cam-dau-xong: #f88310;
+  --giua-dau-xong: #ffbc27;
+  --vang-dau-xong: #ffdc87;
+  --vang-sang-dau-xong: #fff3cd;
+  /* Chữ A/B/C/D và dấu ✓ ✗ trên vòng màu logo: xanh than đậm (6.5 : 1 trên xanh
+     logo, 8.1 : 1 trên cam logo). */
+  --chu-tren-logo: #0b2533;
+  /* Viền ô đáp án đang chờ chọn: đủ 3 : 1 với nền thẻ để thấy rõ từng ô */
+  --vien-o: #9a8468;
+  --dap-an-dung-nen: #e8f5fa;
+  --dap-an-sai-nen: #fff3df;
+  --canh-bao: #8a5a00; /* 5.5 : 1 trên nền kem */
 
   /* Biểu đồ so sánh tuần ở tab Review. Đã chạy bộ kiểm tra màu (phân biệt được
      cả với người mù màu, đủ tương phản trên nền thẻ) cho cả hai theme. */
-  --bieu-do-tuan-nay: var(--goc-cam);
-  --bieu-do-tuan-truoc: #2a86b0;
+  --bieu-do-tuan-nay: var(--goc-xanh);
+  --bieu-do-tuan-truoc: #b8ad9c;
 
   /* Ba mức nguy hiểm của tab Đồng tự dị nghĩa */
   --nguy-hiem-nhe: #7a8b5a;
@@ -119,6 +145,25 @@
      nền trắng ở MỌI theme, nên theme tối và hoa anh đào không đổi biến này. */
   --nen-logo-google: #ffffff;
 
+  /* Ảnh đại diện mặc định: chữ cái đầu tên trên nền tròn. Mỗi người một màu.
+     Màu đậm để chữ trắng đạt tương phản ≥ 4.5 : 1; dùng chung cho mọi theme. */
+  --anh-dai-dien-1: #c2410c;
+  --anh-dai-dien-2: #b45309;
+  --anh-dai-dien-3: #15803d;
+  --anh-dai-dien-4: #0f766e;
+  --anh-dai-dien-5: #1d4ed8;
+  --anh-dai-dien-6: #6d28d9;
+  --anh-dai-dien-7: #be185d;
+  --anh-dai-dien-8: #475569;
+  --chu-anh-dai-dien: #ffffff;
+
+  /* Công thức ngữ pháp tô màu theo khối: cùng tông xanh, "vế" nhạt, phần ngữ
+     pháp đậm. Không mang nghĩa đúng/sai. */
+  --cong-thuc-ve-nen: #dff1fa;
+  --cong-thuc-ve-chu: #075985;
+  --cong-thuc-np-nen: #0272ad;
+  --cong-thuc-np-chu: #ffffff;
+
   /* ---------------------------------------------------------------------------
      FONT
      Mỗi ngôn ngữ một font riêng. KHÔNG dùng chung, vì cùng một mã Unicode
@@ -129,16 +174,13 @@
   --font-viet: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-trung: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
   --font-nhat: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
-  /* Tiêu đề tiếng Việt: mặc định giống chữ thường; theme Hoa Đăng Dạ Nguyệt
-     đổi sang font có chân (xem cuối file) */
-  --font-tieu-de: var(--font-viet);
 
   /* ---------------------------------------------------------------------------
      CỠ CHỮ
      Quy tắc bắt buộc: chữ Hán LUÔN lớn hơn chữ Latin để nhìn rõ nét bút.
      --------------------------------------------------------------------------- */
   --co-chu-latin: 1rem; /* 16px — chữ Việt thường */
-  --co-chu-latin-nho: 0.8125rem; /* 13px — chú thích */
+  --co-chu-latin-nho: 0.875rem; /* 14px — chú thích */
   --co-chu-han: 1.5rem; /* 24px — chữ Hán trong câu, to hơn Latin 1.5 lần */
   --co-chu-han-the: 4.5rem; /* 72px — chữ Hán đứng một mình trên thẻ */
   --co-chu-ruby: 0.5em; /* pinyin và furigana, tính theo cỡ chữ Hán */
@@ -155,6 +197,7 @@
   /* Chiều cao hai thanh cố định, dùng để chừa chỗ cho nội dung ở giữa */
   --cao-thanh-tren: 3.5rem; /* 56px ở cỡ chữ Vừa; tính theo rem để to lên cùng chữ */
   --cao-thanh-duoi: 3.75rem; /* 60px ở cỡ chữ Vừa */
+  --cao-thanh-dau: 3.75rem; /* thanh đầu trang các màn bên trong, ghim khi cuộn */
 }
 
 /* =============================================================================
@@ -163,36 +206,56 @@
    Bật bằng cách đặt data-theme="toi" lên thẻ <html>.
    ============================================================================= */
 :root[data-theme="toi"] {
-  --o-am-tiet: #4d3139;
-  --nen: var(--goc-nau);
-  --nen-phu: #3a2c25;
-  --nen-noi: #3a2c25;
+  /* Theme tối nền xanh navy, theo mẫu Google Stitch của Nihongo. Đo tương phản:
+     chữ chính 14.5 : 1 và chữ phụ 6.3 : 1 trên thẻ; viền ô đáp án 3.9 : 1. Nút
+     chính giữ #0369a1 (chữ trắng 5.9 : 1), KHÔNG dùng cam vì cam chỉ dành cho
+     "sai" trong câu hỏi. */
+  --cong-thuc-ve-nen: #1e3a5f;
+  --cong-thuc-ve-chu: #bae6fd;
+  --cong-thuc-np-nen: #0369a1;
+  --cong-thuc-np-chu: #ffffff;
+  --o-am-tiet: #24354d;
+  --nen: #0d1520;
+  --nen-phu: #1e2d40;
+  --nen-noi: #162232;
 
-  --chu: var(--goc-kem);
-  --chu-mo: #b8a894;
-  --chu-tren-nhan: var(--goc-kem);
+  --chu: #f0f4f8;
+  --chu-mo: #94a3b8;
+  --chu-tren-nhan: #ffffff;
 
-  /* Nền mờ của màu nhấn (nhãn, ô lưu ý). Bản sáng là cam nhạt nên chữ sáng đặt
-     lên đó sẽ biến mất, vì vậy theme tối phải dùng cam-nâu ĐẬM. Tương phản với
-     chữ kem khoảng 10:1. */
-  --nhan: var(--goc-cam);
-  --nhan-nhat: #5a3322;
-  /* Chữ nhấn cỡ nhỏ trên nền tối: cam sáng hơn, >= 5.2 : 1 */
-  --nhan-chu: #ff9a5e;
+  /* Xanh sáng trên nền navy. Nền mờ của màu nhấn là xanh ĐẬM để chữ sáng đặt
+     lên vẫn đọc được (chữ nhấn trên nền này 8.1 : 1). */
+  --nhan: #38bdf8;
+  --nhan-dam: #0ea5e9;
+  --nhan-nhat: #12304a;
+  /* Chữ nhấn cỡ nhỏ trên thẻ: 9.6 : 1 */
+  --nhan-chu: #7dd3fc;
+  --nen-nut: #0369a1;
+  --nen-nut-xong: #075985;
+  --den-chua-hoc: #fb923c;
+  --den-chua-hoc-quang: rgba(251, 146, 60, 0.55);
+  --den-da-hoc: #38bdf8;
+  --den-da-hoc-quang: rgba(56, 189, 248, 0.55);
 
-  --vien: #4d3c33;
-  --vien-dam: #6b5648;
+  --vien: #2a3c52;
+  --vien-o: #64809f;
+  --vien-dam: #3d5675;
 
-  --mo-dan: rgba(0, 0, 0, 0.6);
-  --bong: rgba(0, 0, 0, 0.35);
+  --mo-dan: rgba(2, 6, 12, 0.7);
+  --bong: rgba(0, 0, 0, 0.45);
 
-  --mat-troi-chua-dat: #5c4a40;
+  --mat-troi-chua-dat: #3d5675;
 
-  --dung: #6fbf8f;
-  --sai: #e8796b;
+  --dung: #38bdf8;
+  --dung-nhat: #0b2a38;
+  --sai: #fb923c;
+  --sai-nhat: #33240f;
+  --dap-an-dung-nen: #0b2a38;
+  --dap-an-sai-nen: #33240f;
   --canh-bao: #e0a44a;
 
-  --bieu-do-tuan-truoc: #3d9fc4;
+  --bieu-do-tuan-nay: #38bdf8;
+  --bieu-do-tuan-truoc: #3d5675;
 
   --nguy-hiem-nhe: #a8bb85;
   --nguy-hiem-vua: #e0a44a;
@@ -200,52 +263,63 @@
 }
 
 /* =============================================================================
-   THEME HOA ANH ĐÀO (GĐ 10)
-   Chỉ có bản sáng. Nền trắng hồng, chữ nâu mận đậm, điểm nhấn hồng phấn.
+   THEME HOA ANH ĐÀO (theo mẫu Google Stitch của Nihongo)
+   Chỉ có bản sáng. Nền trắng hồng, chữ nâu mận rất đậm, điểm nhấn hồng.
    Bật bằng cách đặt data-theme="anh-dao" lên thẻ <html>.
 
    Tương phản đã đo:
-     chữ chính trên nền       13.5 : 1
-     chữ phụ trên nền          7.1 : 1
-     chữ ĐẬM trên nút hồng     5.0 : 1  (chữ sáng trên hồng chỉ ~2 : 1, không đủ,
-                                         nên nút hồng ở theme này dùng chữ đậm)
-   Giống màu cam ở theme sáng, hồng KHÔNG dùng cho chữ nhỏ.
+     chữ chính trên nền / thẻ          15.1 / 16.0 : 1
+     chữ phụ trên nền / thẻ             5.8 / 6.2 : 1
+     chữ trắng trên nút hồng đậm        5.3 : 1  (hồng #e0537a của mẫu Stitch chỉ
+                                                  3.7 : 1, nên chỉ dùng cho thanh
+                                                  tiến độ, biểu tượng, viền)
+     chữ nhấn hồng đậm trên thẻ / chip  5.7 / 4.8 : 1
+     viền ô đáp án                      3.3 : 1
+   Câu hỏi và đáp án theo quy tắc chung: XANH = đúng, CAM = sai, không dùng
+   hồng hay xanh lá cho "đúng".
    Đổi màu ở đây thì nhớ sửa cả public/mat-mang.html (trang báo mất mạng).
    ============================================================================= */
 :root[data-theme="anh-dao"] {
-  --o-am-tiet: #f9dce6;
-  --goc-hong: #e27493; /* hồng phấn đậm vừa: nút, mặt trời thành hoa, viền nhấn */
-  --goc-hong-dam: #c95a7b;
-  --goc-hong-nhat: #fcdde6;
-  --goc-man: #3a2229; /* nâu mận: chữ */
+  --nen-nut-xong: #9c2a4f;
+  --chu-tren-nut-xong: #ffffff;
+  /* Công thức ngữ pháp: vế = hồng nhạt chữ hồng đậm, phần ngữ pháp = nền hồng đậm chữ trắng */
+  --cong-thuc-ve-nen: #ffe4ec;
+  --cong-thuc-ve-chu: #9c2a4f;
+  --cong-thuc-np-nen: #c03762;
+  --cong-thuc-np-chu: #ffffff;
+  --o-am-tiet: #fce7ee;
+  --goc-hong: #e0537a; /* hồng của mẫu Stitch: thanh tiến độ, biểu tượng, viền nhấn */
+  --goc-hong-dam: #c03762; /* hồng đậm: nền nút có chữ */
+  --goc-hong-nhat: #ffe4ec;
+  --goc-man: #2e1b24; /* nâu mận rất đậm: chữ */
 
-  --nen: #fff4f6;
-  --nen-phu: #f8e6eb;
-  --nen-noi: #fffafb;
+  --nen: #fff5f7;
+  --nen-phu: #fce7ee;
+  --nen-noi: #fffdfc;
 
   --chu: var(--goc-man);
-  --chu-mo: #6b4a55;
-  --chu-tren-nhan: var(--goc-man);
-  /* Nút hồng dùng chữ nâu mận đậm (5.0 : 1) nên giữ nguyên nền hồng */
-  --nen-nut: var(--nhan);
+  --chu-mo: #795765;
+  --chu-tren-nhan: #ffffff;
+  /* Nút có chữ: hồng đậm, chữ trắng 5.3 : 1 */
+  --nen-nut: var(--goc-hong-dam);
 
   --nhan: var(--goc-hong);
   --nhan-dam: var(--goc-hong-dam);
   --nhan-nhat: var(--goc-hong-nhat);
-  /* Chữ nhấn cỡ nhỏ: hồng đậm, >= 4.9 : 1 trên mọi nền của theme này (hồng
-     phấn #e27493 chỉ ~2.9 : 1, không đủ cho chữ nhỏ) */
-  --nhan-chu: #a8355a;
-  /* Đèn trạng thái (quyết định 18.50): chưa học = hồng sáng, đã học = hồng tối */
+  /* Chữ nhấn cỡ nhỏ: hồng đậm, >= 4.8 : 1 trên mọi nền của theme này */
+  --nhan-chu: #b83256;
+  /* Đèn trạng thái: chưa học = hồng sáng, đã học = hồng tối */
   --den-chua-hoc: #ff5fa2;
   --den-chua-hoc-quang: rgba(255, 95, 162, 0.6);
   --den-da-hoc: #9c3d62;
   --den-da-hoc-quang: rgba(156, 61, 98, 0.3);
 
-  --vien: #f0cdd7;
-  --vien-dam: #6b4a55;
+  --vien: #f3cbd6;
+  --vien-o: #c27791;
+  --vien-dam: #8f707d;
 
-  --mo-dan: rgba(58, 34, 41, 0.45);
-  --bong: rgba(58, 34, 41, 0.08);
+  --mo-dan: rgba(46, 27, 36, 0.45);
+  --bong: rgba(46, 27, 36, 0.08);
 
   --mat-troi-chua-dat: #d8c3c9;
   --mat-troi-dat: var(--goc-hong);
@@ -257,149 +331,4 @@
 
   /* Cánh hoa trang trí mờ ở góc màn hình */
   --canh-hoa-trang-tri: #f4a6bc;
-}
-
-
-/* =============================================================================
-   THEME HOA ĐĂNG DẠ NGUYỆT (GĐ 12, quyết định 18.49 — thay cho theme "Đèn lồng
-   đỏ" nền kem của quyết định 18.41; vẫn dùng mã data-theme="den-long" để cài
-   đặt đã lưu của người dùng cũ không bị mất)
-   =============================================================================
-
-   Cảm hứng: đêm hội đèn lồng Trung thu dưới trăng rằm. Bảng màu theo bảng
-   phối màu Stitch "Imperial Crimson Lantern" chủ dự án gửi (quyết định 18.51):
-     Primary   #DC2626  đỏ son: nút hành động, thân đèn lồng, ô chữ Hán
-     Secondary #F59E0B  vàng hổ phách: chữ nhấn, pinyin, số liệu, vầng trăng
-     Tertiary  #D97706  cam hổ phách đậm: viền trăng, điểm nhấn phụ
-     Neutral   #1C0A0A  nền đêm
-   Ô chữ Hán là những chiếc đèn lồng đỏ: gradient đỏ son xuống đỏ thẫm, chữ
-   Hán trắng ngà có quầng sáng như ánh nến bên trong.
-
-   KHÔNG dùng trắng thuần (#fff) ở đâu cả: chữ sáng nhất là trắng ngà ấm.
-   Ngoại lệ duy nhất: nền tròn sau logo Google (Google bắt buộc).
-
-   Tương phản đã đo (nơi khó nhất là thẻ sáng nhất #3f1414):
-     chữ chính  #fbe9e1   13.5 : 1
-     chữ phụ    #d4aaa2    7.6 : 1
-     hổ phách   #f59e0b    7.4 : 1
-     báo đúng   #8fe0b0   10.2 : 1
-     báo sai    #d9b8ff    9.3 : 1   (tím nhạt: không lẫn với đỏ của theme)
-     chữ ngà #fff8f0 trên nút đỏ son #dc2626        4.6 : 1
-     pinyin #ffe7a0 trên ô đèn lồng (chỗ sáng nhất) 4.7 : 1
-     chữ Hán trên ô đèn lồng: chữ to, trên 4.3 : 1 (chữ to chỉ cần 3 : 1)
-
-   Các màu có tên "lantern-*" là tên gọi chung để dùng xuyên suốt code (nối vào
-   Tailwind ở index.css: bg-lantern-gold, text-lantern-text...). Các biến vai
-   trò (--nen, --chu, --nhan...) trỏ vào chúng, nên component cũ tự đổi màu.
-   ============================================================================= */
-:root[data-theme="den-long"] {
-  /* --- Bảng màu gốc của theme --- */
-  /* 4 màu gốc của bảng Stitch */
-  --lantern-primary: #dc2626; /* đỏ son */
-  --lantern-secondary: #f59e0b; /* vàng hổ phách */
-  --lantern-tertiary: #d97706; /* cam hổ phách đậm */
-  --lantern-neutral: #1c0a0a; /* nền đêm */
-
-  --lantern-bg-tren: #2a0d0d; /* bầu trời đêm ám đỏ, phía trên */
-  --lantern-bg-duoi: var(--lantern-neutral); /* phía dưới, tối hơn */
-  --lantern-card-sang: #3f1414; /* góc sáng của thẻ */
-  --lantern-card-toi: #251010; /* góc tối của thẻ */
-  --lantern-gold: var(--lantern-secondary); /* hổ phách: pinyin, số liệu, biểu tượng nhấn */
-  --lantern-gold-bright: #fbbf24; /* hổ phách sáng: điểm nhấn mạnh nhất */
-  --lantern-text: #fbe9e1; /* trắng ngà hồng: tiêu đề, chữ chính */
-  --lantern-text-mo: #d4aaa2; /* chữ phụ: nghĩa, mô tả */
-  --lantern-cta-sang: var(--lantern-primary); /* nút hành động, đầu gradient */
-  --lantern-cta-toi: #991b1b; /* nút hành động, cuối gradient */
-  --lantern-chu-tren-do: #fff8f0; /* chữ trên nút đỏ (4.6 : 1 ở chỗ đỏ sáng nhất) */
-  --lantern-vien: rgba(245, 158, 11, 0.16); /* viền hổ phách rất mờ của thẻ */
-  --lantern-vien-ro: rgba(245, 158, 11, 0.5); /* viền hổ phách khi bấm / đang chọn */
-  --lantern-glow: rgba(245, 158, 11, 0.22); /* vầng hào quang ánh trăng */
-
-  /* Ô chữ Hán / ô từ = một chiếc đèn lồng đỏ (quyết định 18.51) */
-  --lantern-o-tren: #c81e1e; /* đỉnh ô: đỏ son (lùi nhẹ để pinyin đủ tương phản) */
-  --lantern-o-giua: #a51a1a;
-  --lantern-o-duoi: #6e1111; /* đáy ô: đỏ thẫm */
-  --lantern-o-vien: rgba(255, 176, 112, 0.35); /* viền ô: ánh cam nhạt */
-  --lantern-o-long: rgba(255, 122, 69, 0.3); /* đốm lửa nến giữa ô, sau chữ Hán */
-  --lantern-o-quang: rgba(220, 38, 38, 0.4); /* quầng đỏ toả ra quanh ô */
-  --lantern-o-chu: #fff4e6; /* chữ Hán trong ô: trắng ngà sáng */
-  --lantern-o-chu-quang: rgba(255, 214, 150, 0.8); /* quầng sáng sát chữ */
-  --lantern-o-chu-quang-xa: rgba(255, 120, 60, 0.6); /* quầng sáng lan rộng của chữ */
-  --lantern-o-pinyin: #ffe7a0; /* pinyin trong ô: vàng nhạt */
-
-  /* Vầng trăng rằm (quyết định 18.51): đĩa hổ phách, lưỡi liềm và chữ RẰM tối */
-  --lantern-trang-tam: #fde68a;
-  --lantern-trang-giua: #fbbf24;
-  --lantern-trang-ria: var(--lantern-tertiary);
-  --lantern-trang-chu: #2a0a0a; /* lưỡi liềm và chữ RẰM trên mặt trăng (8.5 : 1) */
-
-  /* Đèn lồng treo lắc lư dưới thanh trên */
-  --lantern-den-tim: #ffb347; /* lõi đèn sáng nhất */
-  --lantern-den-than: var(--lantern-primary);
-  --lantern-den-ria: #8b1010;
-  --lantern-den-quang: rgba(255, 90, 40, 0.45);
-
-  /* Tiêu đề tiếng Việt dùng font có chân (Noto Serif, có đủ dấu tiếng Việt) */
-  --font-tieu-de: "Noto Serif", Georgia, "Times New Roman", serif;
-
-  /* --- Vai trò: component cũ dùng các biến này nên tự đổi theo --- */
-  --nen: var(--lantern-bg-tren);
-  --nen-phu: #3a1111; /* nền vùng phụ, thanh tiến độ rỗng, ô trống */
-  --nen-noi: var(--lantern-card-toi); /* màu phẳng dự phòng; thẻ thật dùng gradient ở index.css */
-
-  --chu: var(--lantern-text);
-  --chu-mo: var(--lantern-text-mo);
-  --chu-tren-nhan: var(--lantern-chu-tren-do);
-  --nen-nut: var(--lantern-cta-toi); /* nút đỏ gradient, xem index.css */
-  /* Nút "Hoàn thành": vàng trăng (gradient ở index.css), chữ nâu đêm 5.8 : 1
-     ở chỗ tối nhất, khác hẳn nút đỏ */
-  --nen-nut-xong: var(--lantern-gold-bright);
-  --chu-tren-nut-xong: var(--lantern-trang-chu);
-
-  /* Màu nhấn là VÀNG TRĂNG (chữ nhấn, thanh tiến độ, viền đang chọn). Riêng
-     các NÚT (bg-nhan + text-chu-tren-nhan) được tô đỏ gradient ở index.css. */
-  --nhan: var(--lantern-gold);
-  --nhan-dam: var(--lantern-gold-bright);
-  --nhan-nhat: #5a1f19; /* nền mờ của màu nhấn: nhãn, ô đang chọn */
-  /* Chữ nhấn (pinyin, nghĩa, số liệu): vàng trăng, 9.3 : 1 trên thẻ sáng nhất */
-  --nhan-chu: var(--lantern-gold);
-  /* Đèn trạng thái trên ô (quyết định 18.50): chưa học = vàng sáng như hạt
-     cườm, đã học = tối đi */
-  --den-chua-hoc: #ffd24a;
-  --den-chua-hoc-quang: rgba(255, 210, 74, 0.7);
-  --den-da-hoc: #6e5226;
-  --den-da-hoc-quang: rgba(110, 82, 38, 0.25);
-
-  --vien: var(--lantern-vien);
-  /* Viền thẻ ở theme này chỉ đậm 16% nên khung chữ tập viết gần như vô hình:
-     dùng màu nâu đỏ đặc, thấy rõ trên thẻ tối mà vẫn nhạt hơn nét viết */
-  --net-goi-y: #7a4436;
-  --vien-dam: var(--lantern-text-mo);
-
-  --mo-dan: rgba(10, 2, 2, 0.7);
-  --bong: rgba(0, 0, 0, 0.45);
-
-  /* Vầng trăng mục tiêu: chưa đạt thì mờ, đạt rồi thì sáng vàng */
-  --mat-troi-chua-dat: #8a6a55;
-  --mat-troi-dat: var(--lantern-gold);
-
-  /* Báo đúng / sai: bản SÁNG để nổi trên nền tối. "Sai" vẫn là tím (không dùng
-     đỏ vì cả theme đã đỏ), kèm dấu ✗ và rung nhẹ như trước. */
-  --dung: #8fe0b0;
-  --sai: #d9b8ff;
-  --canh-bao: var(--lantern-gold-bright);
-
-  --bieu-do-tuan-nay: var(--lantern-gold);
-  --bieu-do-tuan-truoc: #d9b8ff;
-
-  --nguy-hiem-nhe: #8fe0b0;
-  --nguy-hiem-vua: #f0b35a;
-  --nguy-hiem-nang: #ff9a8a;
-
-  --o-am-tiet: #5a1a1a; /* ô âm tiết trong bảng pinyin */
-
-  /* Pháo hoa khi bấm (quyết định 18.41): vàng, đỏ, cam — nổi rõ trên nền đêm */
-  --phao-hoa-1: #ffd24a;
-  --phao-hoa-2: #ff6b2c;
-  --phao-hoa-3: #e8253f;
 }

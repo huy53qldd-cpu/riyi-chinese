@@ -4,11 +4,10 @@
 
    Hai cài đặt:
      furigana : "bat" (mặc định) hoặc "tat"  — hiện/ẩn chữ nhỏ trên chữ Hán Nhật
-     giaoDien : "sang" (mặc định), "toi", "anh-dao" (hoa anh đào, GĐ 10) hoặc
-                "den-long" (đèn lồng đỏ, GĐ 11)
-     phaoHoa  : "bat" (mặc định) hoặc "tat" — hiệu ứng pháo hoa khi bấm, chỉ có
-                tác dụng ở theme đèn lồng đỏ (quyết định 18.41)
-     coChu    : 5 nấc cỡ chữ, "vua" là mặc định (GĐ 10, xem CAC_CO_CHU)
+     giaoDien : "sang" (mặc định), "toi" hoặc "anh-dao" (hoa anh đào, GĐ 10).
+                Giá trị cũ không còn hợp lệ (ví dụ theme Hoa Đăng Dạ Nguyệt đã
+                bỏ ở quyết định 18.96) tự về "sang" trong chuanHoaCaiDat bên dưới.
+     coChu   : 5 nấc cỡ chữ, "vua" là mặc định (GĐ 10, xem CAC_CO_CHU)
 
    Cài đặt luôn được lưu TRÊN MÁY (localStorage), kể cả ở chế độ khách. Người đã
    đăng nhập thì cài đặt còn được đồng bộ lên tài khoản (xem NguoiDung.jsx).
@@ -23,7 +22,6 @@ export const CAI_DAT_MAC_DINH = {
   furigana: "bat",
   giaoDien: "sang",
   coChu: "vua",
-  phaoHoa: "bat",
 };
 
 /**
@@ -44,12 +42,15 @@ export const CAC_CO_CHU = [
 
 const GIA_TRI_HOP_LE = {
   furigana: ["bat", "tat"],
-  giaoDien: ["sang", "toi", "anh-dao", "den-long"],
-  phaoHoa: ["bat", "tat"],
+  giaoDien: ["sang", "toi", "anh-dao"],
   coChu: CAC_CO_CHU.map((c) => c.ma),
 };
 
-/** Giữ lại các cài đặt hợp lệ, chỗ nào sai hoặc thiếu thì dùng mặc định. */
+/**
+ * Giữ lại các cài đặt hợp lệ, chỗ nào sai hoặc thiếu thì dùng mặc định.
+ * Đây là MỘT CHỖ DUY NHẤT xử lý giá trị cũ: người từng chọn theme đã bỏ
+ * (Hoa Đăng Dạ Nguyệt) sẽ tự về "sang", cả khi đọc từ localStorage lẫn từ Firestore.
+ */
 export function chuanHoaCaiDat(thu) {
   const ra = { ...CAI_DAT_MAC_DINH };
   for (const khoa of Object.keys(GIA_TRI_HOP_LE)) {

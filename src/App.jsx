@@ -6,7 +6,7 @@
 
    Các màn hình:
        chon-khoa-hoc  →  khung-app       (bấm khoá 1)
-       chon-khoa-hoc  →  co-ban          (bấm khoá 2 Tiếng Trung cơ bản, Phase 1)
+       chon-khoa-hoc  →  co-ban          (bấm khoá 2 Tiếng Trung cơ bản: KhungCoBan, 18.95)
        chon-khoa-hoc  →  dang-nang-cap   (bấm khoá 3)
        chon-khoa-hoc  →  cai-dat         (bấm biểu tượng bánh răng)
    (Trong khung-app, Cài đặt mở ngay bên trong để không mất tab đang xem.)
@@ -21,10 +21,9 @@ import ChonKhoaHoc from "./man-hinh/ChonKhoaHoc.jsx";
 import DangNangCap from "./man-hinh/DangNangCap.jsx";
 import CaiDat from "./man-hinh/CaiDat.jsx";
 import KhungApp from "./man-hinh/KhungApp.jsx";
-import ManCoBan from "./co-ban/ManCoBan.jsx";
+import KhungCoBan from "./hoc-ngay/KhungCoBan.jsx";
 import { NguoiDungProvider } from "./nguoi-dung/NguoiDung.jsx";
 import { KhoThongBao } from "./thanh-phan/ThongBao.jsx";
-import PhaoHoa from "./thanh-phan/PhaoHoa.jsx";
 import { DaiBanMoi, ManMatMang } from "./pwa/ThongBaoPwa.jsx";
 import HoiQuyenThongBao from "./thong-bao/HoiQuyenThongBao.jsx";
 
@@ -55,14 +54,15 @@ export default function App() {
 
         {manHinh === MAN_HINH.KHUNG_APP && <KhungApp thoatKhoa={veChonKhoa} />}
 
-        {manHinh === MAN_HINH.CO_BAN && <ManCoBan thoatKhoa={veChonKhoa} />}
+        {/* Khoá Tiếng Trung cơ bản: luồng học hằng ngày kiểu Nihongo (quyết định 18.95) thay màn
+            lộ trình 6 buổi cũ (src/co-ban/ManCoBan.jsx, còn giữ để tab Bài học dùng lại) */}
+        {manHinh === MAN_HINH.CO_BAN && <KhungCoBan thoatKhoa={veChonKhoa} />}
 
         {manHinh === MAN_HINH.NANG_CAP && <DangNangCap quayLai={veChonKhoa} />}
 
         {manHinh === MAN_HINH.CAI_DAT && <CaiDat quayLai={veChonKhoa} />}
 
-        {/* Hiện trên mọi màn hình: pháo hoa (theme Hoa Đăng Dạ Nguyệt), báo bản mới, mất mạng */}
-        <PhaoHoa />
+        {/* Hiện trên mọi màn hình: báo bản mới, mất mạng */}
         <DaiBanMoi />
         <ManMatMang />
         {/* Thông báo mặc định bật: hỏi quyền lần đầu, tự đăng ký lại (18.58) */}

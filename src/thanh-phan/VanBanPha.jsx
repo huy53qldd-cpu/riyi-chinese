@@ -16,6 +16,8 @@
    Chữ Hán nào thuộc về tiếng Nhật thì PHẢI đánh dấu {ja|...}.
    ============================================================================= */
 
+import { useChiTraCuu } from "./chiTraCuu.jsx";
+
 const LANG = { zh: "zh-CN", ja: "ja" };
 const LOP_FONT = { zh: "font-trung", ja: "font-nhat" };
 
@@ -39,9 +41,12 @@ function doanDanhDau(chuoi) {
 }
 
 export default function VanBanPha({ noiDung = "" }) {
+  // Tab Tra cứu của Phần 2 không hiện tiếng Nhật (quyết định 18.97): bỏ các đoạn {ja|...} và kana
+  const chiTraCuu = useChiTraCuu();
+  const cacDoan = doanDanhDau(noiDung).filter((d) => !(chiTraCuu && d.ngonNgu === "ja"));
   return (
     <>
-      {doanDanhDau(noiDung).map((d, i) =>
+      {cacDoan.map((d, i) =>
         d.ngonNgu ? (
           <span key={i} lang={LANG[d.ngonNgu]} className={LOP_FONT[d.ngonNgu]}>
             {d.chu}

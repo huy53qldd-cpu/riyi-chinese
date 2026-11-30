@@ -52,6 +52,7 @@ import MucChuaKiemTra from "../thanh-phan/MucChuaKiemTra.jsx";
 import NutDaHoc from "../thanh-phan/NutDaHoc.jsx";
 import { useThongBao } from "../thanh-phan/ThongBao.jsx";
 import DenTrangThai from "../thanh-phan/DenTrangThai.jsx";
+import { boDongTiengNhat, useChiTraCuu } from "../thanh-phan/chiTraCuu.jsx";
 import VanBanPha from "../thanh-phan/VanBanPha.jsx";
 import { NhanOnThem } from "./TabMucTieu.jsx";
 
@@ -109,9 +110,12 @@ function khopTimKiem(muc, tuKhoa) {
 export default function TabChuHan() {
   const nd = useNguoiDung();
   const hienThongBao = useThongBao();
-  const { du, loi, bai, noiDung } = useBaiHomNay();
+  // Chỉ tra cứu (tab Tra cứu của Phần 2): không bài hôm nay, không đổi mục tiêu, xem cấp nào cũng được
+  const chiTraCuu = useChiTraCuu();
+  const { du, loi, bai, noiDung: noiDungP1 } = useBaiHomNay();
+  const noiDung = chiTraCuu ? null : noiDungP1;
   const { batDau, manHinh } = useNhiemVu(noiDung, du, bai?.so);
-  const [moToanBo, setMoToanBo] = useState(false);
+  const [moToanBo, setMoToanBo] = useState(chiTraCuu);
   // Chữ đang mở trang chi tiết, cùng DANH SÁCH đã mở nó (chữ hôm nay, toàn
   // bộ chữ của cấp, hay kết quả tìm kiếm), để nút "Chuyển chữ tiếp theo" đi
   // đúng thứ tự của danh sách đó (quyết định 18.55)
@@ -126,10 +130,10 @@ export default function TabChuHan() {
   // Đang chờ xác nhận đổi mục tiêu sang cấp này (null = không hỏi gì)
   const [capMuonDoi, setCapMuonDoi] = useState(null);
   // Cấp chỉ tra cứu đang xem (HSK 4, 5: quyết định 18.75, 18.92); null = xem cấp mục tiêu
-  const [capTraCuu, setCapTraCuu] = useState(null);
+  const [capTraCuu, setCapTraCuu] = useState(chiTraCuu ? 1 : null);
 
   const danhSach = useMemo(() => du?.danhSachChu ?? [], [du]);
-  const tienDoCap = useMemo(() => tinhTienDoCap(danhSach, nd.daHoc), [danhSach, nd.daHoc]);
+  const tienDoCap = useMemo(() => tinhTienDoCap(danhSach, chiTraCuu ? {} : nd.daHoc), [danhSach, nd.daHoc, chiTraCuu]);
 
   if (manHinh) return manHinh;
 
@@ -175,7 +179,7 @@ export default function TabChuHan() {
 
   function chonCap(c) {
     // HSK 4, 5 chỉ tra cứu: mở danh sách, KHÔNG đổi mục tiêu
-    if (CAP_TRA_CUU.includes(c)) {
+    if (chiTraCuu || CAP_TRA_CUU.includes(c)) {
       if (capTraCuu === c) {
         setMoToanBo((m) => !m);
       } else {
@@ -326,7 +330,7 @@ export default function TabChuHan() {
 
           {moToanBo && (
             <div>
-              {capTraCuu && (
+              {capTraCuu && !chiTraCuu && (
                 <p className="text-chu-mo m-0 mb-3 text-[length:var(--co-chu-latin-nho)] leading-relaxed">
                   HSK {capTraCuu} chỉ để tra cứu và luyện thêm, chưa có trong bài học hằng ngày.
                 </p>
@@ -502,6 +506,8 @@ const kieuKhung = "border-vien bg-nen-noi rounded-[var(--bo-goc-lon)] border p-4
 
 function ChiTietChuHan({ muc, quayLai, chuaXongHomNay = [], conChuSau = false, chuyenChu }) {
   const { amDoc, soSanhTuDang: ss } = muc;
+  // Tab Tra cứu của Phần 2: ẩn hết tiếng Nhật (quyết định 18.97)
+  const chiTraCuu = useChiTraCuu();
   const pinyinChinh = amChinh(amDoc.pinyin)?.am ?? "";
   // Tập viết chữ giản thể (Trung) hay chữ Nhật: hai bộ nét có thứ tự khác nhau
   const [boViet, setBoViet] = useState("trung");
@@ -516,12 +522,13 @@ function ChiTietChuHan({ muc, quayLai, chuaXongHomNay = [], conChuSau = false, c
     else quayLai();
   }
 
-  const meoNhoCangKiemTra = tenBo
+  const meoNhoCangKiemTraDayDu = tenBo
     ? [
         ...muc.cangKiemTra,
         "Tên bộ thủ và mẹo nhớ của chữ này do Claude tự soạn từ bảng bộ thủ Khang Hy, chưa có người biết tiếng Trung xác minh.",
       ]
     : muc.cangKiemTra;
+  const meoNhoCangKiemTra = chiTraCuu ? boDongTiengNhat(meoNhoCangKiemTraDayDu) : meoNhoCangKiemTraDayDu;
 
   return (
     <section className="flex flex-col gap-4">
@@ -539,12 +546,12 @@ function ChiTietChuHan({ muc, quayLai, chuaXongHomNay = [], conChuSau = false, c
 
       {/* === KHUNG 1: Giản thể · Kanji · Phồn thể === */}
       <div className={kieuKhung}>
-        <div className="grid grid-cols-3 gap-2 text-center">
+        <div className={`grid ${chiTraCuu ? "grid-cols-2" : "grid-cols-3"} gap-2 text-center`}>
           <p className={nhanTieuDe}>Giản thể</p>
-          <p className={nhanTieuDe}>Kanji</p>
+          {!chiTraCuu && <p className={nhanTieuDe}>Kanji</p>}
           <p className={nhanTieuDe}>Phồn thể</p>
         </div>
-        <div className="grid grid-cols-3 items-end gap-2 text-center">
+        <div className={`grid ${chiTraCuu ? "grid-cols-2" : "grid-cols-3"} items-end gap-2 text-center`}>
           <div className="flex flex-col items-center gap-1">
             <div className="flex items-center gap-1.5">
               <span className="text-nhan-chu text-[length:1.15rem] font-bold">{pinyinChinh}</span>
@@ -552,37 +559,44 @@ function ChiTietChuHan({ muc, quayLai, chuaXongHomNay = [], conChuSau = false, c
             </div>
             <ChuTrung co="the" amTiet={[{ chu: muc.gianThe }]} hienPinyin={false} />
           </div>
-          <div>
-            {muc.tuDangNhat ? (
-              <ChuNhat co="the" noiDung={muc.tuDangNhat} />
-            ) : (
-              <KhongCoChuNhat co="the" />
-            )}
-          </div>
+          {!chiTraCuu && (
+            <div>
+              {muc.tuDangNhat ? (
+                <ChuNhat co="the" noiDung={muc.tuDangNhat} />
+              ) : (
+                <KhongCoChuNhat co="the" />
+              )}
+            </div>
+          )}
           {/* Cột phồn thể dùng font Noto Sans SC theo quyết định đã chốt */}
           <ChuTrung co="the" amTiet={[{ chu: muc.phonThe, pinyin: "" }]} />
         </div>
 
-        <div className="mt-3 flex flex-wrap items-center justify-center gap-2">
-          <span className="bg-nhan-nhat rounded-[var(--bo-goc-tron)] px-3 py-1 text-[length:var(--co-chu-latin-nho)] font-bold">
-            Trung so với Nhật: {NHAN_TU_DANG[ss.trungVsNhat]}
-          </span>
-          {ss.khacNetVe && (
-            <span className="border-vien rounded-[var(--bo-goc-tron)] border px-3 py-1 text-[length:var(--co-chu-latin-nho)] font-semibold">
-              Cùng mã chữ nhưng nét vẽ khác
-            </span>
-          )}
-        </div>
-        {ss.ghiChu && (
-          <p className="text-chu-mo mt-2 mb-0 text-center text-[length:var(--co-chu-latin-nho)] leading-relaxed">
-            <VanBanPha noiDung={ss.ghiChu} />
-          </p>
+        {/* So sánh tự dạng Trung – Nhật: ẩn ở tab Tra cứu của Phần 2 (18.97) */}
+        {!chiTraCuu && (
+          <>
+            <div className="mt-3 flex flex-wrap items-center justify-center gap-2">
+              <span className="bg-nhan-nhat rounded-[var(--bo-goc-tron)] px-3 py-1 text-[length:var(--co-chu-latin-nho)] font-bold">
+                Trung so với Nhật: {NHAN_TU_DANG[ss.trungVsNhat]}
+              </span>
+              {ss.khacNetVe && (
+                <span className="border-vien rounded-[var(--bo-goc-tron)] border px-3 py-1 text-[length:var(--co-chu-latin-nho)] font-semibold">
+                  Cùng mã chữ nhưng nét vẽ khác
+                </span>
+              )}
+            </div>
+            {ss.ghiChu && (
+              <p className="text-chu-mo mt-2 mb-0 text-center text-[length:var(--co-chu-latin-nho)] leading-relaxed">
+                <VanBanPha noiDung={ss.ghiChu} />
+              </p>
+            )}
+          </>
         )}
       </div>
 
       {/* === KHUNG 2: Pinyin | Tiếng Nhật, rồi Hán Việt, nghĩa, số nét, bộ thủ === */}
       <div className={`${kieuKhung} flex flex-col gap-4`}>
-        <div className="grid grid-cols-2 gap-4">
+        <div className={`grid ${chiTraCuu ? "grid-cols-1" : "grid-cols-2"} gap-4`}>
           {/* TRUNG */}
           <div className="flex min-w-0 flex-col gap-3">
             <p className={nhanTieuDe}>Pinyin</p>
@@ -593,7 +607,8 @@ function ChiTietChuHan({ muc, quayLai, chuaXongHomNay = [], conChuSau = false, c
               </div>
             ))}
           </div>
-          {/* NHẬT */}
+          {/* NHẬT (ẩn ở tab Tra cứu của Phần 2, 18.97) */}
+          {!chiTraCuu && (
           <div className="border-vien flex min-w-0 flex-col gap-3 border-l pl-4">
             <p className={nhanTieuDe}>Tiếng Nhật</p>
             {!coTiengNhat && (
@@ -618,6 +633,7 @@ function ChiTietChuHan({ muc, quayLai, chuaXongHomNay = [], conChuSau = false, c
               </div>
             )}
           </div>
+          )}
         </div>
 
         {/* VIỆT và thông tin chung */}
@@ -646,7 +662,7 @@ function ChiTietChuHan({ muc, quayLai, chuaXongHomNay = [], conChuSau = false, c
               pinyin từng chữ cho câu giải nghĩa. */}
           <div>
             <p className={nhanTieuDe}>Nghĩa</p>
-            <ChuNhat noiDung={muc.nghia.nhat} />
+            {!chiTraCuu && <ChuNhat noiDung={muc.nghia.nhat} />}
             <p className="text-nhan-chu mt-1 mb-0 text-[length:var(--co-chu-latin)] font-bold">
               {muc.nghia.viet}
             </p>
@@ -688,7 +704,8 @@ function ChiTietChuHan({ muc, quayLai, chuaXongHomNay = [], conChuSau = false, c
       {/* === KHUNG 4: Tập viết (giản thể hoặc chữ Nhật) === */}
       <div className={`${kieuKhung} flex flex-col items-center gap-3`}>
         <h2 className="m-0 self-start text-[length:var(--co-chu-latin)] font-bold">Tập viết</h2>
-        <div className="flex gap-2" role="group" aria-label="Chọn chữ để tập viết">
+        {/* Tab Tra cứu của Phần 2 chỉ tập viết chữ giản thể: không hiện nút chọn Kanji (18.97) */}
+        <div className={`flex gap-2 ${chiTraCuu ? "hidden" : ""}`} role="group" aria-label="Chọn chữ để tập viết">
           {[
             { ma: "trung", nhan: "Giản thể (Trung)", chu: muc.gianThe },
             { ma: "nhat", nhan: "Kanji (Nhật)", chu: muc.tuDangNhat },
@@ -713,8 +730,8 @@ function ChiTietChuHan({ muc, quayLai, chuaXongHomNay = [], conChuSau = false, c
             hỏi lại "Chưa hoàn thành" vì người học vừa đi hết lượt. */}
         <KhungTapViet
           idChu={muc.id}
-          chu={boViet === "trung" ? muc.gianThe : muc.tuDangNhat}
-          ngonNgu={boViet}
+          chu={chiTraCuu || boViet === "trung" ? muc.gianThe : muc.tuDangNhat}
+          ngonNgu={chiTraCuu ? "trung" : boViet}
           khiXong={() => setDaViet(true)}
           nutChuyen={<NutChuyenChu conCau={conChuSau} daViet={daViet} chuyen={chuyenChu} />}
         />

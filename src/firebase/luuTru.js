@@ -14,6 +14,8 @@
                                   nhat:  { ... } } },
          loTrinh: { bai: 7, buoc: ["tu-the"] },   // tiến độ bài học (GĐ 10)
          mucTieu: ...  (mục tiêu tự chọn của GĐ 7, không còn dùng, giữ cho tài liệu cũ)
+         hocNgayCoBan: { bai, ngay, xong, hoc: [...], luyen: {...} }  // khoá Tiếng Trung cơ bản (18.95)
+         onTapCoBan:   { "hsk1-03-07": { m, h }, ... }                // lịch ôn câu sai của khoá đó
          nhatKy:  { "2026-09-21": { dung: {...}, sai: {...}, giay, dat } },
          chuoi:   { dai: 3, ngayCuoiDat: "2026-09-21" },
          capNhatLuc: <thời điểm máy chủ>
@@ -50,6 +52,10 @@ export async function docTienDo(uid) {
     loTrinh: d.loTrinh ?? null,
     nhatKy: d.nhatKy ?? {},
     chuoi: d.chuoi ?? null,
+    // Khoá Tiếng Trung cơ bản kiểu Nihongo (quyết định 18.95): tiến độ học hằng ngày và
+    // lịch ôn tập câu sai, hai trường RIÊNG, không đụng tiến độ Phần 1
+    hocNgayCoBan: d.hocNgayCoBan ?? null,
+    onTapCoBan: d.onTapCoBan ?? {},
     // Thông báo nhắc học: chỉ cần biết đang bật hay tắt (token do file riêng lo).
     // MẶC ĐỊNH BẬT (quyết định 18.58): chỉ tắt khi người học đã tự tắt (bat = false).
     thongBaoBat: d.thongBao?.bat !== false,
@@ -75,6 +81,8 @@ export async function ghiLo(uid, lo) {
   if (lo.tapViet && Object.keys(lo.tapViet).length > 0) noiDung.tapViet = lo.tapViet;
   if (lo.loTrinh) noiDung.loTrinh = lo.loTrinh;
   if (lo.chuoi) noiDung.chuoi = lo.chuoi;
+  if (lo.hocNgayCoBan) noiDung.hocNgayCoBan = lo.hocNgayCoBan;
+  if (lo.onTapCoBan && Object.keys(lo.onTapCoBan).length > 0) noiDung.onTapCoBan = lo.onTapCoBan;
   if (lo.nhatKy && Object.keys(lo.nhatKy).length > 0) {
     noiDung.nhatKy = Object.fromEntries(
       Object.entries(lo.nhatKy).map(([ngay, gt]) => [

@@ -13,6 +13,8 @@
    Việc ẩn này do CSS lo (xem :root[data-furigana="tat"] trong index.css).
    ============================================================================= */
 
+import { useChiTraCuu } from "./chiTraCuu.jsx";
+
 /**
  * Cách ghi furigana trong file dữ liệu JSON: dùng ngoặc vuông ngay sau chữ Hán.
  *
@@ -66,6 +68,9 @@ export default function ChuNhat({
   coRieng = null,
   className = "",
 }) {
+  // Tab Tra cứu của Phần 2 không hiện tiếng Nhật (quyết định 18.97)
+  const chiTraCuu = useChiTraCuu();
+  if (chiTraCuu) return null;
   const manh = tachFurigana(noiDung);
 
   const coChu = {

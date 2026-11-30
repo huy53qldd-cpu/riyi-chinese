@@ -32,7 +32,7 @@ const CO_KHUNG = 280; // cạnh khung vuông, tính theo pixel
 /** Đọc một màu từ bảng màu (tokens.css) để không viết màu trực tiếp ở đây. */
 function docMau(ten) {
   // Đọc qua một thẻ tạm để trình duyệt tự giải các biến lồng nhau
-  // (ví dụ --vien: var(--lantern-vien)) ra một màu rgb()/rgba() cụ thể mà
+  // (ví dụ --vien: var(--vien-dam)) ra một màu rgb()/rgba() cụ thể mà
   // HanziWriter đọc được.
   const tam = document.createElement("span");
   tam.style.color = `var(${ten})`;

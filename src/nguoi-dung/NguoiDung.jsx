@@ -74,6 +74,10 @@ import {
   ngayCanDon,
   noiChuoi,
 } from "./nhatKy.js";
+// Khoá Tiếng Trung cơ bản kiểu Nihongo (quyết định 18.95): tiến độ học hằng ngày + lịch ôn câu sai
+import { baiDauCuaCap, baiTiepTheo, chuanHoaHocNgay, hocNgayMoi, sangNgay } from "../hoc-ngay/hocNgay.js";
+import { chuanHoaOnTap, mucMoi, sauKhiTraLoi } from "../hoc-ngay/lichOn.js";
+import { coTienDoKhach, docTienDoKhach, xoaTienDoKhach } from "../hoc-ngay/tienDoKhach.js";
 
 const SO_THAY_DOI_TOI_DA = 20;
 const GIAY_CHO_TOI_DA = 30;
@@ -96,6 +100,8 @@ const HANG_CHO_TRONG = () => ({
   loTrinh: null,
   chuoi: null,
   nhatKy: {},
+  hocNgayCoBan: null,
+  onTapCoBan: {},
 });
 
 /** Số thay đổi đang chờ ghi. */
@@ -104,6 +110,8 @@ function demThayDoi(lo) {
     Object.keys(lo.daHoc).length +
     Object.keys(lo.tapViet).length +
     Object.keys(lo.nhatKy).length +
+    Object.keys(lo.onTapCoBan).length +
+    (lo.hocNgayCoBan ? 1 : 0) +
     (lo.caiDat ? 1 : 0) +
     (lo.loTrinh ? 1 : 0) +
     (lo.chuoi ? 1 : 0)
@@ -134,6 +142,9 @@ export function NguoiDungProvider({ children }) {
   const [ngayHienTai, setNgayHienTai] = useState(chuoiNgay);
   const [nhatKy, setNhatKy] = useState({});
   const [chuoi, setChuoi] = useState(null);
+  // Khoá Tiếng Trung cơ bản (18.95): bài đang học và lịch ôn câu sai; null = chưa chọn trình độ
+  const [hocNgayCB, setHocNgayCB] = useState(null);
+  const [onTapCB, setOnTapCB] = useState({});
   // Thông báo nhắc học đang bật hay tắt (quyết định 18.40)
   const [thongBaoBat, setThongBaoBat] = useState(false);
   // Tăng lên mỗi lần vừa đạt mục tiêu, để thanh trên chạy hiệu ứng mặt trời
@@ -147,6 +158,8 @@ export function NguoiDungProvider({ children }) {
   const loTrinhRef = useRef(loTrinh);
   const nhatKyRef = useRef(nhatKy);
   const chuoiRef = useRef(chuoi);
+  const hocNgayCBRef = useRef(null);
+  const onTapCBRef = useRef({});
   const choGhi = useRef(HANG_CHO_TRONG());
   const sanSangGhi = useRef(false); // chỉ true sau khi đã tải xong tiến độ cũ
   const henGio = useRef(null);
@@ -187,6 +200,8 @@ export function NguoiDungProvider({ children }) {
         chuoi: moi.chuoi ?? lo.chuoi,
         // Mỗi ngày lưu cả bản ghi đầy đủ, nên bản mới hơn thay hẳn bản cũ
         nhatKy: { ...lo.nhatKy, ...moi.nhatKy },
+        hocNgayCoBan: moi.hocNgayCoBan ?? lo.hocNgayCoBan,
+        onTapCoBan: { ...lo.onTapCoBan, ...moi.onTapCoBan },
       };
       hienThongBao("Chưa lưu được tiến độ. Ứng dụng sẽ thử lại sau.");
       henGhi(true);
@@ -246,6 +261,10 @@ export function NguoiDungProvider({ children }) {
         setNhatKy({});
         chuoiRef.current = null;
         setChuoi(null);
+        hocNgayCBRef.current = null;
+        setHocNgayCB(null);
+        onTapCBRef.current = {};
+        setOnTapCB({});
         setThongBaoBat(false);
         loTrinhRef.current = LO_TRINH_BAN_DAU;
         setLoTrinh(LO_TRINH_BAN_DAU);
@@ -279,6 +298,11 @@ export function NguoiDungProvider({ children }) {
         setLoTrinh(lt);
         chuoiRef.current = d.chuoi;
         setChuoi(d.chuoi);
+        // Khoá Tiếng Trung cơ bản: chưa từng vào thì để null, màn chào / chọn trình độ sẽ tạo
+        hocNgayCBRef.current = chuanHoaHocNgay(d.hocNgayCoBan);
+        setHocNgayCB(hocNgayCBRef.current);
+        onTapCBRef.current = chuanHoaOnTap(d.onTapCoBan);
+        setOnTapCB(onTapCBRef.current);
         setThongBaoBat(Boolean(d.thongBaoBat));
 
         // Dọn nhật ký quá cũ cho tài liệu khỏi phình
@@ -494,6 +518,155 @@ export function NguoiDungProvider({ children }) {
   );
 
   // ---------------------------------------------------------------------------
+  // KHOÁ TIẾNG TRUNG CƠ BẢN: HỌC / LUYỆN TẬP HẰNG NGÀY (quyết định 18.95)
+  // Chép từ NguoiDung.jsx của Riyi Nihongo (6.1): tiến độ ở trường hocNgayCoBan, lịch ôn câu
+  // sai ở onTapCoBan, đều TÁCH RIÊNG khỏi tiến độ Phần 1. Khách: không lưu gì lên Firestore.
+  // ---------------------------------------------------------------------------
+  const datHocNgayCB = useCallback(
+    (moi) => {
+      hocNgayCBRef.current = moi;
+      setHocNgayCB(moi);
+      if (sanSangGhi.current) {
+        choGhi.current.hocNgayCoBan = moi;
+        henGhi(true, 10);
+      }
+    },
+    [henGhi],
+  );
+
+  /** Chọn trình độ: bắt đầu từ bài đầu của cấp, hoặc từ bài `bai` do bài xác nhận trình độ đề xuất. */
+  const chonTrinhDoCB = useCallback(
+    (cap, bai = null) => {
+      if (!nguoiRef.current) return;
+      datHocNgayCB(hocNgayMoi(bai ?? baiDauCuaCap(cap), chuoiNgay()));
+    },
+    [datHocNgayCB],
+  );
+
+  /**
+   * Khách đã học trên máy này rồi mới đăng nhập tài khoản MỚI: chuyển tiến độ của cấp `cap`
+   * (lưu trên máy) lên tài khoản, không bắt chọn trình độ lại (quyết định 7.106, mục 4a).
+   */
+  const nhanTienDoKhachCB = useCallback(
+    (cap) => {
+      if (!nguoiRef.current || hocNgayCBRef.current || !coTienDoKhach(cap)) return false;
+      const t = docTienDoKhach(cap);
+      datHocNgayCB({
+        ...hocNgayMoi(baiDauCuaCap(cap), chuoiNgay()),
+        hoc: t.hoc,
+        luyen: t.luyen,
+        xong: t.xong ? chuoiNgay() : "",
+      });
+      xoaTienDoKhach();
+      return true;
+    },
+    [datHocNgayCB],
+  );
+
+  /** "Học tiếp bài sau": học xong bài hôm nay thì cho sang bài kế tiếp NGAY (7.106, mục 5a). */
+  const hocTiepBaiSauCB = useCallback(() => {
+    const hn = hocNgayCBRef.current;
+    if (!nguoiRef.current || !hn || !hn.xong) return false;
+    const sau = baiTiepTheo(hn.bai);
+    if (!sau) return false;
+    datHocNgayCB(hocNgayMoi(sau, chuoiNgay()));
+    return true;
+  }, [datHocNgayCB]);
+
+  /**
+   * Trả lời ĐÚNG câu kiểm tra của một phần Học (tv, np, kj; py cho khoá Pinyin).
+   * `xongHet` = sau câu này mọi phần Học của bài đều đã xong: ghi ngày xong (sang ngày mai mới
+   * giao bài mới) và tính là đạt mục tiêu ngày.
+   */
+  const ghiHocDungCB = useCallback(
+    (phan, xongHet) => {
+      const hn = hocNgayCBRef.current;
+      if (!nguoiRef.current || !hn || hn.hoc.includes(phan)) return;
+      const moi = { ...hn, hoc: [...hn.hoc, phan] };
+      if (xongHet && !hn.xong) {
+        moi.xong = chuoiNgay();
+        suaHomNay((ngay) => {
+          ngay.baiXong = [...(ngay.baiXong ?? []), hn.bai];
+        });
+      }
+      datHocNgayCB(moi);
+    },
+    [datHocNgayCB, suaHomNay],
+  );
+
+  /** Trả lời ĐÚNG một câu Luyện tập (phan: tv, np, kj, nghe, doc). */
+  const ghiLuyenDungCB = useCallback(
+    (phan, id) => {
+      const hn = hocNgayCBRef.current;
+      if (!nguoiRef.current || !hn || hn.luyen[phan]?.includes(id)) return;
+      datHocNgayCB({ ...hn, luyen: { ...hn.luyen, [phan]: [...hn.luyen[phan], id] } });
+    },
+    [datHocNgayCB],
+  );
+
+  /**
+   * Làm SAI một câu ở Học / Luyện tập (quyết định 7.90): mục đó (từ vựng, chữ Hán, câu ngữ
+   * pháp) vào lịch ôn, hoặc về mức 0 nếu đã có lịch. Ôn lại sau 1 ngày. Màn Ôn tập do bước sau làm.
+   */
+  const ghiSaiCB = useCallback(
+    (ma) => {
+      if (!ma || !nguoiRef.current || !sanSangGhi.current) return;
+      const lich = mucMoi(chuoiNgay());
+      const cu = onTapCBRef.current[ma];
+      if (cu && cu.m === 0 && cu.h <= lich.h) return;
+      onTapCBRef.current = { ...onTapCBRef.current, [ma]: lich };
+      setOnTapCB(onTapCBRef.current);
+      choGhi.current.onTapCoBan[ma] = lich;
+      henGhi(true, 10);
+    },
+    [henGhi],
+  );
+
+  /**
+   * Đếm câu đúng / sai của khoá này theo từng phần trong nhật ký ngày (cbDung, cbSai), để màn
+   * Review sau này tổng kết. KHÔNG dùng ghiKetQua của Phần 1 vì nó đếm theo mã chữ / từ của Phần 1.
+   */
+  const ghiKetQuaCB = useCallback(
+    (phan, dung) => {
+      if (!nguoiRef.current) return;
+      suaHomNay((ngay) => {
+        const khoa = dung ? "cbDung" : "cbSai";
+        ngay[khoa] = { ...(ngay[khoa] ?? {}), [phan]: (ngay[khoa]?.[phan] ?? 0) + 1 };
+      });
+    },
+    [suaHomNay],
+  );
+
+  /**
+   * Trả lời một câu ÔN TẬP của khoá này (màn on-tap/OnTapHomNay.jsx): đổi lịch ôn của mục đó
+   * (đúng thì giãn ra, sai thì về mức 0) và đếm vào số câu đã ôn hôm nay (nhatKy[ngày].onTap,
+   * tối đa 30 câu mỗi ngày).
+   */
+  const ghiOnTapCB = useCallback(
+    (ma, dung) => {
+      if (!nguoiRef.current) return;
+      const lich = sauKhiTraLoi(onTapCBRef.current[ma], dung, chuoiNgay());
+      onTapCBRef.current = { ...onTapCBRef.current, [ma]: lich };
+      setOnTapCB(onTapCBRef.current);
+      if (sanSangGhi.current) {
+        choGhi.current.onTapCoBan[ma] = lich;
+        henGhi(true, 10);
+      }
+      suaHomNay((ngay) => {
+        ngay.onTap = (ngay.onTap ?? 0) + 1;
+      });
+    },
+    [henGhi, suaHomNay],
+  );
+
+  // Sang ngày mới: giao bài học hằng ngày theo luật trong hoc-ngay/hocNgay.js
+  useEffect(() => {
+    if (trangThai !== "da-dang-nhap" || !hocNgayCBRef.current) return;
+    const moi = sangNgay(hocNgayCBRef.current, ngayHienTai);
+    if (moi !== hocNgayCBRef.current) datHocNgayCB(moi);
+  }, [trangThai, ngayHienTai, hocNgayCB, datHocNgayCB]);
+
+  // ---------------------------------------------------------------------------
   // LỘ TRÌNH BÀI HỌC VÀ LUẬT SANG NGÀY
   // ---------------------------------------------------------------------------
   useEffect(() => {
@@ -576,7 +749,8 @@ export function NguoiDungProvider({ children }) {
    */
   const ghiTapViet = useCallback(
     (id, bo, soSai, canGoiY = false) => {
-      if (!nguoiRef.current) return;
+      // Khung tập viết của khoá Tiếng Trung cơ bản không có mã chữ (id): không ghi gì
+      if (!nguoiRef.current || !id) return;
       ghiKetQua(id, !canGoiY);
       const cu = tapVietRef.current[id]?.[bo] ?? { soLan: 0, tongSai: 0 };
       const moi = {
@@ -649,8 +823,31 @@ export function NguoiDungProvider({ children }) {
       lanVuaDat,
       // Ghi ngay phần tiến độ đang chờ (dùng trước khi tải lại trang để cập nhật)
       ghiNgay: ghiLoNgay,
+      // Khoá Tiếng Trung cơ bản kiểu Nihongo (18.95): mọi thứ của khoá nằm trong một nhóm
+      coBan: {
+        hocNgay: hocNgayCB,
+        onTap: onTapCB,
+        chonTrinhDo: chonTrinhDoCB,
+        nhanTienDoKhach: nhanTienDoKhachCB,
+        hocTiepBaiSau: hocTiepBaiSauCB,
+        ghiHocDung: ghiHocDungCB,
+        ghiLuyenDung: ghiLuyenDungCB,
+        ghiSai: ghiSaiCB,
+        ghiKetQua: ghiKetQuaCB,
+        ghiOnTap: ghiOnTapCB,
+      },
     }),
     [
+      hocNgayCB,
+      onTapCB,
+      chonTrinhDoCB,
+      nhanTienDoKhachCB,
+      hocTiepBaiSauCB,
+      ghiHocDungCB,
+      ghiLuyenDungCB,
+      ghiSaiCB,
+      ghiKetQuaCB,
+      ghiOnTapCB,
       trangThai,
       nguoi,
       tenDaNho,
