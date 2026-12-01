@@ -44,6 +44,12 @@ import { NutQuayLai } from "./giaoDien.jsx";
 export const soCapHsk = (cap) => Number(String(cap).slice(3));
 
 /**
+ * Cấp có bài dựng từ giáo trình (co-ban/hsk{N}/). HSK 5, 6 chỉ có từ vựng và chữ Hán (quyết định
+ * 18.99): không có bài khoá, bài tập sách nên không có ô "Luyện thêm".
+ */
+export const coGiaoTrinh = (cap) => soCapHsk(cap) <= 4;
+
+/**
  * Các mục của trang bài. HSK 1 dùng dữ liệu kiểu cũ (chữ Hán và ngữ pháp chung một mục, có mục
  * Phát âm); HSK 2–4 tách Ngữ pháp và Chữ Hán. `ma` là khoá nội bộ, `ten` hiện trên nút chọn mục.
  */

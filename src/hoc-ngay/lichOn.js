@@ -76,9 +76,9 @@ export function sauKhiTraLoi(muc, dung, homNay) {
 export function maOnCuaCau(cau, cap) {
   if (!cau?.id || !cap || cap === "PINYIN") return null;
   const id = String(cau.id);
-  const tu = id.match(/^(hsk[1-4]-\d+-\d+)-(nghia|nguoc|doc)$/);
+  const tu = id.match(/^(hsk[1-6]-\d+-\d+)-(nghia|nguoc|doc)$/);
   if (tu) return tu[1];
-  if (/^hsk[1-4]-\d+-bt\d+$/.test(id)) return id;
+  if (/^hsk[1-6]-\d+-bt\d+$/.test(id)) return id;
   const chu = id.match(/^kjg?-(.)$/u);
   if (chu) return maChuHan(cap, chu[1]);
   if (cau.chuOn) return maChuHan(cap, cau.chuOn);

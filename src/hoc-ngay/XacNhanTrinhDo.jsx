@@ -5,11 +5,11 @@
    trình độ. Làm lần lượt:
      1. Pinyin: 6 câu chọn thanh điệu (3 nghe, 3 nhìn). Đúng dưới 5 câu → bắt đầu từ bài 1
         khoá Pinyin.
-     2. HSK 1 → HSK 2 → HSK 3 → HSK 4: mỗi cấp 10 câu, lấy rải đều các bài của cấp, xen kẽ
-        câu từ vựng (chọn nghĩa) và câu bài tập ngữ pháp, xếp theo thứ tự bài. Đúng từ 8 câu
-        thì lên cấp tiếp; dưới 8 thì dừng.
+     2. HSK 1 → … → HSK 6: mỗi cấp 10 câu, lấy rải đều các bài của cấp, xen kẽ câu từ vựng
+        (chọn nghĩa) và câu bài tập ngữ pháp (HSK 5, 6 chưa có ngữ pháp nên chỉ có từ vựng),
+        xếp theo thứ tự bài. Đúng từ 8 câu thì lên cấp tiếp; dưới 8 thì dừng.
    Kết quả: cấp đang dừng, bắt đầu từ BÀI CỦA CÂU SAI ĐẦU TIÊN trong cấp đó (qua hết
-   cả 4 cấp thì lấy câu sai đầu tiên của HSK 4, không sai câu nào thì bài cuối HSK 4).
+   cả 6 cấp thì lấy câu sai đầu tiên của HSK 6, không sai câu nào thì bài cuối HSK 6).
    App hỏi "Bạn sẽ bắt đầu học từ bài …, bạn có đồng ý không?"; đồng ý thì chuyển.
    ============================================================================= */
 
@@ -63,7 +63,7 @@ function cauCap(giaoTrinh, hat) {
  * @param {() => void} quayLai
  */
 export default function XacNhanTrinhDo({ chon, quayLai }) {
-  // Giai đoạn: "PINYIN" rồi HSK1 … HSK4, hoặc { xong: { cap, bai } }
+  // Giai đoạn: "PINYIN" rồi HSK1 … HSK6, hoặc { xong: { cap, bai } }
   const [giaiDoan, setGiaiDoan] = useState("PINYIN");
   // Số câu đúng từng phần đã làm: [{ ten, dung, tong }] (hiện ở màn kết quả, 7.106 mục 19)
   const [diem, setDiem] = useState([]);
@@ -91,7 +91,7 @@ export default function XacNhanTrinhDo({ chon, quayLai }) {
       <div className={kieu.khung}>
         <p className={kieu.nhanTieuDe}>Bài xác nhận trình độ</p>
         <p className={kieu.chuNho}>
-          Làm lần lượt từ pinyin tới HSK 4. Mỗi cấp HSK 10 câu; đúng từ {DAT_CAP} câu thì lên cấp tiếp theo. Cứ làm
+          Làm lần lượt từ pinyin tới HSK 6. Mỗi cấp HSK 10 câu; đúng từ {DAT_CAP} câu thì lên cấp tiếp theo. Cứ làm
           đúng sức mình, không đoán bừa, để kết quả chính xác.
         </p>
         <ol className="m-0 flex list-none flex-wrap gap-1.5 p-0" aria-label="Tiến trình">

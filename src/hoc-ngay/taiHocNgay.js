@@ -34,7 +34,9 @@ function taiJson(ten) {
   });
 }
 
-export const CAC_CAP_HSK = ["HSK1", "HSK2", "HSK3", "HSK4"];
+export const CAC_CAP_HSK = ["HSK1", "HSK2", "HSK3", "HSK4", "HSK5", "HSK6"];
+// Cấp có file bài nghe (HSK 3: quyết định 18.96; HSK 5, 6 chưa có: 18.99)
+const CAP_CO_NGHE = ["HSK1", "HSK2", "HSK4"];
 const soCap = (cap) => Number(String(cap).slice(3));
 
 const lamTheoCap = (tao) => Object.fromEntries(CAC_CAP_HSK.map((c) => [c, tao(c)]));
@@ -45,8 +47,10 @@ export const TAI_GIAO_TRINH = lamTheoCap((c) => () => taiJson(`giao-trinh-hsk${s
 export const TAI_CHU_HAN = lamTheoCap((c) => () => taiJson(`chu-han-hsk${soCap(c)}.json`));
 /** Câu đọc hiểu của cấp: { mondai: [...] }. */
 export const TAI_DOC = lamTheoCap((c) => () => taiJson(`doc-hsk${soCap(c)}.json`));
-/** Câu nghe của cấp: { cau: [...] }. HSK 3 không có file nghe (quyết định 18.96): trả về rỗng. */
-export const TAI_NGHE = lamTheoCap((c) => (c === "HSK3" ? () => Promise.resolve({ cau: [] }) : () => taiJson(`nghe-hsk${soCap(c)}.json`)));
+/** Câu nghe của cấp: { cau: [...] }. Cấp không có file nghe thì trả về rỗng. */
+export const TAI_NGHE = lamTheoCap((c) =>
+  CAP_CO_NGHE.includes(c) ? () => taiJson(`nghe-hsk${soCap(c)}.json`) : () => Promise.resolve({ cau: [] }),
+);
 /** Chữ gần giống nhau: { giong: { chữ: [chữ...] } }. */
 export const taiChuGanGiong = () => taiJson("chu-gan-giong.json");
 /** Khoá Pinyin (Bài 0): hai buổi, dùng cho BaiKhong.jsx. */

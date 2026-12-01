@@ -15,7 +15,10 @@ DỰNG DỮ LIỆU "HỌC HẰNG NGÀY" CỦA PHẦN 2 THEO KHUNG RIYI NIHONGO (
             doc-hsk{N}.json          câu đọc (bài khoá + đoạn đọc hiểu)
             pinyin.json              khoá Pinyin (Bài 0 của HSK 1)
 
-Đánh số bài toàn lộ trình: HSK1 bài 1–15 → 1–15, HSK2 → 16–30, HSK3 → 31–48, HSK4 → 49–68.
+Đánh số bài toàn lộ trình: HSK1 bài 1–15 → 1–15, HSK2 → 16–30, HSK3 → 31–48, HSK4 → 49–68,
+HSK5 → 501–580, HSK6 → 601–690 (mã nội bộ; người học thấy 69–148 và 149–238).
+HSK 5, 6 chưa có giáo trình: dựng từ tu-vung-hsk{5,6}.json và chu-han-hsk{5,6}.json, mỗi bài
+20 từ cùng chủ đề (quyết định 18.99).
 Mã từ: "hsk3-05-07" = cấp 3, bài 5 trong cấp, từ thứ 7.
 
 Quy ước (tên trường giữ như Nihongo, chỉ đổi phần tiếng Nhật):
@@ -47,8 +50,9 @@ DU_LIEU = GOC / "public" / "du-lieu"
 NGUON = DU_LIEU / "co-ban"
 RA = DU_LIEU / "hoc-ngay"
 
-# Bài đầu của mỗi cấp trong lộ trình 68 bài, và số bài mỗi cấp
-BAI_DAU = {1: 1, 2: 16, 3: 31, 4: 49}
+# Bài đầu của mỗi cấp trong lộ trình, và số bài mỗi cấp. HSK 5, 6 dùng mã nội bộ 501…, 601…
+# (người học thấy bài 69–148, 149–238) để không đụng mã 201–202 của khoá Pinyin (18.99)
+BAI_DAU = {1: 1, 2: 16, 3: 31, 4: 49, 5: 501, 6: 601}
 SO_BAI = {1: 15, 2: 15, 3: 18, 4: 20}
 CO_NGHE = (1, 2, 4)  # cấp có âm thanh sách (HSK 3 không có)
 PHIEN_BAN = 1
@@ -1051,6 +1055,182 @@ def dung_chu_gan_giong(tat_ca_chu, chu_bai_hinh_gan):
 
 
 # -----------------------------------------------------------------------------
+# HSK 5, 6: chưa có giáo trình nên bài dựng từ danh sách từ vựng và chữ Hán (18.99)
+# -----------------------------------------------------------------------------
+CAP_TU_VUNG = (5, 6)
+SO_TU_MOI_BAI = 20
+
+# Tên chủ đề của danh sách từ vựng, dùng làm tên bài: (tiếng Trung, pinyin từng chữ)
+CHU_DE_TRUNG = {
+    "chao-hoi": ("问候", "wèn hòu"), "so-dem": ("数字", "shù zì"), "gia-dinh": ("家庭", "jiā tíng"),
+    "do-an": ("饮食", "yǐn shí"), "do-dung": ("物品", "wù pǐn"), "noi-chon": ("地点", "dì diǎn"),
+    "giao-thong": ("交通", "jiāo tōng"), "thoi-gian": ("时间", "shí jiān"), "hoat-dong": ("动作", "dòng zuò"),
+    "tinh-chat": ("性质", "xìng zhì"), "cam-xuc": ("情感", "qíng gǎn"), "ngu-phap-co-ban": ("语法", "yǔ fǎ"),
+    "luong-tu": ("量词", "liàng cí"), "phuong-vi": ("方位", "fāng wèi"), "dong-vat": ("动物", "dòng wù"),
+    "truong-hoc": ("学校", "xué xiào"), "ngon-ngu": ("语言", "yǔ yán"), "giai-tri": ("娱乐", "yú lè"),
+    "suc-khoe": ("健康", "jiàn kāng"), "quan-ao": ("服装", "fú zhuāng"), "nguoi": ("人物", "rén wù"),
+    "cong-viec": ("工作", "gōng zuò"), "thoi-tiet": ("自然", "zì rán"), "mua-sam": ("购物", "gòu wù"),
+    "nha-cua": ("住房", "zhù fáng"), "the-thao": ("体育", "tǐ yù"), "giao-tiep": ("交际", "jiāo jì"),
+    "xa-hoi": ("社会", "shè huì"), "co-the": ("身体", "shēn tǐ"), "mau-sac": ("颜色", "yán sè"),
+    "du-lich": ("旅游", "lǚ yóu"), "hoc-tap": ("学习", "xué xí"), "suy-nghi": ("思考", "sī kǎo"),
+    "tu-noi": ("关联词", "guān lián cí"), "muc-do": ("程度", "chéng dù"),
+}
+TEN_TONG_HOP = ("综合", "zōng hé")
+# 著 đúng giản thể trong các từ này; chỗ khác là chữ phồn thể sót trong câu ví dụ → bỏ câu
+TU_CO_CHU_ZHU = ("著名", "显著", "著作", "名著", "著称", "卓著")
+
+
+def chia_bai_theo_chu_de(cap, ds, thu_tu_chu_de):
+    """Gom từ theo chủ đề, mỗi bài đúng SO_TU_MOI_BAI từ; phần lẻ gộp thành bài tổng hợp.
+    Các chủ đề được rải xen kẽ. Trả về [(mã chủ đề hoặc None, số thứ tự trong chủ đề, số bài của chủ đề, từ)]."""
+    nhom = {}
+    for m in ds:
+        nhom.setdefault(m["chuDe"], []).append(m)
+    day_du, le = {}, []
+    for cd in thu_tu_chu_de:
+        tu = list(nhom.get(cd, []))
+        # Xáo cố định: thứ tự đại cương xếp theo pinyin, để nguyên thì một bài toàn từ đọc giống nhau
+        random.Random(f"hsk{cap}-{cd}").shuffle(tu)
+        n = len(tu) // SO_TU_MOI_BAI
+        if n:
+            day_du[cd] = [tu[k * SO_TU_MOI_BAI : (k + 1) * SO_TU_MOI_BAI] for k in range(n)]
+        le += tu[n * SO_TU_MOI_BAI :]
+    if le:
+        day_du[None] = [le[k : k + SO_TU_MOI_BAI] for k in range(0, len(le), SO_TU_MOI_BAI)]
+    xep = []
+    for i, (cd, cac) in enumerate(day_du.items()):
+        for k, tu in enumerate(cac):
+            xep.append(((k + 0.5) / len(cac), i, cd, k + 1, len(cac), tu))
+    xep.sort(key=lambda x: (x[0], x[1]))
+    return [x[2:] for x in xep]
+
+
+def vi_du_cua_tu(m):
+    for v in m.get("viDu", []):
+        trung = v["trung"]
+        con = trung
+        for t in TU_CO_CHU_ZHU:
+            con = con.replace(t, "")
+        if "著" in con or len(v.get("pinyin") or []) != len(trung) or not v.get("viet"):
+            continue
+        e = {"trung": trung, "pinyin": v["pinyin"], "viet": v["viet"], "nguon": v.get("nguon", "")}
+        if v.get("ghiChuBienDieu"):
+            e["ghiChuBienDieu"] = v["ghiChuBienDieu"]
+        return e
+    return None
+
+
+def chia_chu(cap, cac_tu_theo_bai, danh_sach):
+    """Mỗi chữ của cấp thuộc đúng một bài có từ chứa chữ đó, rải cho đều. Trả về [chữ của từng bài]."""
+    chuoi = ["".join(m["tu"] for m in tu) for tu in cac_tu_theo_bai]
+    ung_vien = {k["gianThe"]: [i for i, s in enumerate(chuoi) if k["gianThe"] in s] for k in danh_sach}
+    thieu = [c for c, ds in ung_vien.items() if not ds]
+    if thieu:
+        bao(f"HSK{cap}", f"{len(thieu)} chữ không có trong từ nào của cấp: {''.join(thieu)}")
+    cua_bai = [[] for _ in chuoi]
+    for c in sorted((c for c in ung_vien if ung_vien[c]), key=lambda c: len(ung_vien[c])):
+        i = min(ung_vien[c], key=lambda i: (len(cua_bai[i]), i))
+        cua_bai[i].append(c)
+    return [sorted(ds, key=chuoi[i].index) for i, ds in enumerate(cua_bai)]
+
+
+def dung_cap_tu_vung(cap, chu_nguon, han_viet, thong_ke):
+    nguon = doc_json(DU_LIEU / f"tu-vung-hsk{cap}.json")
+    ten_viet = nguon["danhMucChuDe"]
+    cac_bai = chia_bai_theo_chu_de(cap, nguon["danhSach"], list(ten_viet))
+    chu_theo_bai = chia_chu(cap, [x[3] for x in cac_bai], chu_nguon["danhSach"])
+    ds_bai, tu_vung_cap, bai_cua_chu = [], [], {}
+    for b, ((cd, k, tong, tu), chu) in enumerate(zip(cac_bai, chu_theo_bai), 1):
+        so = BAI_DAU[cap] + b - 1
+        trung, py = CHU_DE_TRUNG[cd] if cd else TEN_TONG_HOP
+        py = py.split()
+        if tong > 1:
+            duoi = f"（{k}）"
+            trung += duoi
+            py += [""] * len(duoi)
+        if cd:
+            viet = ten_viet[cd] + (f" ({k})" if tong > 1 else "")
+        else:
+            cac = list(dict.fromkeys(ten_viet[m["chuDe"]] for m in tu))
+            viet = "Tổng hợp" + (f" ({k})" if tong > 1 else "") + ": " + ", ".join(cac[:3]) + ("…" if len(cac) > 3 else "")
+        tu_vung = []
+        for i, m in enumerate(tu, 1):
+            x = {
+                "id": f"hsk{cap}-{b:02d}-{i:02d}",
+                "trung": m["tu"],
+                "pinyin": m["pinyin"],
+                "viet": m["nghiaViet"],
+                "loai": m.get("tuLoai") or "",
+                "idTuVung": m["id"],
+                "capHsk": cap,
+            }
+            vd = vi_du_cua_tu(m)
+            if vd:
+                x["viDu"] = vd
+            tu_vung.append(x)
+        for c in chu:
+            bai_cua_chu[c] = so
+        tu_vung_cap += [(so, t) for t in tu_vung]
+        bai_ra = {
+            "so": so,
+            "id": f"hsk{cap}-bai-{b:02d}",
+            "baiTrongCap": b,
+            "cap": f"HSK{cap}",
+            "tieuDe": {"trung": trung, "pinyin": py},
+            "tieuDeViet": viet,
+            "mucTieu": [f"Nhớ nghĩa và cách đọc {len(tu_vung)} từ", f"Nhận biết và tập viết {len(chu)} chữ Hán"],
+            "tuVung": tu_vung,
+            "nguPhap": [],
+            "hoiThoai": [],
+            "chuHan": chu,
+            "baiTap": [],
+        }
+        ghi(RA / f"hsk{cap}" / f"bai-{so}.json", bai_ra)
+        ds_bai.append(bai_ra)
+        thong_ke.append((cap, so, b, len(tu_vung), 0, 0, len(chu), 0, 0))
+
+    # Âm Hán Việt: han-viet.json chưa có chữ HSK 5, 6 nên chỉ lấy âm CHÍNH của chu-han-hsk*.json
+    danh_sach = []
+    for k in chu_nguon["danhSach"]:
+        am = k.get("amDoc", {})
+        hv = am.get("amHanViet", [])
+        chinh = [a for a in hv if a.get("chinh")] or hv[:1]
+        danh_sach.append({**k, "amDoc": {**am, "amHanViet": chinh}})
+    ghi_cap(cap, ds_bai, dung_chu_han(cap, danh_sach, bai_cua_chu, tu_vung_cap, han_viet, {}),
+            "Dựng từ tu-vung-hsk{N}.json và chu-han-hsk{N}.json bằng cong-cu/dung-hoc-ngay-co-ban.py")
+    ghi(
+        RA / f"doc-hsk{cap}.json",
+        {"loai": "doc-hieu", "cap": f"HSK{cap}", "phienBan": PHIEN_BAN, "capNhatLuc": HOM_NAY,
+         "nguon": "Chưa có bài đọc hiểu cho cấp này", "mondai": []},
+    )
+
+
+def ghi_cap(cap, ds_bai, chu_han, nguon_giao_trinh):
+    """Ghi hai file của cấp: giáo trình bản gọn và chữ Hán."""
+    gon = []
+    for b in ds_bai:
+        x = {k: v for k, v in b.items() if k != "mucTieu"}
+        x["tuVung"] = [{k: v for k, v in t.items() if k != "viDu"} for t in b["tuVung"]]
+        gon.append(x)
+    ghi(
+        RA / f"giao-trinh-hsk{cap}.json",
+        {
+            "loai": "giao-trinh", "cap": f"HSK{cap}", "phienBan": PHIEN_BAN, "capNhatLuc": HOM_NAY,
+            "nguon": nguon_giao_trinh,
+            "baiHoc": gon,
+        },
+    )
+    ghi(
+        RA / f"chu-han-hsk{cap}.json",
+        {
+            "loai": "chu-han", "cap": f"HSK{cap}", "phienBan": PHIEN_BAN, "capNhatLuc": HOM_NAY,
+            "nguon": "chu-han-hsk{N}.json (đại cương HSK 2025-11), âm Hán Việt han-viet.json (Kai Hanzi, CC BY 4.0); từ ví dụ lấy từ bài.",
+            "danhSach": chu_han,
+        },
+    )
+
+
+# -----------------------------------------------------------------------------
 # CHẠY
 # -----------------------------------------------------------------------------
 def main():
@@ -1125,26 +1305,9 @@ def main():
         chua = [c for c in danh_sach_chu if c not in bai_cua_chu]
         if chua:
             bao(f"HSK{cap}", f"{len(chua)} chữ của cấp chưa thuộc bài nào: {''.join(sorted(chua))}")
-        gon = []
-        for b in ds_bai:
-            x = {k: v for k, v in b.items() if k != "mucTieu"}
-            x["tuVung"] = [{k: v for k, v in t.items() if k != "viDu"} for t in b["tuVung"]]
-            gon.append(x)
-        ghi(
-            RA / f"giao-trinh-hsk{cap}.json",
-            {
-                "loai": "giao-trinh", "cap": f"HSK{cap}", "phienBan": PHIEN_BAN, "capNhatLuc": HOM_NAY,
-                "nguon": "Dựng từ nội dung bài Phần 2 (public/du-lieu/co-ban) bằng cong-cu/dung-hoc-ngay-co-ban.py",
-                "baiHoc": gon,
-            },
-        )
-        ghi(
-            RA / f"chu-han-hsk{cap}.json",
-            {
-                "loai": "chu-han", "cap": f"HSK{cap}", "phienBan": PHIEN_BAN, "capNhatLuc": HOM_NAY,
-                "nguon": "chu-han-hsk{N}.json (đại cương HSK 2025-11), âm Hán Việt han-viet.json (Kai Hanzi, CC BY 4.0); từ ví dụ lấy từ bài.",
-                "danhSach": dung_chu_han(cap, chu_han_nguon[cap]["danhSach"], bai_cua_chu, tu_vung_cap, han_viet, chu_sach),
-            },
+        ghi_cap(
+            cap, ds_bai, dung_chu_han(cap, chu_han_nguon[cap]["danhSach"], bai_cua_chu, tu_vung_cap, han_viet, chu_sach),
+            "Dựng từ nội dung bài Phần 2 (public/du-lieu/co-ban) bằng cong-cu/dung-hoc-ngay-co-ban.py",
         )
         if cap in CO_NGHE:
             ghi(
@@ -1158,12 +1321,24 @@ def main():
              "nguon": "Câu hỏi bài khoá và đoạn đọc hiểu của sách giáo trình Phần 2", "mondai": doc_cap},
         )
 
+    for cap in CAP_TU_VUNG:
+        dung_cap_tu_vung(cap, chu_han_nguon[cap], han_viet, thong_ke)
+
     giong = dung_chu_gan_giong(tat_ca_chu_1_4, chu_hinh_gan)
+    # Chữ HSK 5, 6: lựa chọn sai được lấy tới đúng cấp của chữ; bảng của chữ HSK 1–4 giữ nguyên
+    chu_den_cap = list(tat_ca_chu_1_4)
+    for cap in CAP_TU_VUNG:
+        chu_den_cap += chu_han_nguon[cap]["danhSach"]
+        rong = dung_chu_gan_giong(chu_den_cap, chu_hinh_gan)
+        for k in chu_han_nguon[cap]["danhSach"]:
+            c = k["gianThe"]
+            if c in rong:
+                giong[c] = rong[c]
     ghi(
         RA / "chu-gan-giong.json",
         {"loai": "chu-gan-giong", "phienBan": PHIEN_BAN, "capNhatLuc": HOM_NAY,
-         "nguon": "Cặp chữ dễ nhầm của sách HSK 3 (chuHanSach.hinhGan) và chữ cùng bộ thủ (chu-han-hsk*.json); chỉ chữ HSK 1–4.",
-         "giong": giong},
+         "nguon": "Cặp chữ dễ nhầm của sách HSK 3 (chuHanSach.hinhGan) và chữ cùng bộ thủ (chu-han-hsk*.json); chữ của cấp nào chỉ so với chữ tới cấp đó.",
+         "giong": dict(sorted(giong.items()))},
     )
 
     # Khoá Pinyin = Bài 0 của HSK 1 (chưa cần câu hỏi)

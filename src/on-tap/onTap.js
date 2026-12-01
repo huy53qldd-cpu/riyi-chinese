@@ -20,6 +20,7 @@
    ============================================================================= */
 
 import {
+  BAI_CUA_CAP,
   cauCachDoc,
   cauChonPinyin,
   cauChuHan,
@@ -37,7 +38,7 @@ export { SO_CAU_MOI_NGAY, capCuaMa };
 // Từ chỉ gồm chữ Hán: chỉ những từ này mới hỏi "gõ pinyin" và "chọn pinyin"
 const TOAN_HAN = /^[一-鿿㐀-䶿]+$/;
 
-const TEN_CAP = { HSK1: "HSK 1", HSK2: "HSK 2", HSK3: "HSK 3", HSK4: "HSK 4" };
+const TEN_CAP = { HSK1: "HSK 1", HSK2: "HSK 2", HSK3: "HSK 3", HSK4: "HSK 4", HSK5: "HSK 5", HSK6: "HSK 6" };
 
 /** Số câu còn được ôn hôm nay. */
 export function soCauConLai(nhatKyHomNay) {
@@ -141,7 +142,10 @@ export function cauOnTap(ma, duLieu, homNay, muc = null) {
   // Từ vựng
   const t = d.tu.get(ma);
   if (!t) return null;
-  const nhan = `Từ vựng · ${TEN_CAP[cap]} bài ${Number(ma.split("-")[1]) || ""}`;
+  // Mã từ ghi số bài TRONG CẤP; HSK 5, 6 hiện số bài toàn lộ trình như các màn khác (18.99)
+  const trongCap = Number(ma.split("-")[1]);
+  const soBai = trongCap && (cap === "HSK5" || cap === "HSK6") ? soBaiHien(BAI_CUA_CAP[cap][0] + trongCap - 1) : trongCap;
+  const nhan = `Từ vựng · ${TEN_CAP[cap]} bài ${soBai || ""}`;
   if (go && hoiDuocPinyin(t)) {
     // Nhìn chữ Hán hoặc nhìn nghĩa, gõ pinyin (đổi dạng theo ngày)
     const nhinChu = xao(["chu", "nghia"], `${hat}-go`)[0] === "chu";

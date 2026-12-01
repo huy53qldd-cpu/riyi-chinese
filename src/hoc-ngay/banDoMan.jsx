@@ -17,8 +17,8 @@ import OnTapHomNay from "../on-tap/OnTapHomNay.jsx";
 import ThiThu from "../thi-thu/ThiThu.jsx";
 import MucTieu from "../muc-tieu/MucTieu.jsx";
 import ReviewTuan from "../muc-tieu/ReviewTuan.jsx";
-import { phanTramHoc } from "./hocNgay.js";
-import { LuyenThemBai, LuyenThemPinyin } from "./noiDungBaiCu.jsx";
+import { phanTramHoc, soBaiHien } from "./hocNgay.js";
+import { LuyenThemBai, LuyenThemPinyin, coGiaoTrinh } from "./noiDungBaiCu.jsx";
 import TabBaiHoc from "./TabBaiHoc.jsx";
 import TabTraCuu from "./TabTraCuu.jsx";
 import { TAB_CB } from "./tabCoBan.jsx";
@@ -45,7 +45,13 @@ export const MAN_PHU = {
       soCauOn={soCauOn}
       moHoc={() => moMan("hoc")}
       moOn={() => moMan("on-tap")}
-      moLuyenThem={() => moMan(du.laPinyin ? "luyen-pinyin" : "luyen-them")}
+      moLuyenThem={
+        du.laPinyin
+          ? () => moMan("luyen-pinyin")
+          : du.cap && coGiaoTrinh(du.cap)
+            ? () => moMan("luyen-them")
+            : undefined
+      }
       moReview={() => moMan("review")}
     />
   ),
@@ -55,7 +61,7 @@ export const MAN_PHU = {
       <LuyenThemBai
         cap={du.cap}
         soTrongCap={du.bai.baiTrongCap}
-        tieuDeBai={`Bài ${du.bai.so} · ${du.bai.tieuDeViet}`}
+        tieuDeBai={`Bài ${soBaiHien(du.bai.so)} · ${du.bai.tieuDeViet}`}
         quayLai={veTrangChu}
       />
     ) : null,

@@ -4,7 +4,7 @@
 
    - useTaiDuLieu: tải một file dữ liệu, trả về {du, loi}.
    - DangTai, LoiTai: thông báo trạng thái.
-   - Cấp đang học trên máy này (PINYIN, HSK1…HSK4), nhớ trong localStorage.
+   - Cấp đang học trên máy này (PINYIN, HSK1…HSK6), nhớ trong localStorage.
    ============================================================================= */
 
 import { useEffect, useState } from "react";
@@ -53,10 +53,10 @@ export function TieuDeTab({ tieuDe, moTa }) {
   );
 }
 
-/** Hàng nút chọn khoá / cấp: Pinyin · HSK 1 · HSK 2 · HSK 3 · HSK 4 (như ChonCap của Nihongo). */
+/** Hàng nút chọn khoá / cấp: Pinyin · HSK 1 … HSK 6, hai hàng (như ChonCap của Nihongo). */
 export function ChonCap({ cap, doi }) {
   return (
-    <div className="grid grid-cols-5 gap-1.5" role="group" aria-label="Chọn cấp độ">
+    <div className="grid grid-cols-4 gap-1.5" role="group" aria-label="Chọn cấp độ">
       {CAC_KHOA.map((c) => (
         <button
           key={c}
@@ -84,15 +84,23 @@ export function LoiTai({ ten }) {
 }
 
 /* -----------------------------------------------------------------------------
-   CẤP ĐANG HỌC (PINYIN → HSK 4) — dùng chung cho các màn, nhớ trên máy
+   CẤP ĐANG HỌC (PINYIN → HSK 6) — dùng chung cho các màn, nhớ trên máy
    ----------------------------------------------------------------------------- */
 export const KHOA_CAP = "riyi-trung-co-ban-cap";
 const SU_KIEN_CAP = "riyi-trung-co-ban-doi-cap";
-export const CAC_CAP = ["HSK1", "HSK2", "HSK3", "HSK4"];
-// Khoá học = khoá Pinyin (Bài 0) + 4 cấp HSK
+export const CAC_CAP = ["HSK1", "HSK2", "HSK3", "HSK4", "HSK5", "HSK6"];
+// Khoá học = khoá Pinyin (Bài 0) + 6 cấp HSK
 export const CAC_KHOA = ["PINYIN", ...CAC_CAP];
-export const TEN_KHOA = { PINYIN: "Pinyin", HSK1: "HSK 1", HSK2: "HSK 2", HSK3: "HSK 3", HSK4: "HSK 4" };
-export const TEN_DAY_KHOA = { PINYIN: "Pinyin", HSK1: "HSK 1", HSK2: "HSK 2", HSK3: "HSK 3", HSK4: "HSK 4" };
+export const TEN_KHOA = {
+  PINYIN: "Pinyin",
+  HSK1: "HSK 1",
+  HSK2: "HSK 2",
+  HSK3: "HSK 3",
+  HSK4: "HSK 4",
+  HSK5: "HSK 5",
+  HSK6: "HSK 6",
+};
+export const TEN_DAY_KHOA = TEN_KHOA;
 
 export function docCap() {
   try {

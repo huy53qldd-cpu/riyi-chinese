@@ -2,8 +2,9 @@
    TAB BÀI HỌC — GIÁO TRÌNH TIẾNG TRUNG CƠ BẢN (chép từ nhat/TabBaiHoc.jsx của Riyi Nihongo,
    quyết định 2.2, 3.2, 7.70; áp dụng cho khoá này ở 18.95, 18.96 mục 7)
    =============================================================================
-   Danh sách bài theo cấp (Pinyin, HSK 1 15 bài, HSK 2 15 bài, HSK 3 18 bài, HSK 4 20 bài) → bấm
-   vào một bài để xem trang bài. Trang bài hiện NỘI DUNG BÀI HIỆN CÓ, xếp thành các mục:
+   Danh sách bài theo cấp (Pinyin, HSK 1 15 bài, HSK 2 15 bài, HSK 3 18 bài, HSK 4 20 bài,
+   HSK 5 80 bài, HSK 6 90 bài) → bấm vào một bài để xem trang bài. HSK 5, 6 chỉ có hai mục Từ vựng
+   và Chữ Hán (18.99). Trang bài của HSK 1–4 hiện NỘI DUNG BÀI HIỆN CÓ, xếp thành các mục:
      Mục tiêu (đầu trang) · Từ vựng · Ngữ pháp · (Chữ Hán) · Hội thoại / Bài khoá · Phát âm
      (HSK 1) · Bài tập (sách bài tập, luyện thêm) · Đọc hiểu · Ôn & văn hoá
    Nội dung từng mục dùng lại thành phần cũ của khoá (hoc-ngay/noiDungBaiCu.jsx); không có thanh
@@ -26,18 +27,21 @@ import CauTracNghiem from "./CauTracNghiem.jsx";
 import ChuHanCoPinyin from "./ChuHanCoPinyin.jsx";
 import { ChonCap, DangTai, LoiTai, TieuDeTab, useCapDangHoc, useTaiDuLieu } from "./chung.jsx";
 import { OLuaChon } from "./giaoDien.jsx";
-import { cauDocHieu } from "./hocNgay.js";
+import { capCuaBai, cauDocHieu, chuCuaBai, soBaiHien } from "./hocNgay.js";
 import LuyenMotBai from "./LuyenMotBai.jsx";
 import { cacBaiPinyin } from "./baiPinyin.js";
-import { NoiDungMuc, mucCuaCap, soCapHsk, useBaiCu } from "./noiDungBaiCu.jsx";
+import { ChiTietChu, OChuHan, PhanTuVung } from "./noiDungBai.jsx";
+import { NoiDungMuc, coGiaoTrinh, mucCuaCap, soCapHsk, useBaiCu } from "./noiDungBaiCu.jsx";
 import TheGhiNho from "./TheGhiNho.jsx";
-import { TAI_DOC, TAI_GIAO_TRINH, hamTaiBai, taiPinyinKhoa } from "./taiHocNgay.js";
+import { TAI_CHU_HAN, TAI_DOC, TAI_GIAO_TRINH, hamTaiBai, taiPinyinKhoa } from "./taiHocNgay.js";
 
 const MO_TA_CAP = {
   HSK1: "15 bài (bài 1–15) từ con số 0 đến trình độ HSK 1. Mỗi bài có bài khoá có âm thanh, từ vựng, ngữ pháp, chữ Hán và bài tập.",
   HSK2: "15 bài (bài 16–30) lên trình độ HSK 2. Mỗi bài có bài khoá, từ vựng, ngữ pháp, chữ Hán, sách bài tập và luyện thêm.",
   HSK3: "18 bài (bài 31–48) lên trình độ HSK 3. Mỗi bài có bài khoá, từ vựng, ngữ pháp, chữ Hán và bài tập.",
   HSK4: "20 bài (bài 49–68) lên trình độ HSK 4. Mỗi bài có bài khoá có âm thanh, từ vựng, ngữ pháp, chữ Hán và bài tập.",
+  HSK5: "80 bài (bài 69–148) lên trình độ HSK 5. Mỗi bài 20 từ theo chủ đề, có chữ Hán và câu ví dụ.",
+  HSK6: "90 bài (bài 149–238) lên trình độ HSK 6. Mỗi bài 20 từ theo chủ đề, có chữ Hán và câu ví dụ.",
 };
 
 export default function TabBaiHoc() {
@@ -50,7 +54,7 @@ export default function TabBaiHoc() {
 /** "xong" | "dang" | null: trạng thái bài `so` theo tiến độ học hằng ngày của tài khoản. */
 function trangThaiBai(nd, so) {
   const hn = nd.coBan.hocNgay;
-  if (!nd.daDangNhap || !hn || hn.bai >= 201) return null; // chưa đăng nhập, hoặc đang ở khoá Pinyin
+  if (!nd.daDangNhap || !hn || capCuaBai(hn.bai) === "PINYIN") return null; // chưa đăng nhập, hoặc đang ở khoá Pinyin
   if (so < hn.bai) return "xong";
   if (so === hn.bai) return hn.xong ? "xong" : "dang";
   return null;
@@ -133,7 +137,7 @@ function TabGiaoTrinh({ cap, doiCap }) {
           <DongBai
             key={b.so}
             so={b.so}
-            soHien={b.so}
+            soHien={soBaiHien(b.so)}
             // Trạng thái theo lộ trình học hằng ngày: chỉ người đã đăng nhập có. Bài trước bài
             // đang học = đã xong; bài đang học có viền xanh.
             tt={trangThaiBai(nd, b.so)}
@@ -229,14 +233,56 @@ function TabBaiPinyin({ doiCap }) {
    CHI TIẾT MỘT BÀI
    ----------------------------------------------------------------------------- */
 
-/** Tải bản đầy đủ của bài (có mục tiêu, từ vựng có câu ví dụ) rồi mới hiện trang bài. */
+/**
+ * Tải bản đầy đủ của bài (có mục tiêu, từ vựng có câu ví dụ) rồi mới hiện trang bài. Cấp có
+ * giáo trình thì tải thêm bài cũ (co-ban/) để hiện bài khoá, bài tập sách.
+ */
 function ChiTietBaiDay({ cap, baiGon, ...props }) {
+  const Tai = coGiaoTrinh(cap) ? TaiBaiGiaoTrinh : TaiBaiTuVung;
+  return <Tai cap={cap} baiGon={baiGon} {...props} />;
+}
+
+function TaiBaiGiaoTrinh({ cap, baiGon, ...props }) {
   const day = useTaiDuLieu(hamTaiBai(cap, baiGon.so));
   const capSo = soCapHsk(cap);
   const cu = useBaiCu(capSo, baiGon.baiTrongCap);
   if (day.loi || cu.loi) return <LoiTai ten="bài học" />;
   if (!day.du || !cu.bai) return <DangTai ten="bài học" />;
   return <ChiTietBai cap={cap} capSo={capSo} bai={day.du} baiCu={cu.bai} hanViet={cu.hanViet} {...props} />;
+}
+
+/** HSK 5, 6 (quyết định 18.99): bài chỉ có từ vựng và chữ Hán. */
+function TaiBaiTuVung({ cap, baiGon, ...props }) {
+  const day = useTaiDuLieu(hamTaiBai(cap, baiGon.so));
+  const chu = useTaiDuLieu(TAI_CHU_HAN[cap]);
+  if (day.loi || chu.loi) return <LoiTai ten="bài học" />;
+  if (!day.du || !chu.du) return <DangTai ten="bài học" />;
+  return <ChiTietBai cap={cap} bai={day.du} chu={chuCuaBai(day.du, chu.du.danhSach)} {...props} />;
+}
+
+const MUC_TU_VUNG = [
+  { ma: "tu", ten: "Từ vựng" },
+  { ma: "ch", ten: "Chữ Hán" },
+];
+
+/** Mục Chữ Hán của bài HSK 5, 6: lưới chữ, bấm một chữ xem chi tiết và tập viết. */
+function PhanChuHan({ chu }) {
+  const [mo, setMo] = useState(null);
+  useLopLichSu(mo !== null, () => setMo(null));
+  const i = chu.findIndex((k) => k.chu === mo);
+  if (i >= 0) {
+    return <ChiTietChu key={mo} k={chu[i]} sau={chu[i + 1]} moChu={setMo} quayLai={() => setMo(null)} />;
+  }
+  if (!chu.length) return <p className={kieu.chuNho}>Bài này không có chữ Hán mới của cấp.</p>;
+  return (
+    <ul className="m-0 grid list-none grid-cols-4 gap-2 p-0 sm:grid-cols-5">
+      {chu.map((k) => (
+        <li key={k.chu}>
+          <OChuHan k={k} onClick={() => setMo(k.chu)} />
+        </li>
+      ))}
+    </ul>
+  );
 }
 
 /**
@@ -259,8 +305,9 @@ function PhanDocHieu({ cap, soBai }) {
   );
 }
 
-function ChiTietBai({ cap, capSo, bai, baiCu, hanViet, quayLai, baiSau, moBai }) {
-  const cacMuc = useMemo(() => mucCuaCap(capSo), [capSo]);
+/** `baiCu` = bài giáo trình (HSK 1–4); `chu` = chữ Hán của bài (HSK 5, 6, không có baiCu). */
+function ChiTietBai({ cap, capSo, bai, baiCu, hanViet, chu, quayLai, baiSau, moBai }) {
+  const cacMuc = useMemo(() => (baiCu ? mucCuaCap(capSo) : MUC_TU_VUNG), [baiCu, capSo]);
   const [muc, setMuc] = useState("tu");
   const moc = useRef(null);
   // Học từ vựng bằng thẻ (quyết định 7.54)
@@ -270,7 +317,12 @@ function ChiTietBai({ cap, capSo, bai, baiCu, hanViet, quayLai, baiSau, moBai })
   useLopLichSu(dangLuyen, () => setDangLuyen(false));
   if (dangLuyen) {
     return (
-      <LuyenMotBai cap={cap} soBai={bai.so} quayLai={() => setDangLuyen(false)} nhanQuayLai={`Bài ${bai.so}`} />
+      <LuyenMotBai
+        cap={cap}
+        soBai={bai.so}
+        quayLai={() => setDangLuyen(false)}
+        nhanQuayLai={`Bài ${soBaiHien(bai.so)}`}
+      />
     );
   }
   // Hàng chọn mục được ghim khi cuộn (7.36). Đổi mục lúc đang cuộn sâu thì đưa đầu mục mới lên
@@ -291,7 +343,7 @@ function ChiTietBai({ cap, capSo, bai, baiCu, hanViet, quayLai, baiSau, moBai })
       </div>
 
       <div className={kieu.khung}>
-        <p className={kieu.nhanTieuDe}>Bài {bai.so}</p>
+        <p className={kieu.nhanTieuDe}>Bài {soBaiHien(bai.so)}</p>
         <ChuHanCoPinyin chu={bai.tieuDe.trung} pinyin={bai.tieuDe.pinyin} coRieng="1.5rem" className="font-bold" />
         <p className="text-nhan-chu m-0 text-[length:var(--co-chu-latin)] font-bold">{bai.tieuDeViet}</p>
         {bai.mucTieu?.length > 0 && (
@@ -311,7 +363,11 @@ function ChiTietBai({ cap, capSo, bai, baiCu, hanViet, quayLai, baiSau, moBai })
       <OLuaChon
         bieuTuong="luyen-tap"
         tieuDe="Luyện tập bài này"
-        moTa="Từ vựng, ngữ pháp, chữ Hán, nghe, đọc và tập viết chữ Hán. Kết quả không lưu."
+        moTa={
+          baiCu
+            ? "Từ vựng, ngữ pháp, chữ Hán, nghe, đọc và tập viết chữ Hán. Kết quả không lưu."
+            : "Từ vựng, chữ Hán, đọc câu ví dụ và tập viết chữ Hán. Kết quả không lưu."
+        }
         onClick={() => {
           setDangLuyen(true);
           window.scrollTo(0, 0);
@@ -360,10 +416,16 @@ function ChiTietBai({ cap, capSo, bai, baiCu, hanViet, quayLai, baiSau, moBai })
                 Học bằng thẻ
               </button>
             </div>
-            <NoiDungMuc capSo={capSo} bai={baiCu} hanViet={hanViet} muc="tu" />
+            {baiCu ? (
+              <NoiDungMuc capSo={capSo} bai={baiCu} hanViet={hanViet} muc="tu" />
+            ) : (
+              <PhanTuVung tuVung={bai.tuVung} />
+            )}
           </>
         ))}
-      {muc === "dh" ? (
+      {!baiCu ? (
+        muc === "ch" && <PhanChuHan key={bai.so} chu={chu} />
+      ) : muc === "dh" ? (
         <PhanDocHieu key={bai.so} cap={cap} soBai={bai.so} />
       ) : (
         muc !== "tu" && <NoiDungMuc key={`${bai.so}-${muc}`} capSo={capSo} bai={baiCu} hanViet={hanViet} muc={muc} />
@@ -371,7 +433,7 @@ function ChiTietBai({ cap, capSo, bai, baiCu, hanViet, quayLai, baiSau, moBai })
 
       {baiSau && (
         <button type="button" onClick={() => moBai(baiSau.so)} className={`${kieu.nutChinh} mt-2`}>
-          Bài {baiSau.so}: {baiSau.tieuDeViet}
+          Bài {soBaiHien(baiSau.so)}: {baiSau.tieuDeViet}
           <BieuTuong ten="sau" co={18} />
         </button>
       )}

@@ -28,6 +28,8 @@ export const MO_TA_CAP = {
   HSK2: "Sơ cấp nâng cao: hội thoại và đoạn văn ngắn về đời sống",
   HSK3: "Trung cấp: bài khoá dài hơn, đọc hiểu và diễn đạt ý",
   HSK4: "Trung cấp nâng cao: bài đọc dài, nhiều chủ đề",
+  HSK5: "Cao cấp: 1600 từ mới theo chủ đề, chữ Hán và câu ví dụ",
+  HSK6: "Cao cấp: 1800 từ mới theo chủ đề, chữ Hán và câu ví dụ",
 };
 
 // Nhãn trình độ cạnh tên khoá
@@ -37,6 +39,8 @@ export const BAC_CAP = {
   HSK2: "Sơ cấp",
   HSK3: "Trung cấp",
   HSK4: "Trung cấp",
+  HSK5: "Cao cấp",
+  HSK6: "Cao cấp",
 };
 
 /** Khoá đang học và số bài (khách: khoá chọn trên máy, chưa có số bài). */

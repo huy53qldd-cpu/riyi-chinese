@@ -31,7 +31,7 @@ import { ChiTietChu, OChuHan, PhanTuVung, TheNguPhap } from "./noiDungBai.jsx";
 import { useNguoiDung } from "../nguoi-dung/NguoiDung.jsx";
 import NhacDangNhap from "../nguoi-dung/NhacDangNhap.jsx";
 import { useThongBao } from "../thanh-phan/ThongBao.jsx";
-import { SO_CAU_KIEM_TRA, baiTiepTheo, cauKiemTra, phanHocCo, phanTramHoc } from "./hocNgay.js";
+import { SO_CAU_KIEM_TRA, baiTiepTheo, cauKiemTra, phanHocCo, phanTramHoc, soBaiHien } from "./hocNgay.js";
 import { useCauLuyenTap } from "./LuyenTapHangNgay.jsx";
 import { maOnCuaCau } from "./lichOn.js";
 
@@ -114,14 +114,14 @@ export default function HocHangNgay({ du, khach, hoc, ghiDung, veTrangChu, moLuy
 
   const moTa = {
     tv: `${bai.tuVung.length} từ`,
-    np: `${bai.nguPhap.length} mẫu ngữ pháp`,
+    np: bai.nguPhap.length ? `${bai.nguPhap.length} mẫu ngữ pháp` : "Bài này chưa có phần ngữ pháp",
     kj: noiDung.chu.length ? `${noiDung.chu.length} chữ` : "Bài này không có chữ Hán mới của cấp",
   };
   const chuaBatDau = conLai.length === coPhan.length;
   return (
     <section className="flex flex-col gap-4">
       <div className={kieu.khung}>
-        <p className={kieu.nhanTieuDe}>Bài {bai.so} · hôm nay</p>
+        <p className={kieu.nhanTieuDe}>Bài {soBaiHien(bai.so)} · hôm nay</p>
         <ChuHanCoPinyin chu={bai.tieuDe.trung} pinyin={bai.tieuDe.pinyin} coRieng="1.375rem" className="font-bold" />
         <p className="text-nhan-chu m-0 text-[length:var(--co-chu-latin)] font-bold">{bai.tieuDeViet}</p>
         {/* Khách: nhắc đăng nhập chỉ còn ở dải trên cùng (quyết định 7.20) */}
@@ -173,7 +173,7 @@ function PhanHoc({ phan, du, daXong, sau, moPhan, daViet, vietDung, cauChuyen, g
       <section className="flex flex-col gap-4">
         <NutQuayLai onClick={() => setBuoc("hoc")} nhan="Xem lại bài" />
         <h1 className="m-0 text-[length:1.375rem] leading-tight font-extrabold">
-          Kiểm tra · {TEN_PHAN[phan]} · Bài {bai.so}
+          Kiểm tra · {TEN_PHAN[phan]} · Bài {soBaiHien(bai.so)}
         </h1>
         <KiemTra
           phan={phan}
@@ -204,7 +204,7 @@ function PhanHoc({ phan, du, daXong, sau, moPhan, daViet, vietDung, cauChuyen, g
     <section className="flex flex-col gap-4 pb-28">
       <NutQuayLai onClick={quayLai} nhan="Học tập hằng ngày" />
       <h1 className="m-0 text-[length:1.375rem] leading-tight font-extrabold">
-        {TEN_PHAN[phan]} · Bài {bai.so}
+        {TEN_PHAN[phan]} · Bài {soBaiHien(bai.so)}
       </h1>
       {phan === "tv" && <PhanTuVung tuVung={bai.tuVung} />}
       {phan === "np" && bai.nguPhap.map((n, i) => <TheNguPhap key={n.id} n={n} so={i + 1} />)}

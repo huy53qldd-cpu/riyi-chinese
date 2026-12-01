@@ -6,7 +6,7 @@
 
    Tiến độ lưu trên Firestore ở trường `hocNgayCoBan` (chỉ tài khoản đã đăng nhập):
      {
-       bai:   7,                 // bài đang học (1–68, toàn lộ trình) hoặc 201–202 (khoá Pinyin)
+       bai:   7,                 // mã bài đang học (xem ĐÁNH SỐ BÀI bên dưới)
        ngay:  "2026-10-26",      // ngày cuối cùng mở bài này
        xong:  "2026-10-26",      // ngày học xong phần Học (đạt 100%), "" = chưa
        hoc:   ["tv", "np"],      // phần Học đã trả lời ĐÚNG câu kiểm tra
@@ -18,6 +18,9 @@
 
    ĐÁNH SỐ BÀI TOÀN LỘ TRÌNH:
      HSK 1 = bài 1–15, HSK 2 = 16–30, HSK 3 = 31–48, HSK 4 = 49–68.
+     HSK 5 = bài 69–148, HSK 6 = 149–238 (quyết định 18.99). Mã LƯU TRỮ của hai cấp này là
+     501–580 và 601–690, để không đụng mã 201–202 của khoá Pinyin đã lưu; hiện cho người học
+     phải đổi qua soBaiHien.
      Khoá Pinyin (Bài 0, như khoá Bảng chữ cái của Nihongo): 2 bài, mã nội bộ 201–202
      (người học thấy "Bài 1–2"), học xong thì sang bài 1 của HSK 1.
 
@@ -36,25 +39,36 @@ export const BAI_CUA_CAP = {
   HSK2: [16, 30],
   HSK3: [31, 48],
   HSK4: [49, 68],
+  HSK5: [501, 580],
+  HSK6: [601, 690],
   PINYIN: [201, 202],
 };
-const BAI_CUOI = 68;
+// Thứ tự các cấp của lộ trình (khoá Pinyin đứng trước HSK 1, không nằm trong mảng này)
+const LO_TRINH = ["HSK1", "HSK2", "HSK3", "HSK4", "HSK5", "HSK6"];
+// Số bài người học thấy ở bài đầu của cấp có mã lưu khác số hiển thị
+const SO_HIEN_DAU = { PINYIN: 1, HSK5: 69, HSK6: 149 };
 
-/** Mã bài có thật không (1–68 hoặc bài của khoá Pinyin). */
+const capCoBai = (bai) => Object.keys(BAI_CUA_CAP).find((c) => bai >= BAI_CUA_CAP[c][0] && bai <= BAI_CUA_CAP[c][1]);
+
+/** Mã bài có thật không (bài của một cấp HSK hoặc của khoá Pinyin). */
 export function laBaiHopLe(bai) {
-  return (bai >= 1 && bai <= BAI_CUOI) || (bai >= BAI_CUA_CAP.PINYIN[0] && bai <= BAI_CUA_CAP.PINYIN[1]);
+  return Boolean(capCoBai(bai));
 }
 
 /** Bài kế tiếp trong lộ trình; hết lộ trình thì null. */
 export function baiTiepTheo(bai) {
-  if (bai === BAI_CUA_CAP.PINYIN[1]) return 1;
-  if (bai >= BAI_CUA_CAP.PINYIN[0]) return bai + 1;
-  return bai < BAI_CUOI ? bai + 1 : null;
+  const cap = capCoBai(bai);
+  if (!cap) return null;
+  if (bai < BAI_CUA_CAP[cap][1]) return bai + 1;
+  if (cap === "PINYIN") return BAI_CUA_CAP.HSK1[0];
+  const sau = LO_TRINH[LO_TRINH.indexOf(cap) + 1];
+  return sau ? BAI_CUA_CAP[sau][0] : null;
 }
 
-/** Số bài người học thấy: bài Pinyin 201 → 1. */
+/** Số bài người học thấy: bài Pinyin 201 → 1, bài HSK 5 mã 501 → 69. */
 export function soBaiHien(bai) {
-  return bai >= BAI_CUA_CAP.PINYIN[0] ? bai - BAI_CUA_CAP.PINYIN[0] + 1 : bai;
+  const cap = capCoBai(bai);
+  return SO_HIEN_DAU[cap] ? bai - BAI_CUA_CAP[cap][0] + SO_HIEN_DAU[cap] : bai;
 }
 
 export const PHAN_HOC = ["tv", "np", "kj"];
@@ -63,7 +77,7 @@ export const PHAN_HOC_PINYIN = ["py"];
 export const PHAN_LUYEN = ["tv", "np", "kj", "nghe", "doc"];
 
 export function capCuaBai(bai) {
-  return Object.keys(BAI_CUA_CAP).find((c) => bai >= BAI_CUA_CAP[c][0] && bai <= BAI_CUA_CAP[c][1]) ?? "HSK1";
+  return capCoBai(bai) ?? "HSK1";
 }
 
 export function baiDauCuaCap(cap) {
@@ -542,7 +556,7 @@ function cauNguPhapLuyen(bai, cacBaiCap, hat, cacBaiCapTruoc = []) {
   const homNay = xaoUuTien(bai.baiTap.map((b) => cauNguPhap(b)), `${hat}-np`);
   const thieu = SO_CAU_NGU_PHAP - homNay.length;
   if (thieu <= 0) return homNay;
-  const lamCauOn = (b) => b.baiTap.map((bt) => ({ ...cauNguPhap(bt), nhan: `Ôn lại bài ${b.so}` }));
+  const lamCauOn = (b) => b.baiTap.map((bt) => ({ ...cauNguPhap(bt), nhan: `Ôn lại bài ${soBaiHien(b.so)}` }));
   const on = xao(cacBaiCap.filter((b) => b.so < bai.so).flatMap(lamCauOn), `${hat}-on-np`).slice(0, thieu);
   // Vẫn thiếu (bài đầu cấp) thì lấy thêm từ những bài CUỐI của cấp trước
   const conThieu = thieu - on.length;
@@ -614,7 +628,14 @@ export function cauLuyenTap(
 ) {
   const hat = `luyen-${bai.so}`;
   const nguonTu = [...bai.tuVung, ...tuCapDo];
-  const cauKhoa = (bai.hoiThoai ?? []).flatMap((h) => h.cau);
+  let cauKhoa = (bai.hoiThoai ?? []).flatMap((h) => h.cau);
+  // Bài chưa có bài khoá (HSK 5, 6, quyết định 18.99): đọc câu ví dụ của các từ trong bài,
+  // bỏ câu quá ngắn (cảm thán một hai chữ) vì không có gì để đọc hiểu
+  if (!cauKhoa.length) {
+    cauKhoa = bai.tuVung
+      .map((t) => t.viDu)
+      .filter((v) => (v?.trung?.match(/[一-鿿㐀-䶿]/g)?.length ?? 0) >= 5);
+  }
   // Bỏ các câu trùng mặt chữ (hai người cùng nói "你好！") để không hỏi hai lần cùng một câu
   const cauDocDuoc = cauKhoa.filter((c, i) => cauKhoa.findIndex((x) => x.trung === c.trung) === i);
   const tuVung = cauTuVungLuyen(bai, nguonTu, hat);

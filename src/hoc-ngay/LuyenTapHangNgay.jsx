@@ -26,7 +26,7 @@ import CauTracNghiem from "./CauTracNghiem.jsx";
 import ChuHanCoPinyin from "./ChuHanCoPinyin.jsx";
 import { ChucMung, NutQuayLai, OLuaChon, ThanhPhanTram } from "./giaoDien.jsx";
 import { useNguoiDung } from "../nguoi-dung/NguoiDung.jsx";
-import { PHAN_LUYEN, cauLuyenTap, gioiHanCau, tachCauHoc } from "./hocNgay.js";
+import { PHAN_LUYEN, cauLuyenTap, gioiHanCau, soBaiHien, tachCauHoc } from "./hocNgay.js";
 import { maOnCuaCau } from "./lichOn.js";
 
 const PHAN = {
@@ -75,6 +75,16 @@ export function useCauLuyenTap(du) {
     [tach, khoaPhan, du.bai.so],
   );
   return { cau, cacPhan, cauHoc: tach.hoc };
+}
+
+/** Dòng mô tả của một phần: phần Đọc đổi theo loại câu bài đang có. */
+function moTaPhan(p, du) {
+  if (p === "doc") {
+    if (du.docHieuBai?.some((m) => m.doanVan?.length)) return "Đọc đoạn văn, trả lời câu hỏi";
+    // Bài chưa có bài khoá (HSK 5, 6): câu đọc là câu ví dụ của từ
+    if (!du.bai.hoiThoai?.length) return "Đọc câu ví dụ, chọn nghĩa";
+  }
+  return PHAN[p].moTa;
 }
 
 /** Pinyin khi làm bài Luyện tập: chỉ HSK 1 có (như N5 có furigana, quyết định 7.94). */
@@ -152,7 +162,7 @@ export default function LuyenTapHangNgay({
       {dau}
       <div className={kieu.khung}>
         <p className={kieu.nhanTieuDe}>
-          {tuDo ? "Luyện tập" : "Luyện thêm"} · Bài {du.bai.so}
+          {tuDo ? "Luyện tập" : "Luyện thêm"} · Bài {soBaiHien(du.bai.so)}
         </p>
         {/* Tiếng Trung trước, tiếng Việt sau, như trang Học (quyết định 7.32) */}
         <ChuHanCoPinyin chu={du.bai.tieuDe.trung} pinyin={du.bai.tieuDe.pinyin} coRieng="1.375rem" className="font-bold" />
@@ -190,9 +200,7 @@ export default function LuyenTapHangNgay({
             key={p}
             bieuTuong={PHAN[p].bieuTuong}
             tieuDe={`${i + 1}. ${PHAN[p].ten}`}
-            moTa={`${p === "doc" && du.docHieuBai?.some((m) => m.doanVan?.length) ? "Đọc đoạn văn, trả lời câu hỏi" : PHAN[p].moTa} · ${
-              khach ? `${cau[p].length} câu` : `đúng ${dung}/${cau[p].length}`
-            }`}
+            moTa={`${moTaPhan(p, du)} · ${khach ? `${cau[p].length} câu` : `đúng ${dung}/${cau[p].length}`}`}
             daXong={!khach && dung === cau[p].length}
             onClick={() => setPhan(p)}
           />

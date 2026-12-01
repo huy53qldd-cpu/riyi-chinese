@@ -40,6 +40,7 @@ import { soCauOnHomNay } from "./lichOn.js";
 import LuyenTapHangNgay, { phanTramLuyen, useCauLuyenTap } from "./LuyenTapHangNgay.jsx";
 import ManChao, { canManChao } from "./ManChao.jsx";
 import { MAN_PHU } from "./banDoMan.jsx";
+import { coGiaoTrinh } from "./noiDungBaiCu.jsx";
 import { TAB_CB } from "./tabCoBan.jsx";
 import ThanhDau, { NutCaiDat } from "./ThanhDau.jsx";
 import ThanhDuoiCoBan from "./ThanhDuoiCoBan.jsx";
@@ -259,15 +260,18 @@ export default function TrangChu({ thoatKhoa, moCaiDat, moTab }) {
               <OLuyenPinyin onClick={() => setMan("luyen-pinyin")} />
             ) : (
               <>
-                {/* Luyện thêm = bài tập sách + luyện thêm của bài hôm nay (quyết định 18.96, mục 7) */}
-                <OLuaChon
-                  lon
-                  noiBat
-                  bieuTuong="trac-nghiem"
-                  tieuDe="Luyện thêm"
-                  moTa="Không bắt buộc · bài tập sách và luyện thêm của bài hôm nay"
-                  onClick={() => setMan("luyen-them")}
-                />
+                {/* Luyện thêm = bài tập sách + luyện thêm của bài hôm nay (quyết định 18.96, mục 7);
+                    cấp chưa có giáo trình thì không có (18.99) */}
+                {coGiaoTrinh(du.cap) && (
+                  <OLuaChon
+                    lon
+                    noiBat
+                    bieuTuong="trac-nghiem"
+                    tieuDe="Luyện thêm"
+                    moTa="Không bắt buộc · bài tập sách và luyện thêm của bài hôm nay"
+                    onClick={() => setMan("luyen-them")}
+                  />
+                )}
                 <OLuyenThem du={du} khach={khach} tienDo={tienDo} onClick={() => setMan("luyen")} />
               </>
             ))}

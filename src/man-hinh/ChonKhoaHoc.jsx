@@ -29,7 +29,7 @@ const DANH_SACH_KHOA = [
   {
     ma: "trung-co-ban",
     ten: "Tiếng Trung cơ bản",
-    moTa: "Dành cho người mới bắt đầu. HSK 1 đến HSK 4 theo giáo trình có âm thanh.",
+    moTa: "Dành cho người mới bắt đầu. HSK 1 đến HSK 4 theo giáo trình; HSK 5, 6 học từ vựng và chữ Hán.",
     hoatDong: true,
   },
   {
