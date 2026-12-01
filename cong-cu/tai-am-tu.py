@@ -69,25 +69,37 @@ def dung():
                 co_san.setdefault(ten[4:], duong)
 
     cac_tu = cac_tu_cua_app()
+    # Giữ lại những gì lần trước đã có: từ ngoài danh sách HSK và file ghép (ghep-am-tu.py)
+    tep_ds = RA / "danh-sach.json"
+    cu = json.loads(tep_ds.read_text(encoding="utf-8")) if tep_ds.exists() else {}
+    da_ghep = set(cu.get("ghep", []))
     co, thieu, moi = [], [], 0
     for tu in cac_tu:
         duong = co_san.get(tu)
+        dich = RA / f"{tu}.mp3"
         if not duong:
-            thieu.append(tu)
+            if tu in da_ghep and dich.exists():
+                co.append(tu)
+            else:
+                thieu.append(tu)
             continue
         co.append(tu)
-        dich = RA / f"{tu}.mp3"
-        if dich.exists() and dich.stat().st_size > 0:
+        # File ghép sẽ được thay bằng ghi âm thật
+        if dich.exists() and dich.stat().st_size > 0 and tu not in da_ghep:
             continue
         dich.write_bytes(tai_ve(GOC + urllib.parse.quote(duong)))
+        da_ghep.discard(tu)
         moi += 1
+    co += [t for t in cu.get("coFile", []) if t not in cac_tu and (RA / f"{t}.mp3").exists()]
 
-    (RA / "danh-sach.json").write_text(
+    tep_ds.write_text(
         json.dumps({
             "nguon": "audio-cmn (github.com/hugolpz/audio-cmn), 64k/hsk, giọng Chen Wang, CC BY-SA",
-            "ghiChu": "coFile: các từ CÓ file tiếng. Từ nằm trong thieu là chưa có ghi âm, app ẩn nút loa.",
-            "coFile": sorted(co),
-            "thieu": sorted(thieu),
+            "ghiChu": cu.get("ghiChu") or "coFile: các từ CÓ file tiếng. Từ nằm trong thieu là chưa có "
+                      "ghi âm, app ẩn nút loa.",
+            "coFile": sorted(set(co)),
+            "ghep": sorted(da_ghep),
+            "thieu": sorted(set(thieu) - set(co)),
         }, ensure_ascii=False, indent=0) + "\n",
         encoding="utf-8",
     )

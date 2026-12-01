@@ -4,4 +4,8 @@
   https://github.com/hugolpz/audio-cmn
   Giọng đọc: Chen Wang. Quản lý dự án: Hugo Lopez (PLIDAM, INALCO).
   Giấy phép: CC BY-SA (https://creativecommons.org/licenses/by-sa/3.0/).
-  Riyi chỉ đổi tên file cho thống nhất, không sửa nội dung âm thanh.
+  Riyi đổi tên file cho thống nhất. Với những từ bộ audio-cmn không có ghi âm
+  cả từ, Riyi GHÉP file mới từ ghi âm từng âm tiết của chính bộ này (cắt khoảng
+  lặng, nối liền, đọc thanh nhẹ ngắn và nhỏ hơn). Đây là bản đã chỉnh sửa, phát
+  hành cùng giấy phép CC BY-SA. Danh sách file ghép: trường "ghep" trong
+  tu/danh-sach.json.
